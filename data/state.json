@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-28": 11
+  "2026-11-28": 12
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -301,6 +301,7 @@
   "expandable divider punch-free retractable": "2026-11-27T11:31:02.377974+00:00",
   "extra virgin olive oil": "2026-11-21T08:30:46.232481+00:00",
   "fantech nova ii wgp": "2026-11-25T06:30:59.286417+00:00",
+  "fashion mechanical watches business": "2026-11-28T17:31:02.454743+00:00",
   "fermented glass weights with": "2026-11-25T08:30:53.404446+00:00",
   "fifine rgb gaming headset": "2026-11-24T06:45:46.210184+00:00",
   "fifine usb xlr dynamic": "2026-11-25T05:31:00.423879+00:00",
@@ -1272,7 +1273,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-28T16:04:31.753577+00:00",
- "last_post_at": "2026-11-28T17:01:05.430971+00:00",
+ "last_post_at": "2026-11-28T17:31:02.454563+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2344,6 +2345,7 @@
   "ali-1005008599770638": "2026-11-23T05:30:55.579772+00:00",
   "ali-1005008603585460": "2026-11-18T12:01:19.204538+00:00",
   "ali-1005008639317272": "2026-11-18T19:31:00.099925+00:00",
+  "ali-1005008647541658": "2026-11-28T17:31:02.397643+00:00",
   "ali-1005008660075975": "2026-11-26T14:31:20.731662+00:00",
   "ali-1005008660141760": "2026-11-22T17:02:02.015534+00:00",
   "ali-1005008678152252": "2026-11-22T20:45:46.294994+00:00",
@@ -2521,10 +2523,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "fashion/679337011",
   "aliexpress/squishy surprise box",
   "aliexpress/solar garden lights outdoor",
-  "aliexpress/dash cam"
+  "aliexpress/dash cam",
+  "aliexpress/minimalist watch"
  ],
  "recent_groups": [
   "beauty",
@@ -2535,17 +2537,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "pets",
   "tech",
   "fashion",
   "kids",
   "home",
-  "car"
+  "car",
+  "fashion"
  ],
  "recent_titles": [
-  "SMARTAI V5 Cordless Stick Vacuum, 8x3000mAh Battery, HEPA Filter, Anti-Tangle Brush for Pet Hair and Carpets",
   "RoofPax Waterless Car Wash Kit with Foam Gun, No Hose Car Sprayer Kit",
   "SANDISK 1TB Extreme Portable SSD, Up to 2000MB/s Transfer Speeds-New Model",
   "Dodot baby dry, xxl format, sizes 3 to 7. baby diapers with triple anti-leak protection system, no. 1 ultra dry, triple absorbent layer, your baby's skin dry for up to 12 hours.",
@@ -2556,7 +2557,8 @@
   "Guess Women's Loven Sneaker",
   "Schylling Nee Doh Soft Maltose Drop Pinch Squishy Toy Sensory Fidget Stress Relief Surprise Blind Box Present",
   "1/2Pack Solar Ground Lights,14LED Waterproof Outdoor Landscape Light, LED Lawn Lamp, for Garden Pathway Yard Deck Camping Decor",
-  "3-4 Channel WiFi Dash Cam, 1080P Full HD, APP WiFi Control, 3.5\" Screen, HD Night Vision, 24H Parking Surveillance"
+  "3-4 Channel WiFi Dash Cam, 1080P Full HD, APP WiFi Control, 3.5\" Screen, HD Night Vision, 24H Parking Surveillance",
+  "Mens Fashion Mechanical Watches Business Automatic Wristwatch Stainless Steel Luminous Designer Clock Reojes De Hombre New 2023"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
