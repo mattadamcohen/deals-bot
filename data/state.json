@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-28": 10
+  "2026-11-28": 11
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -233,6 +233,7 @@
   "cenrr handheld wireless car": "2026-11-20T05:30:55.605532+00:00",
   "cenrr pa car vacuum": "2026-11-24T06:05:46.293966+00:00",
   "cerave hydrating cleanser with": "2026-11-18T05:34:41.618305+00:00",
+  "channel wifi dash cam": "2026-11-28T17:01:05.431219+00:00",
   "choice lenovo le wireless": "2026-11-25T12:46:29.709699+00:00",
   "christmas advent calendar gift": "2026-11-17T16:31:18.234555+00:00",
   "christmas dumpling squishyed advent": "2026-11-26T18:30:54.546608+00:00",
@@ -845,6 +846,12 @@
    "username": "abs59il",
    "via": "join"
   },
+  "519829336": {
+   "at": "2026-11-28T17:00:54.924926+00:00",
+   "name": "Or",
+   "username": "",
+   "via": "join"
+  },
   "538631678": {
    "at": "2026-11-26T22:45:38.519702+00:00",
    "name": "s",
@@ -1260,11 +1267,12 @@
   "346438346",
   "556856044",
   "8126610071",
-  "875194016"
+  "875194016",
+  "519829336"
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-28T16:04:31.753577+00:00",
- "last_post_at": "2026-11-28T16:45:48.381192+00:00",
+ "last_post_at": "2026-11-28T17:01:05.430971+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2473,6 +2481,7 @@
   "ali-1005012863295710": "2026-11-21T15:30:50.640872+00:00",
   "ali-1005012873002832": "2026-11-25T12:31:06.008110+00:00",
   "ali-1005012890022315": "2026-11-20T05:30:55.529521+00:00",
+  "ali-1005012910443615": "2026-11-28T17:01:05.325482+00:00",
   "ali-1005012918240718": "2026-11-22T19:00:55.421495+00:00",
   "ali-1005012925166688": "2026-11-23T19:00:57.004740+00:00",
   "ali-1005012943464471": "2026-11-25T15:04:35.569379+00:00",
@@ -2512,10 +2521,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/Toocki",
   "fashion/679337011",
   "aliexpress/squishy surprise box",
-  "aliexpress/solar garden lights outdoor"
+  "aliexpress/solar garden lights outdoor",
+  "aliexpress/dash cam"
  ],
  "recent_groups": [
   "beauty",
@@ -2527,16 +2536,15 @@
  ],
  "recent_themes": [
   "kids",
-  "kids",
   "fashion",
   "pets",
   "tech",
   "fashion",
   "kids",
-  "home"
+  "home",
+  "car"
  ],
  "recent_titles": [
-  "Kemei 2299 Cordless Hair Clipper for Men USB Rechargeable Electric Trimmer KM-2299 Professional Hair Cutting Machine",
   "SMARTAI V5 Cordless Stick Vacuum, 8x3000mAh Battery, HEPA Filter, Anti-Tangle Brush for Pet Hair and Carpets",
   "RoofPax Waterless Car Wash Kit with Foam Gun, No Hose Car Sprayer Kit",
   "SANDISK 1TB Extreme Portable SSD, Up to 2000MB/s Transfer Speeds-New Model",
@@ -2547,7 +2555,8 @@
   "Toocki 100W Type C Retractable Cable For iphone 16 15 Pro Max Samsung Fast Chaerger Cable Mini Size 480Mdps Data Cable",
   "Guess Women's Loven Sneaker",
   "Schylling Nee Doh Soft Maltose Drop Pinch Squishy Toy Sensory Fidget Stress Relief Surprise Blind Box Present",
-  "1/2Pack Solar Ground Lights,14LED Waterproof Outdoor Landscape Light, LED Lawn Lamp, for Garden Pathway Yard Deck Camping Decor"
+  "1/2Pack Solar Ground Lights,14LED Waterproof Outdoor Landscape Light, LED Lawn Lamp, for Garden Pathway Yard Deck Camping Decor",
+  "3-4 Channel WiFi Dash Cam, 1080P Full HD, APP WiFi Control, 3.5\" Screen, HD Night Vision, 24H Parking Surveillance"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2612,5 +2621,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136280
+ "tg_offset": 260136281
 }
