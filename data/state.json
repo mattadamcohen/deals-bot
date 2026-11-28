@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-28": 16
+  "2026-11-28": 17
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -459,6 +459,7 @@
   "new p air blower": "2026-11-18T07:01:06.771354+00:00",
   "new squishy watermelon fidget": "2026-11-21T06:31:24.904936+00:00",
   "new v electric go-kart": "2026-11-20T16:01:03.784343+00:00",
+  "new video baby monitor": "2026-11-28T18:45:49.763736+00:00",
   "new zeblaze stratos pro": "2026-11-23T14:31:46.327848+00:00",
   "niimbot b thermal printer": "2026-11-20T15:31:03.473352+00:00",
   "ninja blast rechargeable game": "2026-11-14T12:25:03.949514+00:00",
@@ -1278,7 +1279,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-28T16:04:31.753577+00:00",
- "last_post_at": "2026-11-28T18:31:04.288851+00:00",
+ "last_post_at": "2026-11-28T18:45:49.763596+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2289,6 +2290,7 @@
   "ali-1005007010322211": "2026-11-22T14:16:27.476149+00:00",
   "ali-1005007010579208": "2026-11-15T19:15:42.273142+00:00",
   "ali-1005007011535785": "2026-11-19T11:01:21.077597+00:00",
+  "ali-1005007013974125": "2026-11-28T18:45:49.719728+00:00",
   "ali-1005007016024919": "2026-11-21T07:30:51.873176+00:00",
   "ali-1005007039765295": "2026-11-20T09:01:03.629317+00:00",
   "ali-1005007043908778": "2026-11-23T16:01:20.777237+00:00",
@@ -2532,10 +2534,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/kitchen gadgets",
   "aliexpress/kids toys",
   "aliexpress/toy storage organizer",
-  "aliexpress/winter jacket men"
+  "aliexpress/winter jacket men",
+  "aliexpress/baby monitor camera"
  ],
  "recent_groups": [
   "beauty",
@@ -2546,17 +2548,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "home",
   "car",
   "fashion",
   "kitchen",
   "kids",
   "home",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Levi's Women's Ribcage Straight Full Length Jeans",
   "Pet Dance Cat Water Fountain with 4 Filters Auto Filter USB Electric Cat Drinker Bowl 1200mL Recirculate Cat Water Dispenser",
   "Toocki 100W Type C Retractable Cable For iphone 16 15 Pro Max Samsung Fast Chaerger Cable Mini Size 480Mdps Data Cable",
   "Guess Women's Loven Sneaker",
@@ -2567,7 +2568,8 @@
   "Luncheon Meat Egg Cutter Stainless Steel Multi Function Food Banana Cheese Strawberry Slicer Kitchen Gadget",
   "36 Sheets Kids Paper Airplane Origami Kit STEM Educational DIY Craft Toy Set Fun Parent-Child Activity Birthday Party Favor Gift",
   "1/2/3/4PCS Acrylic Clear Display Storage Box for Fingures Foldable Display Case for Figurines Dolls Action Figure Organizer Box",
-  "Cross border stand up collar fleece cotton jacket casual jacket solid color plus fleece cardigan woolen jacket thickened double-"
+  "Cross border stand up collar fleece cotton jacket casual jacket solid color plus fleece cardigan woolen jacket thickened double-",
+  "New 3.5'' Video Baby Monitor Night Vision Security Cam 2.4G Mother Kid 2 Way Audio Talk Video Surveillance Cam With Temperature"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
