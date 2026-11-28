@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-28": 17
+  "2026-11-28": 18
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -402,6 +402,7 @@
   "lubluelu v w hot": "2026-11-23T10:01:23.251585+00:00",
   "luncheon meat egg cutter": "2026-11-28T17:45:50.940133+00:00",
   "luxe color changing foundation": "2026-11-18T15:30:53.597951+00:00",
+  "m led fairy string": "2026-11-28T19:00:56.429181+00:00",
   "m leds christmas lights": "2026-11-24T14:01:03.014986+00:00",
   "m m solar string": "2026-11-22T18:15:51.750745+00:00",
   "magcubic projector k android": "2026-11-24T07:45:43.678226+00:00",
@@ -689,6 +690,12 @@
    "at": "2026-11-26T12:30:56.970401+00:00",
    "name": "\u05d0\u05d7\u05d9\u05e0\u05d5\u05e2\u05dd",
    "username": "",
+   "via": "join"
+  },
+  "1068695944": {
+   "at": "2026-11-28T19:00:50.163316+00:00",
+   "name": "Tania",
+   "username": "taniabernoff",
    "via": "join"
   },
   "1092102856": {
@@ -1275,11 +1282,12 @@
   "556856044",
   "8126610071",
   "875194016",
-  "519829336"
+  "519829336",
+  "1068695944"
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-28T16:04:31.753577+00:00",
- "last_post_at": "2026-11-28T18:45:49.763596+00:00",
+ "last_post_at": "2026-11-28T19:00:56.429066+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2321,6 +2329,7 @@
   "ali-1005007540007398": "2026-11-21T08:00:57.442517+00:00",
   "ali-1005007540124409": "2026-11-24T09:45:55.479241+00:00",
   "ali-1005007567580023": "2026-11-26T19:16:13.561262+00:00",
+  "ali-1005007604361403": "2026-11-28T19:00:56.366313+00:00",
   "ali-1005007605939585": "2026-11-22T08:45:48.430699+00:00",
   "ali-1005007628433434": "2026-11-23T19:30:56.080876+00:00",
   "ali-1005007636147815": "2026-11-28T16:45:48.342551+00:00",
@@ -2534,10 +2543,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids toys",
   "aliexpress/toy storage organizer",
   "aliexpress/winter jacket men",
-  "aliexpress/baby monitor camera"
+  "aliexpress/baby monitor camera",
+  "aliexpress/outdoor string lights"
  ],
  "recent_groups": [
   "beauty",
@@ -2548,17 +2557,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "home",
   "car",
   "fashion",
   "kitchen",
   "kids",
   "home",
   "fashion",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "Pet Dance Cat Water Fountain with 4 Filters Auto Filter USB Electric Cat Drinker Bowl 1200mL Recirculate Cat Water Dispenser",
   "Toocki 100W Type C Retractable Cable For iphone 16 15 Pro Max Samsung Fast Chaerger Cable Mini Size 480Mdps Data Cable",
   "Guess Women's Loven Sneaker",
   "Schylling Nee Doh Soft Maltose Drop Pinch Squishy Toy Sensory Fidget Stress Relief Surprise Blind Box Present",
@@ -2569,7 +2577,8 @@
   "36 Sheets Kids Paper Airplane Origami Kit STEM Educational DIY Craft Toy Set Fun Parent-Child Activity Birthday Party Favor Gift",
   "1/2/3/4PCS Acrylic Clear Display Storage Box for Fingures Foldable Display Case for Figurines Dolls Action Figure Organizer Box",
   "Cross border stand up collar fleece cotton jacket casual jacket solid color plus fleece cardigan woolen jacket thickened double-",
-  "New 3.5'' Video Baby Monitor Night Vision Security Cam 2.4G Mother Kid 2 Way Audio Talk Video Surveillance Cam With Temperature"
+  "New 3.5'' Video Baby Monitor Night Vision Security Cam 2.4G Mother Kid 2 Way Audio Talk Video Surveillance Cam With Temperature",
+  "30M LED Fairy String Light Outdoor Birthday Party Light String G40 Patio Garden Light Clear Vintage Bulb Chain For Wedding Decor"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2634,5 +2643,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136282
+ "tg_offset": 260136283
 }
