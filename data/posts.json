@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B0CLR7G8MK",
-  "title": "Columbia Men's Ascender II Hooded Softshell Rain Jacket",
-  "title_he": "מעיל גשם סופטשל עם ברדס של Ascender II לגברים של Columbia",
-  "price": "$74.35",
-  "was": "$130.00",
-  "discount": "43%",
-  "rating": "4.7",
-  "reviews": "442",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1228,
-  "image": "https://m.media-amazon.com/images/I/61OhP4-BVGL._AC_SL1500_.jpg",
-  "variant": 246,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1228,
-   1229,
-   1230
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/670a86c6-8493-4de5-880e-a5408751b567.mp4/productVideoOptimized.mp4",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-11-27T06:31:14.415703+00:00"
- },
- {
   "asin": "ali-1005009982670101",
   "title": "DIY Assemble Mechanical Marble Run Gear Model Technology Kit Children Science Toys Teaching Material for Kids Learning",
   "title_he": "עשה זאת בעצמך להרכיב מכאני שיש ריצה ציוד דגם ערכת טכנולוגיה לילדים צעצועי מדע חומר לימוד לילדים למידה",
@@ -1158,5 +1129,34 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-11-28T14:14:12.463103+00:00"
+ },
+ {
+  "asin": "B0GMWYYRQL",
+  "title": "SANDISK 1TB Extreme Portable SSD, Up to 2000MB/s Transfer Speeds-New Model",
+  "title_he": "SANDISK 1TB Extreme נייד SSD, עד 2000MB/s מהירויות העברה-דגם חדש",
+  "price": "$198.55",
+  "was": "$299.99",
+  "discount": "34%",
+  "rating": "4.6",
+  "reviews": "230",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1348,
+  "image": "https://m.media-amazon.com/images/I/71u6LfJqm-L._AC_SL1500_.jpg",
+  "variant": 438,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1348,
+   1349,
+   1350
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/569d5830-fc51-4d7a-9594-0472d0647abe/default.jobtemplate.mp4.480.mp4",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-11-28T14:31:39.096714+00:00"
  }
 ]

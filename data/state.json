@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-28": 1
+  "2026-11-28": 2
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -147,6 +147,7 @@
   "B0HLFZJF6T": "2026-11-25T14:45:47.411228+00:00",
   "B0HLMGJH2P": "2026-11-26T17:05:06.681733+00:00",
   "B0HLN1KCQY": "2026-11-18T17:00:58.235297+00:00",
+  "B0HM7T99TV": "2026-11-28T14:31:39.099621+00:00",
   "B0HM994BJJ": "2026-11-25T19:30:54.777015+00:00",
   "B0HMCVCJ54": "2026-11-27T13:01:55.192577+00:00",
   "B0HMDJZN7D": "2026-11-25T15:30:57.727903+00:00",
@@ -511,6 +512,7 @@
   "safer home flying insect": "2026-11-21T11:30:57.493045+00:00",
   "salon hair dryer w": "2026-11-27T06:15:45.631030+00:00",
   "samsung haf-qin exp genuine": "2026-11-18T14:34:05.411608+00:00",
+  "sandisk tb extreme portable": "2026-11-28T14:31:39.099629+00:00",
   "scentsicles winter fir scented": "2026-11-23T14:05:33.168625+00:00",
   "schylling needoh nice cube": "2026-11-23T17:02:27.404089+00:00",
   "scodi flannel shirt jacket": "2026-11-24T09:19:41.368323+00:00",
@@ -865,6 +867,12 @@
   "5513519488": {
    "at": "2026-11-25T17:30:48.764527+00:00",
    "name": "Aaron",
+   "username": "",
+   "via": "join"
+  },
+  "556856044": {
+   "at": "2026-11-28T14:30:46.261023+00:00",
+   "name": "Tami",
    "username": "",
    "via": "join"
   },
@@ -1226,11 +1234,12 @@
   "9122574700",
   "1718116049",
   "1340200607",
-  "346438346"
+  "346438346",
+  "556856044"
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-27T14:49:02.337878+00:00",
- "last_post_at": "2026-11-28T14:14:12.465431+00:00",
+ "last_post_at": "2026-11-28T14:31:39.099257+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -1992,14 +2001,6 @@
    "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-11-27-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-11-28-15",
    "store": "amazon_focus",
    "url": "focus"
@@ -2172,6 +2173,7 @@
   "B0GF83FCQH": "2026-11-26T19:57:25.502821+00:00",
   "B0GGQQ2NQ1": "2026-11-19T18:01:09.096594+00:00",
   "B0GHMZXX8Y": "2026-11-21T16:01:21.144762+00:00",
+  "B0GMWYYRQL": "2026-11-28T14:31:38.998016+00:00",
   "B0GTFH1DNL": "2026-11-23T08:31:07.168583+00:00",
   "B0GYRPLKQ9": "2026-11-22T09:45:59.050772+00:00",
   "B0GZWZH2L8": "2026-11-23T06:00:58.822817+00:00",
@@ -2474,8 +2476,8 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/plush toy",
   "aliexpress/beard trimmer men",
+  "pick",
   "pick",
   "pick"
  ],
@@ -2488,17 +2490,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "tech",
   "home",
   "kids",
   "tech",
   "beauty",
-  "car"
+  "car",
+  "tech"
  ],
  "recent_titles": [
-  "medicube Toner Pads Zero Pore Pad 2.0 for Exfoliation and Pore Care",
   "Xiaomi Robot Vacuum H50 Robot Vacuum and Mop 10000Pa Suction LDS Laser Navigation Omni Station Auto Dust Emptying Mop Washing and Drying Auto Mop Lifting Anti Tangle White",
   "POLO RALPH LAUREN Classic Fit Soft Cotton Polo Shirt",
   "Baseus MC1 Pro Ear Clip Wireless Earphones Bluetooth 6.0 Hi-Res Ultra Open Earbuds earrings 4-Mic ENC Clip on ear buds Headphone",
@@ -2509,7 +2510,8 @@
   "Creative NOS Nitrous Oxide Bottle New Plush Toys Pillow Stuffed Soft Turbo JDM Cushion Boy Gifts Car Decor Backrest Decoration",
   "Kemei 2299 Cordless Hair Clipper for Men USB Rechargeable Electric Trimmer KM-2299 Professional Hair Cutting Machine",
   "SMARTAI V5 Cordless Stick Vacuum, 8x3000mAh Battery, HEPA Filter, Anti-Tangle Brush for Pet Hair and Carpets",
-  "RoofPax Waterless Car Wash Kit with Foam Gun, No Hose Car Sprayer Kit"
+  "RoofPax Waterless Car Wash Kit with Foam Gun, No Hose Car Sprayer Kit",
+  "SANDISK 1TB Extreme Portable SSD, Up to 2000MB/s Transfer Speeds-New Model"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2572,6 +2574,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136274
+ "since_ali": 2,
+ "tg_offset": 260136275
 }
