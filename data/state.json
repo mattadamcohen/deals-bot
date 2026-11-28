@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-28": 15
+  "2026-11-28": 16
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -262,6 +262,7 @@
   "creative meowl omg cute": "2026-11-24T16:15:57.235868+00:00",
   "creative nos nitrous oxide": "2026-11-27T17:31:15.406177+00:00",
   "crock-pot electric lunch box": "2026-11-18T10:05:20.234985+00:00",
+  "cross border stand up": "2026-11-28T18:31:04.289100+00:00",
   "crunchy skin dreamy macaron": "2026-11-18T10:31:16.036445+00:00",
   "custom photo projection necklace": "2026-11-19T08:01:17.368084+00:00",
   "cute expression alarm clock": "2026-11-23T05:30:55.624052+00:00",
@@ -1277,7 +1278,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-28T16:04:31.753577+00:00",
- "last_post_at": "2026-11-28T18:15:52.646219+00:00",
+ "last_post_at": "2026-11-28T18:31:04.288851+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2415,6 +2416,7 @@
   "ali-1005010332506017": "2026-11-24T10:15:56.623186+00:00",
   "ali-1005010348397664": "2026-11-20T09:30:51.498552+00:00",
   "ali-1005010376439460": "2026-11-27T05:01:01.073241+00:00",
+  "ali-1005010413999288": "2026-11-28T18:31:04.233507+00:00",
   "ali-1005010425273195": "2026-11-17T11:31:42.914902+00:00",
   "ali-1005010462727340": "2026-11-16T14:16:40.484488+00:00",
   "ali-1005010487272796": "2026-11-22T13:45:48.478789+00:00",
@@ -2530,10 +2532,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/minimalist watch",
   "aliexpress/kitchen gadgets",
   "aliexpress/kids toys",
-  "aliexpress/toy storage organizer"
+  "aliexpress/toy storage organizer",
+  "aliexpress/winter jacket men"
  ],
  "recent_groups": [
   "beauty",
@@ -2544,17 +2546,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "kids",
   "home",
   "car",
   "fashion",
   "kitchen",
   "kids",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "Car Seat Headrest Adjustable Side Head Support Telescopic Support on Cervical Spine for Adults Kids U Shaped Pillow",
   "Levi's Women's Ribcage Straight Full Length Jeans",
   "Pet Dance Cat Water Fountain with 4 Filters Auto Filter USB Electric Cat Drinker Bowl 1200mL Recirculate Cat Water Dispenser",
   "Toocki 100W Type C Retractable Cable For iphone 16 15 Pro Max Samsung Fast Chaerger Cable Mini Size 480Mdps Data Cable",
@@ -2565,7 +2566,8 @@
   "Mens Fashion Mechanical Watches Business Automatic Wristwatch Stainless Steel Luminous Designer Clock Reojes De Hombre New 2023",
   "Luncheon Meat Egg Cutter Stainless Steel Multi Function Food Banana Cheese Strawberry Slicer Kitchen Gadget",
   "36 Sheets Kids Paper Airplane Origami Kit STEM Educational DIY Craft Toy Set Fun Parent-Child Activity Birthday Party Favor Gift",
-  "1/2/3/4PCS Acrylic Clear Display Storage Box for Fingures Foldable Display Case for Figurines Dolls Action Figure Organizer Box"
+  "1/2/3/4PCS Acrylic Clear Display Storage Box for Fingures Foldable Display Case for Figurines Dolls Action Figure Organizer Box",
+  "Cross border stand up collar fleece cotton jacket casual jacket solid color plus fleece cardigan woolen jacket thickened double-"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
