@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-27": 44
+  "2026-11-28": 1
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -56,6 +56,7 @@
   "B0DHTRP7XV": "2026-11-16T05:34:38.382997+00:00",
   "B0DJWRLJMD": "2026-11-17T13:02:08.033558+00:00",
   "B0DJWTCSML": "2026-11-23T07:01:06.831765+00:00",
+  "B0DKP41HGB": "2026-11-28T14:14:12.465771+00:00",
   "B0DMNRG4X8": "2026-11-26T20:15:51.955042+00:00",
   "B0DMXB35V4": "2026-11-26T12:04:31.996568+00:00",
   "B0DNG29JFN": "2026-11-20T12:04:43.973831+00:00",
@@ -505,6 +506,7 @@
   "replacement for samsung tv": "2026-11-17T15:04:45.301786+00:00",
   "rice washer strainer bowl": "2026-11-26T17:45:56.827419+00:00",
   "rolling laptop tripod stand": "2026-11-16T16:31:05.157723+00:00",
+  "roofpax waterless car wash": "2026-11-28T14:14:12.465779+00:00",
   "running hydration vest for": "2026-11-15T20:15:52.324385+00:00",
   "safer home flying insect": "2026-11-21T11:30:57.493045+00:00",
   "salon hair dryer w": "2026-11-27T06:15:45.631030+00:00",
@@ -651,7 +653,8 @@
   "focus-brand-tech-2026-11-26-20",
   "focus-brand-tech-2026-11-27-10",
   "focus-brand-tech-2026-11-27-15",
-  "focus-brand-tech-2026-11-27-20"
+  "focus-brand-tech-2026-11-27-20",
+  "focus-brand-tech-2026-11-28-15"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1226,7 +1229,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-27T14:49:02.337878+00:00",
- "last_post_at": "2026-11-27T18:00:57.077417+00:00",
+ "last_post_at": "2026-11-28T14:14:12.465431+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -1985,21 +1988,18 @@
  },
  "pick_queue": [
   {
-   "alt": [],
-   "at": "2026-11-27T19:30:00+00:00",
-   "id": "B0DKP41HGB",
-   "not_before": "2026-11-27T19:30:00+00:00",
+   "focus": true,
+   "id": "Brand tech",
    "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1127c-B0DKP41HGB",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0DKP41HGB"
+   "sid": "focus-brand-tech-2026-11-27-20",
+   "store": "amazon_focus",
+   "url": "focus"
   },
   {
    "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-11-27-20",
+   "sid": "focus-brand-tech-2026-11-28-15",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -2127,6 +2127,7 @@
   "B0DJWNZFMN": "2026-11-21T14:04:37.205457+00:00",
   "B0DJWPSST4": "2026-11-17T13:02:07.939021+00:00",
   "B0DK4Y2YP3": "2026-11-22T15:19:53.142312+00:00",
+  "B0DKP41HGB": "2026-11-28T14:14:12.441649+00:00",
   "B0DMNRG4X8": "2026-11-26T20:15:51.903237+00:00",
   "B0DN154461": "2026-11-23T06:31:02.375398+00:00",
   "B0DT3P6M5Q": "2026-11-20T08:30:52.968717+00:00",
@@ -2472,9 +2473,9 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/gift for women",
   "aliexpress/plush toy",
   "aliexpress/beard trimmer men",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -2486,17 +2487,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "kids",
   "fashion",
   "tech",
   "home",
   "kids",
   "tech",
-  "beauty"
+  "beauty",
+  "car"
  ],
  "recent_titles": [
-  "GEEETECH 10Kg In One Box Matte/PETG/Silk PLA/TPU/ABS 3D PLA Filament 1.75mm Spool Wire For 3D Printer Material,Safety",
   "medicube Toner Pads Zero Pore Pad 2.0 for Exfoliation and Pore Care",
   "Xiaomi Robot Vacuum H50 Robot Vacuum and Mop 10000Pa Suction LDS Laser Navigation Omni Station Auto Dust Emptying Mop Washing and Drying Auto Mop Lifting Anti Tangle White",
   "POLO RALPH LAUREN Classic Fit Soft Cotton Polo Shirt",
@@ -2507,7 +2507,8 @@
   "Women\u2019s Luxury Long Lasting Fragrance Set Collection with Floral Fruity Vanilla Sweet Scent Valentine's Day Gifts",
   "Creative NOS Nitrous Oxide Bottle New Plush Toys Pillow Stuffed Soft Turbo JDM Cushion Boy Gifts Car Decor Backrest Decoration",
   "Kemei 2299 Cordless Hair Clipper for Men USB Rechargeable Electric Trimmer KM-2299 Professional Hair Cutting Machine",
-  "SMARTAI V5 Cordless Stick Vacuum, 8x3000mAh Battery, HEPA Filter, Anti-Tangle Brush for Pet Hair and Carpets"
+  "SMARTAI V5 Cordless Stick Vacuum, 8x3000mAh Battery, HEPA Filter, Anti-Tangle Brush for Pet Hair and Carpets",
+  "RoofPax Waterless Car Wash Kit with Foam Gun, No Hose Car Sprayer Kit"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2570,6 +2571,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136274
 }
