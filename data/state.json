@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-28": 19
+  "2026-11-28": 20
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -636,6 +636,7 @@
   "xiaomi new electric rechargeable": "2026-11-22T20:45:46.321561+00:00",
   "xiaomi robot vacuum h": "2026-11-27T15:16:00.815332+00:00",
   "xiaomi smart camera video": "2026-11-26T05:30:54.578906+00:00",
+  "y d led h": "2026-11-28T19:31:07.322804+00:00",
   "yeoreo ease workout leggings": "2026-11-16T16:01:02.943625+00:00",
   "ykywbike cycling bib shorts": "2026-11-26T13:16:58.887722+00:00",
   "yz for tesla model": "2026-11-16T14:16:40.544463+00:00",
@@ -969,6 +970,12 @@
    "username": "",
    "via": "join"
   },
+  "6295760187": {
+   "at": "2026-11-28T19:30:59.385715+00:00",
+   "name": "alon",
+   "username": "",
+   "via": "join"
+  },
   "6322429259": {
    "at": "2026-11-26T10:00:56.366670+00:00",
    "name": "\u05e8\u05d5\u05e0\u05d4",
@@ -1284,11 +1291,12 @@
   "8126610071",
   "875194016",
   "519829336",
-  "1068695944"
+  "1068695944",
+  "6295760187"
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-28T16:04:31.753577+00:00",
- "last_post_at": "2026-11-28T19:15:51.336217+00:00",
+ "last_post_at": "2026-11-28T19:31:07.322636+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2334,6 +2342,7 @@
   "ali-1005007604361403": "2026-11-28T19:00:56.366313+00:00",
   "ali-1005007605939585": "2026-11-22T08:45:48.430699+00:00",
   "ali-1005007628433434": "2026-11-23T19:30:56.080876+00:00",
+  "ali-1005007635097008": "2026-11-28T19:31:07.233247+00:00",
   "ali-1005007636147815": "2026-11-28T16:45:48.342551+00:00",
   "ali-1005007650509472": "2026-11-24T07:00:57.011408+00:00",
   "ali-1005007668695524": "2026-11-16T12:07:54.554430+00:00",
@@ -2545,10 +2554,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/winter jacket men",
   "aliexpress/baby monitor camera",
   "aliexpress/outdoor string lights",
-  "aliexpress/building blocks set"
+  "aliexpress/building blocks set",
+  "aliexpress/mini projector"
  ],
  "recent_groups": [
   "beauty",
@@ -2559,17 +2568,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "kitchen",
   "kids",
   "home",
   "fashion",
   "tech",
   "home",
-  "kids"
+  "kids",
+  "tech"
  ],
  "recent_titles": [
-  "Guess Women's Loven Sneaker",
   "Schylling Nee Doh Soft Maltose Drop Pinch Squishy Toy Sensory Fidget Stress Relief Surprise Blind Box Present",
   "1/2Pack Solar Ground Lights,14LED Waterproof Outdoor Landscape Light, LED Lawn Lamp, for Garden Pathway Yard Deck Camping Decor",
   "3-4 Channel WiFi Dash Cam, 1080P Full HD, APP WiFi Control, 3.5\" Screen, HD Night Vision, 24H Parking Surveillance",
@@ -2580,7 +2588,8 @@
   "Cross border stand up collar fleece cotton jacket casual jacket solid color plus fleece cardigan woolen jacket thickened double-",
   "New 3.5'' Video Baby Monitor Night Vision Security Cam 2.4G Mother Kid 2 Way Audio Talk Video Surveillance Cam With Temperature",
   "30M LED Fairy String Light Outdoor Birthday Party Light String G40 Patio Garden Light Clear Vintage Bulb Chain For Wedding Decor",
-  "Friends City Street View House Summer Holiday Villa Castle Model Building Block Sets Figures DIY Bricks Toys for Kids Girls Gift"
+  "Friends City Street View House Summer Holiday Villa Castle Model Building Block Sets Figures DIY Bricks Toys for Kids Girls Gift",
+  "Y7D LED H4 Bi Canbus Mini Lens 6000K High Low Beam Super Bright CSP Chips Auto Car Lamps HD Projector Lens LHD 12V 24V"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2645,5 +2654,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136283
+ "tg_offset": 260136284
 }
