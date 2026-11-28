@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-28": 4
+  "2026-11-28": 5
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -40,6 +40,7 @@
   "B0CZLLQN45": "2026-11-17T13:31:29.829628+00:00",
   "B0D2RYC8T1": "2026-11-21T05:04:19.867253+00:00",
   "B0D2YC2GGH": "2026-11-16T06:31:23.838493+00:00",
+  "B0D43L83H1": "2026-11-28T15:01:17.892764+00:00",
   "B0D5J4S1MZ": "2026-11-19T08:31:27.609404+00:00",
   "B0D6V79DLZ": "2026-11-22T16:31:06.510433+00:00",
   "B0D7QD8MTR": "2026-11-18T10:05:20.234978+00:00",
@@ -381,6 +382,7 @@
   "letsjoli jelly bras for": "2026-11-17T16:01:58.139179+00:00",
   "level massage gun fascia": "2026-11-23T05:45:47.881494+00:00",
   "levi's cinch baggy": "2026-11-17T13:02:08.033568+00:00",
+  "levi's ribcage straight full": "2026-11-28T15:01:17.892787+00:00",
   "levi's shaping wide-leg jeans": "2026-11-21T14:04:37.236250+00:00",
   "lige smart watch women": "2026-11-23T16:01:20.845500+00:00",
   "lillusory cardigan for women": "2026-11-17T11:00:52.057190+00:00",
@@ -654,6 +656,7 @@
   "focus-brand-fashion-2026-11-27-13",
   "focus-brand-fashion-2026-11-27-17",
   "focus-brand-fashion-2026-11-27-9",
+  "focus-brand-fashion-2026-11-28-17",
   "focus-brand-tech-2026-11-26-15",
   "focus-brand-tech-2026-11-26-20",
   "focus-brand-tech-2026-11-27-10",
@@ -1241,7 +1244,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-27T14:49:02.337878+00:00",
- "last_post_at": "2026-11-28T14:44:01.005433+00:00",
+ "last_post_at": "2026-11-28T15:01:17.892439+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2168,6 +2171,7 @@
   "B0GHMZXX8Y": "2026-11-21T16:01:21.144762+00:00",
   "B0GMWYYRQL": "2026-11-28T14:31:38.998016+00:00",
   "B0GTFH1DNL": "2026-11-23T08:31:07.168583+00:00",
+  "B0GVVVRP4W": "2026-11-28T15:01:17.845345+00:00",
   "B0GYRPLKQ9": "2026-11-22T09:45:59.050772+00:00",
   "B0GZWZH2L8": "2026-11-23T06:00:58.822817+00:00",
   "B0GZYMJTJH": "2026-11-20T16:34:31.134246+00:00",
@@ -2472,8 +2476,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/1119-1129 Black/Super Friday - Big Save",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -2485,17 +2489,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "kids",
   "tech",
   "beauty",
   "car",
   "tech",
   "kids",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "Baseus MC1 Pro Ear Clip Wireless Earphones Bluetooth 6.0 Hi-Res Ultra Open Earbuds earrings 4-Mic ENC Clip on ear buds Headphone",
   "Morf Worm 3D Sensory Fidget Toys for Kids, Teens & Adults, Rainbow, Small",
   "TARKA Foldable Camping Chairs Set Lightweight Folding Chair Ultralight Backpacking Moon Chairs for Garden Picnic Beach Fishing",
   "MCHOSE V9 Pro 2 Headset with Microphone Three Mode Bluetooth Wireless Computer PC Gamer Headphones Accessories V9 Pro MCHOSE",
@@ -2506,7 +2509,8 @@
   "RoofPax Waterless Car Wash Kit with Foam Gun, No Hose Car Sprayer Kit",
   "SANDISK 1TB Extreme Portable SSD, Up to 2000MB/s Transfer Speeds-New Model",
   "Dodot baby dry, xxl format, sizes 3 to 7. baby diapers with triple anti-leak protection system, no. 1 ultra dry, triple absorbent layer, your baby's skin dry for up to 12 hours.",
-  "Car Seat Headrest Adjustable Side Head Support Telescopic Support on Cervical Spine for Adults Kids U Shaped Pillow"
+  "Car Seat Headrest Adjustable Side Head Support Telescopic Support on Cervical Spine for Adults Kids U Shaped Pillow",
+  "Levi's Women's Ribcage Straight Full Length Jeans"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2570,6 +2574,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136276
 }
