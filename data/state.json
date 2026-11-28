@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-28": 22
+  "2026-11-28": 23
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -396,6 +396,7 @@
   "lillusory cardigan for women": "2026-11-17T11:00:52.057190+00:00",
   "lisen retractable car charger": "2026-11-26T11:01:02.608207+00:00",
   "lmetjma stainless steel frying": "2026-11-27T08:45:54.584416+00:00",
+  "logitech g hero master": "2026-11-28T20:45:52.012326+00:00",
   "logitech g lightspeed wireless": "2026-11-16T10:34:59.369549+00:00",
   "logitech m wireless bluetooth": "2026-11-16T10:01:27.078854+00:00",
   "long steel wire pole": "2026-11-26T12:31:07.133475+00:00",
@@ -1298,7 +1299,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-28T20:19:31.020277+00:00",
- "last_post_at": "2026-11-28T20:19:41.827422+00:00",
+ "last_post_at": "2026-11-28T20:45:52.012162+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2354,6 +2355,7 @@
   "ali-1005007391590551": "2026-11-20T18:30:56.482014+00:00",
   "ali-1005007476830338": "2026-11-24T08:30:48.570633+00:00",
   "ali-1005007481796012": "2026-11-21T08:30:46.204977+00:00",
+  "ali-1005007539842734": "2026-11-28T20:45:51.966766+00:00",
   "ali-1005007539958713": "2026-11-25T17:16:48.693461+00:00",
   "ali-1005007540007398": "2026-11-21T08:00:57.442517+00:00",
   "ali-1005007540124409": "2026-11-24T09:45:55.479241+00:00",
@@ -2574,10 +2576,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/building blocks set",
   "aliexpress/mini projector",
   "aliexpress/cordless drill brushless",
-  "aliexpress/1119-1129 Black/Super Friday - Bestsellers"
+  "aliexpress/1119-1129 Black/Super Friday - Bestsellers",
+  "aliexpress/Logitech"
  ],
  "recent_groups": [
   "beauty",
@@ -2588,17 +2590,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "tech",
   "home",
   "kids",
   "tech",
   "home",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "3-4 Channel WiFi Dash Cam, 1080P Full HD, APP WiFi Control, 3.5\" Screen, HD Night Vision, 24H Parking Surveillance",
   "Mens Fashion Mechanical Watches Business Automatic Wristwatch Stainless Steel Luminous Designer Clock Reojes De Hombre New 2023",
   "Luncheon Meat Egg Cutter Stainless Steel Multi Function Food Banana Cheese Strawberry Slicer Kitchen Gadget",
   "36 Sheets Kids Paper Airplane Origami Kit STEM Educational DIY Craft Toy Set Fun Parent-Child Activity Birthday Party Favor Gift",
@@ -2609,7 +2610,8 @@
   "Friends City Street View House Summer Holiday Villa Castle Model Building Block Sets Figures DIY Bricks Toys for Kids Girls Gift",
   "Y7D LED H4 Bi Canbus Mini Lens 6000K High Low Beam Super Bright CSP Chips Auto Car Lamps HD Projector Lens LHD 12V 24V",
   "Makita DDF487 18V Lithium Brushless Hand Drill Driver Ergonomic Cordless Gear For Hardware Mounting Repairs",
-  "CROSSGUN Jet Turbo King Kong Jetfan Strong Fan Portable Handheld With LED Lighting Dust Elimination Computer Hurricane Storm X3"
+  "CROSSGUN Jet Turbo King Kong Jetfan Strong Fan Portable Handheld With LED Lighting Dust Elimination Computer Hurricane Storm X3",
+  "Logitech G502hero Master Wired Gaming Mouse 502 Esports Machinery Eat Chicken Macro CS Programming Peripheral"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
