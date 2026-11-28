@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-28": 20
+  "2026-11-28": 21
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -419,6 +419,7 @@
   "magnetic train set diy": "2026-11-20T10:01:05.815649+00:00",
   "magnetic train toy for": "2026-11-19T15:01:01.313672+00:00",
   "mai g hardwire kit": "2026-11-16T15:31:30.641719+00:00",
+  "makita ddf v lithium": "2026-11-28T20:01:23.739167+00:00",
   "makita dtd v brushless": "2026-11-25T12:31:06.296884+00:00",
   "makita dtw v brushless": "2026-11-25T11:01:03.594817+00:00",
   "makita original ddf v": "2026-11-25T09:01:42.747490+00:00",
@@ -1296,7 +1297,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-28T16:04:31.753577+00:00",
- "last_post_at": "2026-11-28T19:31:07.322636+00:00",
+ "last_post_at": "2026-11-28T20:01:23.739025+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2321,6 +2322,7 @@
   "ali-1005007170691993": "2026-11-17T10:31:40.667759+00:00",
   "ali-1005007171005590": "2026-11-28T17:45:50.873915+00:00",
   "ali-1005007171042908": "2026-11-24T11:45:51.446318+00:00",
+  "ali-1005007171109909": "2026-11-28T20:01:23.715936+00:00",
   "ali-1005007247038480": "2026-11-26T14:15:53.917667+00:00",
   "ali-1005007274254758": "2026-11-18T06:31:33.871670+00:00",
   "ali-1005007344979825": "2026-11-26T16:45:45.941567+00:00",
@@ -2554,10 +2556,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/baby monitor camera",
   "aliexpress/outdoor string lights",
   "aliexpress/building blocks set",
-  "aliexpress/mini projector"
+  "aliexpress/mini projector",
+  "aliexpress/cordless drill brushless"
  ],
  "recent_groups": [
   "beauty",
@@ -2568,17 +2570,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kitchen",
   "kids",
   "home",
   "fashion",
   "tech",
   "home",
   "kids",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "Schylling Nee Doh Soft Maltose Drop Pinch Squishy Toy Sensory Fidget Stress Relief Surprise Blind Box Present",
   "1/2Pack Solar Ground Lights,14LED Waterproof Outdoor Landscape Light, LED Lawn Lamp, for Garden Pathway Yard Deck Camping Decor",
   "3-4 Channel WiFi Dash Cam, 1080P Full HD, APP WiFi Control, 3.5\" Screen, HD Night Vision, 24H Parking Surveillance",
   "Mens Fashion Mechanical Watches Business Automatic Wristwatch Stainless Steel Luminous Designer Clock Reojes De Hombre New 2023",
@@ -2589,7 +2590,8 @@
   "New 3.5'' Video Baby Monitor Night Vision Security Cam 2.4G Mother Kid 2 Way Audio Talk Video Surveillance Cam With Temperature",
   "30M LED Fairy String Light Outdoor Birthday Party Light String G40 Patio Garden Light Clear Vintage Bulb Chain For Wedding Decor",
   "Friends City Street View House Summer Holiday Villa Castle Model Building Block Sets Figures DIY Bricks Toys for Kids Girls Gift",
-  "Y7D LED H4 Bi Canbus Mini Lens 6000K High Low Beam Super Bright CSP Chips Auto Car Lamps HD Projector Lens LHD 12V 24V"
+  "Y7D LED H4 Bi Canbus Mini Lens 6000K High Low Beam Super Bright CSP Chips Auto Car Lamps HD Projector Lens LHD 12V 24V",
+  "Makita DDF487 18V Lithium Brushless Hand Drill Driver Ergonomic Cordless Gear For Hardware Mounting Repairs"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
