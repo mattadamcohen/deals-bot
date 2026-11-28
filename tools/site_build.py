@@ -62,7 +62,7 @@ def main():
     cutoff = (datetime.now(timezone.utc) - timedelta(days=SITE_DAYS)).isoformat()
     removed = set(str(x) for x in load(REMOVED, []))
     deals = [d for d in store.values()
-             if d["posted_at"] >= cutoff and not removed & {str(m) for m in d["msg"] if m}]
+             if d["posted_at"] >= cutoff and not removed & {str(m) for m in d["msg"] if m} and d["id"] not in removed]
     deals.sort(key=lambda d: d["posted_at"], reverse=True)
     STORE.write_text(json.dumps(deals, ensure_ascii=False, indent=0))
 
