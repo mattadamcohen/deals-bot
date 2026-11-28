@@ -779,6 +779,16 @@ def strip_junk(title):
     return re.sub(r"\s{2,}", " ", t).strip(" ,-/|")
 
 
+def is_clothing(title):
+    return bool(CONFIG.get("clothing_regex") and re.search(CONFIG["clothing_regex"], title or "", re.I))
+
+
+def branded_clothing(title):
+    t = (title or "").lower()
+    head = " ".join(t.split()[:6])  # the brand comes first in Amazon titles
+    return any(b in head for b in CONFIG.get("clothing_brands", []))
+
+
 def blocked(title):
     return bool(CONFIG.get("block_keywords") and re.search(CONFIG["block_keywords"], title or "", re.I))
 
@@ -823,6 +833,8 @@ def ali_ok(p, official=False):
         return False
     if blocked(p.get("product_title")):
         return False
+    if is_clothing(p.get("product_title")) or re.search(r"(?i)apparel|clothing|underwear|sleepwear", cats):
+        return False  # Matt, Nov 28: no clothing from AliExpress, only branded clothing from Amazon
     if CONFIG.get("ali_niche_block") and re.search(CONFIG["ali_niche_block"], (p.get("product_title") or "").lower()):
         return False  # parts / add-ons for one specific device or car: too niche for the channel
     if any(k in (p.get("product_title") or "").lower() for k, v in CONFIG.get("demote_keywords", {}).items() if v >= 35):
@@ -1961,6 +1973,9 @@ def main():
                     continue
                 if blocked(info.get("title")):
                     log("     blocked keyword, skipping")
+                    continue
+                if is_clothing(info.get("title")) and not branded_clothing(info.get("title")):
+                    log("     unbranded clothing, skipping (only branded clothing from Amazon)")
                     continue
                 if CONFIG.get("ali_niche_block") and re.search(CONFIG["ali_niche_block"], (info.get("title") or "").lower()):
                     log("     niche part/accessory, skipping")
