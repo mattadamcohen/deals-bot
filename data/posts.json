@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B07QSY7XK6",
-  "title": "Pefei Tweezers Set - Professional Stainless Steel Tweezers for Eyebrows - Great Precision for Facial Hair, Splinter and Ingrown Hair Removal (Black)",
-  "title_he": "סט פינצטה של ​​Pefei - פינצטה מקצועית מנירוסטה לגבות - דיוק רב לשיער פנים, רסיסי שיער וחודרים...",
-  "price": "$6.83",
-  "was": "$9.99",
-  "discount": "32%",
-  "rating": "4.5",
-  "reviews": "68,725",
-  "rank": 11,
-  "source": "bestsellers",
-  "message_id": 1261,
-  "image": "https://m.media-amazon.com/images/I/71Deqgij0kL._AC_SL1500_.jpg",
-  "variant": 956,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1261,
-   1262,
-   1263
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/56ca9b62-7666-4c94-b861-352a085d0314/default.vertical.jobtemplate.mp4.480.mp4",
-  "category_slug": "beauty/3778591",
-  "category_en": "Shaving & Hair Removal",
-  "category_he": "גילוח והסרת שיער",
-  "posted_at": "2026-11-27T09:49:12.050637+00:00"
- },
- {
   "asin": "ali-1005012126115972",
   "title": "New Metal Magnetic Basket Organizer Holder Household Space Saving Fridge Storage Box Large Capacity Refrigerator Shelf",
   "title_he": "מחזיק ארגונית סל מגנטי מתכת חדש ביתי לחסכון מקום מקרר תיבת אחסון קיבולת גדולה מדף מקרר",
@@ -1158,5 +1129,34 @@
   "category_en": "Watches & jewelry",
   "category_he": "שעונים ותכשיטים",
   "posted_at": "2026-11-28T17:31:02.451966+00:00"
+ },
+ {
+  "asin": "ali-1005007171005590",
+  "title": "Luncheon Meat Egg Cutter Stainless Steel Multi Function Food Banana Cheese Strawberry Slicer Kitchen Gadget",
+  "title_he": "חותך ביצי צהריים בשר נירוסטה רב תכליתי מזון גבינת בננה חותך תותים גאדג'ט למטבח",
+  "price": "$7.25",
+  "was": "$15.41",
+  "discount": "52%",
+  "rating": "98.0%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 1381,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfd81c642e67246ae9d8e03be8c1272ach.jpg",
+  "variant": 415,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4nwRtk91HSXc5UUDz3kLtOwTZo8FcwSlQIA6lUBqFeVRdVGz473CYDJzL82EyaE5NWNgZgScga8d2Kww6ACNVFBixuMgmdCMsxdZ9YvPyuPYVB2CBzRTAr0nPIfKTGqaU4c8PjByJOTeqvXXs2zF0AYYjO02XGeQviBua7upbAycgtZT29GUExzfrcN8uQDCUiuGwckaid6TeUC1Tz9nTUyUJRGwFx3GId6UqxfNFxWyNJxddotxbW5LnBDHrKutmuUjEX1u5ihSO0dO43gaI5CwcFu3ejAaNdn8tfznckhLIxAzRPj7LNTKpou1WSprW6s09qCmhAZfKEHHDx72WDd1jIy6RLbb6JAzy9h1dxpazi7rrALY093HvOSgQxP2cja4F42YRkMtdax0eCbItfhN0obwSl7aoavQ426WYiMTcFapQXQg3pTArpVEjStQaYyozJFlxwt31RUGYUkpF2dwgeQxnQsKtoT91JkUH6y8t8XRTYJTt5lXi0pLfmmRdJw9tNdHZDD3c765dzCaBiWpeqZCHUUi5eQITsgZ1deBxHM7Yk87uH1fX3m3F6nLLV1QXueVBNj9mvSefWbyl6ADqDTWFUUUU5PsWXEm0fUKl8AReCO00VOElTfXSPHBqH5VgNmUugKgItscCyjqqXEnofW2dp0SgnbM0F9f5BEuwQ6gZ6FO9kREb5JTMcAC5BHKNzJ4u0hwdi",
+  "sold": "2,000",
+  "album_ids": [
+   1381,
+   1382,
+   1383
+  ],
+  "coupon": "",
+  "video": "",
+  "category_slug": "aliexpress/kitchen gadgets",
+  "category_en": "Kitchen",
+  "category_he": "מטבח",
+  "posted_at": "2026-11-28T17:45:50.937631+00:00"
  }
 ]
