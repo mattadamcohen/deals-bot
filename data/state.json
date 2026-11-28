@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-28": 2
+  "2026-11-28": 3
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -274,6 +274,7 @@
   "diy assemble mechanical marble": "2026-11-27T06:45:51.237321+00:00",
   "diy automatic doll machine": "2026-11-22T07:15:50.624225+00:00",
   "diy cartoon animal d": "2026-11-27T07:30:56.615418+00:00",
+  "dodot baby dry": "2026-11-28T14:43:04.654254+00:00",
   "dotwise psi portable outdoor": "2026-11-24T15:01:21.189409+00:00",
   "duracell coppertop aa batteries": "2026-11-19T14:00:59.709488+00:00",
   "e intelligent campsite main": "2026-11-19T10:31:04.276724+00:00",
@@ -1239,7 +1240,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-27T14:49:02.337878+00:00",
- "last_post_at": "2026-11-28T14:31:39.099257+00:00",
+ "last_post_at": "2026-11-28T14:43:04.654138+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -1998,12 +1999,15 @@
  },
  "pick_queue": [
   {
-   "focus": true,
-   "id": "Brand tech",
+   "alt": [],
+   "at": "2026-11-28T14:40:00+00:00",
+   "id": "1005013387679616",
+   "not_before": "2026-11-28T14:40:00+00:00",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-11-28-15",
-   "store": "amazon_focus",
-   "url": "focus"
+   "require": [],
+   "sid": "pick-1128-headrest",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3TEgVcH"
   }
  ],
  "posted": {
@@ -2328,6 +2332,7 @@
   "ali-1005009344717413": "2026-11-18T07:30:52.944168+00:00",
   "ali-1005009346079603": "2026-11-27T07:30:56.529861+00:00",
   "ali-1005009353113123": "2026-11-26T05:15:41.151369+00:00",
+  "ali-1005009367643363": "2026-11-28T14:43:04.605209+00:00",
   "ali-1005009385704664": "2026-11-18T07:01:06.726523+00:00",
   "ali-1005009414655478": "2026-11-25T08:02:23.508532+00:00",
   "ali-1005009426432453": "2026-11-23T11:15:47.752708+00:00",
@@ -2476,10 +2481,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/beard trimmer men",
   "pick",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/1119-1129 Black/Super Friday - Big Save"
  ],
  "recent_groups": [
   "fashion",
@@ -2490,17 +2495,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "home",
   "kids",
   "tech",
   "beauty",
   "car",
-  "tech"
+  "tech",
+  "kids"
  ],
  "recent_titles": [
-  "Xiaomi Robot Vacuum H50 Robot Vacuum and Mop 10000Pa Suction LDS Laser Navigation Omni Station Auto Dust Emptying Mop Washing and Drying Auto Mop Lifting Anti Tangle White",
   "POLO RALPH LAUREN Classic Fit Soft Cotton Polo Shirt",
   "Baseus MC1 Pro Ear Clip Wireless Earphones Bluetooth 6.0 Hi-Res Ultra Open Earbuds earrings 4-Mic ENC Clip on ear buds Headphone",
   "Morf Worm 3D Sensory Fidget Toys for Kids, Teens & Adults, Rainbow, Small",
@@ -2511,7 +2515,8 @@
   "Kemei 2299 Cordless Hair Clipper for Men USB Rechargeable Electric Trimmer KM-2299 Professional Hair Cutting Machine",
   "SMARTAI V5 Cordless Stick Vacuum, 8x3000mAh Battery, HEPA Filter, Anti-Tangle Brush for Pet Hair and Carpets",
   "RoofPax Waterless Car Wash Kit with Foam Gun, No Hose Car Sprayer Kit",
-  "SANDISK 1TB Extreme Portable SSD, Up to 2000MB/s Transfer Speeds-New Model"
+  "SANDISK 1TB Extreme Portable SSD, Up to 2000MB/s Transfer Speeds-New Model",
+  "Dodot baby dry, xxl format, sizes 3 to 7. baby diapers with triple anti-leak protection system, no. 1 ultra dry, triple absorbent layer, your baby's skin dry for up to 12 hours."
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2552,6 +2557,7 @@
   "pick-1127c-1005006468380979",
   "pick-1127c-B09Z65PBXP",
   "pick-1127c-B0DKP41HGB",
+  "pick-1128-headrest",
   "shot-1118-1",
   "shot-1118-2",
   "shot-1118-3",
@@ -2574,6 +2580,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 0,
  "tg_offset": 260136275
 }
