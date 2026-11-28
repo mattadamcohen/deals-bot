@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-28": 13
+  "2026-11-28": 14
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -532,6 +532,7 @@
   "set color chic jewelry": "2026-11-24T16:46:17.417173+00:00",
   "set travel bag organizer": "2026-11-24T10:46:00.174614+00:00",
   "sharpie s-gel pens": "2026-11-19T06:34:11.261476+00:00",
+  "sheets paper airplane origami": "2026-11-28T18:02:08.582640+00:00",
   "silicone suction cup phone": "2026-11-15T18:13:55.624540+00:00",
   "size magnetic building blocks": "2026-11-22T18:30:59.072057+00:00",
   "size vacuum storage bags": "2026-11-23T08:15:54.292663+00:00",
@@ -671,7 +672,8 @@
   "focus-brand-tech-2026-11-27-10",
   "focus-brand-tech-2026-11-27-15",
   "focus-brand-tech-2026-11-27-20",
-  "focus-brand-tech-2026-11-28-15"
+  "focus-brand-tech-2026-11-28-15",
+  "focus-brand-tech-2026-11-28-20"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1274,7 +1276,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-28T16:04:31.753577+00:00",
- "last_post_at": "2026-11-28T17:45:50.939976+00:00",
+ "last_post_at": "2026-11-28T18:02:08.582475+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2479,6 +2481,7 @@
   "ali-1005012601272584": "2026-11-20T13:30:48.329162+00:00",
   "ali-1005012649468795": "2026-11-22T20:30:52.437196+00:00",
   "ali-1005012649943924": "2026-11-24T13:16:21.173282+00:00",
+  "ali-1005012650059522": "2026-11-28T18:02:08.532370+00:00",
   "ali-1005012655800023": "2026-11-21T14:30:53.629622+00:00",
   "ali-1005012736775484": "2026-11-18T10:31:15.994859+00:00",
   "ali-1005012756822033": "2026-11-21T19:30:55.863912+00:00",
@@ -2525,10 +2528,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/solar garden lights outdoor",
   "aliexpress/dash cam",
   "aliexpress/minimalist watch",
-  "aliexpress/kitchen gadgets"
+  "aliexpress/kitchen gadgets",
+  "aliexpress/kids toys"
  ],
  "recent_groups": [
   "beauty",
@@ -2539,17 +2542,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "pets",
   "tech",
   "fashion",
   "kids",
   "home",
   "car",
   "fashion",
-  "kitchen"
+  "kitchen",
+  "kids"
  ],
  "recent_titles": [
-  "SANDISK 1TB Extreme Portable SSD, Up to 2000MB/s Transfer Speeds-New Model",
   "Dodot baby dry, xxl format, sizes 3 to 7. baby diapers with triple anti-leak protection system, no. 1 ultra dry, triple absorbent layer, your baby's skin dry for up to 12 hours.",
   "Car Seat Headrest Adjustable Side Head Support Telescopic Support on Cervical Spine for Adults Kids U Shaped Pillow",
   "Levi's Women's Ribcage Straight Full Length Jeans",
@@ -2560,7 +2562,8 @@
   "1/2Pack Solar Ground Lights,14LED Waterproof Outdoor Landscape Light, LED Lawn Lamp, for Garden Pathway Yard Deck Camping Decor",
   "3-4 Channel WiFi Dash Cam, 1080P Full HD, APP WiFi Control, 3.5\" Screen, HD Night Vision, 24H Parking Surveillance",
   "Mens Fashion Mechanical Watches Business Automatic Wristwatch Stainless Steel Luminous Designer Clock Reojes De Hombre New 2023",
-  "Luncheon Meat Egg Cutter Stainless Steel Multi Function Food Banana Cheese Strawberry Slicer Kitchen Gadget"
+  "Luncheon Meat Egg Cutter Stainless Steel Multi Function Food Banana Cheese Strawberry Slicer Kitchen Gadget",
+  "36 Sheets Kids Paper Airplane Origami Kit STEM Educational DIY Craft Toy Set Fun Parent-Child Activity Birthday Party Favor Gift"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
