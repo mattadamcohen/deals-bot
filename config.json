@@ -3024,6 +3024,17 @@
       "not_before": "2026-11-30T09:00:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-1129b-B0051QGCIW"
+    },
+    {
+      "store": "amazon",
+      "id": "B0GHMKCNGZ",
+      "require": [],
+      "alt": [],
+      "url": "https://www.amazon.com/dp/B0GHMKCNGZ",
+      "at": "2026-11-30T11:00:00+00:00",
+      "not_before": "2026-11-30T11:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1129c-B0GHMKCNGZ"
     }
   ],
   "giftbox_alternate": true,
