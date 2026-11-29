@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 22
+  "2026-11-29": 23
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -330,6 +330,7 @@
   "fruit of the loom": "2026-11-29T09:19:04.751527+00:00",
   "fuers mp wifi camera": "2026-11-27T11:16:14.570166+00:00",
   "fujifilm digital camera instax": "2026-11-17T19:01:48.075090+00:00",
+  "full body solid silicone": "2026-11-29T12:30:57.087514+00:00",
   "fun boomerang for": "2026-11-24T10:01:08.455492+00:00",
   "g free yoga pants": "2026-11-22T16:31:06.510441+00:00",
   "gamesir nova lite wireless": "2026-11-27T12:46:24.595065+00:00",
@@ -900,6 +901,12 @@
    "username": "",
    "via": "join"
   },
+  "5265896351": {
+   "at": "2026-11-29T12:30:49.274944+00:00",
+   "name": "Chal",
+   "username": "Chal008",
+   "via": "join"
+  },
   "538631678": {
    "at": "2026-11-26T22:45:38.519702+00:00",
    "name": "s",
@@ -1338,11 +1345,12 @@
   "1068695944",
   "6295760187",
   "6193033103",
-  "7049999019"
+  "7049999019",
+  "5265896351"
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-29T09:18:58.545372+00:00",
- "last_post_at": "2026-11-29T12:15:54.950576+00:00",
+ "last_post_at": "2026-11-29T12:30:57.087406+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2406,6 +2414,7 @@
   "ali-1005007171005590": "2026-11-28T17:45:50.873915+00:00",
   "ali-1005007171042908": "2026-11-24T11:45:51.446318+00:00",
   "ali-1005007171109909": "2026-11-28T20:01:23.715936+00:00",
+  "ali-1005007171640079": "2026-11-29T12:30:57.039003+00:00",
   "ali-1005007247038480": "2026-11-26T14:15:53.917667+00:00",
   "ali-1005007252721742": "2026-11-29T09:46:04.572670+00:00",
   "ali-1005007274254758": "2026-11-18T06:31:33.871670+00:00",
@@ -2655,10 +2664,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/automatic pet feeder",
   "aliexpress/jewelry set women",
   "aliexpress/camping lantern",
-  "aliexpress/kids thermal printer"
+  "aliexpress/kids thermal printer",
+  "aliexpress/kids gift toy"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2669,17 +2678,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "kids",
   "kitchen",
   "tech",
   "home",
   "pets",
   "fashion",
   "sport",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "Baseus Qi2 Magnetic Power Bank 10000mah 15W Wireless Charging 22.5W Wired Charge Qi2-Certified for iPhone 16 15 14 13 12 Pro Max",
   "HORUSDY 12Pcs Metric Spanner Set Ring Open Ended Spanners CRV With Rack 8-19mm",
   "Fruit of the Loom Eversoft Fleece Elastic Bottom Sweatpants with Pockets, Relaxed Fit, Moisture Wicking, Breathable",
   "C5 8GB Lossless Bluetooth MP3 Music Player, Zinc Alloy Body,Rotary Controls,Wireless Connection,FM Radio,Voice Recorder",
@@ -2690,7 +2698,8 @@
   "Transparent Window Cat Water Dispenser with Sensor 3.2L/108oz Super Quiet & Pets Auto Filter Stainless Steel Cats Water Fountain",
   "10Sets Fashion Flowers Heart Geometry Stainless Steel Earrings Necklace Set For Women Mix Style Trendy Jewelry Party Gifts",
   "MINI USB Rechargeable LED Flashlight Portable Tail Magnet Flashlight Super Bright Camping Lantern Side COB Emergency Light",
-  "Digital Children Camera For Photography Mini Printer Portable Thermal Instant Print Photo Kids Camera 2.8inch HD Video Toy Gifts"
+  "Digital Children Camera For Photography Mini Printer Portable Thermal Instant Print Photo Kids Camera 2.8inch HD Video Toy Gifts",
+  "33cm Full Body Solid Silicone Reborn Baby Doll Sleeping Newborn Realistic Baby Doll Handmade Collectible Toy Gift for Kids \ufeff"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2755,5 +2764,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136287
+ "tg_offset": 260136288
 }
