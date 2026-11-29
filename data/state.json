@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 14
+  "2026-11-29": 15
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -165,6 +165,7 @@
   "B0HPGZXGHZ": "2026-11-18T18:03:46.029624+00:00",
   "B0HPTHLY7T": "2026-11-23T14:05:33.168602+00:00",
   "B0HQ6YZJJ8": "2026-11-17T17:01:01.958967+00:00",
+  "B0HQ7ZPHR7": "2026-11-29T10:01:03.483721+00:00",
   "B0HQJLZWFC": "2026-11-17T09:01:31.220132+00:00",
   "B0HR7NZD7Z": "2026-11-24T20:01:43.155022+00:00",
   "B0HR99K3MK": "2026-11-27T10:45:46.039388+00:00",
@@ -342,6 +343,7 @@
   "gps bike computer igpsport": "2026-11-24T17:30:59.545223+00:00",
   "grace stella award winning": "2026-11-20T07:33:58.796727+00:00",
   "guess loven sneaker": "2026-11-28T16:04:35.411122+00:00",
+  "hair gem stamper kit": "2026-11-29T10:01:03.483728+00:00",
   "hanes beefy-t cotton crewneck": "2026-11-17T06:01:17.389969+00:00",
   "happy nuts comfort cream": "2026-11-25T16:45:53.588879+00:00",
   "haylou watch s gps": "2026-11-26T06:15:58.985706+00:00",
@@ -1331,7 +1333,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-29T09:18:58.545372+00:00",
- "last_post_at": "2026-11-29T09:46:04.591364+00:00",
+ "last_post_at": "2026-11-29T10:01:03.483570+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2229,6 +2231,7 @@
   "B0C69HB8PM": "2026-11-23T14:05:33.168579+00:00",
   "B0C7ZBNWL5": "2026-11-22T16:31:06.474029+00:00",
   "B0C9SS3W9K": "2026-11-23T07:01:06.786453+00:00",
+  "B0CDH69RMR": "2026-11-29T10:01:03.458666+00:00",
   "B0CF9Z5SLZ": "2026-11-26T18:33:59.331892+00:00",
   "B0CFCLC9DC": "2026-11-26T16:31:04.927787+00:00",
   "B0CG65PYBV": "2026-11-19T19:30:52.286917+00:00",
@@ -2636,31 +2639,30 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/power bank",
   "aliexpress/tool set home",
   "sporting-goods/3407731",
-  "aliexpress/1119-1129 Black/Super Friday - Big Save"
+  "aliexpress/1119-1129 Black/Super Friday - Big Save",
+  "toys-and-games"
  ],
  "recent_groups": [
-  "fashion",
   "beauty",
   "toys-and-games",
   "fashion",
   "kitchen",
-  "sporting-goods"
+  "sporting-goods",
+  "toys-and-games"
  ],
  "recent_themes": [
-  "kids",
   "tech",
   "home",
   "kitchen",
   "tech",
   "home",
   "sport",
-  "tech"
+  "tech",
+  "kids"
  ],
  "recent_titles": [
-  "HTC NE79 Real Time Translation Earphone Bluetooth HiFi Music HD Call Noise Reduction Wireless Earbud LED Display With Mic",
   "Solar Bubble Balls Lamp String Lights Outdoor Water Drops Outdoor Waterproof Orb Christmas Lights Patio Holiday Party",
   "1pc Coffee Beans Vacuum Sealed Tank Household Glass Food Storage Tank For Moisture-proof Air Extraction Tea Storage TanK",
   "Nautica Men's Basic Crew Neck Fleece Sweatshirt",
@@ -2671,7 +2673,8 @@
   "Baseus Qi2 Magnetic Power Bank 10000mah 15W Wireless Charging 22.5W Wired Charge Qi2-Certified for iPhone 16 15 14 13 12 Pro Max",
   "HORUSDY 12Pcs Metric Spanner Set Ring Open Ended Spanners CRV With Rack 8-19mm",
   "Fruit of the Loom Eversoft Fleece Elastic Bottom Sweatpants with Pockets, Relaxed Fit, Moisture Wicking, Breathable",
-  "C5 8GB Lossless Bluetooth MP3 Music Player, Zinc Alloy Body,Rotary Controls,Wireless Connection,FM Radio,Voice Recorder"
+  "C5 8GB Lossless Bluetooth MP3 Music Player, Zinc Alloy Body,Rotary Controls,Wireless Connection,FM Radio,Voice Recorder",
+  "Hair Gem Stamper Kit, Bling Hair Jewels for Girls Toys, Hair Styling Tool with Reusable Shining Diamonds, Birthday Gifts Toys for Girls Ages 3 4 5 6 8-12 (Red Pink)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2735,6 +2738,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136287
 }
