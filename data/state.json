@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 17
+  "2026-11-29": 18
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -256,6 +256,7 @@
   "coffee knock box anti": "2026-11-22T08:45:48.488821+00:00",
   "coffee knock box espresso": "2026-11-25T11:30:55.449423+00:00",
   "cole haan grand crosscourt": "2026-11-23T07:01:06.831773+00:00",
+  "colorful liquid glass crystal": "2026-11-29T11:15:54.776178+00:00",
   "colorful telescopic tubes fidget": "2026-11-21T11:01:03.290707+00:00",
   "columbia ascender ii hooded": "2026-11-27T06:31:14.418163+00:00",
   "columbia benton springs full": "2026-11-23T07:46:01.761921+00:00",
@@ -1337,7 +1338,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-29T09:18:58.545372+00:00",
- "last_post_at": "2026-11-29T10:47:21.722522+00:00",
+ "last_post_at": "2026-11-29T11:15:54.776016+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2533,6 +2534,7 @@
   "ali-1005010530053881": "2026-11-25T11:45:51.654477+00:00",
   "ali-1005010530284521": "2026-11-18T06:00:57.865414+00:00",
   "ali-1005010537477228": "2026-11-27T16:45:50.325430+00:00",
+  "ali-1005010545227322": "2026-11-29T11:15:54.749912+00:00",
   "ali-1005010552969315": "2026-11-16T18:45:48.120337+00:00",
   "ali-1005010572711731": "2026-11-16T05:01:11.714905+00:00",
   "ali-1005010572746398": "2026-11-25T07:00:58.066085+00:00",
@@ -2645,10 +2647,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/1119-1129 Black/Super Friday - Big Save",
   "toys-and-games",
   "kitchen/510136",
-  "aliexpress/1119-1129 Black/Super Friday - Bestsellers"
+  "aliexpress/1119-1129 Black/Super Friday - Bestsellers",
+  "aliexpress/kids gift toy"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2659,17 +2661,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "kitchen",
   "tech",
   "home",
   "sport",
   "tech",
   "kids",
   "kitchen",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "Nautica Men's Basic Crew Neck Fleece Sweatshirt",
   "Suction Cup Toy, Soft Throw Darts Set,Building Blocks Pop Sucker Toy,Fidget Toy for Kids,Parent-child Interactive Game",
   "SONOFF TRVZB Zigbee Thermostatic Radiator Valve Smart Home Heating Froest Protection eWeLink App Remote Control Works with Alexa Google Home",
   "10/7 Pcs Set Travel Organizer Storage Bags Suitcase Packing Cubes Cases Portable Wardrobe Luggage Clothes Shoe Pouch Fold",
@@ -2680,7 +2681,8 @@
   "C5 8GB Lossless Bluetooth MP3 Music Player, Zinc Alloy Body,Rotary Controls,Wireless Connection,FM Radio,Voice Recorder",
   "Hair Gem Stamper Kit, Bling Hair Jewels for Girls Toys, Hair Styling Tool with Reusable Shining Diamonds, Birthday Gifts Toys for Girls Ages 3 4 5 6 8-12 (Red Pink)",
   "HydroJug Ease2o 32oz Insulated Water Bottle, Straw & Chug Lid, Brown Leopard",
-  "Baseus EP10 Pro ANC Earbuds Wireless Bluetooth 6.0 Earphones 50dB Realtime Adaptive Headphones 6 Mic Hi-Res LDAC IP55 Ear Buds"
+  "Baseus EP10 Pro ANC Earbuds Wireless Bluetooth 6.0 Earphones 50dB Realtime Adaptive Headphones 6 Mic Hi-Res LDAC IP55 Ear Buds",
+  "Colorful Liquid Glass Crystal Mud Slime - Non-Stick Stress Relief Decompression Toy for Kids & Adults, Sensory Fidget Gift"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
