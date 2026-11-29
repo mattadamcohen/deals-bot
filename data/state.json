@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 20
+  "2026-11-29": 21
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -632,6 +632,7 @@
   "ultralight compact self inflating": "2026-11-22T14:16:27.503392+00:00",
   "umatoll toddler balance bike": "2026-11-23T06:15:47.071073+00:00",
   "uno pokemon board game": "2026-11-19T17:30:51.560155+00:00",
+  "usb rechargeable led flashlight": "2026-11-29T12:00:55.785651+00:00",
   "vacuum sealed tank coffee": "2026-11-26T15:30:56.024717+00:00",
   "vacuum sealer bags for": "2026-11-27T06:01:05.551693+00:00",
   "vb video baby monitor": "2026-11-17T14:01:29.456823+00:00",
@@ -1340,7 +1341,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-29T09:18:58.545372+00:00",
- "last_post_at": "2026-11-29T11:45:50.073222+00:00",
+ "last_post_at": "2026-11-29T12:00:55.785554+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2441,6 +2442,7 @@
   "ali-1005007806183543": "2026-11-24T16:46:17.360259+00:00",
   "ali-1005007857255208": "2026-11-24T06:05:46.229490+00:00",
   "ali-1005007857279234": "2026-11-18T05:01:00.183846+00:00",
+  "ali-1005007901992686": "2026-11-29T12:00:55.723951+00:00",
   "ali-1005007904830534": "2026-11-24T08:45:57.104028+00:00",
   "ali-1005007938071478": "2026-11-25T14:30:58.338140+00:00",
   "ali-1005007987706793": "2026-11-21T10:01:04.429315+00:00",
@@ -2651,10 +2653,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/1119-1129 Black/Super Friday - Bestsellers",
   "aliexpress/kids gift toy",
   "aliexpress/automatic pet feeder",
-  "aliexpress/jewelry set women"
+  "aliexpress/jewelry set women",
+  "aliexpress/camping lantern"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2665,17 +2667,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "sport",
   "tech",
   "kids",
   "kitchen",
   "tech",
   "home",
   "pets",
-  "fashion"
+  "fashion",
+  "sport"
  ],
  "recent_titles": [
-  "10/7 Pcs Set Travel Organizer Storage Bags Suitcase Packing Cubes Cases Portable Wardrobe Luggage Clothes Shoe Pouch Fold",
   "10pcs Air Fryer Oven, Vertical Grill, Skewer Grill, Universal Accessories, Food Grade 304 Stainless Steel Special Baking Needle",
   "Baseus Qi2 Magnetic Power Bank 10000mah 15W Wireless Charging 22.5W Wired Charge Qi2-Certified for iPhone 16 15 14 13 12 Pro Max",
   "HORUSDY 12Pcs Metric Spanner Set Ring Open Ended Spanners CRV With Rack 8-19mm",
@@ -2686,7 +2687,8 @@
   "Baseus EP10 Pro ANC Earbuds Wireless Bluetooth 6.0 Earphones 50dB Realtime Adaptive Headphones 6 Mic Hi-Res LDAC IP55 Ear Buds",
   "Colorful Liquid Glass Crystal Mud Slime - Non-Stick Stress Relief Decompression Toy for Kids & Adults, Sensory Fidget Gift",
   "Transparent Window Cat Water Dispenser with Sensor 3.2L/108oz Super Quiet & Pets Auto Filter Stainless Steel Cats Water Fountain",
-  "10Sets Fashion Flowers Heart Geometry Stainless Steel Earrings Necklace Set For Women Mix Style Trendy Jewelry Party Gifts"
+  "10Sets Fashion Flowers Heart Geometry Stainless Steel Earrings Necklace Set For Women Mix Style Trendy Jewelry Party Gifts",
+  "MINI USB Rechargeable LED Flashlight Portable Tail Magnet Flashlight Super Bright Camping Lantern Side COB Emergency Light"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
