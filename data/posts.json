@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B0GVVVRP4W",
-  "title": "Levi's Women's Ribcage Straight Full Length Jeans",
-  "title_he": "ג'ינס ישר באורך מלא לנשים של Levi's",
-  "price": "$52.49",
-  "was": "$84.95",
-  "discount": "38%",
-  "rating": "4.0",
-  "reviews": "35",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1357,
-  "image": "https://m.media-amazon.com/images/I/51nGAX8TkSL._AC_SL1000_.jpg",
-  "variant": 111,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1357,
-   1358,
-   1359
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/500523ff-0562-42cb-83d3-48bf82dcdb26/default.vertical.jobtemplate.mp4.480.mp4",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-11-28T15:01:17.889231+00:00"
- },
- {
   "asin": "ali-1005011894393698",
   "title": "Pet Dance Cat Water Fountain with 4 Filters Auto Filter USB Electric Cat Drinker Bowl 1200mL Recirculate Cat Water Dispenser",
   "title_he": "מזרקת מים לחתול ריקוד לחיות מחמד עם 4 מסננים מסנן אוטומטי USB קערת שתייה לחתול חשמלי 1200 מ\"ל מתקן מים לחתולים",
@@ -1158,5 +1129,34 @@
   "category_en": "Outdoor",
   "category_he": "טיולים וקמפינג",
   "posted_at": "2026-11-29T12:00:55.784323+00:00"
+ },
+ {
+  "asin": "ali-1005007137433063",
+  "title": "Digital Children Camera For Photography Mini Printer Portable Thermal Instant Print Photo Kids Camera 2.8inch HD Video Toy Gifts",
+  "title_he": "מצלמה דיגיטלית לילדים לצילום מיני מדפסת ניידת תרמית הדפסה מיידית מצלמת צילום ילדים 2.8 אינץ' מתנות צעצוע וידאו HD",
+  "price": "$21.95",
+  "was": "$58.54",
+  "discount": "62%",
+  "rating": "95.9%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 1477,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa6ba8d1780e74583a345e1a1d2bf33c1G.jpg",
+  "variant": 954,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mo494uAtYMiNCLCoJBTFYpycBNhhQQ7R5ZKSkbowLgb3dc6Jw5u6Uxmr4CF0vKdyZQlyBZM27hHxThutdl5NnOZ0uWjteOucF3IgJi9wNeTMfiUBAKCQTFv1EBuuO0fUfyraCYVNtj9UI2Ap88pK4Bk0q3x15sxx0J873JxxfVoor8GIC8x73570URRRmT8OZLnPQlVe9cao7dq08DUBU0eRQcabkMCRxhRxGFNO2qmjJ63MULhoQL8qHB66BRNvsSUJmepcV4GgwzVqwR6sRhSZOv5N7vFEodeRC44kPM8AhtwSECjw11oGKCj8aRA8d9hNU422tPn353uAmgerOP0UleSGydtEKiREhg7v10BOst2HxNu7UxT6p9orWweeSXQ2qrYrzczFmXQZEghBVcNgychDta8HDMGUqMxMiVIXvPdMTbpxxt24IpOOXro6drmA1Pp9nCAi1ifLqL7jEqsLo6B5157Mmiu2xWV2dvdqcCByPpLe9BjVG7lmz4Wum7Fgz5rkuWny9RsULlwMDCDlyUquuxfMcsaGHQlrMJDXT0zYm3RAunATfdobKb5kqdK027eDzlS1Y5mXgtCe5CS2qKFdU4aktsnWwJ6qxmA1QTgiESMD1bgou9C0EVgluem4IOTReMRhIb9M5fUR19BLy35q0ZKjP89pegMX0wIvTSq7gpcAcdF1zghncJxOmiC0V8tcpJDhH",
+  "sold": "3,000",
+  "album_ids": [
+   1477,
+   1478,
+   1479
+  ],
+  "coupon": "",
+  "video": "",
+  "category_slug": "aliexpress/kids thermal printer",
+  "category_en": "Kids tech",
+  "category_he": "טכנולוגיה לילדים",
+  "posted_at": "2026-11-29T12:15:54.948417+00:00"
  }
 ]
