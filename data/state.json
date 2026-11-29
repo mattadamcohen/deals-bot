@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 38
+  "2026-11-29": 39
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -335,6 +335,7 @@
   "fermented glass weights with": "2026-11-25T08:30:53.404446+00:00",
   "fifine rgb gaming headset": "2026-11-24T06:45:46.210184+00:00",
   "fifine usb xlr dynamic": "2026-11-25T05:31:00.423879+00:00",
+  "finish power all in": "2026-11-29T19:45:57.969102+00:00",
   "flextail zero lantern": "2026-11-18T18:31:03.689614+00:00",
   "fntcase for iphone duo": "2026-11-24T17:49:35.767033+00:00",
   "fntcase for iphone pro": "2026-11-26T07:20:35.112618+00:00",
@@ -1440,7 +1441,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-29T18:35:33.677900+00:00",
- "last_post_at": "2026-11-29T19:31:08.049067+00:00",
+ "last_post_at": "2026-11-29T19:45:57.968925+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2775,6 +2776,7 @@
   "ali-1005012306488894": "2026-11-18T13:31:21.375142+00:00",
   "ali-1005012356700292": "2026-11-17T12:30:56.536813+00:00",
   "ali-1005012370649612": "2026-11-22T16:01:17.473481+00:00",
+  "ali-1005012388919363": "2026-11-29T19:45:57.908472+00:00",
   "ali-1005012399474701": "2026-11-18T18:31:03.540637+00:00",
   "ali-1005012418286028": "2026-11-23T14:31:46.286503+00:00",
   "ali-1005012438054801": "2026-11-19T05:01:33.981533+00:00",
@@ -2836,10 +2838,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "automotive",
   "aliexpress/travel neck pillow",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/1119-1129 Black/Super Friday - Bestsellers"
  ],
  "recent_groups": [
   "sporting-goods",
@@ -2850,17 +2852,16 @@
   "automotive"
  ],
  "recent_themes": [
-  "fashion",
   "kids",
   "fashion",
   "other",
   "car",
   "fashion",
   "tech",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "7-piece Set Travel Bag Organizer Clothes Luggage Travel Organizer Blanket Shoes Organizers Bag Suitcase Pouch Packing Cubes",
   "Lifewit 6 Pack Clothes Storage Bins with Lids, Foldable Blanket Storage Bags with Zippers, Clear Window and Reinforced Handles, Closet and Organization for Clothing, Sweater, Comforter, Bedding",
   "Squishy Simulated Chocolate Squeeze Toy PU Soft and Slow Rebound Fidget Toys Stress Relief Toy Sensory Squeeze Toys for Adults",
   "Levi's Women's Cinch Baggy",
@@ -2871,7 +2872,8 @@
   "ETENWOLF T300 Digital Tire Pressure Gauge 200 PSI for Car, RV, Truck, Bikes",
   "U-Shaped Neck Pillow Neck Support Slow Rebound Adjustable Travel Neck Pillow Washable Memory Foam Sleep Nap Pillows Travel Use",
   "Yamazaki Home Cable Management Box \u2013 Cord Organizer Box with Lid, Minimalist Cable Storage for Office, ABS Plastic",
-  "Lee Men's Extreme Motion Athletic Taper Jean"
+  "Lee Men's Extreme Motion Athletic Taper Jean",
+  "Finish Power All in 1 - Pack of 5 Packs of 25+25 (250) Tablets or Pack of 2 Packs of 25+25 (100) Phosphate-Free Dishwasher Tablets, with Powerful Powerball to Remove the Most Difficult Grease Stains."
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2940,6 +2942,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 0,
  "tg_offset": 260136297
 }
