@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 2
+  "2026-11-29": 3
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -344,6 +344,7 @@
   "hot cute giant chick": "2026-11-16T05:01:11.791929+00:00",
   "hot glitter dumpling squishy": "2026-11-22T20:30:52.517048+00:00",
   "ht a d ac": "2026-11-23T11:01:10.658817+00:00",
+  "htc ne real time": "2026-11-29T05:46:00.500732+00:00",
   "htmck electric smart robotic": "2026-11-20T14:30:56.295405+00:00",
   "hy portable projector": "2026-11-22T20:16:14.350326+00:00",
   "hydrojug traveler": "2026-11-16T13:46:30.722463+00:00",
@@ -1300,7 +1301,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-29T05:04:32.732571+00:00",
- "last_post_at": "2026-11-29T05:31:05.288631+00:00",
+ "last_post_at": "2026-11-29T05:46:00.500633+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2531,6 +2532,7 @@
   "ali-1005012399474701": "2026-11-18T18:31:03.540637+00:00",
   "ali-1005012418286028": "2026-11-23T14:31:46.286503+00:00",
   "ali-1005012438054801": "2026-11-19T05:01:33.981533+00:00",
+  "ali-1005012477742341": "2026-11-29T05:46:00.453217+00:00",
   "ali-1005012479147490": "2026-11-24T16:15:57.174340+00:00",
   "ali-1005012491011983": "2026-11-17T19:01:48.005483+00:00",
   "ali-1005012505016533": "2026-11-22T20:16:14.290918+00:00",
@@ -2586,10 +2588,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/1119-1129 Black/Super Friday - Bestsellers",
   "aliexpress/Logitech",
   "kitchen/510136",
-  "aliexpress/inflatable camping tent"
+  "aliexpress/inflatable camping tent",
+  "aliexpress/wireless earbuds"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2600,17 +2602,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "home",
   "kids",
   "tech",
   "home",
   "other",
   "tech",
   "kitchen",
-  "sport"
+  "sport",
+  "tech"
  ],
  "recent_titles": [
-  "36 Sheets Kids Paper Airplane Origami Kit STEM Educational DIY Craft Toy Set Fun Parent-Child Activity Birthday Party Favor Gift",
   "1/2/3/4PCS Acrylic Clear Display Storage Box for Fingures Foldable Display Case for Figurines Dolls Action Figure Organizer Box",
   "Cross border stand up collar fleece cotton jacket casual jacket solid color plus fleece cardigan woolen jacket thickened double-",
   "New 3.5'' Video Baby Monitor Night Vision Security Cam 2.4G Mother Kid 2 Way Audio Talk Video Surveillance Cam With Temperature",
@@ -2621,7 +2622,8 @@
   "CROSSGUN Jet Turbo King Kong Jetfan Strong Fan Portable Handheld With LED Lighting Dust Elimination Computer Hurricane Storm X3",
   "Logitech G502hero Master Wired Gaming Mouse 502 Esports Machinery Eat Chicken Macro CS Programming Peripheral",
   "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean",
-  "2026!Thicken Camping Mat Inflatable Mattress Sleeping Bed Tent Moisture-Proof Built-in Foot Pump Sleeping Pad with Pillow"
+  "2026!Thicken Camping Mat Inflatable Mattress Sleeping Bed Tent Moisture-Proof Built-in Foot Pump Sleeping Pad with Pillow",
+  "HTC NE79 Real Time Translation Earphone Bluetooth HiFi Music HD Call Noise Reduction Wireless Earbud LED Display With Mic"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",

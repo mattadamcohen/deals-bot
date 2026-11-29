@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B0DTKL151W",
-  "title": "PUMA unisex-adult Accelerator Duffel Bag with Removable Strap & Shoe Pocket",
-  "title_he": "תיק מאיץ למבוגרים יוניסקס של PUMA עם רצועה נשלפת וכיס נעליים",
-  "price": "$27.63",
-  "was": "$29.69",
-  "discount": "7%",
-  "rating": "4.5",
-  "reviews": "69",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1300,
-  "image": "https://m.media-amazon.com/images/I/81JHJ7LLwoL._AC_SL1500_.jpg",
-  "variant": 719,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1300,
-   1301,
-   1302
-  ],
-  "coupon": "",
-  "video": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-11-27T13:46:11.141451+00:00"
- },
- {
   "asin": "B0G5S4Z7GX",
   "title": "Reebok Aniwa Running Shoes for Women",
   "title_he": "Reebok Aniwa נעלי ריצה לנשים",
@@ -1158,5 +1129,34 @@
   "category_en": "Outdoor",
   "category_he": "טבע",
   "posted_at": "2026-11-29T05:31:05.286761+00:00"
+ },
+ {
+  "asin": "ali-1005012477742341",
+  "title": "HTC NE79 Real Time Translation Earphone Bluetooth HiFi Music HD Call Noise Reduction Wireless Earbud LED Display With Mic",
+  "title_he": "HTC NE79 אוזניות תרגום בזמן אמת Bluetooth HiFi Music HD הפחתת רעש שיחות אוזניות אלחוטיות תצוגת LED עם מיקרופון",
+  "price": "$12.39",
+  "was": "$25.94",
+  "discount": "52%",
+  "rating": "95.2%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 1420,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sec4e2e8713964ac5b80e6821486e5128k.jpg",
+  "variant": 721,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EvNjf2KgW5hOFXTeDN0Ad8dxi2aGdtoHbduasTvwFGMaeKW85h3Y2OpgXnx6V2hOSCFFC516AB03OK0jIIKMyDBAWUBu0Q4yW42zsOivaCYhMzDzlYUD3wN5yYvcg08jWRy0ZY49WUYp4RrifjwkZKG8QvR5SGIL0kNsaymZT0lJoNHT2VqBa3F3jMr95YGKMjioPWyhFuXQ9qlthFfIo3qA8f30W9CTFz9CZpdgutHub4PFbHc0UD7cD98wEn0NCWWWsdx9OKPy9MBOdwYoeRgQx4YvaE5Oup6pjqPqRZDSmyDAEHAPyZLMGwZGtU6fWYsoRgSTchCqy8CNgtguyM1NQU4RkWtVWiMlMxqhDvgORkoxaNQmDIjOqdzpYTPWOaXwl7vI728KbPZxaMbrvb9COFwhnBq53FigjtD4UeASqhn2bekx2Eg5pbpzrO43DBCLkDNvBluu9HA78wPvPRpOHOcrZcdjydrew64zFtUH7GEL1DTU3LwjDF93v6XrE2l0s9TS6klrvvUplynX6TqzfSmSbGdIwSvD3xmBNfidwEuiFoxSZEQ2KA6sIoaaptceMs7zLqcwdT9MhczQvUmqg8FPI7eavSwZgX2P8ZNC8DHc3f8jJfTfWk5EbI1Ow7W4i0n8NGke6dEXpbJfI8QVo6nBrhdhwlsoz6bgCs8jmHJ5JwB3R37grvcWNeaDLtzkk0NhS4TbS",
+  "sold": "3,000",
+  "album_ids": [
+   1420,
+   1421,
+   1422
+  ],
+  "coupon": "",
+  "video": "",
+  "category_slug": "aliexpress/wireless earbuds",
+  "category_en": "Tech",
+  "category_he": "גאדג'טים",
+  "posted_at": "2026-11-29T05:46:00.499132+00:00"
  }
 ]
