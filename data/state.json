@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 1
+  "2026-11-29": 2
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -581,6 +581,7 @@
   "temppro tempswift tp h": "2026-11-21T05:04:19.867262+00:00",
   "the children's place boys'": "2026-11-14T07:26:49.650902+00:00",
   "the uzzle board game": "2026-11-25T09:34:09.659230+00:00",
+  "thicken camping mat inflatable": "2026-11-29T05:31:05.288848+00:00",
   "thinkrider training mat yoga": "2026-11-27T08:31:00.977436+00:00",
   "timemore basic mirror pour": "2026-11-23T17:46:20.002492+00:00",
   "tnce tuya wifi zigbee": "2026-11-27T07:15:48.525966+00:00",
@@ -1299,7 +1300,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-29T05:04:32.732571+00:00",
- "last_post_at": "2026-11-29T05:04:36.424426+00:00",
+ "last_post_at": "2026-11-29T05:31:05.288631+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2521,6 +2522,7 @@
   "ali-1005012108230715": "2026-11-27T09:01:07.069090+00:00",
   "ali-1005012126115972": "2026-11-27T10:05:43.829713+00:00",
   "ali-1005012172793474": "2026-11-26T06:15:58.935965+00:00",
+  "ali-1005012172855197": "2026-11-29T05:31:05.238341+00:00",
   "ali-1005012218333240": "2026-11-27T17:02:38.848371+00:00",
   "ali-1005012275621872": "2026-11-27T06:15:45.548903+00:00",
   "ali-1005012306488894": "2026-11-18T13:31:21.375142+00:00",
@@ -2584,10 +2586,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/cordless drill brushless",
   "aliexpress/1119-1129 Black/Super Friday - Bestsellers",
   "aliexpress/Logitech",
-  "kitchen/510136"
+  "kitchen/510136",
+  "aliexpress/inflatable camping tent"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2598,17 +2600,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "kids",
   "tech",
   "home",
   "other",
   "tech",
-  "kitchen"
+  "kitchen",
+  "sport"
  ],
  "recent_titles": [
-  "Luncheon Meat Egg Cutter Stainless Steel Multi Function Food Banana Cheese Strawberry Slicer Kitchen Gadget",
   "36 Sheets Kids Paper Airplane Origami Kit STEM Educational DIY Craft Toy Set Fun Parent-Child Activity Birthday Party Favor Gift",
   "1/2/3/4PCS Acrylic Clear Display Storage Box for Fingures Foldable Display Case for Figurines Dolls Action Figure Organizer Box",
   "Cross border stand up collar fleece cotton jacket casual jacket solid color plus fleece cardigan woolen jacket thickened double-",
@@ -2619,7 +2620,8 @@
   "Makita DDF487 18V Lithium Brushless Hand Drill Driver Ergonomic Cordless Gear For Hardware Mounting Repairs",
   "CROSSGUN Jet Turbo King Kong Jetfan Strong Fan Portable Handheld With LED Lighting Dust Elimination Computer Hurricane Storm X3",
   "Logitech G502hero Master Wired Gaming Mouse 502 Esports Machinery Eat Chicken Macro CS Programming Peripheral",
-  "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean"
+  "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean",
+  "2026!Thicken Camping Mat Inflatable Mattress Sleeping Bed Tent Moisture-Proof Built-in Foot Pump Sleeping Pad with Pillow"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2683,6 +2685,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136284
 }
