@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 3
+  "2026-11-29": 4
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -551,6 +551,7 @@
   "skechers summits high range": "2026-11-24T15:30:55.738336+00:00",
   "smart cat water fountain": "2026-11-27T08:02:08.073726+00:00",
   "smartai v cordless stick": "2026-11-27T18:00:57.077807+00:00",
+  "solar bubble balls lamp": "2026-11-29T06:01:00.295680+00:00",
   "solar fence lights": "2026-11-23T06:31:02.420319+00:00",
   "solar ground lights": "2026-11-28T16:45:48.381337+00:00",
   "solar lights outdoor camping": "2026-11-16T13:16:21.041339+00:00",
@@ -1301,7 +1302,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-29T05:04:32.732571+00:00",
- "last_post_at": "2026-11-29T05:46:00.500633+00:00",
+ "last_post_at": "2026-11-29T06:01:00.295566+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2333,6 +2334,7 @@
   "ali-1005006997695145": "2026-11-22T10:16:11.030434+00:00",
   "ali-1005007002128983": "2026-11-20T19:00:59.283752+00:00",
   "ali-1005007003840474": "2026-11-16T07:01:27.311145+00:00",
+  "ali-1005007009906215": "2026-11-29T06:01:00.253537+00:00",
   "ali-1005007010160781": "2026-11-24T20:31:35.757108+00:00",
   "ali-1005007010322211": "2026-11-22T14:16:27.476149+00:00",
   "ali-1005007010579208": "2026-11-15T19:15:42.273142+00:00",
@@ -2588,10 +2590,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/Logitech",
   "kitchen/510136",
   "aliexpress/inflatable camping tent",
-  "aliexpress/wireless earbuds"
+  "aliexpress/wireless earbuds",
+  "aliexpress/outdoor string lights"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2602,17 +2604,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "kids",
   "tech",
   "home",
   "other",
   "tech",
   "kitchen",
   "sport",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "1/2/3/4PCS Acrylic Clear Display Storage Box for Fingures Foldable Display Case for Figurines Dolls Action Figure Organizer Box",
   "Cross border stand up collar fleece cotton jacket casual jacket solid color plus fleece cardigan woolen jacket thickened double-",
   "New 3.5'' Video Baby Monitor Night Vision Security Cam 2.4G Mother Kid 2 Way Audio Talk Video Surveillance Cam With Temperature",
   "30M LED Fairy String Light Outdoor Birthday Party Light String G40 Patio Garden Light Clear Vintage Bulb Chain For Wedding Decor",
@@ -2623,7 +2624,8 @@
   "Logitech G502hero Master Wired Gaming Mouse 502 Esports Machinery Eat Chicken Macro CS Programming Peripheral",
   "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean",
   "2026!Thicken Camping Mat Inflatable Mattress Sleeping Bed Tent Moisture-Proof Built-in Foot Pump Sleeping Pad with Pillow",
-  "HTC NE79 Real Time Translation Earphone Bluetooth HiFi Music HD Call Noise Reduction Wireless Earbud LED Display With Mic"
+  "HTC NE79 Real Time Translation Earphone Bluetooth HiFi Music HD Call Noise Reduction Wireless Earbud LED Display With Mic",
+  "Solar Bubble Balls Lamp String Lights Outdoor Water Drops Outdoor Waterproof Orb Christmas Lights Patio Holiday Party"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",

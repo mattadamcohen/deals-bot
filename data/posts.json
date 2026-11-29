@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B0G5S4Z7GX",
-  "title": "Reebok Aniwa Running Shoes for Women",
-  "title_he": "Reebok Aniwa נעלי ריצה לנשים",
-  "price": "$34.95",
-  "was": "$59.95",
-  "discount": "42%",
-  "rating": "4.4",
-  "reviews": "283",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1303,
-  "image": "https://m.media-amazon.com/images/I/81GKdUDb6TL._AC_SL1500_.jpg",
-  "variant": 478,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1303,
-   1304,
-   1305
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/31e7236d-19d8-4ab5-be38-b1335fa0d063/default.jobtemplate.mp4.480.mp4",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-11-27T14:01:09.302488+00:00"
- },
- {
   "asin": "B09Z65PBXP",
   "title": "KRIDDO Toddler Balance Bike 2 Year Old, Gift for 2-3 Boys Girls, Adjustable",
   "title_he": "אופני איזון לפעוטות KRIDDO בנות שנתיים, מתנה ל-2-3 בנים בנות, מתכווננת",
@@ -1158,5 +1129,34 @@
   "category_en": "Tech",
   "category_he": "גאדג'טים",
   "posted_at": "2026-11-29T05:46:00.499132+00:00"
+ },
+ {
+  "asin": "ali-1005007009906215",
+  "title": "Solar Bubble Balls Lamp String Lights Outdoor Water Drops Outdoor Waterproof Orb Christmas Lights Patio Holiday Party",
+  "title_he": "כדורי בועת שמש מנורת מחרוזת אורות חוץ טיפות מים חיצוני עמיד למים כדור אורות מסיבת חג פטיו",
+  "price": "$5.33",
+  "was": "$11.52",
+  "discount": "53%",
+  "rating": "98.0%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 1423,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Scbb103417b624bce8b440f1db7c3aba5i.png",
+  "variant": 817,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mk00zrAF43qAEYAVVLINJXg5hQ8uA5ewDXKDH7vuDf0ros4m3AUcghgn1b41OwBUGBYCLGrvC5ehD9frWjcV6WbRNXSlv1zbUZQInauvK6UsVjMysQfUl9nnW2ILkM4NHZwLe2f7yCZzeXlsvPjWs1cuHQsL4B7RQGOVdIygVWbRT9CGkna2dFsTRENtZpVZuF7toIfMxxRs0JWYP5thFyBTWIbZJv2TeAgDIDsKHmxoS8zr6K8tBCy3qMaQPhtLEb9ZjCxkLTJOeKmQcITcN31ct9mguHnqSt53uZkwwBZgq0Q02sLvbBJEugvOKfZvqc8F6auUn7ZmU3OiFGVhgYnjkWqL896DDziAXHaVcv4jRea0c9md2AWbh7nmh6gxFqgpnko7pGhn68aTTrjY7vhqOUjNqVZXYqbrRNvCnAxPAxwMP3r99b8LcfvbRXIFKTTeWxYjEodpIqnRsAVH1XDM0b4KzAGUm5hyUyV8Ix7hTTzvFdL4KKAMQtt4bSkqadpuhZwnb0p2mH7AGC1ykEVJ2DwaeRXJD2RRYN1K2LstnyZeMrckOBcDozLbhvSfZFWuZbNDPFDKBH1vqW1e9KAkrFKK6YPQPkHNnI0jjIqsF5whJQBr4xO4iIKrMEU92B0UAKYNR8AO9GnDctDVOku62XNsSrtlA1fOux6tyl7ej5JkM8o2n0ZsorjegKUoNtojMhealjxlg",
+  "sold": "4,000",
+  "album_ids": [
+   1423,
+   1424,
+   1425
+  ],
+  "coupon": "",
+  "video": "",
+  "category_slug": "aliexpress/outdoor string lights",
+  "category_en": "Outdoor lighting",
+  "category_he": "תאורת חוץ",
+  "posted_at": "2026-11-29T06:01:00.293426+00:00"
  }
 ]
