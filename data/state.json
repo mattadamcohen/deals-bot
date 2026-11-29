@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 31
+  "2026-11-29": 32
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -130,6 +130,7 @@
   "B0GYWRT3HK": "2026-11-27T05:19:00.873167+00:00",
   "B0H1RDP1NS": "2026-11-20T17:31:34.862461+00:00",
   "B0H275Q96B": "2026-11-23T07:31:21.099369+00:00",
+  "B0H3C55T9J": "2026-11-29T15:46:11.526481+00:00",
   "B0H3KM4F3Q": "2026-11-26T11:01:02.608201+00:00",
   "B0H5KS154B": "2026-11-19T07:34:38.275829+00:00",
   "B0H5WRQK7Q": "2026-11-16T10:34:59.369539+00:00",
@@ -363,6 +364,7 @@
   "happy nuts comfort cream": "2026-11-25T16:45:53.588879+00:00",
   "haylou watch s gps": "2026-11-26T06:15:58.985706+00:00",
   "herd mentality board game": "2026-11-25T15:30:57.727908+00:00",
+  "horizon group usa slimygloop": "2026-11-29T15:46:11.526488+00:00",
   "horusdy metric spanner set": "2026-11-29T09:02:34.174866+00:00",
   "hot cute assorted squishy": "2026-11-19T09:01:16.698013+00:00",
   "hot cute giant chick": "2026-11-16T05:01:11.791929+00:00",
@@ -1383,7 +1385,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-29T13:49:01.071560+00:00",
- "last_post_at": "2026-11-29T15:30:53.155068+00:00",
+ "last_post_at": "2026-11-29T15:46:11.526261+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2381,6 +2383,7 @@
   "B0GTFH1DNL": "2026-11-23T08:31:07.168583+00:00",
   "B0GVVVRP4W": "2026-11-28T15:01:17.845345+00:00",
   "B0GYRPLKQ9": "2026-11-22T09:45:59.050772+00:00",
+  "B0GZ4PN8BP": "2026-11-29T15:46:11.502597+00:00",
   "B0GZWZH2L8": "2026-11-23T06:00:58.822817+00:00",
   "B0GZYMJTJH": "2026-11-20T16:34:31.134246+00:00",
   "B0H2FQ5FV1": "2026-11-16T13:46:30.672511+00:00",
@@ -2722,31 +2725,30 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/fidget toy",
   "pick",
-  "fashion/6358543011"
+  "fashion/6358543011",
+  "toys-and-games"
  ],
  "recent_groups": [
-  "fashion",
   "kitchen",
   "sporting-goods",
   "toys-and-games",
   "kitchen",
-  "fashion"
+  "fashion",
+  "toys-and-games"
  ],
  "recent_themes": [
-  "kids",
   "other",
   "tech",
   "home",
   "fashion",
   "kids",
   "other",
-  "fashion"
+  "fashion",
+  "kids"
  ],
  "recent_titles": [
-  "10Sets Fashion Flowers Heart Geometry Stainless Steel Earrings Necklace Set For Women Mix Style Trendy Jewelry Party Gifts",
   "MINI USB Rechargeable LED Flashlight Portable Tail Magnet Flashlight Super Bright Camping Lantern Side COB Emergency Light",
   "Digital Children Camera For Photography Mini Printer Portable Thermal Instant Print Photo Kids Camera 2.8inch HD Video Toy Gifts",
   "33cm Full Body Solid Silicone Reborn Baby Doll Sleeping Newborn Realistic Baby Doll Handmade Collectible Toy Gift for Kids \ufeff",
@@ -2757,7 +2759,8 @@
   "Lifewit 6 Pack Clothes Storage Bins with Lids, Foldable Blanket Storage Bags with Zippers, Clear Window and Reinforced Handles, Closet and Organization for Clothing, Sweater, Comforter, Bedding",
   "Squishy Simulated Chocolate Squeeze Toy PU Soft and Slow Rebound Fidget Toys Stress Relief Toy Sensory Squeeze Toys for Adults",
   "Levi's Women's Cinch Baggy",
-  "CHEETAH Gold Watches for Women with Small Vintage Bracelet, Rectangular Case Roman Dial"
+  "CHEETAH Gold Watches for Women with Small Vintage Bracelet, Rectangular Case Roman Dial",
+  "Horizon Group USA Slimygloop Gelli Gels, Kpop Demon Hunters Derpy"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2821,6 +2824,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260136291
 }
