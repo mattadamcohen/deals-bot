@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 36
+  "2026-11-29": 37
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -25,6 +25,7 @@
   "B0BLXPNPQV": "2026-11-23T07:46:01.761914+00:00",
   "B0BPMD7HR2": "2026-11-29T16:01:30.205914+00:00",
   "B0BVLDFF2S": "2026-11-16T11:31:03.848175+00:00",
+  "B0C2FNTR64": "2026-11-29T19:16:19.220093+00:00",
   "B0C54VQ5R7": "2026-11-24T14:15:43.283632+00:00",
   "B0C5TZ5DYT": "2026-11-26T19:01:03.236946+00:00",
   "B0C65V5FGJ": "2026-11-22T06:08:59.423262+00:00",
@@ -691,6 +692,7 @@
   "xiaomi robot vacuum h": "2026-11-27T15:16:00.815332+00:00",
   "xiaomi smart camera video": "2026-11-26T05:30:54.578906+00:00",
   "y d led h": "2026-11-28T19:31:07.322804+00:00",
+  "yamazaki home cable management": "2026-11-29T19:16:19.220101+00:00",
   "yeoreo ease workout leggings": "2026-11-16T16:01:02.943625+00:00",
   "ykywbike cycling bib shorts": "2026-11-26T13:16:58.887722+00:00",
   "yz for tesla model": "2026-11-16T14:16:40.544463+00:00",
@@ -1436,7 +1438,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-29T18:35:33.677900+00:00",
- "last_post_at": "2026-11-29T19:02:13.393546+00:00",
+ "last_post_at": "2026-11-29T19:16:19.219633+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2310,14 +2312,6 @@
    "sid": "pick-1129c-B0GHMKCNGZ",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0GHMKCNGZ"
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-11-29-21",
-   "store": "amazon_focus",
-   "url": "focus"
   }
  ],
  "posted": {
@@ -2332,6 +2326,7 @@
   "B00STAYV6C": "2026-11-25T05:04:43.256629+00:00",
   "B00VBP8QPO": "2026-11-18T18:03:45.902851+00:00",
   "B00YXO5U40": "2026-11-22T08:15:43.862275+00:00",
+  "B014BMMLYA": "2026-11-29T19:16:19.011538+00:00",
   "B014E2D6BY": "2026-11-20T07:33:58.753764+00:00",
   "B0157T2ENY": "2026-11-16T06:31:23.775770+00:00",
   "B015DJ5JV2": "2026-11-23T14:05:33.168606+00:00",
@@ -2850,9 +2845,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "automotive",
-  "aliexpress/travel neck pillow"
+  "aliexpress/travel neck pillow",
+  "pick"
  ],
  "recent_groups": [
   "sporting-goods",
@@ -2863,17 +2858,16 @@
   "automotive"
  ],
  "recent_themes": [
-  "kids",
   "other",
   "fashion",
   "kids",
   "fashion",
   "other",
   "car",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "8Bitdo Ultimate 2C Wired Controller for Windows PC and Android - Mint",
   "For Tineco FLOOR ONE S3/ S5/Pro2/Combo/S7Pro All Series Cleaning Solution Robot Vacuum Cleaner Accessories Cleaning Agent Liquid",
   "7-piece Set Travel Bag Organizer Clothes Luggage Travel Organizer Blanket Shoes Organizers Bag Suitcase Pouch Packing Cubes",
   "Lifewit 6 Pack Clothes Storage Bins with Lids, Foldable Blanket Storage Bags with Zippers, Clear Window and Reinforced Handles, Closet and Organization for Clothing, Sweater, Comforter, Bedding",
@@ -2884,7 +2878,8 @@
   "Tommy Hilfiger Men's Ultra Loft Lightweight Packable Puffer Jacket (Standard and Big & Tall)",
   "Columbia Men's Rugged Ridge High Pile Full Zip",
   "ETENWOLF T300 Digital Tire Pressure Gauge 200 PSI for Car, RV, Truck, Bikes",
-  "U-Shaped Neck Pillow Neck Support Slow Rebound Adjustable Travel Neck Pillow Washable Memory Foam Sleep Nap Pillows Travel Use"
+  "U-Shaped Neck Pillow Neck Support Slow Rebound Adjustable Travel Neck Pillow Washable Memory Foam Sleep Nap Pillows Travel Use",
+  "Yamazaki Home Cable Management Box \u2013 Cord Organizer Box with Lid, Minimalist Cable Storage for Office, ABS Plastic"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2953,6 +2948,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136297
 }
