@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 15
+  "2026-11-29": 16
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -113,6 +113,7 @@
   "B0GR574X4L": "2026-11-25T19:46:12.926997+00:00",
   "B0GTY387C2": "2026-11-26T07:01:06.810501+00:00",
   "B0GVL5W1BZ": "2026-11-24T15:30:55.738330+00:00",
+  "B0GW2XT1FF": "2026-11-29T10:15:52.669441+00:00",
   "B0GWHQPFS2": "2026-11-24T12:31:01.926835+00:00",
   "B0GWMM2QRN": "2026-11-24T10:31:25.532727+00:00",
   "B0GWRSTNMJ": "2026-11-24T05:31:38.805664+00:00",
@@ -356,6 +357,7 @@
   "htc ne real time": "2026-11-29T05:46:00.500732+00:00",
   "htmck electric smart robotic": "2026-11-20T14:30:56.295405+00:00",
   "hy portable projector": "2026-11-22T20:16:14.350326+00:00",
+  "hydrojug ease o insulated": "2026-11-29T10:15:52.669445+00:00",
   "hydrojug traveler": "2026-11-16T13:46:30.722463+00:00",
   "ibayam art supplies": "2026-11-16T17:01:49.105023+00:00",
   "idegg women men no": "2026-11-22T12:45:48.707567+00:00",
@@ -1333,7 +1335,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-29T09:18:58.545372+00:00",
- "last_post_at": "2026-11-29T10:01:03.483570+00:00",
+ "last_post_at": "2026-11-29T10:15:52.669321+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2306,6 +2308,7 @@
   "B0GGQQ2NQ1": "2026-11-19T18:01:09.096594+00:00",
   "B0GHMZXX8Y": "2026-11-21T16:01:21.144762+00:00",
   "B0GMWYYRQL": "2026-11-28T14:31:38.998016+00:00",
+  "B0GN93PVYX": "2026-11-29T10:15:52.620945+00:00",
   "B0GTFH1DNL": "2026-11-23T08:31:07.168583+00:00",
   "B0GVVVRP4W": "2026-11-28T15:01:17.845345+00:00",
   "B0GYRPLKQ9": "2026-11-22T09:45:59.050772+00:00",
@@ -2639,31 +2642,30 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/tool set home",
   "sporting-goods/3407731",
   "aliexpress/1119-1129 Black/Super Friday - Big Save",
-  "toys-and-games"
+  "toys-and-games",
+  "kitchen/510136"
  ],
  "recent_groups": [
-  "beauty",
   "toys-and-games",
   "fashion",
   "kitchen",
   "sporting-goods",
-  "toys-and-games"
+  "toys-and-games",
+  "kitchen"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "kitchen",
   "tech",
   "home",
   "sport",
   "tech",
-  "kids"
+  "kids",
+  "kitchen"
  ],
  "recent_titles": [
-  "Solar Bubble Balls Lamp String Lights Outdoor Water Drops Outdoor Waterproof Orb Christmas Lights Patio Holiday Party",
   "1pc Coffee Beans Vacuum Sealed Tank Household Glass Food Storage Tank For Moisture-proof Air Extraction Tea Storage TanK",
   "Nautica Men's Basic Crew Neck Fleece Sweatshirt",
   "Suction Cup Toy, Soft Throw Darts Set,Building Blocks Pop Sucker Toy,Fidget Toy for Kids,Parent-child Interactive Game",
@@ -2674,7 +2676,8 @@
   "HORUSDY 12Pcs Metric Spanner Set Ring Open Ended Spanners CRV With Rack 8-19mm",
   "Fruit of the Loom Eversoft Fleece Elastic Bottom Sweatpants with Pockets, Relaxed Fit, Moisture Wicking, Breathable",
   "C5 8GB Lossless Bluetooth MP3 Music Player, Zinc Alloy Body,Rotary Controls,Wireless Connection,FM Radio,Voice Recorder",
-  "Hair Gem Stamper Kit, Bling Hair Jewels for Girls Toys, Hair Styling Tool with Reusable Shining Diamonds, Birthday Gifts Toys for Girls Ages 3 4 5 6 8-12 (Red Pink)"
+  "Hair Gem Stamper Kit, Bling Hair Jewels for Girls Toys, Hair Styling Tool with Reusable Shining Diamonds, Birthday Gifts Toys for Girls Ages 3 4 5 6 8-12 (Red Pink)",
+  "HydroJug Ease2o 32oz Insulated Water Bottle, Straw & Chug Lid, Brown Leopard"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2738,6 +2741,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260136287
 }
