@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 23
+  "2026-11-29": 24
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -502,6 +502,7 @@
   "owala tumbler stainless steel": "2026-11-19T13:00:58.397241+00:00",
   "oyifan fashion belt genuine": "2026-11-26T15:45:59.870017+00:00",
   "oyifan men belt genuine": "2026-11-24T07:15:44.445286+00:00",
+  "password cracking board game": "2026-11-29T12:45:53.540532+00:00",
   "paula's choice skin perfecting": "2026-11-22T17:16:16.095593+00:00",
   "pc case shell for": "2026-11-19T12:30:55.031143+00:00",
   "pc coffee beans vacuum": "2026-11-29T06:15:46.838590+00:00",
@@ -1350,7 +1351,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-29T09:18:58.545372+00:00",
- "last_post_at": "2026-11-29T12:30:57.087406+00:00",
+ "last_post_at": "2026-11-29T12:45:53.540396+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2418,6 +2419,7 @@
   "ali-1005007247038480": "2026-11-26T14:15:53.917667+00:00",
   "ali-1005007252721742": "2026-11-29T09:46:04.572670+00:00",
   "ali-1005007274254758": "2026-11-18T06:31:33.871670+00:00",
+  "ali-1005007344899630": "2026-11-29T12:45:53.494095+00:00",
   "ali-1005007344979825": "2026-11-26T16:45:45.941567+00:00",
   "ali-1005007344995863": "2026-11-24T15:45:53.275941+00:00",
   "ali-1005007345135328": "2026-11-24T07:31:04.842089+00:00",
@@ -2664,10 +2666,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/jewelry set women",
   "aliexpress/camping lantern",
   "aliexpress/kids thermal printer",
-  "aliexpress/kids gift toy"
+  "aliexpress/kids gift toy",
+  "aliexpress/board game family"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2678,17 +2680,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "kitchen",
   "tech",
   "home",
   "pets",
   "fashion",
   "sport",
   "tech",
-  "home"
+  "home",
+  "kids"
  ],
  "recent_titles": [
-  "HORUSDY 12Pcs Metric Spanner Set Ring Open Ended Spanners CRV With Rack 8-19mm",
   "Fruit of the Loom Eversoft Fleece Elastic Bottom Sweatpants with Pockets, Relaxed Fit, Moisture Wicking, Breathable",
   "C5 8GB Lossless Bluetooth MP3 Music Player, Zinc Alloy Body,Rotary Controls,Wireless Connection,FM Radio,Voice Recorder",
   "Hair Gem Stamper Kit, Bling Hair Jewels for Girls Toys, Hair Styling Tool with Reusable Shining Diamonds, Birthday Gifts Toys for Girls Ages 3 4 5 6 8-12 (Red Pink)",
@@ -2699,7 +2700,8 @@
   "10Sets Fashion Flowers Heart Geometry Stainless Steel Earrings Necklace Set For Women Mix Style Trendy Jewelry Party Gifts",
   "MINI USB Rechargeable LED Flashlight Portable Tail Magnet Flashlight Super Bright Camping Lantern Side COB Emergency Light",
   "Digital Children Camera For Photography Mini Printer Portable Thermal Instant Print Photo Kids Camera 2.8inch HD Video Toy Gifts",
-  "33cm Full Body Solid Silicone Reborn Baby Doll Sleeping Newborn Realistic Baby Doll Handmade Collectible Toy Gift for Kids \ufeff"
+  "33cm Full Body Solid Silicone Reborn Baby Doll Sleeping Newborn Realistic Baby Doll Handmade Collectible Toy Gift for Kids \ufeff",
+  "Password Cracking Board Game - Family Decoding Challenge, a Brain-Logic Puzzle for Kids and Adults"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
