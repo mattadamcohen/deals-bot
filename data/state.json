@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 16
+  "2026-11-29": 17
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -201,6 +201,7 @@
   "balance stacking board games": "2026-11-23T15:01:13.989479+00:00",
   "baseus bass ep ultra": "2026-11-23T10:31:23.565832+00:00",
   "baseus eh nc anc": "2026-11-20T17:01:02.349362+00:00",
+  "baseus ep pro anc": "2026-11-29T10:47:21.722659+00:00",
   "baseus gan w desktop": "2026-11-22T18:45:55.848099+00:00",
   "baseus magnetic car phone": "2026-11-19T16:01:27.640245+00:00",
   "baseus mc pro ear": "2026-11-27T15:45:58.718298+00:00",
@@ -1335,7 +1336,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-29T09:18:58.545372+00:00",
- "last_post_at": "2026-11-29T10:15:52.669321+00:00",
+ "last_post_at": "2026-11-29T10:47:21.722522+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2463,6 +2464,7 @@
   "ali-1005008704761553": "2026-11-17T09:30:53.351970+00:00",
   "ali-1005008779230421": "2026-11-25T12:01:57.069555+00:00",
   "ali-1005008821131809": "2026-11-25T13:15:48.773340+00:00",
+  "ali-1005008870372901": "2026-11-29T10:47:21.686468+00:00",
   "ali-1005008892761342": "2026-11-27T13:16:22.689394+00:00",
   "ali-1005008893241017": "2026-11-25T06:45:51.385556+00:00",
   "ali-1005008979722815": "2026-11-18T13:01:51.316344+00:00",
@@ -2642,10 +2644,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "sporting-goods/3407731",
   "aliexpress/1119-1129 Black/Super Friday - Big Save",
   "toys-and-games",
-  "kitchen/510136"
+  "kitchen/510136",
+  "aliexpress/1119-1129 Black/Super Friday - Bestsellers"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2656,17 +2658,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "home",
   "kitchen",
   "tech",
   "home",
   "sport",
   "tech",
   "kids",
-  "kitchen"
+  "kitchen",
+  "tech"
  ],
  "recent_titles": [
-  "1pc Coffee Beans Vacuum Sealed Tank Household Glass Food Storage Tank For Moisture-proof Air Extraction Tea Storage TanK",
   "Nautica Men's Basic Crew Neck Fleece Sweatshirt",
   "Suction Cup Toy, Soft Throw Darts Set,Building Blocks Pop Sucker Toy,Fidget Toy for Kids,Parent-child Interactive Game",
   "SONOFF TRVZB Zigbee Thermostatic Radiator Valve Smart Home Heating Froest Protection eWeLink App Remote Control Works with Alexa Google Home",
@@ -2677,7 +2678,8 @@
   "Fruit of the Loom Eversoft Fleece Elastic Bottom Sweatpants with Pockets, Relaxed Fit, Moisture Wicking, Breathable",
   "C5 8GB Lossless Bluetooth MP3 Music Player, Zinc Alloy Body,Rotary Controls,Wireless Connection,FM Radio,Voice Recorder",
   "Hair Gem Stamper Kit, Bling Hair Jewels for Girls Toys, Hair Styling Tool with Reusable Shining Diamonds, Birthday Gifts Toys for Girls Ages 3 4 5 6 8-12 (Red Pink)",
-  "HydroJug Ease2o 32oz Insulated Water Bottle, Straw & Chug Lid, Brown Leopard"
+  "HydroJug Ease2o 32oz Insulated Water Bottle, Straw & Chug Lid, Brown Leopard",
+  "Baseus EP10 Pro ANC Earbuds Wireless Bluetooth 6.0 Earphones 50dB Realtime Adaptive Headphones 6 Mic Hi-Res LDAC IP55 Ear Buds"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2741,6 +2743,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 0,
  "tg_offset": 260136287
 }
