@@ -1,12 +1,13 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 5
+  "2026-11-29": 6
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
   "B01CYZHGC8": "2026-11-20T15:00:57.006955+00:00",
   "B01MZBTUOZ": "2026-11-22T05:04:10.388165+00:00",
+  "B07F6SYJCJ": "2026-11-29T07:01:33.782557+00:00",
   "B07WV49Q56": "2026-11-22T12:45:48.707561+00:00",
   "B0846KM4RB": "2026-11-18T19:04:43.016428+00:00",
   "B08XMHN6YW": "2026-11-22T17:45:47.029414+00:00",
@@ -450,6 +451,7 @@
   "music boxing machine for": "2026-11-19T05:30:57.619746+00:00",
   "n m gears inch": "2026-11-23T09:05:43.844086+00:00",
   "native aluminum-free deodorant for": "2026-11-20T14:01:00.195934+00:00",
+  "nautica basic crew neck": "2026-11-29T07:01:33.782562+00:00",
   "nautica quarter-zip sweater": "2026-11-18T19:04:43.016436+00:00",
   "needoh cloud pleaser slow": "2026-11-22T16:16:26.968771+00:00",
   "needoh fuzz ball smile": "2026-11-23T08:47:00.308445+00:00",
@@ -680,6 +682,7 @@
   "focus-brand-fashion-2026-11-27-17",
   "focus-brand-fashion-2026-11-27-9",
   "focus-brand-fashion-2026-11-28-17",
+  "focus-brand-fashion-2026-11-29-9",
   "focus-brand-tech-2026-11-26-15",
   "focus-brand-tech-2026-11-26-20",
   "focus-brand-tech-2026-11-27-10",
@@ -1303,7 +1306,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-29T05:04:32.732571+00:00",
- "last_post_at": "2026-11-29T06:15:46.838398+00:00",
+ "last_post_at": "2026-11-29T07:01:33.782237+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2128,6 +2131,7 @@
   "B07C86Y9XL": "2026-11-17T05:04:10.960401+00:00",
   "B07CMS5Q6P": "2026-11-16T10:34:58.515803+00:00",
   "B07D4RN9NH": "2026-11-14T20:17:43.829792+00:00",
+  "B07F6V4F8M": "2026-11-29T07:01:33.409591+00:00",
   "B07FPQZG6V": "2026-11-14T14:24:16.485982+00:00",
   "B07GB3NVN1": "2026-11-20T14:01:00.195902+00:00",
   "B07GQ8J4QX": "2026-11-15T05:46:42.354565+00:00",
@@ -2592,10 +2596,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/inflatable camping tent",
   "aliexpress/wireless earbuds",
   "aliexpress/outdoor string lights",
-  "aliexpress/glass food storage containers"
+  "aliexpress/glass food storage containers",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2606,17 +2610,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "home",
   "other",
   "tech",
   "kitchen",
   "sport",
   "tech",
   "home",
-  "kitchen"
+  "kitchen",
+  "other"
  ],
  "recent_titles": [
-  "New 3.5'' Video Baby Monitor Night Vision Security Cam 2.4G Mother Kid 2 Way Audio Talk Video Surveillance Cam With Temperature",
   "30M LED Fairy String Light Outdoor Birthday Party Light String G40 Patio Garden Light Clear Vintage Bulb Chain For Wedding Decor",
   "Friends City Street View House Summer Holiday Villa Castle Model Building Block Sets Figures DIY Bricks Toys for Kids Girls Gift",
   "Y7D LED H4 Bi Canbus Mini Lens 6000K High Low Beam Super Bright CSP Chips Auto Car Lamps HD Projector Lens LHD 12V 24V",
@@ -2627,7 +2630,8 @@
   "2026!Thicken Camping Mat Inflatable Mattress Sleeping Bed Tent Moisture-Proof Built-in Foot Pump Sleeping Pad with Pillow",
   "HTC NE79 Real Time Translation Earphone Bluetooth HiFi Music HD Call Noise Reduction Wireless Earbud LED Display With Mic",
   "Solar Bubble Balls Lamp String Lights Outdoor Water Drops Outdoor Waterproof Orb Christmas Lights Patio Holiday Party",
-  "1pc Coffee Beans Vacuum Sealed Tank Household Glass Food Storage Tank For Moisture-proof Air Extraction Tea Storage TanK"
+  "1pc Coffee Beans Vacuum Sealed Tank Household Glass Food Storage Tank For Moisture-proof Air Extraction Tea Storage TanK",
+  "Nautica Men's Basic Crew Neck Fleece Sweatshirt"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2691,6 +2695,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136284
 }
