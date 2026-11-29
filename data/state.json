@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 32
+  "2026-11-29": 33
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -23,6 +23,7 @@
   "B0B9WN3PFY": "2026-11-24T09:19:41.368315+00:00",
   "B0BGT8RYVC": "2026-11-24T10:01:08.455485+00:00",
   "B0BLXPNPQV": "2026-11-23T07:46:01.761914+00:00",
+  "B0BPMD7HR2": "2026-11-29T16:01:30.205914+00:00",
   "B0BVLDFF2S": "2026-11-16T11:31:03.848175+00:00",
   "B0C54VQ5R7": "2026-11-24T14:15:43.283632+00:00",
   "B0C5TZ5DYT": "2026-11-26T19:01:03.236946+00:00",
@@ -626,6 +627,7 @@
   "timemore basic mirror pour": "2026-11-23T17:46:20.002492+00:00",
   "tnce tuya wifi zigbee": "2026-11-27T07:15:48.525966+00:00",
   "tommy hilfiger classic zip": "2026-11-26T11:31:29.677543+00:00",
+  "tommy hilfiger ultra loft": "2026-11-29T16:01:30.205919+00:00",
   "toocki in- retractable cable": "2026-11-20T05:01:02.300781+00:00",
   "toocki w type c": "2026-11-28T15:34:18.638064+00:00",
   "toothbrush storage rack capacity": "2026-11-20T08:00:54.335447+00:00",
@@ -733,7 +735,8 @@
   "focus-brand-tech-2026-11-28-20",
   "focus-brand-tech-2026-11-29-10",
   "focus-brand-tech-2026-11-29-15",
-  "focus-kitchen-and-home-2026-11-29-16"
+  "focus-kitchen-and-home-2026-11-29-16",
+  "focus-men-s-brand-fashion-2026-11-29-18"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1132,6 +1135,12 @@
    "username": "",
    "via": "join"
   },
+  "7289059091": {
+   "at": "2026-11-29T16:00:51.065388+00:00",
+   "name": "\u05d0\u05d9\u05e6\u05d9\u05e7",
+   "username": "",
+   "via": "bot"
+  },
   "7753885054": {
    "at": "2026-11-22T16:05:29.652128+00:00",
    "name": "Matan",
@@ -1272,6 +1281,7 @@
   "https://t.me/+IB0QTwZALxtjNDQ8": "1139221366",
   "https://t.me/+QiOA6dkwD3NjOTE8": "1763719082",
   "https://t.me/+dlp8ho0hlLk0ZGNk": "8942957999",
+  "https://t.me/+g5yrj3BSuhNkZTY0": "7289059091",
   "https://t.me/+sE9ljVO-fQE5NmE0": "592787776"
  },
  "giveaway_refs": {
@@ -1298,6 +1308,10 @@
   "592787776": {
    "joined": [],
    "link": "https://t.me/+sE9ljVO-fQE5NmE0"
+  },
+  "7289059091": {
+   "joined": [],
+   "link": "https://t.me/+g5yrj3BSuhNkZTY0"
   },
   "8942957999": {
    "joined": [],
@@ -1381,11 +1395,12 @@
   "7049999019",
   "5265896351",
   "7057252430",
-  "616097983"
+  "616097983",
+  "7289059091"
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-29T13:49:01.071560+00:00",
- "last_post_at": "2026-11-29T15:46:11.526261+00:00",
+ "last_post_at": "2026-11-29T16:01:30.205584+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2234,6 +2249,7 @@
   "B07F6V4F8M": "2026-11-29T07:01:33.409591+00:00",
   "B07FPQZG6V": "2026-11-14T14:24:16.485982+00:00",
   "B07GB3NVN1": "2026-11-20T14:01:00.195902+00:00",
+  "B07GFPDQWB": "2026-11-29T16:01:30.075416+00:00",
   "B07GQ8J4QX": "2026-11-15T05:46:42.354565+00:00",
   "B07KWSNTQR": "2026-11-24T12:02:22.351155+00:00",
   "B07PBXXNCY": "2026-11-15T05:02:05.967654+00:00",
@@ -2725,10 +2741,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/fidget toy",
   "pick",
   "fashion/6358543011",
-  "toys-and-games"
+  "toys-and-games",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -2739,17 +2755,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "home",
   "fashion",
   "kids",
   "other",
   "fashion",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "MINI USB Rechargeable LED Flashlight Portable Tail Magnet Flashlight Super Bright Camping Lantern Side COB Emergency Light",
   "Digital Children Camera For Photography Mini Printer Portable Thermal Instant Print Photo Kids Camera 2.8inch HD Video Toy Gifts",
   "33cm Full Body Solid Silicone Reborn Baby Doll Sleeping Newborn Realistic Baby Doll Handmade Collectible Toy Gift for Kids \ufeff",
   "Password Cracking Board Game - Family Decoding Challenge, a Brain-Logic Puzzle for Kids and Adults",
@@ -2760,7 +2775,8 @@
   "Squishy Simulated Chocolate Squeeze Toy PU Soft and Slow Rebound Fidget Toys Stress Relief Toy Sensory Squeeze Toys for Adults",
   "Levi's Women's Cinch Baggy",
   "CHEETAH Gold Watches for Women with Small Vintage Bracelet, Rectangular Case Roman Dial",
-  "Horizon Group USA Slimygloop Gelli Gels, Kpop Demon Hunters Derpy"
+  "Horizon Group USA Slimygloop Gelli Gels, Kpop Demon Hunters Derpy",
+  "Tommy Hilfiger Men's Ultra Loft Lightweight Packable Puffer Jacket (Standard and Big & Tall)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2824,6 +2840,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
- "tg_offset": 260136291
+ "since_ali": 4,
+ "tg_offset": 260136293
 }
