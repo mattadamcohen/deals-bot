@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 25
+  "2026-11-29": 26
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -324,6 +324,7 @@
   "fntcase for iphone duo": "2026-11-24T17:49:35.767033+00:00",
   "fntcase for iphone pro": "2026-11-26T07:20:35.112618+00:00",
   "for iphone pro max": "2026-11-15T17:09:36.727958+00:00",
+  "for tineco floor one": "2026-11-29T13:30:51.966425+00:00",
   "fossil minimalist quartz stainless": "2026-11-16T18:16:27.065909+00:00",
   "fossil watch": "2026-11-25T05:04:43.329553+00:00",
   "friends city street view": "2026-11-28T19:15:51.336331+00:00",
@@ -1354,7 +1355,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-29T09:18:58.545372+00:00",
- "last_post_at": "2026-11-29T13:01:29.062483+00:00",
+ "last_post_at": "2026-11-29T13:30:51.966279+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2515,6 +2516,7 @@
   "ali-1005009494354327": "2026-11-23T10:45:57.335195+00:00",
   "ali-1005009508758842": "2026-11-24T15:01:21.128021+00:00",
   "ali-1005009522437194": "2026-11-17T15:31:26.822197+00:00",
+  "ali-1005009523711986": "2026-11-29T13:30:51.896735+00:00",
   "ali-1005009548888829": "2026-11-25T12:46:29.668968+00:00",
   "ali-1005009648930864": "2026-11-19T10:00:55.607269+00:00",
   "ali-1005009663596581": "2026-11-18T14:01:59.988171+00:00",
@@ -2670,10 +2672,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids thermal printer",
   "aliexpress/kids gift toy",
   "aliexpress/board game family",
-  "pick"
+  "pick",
+  "aliexpress/robot vacuum cleaner"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2684,17 +2686,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "home",
   "pets",
   "fashion",
   "sport",
   "tech",
   "home",
   "kids",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "C5 8GB Lossless Bluetooth MP3 Music Player, Zinc Alloy Body,Rotary Controls,Wireless Connection,FM Radio,Voice Recorder",
   "Hair Gem Stamper Kit, Bling Hair Jewels for Girls Toys, Hair Styling Tool with Reusable Shining Diamonds, Birthday Gifts Toys for Girls Ages 3 4 5 6 8-12 (Red Pink)",
   "HydroJug Ease2o 32oz Insulated Water Bottle, Straw & Chug Lid, Brown Leopard",
   "Baseus EP10 Pro ANC Earbuds Wireless Bluetooth 6.0 Earphones 50dB Realtime Adaptive Headphones 6 Mic Hi-Res LDAC IP55 Ear Buds",
@@ -2705,7 +2706,8 @@
   "Digital Children Camera For Photography Mini Printer Portable Thermal Instant Print Photo Kids Camera 2.8inch HD Video Toy Gifts",
   "33cm Full Body Solid Silicone Reborn Baby Doll Sleeping Newborn Realistic Baby Doll Handmade Collectible Toy Gift for Kids \ufeff",
   "Password Cracking Board Game - Family Decoding Challenge, a Brain-Logic Puzzle for Kids and Adults",
-  "8Bitdo Ultimate 2C Wired Controller for Windows PC and Android - Mint"
+  "8Bitdo Ultimate 2C Wired Controller for Windows PC and Android - Mint",
+  "For Tineco FLOOR ONE S3/ S5/Pro2/Combo/S7Pro All Series Cleaning Solution Robot Vacuum Cleaner Accessories Cleaning Agent Liquid"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2769,6 +2771,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136288
 }
