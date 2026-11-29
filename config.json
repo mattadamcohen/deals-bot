@@ -2980,6 +2980,39 @@
       "not_before": "2026-11-28T14:40:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-1128-headrest"
+    },
+    {
+      "store": "amazon",
+      "id": "B0DK4MWMFP",
+      "require": [],
+      "alt": [],
+      "url": "https://www.amazon.com/dp/B0DK4MWMFP",
+      "at": "2026-11-29T17:15:00+00:00",
+      "not_before": "2026-11-29T17:15:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1129-B0DK4MWMFP"
+    },
+    {
+      "store": "amazon",
+      "id": "B07BHKQ8SM",
+      "require": [],
+      "alt": [],
+      "url": "https://www.amazon.com/dp/B07BHKQ8SM",
+      "at": "2026-11-29T19:30:00+00:00",
+      "not_before": "2026-11-29T19:30:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1129-B07BHKQ8SM"
+    },
+    {
+      "store": "amazon",
+      "id": "B0D2TPRBSF",
+      "require": [],
+      "alt": [],
+      "url": "https://www.amazon.com/dp/B0D2TPRBSF",
+      "at": "2026-11-30T07:30:00+00:00",
+      "not_before": "2026-11-30T07:30:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1129-B0D2TPRBSF"
     }
   ],
   "giftbox_alternate": true,
