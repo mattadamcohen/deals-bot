@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 39
+  "2026-11-29": 40
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -297,6 +297,7 @@
   "d'addario ej d phosphor": "2026-11-15T06:33:10.994432+00:00",
   "ddpai dash cam n": "2026-11-22T07:45:46.251648+00:00",
   "denokin portable espresso coffee": "2026-11-21T06:01:01.176222+00:00",
+  "dewalt wireless brushless high-power": "2026-11-29T20:31:02.589218+00:00",
   "dickies loose fit double": "2026-11-25T19:46:12.927002+00:00",
   "digital camera p vedio": "2026-11-25T14:30:58.408646+00:00",
   "digital camera photography instant": "2026-11-18T07:30:53.023442+00:00",
@@ -1441,7 +1442,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-29T18:35:33.677900+00:00",
- "last_post_at": "2026-11-29T19:45:57.968925+00:00",
+ "last_post_at": "2026-11-29T20:31:02.589055+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2762,6 +2763,7 @@
   "ali-1005011971017841": "2026-11-21T06:31:24.886780+00:00",
   "ali-1005011991969247": "2026-11-21T12:00:55.872707+00:00",
   "ali-1005011993743447": "2026-11-20T10:01:05.738903+00:00",
+  "ali-1005012011151438": "2026-11-29T20:31:02.544038+00:00",
   "ali-1005012011159315": "2026-11-26T11:17:11.482043+00:00",
   "ali-1005012013972727": "2026-11-23T08:47:00.265977+00:00",
   "ali-1005012014144008": "2026-11-23T12:30:54.356825+00:00",
@@ -2838,10 +2840,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/travel neck pillow",
   "pick",
   "pick",
-  "aliexpress/1119-1129 Black/Super Friday - Bestsellers"
+  "aliexpress/1119-1129 Black/Super Friday - Bestsellers",
+  "aliexpress/cordless drill brushless"
  ],
  "recent_groups": [
   "sporting-goods",
@@ -2852,17 +2854,16 @@
   "automotive"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "other",
   "car",
   "fashion",
   "tech",
   "other",
-  "other"
+  "other",
+  "home"
  ],
  "recent_titles": [
-  "Lifewit 6 Pack Clothes Storage Bins with Lids, Foldable Blanket Storage Bags with Zippers, Clear Window and Reinforced Handles, Closet and Organization for Clothing, Sweater, Comforter, Bedding",
   "Squishy Simulated Chocolate Squeeze Toy PU Soft and Slow Rebound Fidget Toys Stress Relief Toy Sensory Squeeze Toys for Adults",
   "Levi's Women's Cinch Baggy",
   "CHEETAH Gold Watches for Women with Small Vintage Bracelet, Rectangular Case Roman Dial",
@@ -2873,7 +2874,8 @@
   "U-Shaped Neck Pillow Neck Support Slow Rebound Adjustable Travel Neck Pillow Washable Memory Foam Sleep Nap Pillows Travel Use",
   "Yamazaki Home Cable Management Box \u2013 Cord Organizer Box with Lid, Minimalist Cable Storage for Office, ABS Plastic",
   "Lee Men's Extreme Motion Athletic Taper Jean",
-  "Finish Power All in 1 - Pack of 5 Packs of 25+25 (250) Tablets or Pack of 2 Packs of 25+25 (100) Phosphate-Free Dishwasher Tablets, with Powerful Powerball to Remove the Most Difficult Grease Stains."
+  "Finish Power All in 1 - Pack of 5 Packs of 25+25 (250) Tablets or Pack of 2 Packs of 25+25 (100) Phosphate-Free Dishwasher Tablets, with Powerful Powerball to Remove the Most Difficult Grease Stains.",
+  "Dewalt Wireless Brushless High-Power Handheld Blower Turbo Fan Lightweight Design 20V Battery Leaf And Snow Sweeping Tool"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2943,5 +2945,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136297
+ "tg_offset": 260136298
 }
