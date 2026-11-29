@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 10
+  "2026-11-29": 11
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -201,6 +201,7 @@
   "baseus gan w desktop": "2026-11-22T18:45:55.848099+00:00",
   "baseus magnetic car phone": "2026-11-19T16:01:27.640245+00:00",
   "baseus mc pro ear": "2026-11-27T15:45:58.718298+00:00",
+  "baseus qi magnetic power": "2026-11-29T08:45:49.716590+00:00",
   "baseus security b outdoor": "2026-11-16T12:07:54.639367+00:00",
   "baseus w power bank": "2026-11-24T16:01:32.500546+00:00",
   "bath bombs for with": "2026-11-26T18:33:59.350521+00:00",
@@ -1325,7 +1326,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-29T05:04:32.732571+00:00",
- "last_post_at": "2026-11-29T08:31:03.379094+00:00",
+ "last_post_at": "2026-11-29T08:45:49.716484+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2403,6 +2404,7 @@
   "ali-1005007635097008": "2026-11-28T19:31:07.233247+00:00",
   "ali-1005007636147815": "2026-11-28T16:45:48.342551+00:00",
   "ali-1005007650509472": "2026-11-24T07:00:57.011408+00:00",
+  "ali-1005007663609627": "2026-11-29T08:45:49.461595+00:00",
   "ali-1005007668695524": "2026-11-16T12:07:54.554430+00:00",
   "ali-1005007676922245": "2026-11-23T11:45:50.743383+00:00",
   "ali-1005007781344048": "2026-11-28T20:19:41.780433+00:00",
@@ -2619,10 +2621,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/building blocks set",
   "aliexpress/1119-1129 Black/Super Friday - Big Save",
   "aliexpress/travel packing cubes",
-  "aliexpress/air fryer accessories"
+  "aliexpress/air fryer accessories",
+  "aliexpress/power bank"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2633,17 +2635,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "kitchen",
   "other",
   "kids",
   "tech",
   "home",
-  "kitchen"
+  "kitchen",
+  "tech"
  ],
  "recent_titles": [
-  "CROSSGUN Jet Turbo King Kong Jetfan Strong Fan Portable Handheld With LED Lighting Dust Elimination Computer Hurricane Storm X3",
   "Logitech G502hero Master Wired Gaming Mouse 502 Esports Machinery Eat Chicken Macro CS Programming Peripheral",
   "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean",
   "2026!Thicken Camping Mat Inflatable Mattress Sleeping Bed Tent Moisture-Proof Built-in Foot Pump Sleeping Pad with Pillow",
@@ -2654,7 +2655,8 @@
   "Suction Cup Toy, Soft Throw Darts Set,Building Blocks Pop Sucker Toy,Fidget Toy for Kids,Parent-child Interactive Game",
   "SONOFF TRVZB Zigbee Thermostatic Radiator Valve Smart Home Heating Froest Protection eWeLink App Remote Control Works with Alexa Google Home",
   "10/7 Pcs Set Travel Organizer Storage Bags Suitcase Packing Cubes Cases Portable Wardrobe Luggage Clothes Shoe Pouch Fold",
-  "10pcs Air Fryer Oven, Vertical Grill, Skewer Grill, Universal Accessories, Food Grade 304 Stainless Steel Special Baking Needle"
+  "10pcs Air Fryer Oven, Vertical Grill, Skewer Grill, Universal Accessories, Food Grade 304 Stainless Steel Special Baking Needle",
+  "Baseus Qi2 Magnetic Power Bank 10000mah 15W Wireless Charging 22.5W Wired Charge Qi2-Certified for iPhone 16 15 14 13 12 Pro Max"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
