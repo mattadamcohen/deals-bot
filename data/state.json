@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 28
+  "2026-11-29": 29
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -593,6 +593,7 @@
   "springrain wool blend pea": "2026-11-24T12:02:22.390821+00:00",
   "squeeze stress relief dumplings": "2026-11-23T19:00:57.069250+00:00",
   "squishy antistress duck fidgets": "2026-11-17T11:31:42.970864+00:00",
+  "squishy simulated chocolate squeeze": "2026-11-29T14:45:47.493039+00:00",
   "stackable tool box organizer": "2026-11-22T19:00:55.566215+00:00",
   "stainless steel can opener": "2026-11-16T07:01:27.354021+00:00",
   "stainless steel oil pot": "2026-11-19T09:30:56.971727+00:00",
@@ -1372,7 +1373,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-29T13:49:01.071560+00:00",
- "last_post_at": "2026-11-29T14:31:08.774934+00:00",
+ "last_post_at": "2026-11-29T14:45:47.492839+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2664,6 +2665,7 @@
   "ali-1005012655800023": "2026-11-21T14:30:53.629622+00:00",
   "ali-1005012736775484": "2026-11-18T10:31:15.994859+00:00",
   "ali-1005012756822033": "2026-11-21T19:30:55.863912+00:00",
+  "ali-1005012774641418": "2026-11-29T14:45:47.445824+00:00",
   "ali-1005012863295710": "2026-11-21T15:30:50.640872+00:00",
   "ali-1005012873002832": "2026-11-25T12:31:06.008110+00:00",
   "ali-1005012890022315": "2026-11-20T05:30:55.529521+00:00",
@@ -2708,10 +2710,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/robot vacuum cleaner",
   "aliexpress/travel packing cubes",
-  "pick"
+  "pick",
+  "aliexpress/fidget toy"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2722,17 +2724,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "sport",
   "tech",
   "home",
   "kids",
   "other",
   "tech",
   "home",
-  "fashion"
+  "fashion",
+  "kids"
  ],
  "recent_titles": [
-  "Baseus EP10 Pro ANC Earbuds Wireless Bluetooth 6.0 Earphones 50dB Realtime Adaptive Headphones 6 Mic Hi-Res LDAC IP55 Ear Buds",
   "Colorful Liquid Glass Crystal Mud Slime - Non-Stick Stress Relief Decompression Toy for Kids & Adults, Sensory Fidget Gift",
   "Transparent Window Cat Water Dispenser with Sensor 3.2L/108oz Super Quiet & Pets Auto Filter Stainless Steel Cats Water Fountain",
   "10Sets Fashion Flowers Heart Geometry Stainless Steel Earrings Necklace Set For Women Mix Style Trendy Jewelry Party Gifts",
@@ -2743,7 +2744,8 @@
   "8Bitdo Ultimate 2C Wired Controller for Windows PC and Android - Mint",
   "For Tineco FLOOR ONE S3/ S5/Pro2/Combo/S7Pro All Series Cleaning Solution Robot Vacuum Cleaner Accessories Cleaning Agent Liquid",
   "7-piece Set Travel Bag Organizer Clothes Luggage Travel Organizer Blanket Shoes Organizers Bag Suitcase Pouch Packing Cubes",
-  "Lifewit 6 Pack Clothes Storage Bins with Lids, Foldable Blanket Storage Bags with Zippers, Clear Window and Reinforced Handles, Closet and Organization for Clothing, Sweater, Comforter, Bedding"
+  "Lifewit 6 Pack Clothes Storage Bins with Lids, Foldable Blanket Storage Bags with Zippers, Clear Window and Reinforced Handles, Closet and Organization for Clothing, Sweater, Comforter, Bedding",
+  "Squishy Simulated Chocolate Squeeze Toy PU Soft and Slow Rebound Fidget Toys Stress Relief Toy Sensory Squeeze Toys for Adults"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2807,6 +2809,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136290
 }
