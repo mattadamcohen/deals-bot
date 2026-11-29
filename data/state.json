@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 7
+  "2026-11-29": 8
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -561,6 +561,7 @@
   "solar powered led motion": "2026-11-26T08:30:56.797303+00:00",
   "soloking gka baitcasting reel": "2026-11-24T14:30:56.365570+00:00",
   "sonoff sawf- p airguard": "2026-11-16T18:45:48.228424+00:00",
+  "sonoff trvzb zigbee thermostatic": "2026-11-29T07:30:54.157944+00:00",
   "space saving tier under": "2026-11-25T05:45:58.769227+00:00",
   "springrain wool blend pea": "2026-11-24T12:02:22.390821+00:00",
   "squeeze stress relief dumplings": "2026-11-23T19:00:57.069250+00:00",
@@ -1307,7 +1308,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-29T05:04:32.732571+00:00",
- "last_post_at": "2026-11-29T07:15:47.813722+00:00",
+ "last_post_at": "2026-11-29T07:30:54.157767+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2510,6 +2511,7 @@
   "ali-1005011632977549": "2026-11-20T10:30:48.778629+00:00",
   "ali-1005011696952939": "2026-11-15T20:15:52.261614+00:00",
   "ali-1005011752099805": "2026-11-24T07:45:43.637643+00:00",
+  "ali-1005011760800389": "2026-11-29T07:30:54.088290+00:00",
   "ali-1005011807734790": "2026-11-17T08:31:50.462150+00:00",
   "ali-1005011822737841": "2026-11-25T06:01:00.714647+00:00",
   "ali-1005011824570634": "2026-11-25T06:15:44.405638+00:00",
@@ -2598,10 +2600,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/outdoor string lights",
   "aliexpress/glass food storage containers",
   "pick",
-  "aliexpress/building blocks set"
+  "aliexpress/building blocks set",
+  "aliexpress/1119-1129 Black/Super Friday - Big Save"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2612,17 +2614,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "tech",
   "kitchen",
   "sport",
   "tech",
   "home",
   "kitchen",
   "other",
-  "kids"
+  "kids",
+  "tech"
  ],
  "recent_titles": [
-  "Friends City Street View House Summer Holiday Villa Castle Model Building Block Sets Figures DIY Bricks Toys for Kids Girls Gift",
   "Y7D LED H4 Bi Canbus Mini Lens 6000K High Low Beam Super Bright CSP Chips Auto Car Lamps HD Projector Lens LHD 12V 24V",
   "Makita DDF487 18V Lithium Brushless Hand Drill Driver Ergonomic Cordless Gear For Hardware Mounting Repairs",
   "CROSSGUN Jet Turbo King Kong Jetfan Strong Fan Portable Handheld With LED Lighting Dust Elimination Computer Hurricane Storm X3",
@@ -2633,7 +2634,8 @@
   "Solar Bubble Balls Lamp String Lights Outdoor Water Drops Outdoor Waterproof Orb Christmas Lights Patio Holiday Party",
   "1pc Coffee Beans Vacuum Sealed Tank Household Glass Food Storage Tank For Moisture-proof Air Extraction Tea Storage TanK",
   "Nautica Men's Basic Crew Neck Fleece Sweatshirt",
-  "Suction Cup Toy, Soft Throw Darts Set,Building Blocks Pop Sucker Toy,Fidget Toy for Kids,Parent-child Interactive Game"
+  "Suction Cup Toy, Soft Throw Darts Set,Building Blocks Pop Sucker Toy,Fidget Toy for Kids,Parent-child Interactive Game",
+  "SONOFF TRVZB Zigbee Thermostatic Radiator Valve Smart Home Heating Froest Protection eWeLink App Remote Control Works with Alexa Google Home"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
