@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 27
+  "2026-11-29": 28
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -99,6 +99,7 @@
   "B0G545PFB3": "2026-11-23T10:15:55.012442+00:00",
   "B0G55V7L24": "2026-11-23T06:15:47.071060+00:00",
   "B0G56435HQ": "2026-11-21T12:30:52.972413+00:00",
+  "B0G5V3BKR8": "2026-11-29T14:06:02.043630+00:00",
   "B0G7367QK9": "2026-11-25T09:34:09.659222+00:00",
   "B0G7Z963QL": "2026-11-20T14:01:00.195931+00:00",
   "B0G9171N1M": "2026-11-26T13:01:07.488111+00:00",
@@ -411,6 +412,7 @@
   "levi's cinch baggy": "2026-11-17T13:02:08.033568+00:00",
   "levi's ribcage straight full": "2026-11-28T15:01:17.892787+00:00",
   "levi's shaping wide-leg jeans": "2026-11-21T14:04:37.236250+00:00",
+  "lifewit clothes storage bins": "2026-11-29T14:06:02.043638+00:00",
   "lige smart watch women": "2026-11-23T16:01:20.845500+00:00",
   "lillusory cardigan for women": "2026-11-17T11:00:52.057190+00:00",
   "lisen retractable car charger": "2026-11-26T11:01:02.608207+00:00",
@@ -718,7 +720,8 @@
   "focus-brand-tech-2026-11-28-15",
   "focus-brand-tech-2026-11-28-20",
   "focus-brand-tech-2026-11-29-10",
-  "focus-brand-tech-2026-11-29-15"
+  "focus-brand-tech-2026-11-29-15",
+  "focus-kitchen-and-home-2026-11-29-16"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1356,7 +1359,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-29T13:49:01.071560+00:00",
- "last_post_at": "2026-11-29T13:49:06.815482+00:00",
+ "last_post_at": "2026-11-29T14:06:02.043160+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2244,6 +2247,7 @@
   "B09YPRWH1T": "2026-11-24T09:19:41.327488+00:00",
   "B09Z65PBXP": "2026-11-27T14:16:00.382246+00:00",
   "B09ZJDPFWT": "2026-11-26T07:01:06.737470+00:00",
+  "B09ZV2TX28": "2026-11-29T14:06:02.016122+00:00",
   "B0B1RWJ4QJ": "2026-11-23T18:04:28.402742+00:00",
   "B0B2RM68G2": "2026-11-20T13:01:28.290700+00:00",
   "B0B3HTQ4YT": "2026-11-27T12:31:05.205673+00:00",
@@ -2688,10 +2692,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/board game family",
   "pick",
   "aliexpress/robot vacuum cleaner",
-  "aliexpress/travel packing cubes"
+  "aliexpress/travel packing cubes",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2702,17 +2706,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "fashion",
   "sport",
   "tech",
   "home",
   "kids",
   "other",
   "tech",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "HydroJug Ease2o 32oz Insulated Water Bottle, Straw & Chug Lid, Brown Leopard",
   "Baseus EP10 Pro ANC Earbuds Wireless Bluetooth 6.0 Earphones 50dB Realtime Adaptive Headphones 6 Mic Hi-Res LDAC IP55 Ear Buds",
   "Colorful Liquid Glass Crystal Mud Slime - Non-Stick Stress Relief Decompression Toy for Kids & Adults, Sensory Fidget Gift",
   "Transparent Window Cat Water Dispenser with Sensor 3.2L/108oz Super Quiet & Pets Auto Filter Stainless Steel Cats Water Fountain",
@@ -2723,7 +2726,8 @@
   "Password Cracking Board Game - Family Decoding Challenge, a Brain-Logic Puzzle for Kids and Adults",
   "8Bitdo Ultimate 2C Wired Controller for Windows PC and Android - Mint",
   "For Tineco FLOOR ONE S3/ S5/Pro2/Combo/S7Pro All Series Cleaning Solution Robot Vacuum Cleaner Accessories Cleaning Agent Liquid",
-  "7-piece Set Travel Bag Organizer Clothes Luggage Travel Organizer Blanket Shoes Organizers Bag Suitcase Pouch Packing Cubes"
+  "7-piece Set Travel Bag Organizer Clothes Luggage Travel Organizer Blanket Shoes Organizers Bag Suitcase Pouch Packing Cubes",
+  "Lifewit 6 Pack Clothes Storage Bins with Lids, Foldable Blanket Storage Bags with Zippers, Clear Window and Reinforced Handles, Closet and Organization for Clothing, Sweater, Comforter, Bedding"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2787,6 +2791,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136288
 }
