@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B0D1XLNWP2",
-  "title": "UGREEN Revodok Pro USB-C Hub 6 in 1 10Gbps 4K 60Hz HDMI",
-  "title_he": "UGREEN Revodok Pro USB-C Hub 6 ב-1 10Gbps 4K 60Hz HDMI",
-  "price": "$15.33",
-  "was": "$21.99",
-  "discount": "30%",
-  "rating": "4.4",
-  "reviews": "8,750",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1294,
-  "image": "https://m.media-amazon.com/images/I/71hssMEEk+L._AC_SL1500_.jpg",
-  "variant": 506,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1294,
-   1295,
-   1296
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/e391bffd-57b0-4028-bab5-09dbde536568/default.jobtemplate.mp4.480.mp4",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-11-27T13:01:55.190714+00:00"
- },
- {
   "asin": "ali-1005008892761342",
   "title": "1310 PCS Racing Car Building Blocks Set, 1:14 Scale Technical Sports Vehicle Model Kit for Adults, Assembly Toys Birthday Gifts",
   "title_he": "סט אבני בניין לרכב מירוץ 1310 יחידות, ערכת דגם רכב ספורט טכני בקנה מידה 1:14 למבוגרים, צעצועי הרכבה מתנות ליום הולדת",
@@ -1158,5 +1129,34 @@
   "category_en": "Top brands",
   "category_he": "מותגים מובילים",
   "posted_at": "2026-11-28T20:45:52.010027+00:00"
+ },
+ {
+  "asin": "B0DF472VMZ",
+  "title": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean",
+  "title_he": "Owala SmoothSip סליידר מבודד מפלדת אל חלד כוס קפה קר לשימוש חוזר, ספל קפה חם לטיולים, ללא BPA 12 אונקיות,...",
+  "price": "$26.09",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "16,505",
+  "rank": 3,
+  "source": "bestsellers",
+  "message_id": 1414,
+  "image": "https://m.media-amazon.com/images/I/311JdFvhtVL._AC_SL1200_.jpg",
+  "variant": 624,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1414,
+   1415,
+   1416
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/346bfdf8-0dcc-46ae-bed9-8a82c6a01cd4.mp4/productVideoOptimized.mp4",
+  "category_slug": "kitchen/510136",
+  "category_en": "Kitchen Storage & Organization",
+  "category_he": "אחסון וסידור למטבח",
+  "posted_at": "2026-11-29T05:04:36.420681+00:00"
  }
 ]
