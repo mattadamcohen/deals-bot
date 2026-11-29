@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 29
+  "2026-11-29": 30
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -58,7 +58,7 @@
   "B0DF6HJYVW": "2026-11-20T14:01:00.195999+00:00",
   "B0DH6N3VQL": "2026-11-26T16:31:05.011322+00:00",
   "B0DHTRP7XV": "2026-11-16T05:34:38.382997+00:00",
-  "B0DJWRLJMD": "2026-11-17T13:02:08.033558+00:00",
+  "B0DJWRLJMD": "2026-11-29T15:01:21.018484+00:00",
   "B0DJWTCSML": "2026-11-23T07:01:06.831765+00:00",
   "B0DKP41HGB": "2026-11-28T14:14:12.465771+00:00",
   "B0DMNRG4X8": "2026-11-26T20:15:51.955042+00:00",
@@ -413,7 +413,7 @@
   "lesown portable gaming monitor": "2026-11-21T18:00:54.879853+00:00",
   "letsjoli jelly bras for": "2026-11-17T16:01:58.139179+00:00",
   "level massage gun fascia": "2026-11-23T05:45:47.881494+00:00",
-  "levi's cinch baggy": "2026-11-17T13:02:08.033568+00:00",
+  "levi's cinch baggy": "2026-11-29T15:01:21.018493+00:00",
   "levi's ribcage straight full": "2026-11-28T15:01:17.892787+00:00",
   "levi's shaping wide-leg jeans": "2026-11-21T14:04:37.236250+00:00",
   "lifewit clothes storage bins": "2026-11-29T14:06:02.043638+00:00",
@@ -718,6 +718,7 @@
   "focus-brand-fashion-2026-11-27-9",
   "focus-brand-fashion-2026-11-28-17",
   "focus-brand-fashion-2026-11-29-13",
+  "focus-brand-fashion-2026-11-29-17",
   "focus-brand-fashion-2026-11-29-9",
   "focus-brand-tech-2026-11-26-15",
   "focus-brand-tech-2026-11-26-20",
@@ -992,6 +993,12 @@
   "6050563934": {
    "at": "2026-11-22T16:05:06.223124+00:00",
    "name": "Eran",
+   "username": "",
+   "via": "join"
+  },
+  "616097983": {
+   "at": "2026-11-29T15:00:50.997588+00:00",
+   "name": "L",
    "username": "",
    "via": "join"
   },
@@ -1369,11 +1376,12 @@
   "6193033103",
   "7049999019",
   "5265896351",
-  "7057252430"
+  "7057252430",
+  "616097983"
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-29T13:49:01.071560+00:00",
- "last_post_at": "2026-11-29T14:45:47.492839+00:00",
+ "last_post_at": "2026-11-29T15:01:21.018054+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2317,6 +2325,7 @@
   "B0DF472VMZ": "2026-11-29T05:04:36.402197+00:00",
   "B0DGPSZVW3": "2026-11-21T12:30:52.946948+00:00",
   "B0DJWNZFMN": "2026-11-21T14:04:37.205457+00:00",
+  "B0DJWPP9VN": "2026-11-29T15:01:20.995733+00:00",
   "B0DJWPSST4": "2026-11-17T13:02:07.939021+00:00",
   "B0DK4Y2YP3": "2026-11-22T15:19:53.142312+00:00",
   "B0DKP41HGB": "2026-11-28T14:14:12.441649+00:00",
@@ -2710,10 +2719,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/robot vacuum cleaner",
   "aliexpress/travel packing cubes",
   "pick",
-  "aliexpress/fidget toy"
+  "aliexpress/fidget toy",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2724,17 +2733,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "kids",
   "other",
   "tech",
   "home",
   "fashion",
-  "kids"
+  "kids",
+  "other"
  ],
  "recent_titles": [
-  "Colorful Liquid Glass Crystal Mud Slime - Non-Stick Stress Relief Decompression Toy for Kids & Adults, Sensory Fidget Gift",
   "Transparent Window Cat Water Dispenser with Sensor 3.2L/108oz Super Quiet & Pets Auto Filter Stainless Steel Cats Water Fountain",
   "10Sets Fashion Flowers Heart Geometry Stainless Steel Earrings Necklace Set For Women Mix Style Trendy Jewelry Party Gifts",
   "MINI USB Rechargeable LED Flashlight Portable Tail Magnet Flashlight Super Bright Camping Lantern Side COB Emergency Light",
@@ -2745,7 +2753,8 @@
   "For Tineco FLOOR ONE S3/ S5/Pro2/Combo/S7Pro All Series Cleaning Solution Robot Vacuum Cleaner Accessories Cleaning Agent Liquid",
   "7-piece Set Travel Bag Organizer Clothes Luggage Travel Organizer Blanket Shoes Organizers Bag Suitcase Pouch Packing Cubes",
   "Lifewit 6 Pack Clothes Storage Bins with Lids, Foldable Blanket Storage Bags with Zippers, Clear Window and Reinforced Handles, Closet and Organization for Clothing, Sweater, Comforter, Bedding",
-  "Squishy Simulated Chocolate Squeeze Toy PU Soft and Slow Rebound Fidget Toys Stress Relief Toy Sensory Squeeze Toys for Adults"
+  "Squishy Simulated Chocolate Squeeze Toy PU Soft and Slow Rebound Fidget Toys Stress Relief Toy Sensory Squeeze Toys for Adults",
+  "Levi's Women's Cinch Baggy"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2809,6 +2818,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136290
+ "since_ali": 1,
+ "tg_offset": 260136291
 }
