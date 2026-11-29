@@ -833,6 +833,10 @@ def ali_ok(p, official=False):
         return False
     if blocked(p.get("product_title")):
         return False
+    if CONFIG.get("ali_only_block") and re.search(CONFIG["ali_only_block"], p.get("product_title") or "", re.I):
+        return False  # Matt, Nov 29: less niche AliExpress stuff (creams, slime, jewelry, refills)
+    if re.search(r"(?i)beauty|health|jewelry|hair extension|wigs", cats):
+        return False
     if is_clothing(p.get("product_title")) or re.search(r"(?i)apparel|clothing|underwear|sleepwear", cats):
         return False  # Matt, Nov 28: no clothing from AliExpress, only branded clothing from Amazon
     if CONFIG.get("ali_niche_block") and re.search(CONFIG["ali_niche_block"], (p.get("product_title") or "").lower()):
