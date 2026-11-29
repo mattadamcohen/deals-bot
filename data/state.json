@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 24
+  "2026-11-29": 25
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -34,6 +34,7 @@
   "B0CHX77XKK": "2026-11-29T09:19:04.751519+00:00",
   "B0CL9KDMYD": "2026-11-24T12:02:22.390815+00:00",
   "B0CLGS21T3": "2026-11-21T17:00:59.384628+00:00",
+  "B0CLP7HXJ2": "2026-11-29T13:01:29.062788+00:00",
   "B0CS1ZBFXR": "2026-11-25T16:45:53.588873+00:00",
   "B0CTCKXB2P": "2026-11-26T20:45:51.242363+00:00",
   "B0CTL2PTWK": "2026-11-25T19:01:09.425942+00:00",
@@ -220,6 +221,7 @@
   "biodance bio-collagen real deep": "2026-11-20T13:01:28.306052+00:00",
   "biodance hydrogel eye patches": "2026-11-20T17:31:34.862466+00:00",
   "bitdo m g wireless": "2026-11-20T19:30:59.986978+00:00",
+  "bitdo ultimate c wired": "2026-11-29T13:01:29.062794+00:00",
   "bitdo ultimate wireless gaming": "2026-11-23T18:31:29.504024+00:00",
   "body hair pubic hair": "2026-11-19T06:01:02.150321+00:00",
   "boka toothpaste": "2026-11-22T09:15:55.387262+00:00",
@@ -713,7 +715,8 @@
   "focus-brand-tech-2026-11-27-20",
   "focus-brand-tech-2026-11-28-15",
   "focus-brand-tech-2026-11-28-20",
-  "focus-brand-tech-2026-11-29-10"
+  "focus-brand-tech-2026-11-29-10",
+  "focus-brand-tech-2026-11-29-15"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1351,7 +1354,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-29T09:18:58.545372+00:00",
- "last_post_at": "2026-11-29T12:45:53.540396+00:00",
+ "last_post_at": "2026-11-29T13:01:29.062483+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2268,6 +2271,7 @@
   "B0D2ZWXRT7": "2026-11-27T16:00:59.500528+00:00",
   "B0D3692N4F": "2026-11-25T19:46:12.908778+00:00",
   "B0D4215HCX": "2026-11-26T11:01:02.567115+00:00",
+  "B0D6BH6RXN": "2026-11-29T13:01:29.042453+00:00",
   "B0D8FJVTBG": "2026-11-15T16:02:05.882080+00:00",
   "B0D8HYLBFS": "2026-11-19T05:30:57.561688+00:00",
   "B0D9RPX853": "2026-11-17T19:46:09.833335+00:00",
@@ -2666,10 +2670,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/camping lantern",
   "aliexpress/kids thermal printer",
   "aliexpress/kids gift toy",
-  "aliexpress/board game family"
+  "aliexpress/board game family",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2680,17 +2684,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "pets",
   "fashion",
   "sport",
   "tech",
   "home",
-  "kids"
+  "kids",
+  "other"
  ],
  "recent_titles": [
-  "Fruit of the Loom Eversoft Fleece Elastic Bottom Sweatpants with Pockets, Relaxed Fit, Moisture Wicking, Breathable",
   "C5 8GB Lossless Bluetooth MP3 Music Player, Zinc Alloy Body,Rotary Controls,Wireless Connection,FM Radio,Voice Recorder",
   "Hair Gem Stamper Kit, Bling Hair Jewels for Girls Toys, Hair Styling Tool with Reusable Shining Diamonds, Birthday Gifts Toys for Girls Ages 3 4 5 6 8-12 (Red Pink)",
   "HydroJug Ease2o 32oz Insulated Water Bottle, Straw & Chug Lid, Brown Leopard",
@@ -2701,7 +2704,8 @@
   "MINI USB Rechargeable LED Flashlight Portable Tail Magnet Flashlight Super Bright Camping Lantern Side COB Emergency Light",
   "Digital Children Camera For Photography Mini Printer Portable Thermal Instant Print Photo Kids Camera 2.8inch HD Video Toy Gifts",
   "33cm Full Body Solid Silicone Reborn Baby Doll Sleeping Newborn Realistic Baby Doll Handmade Collectible Toy Gift for Kids \ufeff",
-  "Password Cracking Board Game - Family Decoding Challenge, a Brain-Logic Puzzle for Kids and Adults"
+  "Password Cracking Board Game - Family Decoding Challenge, a Brain-Logic Puzzle for Kids and Adults",
+  "8Bitdo Ultimate 2C Wired Controller for Windows PC and Android - Mint"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2765,6 +2769,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136288
 }

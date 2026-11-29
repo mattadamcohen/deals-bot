@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B08DXRDBTF",
-  "title": "Guess Women's Loven Sneaker",
-  "title_he": "Guess Women's Loven Sneaker",
-  "price": "$32.50",
-  "was": "$65.00",
-  "discount": "50%",
-  "rating": "4.6",
-  "reviews": "39,183",
-  "rank": 30,
-  "source": "bestsellers",
-  "message_id": 1366,
-  "image": "https://m.media-amazon.com/images/I/61-2ap5dmJL._AC_SL1500_.jpg",
-  "variant": 676,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1366,
-   1367,
-   1368
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/5660bf5e-0bcb-47ba-87e4-b5e8caf6853b/default.jobtemplate.mp4.480.mp4",
-  "category_slug": "fashion/679337011",
-  "category_en": "Women's Shoes",
-  "category_he": "נעלי נשים",
-  "posted_at": "2026-11-28T16:04:35.408459+00:00"
- },
- {
   "asin": "ali-1005012526980987",
   "title": "Schylling Nee Doh Soft Maltose Drop Pinch Squishy Toy Sensory Fidget Stress Relief Surprise Blind Box Present",
   "title_he": "Schylling Nee Doh Soft Maltose Drop Pinch Squishy Toy Sensory Fidget Stress Relief Surprise Blind Box Present",
@@ -1157,5 +1128,30 @@
   "category_en": "Kids toys",
   "category_he": "צעצועים לילדים",
   "posted_at": "2026-11-29T12:45:53.538097+00:00"
+ },
+ {
+  "asin": "B0D6BH6RXN",
+  "title": "8Bitdo Ultimate 2C Wired Controller for Windows PC and Android - Mint",
+  "title_he": "בקר קווי 8Bitdo Ultimate 2C למחשב Windows ו-Android - Mint",
+  "price": "$15.99",
+  "was": "$19.99",
+  "discount": "20%",
+  "rating": "4.6",
+  "reviews": "614",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1485,
+  "image": "https://m.media-amazon.com/images/I/61qJKhzngiL._SL1500_.jpg",
+  "variant": 304,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-11-29T13:01:29.060490+00:00"
  }
 ]
