@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 11
+  "2026-11-29": 12
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -343,6 +343,7 @@
   "happy nuts comfort cream": "2026-11-25T16:45:53.588879+00:00",
   "haylou watch s gps": "2026-11-26T06:15:58.985706+00:00",
   "herd mentality board game": "2026-11-25T15:30:57.727908+00:00",
+  "horusdy metric spanner set": "2026-11-29T09:02:34.174866+00:00",
   "hot cute assorted squishy": "2026-11-19T09:01:16.698013+00:00",
   "hot cute giant chick": "2026-11-16T05:01:11.791929+00:00",
   "hot glitter dumpling squishy": "2026-11-22T20:30:52.517048+00:00",
@@ -677,6 +678,7 @@
   "focus-2026-11-27-11",
   "focus-2026-11-27-19",
   "focus-2026-11-28-19",
+  "focus-2026-11-29-11",
   "focus-brand-fashion-2026-11-25-13",
   "focus-brand-fashion-2026-11-25-17",
   "focus-brand-fashion-2026-11-25-9",
@@ -1326,7 +1328,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-29T05:04:32.732571+00:00",
- "last_post_at": "2026-11-29T08:45:49.716484+00:00",
+ "last_post_at": "2026-11-29T09:02:34.174741+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2424,6 +2426,7 @@
   "ali-1005008077374870": "2026-11-17T17:31:56.422745+00:00",
   "ali-1005008077423934": "2026-11-27T08:31:00.908812+00:00",
   "ali-1005008129487750": "2026-11-23T05:00:55.466868+00:00",
+  "ali-1005008135475553": "2026-11-29T09:02:34.103579+00:00",
   "ali-1005008144823603": "2026-11-22T16:46:12.818000+00:00",
   "ali-1005008226452050": "2026-11-21T05:31:25.446745+00:00",
   "ali-1005008352874066": "2026-11-27T14:31:00.338732+00:00",
@@ -2621,10 +2624,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/1119-1129 Black/Super Friday - Big Save",
   "aliexpress/travel packing cubes",
   "aliexpress/air fryer accessories",
-  "aliexpress/power bank"
+  "aliexpress/power bank",
+  "aliexpress/tool set home"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2635,17 +2638,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "home",
   "kitchen",
   "other",
   "kids",
   "tech",
   "home",
   "kitchen",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "Logitech G502hero Master Wired Gaming Mouse 502 Esports Machinery Eat Chicken Macro CS Programming Peripheral",
   "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean",
   "2026!Thicken Camping Mat Inflatable Mattress Sleeping Bed Tent Moisture-Proof Built-in Foot Pump Sleeping Pad with Pillow",
   "HTC NE79 Real Time Translation Earphone Bluetooth HiFi Music HD Call Noise Reduction Wireless Earbud LED Display With Mic",
@@ -2656,7 +2658,8 @@
   "SONOFF TRVZB Zigbee Thermostatic Radiator Valve Smart Home Heating Froest Protection eWeLink App Remote Control Works with Alexa Google Home",
   "10/7 Pcs Set Travel Organizer Storage Bags Suitcase Packing Cubes Cases Portable Wardrobe Luggage Clothes Shoe Pouch Fold",
   "10pcs Air Fryer Oven, Vertical Grill, Skewer Grill, Universal Accessories, Food Grade 304 Stainless Steel Special Baking Needle",
-  "Baseus Qi2 Magnetic Power Bank 10000mah 15W Wireless Charging 22.5W Wired Charge Qi2-Certified for iPhone 16 15 14 13 12 Pro Max"
+  "Baseus Qi2 Magnetic Power Bank 10000mah 15W Wireless Charging 22.5W Wired Charge Qi2-Certified for iPhone 16 15 14 13 12 Pro Max",
+  "HORUSDY 12Pcs Metric Spanner Set Ring Open Ended Spanners CRV With Rack 8-19mm"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
