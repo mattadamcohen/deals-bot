@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B0GCQT9FL6",
-  "title": "POLO RALPH LAUREN Classic Fit Soft Cotton Polo Shirt",
-  "title_he": "POLO RALPH LAUREN חולצת פולו מכותנה רכה בהתאמה קלאסית",
-  "price": "$109.99",
-  "was": "$118.00",
-  "discount": "7%",
-  "rating": "4.3",
-  "reviews": "77",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1318,
-  "image": "https://m.media-amazon.com/images/I/71uWuzUOXpL._AC_SL1500_.jpg",
-  "variant": 675,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1318,
-   1319,
-   1320
-  ],
-  "coupon": "",
-  "video": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-11-27T15:31:22.377563+00:00"
- },
- {
   "asin": "ali-1005009338441815",
   "title": "Baseus MC1 Pro Ear Clip Wireless Earphones Bluetooth 6.0 Hi-Res Ultra Open Earbuds earrings 4-Mic ENC Clip on ear buds Headphone",
   "title_he": "Baseus MC1 Pro אוזניות אלחוטיות אוזניות Bluetooth 6.0 Hi-Res Ultra Open אוזניות עגילי 4-Mic ENC קליפס על אוזניות אוזניות אוזניות",
@@ -1158,5 +1129,34 @@
   "category_en": "AliExpress sale",
   "category_he": "מבצע אליאקספרס",
   "posted_at": "2026-11-29T07:30:54.155359+00:00"
+ },
+ {
+  "asin": "ali-1005013266302236",
+  "title": "10/7 Pcs Set Travel Organizer Storage Bags Suitcase Packing Cubes Cases Portable Wardrobe Luggage Clothes Shoe Pouch Fold",
+  "title_he": "10/7 יחידות סט ארגונית נסיעות שקיות אחסון מזוודה אריזת קוביות מארזים ארון בגדים נייד מטען בגדי נעליים קיפול",
+  "price": "$10.05",
+  "was": "$20.20",
+  "discount": "50%",
+  "rating": "98.0%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 1438,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S42c3fb7a766f4ccfaa4e7b0329c7b1d3o.png",
+  "variant": 965,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kHredXcEOjcwLRojhiPrE1FbI6WvWH41JMvpZ9hog7WjlKyAkNOPiTsbaJUFHSCwXxRIzcSRj3rMHqs3zh7YTIMmojMGI4f1NKyxChYzxPNLzPhpUP1TAEAjH9WGuUeievQ1d9ecOE8g7g2s4W34o3pD5cBOiGJP4c6JwIITxYN0DPG5PNooElwUZdt6aDVPMvnxm4bqk2CXAb7s7nhPTNAyg5fOjXea1dn8UAHEI186j0SlJxd5Frd2ME1Go0rg1lXRPudJKntn0fBViCTC5oGNJSIMEp3cMDWnkaBaFmpwk5RaPXOsWZZ9bsQelqbKUHMmEst65BRwwR6eMMyTi7ty67pmzE9WdVQfXivAEdcKu71H5qqxdaagtBey8pfKhQ4U5FerMgtHoYK5aR8bJPXbn4o1Cp5itT4i4x40IXTldYaGb7fk7Bt38h1dVi4sWIPvxFWnY5fubGPSNXIcDkim2XGr2GurJilaL3jRpwDwRtpkV8THm9N58lvesFGFT3Ghvj6MNoQzT7VRddcYEDGHzv14PUb9nYrccJvdgaEgRpFQPqBcebaRy3DGt61YSiLwCxfySTxYtQu1KLQG2eONrQLRaiP94jsprsFRkNjIvUU7z5PSeYN6VXBBnchgRBOSPUi2ggKC6bzOFrpB58HjtgDjD7jxq1kzoMarHuOpOgGFiEarSQ7du2Yqe4uKJUlz9oDe13Ali",
+  "sold": "3,000",
+  "album_ids": [
+   1438,
+   1439,
+   1440
+  ],
+  "coupon": "",
+  "video": "",
+  "category_slug": "aliexpress/travel packing cubes",
+  "category_en": "Home storage",
+  "category_he": "אחסון לבית",
+  "posted_at": "2026-11-29T08:16:13.000603+00:00"
  }
 ]
