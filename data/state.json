@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-29": 18
+  "2026-11-29": 19
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -614,6 +614,7 @@
   "touch dimmable pcb led": "2026-11-26T13:46:26.037257+00:00",
   "toylinx x-wing space fighter": "2026-11-25T19:15:50.202678+00:00",
   "transparent storage box": "2026-11-24T16:31:01.682228+00:00",
+  "transparent window cat water": "2026-11-29T11:31:00.329452+00:00",
   "trendy queen fall fashion": "2026-11-16T15:04:51.206825+00:00",
   "trendy queen hoodies oversized": "2026-11-22T06:08:59.423270+00:00",
   "trendy queen oversized cable": "2026-11-17T19:46:09.918290+00:00",
@@ -1338,7 +1339,7 @@
  ],
  "last_bundle_day": "2026-11-23",
  "last_harvest_at": "2026-11-29T09:18:58.545372+00:00",
- "last_post_at": "2026-11-29T11:15:54.776016+00:00",
+ "last_post_at": "2026-11-29T11:31:00.329354+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2525,6 +2526,7 @@
   "ali-1005010332506017": "2026-11-24T10:15:56.623186+00:00",
   "ali-1005010348397664": "2026-11-20T09:30:51.498552+00:00",
   "ali-1005010376439460": "2026-11-27T05:01:01.073241+00:00",
+  "ali-1005010406777380": "2026-11-29T11:31:00.278812+00:00",
   "ali-1005010413999288": "2026-11-28T18:31:04.233507+00:00",
   "ali-1005010425273195": "2026-11-17T11:31:42.914902+00:00",
   "ali-1005010462727340": "2026-11-16T14:16:40.484488+00:00",
@@ -2647,10 +2649,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "toys-and-games",
   "kitchen/510136",
   "aliexpress/1119-1129 Black/Super Friday - Bestsellers",
-  "aliexpress/kids gift toy"
+  "aliexpress/kids gift toy",
+  "aliexpress/automatic pet feeder"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2661,17 +2663,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "sport",
   "tech",
   "kids",
   "kitchen",
   "tech",
-  "home"
+  "home",
+  "pets"
  ],
  "recent_titles": [
-  "Suction Cup Toy, Soft Throw Darts Set,Building Blocks Pop Sucker Toy,Fidget Toy for Kids,Parent-child Interactive Game",
   "SONOFF TRVZB Zigbee Thermostatic Radiator Valve Smart Home Heating Froest Protection eWeLink App Remote Control Works with Alexa Google Home",
   "10/7 Pcs Set Travel Organizer Storage Bags Suitcase Packing Cubes Cases Portable Wardrobe Luggage Clothes Shoe Pouch Fold",
   "10pcs Air Fryer Oven, Vertical Grill, Skewer Grill, Universal Accessories, Food Grade 304 Stainless Steel Special Baking Needle",
@@ -2682,7 +2683,8 @@
   "Hair Gem Stamper Kit, Bling Hair Jewels for Girls Toys, Hair Styling Tool with Reusable Shining Diamonds, Birthday Gifts Toys for Girls Ages 3 4 5 6 8-12 (Red Pink)",
   "HydroJug Ease2o 32oz Insulated Water Bottle, Straw & Chug Lid, Brown Leopard",
   "Baseus EP10 Pro ANC Earbuds Wireless Bluetooth 6.0 Earphones 50dB Realtime Adaptive Headphones 6 Mic Hi-Res LDAC IP55 Ear Buds",
-  "Colorful Liquid Glass Crystal Mud Slime - Non-Stick Stress Relief Decompression Toy for Kids & Adults, Sensory Fidget Gift"
+  "Colorful Liquid Glass Crystal Mud Slime - Non-Stick Stress Relief Decompression Toy for Kids & Adults, Sensory Fidget Gift",
+  "Transparent Window Cat Water Dispenser with Sensor 3.2L/108oz Super Quiet & Pets Auto Filter Stainless Steel Cats Water Fountain"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
