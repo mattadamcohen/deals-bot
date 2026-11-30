@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-30": 18
+  "2026-11-30": 19
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -112,6 +112,7 @@
   "B0G55V7L24": "2026-11-23T06:15:47.071060+00:00",
   "B0G56435HQ": "2026-11-21T12:30:52.972413+00:00",
   "B0G5V3BKR8": "2026-11-29T14:06:02.043630+00:00",
+  "B0G6DGFB49": "2026-11-30T11:30:50.569973+00:00",
   "B0G7367QK9": "2026-11-25T09:34:09.659222+00:00",
   "B0G7Z963QL": "2026-11-20T14:01:00.195931+00:00",
   "B0G9171N1M": "2026-11-26T13:01:07.488111+00:00",
@@ -428,6 +429,7 @@
   "kid picture guessing board": "2026-11-22T13:45:48.670233+00:00",
   "king pillow cases set": "2026-11-16T12:46:27.821701+00:00",
   "kitchen faucet splash pad": "2026-11-26T16:45:45.998440+00:00",
+  "kitchenaid classic multifunction can": "2026-11-30T11:30:50.569977+00:00",
   "komery k digital camera": "2026-11-20T13:30:48.387965+00:00",
   "kriddo toddler balance bike": "2026-11-27T14:16:00.485973+00:00",
   "laneige lip sleeping mask": "2026-11-24T14:45:49.614884+00:00",
@@ -1476,7 +1478,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-30T07:48:57.613660+00:00",
- "last_post_at": "2026-11-30T11:16:30.663353+00:00",
+ "last_post_at": "2026-11-30T11:30:50.569888+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2390,6 +2392,7 @@
   "B07XXSYLL8": "2026-11-21T05:04:19.807607+00:00",
   "B07YH1LS87": "2026-11-27T10:45:46.005211+00:00",
   "B07YH1SJ8V": "2026-11-17T08:01:21.499158+00:00",
+  "B07YP2VH4B": "2026-11-30T11:30:50.509777+00:00",
   "B07ZSWRKZY": "2026-11-14T19:32:53.716210+00:00",
   "B0815BLNX1": "2026-11-23T13:49:08.963889+00:00",
   "B082PN4X5J": "2026-11-19T06:34:11.167876+00:00",
@@ -2893,31 +2896,30 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/solar string lights outdoor",
   "pick",
-  "pick"
+  "pick",
+  "kitchen"
  ],
  "recent_groups": [
-  "kitchen",
   "fashion",
   "toys-and-games",
   "automotive",
   "sporting-goods",
-  "home-garden"
+  "home-garden",
+  "kitchen"
  ],
  "recent_themes": [
-  "kitchen",
   "fashion",
   "other",
   "kitchen",
   "fashion",
   "home",
   "fashion",
-  "fashion"
+  "fashion",
+  "kitchen"
  ],
  "recent_titles": [
-  "Columbia Women's Heavenly Hooded Jacket",
   "Under Armour Men's Tech Textured Half Zip Long Sleeve",
   "4 Pack Large Closet Storage Baskets Bins for Shelves | Fabric Closet Organizers and Storage with Handles Home Organization | Decorative Collapsible Baskets for Organizing Clothes Toy Nursery 14\"x10\"",
   "XIAOMI TV Stick 4K (2nd Gen) Streaming Device with Google TV, Dolby Vision & Atmos, Wi-Fi 6, Bluetooth Voice Remote - Black",
@@ -2928,7 +2930,8 @@
   "Under Armour Men's Tech 2.0 Short-Sleeve T-Shirt",
   "Solar Meteor Shower Lights Outdoor Meteor Lights 10Tubes Waterproof LED Falling Raindrop Christmas Halloween Fairy String Lights",
   "Women's Ankle Socks, 5 Pairs, Bamboo Rayon Ultra Thin Low Cut",
-  "Champion Men's Reverse Weave Arena Hoodie, Embroidered Logo"
+  "Champion Men's Reverse Weave Arena Hoodie, Embroidered Logo",
+  "KitchenAid Classic Multifunction Can Opener and Bottle Opener Easy to Use, Razor Sharp Stainless Steel Cutting Wheel, Soft Ergonomic Handles, Black"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2997,6 +3000,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260136298
 }
