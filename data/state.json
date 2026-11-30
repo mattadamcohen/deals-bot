@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-30": 14
+  "2026-11-30": 15
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -123,6 +123,7 @@
   "B0GHMZXX8Y": "2026-11-21T16:01:21.299090+00:00",
   "B0GK125F3B": "2026-11-21T09:34:00.657935+00:00",
   "B0GK8GWZ86": "2026-11-18T05:34:41.618296+00:00",
+  "B0GN4Y9MPY": "2026-11-30T10:01:35.586844+00:00",
   "B0GR2L13SV": "2026-11-18T15:30:53.597929+00:00",
   "B0GR574X4L": "2026-11-25T19:46:12.926997+00:00",
   "B0GTY387C2": "2026-11-26T07:01:06.810501+00:00",
@@ -681,6 +682,7 @@
   "ugreen usb hub k": "2026-11-17T07:31:35.312508+00:00",
   "ultralight compact self inflating": "2026-11-22T14:16:27.503392+00:00",
   "umatoll toddler balance bike": "2026-11-23T06:15:47.071073+00:00",
+  "under armour tech short-sleeve": "2026-11-30T10:01:35.586851+00:00",
   "under armour tech textured": "2026-11-30T07:30:54.520143+00:00",
   "uno pokemon board game": "2026-11-19T17:30:51.560155+00:00",
   "usb rechargeable led flashlight": "2026-11-29T12:00:55.785651+00:00",
@@ -775,7 +777,8 @@
   "focus-kitchen-and-home-2026-11-29-16",
   "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
-  "focus-men-s-brand-fashion-2026-11-29-18"
+  "focus-men-s-brand-fashion-2026-11-29-18",
+  "focus-men-s-brand-fashion-2026-11-30-12"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1467,7 +1470,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-30T07:48:57.613660+00:00",
- "last_post_at": "2026-11-30T09:32:07.206275+00:00",
+ "last_post_at": "2026-11-30T10:01:35.586462+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2374,6 +2377,7 @@
   "B071NFVVNG": "2026-11-18T14:34:05.343668+00:00",
   "B0725WFLMB": "2026-11-16T05:34:38.325606+00:00",
   "B074PVTPBW": "2026-11-14T10:36:43.410211+00:00",
+  "B0785VXRX2": "2026-11-30T10:01:35.523248+00:00",
   "B07BHKQ8SM": "2026-11-29T19:31:08.029642+00:00",
   "B07C83SPCP": "2026-11-26T15:01:28.821749+00:00",
   "B07C86Y9XL": "2026-11-17T05:04:10.960401+00:00",
@@ -2892,9 +2896,9 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/kitchen storage containers",
   "pick",
   "aliexpress/1130-1203 Cyber Monday - Bestsellers",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -2906,17 +2910,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "home",
   "tech",
   "kitchen",
   "fashion",
   "other",
-  "kitchen"
+  "kitchen",
+  "fashion"
  ],
  "recent_titles": [
-  "11.6 Inch Portable Monitor HDMI-Compatible Laptop second screen Gaming Extended Display For Switch/PS4/Xbox/Raspberry Pi",
   "5-in-1 Electric Spin Scrubber Brush for Bathroom - Tile Bathtub Sink Cleaner with 5 Replaceable Brush Heads Power Scrubber",
   "New Magnetic Building Blocks Queuing for Pool Villas Brick Cube STEM Education Sensory Toy Set Gift for Boy Girl Children",
   "TOPK Magnetic Car Phone Mount in Car Phone Holder Air Vent Magnetic, 6 N52 Magnets Universal Mobile Phone Holders for iPhone 15",
@@ -2927,7 +2930,8 @@
   "Pasta Storage Box Transparent Plastic Grain Seal Tank Spaghetti Storage Container Moisture-Proof Snack Jar Kitchen Food Tank",
   "Diesel Double Down Silicone Three-Hand Analog Men's Watch, Big Face Watch for Men",
   "ELEGOO Matte PLA Filament 1KG,1.75mm FDM 3D Printer Filament Dimensional Accuracy +/- 0.02mm, 1kg Carboard Spool (2.2lbs)",
-  "Ninja\u00ae Space Saving 10pc Knife Block Set, Light Grey, NK32010GY1"
+  "Ninja\u00ae Space Saving 10pc Knife Block Set, Light Grey, NK32010GY1",
+  "Under Armour Men's Tech 2.0 Short-Sleeve T-Shirt"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2996,6 +3000,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260136298
 }

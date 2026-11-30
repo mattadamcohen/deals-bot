@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B0CDH69RMR",
-  "title": "Hair Gem Stamper Kit, Bling Hair Jewels for Girls Toys, Hair Styling Tool with Reusable Shining Diamonds, Birthday Gifts Toys for Girls Ages 3 4 5 6 8-12 (Red Pink)",
-  "title_he": "ערכת חותמת אבני חן לשיער, צעצועי תכשיטי שיער בלינג לילדות, כלי לעיצוב שיער עם יהלומים מבריקים לשימוש חוזר, צעצועי מתנות ליום הולדת לילדות...",
-  "price": "$15.99",
-  "was": "$18.99",
-  "discount": "16%",
-  "rating": "4.3",
-  "reviews": "2,206",
-  "rank": 15,
-  "source": "bestsellers",
-  "message_id": 1456,
-  "image": "https://m.media-amazon.com/images/I/71KJDAFxLeL._AC_SL1500_.jpg",
-  "variant": 483,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1456,
-   1457,
-   1458
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/85558423-249c-479c-adcb-7e9eed5c230b/default.jobtemplate.mp4.480.mp4",
-  "category_slug": "toys-and-games",
-  "category_en": "Toys & Games",
-  "category_he": "צעצועים ומשחקים",
-  "posted_at": "2026-11-29T10:01:03.481484+00:00"
- },
- {
   "asin": "B0GN93PVYX",
   "title": "HydroJug Ease2o 32oz Insulated Water Bottle, Straw & Chug Lid, Brown Leopard",
   "title_he": "HydroJug Ease2o 32oz בקבוק מים מבודד, קש ומכסה צ'אג, נמר חום",
@@ -1082,5 +1053,33 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-11-30T09:32:07.204558+00:00"
+ },
+ {
+  "asin": "B0785VXRX2",
+  "title": "Under Armour Men's Tech 2.0 Short-Sleeve T-Shirt",
+  "title_he": "חולצת טריקו עם שרוולים קצרים, Under Armor Men's Tech 2.0",
+  "price": "$17.50",
+  "was": "$25.00",
+  "discount": "30%",
+  "rating": "4.6",
+  "reviews": "104,443",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1535,
+  "image": "https://m.media-amazon.com/images/I/41+4pHkfssL._AC_SL1000_.jpg",
+  "variant": 427,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1535,
+   1536
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/ccef46a5-4e21-4230-ac39-7a9824c5c4cd/default.vertical.jobtemplate.mp4.480.mp4",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-11-30T10:01:35.583744+00:00"
  }
 ]
