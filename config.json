@@ -2069,7 +2069,17 @@
     "case compatible": 35,
     "charging cable": 25,
     "usb c cable": 25,
-    "lightning cable": 25
+    "lightning cable": 25,
+    "solar light": 30,
+    "solar powered light": 30,
+    "string light": 30,
+    "fairy light": 30,
+    "garland": 30,
+    "outdoor light": 30,
+    "landscape light": 30,
+    "pathway light": 30,
+    "curtain light": 30,
+    "flood light": 30
   },
   "coupon_min_off_usd": 2,
   "ali_sale_share": 0.25,
@@ -3460,6 +3470,6 @@
     "woolrich",
     "wrangler"
   ],
-  "ali_only_block": "\\b(cream|serum|lotion|ointment|balm|gel|patch(es)?|plaster|essence|essential oil|whitening|anti[- ]?aging|wrinkle|acne|slime|putty|earrings?|necklaces?|bracelets?|jewelry|jewellery|rings? set|hair (gem|jewel)|wig|eyelash|nail (art|sticker|polish)|tattoo|sticker|solution|detergent|cleaning liquid|for [a-z]+ (series|models?)|all series)\\b",
+  "ali_only_block": "\\b(cream|serum|lotion|ointment|balm|gel|patch(es)?|plaster|essence|essential oil|whitening|anti[- ]?aging|wrinkle|acne|slime|putty|earrings?|necklaces?|bracelets?|jewelry|jewellery|rings? set|hair (gem|jewel)|wig|eyelash|nail (art|sticker|polish)|tattoo|sticker|solution|detergent|cleaning liquid|for [a-z]+ (series|models?)|all series|solar|string lights?|fairy lights?|garland|landscape lights?|pathway lights?|outdoor lights?|curtain lights?)\\b",
   "pause_until": "2026-11-29T18:10:00+00:00"
 }
