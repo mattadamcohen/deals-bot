@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-30": 36
+  "2026-11-30": 37
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -340,6 +340,7 @@
   "electric toothbrush mental thin": "2026-11-24T08:45:57.237774+00:00",
   "electric toothbrush rotary rechargeable": "2026-11-27T12:01:43.502801+00:00",
   "electric vacuum pump": "2026-11-25T16:32:45.136271+00:00",
+  "electric window cleaning robot": "2026-11-30T16:12:21.057783+00:00",
   "elegoo matte pla filament": "2026-11-30T09:16:42.890394+00:00",
   "energizer aa and aaa": "2026-11-22T05:04:10.388173+00:00",
   "energizer aa batteries alkaline": "2026-11-18T17:00:58.235302+00:00",
@@ -1520,7 +1521,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-30T16:09:46.863650+00:00",
- "last_post_at": "2026-11-30T16:11:24.514053+00:00",
+ "last_post_at": "2026-11-30T16:12:21.057615+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2856,6 +2857,7 @@
   "ali-1005010154988579": "2026-11-27T08:02:08.039142+00:00",
   "ali-1005010228829507": "2026-11-30T06:01:09.265419+00:00",
   "ali-1005010253550400": "2026-11-15T18:13:55.576662+00:00",
+  "ali-1005010264262081": "2026-11-30T16:12:21.008946+00:00",
   "ali-1005010323750589": "2026-11-19T06:01:02.107095+00:00",
   "ali-1005010323880088": "2026-11-18T17:30:57.396925+00:00",
   "ali-1005010330073102": "2026-11-20T06:00:51.600574+00:00",
@@ -2993,10 +2995,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/closet organizer",
   "fashion/1040660",
-  "beauty"
+  "beauty",
+  "aliexpress/1130-1203 Cyber Monday - Big Save"
  ],
  "recent_groups": [
   "home-garden",
@@ -3007,17 +3009,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "other",
   "sport",
   "home",
   "pets",
   "other",
   "home",
   "fashion",
-  "beauty"
+  "beauty",
+  "home"
  ],
  "recent_titles": [
-  "Papers Trays Notebook Stand Rack Desk 3-layer Black Metal Iron Mesh Holder for Magazine Document File Book Rack Organizer Office",
   "MAGCUBIC Projector HY300 PRO 8K Android 14 Dual Wifi6 290ANSI Allwinner H726 BT5.4 1080P 1280*720P Home Cinema Outdoor Projetor",
   "Pure Sine Wave Inverter DC 12V to AC 220V 230V 1500W/2200W/2600W Voltage Transfer Converter Universal EU Socket Auto Accessories",
   "Electric Screwdriver Precision Sets 62 in 1 Power Tool Kit Rechargeable Wireless Mini Small Magnetic Bits for Xiaomi Cell Mobile",
@@ -3028,7 +3029,8 @@
   "Cole Haan Men's Grand Crosscourt Premier Sneaker",
   "Hat Storage Box For Baseball Caps Clear Window Closet Organizer Dustproof Cap Holder Bag With Zipper Holds 24 Hats",
   "Trendy Queen Women's 2 Piece 2026 Fall Fashion Lounge Set with Pockets",
-  "medicube NAD EGF Firming Serum for Face & Body, Elasticity & Anti-Aging"
+  "medicube NAD EGF Firming Serum for Face & Body, Elasticity & Anti-Aging",
+  "Electric Window Cleaning Robot 5600Pa Automatic & Remot Control Limpiacristales Vacuum Glass Washing Robot for Home Appliances"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3101,6 +3103,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 0,
  "tg_offset": 260136301
 }
