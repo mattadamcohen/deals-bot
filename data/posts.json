@@ -1,33 +1,5 @@
 [
  {
-  "asin": "B07GFPDQWB",
-  "title": "Tommy Hilfiger Men's Ultra Loft Lightweight Packable Puffer Jacket (Standard and Big & Tall)",
-  "title_he": "טומי הילפיגר גברים אולטרה לופט ז'קט קל משקל לאריזה (סטנדרטי וגדול וגבוה)",
-  "price": "$78.00",
-  "was": "$89.99",
-  "discount": "13%",
-  "rating": "4.7",
-  "reviews": "6,899",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1500,
-  "image": "https://m.media-amazon.com/images/I/81ByzlOmpLL._AC_SL1500_.jpg",
-  "variant": 357,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1500,
-   1501
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/6cc263f1-57c0-4857-bcdd-b5e69f871460.mp4/productVideoOptimized.mp4",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-11-29T16:01:30.203129+00:00"
- },
- {
   "asin": "B0DK4MWMFP",
   "title": "Columbia Men's Rugged Ridge High Pile Full Zip",
   "title_he": "קולומביה גברים Rugged Ridge High Pile רוכסן מלא",
@@ -1052,5 +1024,33 @@
   "category_en": "Pets",
   "category_he": "לחיות מחמד",
   "posted_at": "2026-11-30T16:01:09.282563+00:00"
+ },
+ {
+  "asin": "B0C9SXK921",
+  "title": "Cole Haan Men's Grand Crosscourt Premier Sneaker",
+  "title_he": "סניקרס גראנד קרוסקורט פרמייר של קול האן לגברים",
+  "price": "$99.95",
+  "was": "$120.00",
+  "discount": "17%",
+  "rating": "4.6",
+  "reviews": "1,295",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1560,
+  "image": "https://m.media-amazon.com/images/I/71wqsA+1IkL._AC_SL1500_.jpg",
+  "variant": 241,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1560,
+   1561
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/a083ecca-63a8-46d1-9110-ebf03fac93f1.mp4/productVideoOptimized.mp4",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-11-30T16:03:32.599211+00:00"
  }
 ]
