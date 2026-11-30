@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-30": 15
+  "2026-11-30": 16
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -618,6 +618,7 @@
   "solar fence lights": "2026-11-23T06:31:02.420319+00:00",
   "solar ground lights": "2026-11-28T16:45:48.381337+00:00",
   "solar lights outdoor camping": "2026-11-16T13:16:21.041339+00:00",
+  "solar meteor shower lights": "2026-11-30T10:46:31.943935+00:00",
   "solar powered led motion": "2026-11-26T08:30:56.797303+00:00",
   "soloking gka baitcasting reel": "2026-11-24T14:30:56.365570+00:00",
   "sonoff sawf- p airguard": "2026-11-16T18:45:48.228424+00:00",
@@ -1470,7 +1471,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-30T07:48:57.613660+00:00",
- "last_post_at": "2026-11-30T10:01:35.586462+00:00",
+ "last_post_at": "2026-11-30T10:46:31.943813+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2697,6 +2698,7 @@
   "ali-1005008599770638": "2026-11-23T05:30:55.579772+00:00",
   "ali-1005008603585460": "2026-11-18T12:01:19.204538+00:00",
   "ali-1005008639317272": "2026-11-18T19:31:00.099925+00:00",
+  "ali-1005008644425199": "2026-11-30T10:46:31.882947+00:00",
   "ali-1005008647541658": "2026-11-28T17:31:02.397643+00:00",
   "ali-1005008660075975": "2026-11-26T14:31:20.731662+00:00",
   "ali-1005008660141760": "2026-11-22T17:02:02.015534+00:00",
@@ -2896,10 +2898,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/1130-1203 Cyber Monday - Bestsellers",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/solar string lights outdoor"
  ],
  "recent_groups": [
   "kitchen",
@@ -2910,17 +2912,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "other",
   "home",
   "tech",
   "kitchen",
   "fashion",
   "other",
   "kitchen",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "5-in-1 Electric Spin Scrubber Brush for Bathroom - Tile Bathtub Sink Cleaner with 5 Replaceable Brush Heads Power Scrubber",
   "New Magnetic Building Blocks Queuing for Pool Villas Brick Cube STEM Education Sensory Toy Set Gift for Boy Girl Children",
   "TOPK Magnetic Car Phone Mount in Car Phone Holder Air Vent Magnetic, 6 N52 Magnets Universal Mobile Phone Holders for iPhone 15",
   "Columbia Women's Heavenly Hooded Jacket",
@@ -2931,7 +2932,8 @@
   "Diesel Double Down Silicone Three-Hand Analog Men's Watch, Big Face Watch for Men",
   "ELEGOO Matte PLA Filament 1KG,1.75mm FDM 3D Printer Filament Dimensional Accuracy +/- 0.02mm, 1kg Carboard Spool (2.2lbs)",
   "Ninja\u00ae Space Saving 10pc Knife Block Set, Light Grey, NK32010GY1",
-  "Under Armour Men's Tech 2.0 Short-Sleeve T-Shirt"
+  "Under Armour Men's Tech 2.0 Short-Sleeve T-Shirt",
+  "Solar Meteor Shower Lights Outdoor Meteor Lights 10Tubes Waterproof LED Falling Raindrop Christmas Halloween Fairy String Lights"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3000,6 +3002,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 0,
  "tg_offset": 260136298
 }
