@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-30": 33
+  "2026-11-30": 34
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -394,6 +394,7 @@
   "hair gem stamper kit": "2026-11-29T10:01:03.483728+00:00",
   "hanes beefy-t cotton crewneck": "2026-11-17T06:01:17.389969+00:00",
   "happy nuts comfort cream": "2026-11-25T16:45:53.588879+00:00",
+  "hat storage box for": "2026-11-30T16:05:11.825286+00:00",
   "haylou watch s gps": "2026-11-26T06:15:58.985706+00:00",
   "herd mentality board game": "2026-11-25T15:30:57.727908+00:00",
   "horizon group usa slimygloop": "2026-11-29T15:46:11.526488+00:00",
@@ -1517,7 +1518,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-30T12:04:58.914693+00:00",
- "last_post_at": "2026-11-30T16:03:32.711559+00:00",
+ "last_post_at": "2026-11-30T16:05:11.825161+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2915,6 +2916,7 @@
   "ali-1005012505016533": "2026-11-22T20:16:14.290918+00:00",
   "ali-1005012526980987": "2026-11-28T16:31:08.131156+00:00",
   "ali-1005012533883941": "2026-11-22T14:46:21.740033+00:00",
+  "ali-1005012565584718": "2026-11-30T16:05:11.800312+00:00",
   "ali-1005012594430190": "2026-11-30T11:46:03.082361+00:00",
   "ali-1005012601272584": "2026-11-20T13:30:48.329162+00:00",
   "ali-1005012649468795": "2026-11-22T20:30:52.437196+00:00",
@@ -2968,10 +2970,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/resistance bands set",
   "home-garden/2422430011",
   "aliexpress/cat toys",
-  "pick"
+  "pick",
+  "aliexpress/closet organizer"
  ],
  "recent_groups": [
   "automotive",
@@ -2982,17 +2984,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "home",
   "other",
   "sport",
   "home",
   "pets",
-  "other"
+  "other",
+  "home"
  ],
  "recent_titles": [
-  "Solar String Light Artificial Leaf Flower Light Garland Decoration Outdoor Room Curtain Lamp for Wedding Party Garden",
   "KERUI Smart Fingerprint Padlock Waterproof Fingerprint Keyless Door Lock Type C Rechargeable Security Padlock for House",
   "Monster ultra white sugar-free energy drink, crazy mango energy drink, original energy drink, 24*500 ml",
   "Papers Trays Notebook Stand Rack Desk 3-layer Black Metal Iron Mesh Holder for Magazine Document File Book Rack Organizer Office",
@@ -3003,7 +3004,8 @@
   "3pcs/set, Yoga Tension Belt, Elastic Fitness Resistance Band For Men Women, Yoga Stretch Belt For Strength Training",
   "Bed Sheet Organizers and Storage, 6 Pack Foldable Linen Closet Organizer Box \u2013 Bedding Holder for Sheet Set (King/Queen Sizes), Duvet Covers, Blankets (Grey)",
   "HTMCK2in1 Cat Scratching Board And Nest Oval Corrugated Paper Wear-Resistant Claw Grinding Toy Protect Furniture Cat Accessories",
-  "Cole Haan Men's Grand Crosscourt Premier Sneaker"
+  "Cole Haan Men's Grand Crosscourt Premier Sneaker",
+  "Hat Storage Box For Baseball Caps Clear Window Closet Organizer Dustproof Cap Holder Bag With Zipper Holds 24 Hats"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3074,6 +3076,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136301
 }
