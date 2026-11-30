@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-30": 28
+  "2026-11-30": 29
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -100,6 +100,7 @@
   "B0FLKDZ75M": "2026-11-29T05:04:36.424979+00:00",
   "B0FLKGV6K2": "2026-11-25T14:04:48.781607+00:00",
   "B0FLKGX4B7": "2026-11-24T05:04:23.595311+00:00",
+  "B0FLWD97DD": "2026-11-30T15:01:31.714495+00:00",
   "B0FMPL7CBN": "2026-11-26T17:31:03.764202+00:00",
   "B0FMYXQVSQ": "2026-11-26T14:01:14.240161+00:00",
   "B0FPMN9D69": "2026-11-20T13:01:28.306048+00:00",
@@ -725,6 +726,7 @@
   "wrangler authentics regular fit": "2026-11-26T15:01:28.855396+00:00",
   "wrangler comfort flex waist": "2026-11-27T10:45:46.039394+00:00",
   "wrangler relaxed fit stretch": "2026-11-25T14:45:47.411234+00:00",
+  "wrangler retro slim fit": "2026-11-30T15:01:31.714502+00:00",
   "wurkkos cl lumens rechargeable": "2026-11-25T08:46:11.904580+00:00",
   "x pocket binoculars compact": "2026-11-15T05:46:42.527903+00:00",
   "xiaomi mijia automatic soap": "2026-11-21T10:01:04.487802+00:00",
@@ -778,6 +780,7 @@
   "focus-brand-fashion-2026-11-29-17",
   "focus-brand-fashion-2026-11-29-9",
   "focus-brand-fashion-2026-11-30-13",
+  "focus-brand-fashion-2026-11-30-17",
   "focus-brand-fashion-2026-11-30-9",
   "focus-brand-tech-2026-11-26-15",
   "focus-brand-tech-2026-11-26-20",
@@ -1141,6 +1144,12 @@
    "username": "",
    "via": "join"
   },
+  "6446891314": {
+   "at": "2026-11-30T15:01:05.584463+00:00",
+   "name": "Eili",
+   "username": "Eili178",
+   "via": "join"
+  },
   "6452266287": {
    "at": "2026-11-30T14:01:25.533138+00:00",
    "name": "OANDO",
@@ -1491,11 +1500,12 @@
   "6755392893",
   "805585432",
   "2143148498",
-  "6452266287"
+  "6452266287",
+  "6446891314"
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-30T12:04:58.914693+00:00",
- "last_post_at": "2026-11-30T14:46:04.876203+00:00",
+ "last_post_at": "2026-11-30T15:01:31.714135+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2385,6 +2395,7 @@
   "B015DJ5JV2": "2026-11-23T14:05:33.168606+00:00",
   "B0160HYB8S": "2026-11-14T16:08:08.009745+00:00",
   "B01CYZHGC8": "2026-11-20T15:00:56.986352+00:00",
+  "B01GQBVT56": "2026-11-30T15:01:31.682881+00:00",
   "B01H1V7WQU": "2026-11-24T05:31:38.762751+00:00",
   "B01KNM3AFQ": "2026-11-17T06:01:17.335441+00:00",
   "B01KWHW2CE": "2026-11-26T11:31:29.657207+00:00",
@@ -2926,10 +2937,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/desk organizer",
   "aliexpress/mini projector",
   "aliexpress/1130-1203 Cyber Monday - Bestsellers",
-  "aliexpress/precision screwdriver set"
+  "aliexpress/precision screwdriver set",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -2940,17 +2951,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "beauty",
   "home",
   "tech",
   "other",
   "home",
   "tech",
   "other",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "Women's Ankle Socks, 5 Pairs, Bamboo Rayon Ultra Thin Low Cut",
   "Champion Men's Reverse Weave Arena Hoodie, Embroidered Logo",
   "KitchenAid Classic Multifunction Can Opener and Bottle Opener Easy to Use, Razor Sharp Stainless Steel Cutting Wheel, Soft Ergonomic Handles, Black",
   "HTC NE79 TWS Bluetooth 6.0 Earbuds AI Translation 135 Languages ENC Noise Cancelling HiFi Stereo Headphones with LED Display",
@@ -2961,7 +2971,8 @@
   "Papers Trays Notebook Stand Rack Desk 3-layer Black Metal Iron Mesh Holder for Magazine Document File Book Rack Organizer Office",
   "MAGCUBIC Projector HY300 PRO 8K Android 14 Dual Wifi6 290ANSI Allwinner H726 BT5.4 1080P 1280*720P Home Cinema Outdoor Projetor",
   "Pure Sine Wave Inverter DC 12V to AC 220V 230V 1500W/2200W/2600W Voltage Transfer Converter Universal EU Socket Auto Accessories",
-  "Electric Screwdriver Precision Sets 62 in 1 Power Tool Kit Rechargeable Wireless Mini Small Magnetic Bits for Xiaomi Cell Mobile"
+  "Electric Screwdriver Precision Sets 62 in 1 Power Tool Kit Rechargeable Wireless Mini Small Magnetic Bits for Xiaomi Cell Mobile",
+  "Wrangler Men's Retro Slim Fit Bootcut Jean"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3030,6 +3041,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136299
+ "since_ali": 1,
+ "tg_offset": 260136300
 }
