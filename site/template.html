@@ -12,6 +12,7 @@
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,900&display=swap">
 <style>
 :root{
   --blue:#1d3fe0; --blue-d:#0f1f7a; --navy:#0a1240; --yellow:#ffcf2e; --orange:#ff7a1a; --pink:#ff3d8b;
@@ -128,6 +129,39 @@ footer b{color:#fff}
 .factions{position:sticky;bottom:0;background:#fff;display:flex;gap:10px;padding:14px 0}
 .factions button{flex:1;padding:13px;border-radius:12px;border:0;font-weight:900;font-size:16px;font-family:inherit;cursor:pointer}
 .fapply{background:#0d1a5c;color:#fff}.fclear{background:#eef1ff;color:#0d1a5c}
+/* ===== ad-style theme (Matt approved Nov 30) (electric blue, neon, yellow/orange, bold italic) ===== */
+:root{--deep:#06124f;--elec:#1e5bff;--cyan:#33c6ff;--yel:#ffd200;--org:#ff8a00;--red:#ff2b3a}
+body{background:linear-gradient(180deg,#0a1a6e 0,#06124f 520px,#050e3d 100%) fixed;color:#fff}
+.top{background:rgba(5,14,61,.92);backdrop-filter:blur(8px);border-bottom:2px solid var(--cyan);box-shadow:0 0 18px rgba(51,198,255,.45)}
+.tg-btn{background:var(--yel);color:#06124f;font-weight:900}
+.hero{background:radial-gradient(900px 420px at 80% 20%,#3a7bff 0,#1e5bff 35%,#0b2aa8 70%,#06124f 100%);border-bottom:3px solid var(--cyan)}
+.hero:before,.hero:after{content:"";position:absolute;height:6px;width:180px;border-radius:9px;background:var(--cyan);box-shadow:0 0 14px var(--cyan),0 0 30px var(--cyan);transform:rotate(-28deg);top:40px;left:-30px;opacity:.9}
+.hero:after{background:#ff4fd8;box-shadow:0 0 14px #ff4fd8,0 0 30px #ff4fd8;top:auto;bottom:30px;left:auto;right:-40px;transform:rotate(-24deg)}
+.hero .dots{background-image:radial-gradient(#ffd200 2px,transparent 2.5px),radial-gradient(#fff 1.5px,transparent 2px),radial-gradient(#ff2b3a 2px,transparent 2.5px);background-size:90px 70px,60px 110px,130px 90px;background-position:0 0,30px 40px,70px 20px;opacity:.55;mask-image:none}
+.hero h1{font-family:Montserrat,Heebo,sans-serif;font-style:italic;font-weight:900;font-size:clamp(32px,6.5vw,62px);letter-spacing:-.5px;text-shadow:0 4px 0 #041047,0 0 26px rgba(51,198,255,.55)}
+.hero h1 em{background:linear-gradient(90deg,var(--yel),var(--org));-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 3px 0 #041047)}
+.pill{background:var(--deep);border:2px solid var(--cyan);font-weight:800;box-shadow:0 0 10px rgba(51,198,255,.35)}
+.filters{background:#06124f;border-bottom:1px solid rgba(51,198,255,.25)}
+.chip{background:#0d1f7a;border:2px solid #2a49c9;color:#fff}.chip .n{color:#9fb4ff}
+.chip.on{background:var(--yel);border-color:var(--yel);color:#06124f;transform:skewX(-8deg)}.chip.on .n{color:#06124f}
+.seg{background:#0d1f7a;border-color:#2a49c9}.seg button{color:#cfd9ff}.seg button.on{background:var(--yel);color:#06124f}
+#sort{background:#0d1f7a;color:#fff;border:2px solid #2a49c9}
+.count{color:#9fb4ff}
+.fbtn{background:linear-gradient(90deg,var(--yel),var(--org));transform:skewX(-8deg);box-shadow:0 0 14px rgba(255,170,0,.45)}
+.fchip{background:#0d1f7a;color:#fff;border-color:#2a49c9}
+.card{background:#fff;color:#0b1240;border:0;border-radius:18px;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.card:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 0 0 3px var(--cyan),0 12px 30px rgba(51,198,255,.4)}
+.b-off{background:var(--red);font-size:14px;transform:rotate(-6deg);box-shadow:0 2px 0 #7a0010}
+.b-new{background:var(--yel);color:#06124f}
+.b-store.amazon{background:#06124f}
+.now{display:inline-block;background:var(--yel);color:#06124f;padding:1px 10px;border-radius:8px;transform:skewX(-8deg);font-size:22px}
+.buy{background:linear-gradient(90deg,#1e5bff,#33c6ff);border-radius:12px;transform:skewX(-6deg);letter-spacing:.2px;box-shadow:0 4px 0 #0a2a9e}
+.tg-card{background:linear-gradient(100deg,#06124f 0,#0b2aa8 45%,#1e5bff 100%);border:2px solid var(--cyan);box-shadow:0 0 22px rgba(51,198,255,.4)}
+.tg-card h3{font-family:Montserrat,Heebo;font-style:italic}
+.tg-card a{background:var(--yel);color:#06124f;transform:skewX(-8deg)}
+.more{background:linear-gradient(90deg,var(--yel),var(--org));color:#06124f;border:0;font-weight:900;transform:skewX(-6deg)}
+footer{background:#040b30;color:#9fb4ff}
+.empty{color:#cfd9ff}
 </style>
 </head>
 <body>
