@@ -68,6 +68,19 @@ def main():
 
     rate = bot.usd_ils() or load(ROOT / "data" / "fx.json", {}).get("rate") or 3.65
     pub = [{k: v for k, v in d.items() if k != "msg"} for d in deals]
+    # filter facets (Nov 30): gender, brand and product type, worked out from the English title
+    try:
+        sys.path.insert(0, str(ROOT / "tools"))
+        import ig_promo as facets
+        for d in pub:
+            t = (d.get("title_en") or "").lower()
+            d["g"] = "men" if re.search(r"\bmen'?s\b|\bmens\b|\bfor men\b", t) else \
+                     "women" if re.search(r"\bwomen'?s\b|\bwomens\b|\bladies\b|\bfor women\b", t) else ""
+            d["b"] = facets.brand_of(d) or ""
+            k = facets.kind_of(d)
+            d["k"] = "" if k.startswith("other") else k
+    except Exception as e:
+        print("facets failed:", e)
     html = (SITE / "template.html").read_text()
     html = html.replace("/*DATA*/", "const PRODUCTS = " + json.dumps(pub, ensure_ascii=False) + ";")
     html = html.replace("/*RATE*/", str(round(rate, 4)))

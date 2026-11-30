@@ -113,6 +113,21 @@ footer{background:var(--navy);color:#c9cfee;font-size:13px;line-height:1.7}
 footer .wrap{padding:26px 16px 34px}
 footer b{color:#fff}
 .draft{background:var(--yellow);color:var(--ink);text-align:center;font-weight:700;font-size:13px;padding:6px}
+
+.fbtn{background:#ffd400;color:#0d1440;border:0;border-radius:12px;padding:9px 14px;font-weight:900;font-size:14px;cursor:pointer;font-family:inherit}
+.fbtn .n{background:#0d1440;color:#fff;border-radius:999px;padding:0 7px;margin-inline-start:6px;font-size:12px}
+.fchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.fchips:empty{display:none}
+.fchip{background:#fff;border:1px solid #cfd6ea;border-radius:999px;padding:5px 11px;font-size:13px;cursor:pointer;font-family:inherit}
+.fchip b{color:#e11d48;margin-inline-start:5px}
+.fpanel{position:fixed;inset:0;background:rgba(10,15,40,.45);display:none;z-index:60}.fpanel.open{display:block}
+.fsheet{position:absolute;bottom:0;left:0;right:0;max-width:720px;margin:0 auto;max-height:85vh;overflow:auto;background:#fff;color:#0d1440;border-radius:22px 22px 0 0;padding:18px 18px 0}
+.fsheet h2{font-size:19px}.fsheet h3{font-size:15px;margin:16px 0 8px}
+.fopts{display:flex;flex-wrap:wrap;gap:8px}.fopts label{border:2px solid #e3e7f3;border-radius:12px;padding:7px 12px;cursor:pointer;font-size:14px}
+.fopts input{display:none}.fopts label:has(input:checked){border-color:#0d1a5c;background:#eef1ff;font-weight:800}
+.fprice{display:flex;gap:10px;align-items:center}.fprice input{width:100px;padding:8px;border:2px solid #e3e7f3;border-radius:10px;font:inherit}
+.factions{position:sticky;bottom:0;background:#fff;display:flex;gap:10px;padding:14px 0}
+.factions button{flex:1;padding:13px;border-radius:12px;border:0;font-weight:900;font-size:16px;font-family:inherit;cursor:pointer}
+.fapply{background:#0d1a5c;color:#fff}.fclear{background:#eef1ff;color:#0d1a5c}
 </style>
 </head>
 <body>
@@ -137,9 +152,12 @@ footer b{color:#fff}
     <div class="row2">
       <div class="seg" id="stores"><button data-s="all" class="on" data-i="all"></button><button data-s="amazon" data-i="amazon"></button><button data-s="aliexpress" data-i="ali"></button></div>
       <select id="sort"><option value="new" data-i="s_new"></option><option value="pop" data-i="s_pop"></option><option value="off" data-i="s_off"></option><option value="low" data-i="s_low"></option><option value="high" data-i="s_high"></option></select>
+      <button class="fbtn" id="fbtn" type="button"></button>
       <span class="count" id="count"></span>
     </div>
+    <div class="fchips" id="fchips"></div>
   </div>
+  <div class="fpanel" id="fpanel"><div class="fsheet" id="fsheet"></div></div>
   <div class="grid" id="grid"></div>
   <button class="more" id="more" type="button" hidden></button>
 </main>
@@ -166,6 +184,8 @@ const T = {
   more:"הצגת דילים נוספים", favs:"המועדפים שלי", added:"נשמר במועדפים ❤️", removed:"הוסר מהמועדפים", nofav1:"עוד אין לכם מועדפים", nofav2:"לחצו על ❤️ ליד דיל כדי לשמור אותו כאן", favnote:"המועדפים נשמרים בדפדפן הזה", left:n=>`(עוד ${n})`, e1:"לא מצאנו דילים כאלה", e2:"נסו מילה אחרת או קטגוריה אחרת",
   f1:"דילים מאמזון ואליאקספרס עם משלוח לישראל.", f2:"המחירים בשקלים הם הערכה לפי שער היום, ועשויים להשתנות. המחיר הסופי, המשלוח והמיסים מוצגים באתר החנות.",
   f3:"גילוי נאות: הקישורים באתר הם קישורי שותפים. כשקונים דרכם אנחנו עשויים לקבל עמלה, בלי עלות נוספת לכם.",
+  f_btn:"⚙️ סינון", f_title:"סינון", f_g:"מגדר", f_k:"סוג מוצר", f_b:"מותג", f_p:"מחיר (₪)", f_from:"מ-", f_to:"עד", f_clear:"ניקוי", f_apply:"הצגת תוצאות",
+  g:{men:"גברים",women:"נשים"}, k:{"phone-acc":"אביזרי טלפון",charging:"מטענים וכבלים",audio:"אוזניות ורמקולים",gaming:"גיימינג",computer:"מחשבים וטאבלטים",camera:"מצלמות ומקרנים",watch:"שעונים",light:"תאורה",shoes:"נעליים",clothing:"ביגוד",bag:"תיקים ומזוודות",drinkware:"בקבוקים וכוסות",kitchen:"כלי מטבח",storage:"אחסון וארגון",beauty:"טיפוח",tools:"כלי עבודה",toy:"צעצועים",car:"לרכב"},
   cats:{all:"הכל",tech:"טק וגיימינג",home:"לבית",kitchen:"מטבח",kids:"ילדים וצעצועים",fashion:"אופנה",beauty:"יופי וטיפוח",sport:"ספורט וטבע",car:"לרכב",other:"עוד"}},
  en:{tag:"Amazon · AliExpress · Ships to Israel", q:"Search: headphones, camera, toy...", tgjoin:"Join on Telegram", lang:"עברית",
   h1:'The <em>hottest deals</em><br>from Amazon & AliExpress', sub:"Hand-picked best sellers that ship to Israel, with prices in shekels. Updated every day.",
@@ -176,6 +196,8 @@ const T = {
   more:"Show more deals", favs:"My favorites", added:"Saved to favorites ❤️", removed:"Removed from favorites", nofav1:"No favorites yet", nofav2:"Tap ❤️ on a deal to save it here", favnote:"Favorites are saved in this browser", left:n=>`(${n} more)`, e1:"No deals found", e2:"Try another word or category",
   f1:"Amazon and AliExpress deals that ship to Israel.", f2:"Shekel prices are estimates at today's rate and may change. The final price, shipping and taxes are shown on the store's site.",
   f3:"Disclosure: links on this site are affiliate links. When you buy through them we may earn a commission, at no extra cost to you.",
+  f_btn:"⚙️ Filter", f_title:"Filter", f_g:"Gender", f_k:"Product type", f_b:"Brand", f_p:"Price (₪)", f_from:"from", f_to:"to", f_clear:"Clear", f_apply:"Show results",
+  g:{men:"Men",women:"Women"}, k:{"phone-acc":"Phone accessories",charging:"Chargers & cables",audio:"Audio",gaming:"Gaming",computer:"Computers & tablets",camera:"Cameras & projectors",watch:"Watches",light:"Lighting",shoes:"Shoes",clothing:"Clothing",bag:"Bags & luggage",drinkware:"Bottles & cups",kitchen:"Kitchenware",storage:"Storage",beauty:"Beauty",tools:"Tools",toy:"Toys",car:"Car"},
   cats:{all:"All",tech:"Tech & gaming",home:"Home",kitchen:"Kitchen",kids:"Kids & toys",fashion:"Fashion",beauty:"Beauty",sport:"Sport & outdoors",car:"Car",other:"More"}}
 };
 const ICONS = {all:"🔥",tech:"🎧",home:"🏠",kitchen:"🍳",kids:"🧸",fashion:"👟",beauty:"💄",sport:"🏕️",car:"🚗",other:"✨"};
@@ -185,6 +207,38 @@ const ils = s => Math.round(usd(s) * RATE).toLocaleString("en-US");
 const esc = s => String(s||"").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const NOW = Date.now();
 let state = {cat:"all", store:"all", sort:"new", q:"", lang:"he"};
+let F = {g:[], k:[], b:[], min:"", max:""};
+const fcount = () => F.g.length + F.k.length + F.b.length + (F.min||F.max ? 1 : 0);
+function resetF(){ F = {g:[], k:[], b:[], min:"", max:""}; }
+function inCat(p){ return (state.cat==="all"||(state.cat==="fav"?isFav(p.id):p.theme===state.cat)) && (state.store==="all"||p.store===state.store); }
+function passF(p){ const pr = usd(p.price)*RATE;
+  return (!F.g.length||F.g.includes(p.g)) && (!F.k.length||F.k.includes(p.k)) && (!F.b.length||F.b.includes(p.b)) &&
+         (!F.min||pr>=+F.min) && (!F.max||pr<=+F.max); }
+function facet(list, key){ const m = {}; list.forEach(p => { if (p[key]) m[p[key]] = (m[p[key]]||0)+1; }); return Object.entries(m).sort((a,b)=>b[1]-a[1]); }
+function openF(){ const t = L(), P = PRODUCTS.filter(inCat);
+  const grp = (title, key, list, label) => list.length ? `<h3>${title}</h3><div class="fopts">${list.map(([v,n]) =>
+     `<label><input type="checkbox" data-f="${key}" value="${esc(v)}" ${F[key].includes(v)?"checked":""}>${esc(label(v))} (${n})</label>`).join("")}</div>` : "";
+  const showG = state.cat==="fashion" || state.cat==="all" || state.cat==="beauty" || state.cat==="sport";
+  document.getElementById("fsheet").innerHTML = `<h2>${t.f_title}${state.cat!=="all"&&state.cat!=="fav"?" · "+t.cats[state.cat]:""}</h2>`
+   + (showG ? grp(t.f_g, "g", facet(P,"g"), v => t.g[v]||v) : "")
+   + grp(t.f_k, "k", facet(P,"k"), v => t.k[v]||v)
+   + grp(t.f_b, "b", facet(P,"b").slice(0,30), v => v)
+   + `<h3>${t.f_p}</h3><div class="fprice"><input id="fmin" inputmode="numeric" placeholder="${t.f_from}" value="${esc(F.min)}"> – <input id="fmax" inputmode="numeric" placeholder="${t.f_to}" value="${esc(F.max)}"></div>`
+   + `<div class="factions"><button class="fclear" id="fclear">${t.f_clear}</button><button class="fapply" id="fapply">${t.f_apply}</button></div>`;
+  document.getElementById("fpanel").classList.add("open");
+  document.getElementById("fclear").onclick = () => { resetF(); closeF(); shown=PAGE; render(); };
+  document.getElementById("fapply").onclick = () => { ["g","k","b"].forEach(k => F[k] = [...document.querySelectorAll(`#fsheet input[data-f=${k}]:checked`)].map(i=>i.value));
+    F.min = document.getElementById("fmin").value.replace(/\D/g,""); F.max = document.getElementById("fmax").value.replace(/\D/g,""); closeF(); shown=PAGE; render(); };
+}
+function closeF(){ document.getElementById("fpanel").classList.remove("open"); }
+function renderFChips(){ const t = L(); const ch = [];
+  F.g.forEach(v => ch.push(["g",v,t.g[v]||v])); F.k.forEach(v => ch.push(["k",v,t.k[v]||v])); F.b.forEach(v => ch.push(["b",v,v]));
+  if (F.min||F.max) ch.push(["p","",`₪${F.min||0}–${F.max||"∞"}`]);
+  const el = document.getElementById("fchips");
+  el.innerHTML = ch.map(([k,v,l]) => `<button class="fchip" data-k="${k}" data-v="${esc(v)}">${esc(l)}<b>✕</b></button>`).join("");
+  el.querySelectorAll(".fchip").forEach(b => b.onclick = () => { if (b.dataset.k==="p") { F.min=F.max=""; } else F[b.dataset.k] = F[b.dataset.k].filter(x => x!==b.dataset.v); shown=PAGE; render(); });
+  const n = fcount(); document.getElementById("fbtn").innerHTML = t.f_btn + (n ? `<span class="n">${n}</span>` : "");
+}
 try { const s = JSON.parse(localStorage.getItem("ild-filters")||"{}"); Object.assign(state, s, {q:""}); } catch(e) {}
 const qp = new URLSearchParams(location.search).get("lang"); if (qp==="en"||qp==="he") state.lang = qp;
 const L = () => T[state.lang];
@@ -210,7 +264,7 @@ function renderCats(){
   const nf = PRODUCTS.filter(p=>isFav(p.id)).length;
   el.innerHTML = `<button class="chip favchip ${state.cat==="fav"?"on":""}" data-c="fav">❤️ ${L().favs} <span class="n">${nf}</span></button>` + ORDER.filter(c => counts[c]).map(c =>
     `<button class="chip ${state.cat===c?"on":""}" data-c="${c}">${ICONS[c]} ${L().cats[c]} <span class="n">${counts[c]}</span></button>`).join("");
-  el.querySelectorAll(".chip").forEach(b => b.onclick = () => { state.cat=b.dataset.c; shown=PAGE; save(); render(); });
+  el.querySelectorAll(".chip").forEach(b => b.onclick = () => { state.cat=b.dataset.c; resetF(); shown=PAGE; save(); render(); });
 }
 
 function card(p){
@@ -245,9 +299,9 @@ function render(){
   document.querySelectorAll("#stores button").forEach(b => b.classList.toggle("on", b.dataset.s===state.store));
   document.getElementById("sort").value = state.sort;
   const q = state.q.trim().toLowerCase();
-  let list = PRODUCTS.filter(p =>
-    (state.cat==="all"||(state.cat==="fav"?isFav(p.id):p.theme===state.cat)) && (state.store==="all"||p.store===state.store) &&
-    (!q || (p.title_he+" "+p.title_en).toLowerCase().includes(q)));
+  renderFChips();
+  let list = PRODUCTS.filter(p => inCat(p) && passF(p) &&
+    (!q || (p.title_he+" "+p.title_en+" "+(p.b||"")).toLowerCase().includes(q)));
   const by = {new:(a,b)=>Date.parse(b.posted_at)-Date.parse(a.posted_at), pop:(a,b)=>(b.pop||0)-(a.pop||0),
               off:(a,b)=>(parseInt(b.discount)||0)-(parseInt(a.discount)||0),
               low:(a,b)=>usd(a.price)-usd(b.price), high:(a,b)=>usd(b.price)-usd(a.price)};
@@ -265,7 +319,9 @@ function render(){
 }
 function save(){ try { localStorage.setItem("ild-filters", JSON.stringify({cat:state.cat,store:state.store,sort:state.sort,lang:state.lang})); } catch(e) {} }
 
-document.querySelectorAll("#stores button").forEach(b => b.onclick = () => { state.store=b.dataset.s; state.cat="all"; shown=PAGE; save(); render(); });
+document.querySelectorAll("#stores button").forEach(b => b.onclick = () => { state.store=b.dataset.s; state.cat="all"; resetF(); shown=PAGE; save(); render(); });
+document.getElementById("fbtn").onclick = openF;
+document.getElementById("fpanel").onclick = e => { if (e.target.id==="fpanel") closeF(); };
 document.getElementById("favtop").onclick = () => { state.cat = state.cat==="fav" ? "all" : "fav"; shown=PAGE; save(); render(); window.scrollTo({top: document.querySelector(".filters").offsetTop - 70, behavior:"smooth"}); };
 document.getElementById("more").onclick = () => { shown += PAGE; render(); };
 document.getElementById("sort").onchange = e => { state.sort=e.target.value; shown=PAGE; save(); render(); };
