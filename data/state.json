@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-30": 12
+  "2026-11-30": 13
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -328,6 +328,7 @@
   "electric toothbrush mental thin": "2026-11-24T08:45:57.237774+00:00",
   "electric toothbrush rotary rechargeable": "2026-11-27T12:01:43.502801+00:00",
   "electric vacuum pump": "2026-11-25T16:32:45.136271+00:00",
+  "elegoo matte pla filament": "2026-11-30T09:16:42.890394+00:00",
   "energizer aa and aaa": "2026-11-22T05:04:10.388173+00:00",
   "energizer aa batteries alkaline": "2026-11-18T17:00:58.235302+00:00",
   "ergonomic memory foam pillow": "2026-11-26T11:17:11.529462+00:00",
@@ -1464,7 +1465,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-30T07:48:57.613660+00:00",
- "last_post_at": "2026-11-30T09:01:02.054429+00:00",
+ "last_post_at": "2026-11-30T09:16:42.890238+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2343,14 +2344,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-11-30-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-11-30-11",
@@ -2647,6 +2640,7 @@
   "ali-1005007247038480": "2026-11-26T14:15:53.917667+00:00",
   "ali-1005007252721742": "2026-11-29T09:46:04.572670+00:00",
   "ali-1005007274254758": "2026-11-18T06:31:33.871670+00:00",
+  "ali-1005007316581315": "2026-11-30T09:16:42.796494+00:00",
   "ali-1005007344899630": "2026-11-29T12:45:53.494095+00:00",
   "ali-1005007344979825": "2026-11-26T16:45:45.941567+00:00",
   "ali-1005007344995863": "2026-11-24T15:45:53.275941+00:00",
@@ -2903,10 +2897,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "home-garden/2422430011",
   "pick",
   "aliexpress/kitchen storage containers",
-  "pick"
+  "pick",
+  "aliexpress/1130-1203 Cyber Monday - Bestsellers"
  ],
  "recent_groups": [
   "kitchen",
@@ -2917,17 +2911,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "kids",
   "car",
   "fashion",
   "other",
   "home",
   "tech",
   "kitchen",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "goodr OG Polarized Sunglasses Women & Men",
   "Cute Little Spider Little flyBaby Soft Plush Toys Cartoon Animal Movie Peripheral Dolls Toy for Children Birthday Christmas Gift",
   "11.6 Inch Portable Monitor HDMI-Compatible Laptop second screen Gaming Extended Display For Switch/PS4/Xbox/Raspberry Pi",
   "5-in-1 Electric Spin Scrubber Brush for Bathroom - Tile Bathtub Sink Cleaner with 5 Replaceable Brush Heads Power Scrubber",
@@ -2938,7 +2931,8 @@
   "4 Pack Large Closet Storage Baskets Bins for Shelves | Fabric Closet Organizers and Storage with Handles Home Organization | Decorative Collapsible Baskets for Organizing Clothes Toy Nursery 14\"x10\"",
   "XIAOMI TV Stick 4K (2nd Gen) Streaming Device with Google TV, Dolby Vision & Atmos, Wi-Fi 6, Bluetooth Voice Remote - Black",
   "Pasta Storage Box Transparent Plastic Grain Seal Tank Spaghetti Storage Container Moisture-Proof Snack Jar Kitchen Food Tank",
-  "Diesel Double Down Silicone Three-Hand Analog Men's Watch, Big Face Watch for Men"
+  "Diesel Double Down Silicone Three-Hand Analog Men's Watch, Big Face Watch for Men",
+  "ELEGOO Matte PLA Filament 1KG,1.75mm FDM 3D Printer Filament Dimensional Accuracy +/- 0.02mm, 1kg Carboard Spool (2.2lbs)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3007,6 +3001,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136298
 }
