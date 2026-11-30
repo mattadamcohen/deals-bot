@@ -837,6 +837,9 @@ def ali_ok(p, official=False):
         return False  # Matt, Nov 29: less niche AliExpress stuff (creams, slime, jewelry, refills)
     if re.search(r"(?i)beauty|health|jewelry|hair extension|wigs", cats):
         return False
+    lo = CONFIG.get("ali_less_often")
+    if lo and re.search(lo["regex"], p.get("product_title") or "", re.I) and random.random() < lo.get("skip_share", 0.75):
+        return False  # outdoor/decorative lighting: allowed, just much less often (Matt, Nov 30)
     if is_clothing(p.get("product_title")) or re.search(r"(?i)apparel|clothing|underwear|sleepwear", cats):
         return False  # Matt, Nov 28: no clothing from AliExpress, only branded clothing from Amazon
     if CONFIG.get("ali_niche_block") and re.search(CONFIG["ali_niche_block"], (p.get("product_title") or "").lower()):
