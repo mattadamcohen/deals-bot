@@ -26,6 +26,17 @@ def _sign(params, secret):
 
 
 def call(method, **biz):
+    """Signed API call. The API allows about 1 call a second: on ApiCallLimit wait and retry (picks were being dropped)."""
+    for attempt in range(5):
+        try:
+            return _call(method, **biz)
+        except AliError as e:
+            if "ApiCallLimit" not in str(e) or attempt == 4:
+                raise
+            time.sleep(2 + attempt * 2)
+
+
+def _call(method, **biz):
     key = os.environ.get("ALIEXPRESS_APP_KEY", "").strip()
     secret = os.environ.get("ALIEXPRESS_APP_SECRET", "").strip()
     if not key or not secret:
