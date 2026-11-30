@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-30": 17
+  "2026-11-30": 18
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -96,6 +96,7 @@
   "B0FG22LPQN": "2026-11-16T16:01:02.943620+00:00",
   "B0FH21JLRJ": "2026-11-29T14:31:08.775014+00:00",
   "B0FHSQT1QS": "2026-11-22T08:15:43.912262+00:00",
+  "B0FKWK2ZT8": "2026-11-30T11:16:30.663649+00:00",
   "B0FLKDZ75M": "2026-11-29T05:04:36.424979+00:00",
   "B0FLKGV6K2": "2026-11-25T14:04:48.781607+00:00",
   "B0FLKGX4B7": "2026-11-24T05:04:23.595311+00:00",
@@ -265,6 +266,7 @@
   "cenrr handheld wireless car": "2026-11-20T05:30:55.605532+00:00",
   "cenrr pa car vacuum": "2026-11-24T06:05:46.293966+00:00",
   "cerave hydrating cleanser with": "2026-11-18T05:34:41.618305+00:00",
+  "champion reverse weave arena": "2026-11-30T11:16:30.663656+00:00",
   "channel wifi dash cam": "2026-11-28T17:01:05.431219+00:00",
   "cheetah watches for women": "2026-11-29T15:30:53.155294+00:00",
   "choice lenovo le wireless": "2026-11-25T12:46:29.709699+00:00",
@@ -1474,7 +1476,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-30T07:48:57.613660+00:00",
- "last_post_at": "2026-11-30T11:01:09.656898+00:00",
+ "last_post_at": "2026-11-30T11:16:30.663353+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2339,16 +2341,7 @@
   "B0HKYH5TF2": "2026-11-28T15:31:45.079648+00:00",
   "B0HMVWJF3S": "2026-11-26T12:02:28.056150+00:00"
  },
- "pick_queue": [
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-11-30-13",
-   "store": "amazon_focus",
-   "url": "focus"
-  }
- ],
+ "pick_queue": [],
  "posted": {
   "B000CBSNKQ": "2026-11-22T19:34:12.037819+00:00",
   "B000GAYQJ0": "2026-11-20T12:04:43.929256+00:00",
@@ -2521,6 +2514,7 @@
   "B0FK124QCT": "2026-11-16T09:31:23.847385+00:00",
   "B0FK1C3GDW": "2026-11-25T14:04:48.714844+00:00",
   "B0FK1LF5PM": "2026-11-15T12:07:07.358554+00:00",
+  "B0FKWC9H3Y": "2026-11-30T11:16:30.571314+00:00",
   "B0FMPL7CBN": "2026-11-26T17:31:03.664014+00:00",
   "B0FMYXQVSQ": "2026-11-26T14:01:14.207097+00:00",
   "B0FR47VYKH": "2026-11-26T12:45:48.386973+00:00",
@@ -2900,8 +2894,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/solar string lights outdoor",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -2913,17 +2907,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "tech",
   "kitchen",
   "fashion",
   "other",
   "kitchen",
   "fashion",
   "home",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "TOPK Magnetic Car Phone Mount in Car Phone Holder Air Vent Magnetic, 6 N52 Magnets Universal Mobile Phone Holders for iPhone 15",
   "Columbia Women's Heavenly Hooded Jacket",
   "Under Armour Men's Tech Textured Half Zip Long Sleeve",
   "4 Pack Large Closet Storage Baskets Bins for Shelves | Fabric Closet Organizers and Storage with Handles Home Organization | Decorative Collapsible Baskets for Organizing Clothes Toy Nursery 14\"x10\"",
@@ -2934,7 +2927,8 @@
   "Ninja\u00ae Space Saving 10pc Knife Block Set, Light Grey, NK32010GY1",
   "Under Armour Men's Tech 2.0 Short-Sleeve T-Shirt",
   "Solar Meteor Shower Lights Outdoor Meteor Lights 10Tubes Waterproof LED Falling Raindrop Christmas Halloween Fairy String Lights",
-  "Women's Ankle Socks, 5 Pairs, Bamboo Rayon Ultra Thin Low Cut"
+  "Women's Ankle Socks, 5 Pairs, Bamboo Rayon Ultra Thin Low Cut",
+  "Champion Men's Reverse Weave Arena Hoodie, Embroidered Logo"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3003,6 +2997,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260136298
 }
