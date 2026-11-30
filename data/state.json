@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-30": 10
+  "2026-11-30": 11
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -537,6 +537,7 @@
   "oyifan fashion belt genuine": "2026-11-26T15:45:59.870017+00:00",
   "oyifan men belt genuine": "2026-11-24T07:15:44.445286+00:00",
   "password cracking board game": "2026-11-29T12:45:53.540532+00:00",
+  "pasta storage box transparent": "2026-11-30T08:31:04.467743+00:00",
   "paula's choice skin perfecting": "2026-11-22T17:16:16.095593+00:00",
   "pc case shell for": "2026-11-19T12:30:55.031143+00:00",
   "pc coffee beans vacuum": "2026-11-29T06:15:46.838590+00:00",
@@ -1459,7 +1460,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-30T07:48:57.613660+00:00",
- "last_post_at": "2026-11-30T08:02:15.848349+00:00",
+ "last_post_at": "2026-11-30T08:31:04.467608+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2719,6 +2720,7 @@
   "ali-1005009346079603": "2026-11-27T07:30:56.529861+00:00",
   "ali-1005009353113123": "2026-11-26T05:15:41.151369+00:00",
   "ali-1005009367643363": "2026-11-28T14:43:04.605209+00:00",
+  "ali-1005009383948783": "2026-11-30T08:31:04.410514+00:00",
   "ali-1005009385704664": "2026-11-18T07:01:06.726523+00:00",
   "ali-1005009414655478": "2026-11-25T08:02:23.508532+00:00",
   "ali-1005009426432453": "2026-11-23T11:15:47.752708+00:00",
@@ -2892,9 +2894,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "home-garden/2422430011",
-  "pick"
+  "pick",
+  "aliexpress/kitchen storage containers"
  ],
  "recent_groups": [
   "kitchen",
@@ -2905,17 +2907,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "kids",
   "car",
   "fashion",
   "other",
   "home",
-  "tech"
+  "tech",
+  "kitchen"
  ],
  "recent_titles": [
-  "Finish Power All in 1 - Pack of 5 Packs of 25+25 (250) Tablets or Pack of 2 Packs of 25+25 (100) Phosphate-Free Dishwasher Tablets, with Powerful Powerball to Remove the Most Difficult Grease Stains.",
   "Dewalt Wireless Brushless High-Power Handheld Blower Turbo Fan Lightweight Design 20V Battery Leaf And Snow Sweeping Tool",
   "goodr OG Polarized Sunglasses Women & Men",
   "Cute Little Spider Little flyBaby Soft Plush Toys Cartoon Animal Movie Peripheral Dolls Toy for Children Birthday Christmas Gift",
@@ -2926,7 +2927,8 @@
   "Columbia Women's Heavenly Hooded Jacket",
   "Under Armour Men's Tech Textured Half Zip Long Sleeve",
   "4 Pack Large Closet Storage Baskets Bins for Shelves | Fabric Closet Organizers and Storage with Handles Home Organization | Decorative Collapsible Baskets for Organizing Clothes Toy Nursery 14\"x10\"",
-  "XIAOMI TV Stick 4K (2nd Gen) Streaming Device with Google TV, Dolby Vision & Atmos, Wi-Fi 6, Bluetooth Voice Remote - Black"
+  "XIAOMI TV Stick 4K (2nd Gen) Streaming Device with Google TV, Dolby Vision & Atmos, Wi-Fi 6, Bluetooth Voice Remote - Black",
+  "Pasta Storage Box Transparent Plastic Grain Seal Tank Spaghetti Storage Container Moisture-Proof Snack Jar Kitchen Food Tank"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -2995,6 +2997,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 4,
+ "since_ali": 0,
  "tg_offset": 260136298
 }
