@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B07F6V4F8M",
-  "title": "Nautica Men's Basic Crew Neck Fleece Sweatshirt",
-  "title_he": "סווטשירט צמר צווארון בסיסי לגברים של Nautica",
-  "price": "$22.23",
-  "was": "$34.99",
-  "discount": "36%",
-  "rating": "4.6",
-  "reviews": "2,916",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1429,
-  "image": "https://m.media-amazon.com/images/I/81m4MrkZ-qL._AC_SL1500_.jpg",
-  "variant": 621,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1429,
-   1430,
-   1431
-  ],
-  "coupon": "",
-  "video": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-11-29T07:01:33.780318+00:00"
- },
- {
   "asin": "ali-1005005124857670",
   "title": "Suction Cup Toy, Soft Throw Darts Set,Building Blocks Pop Sucker Toy,Fidget Toy for Kids,Parent-child Interactive Game",
   "title_he": "צעצוע כוס יניקה, סט חיצים רך, צעצוע אבני בניין פופ פראייר, צעצוע פידג'ט לילדים, משחק אינטראקטיבי הורה-ילד",
@@ -1100,5 +1071,33 @@
   "category_en": "Building sets",
   "category_he": "ערכות בנייה",
   "posted_at": "2026-11-30T06:15:47.188773+00:00"
+ },
+ {
+  "asin": "ali-1005006110203447",
+  "title": "TOPK Magnetic Car Phone Mount in Car Phone Holder Air Vent Magnetic, 6 N52 Magnets Universal Mobile Phone Holders for iPhone 15",
+  "title_he": "TOPK מגנטי לטלפון רכב תושבת במחזיק טלפון לרכב Air Vent Magnetic, 6 מגנטים N52 אוניברסליים מחזיקי טלפון נייד לאייפון 15",
+  "price": "$6.22",
+  "was": "$12.44",
+  "discount": "50%",
+  "rating": "96.2%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 1520,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8477b9dc7c8246bd973bde7834aa171cr.jpg",
+  "variant": 945,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mTWoAkixPrvY1XTOsL0y7wrzMTqORnmAA7fHDwuWabUOu45kVL3fwGimphoneVKh9t6pn0oXwcZZbWI92yNIS2Xtn8n9GzFFuPv8uXIOeIcwwh3kbP9BA065ZAz5j9dc5nss64BqjnoMWBxf6uMEAjE3bXJpoZXAkgeEvHjMkeOaoqLWINrlGwkur79Ac1a9P4FPichR7u23PgusFK1S0cjq6SS9XCBoVffqG6dPoOOSwLByqe7kwAspqthpcoqdZj2M5WiwXN1AXAVl3UJMqtzZG9nqiqAySrvbOZcli0toroiuIjHirRJNwtIWVQ2wS3qdy8QIhnDUddcB6gWG1GXHVzOmn1SiCtxuRkxBWxLNFrQghNC0EIlOn7vkYhsbl2A9CteSc0A2yZwB7xE1G08VCFzRu6ahq5ff7IAS2bbh1u6EnECzcwFwhnERFApEC31hzqxYCmbEon6ad1obusNHj0qpEFb7txBhypPgvFurG8LPuwZK1wyrK1cw6qdzi6atTJ4egDAR0dsTSMAJhOeVxzLbhVEz2eI6FI1xGIO2lUmjBcKbycjtXbWNm6OiEPdm4QImYnrNFfGORFVUUEdTf5WngsV7pESJGlBw1nUap2w15yTt1LAh7gN6h1lhG8tSJlN9RW45vQVpqb4C5kxMxqhjlS2gWMyLZSdWkMlCuDNRKDdQmWRtcecVf4TQraMxIT5gsMRny",
+  "sold": "4,000",
+  "album_ids": [
+   1520,
+   1521
+  ],
+  "coupon": "",
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/239350035/p/1/e/6/t/10301/1100188729936.mp4",
+  "category_slug": "aliexpress/magnetic car phone holder",
+  "category_en": "Car",
+  "category_he": "לרכב",
+  "posted_at": "2026-11-30T06:30:59.938501+00:00"
  }
 ]
