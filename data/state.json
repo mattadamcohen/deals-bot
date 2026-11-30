@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-30": 39
+  "2026-11-30": 40
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -426,6 +426,7 @@
   "j ver dress shirts": "2026-11-23T14:05:33.168577+00:00",
   "jacquard peacock novelty design": "2026-11-18T12:31:51.269576+00:00",
   "jakah professional electricians tool": "2026-11-25T15:01:09.626908+00:00",
+  "japan yell gashapon toys": "2026-11-30T17:06:05.857395+00:00",
   "jkuoo car jump starter": "2026-11-24T10:15:56.687739+00:00",
   "k mp hd wifi": "2026-11-16T17:46:40.087151+00:00",
   "k poe ip camera": "2026-11-22T10:16:11.061535+00:00",
@@ -1048,6 +1049,12 @@
    "username": "",
    "via": "join"
   },
+  "5503579524": {
+   "at": "2026-11-30T17:06:00.018233+00:00",
+   "name": "Romina",
+   "username": "romina_sarna",
+   "via": "join"
+  },
   "5513519488": {
    "at": "2026-11-25T17:30:48.764527+00:00",
    "name": "Aaron",
@@ -1520,11 +1527,12 @@
   "2143148498",
   "6452266287",
   "6446891314",
-  "6598759385"
+  "6598759385",
+  "5503579524"
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-30T16:09:46.863650+00:00",
- "last_post_at": "2026-11-30T16:45:45.185642+00:00",
+ "last_post_at": "2026-11-30T17:06:05.857267+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2687,6 +2695,7 @@
   "ali-1005007011535785": "2026-11-19T11:01:21.077597+00:00",
   "ali-1005007013974125": "2026-11-28T18:45:49.719728+00:00",
   "ali-1005007016024919": "2026-11-21T07:30:51.873176+00:00",
+  "ali-1005007038898033": "2026-11-30T17:06:05.830501+00:00",
   "ali-1005007039765295": "2026-11-20T09:01:03.629317+00:00",
   "ali-1005007043908778": "2026-11-23T16:01:20.777237+00:00",
   "ali-1005007129340508": "2026-11-27T17:45:59.402381+00:00",
@@ -2973,10 +2982,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "beauty",
   "aliexpress/1130-1203 Cyber Monday - Big Save",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/plush toy"
  ],
  "recent_groups": [
   "home-garden",
@@ -2987,17 +2996,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "pets",
   "other",
   "home",
   "fashion",
   "beauty",
   "home",
   "tech",
-  "tech"
+  "tech",
+  "kids"
  ],
  "recent_titles": [
-  "Electric Screwdriver Precision Sets 62 in 1 Power Tool Kit Rechargeable Wireless Mini Small Magnetic Bits for Xiaomi Cell Mobile",
   "Wrangler Men's Retro Slim Fit Bootcut Jean",
   "3pcs/set, Yoga Tension Belt, Elastic Fitness Resistance Band For Men Women, Yoga Stretch Belt For Strength Training",
   "Bed Sheet Organizers and Storage, 6 Pack Foldable Linen Closet Organizer Box \u2013 Bedding Holder for Sheet Set (King/Queen Sizes), Duvet Covers, Blankets (Grey)",
@@ -3008,7 +3016,8 @@
   "medicube NAD EGF Firming Serum for Face & Body, Elasticity & Anti-Aging",
   "Electric Window Cleaning Robot 5600Pa Automatic & Remot Control Limpiacristales Vacuum Glass Washing Robot for Home Appliances",
   "Screenless Pocket Digital Camera with Fill Light, Creative Tech Gift for Teens and Adults",
-  "Yanhama K100 Wet/Dry Vacuum Cleaner, 15,000Pa, 3-in-1 Self-Cleaning, 55-Min Runtime, Lay-Flat Design, Smart Display"
+  "Yanhama K100 Wet/Dry Vacuum Cleaner, 15,000Pa, 3-in-1 Self-Cleaning, 55-Min Runtime, Lay-Flat Design, Smart Display",
+  "Japan YELL Gashapon Toys Cute Fatty Milky Soft Hamster Flocking Plush Dolls Squeeze Anti Stress Relief Squishy Collect Ornaments"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3082,5 +3091,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136301
+ "tg_offset": 260136302
 }
