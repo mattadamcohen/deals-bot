@@ -2223,6 +2223,13 @@
       "pattern": "\\b(power ?banks?|portable chargers?|\\d{4,5} ?mah)\\b",
       "max": 1,
       "days": 2
+    },
+    {
+      "name": "game controllers",
+      "pattern": "\\b(controllers?|gamepads?|game ?pads?|joysticks?|joy-?cons?)\\b",
+      "max": 1,
+      "days": 4,
+      "exclude": "\\b(temperature|smart home|garage|sprinkler|charge controller|led controller|remote control car)\\b"
     }
   ],
   "theme_gap_posts": 2,
