@@ -835,7 +835,7 @@ def ali_ok(p, official=False):
         return False
     if CONFIG.get("ali_only_block") and re.search(CONFIG["ali_only_block"], p.get("product_title") or "", re.I):
         return False  # Matt, Nov 29: less niche AliExpress stuff (creams, slime, jewelry, refills)
-    if re.search(r"(?i)beauty|health|jewelry|hair extension|wigs", cats):
+    if re.search(r"(?i)beauty|health|jewelry|hair extension|wigs|food|grocery|beverage|snack|drink", cats):
         return False
     lo = CONFIG.get("ali_less_often")
     if lo and re.search(lo["regex"], p.get("product_title") or "", re.I) and random.random() < lo.get("skip_share", 0.75):
