@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-30": 19
+  "2026-11-30": 20
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -399,6 +399,7 @@
   "hot glitter dumpling squishy": "2026-11-22T20:30:52.517048+00:00",
   "ht a d ac": "2026-11-23T11:01:10.658817+00:00",
   "htc ne real time": "2026-11-29T05:46:00.500732+00:00",
+  "htc ne tws bluetooth": "2026-11-30T11:46:03.139826+00:00",
   "htmck electric smart robotic": "2026-11-20T14:30:56.295405+00:00",
   "hy portable projector": "2026-11-22T20:16:14.350326+00:00",
   "hydrojug ease o insulated": "2026-11-29T10:15:52.669445+00:00",
@@ -1478,7 +1479,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-30T07:48:57.613660+00:00",
- "last_post_at": "2026-11-30T11:30:50.569888+00:00",
+ "last_post_at": "2026-11-30T11:46:03.139708+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2844,6 +2845,7 @@
   "ali-1005012505016533": "2026-11-22T20:16:14.290918+00:00",
   "ali-1005012526980987": "2026-11-28T16:31:08.131156+00:00",
   "ali-1005012533883941": "2026-11-22T14:46:21.740033+00:00",
+  "ali-1005012594430190": "2026-11-30T11:46:03.082361+00:00",
   "ali-1005012601272584": "2026-11-20T13:30:48.329162+00:00",
   "ali-1005012649468795": "2026-11-22T20:30:52.437196+00:00",
   "ali-1005012649943924": "2026-11-24T13:16:21.173282+00:00",
@@ -2896,10 +2898,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/solar string lights outdoor",
   "pick",
   "pick",
-  "kitchen"
+  "kitchen",
+  "aliexpress/wireless earbuds"
  ],
  "recent_groups": [
   "fashion",
@@ -2910,17 +2912,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "kitchen",
   "fashion",
   "home",
   "fashion",
   "fashion",
-  "kitchen"
+  "kitchen",
+  "tech"
  ],
  "recent_titles": [
-  "Under Armour Men's Tech Textured Half Zip Long Sleeve",
   "4 Pack Large Closet Storage Baskets Bins for Shelves | Fabric Closet Organizers and Storage with Handles Home Organization | Decorative Collapsible Baskets for Organizing Clothes Toy Nursery 14\"x10\"",
   "XIAOMI TV Stick 4K (2nd Gen) Streaming Device with Google TV, Dolby Vision & Atmos, Wi-Fi 6, Bluetooth Voice Remote - Black",
   "Pasta Storage Box Transparent Plastic Grain Seal Tank Spaghetti Storage Container Moisture-Proof Snack Jar Kitchen Food Tank",
@@ -2931,7 +2932,8 @@
   "Solar Meteor Shower Lights Outdoor Meteor Lights 10Tubes Waterproof LED Falling Raindrop Christmas Halloween Fairy String Lights",
   "Women's Ankle Socks, 5 Pairs, Bamboo Rayon Ultra Thin Low Cut",
   "Champion Men's Reverse Weave Arena Hoodie, Embroidered Logo",
-  "KitchenAid Classic Multifunction Can Opener and Bottle Opener Easy to Use, Razor Sharp Stainless Steel Cutting Wheel, Soft Ergonomic Handles, Black"
+  "KitchenAid Classic Multifunction Can Opener and Bottle Opener Easy to Use, Razor Sharp Stainless Steel Cutting Wheel, Soft Ergonomic Handles, Black",
+  "HTC NE79 TWS Bluetooth 6.0 Earbuds AI Translation 135 Languages ENC Noise Cancelling HiFi Stereo Headphones with LED Display"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3000,6 +3002,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 0,
  "tg_offset": 260136298
 }
