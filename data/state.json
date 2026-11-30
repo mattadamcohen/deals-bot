@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-30": 31
+  "2026-11-30": 32
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -405,6 +405,7 @@
   "htc ne real time": "2026-11-29T05:46:00.500732+00:00",
   "htc ne tws bluetooth": "2026-11-30T11:46:03.139826+00:00",
   "htmck electric smart robotic": "2026-11-20T14:30:56.295405+00:00",
+  "htmck in cat scratching": "2026-11-30T16:01:09.284179+00:00",
   "hy portable projector": "2026-11-22T20:16:14.350326+00:00",
   "hydrojug ease o insulated": "2026-11-29T10:15:52.669445+00:00",
   "hydrojug traveler": "2026-11-16T13:46:30.722463+00:00",
@@ -802,7 +803,8 @@
   "focus-kitchen-and-home-2026-11-30-11",
   "focus-kitchen-and-home-2026-11-30-16",
   "focus-men-s-brand-fashion-2026-11-29-18",
-  "focus-men-s-brand-fashion-2026-11-30-12"
+  "focus-men-s-brand-fashion-2026-11-30-12",
+  "focus-men-s-brand-fashion-2026-11-30-18"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1515,7 +1517,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-30T12:04:58.914693+00:00",
- "last_post_at": "2026-11-30T15:45:46.614548+00:00",
+ "last_post_at": "2026-11-30T16:01:09.284087+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2387,16 +2389,12 @@
  },
  "pick_queue": [
   {
-   "alt": [],
-   "at": "2026-11-30T16:00:00+00:00",
-   "id": "1005013502804674",
-   "not_before": "2026-11-30T16:00:00+00:00",
+   "focus": true,
+   "id": "Men's brand fashion",
    "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1130-pocketcam",
-   "store": "aliexpress",
-   "title": "Screenless Pocket Digital Camera with Fill Light, Creative Tech Gift for Teens and Adults",
-   "url": "https://s.click.aliexpress.com/e/_c33FaOWp"
+   "sid": "focus-men-s-brand-fashion-2026-11-30-18",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -2805,6 +2803,7 @@
   "ali-1005009663596581": "2026-11-18T14:01:59.988171+00:00",
   "ali-1005009738330168": "2026-11-28T15:34:18.586323+00:00",
   "ali-1005009759780480": "2026-11-25T05:45:58.722928+00:00",
+  "ali-1005009806808435": "2026-11-30T16:01:09.226882+00:00",
   "ali-1005009812128178": "2026-11-22T12:15:46.736054+00:00",
   "ali-1005009870602905": "2026-11-25T06:30:59.209764+00:00",
   "ali-1005009937260935": "2026-11-20T11:31:01.224284+00:00",
@@ -2962,10 +2961,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/precision screwdriver set",
   "pick",
   "aliexpress/resistance bands set",
-  "home-garden/2422430011"
+  "home-garden/2422430011",
+  "aliexpress/cat toys"
  ],
  "recent_groups": [
   "automotive",
@@ -2976,17 +2975,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "other",
   "home",
   "tech",
   "other",
   "home",
   "other",
   "sport",
-  "home"
+  "home",
+  "pets"
  ],
  "recent_titles": [
-  "HTC NE79 TWS Bluetooth 6.0 Earbuds AI Translation 135 Languages ENC Noise Cancelling HiFi Stereo Headphones with LED Display",
   "Luxe Color Changing Foundation for Mature Skin, Color Matching, Medium",
   "Solar String Light Artificial Leaf Flower Light Garland Decoration Outdoor Room Curtain Lamp for Wedding Party Garden",
   "KERUI Smart Fingerprint Padlock Waterproof Fingerprint Keyless Door Lock Type C Rechargeable Security Padlock for House",
@@ -2997,7 +2995,8 @@
   "Electric Screwdriver Precision Sets 62 in 1 Power Tool Kit Rechargeable Wireless Mini Small Magnetic Bits for Xiaomi Cell Mobile",
   "Wrangler Men's Retro Slim Fit Bootcut Jean",
   "3pcs/set, Yoga Tension Belt, Elastic Fitness Resistance Band For Men Women, Yoga Stretch Belt For Strength Training",
-  "Bed Sheet Organizers and Storage, 6 Pack Foldable Linen Closet Organizer Box \u2013 Bedding Holder for Sheet Set (King/Queen Sizes), Duvet Covers, Blankets (Grey)"
+  "Bed Sheet Organizers and Storage, 6 Pack Foldable Linen Closet Organizer Box \u2013 Bedding Holder for Sheet Set (King/Queen Sizes), Duvet Covers, Blankets (Grey)",
+  "HTMCK2in1 Cat Scratching Board And Nest Oval Corrugated Paper Wear-Resistant Claw Grinding Toy Protect Furniture Cat Accessories"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3067,6 +3066,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136301
 }
