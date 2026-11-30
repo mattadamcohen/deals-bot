@@ -160,6 +160,18 @@ body{background:linear-gradient(180deg,#0a1a6e 0,#06124f 520px,#050e3d 100%) fix
 .tg-card h3{font-family:Montserrat,Heebo;font-style:italic}
 .chips{padding:4px 6px 6px;margin:0 -6px}
 @media (min-width:700px){.chips{flex-wrap:wrap;overflow:visible}}
+.filters{background:linear-gradient(180deg,#06124f 85%,rgba(6,18,79,0))}
+@media (max-width:699px){
+ .chips{-webkit-mask-image:linear-gradient(to left,#000 85%,transparent);mask-image:linear-gradient(to left,#000 85%,transparent)}
+ [dir=ltr] .chips{-webkit-mask-image:linear-gradient(to right,#000 85%,transparent);mask-image:linear-gradient(to right,#000 85%,transparent)}
+ .hero-in{padding:18px 16px 20px}
+ .hero h1{font-size:32px;line-height:1.05}
+ .hero p{font-size:14px}
+ .pills{gap:6px;margin-top:10px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+ .pills::-webkit-scrollbar{display:none}
+ .pill{flex:none;font-size:12px;padding:4px 10px}
+ .chip{padding:7px 12px;font-size:13px}
+}
 .tg-card a{background:var(--yel);color:#06124f;transform:skewX(-8deg)}
 .more{background:linear-gradient(90deg,var(--yel),var(--org));color:#06124f;border:0;font-weight:900;transform:skewX(-6deg)}
 footer{background:#040b30;color:#9fb4ff}
