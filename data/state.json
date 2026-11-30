@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-11-30": 41
+  "2026-11-30": 42
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -378,6 +378,7 @@
   "full body solid silicone": "2026-11-29T12:30:57.087514+00:00",
   "fun boomerang for": "2026-11-24T10:01:08.455492+00:00",
   "g free yoga pants": "2026-11-22T16:31:06.510441+00:00",
+  "gamepad wireless gaming controller": "2026-11-30T17:46:41.948301+00:00",
   "gamesir nova lite wireless": "2026-11-27T12:46:24.595065+00:00",
   "gamesir x s mobile": "2026-11-17T12:30:56.593447+00:00",
   "geedel rotary cheese grater": "2026-11-22T17:45:47.029419+00:00",
@@ -1533,7 +1534,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-11-30T16:09:46.863650+00:00",
- "last_post_at": "2026-11-30T17:30:55.420293+00:00",
+ "last_post_at": "2026-11-30T17:46:41.948170+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2679,6 +2680,7 @@
   "ali-1005006966123998": "2026-11-18T08:01:06.593615+00:00",
   "ali-1005006967218963": "2026-11-27T12:46:24.514504+00:00",
   "ali-1005006967315803": "2026-11-18T12:31:51.206916+00:00",
+  "ali-1005006967391791": "2026-11-30T17:46:41.848958+00:00",
   "ali-1005006980938074": "2026-11-26T16:01:15.652801+00:00",
   "ali-1005006994669841": "2026-11-18T11:31:07.167293+00:00",
   "ali-1005006994770005": "2026-11-27T16:15:52.322065+00:00",
@@ -2985,9 +2987,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/plush toy",
-  "aliexpress/storage organizer"
+  "aliexpress/storage organizer",
+  "aliexpress/switch controller"
  ],
  "recent_groups": [
   "home-garden",
@@ -2998,17 +3000,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "beauty",
   "home",
   "tech",
   "tech",
   "kids",
-  "home"
+  "home",
+  "tech"
  ],
  "recent_titles": [
-  "3pcs/set, Yoga Tension Belt, Elastic Fitness Resistance Band For Men Women, Yoga Stretch Belt For Strength Training",
   "Bed Sheet Organizers and Storage, 6 Pack Foldable Linen Closet Organizer Box \u2013 Bedding Holder for Sheet Set (King/Queen Sizes), Duvet Covers, Blankets (Grey)",
   "HTMCK2in1 Cat Scratching Board And Nest Oval Corrugated Paper Wear-Resistant Claw Grinding Toy Protect Furniture Cat Accessories",
   "Cole Haan Men's Grand Crosscourt Premier Sneaker",
@@ -3019,7 +3020,8 @@
   "Screenless Pocket Digital Camera with Fill Light, Creative Tech Gift for Teens and Adults",
   "Yanhama K100 Wet/Dry Vacuum Cleaner, 15,000Pa, 3-in-1 Self-Cleaning, 55-Min Runtime, Lay-Flat Design, Smart Display",
   "Japan YELL Gashapon Toys Cute Fatty Milky Soft Hamster Flocking Plush Dolls Squeeze Anti Stress Relief Squishy Collect Ornaments",
-  "For DJI Neo 2 Drone Accessories Storage Box Organizer Portable Travel Bag Battery Slot Holder Protective Cover Case"
+  "For DJI Neo 2 Drone Accessories Storage Box Organizer Portable Travel Bag Battery Slot Holder Protective Cover Case",
+  "Gamepad Wireless Gaming Controller Machenike G5 Pro Elite Hall Trigger Joystick Mecha-Tactile Buttons For Switch PC Android IOS"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
