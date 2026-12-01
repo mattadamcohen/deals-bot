@@ -1,33 +1,5 @@
 [
  {
-  "asin": "B07YP2VH4B",
-  "title": "KitchenAid Classic Multifunction Can Opener and Bottle Opener Easy to Use, Razor Sharp Stainless Steel Cutting Wheel, Soft Ergonomic Handles, Black",
-  "title_he": "פותחן קופסאות ופותחן בקבוקים רב תכליתי KitchenAid Classic קל לשימוש, גלגל חיתוך מפלדת אל חלד חד כתער, ארגונומי רך...",
-  "price": "$12.99",
-  "was": "$14.99",
-  "discount": "13%",
-  "rating": "4.6",
-  "reviews": "92,886",
-  "rank": 13,
-  "source": "bestsellers",
-  "message_id": 1542,
-  "image": "https://m.media-amazon.com/images/I/51yO+bt+mqL._AC_SL1500_.jpg",
-  "variant": 485,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1542,
-   1543
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/55198963-173d-4ebd-97b8-51c8d08c1da8/default.jobtemplate.mp4.480.mp4",
-  "category_slug": "kitchen",
-  "category_en": "Kitchen & Dining",
-  "category_he": "מטבח ואירוח",
-  "posted_at": "2026-11-30T11:30:50.568639+00:00"
- },
- {
   "asin": "ali-1005012594430190",
   "title": "HTC NE79 TWS Bluetooth 6.0 Earbuds AI Translation 135 Languages ENC Noise Cancelling HiFi Stereo Headphones with LED Display",
   "title_he": "HTC NE79 TWS Bluetooth 6.0 אוזניות AI תרגום 135 שפות ENC ביטול רעשים אוזניות סטריאו HiFi עם תצוגת LED",
@@ -1057,5 +1029,34 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-01T10:30:59.030606+00:00"
+ },
+ {
+  "asin": "B008AXURAW",
+  "title": "Fossil Men's Watch, Grant Quartz Chronograph Watch",
+  "title_he": "שעון גברים Fossil, שעון כרונוגרף גרנט קוורץ",
+  "price": "$108.00",
+  "was": "$180.00",
+  "discount": "40%",
+  "rating": "4.6",
+  "reviews": "3,806",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1600,
+  "image": "https://m.media-amazon.com/images/I/71bIzlId7-L._AC_SL1500_.jpg",
+  "variant": 638,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1600,
+   1601
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/v2/1ec1d626-8a5f-51c2-aba9-b793115b10cd/ShortForm-Generic-480p-16-9-1409173089793-rpcbe5.mp4",
+  "ships_il": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-01T10:46:14.869972+00:00"
  }
 ]

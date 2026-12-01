@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-01": 15
+  "2026-12-01": 16
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -77,7 +77,7 @@
   "B0DP4KNGWM": "2026-11-18T14:34:05.411603+00:00",
   "B0DQV9PZ8S": "2026-11-17T18:01:00.469465+00:00",
   "B0DWY189WB": "2026-11-19T14:00:59.709483+00:00",
-  "B0DYDC75Z6": "2026-11-25T05:04:43.329545+00:00",
+  "B0DYDC75Z6": "2026-12-01T10:46:14.872444+00:00",
   "B0DYDC96JY": "2026-11-16T18:16:27.065903+00:00",
   "B0DZML2RR7": "2026-11-27T06:31:14.418153+00:00",
   "B0F1Y8WH4Y": "2026-11-23T06:31:02.420314+00:00",
@@ -376,7 +376,7 @@
   "for iphone pro max": "2026-11-15T17:09:36.727958+00:00",
   "for tineco floor one": "2026-11-29T13:30:51.966425+00:00",
   "fossil minimalist quartz stainless": "2026-11-16T18:16:27.065909+00:00",
-  "fossil watch": "2026-11-25T05:04:43.329553+00:00",
+  "fossil watch": "2026-12-01T10:46:14.872450+00:00",
   "friends city street view": "2026-11-28T19:15:51.336331+00:00",
   "friends princess luxury ice": "2026-11-18T05:01:00.254571+00:00",
   "frost buddy universal can": "2026-11-24T20:01:43.155026+00:00",
@@ -1578,7 +1578,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-01T07:33:57.521341+00:00",
- "last_post_at": "2026-12-01T10:30:59.032267+00:00",
+ "last_post_at": "2026-12-01T10:46:14.872138+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2689,14 +2689,6 @@
    "sid": "pick-1201-niimbot-b21",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005008299487606.html"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-01-12",
-   "store": "amazon_focus",
-   "url": "focus"
   }
  ],
  "posted": {
@@ -2706,6 +2698,7 @@
   "B0035LCFNQ": "2026-11-19T14:00:59.646325+00:00",
   "B003NX8DH8": "2026-11-23T07:46:01.714845+00:00",
   "B0051QGCIW": "2026-11-30T09:01:02.032727+00:00",
+  "B008AXURAW": "2026-12-01T10:46:14.825585+00:00",
   "B00949CTQQ": "2026-11-22T17:16:16.059958+00:00",
   "B00FZN1MU4": "2026-11-27T11:45:50.899921+00:00",
   "B00NX0WXQI": "2026-11-16T08:30:50.619410+00:00",
@@ -3287,8 +3280,8 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/backpack",
   "aliexpress/kids toys",
+  "pick",
   "pick",
   "pick"
  ],
@@ -3302,16 +3295,15 @@
  ],
  "recent_themes": [
   "tech",
-  "tech",
   "beauty",
   "pets",
   "fashion",
   "kids",
   "tech",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "10000mAh 4000mAh Camping Fan Rechargeable Desktop Portable Circulator Wireless Ceiling Electric Fan with Power Bank LED Lighting",
   "4 Player Interactive Memory Matching Board Game - Colorful Fruit & Animal Sliding Puzzle for Family Fun,Ideal for Kids",
   "Champion Men's Powerblend Hoodie, Midweight Fleece, Tonal Script Logo",
   "GRANNY SAYS 11 Inch Cube Storage Bins, 6-Pack Storage Cube Organizer, Pink",
@@ -3322,7 +3314,8 @@
   "50L 80L Men's Large Travel Backpack, Separate Shoe Compartment Waterproof Business Backpack Outdoor Sports Black Storage Bag",
   "11/13/16 Inch LCD Writing Board Doodle Drawing Tablet Painting Educational Toy for Kids Aged 3-8 Years Boys Girls Birthday Gifts",
   "Xiaomi Self Install Smart Lock No Drill DIY Retrofit Smart Door Lock Matter over Thread WiFi Bluetooth App Remote Unlock Google Voice Control Auto Lock",
-  "XIAOMI New Smart Camera 4 Dual Camera Edition\uff0c5MP 3K 360\u00b0\uff0cBaby Crying Detection\uff0cPet Detection\uff0cChinese Version With Adapter"
+  "XIAOMI New Smart Camera 4 Dual Camera Edition\uff0c5MP 3K 360\u00b0\uff0cBaby Crying Detection\uff0cPet Detection\uff0cChinese Version With Adapter",
+  "Fossil Men's Watch, Grant Quartz Chronograph Watch"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3415,6 +3408,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136308
+ "since_ali": 1,
+ "tg_offset": 260136309
 }
