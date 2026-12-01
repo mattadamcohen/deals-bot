@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-01": 4
+  "2026-12-01": 5
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -580,6 +580,7 @@
   "phatoil aromatherapy fragrance oil": "2026-11-26T14:31:21.010354+00:00",
   "piece bicycle dynamometer wrench": "2026-11-18T16:01:31.979475+00:00",
   "piece set travel bag": "2026-11-29T13:49:06.815684+00:00",
+  "player interactive memory matching": "2026-12-01T06:45:52.562979+00:00",
   "pocket zipper card binder": "2026-11-22T12:15:46.795919+00:00",
   "pok mon tcg mega": "2026-11-20T18:01:21.598112+00:00",
   "pokemon cards plus a": "2026-11-20T15:00:57.006964+00:00",
@@ -1554,7 +1555,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-01T05:04:25.557573+00:00",
- "last_post_at": "2026-12-01T06:15:49.399063+00:00",
+ "last_post_at": "2026-12-01T06:45:52.562873+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2879,6 +2880,7 @@
   "ali-1005010323750589": "2026-11-19T06:01:02.107095+00:00",
   "ali-1005010323880088": "2026-11-18T17:30:57.396925+00:00",
   "ali-1005010330073102": "2026-11-20T06:00:51.600574+00:00",
+  "ali-1005010332273822": "2026-12-01T06:45:52.466812+00:00",
   "ali-1005010332506017": "2026-11-24T10:15:56.623186+00:00",
   "ali-1005010348397664": "2026-11-20T09:30:51.498552+00:00",
   "ali-1005010376439460": "2026-11-27T05:01:01.073241+00:00",
@@ -3016,10 +3018,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "hpc",
   "aliexpress/1130-1203 Cyber Monday - Big Save",
   "aliexpress/1130-1203 Cyber Monday - Bestsellers",
-  "aliexpress/power bank"
+  "aliexpress/power bank",
+  "aliexpress/board game family"
  ],
  "recent_groups": [
   "kitchen",
@@ -3030,17 +3032,16 @@
   "hpc"
  ],
  "recent_themes": [
-  "kids",
   "home",
   "tech",
   "tech",
   "beauty",
   "other",
   "sport",
-  "tech"
+  "tech",
+  "kids"
  ],
  "recent_titles": [
-  "medicube NAD EGF Firming Serum for Face & Body, Elasticity & Anti-Aging",
   "Electric Window Cleaning Robot 5600Pa Automatic & Remot Control Limpiacristales Vacuum Glass Washing Robot for Home Appliances",
   "Screenless Pocket Digital Camera with Fill Light, Creative Tech Gift for Teens and Adults",
   "Yanhama K100 Wet/Dry Vacuum Cleaner, 15,000Pa, 3-in-1 Self-Cleaning, 55-Min Runtime, Lay-Flat Design, Smart Display",
@@ -3051,7 +3052,8 @@
   "Boka Toothpaste - Nano Hydroxyapatite Toothpaste, Fluoride Free Toothpaste",
   "CUSU Memoria Ram DDR4 8gb 16gb 3200mhz DDR4 Desktop Memory 288pin Udimm Heatsink for Motherboard",
   "Original Shimano MT200 MT201 M315 MTB Mountain Bike Hydraulic Disc Brake MT200 Brakes 2 Piston 3 Finger Steel Lever BL-MT200",
-  "10000mAh 4000mAh Camping Fan Rechargeable Desktop Portable Circulator Wireless Ceiling Electric Fan with Power Bank LED Lighting"
+  "10000mAh 4000mAh Camping Fan Rechargeable Desktop Portable Circulator Wireless Ceiling Electric Fan with Power Bank LED Lighting",
+  "4 Player Interactive Memory Matching Board Game - Colorful Fruit & Animal Sliding Puzzle for Family Fun,Ideal for Kids"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3125,5 +3127,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136307
+ "tg_offset": 260136308
 }
