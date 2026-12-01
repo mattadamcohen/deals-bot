@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-01": 29
+  "2026-12-01": 30
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -499,6 +499,7 @@
   "long steel wire pole": "2026-11-26T12:31:07.133475+00:00",
   "loratap tuya smart life": "2026-11-24T09:45:55.521379+00:00",
   "low-power wifi video doorbell": "2026-11-21T05:31:25.483514+00:00",
+  "ls of new airflow": "2026-12-01T15:31:13.406371+00:00",
   "lubluelu v w hot": "2026-11-23T10:01:23.251585+00:00",
   "luncheon meat egg cutter": "2026-11-28T17:45:50.940133+00:00",
   "luxe color changing foundation": "2026-11-30T12:05:04.311102+00:00",
@@ -1595,7 +1596,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-01T11:49:07.463809+00:00",
- "last_post_at": "2026-12-01T15:01:31.462293+00:00",
+ "last_post_at": "2026-12-01T15:31:13.406011+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2653,19 +2654,6 @@
   },
   {
    "alt": [],
-   "at": "2026-12-01T15:30:00+00:00",
-   "id": "1005012904240001",
-   "not_before": "2026-12-01T15:30:00+00:00",
-   "note_en": "\ud83d\udce6 Ships from an Israel warehouse \u00b7 no import tax",
-   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05d1\u05dc\u05d9 \u05de\u05db\u05e1",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-ilwh-1005012904240001",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005012904240001.html"
-  },
-  {
-   "alt": [],
    "id": "1005010535516482",
    "not_before": "2026-12-01T16:00:00+00:00",
    "over_cap_ok": true,
@@ -3302,6 +3290,7 @@
   "ali-1005012863295710": "2026-11-21T15:30:50.640872+00:00",
   "ali-1005012873002832": "2026-11-25T12:31:06.008110+00:00",
   "ali-1005012890022315": "2026-11-20T05:30:55.529521+00:00",
+  "ali-1005012904240001": "2026-12-01T15:31:13.332510+00:00",
   "ali-1005012910443615": "2026-11-28T17:01:05.325482+00:00",
   "ali-1005012918240718": "2026-11-22T19:00:55.421495+00:00",
   "ali-1005012925166688": "2026-11-23T19:00:57.004740+00:00",
@@ -3349,9 +3338,9 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/solar string lights outdoor",
   "aliexpress/kids activity set",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -3363,17 +3352,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kids",
   "home",
   "tech",
   "kitchen",
   "kitchen",
   "home",
   "kids",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "115 In1 Precision Screwdriver Set, Tool Gifts for Men, for Computer, Macbook, Laptop, Screwdriver Bits Are Made of High-quality",
   "11/5/1 PCS Beach Sand Play Water Set Folding Bucket Summer Toys for Children Kids Outdoor Game Sandbox Accessories Color Random",
   "Electro Max 900W Carbon Tube Radiant Heater Oscillating Tower Warmer 450W/900W Fast Heat Stove Home Living Room Bedroom Foot Warmer Tip-Over Safe Winter Radiator",
   "NiiMbot B21 B21 PRO Bluetooth Adhesive Label Printers Mini Thermal Printer Wireless Barcode Label Maker for Office Clothing",
@@ -3384,7 +3372,8 @@
   "All-Clad HA1\u00ae Nonstick, 2-Piece Fry Pan Set, Induction Ready",
   "110V/220V Outdoor String Lights LED G40 Festoon Fairy Patio Garland Lamp Wedding Street Camping Garden Party Decoration Lights",
   "Mathematical Intelligence Math Toys Funny Frog Scale Children's Early Education Toys Addition Subtraction Balance Enlightenment",
-  "Champion Men's Powerblend Pullover Hoodie"
+  "Champion Men's Powerblend Pullover Hoodie",
+  "LS2 OF616 New Airflow II Open Face Motorcycle Helmet 3/4 Scooter Moped Helmet Matte Black Summer Breathable ECE Approved Visor"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
