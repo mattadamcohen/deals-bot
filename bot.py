@@ -903,11 +903,17 @@ def ali_pick(state):
                 picks = [{"q": name, "sale": True, "en": "AliExpress sale", "he": "מבצע אליאקספרס"}] + picks
         except Exception as e:
             log(f"  (AliExpress sale lists failed: {e})")
+    if not arg("keyword") and random.random() < CONFIG.get("ali_hot_share", 0):
+        # Matt, Dec 1: the portal's "Hot Deals" (popular + higher commission), still through every filter
+        picks = [{"q": "hot deals", "hot": True, "en": "AliExpress hot deals", "he": "דילים חמים באליאקספרס"}] + picks
     for q in picks:
         tried += 1
         try:
-            prods = aliexpress.sale_products(q["q"], page=random.randint(1, 5)) if q.get("sale") else \
-                aliexpress.search(keywords=q["q"], page=1 if arg("keyword") else random.randint(1, 3), page_size=50)
+            if q.get("hot"):
+                prods = aliexpress.hot_products(page=random.randint(1, 8), page_size=50)
+            else:
+                prods = aliexpress.sale_products(q["q"], page=random.randint(1, 5)) if q.get("sale") else \
+                    aliexpress.search(keywords=q["q"], page=1 if arg("keyword") else random.randint(1, 3), page_size=50)
         except Exception as e:
             log(f"  (AliExpress search '{q['q']}' failed: {e})")
             continue

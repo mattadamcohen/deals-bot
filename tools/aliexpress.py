@@ -85,7 +85,8 @@ def hot_products(keywords=None, category_ids=None, page=1, page_size=50,
         min_sale_price=min_price, max_sale_price=max_price,
         fields="product_id,product_title,product_main_image_url,target_sale_price,"
                "target_original_price,discount,promotion_link,lastest_volume,"
-               "evaluate_rate,first_level_category_name,second_level_category_name,shop_id",
+               "evaluate_rate,first_level_category_name,second_level_category_name,shop_id,shop_name,"
+               "product_small_image_urls,promo_code_info,product_video_url",
     )
     return _products(res)
 
