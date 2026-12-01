@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-01": 31
+  "2026-12-01": 32
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -236,6 +236,7 @@
   "baby head protector backpack": "2026-11-16T08:01:44.321795+00:00",
   "backpack school bag girl": "2026-11-24T20:31:35.812339+00:00",
   "balance stacking board games": "2026-11-23T15:01:13.989479+00:00",
+  "baseus bass bs lite": "2026-12-01T16:01:08.835956+00:00",
   "baseus bass ep ultra": "2026-11-23T10:31:23.565832+00:00",
   "baseus eh nc anc": "2026-11-20T17:01:02.349362+00:00",
   "baseus ep pro anc": "2026-11-29T10:47:21.722659+00:00",
@@ -796,7 +797,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-2026-11-24-14",
   "focus-2026-11-24-19",
   "focus-2026-11-25-10",
   "focus-2026-11-25-11",
@@ -855,7 +855,8 @@
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
-  "focus-men-s-brand-fashion-2026-12-01-12"
+  "focus-men-s-brand-fashion-2026-12-01-12",
+  "focus-men-s-brand-fashion-2026-12-01-18"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1597,7 +1598,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-01T11:49:07.463809+00:00",
- "last_post_at": "2026-12-01T15:46:11.943058+00:00",
+ "last_post_at": "2026-12-01T16:01:08.835631+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2655,15 +2656,6 @@
   },
   {
    "alt": [],
-   "id": "1005010535516482",
-   "not_before": "2026-12-01T16:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1201c-1005010535516482",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005010535516482.html"
-  },
-  {
-   "alt": [],
    "id": "1005009093236884",
    "not_before": "2026-12-02T07:00:00+00:00",
    "over_cap_ok": true,
@@ -2734,6 +2726,14 @@
    "sid": "pick-1201c-1005013263515383",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005013263515383.html"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-01-18",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3209,6 +3209,7 @@
   "ali-1005010494917050": "2026-11-23T15:15:55.981299+00:00",
   "ali-1005010530053881": "2026-11-25T11:45:51.654477+00:00",
   "ali-1005010530284521": "2026-11-18T06:00:57.865414+00:00",
+  "ali-1005010535516482": "2026-12-01T16:01:08.745232+00:00",
   "ali-1005010537477228": "2026-11-27T16:45:50.325430+00:00",
   "ali-1005010545227322": "2026-11-29T11:15:54.749912+00:00",
   "ali-1005010552969315": "2026-11-16T18:45:48.120337+00:00",
@@ -3340,10 +3341,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids activity set",
   "pick",
   "pick",
-  "aliexpress/kitchen gadgets"
+  "aliexpress/kitchen gadgets",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -3354,17 +3355,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "kitchen",
   "kitchen",
   "home",
   "kids",
   "fashion",
   "other",
-  "kitchen"
+  "kitchen",
+  "tech"
  ],
  "recent_titles": [
-  "Electro Max 900W Carbon Tube Radiant Heater Oscillating Tower Warmer 450W/900W Fast Heat Stove Home Living Room Bedroom Foot Warmer Tip-Over Safe Winter Radiator",
   "NiiMbot B21 B21 PRO Bluetooth Adhesive Label Printers Mini Thermal Printer Wireless Barcode Label Maker for Office Clothing",
   "Foam Airplanes - Stocking Stuffers for Kids All Ages 4 5 6 7 8 9 10 Year Old - Best Toy Gift - Boy Toys Stocking Stuffer Gifts - Air Plane Gift Idea - Easter Basket Gifts for Boys & Girls Party Favors",
   "3D Printer Filament Storage Bag PLA ABS PETG TPU Nylon Sealed Filament Bag Pump Dryer Safekeep Humidity Resistant Printer Part",
@@ -3375,7 +3375,8 @@
   "Mathematical Intelligence Math Toys Funny Frog Scale Children's Early Education Toys Addition Subtraction Balance Enlightenment",
   "Champion Men's Powerblend Pullover Hoodie",
   "LS2 OF616 New Airflow II Open Face Motorcycle Helmet 3/4 Scooter Moped Helmet Matte Black Summer Breathable ECE Approved Visor",
-  "250ml Mini Wireless USB Rechargeable Electric Vegetable Chopper Garlic Crusher Food Chopper for Kitchen Gadgets for Garlic"
+  "250ml Mini Wireless USB Rechargeable Electric Vegetable Chopper Garlic Crusher Food Chopper for Kitchen Gadgets for Garlic",
+  "Baseus Bass BS2 Lite True Wireless Earbuds Bluetooth 6.0 Semi-in-Ear Earphones 2-Mic AI ENC 40H Playtime IP55 SuperBass Ear buds"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
