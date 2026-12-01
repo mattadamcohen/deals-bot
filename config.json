@@ -53,25 +53,25 @@
       "slug": "appliances",
       "en": "Appliances",
       "he": "מכשירי חשמל",
-      "weight": 0.3
+      "weight": 0
     },
     {
       "slug": "hi",
       "en": "Tools & Home Improvement",
       "he": "כלי עבודה ושיפוצים",
-      "weight": 0.3
+      "weight": 0
     },
     {
       "slug": "lawn-garden",
       "en": "Patio, Lawn & Garden",
       "he": "גינה ומרפסת",
-      "weight": 0.3
+      "weight": 0
     },
     {
       "slug": "automotive",
       "en": "Automotive",
       "he": "רכב",
-      "weight": 1
+      "weight": 0
     },
     {
       "slug": "beauty",
@@ -83,7 +83,7 @@
       "slug": "hpc",
       "en": "Health & Household",
       "he": "בריאות ומשק בית",
-      "weight": 2
+      "weight": 0
     },
     {
       "slug": "fashion",
@@ -101,7 +101,7 @@
       "slug": "baby-products",
       "en": "Baby",
       "he": "תינוקות",
-      "weight": 2
+      "weight": 0
     },
     {
       "slug": "toys-and-games",
@@ -113,43 +113,43 @@
       "slug": "sporting-goods",
       "en": "Sports & Outdoors",
       "he": "ספורט וטבע",
-      "weight": 2
+      "weight": 0.5
     },
     {
       "slug": "pet-supplies",
       "en": "Pet Supplies",
       "he": "ציוד לחיות מחמד",
-      "weight": 2
+      "weight": 0
     },
     {
       "slug": "office-products",
       "en": "Office Products",
       "he": "ציוד משרדי",
-      "weight": 1
+      "weight": 0
     },
     {
       "slug": "arts-crafts",
       "en": "Arts, Crafts & Sewing",
       "he": "יצירה ואומנות",
-      "weight": 1
+      "weight": 0
     },
     {
       "slug": "musical-instruments",
       "en": "Musical Instruments",
       "he": "כלי נגינה",
-      "weight": 0.3
+      "weight": 0
     },
     {
       "slug": "industrial",
       "en": "Industrial & Scientific",
       "he": "תעשייה ומדע",
-      "weight": 0.3
+      "weight": 0
     },
     {
       "slug": "books",
       "en": "Books",
       "he": "ספרים",
-      "weight": 0.3
+      "weight": 0
     },
     {
       "slug": "fashion/1040660",
@@ -197,7 +197,7 @@
       "slug": "home-garden/1063252",
       "en": "Bedding",
       "he": "מצעים",
-      "weight": 0.1
+      "weight": 0
     },
     {
       "slug": "toys-and-games/166092011",
@@ -347,7 +347,7 @@
       "slug": "automotive/15718271",
       "en": "Car Care",
       "he": "טיפוח הרכב",
-      "weight": 0.8
+      "weight": 0
     },
     {
       "slug": "luggage/15743251",
@@ -383,7 +383,7 @@
       "slug": "sporting-goods/3400371",
       "en": "Camping & Hiking",
       "he": "קמפינג וטיולים",
-      "weight": 0.8
+      "weight": 0
     },
     {
       "slug": "pc/300189",
@@ -900,12 +900,6 @@
       "weight": 1
     },
     {
-      "q": "led light room decor",
-      "en": "Home decor",
-      "he": "עיצוב הבית",
-      "weight": 2
-    },
-    {
       "q": "kitchen gadgets",
       "en": "Kitchen",
       "he": "מטבח",
@@ -921,18 +915,6 @@
       "q": "backpack",
       "en": "Bags",
       "he": "תיקים",
-      "weight": 1
-    },
-    {
-      "q": "hair accessories girls",
-      "en": "Accessories",
-      "he": "אקססוריז",
-      "weight": 1
-    },
-    {
-      "q": "phone case",
-      "en": "Tech",
-      "he": "גאדג'טים",
       "weight": 1
     },
     {
@@ -972,24 +954,6 @@
       "weight": 2
     },
     {
-      "q": "solar garden lights outdoor",
-      "en": "Outdoor lighting",
-      "he": "תאורת חוץ",
-      "weight": 3
-    },
-    {
-      "q": "outdoor string lights",
-      "en": "Outdoor lighting",
-      "he": "תאורת חוץ",
-      "weight": 2
-    },
-    {
-      "q": "solar wall light motion sensor",
-      "en": "Outdoor lighting",
-      "he": "תאורת חוץ",
-      "weight": 2
-    },
-    {
       "q": "kids activity set",
       "en": "Kids activities",
       "he": "פעילות לילדים",
@@ -997,12 +961,6 @@
     },
     {
       "q": "kids science experiment kit",
-      "en": "Kids activities",
-      "he": "פעילות לילדים",
-      "weight": 2
-    },
-    {
-      "q": "sticker activity book kids",
       "en": "Kids activities",
       "he": "פעילות לילדים",
       "weight": 2
@@ -1050,29 +1008,8 @@
       "weight": 0.4
     },
     {
-      "q": "POCO",
-      "require": "poco",
-      "en": "Top brands",
-      "he": "מותגים מובילים",
-      "weight": 0.4
-    },
-    {
-      "q": "OnePlus",
-      "require": "oneplus",
-      "en": "Top brands",
-      "he": "מותגים מובילים",
-      "weight": 0.4
-    },
-    {
       "q": "QOOVI",
       "require": "qoovi",
-      "en": "Top brands",
-      "he": "מותגים מובילים",
-      "weight": 0.4
-    },
-    {
-      "q": "Vikefon",
-      "require": "vikefon",
       "en": "Top brands",
       "he": "מותגים מובילים",
       "weight": 0.4
@@ -1120,13 +1057,6 @@
       "weight": 0.8
     },
     {
-      "q": "K&F Concept",
-      "require": "k&f",
-      "en": "Top brands",
-      "he": "מותגים מובילים",
-      "weight": 0.4
-    },
-    {
       "q": "Netac",
       "require": "netac",
       "en": "Top brands",
@@ -1160,26 +1090,6 @@
       "en": "Top brands",
       "he": "מותגים מובילים",
       "weight": 0.4
-    },
-    {
-      "q": "Attack Shark",
-      "require": "attack shark",
-      "en": "Top brands",
-      "he": "מותגים מובילים",
-      "weight": 0.4
-    },
-    {
-      "q": "Potdemiel",
-      "require": "potdemiel",
-      "en": "Top brands",
-      "he": "מותגים מובילים",
-      "weight": 0.8
-    },
-    {
-      "q": "squishy advent calendar",
-      "en": "Squishies",
-      "he": "סקווישים",
-      "weight": 1
     },
     {
       "q": "squishy surprise box",
@@ -1309,12 +1219,6 @@
       "q": "digital photo frame wifi",
       "en": "Gift ideas",
       "he": "רעיונות למתנה",
-      "weight": 2
-    },
-    {
-      "q": "baby car mirror camera",
-      "en": "Baby",
-      "he": "תינוקות",
       "weight": 2
     },
     {
@@ -2082,7 +1986,7 @@
     "flood light": 30
   },
   "coupon_min_off_usd": 2,
-  "ali_sale_share": 0.25,
+  "ali_sale_share": 0,
   "coupon_hour": 11,
   "coupons": [],
   "ali_min_sold_exempt": 200,
@@ -3507,5 +3411,6 @@
   "ali_less_often": {
     "regex": "\\b(solar|string lights?|fairy lights?|garland|landscape lights?|pathway lights?|outdoor lights?|curtain lights?)\\b",
     "skip_share": 0.75
-  }
+  },
+  "ali_allow": "\\b(earbuds?|headphones?|headsets?|earphones?|speakers?|soundbar|power ?banks?|chargers?|charging station|smart ?watch|smart ?band|fitness tracker|cameras?|webcam|dash ?cam|projectors?|drones?|robot vacuum|vacuum cleaner|vacuum|mop|window cleaning robot|air purifier|humidifier|fan|heater|monitor|keyboard|mouse|tablet|e-?reader|router|mesh wi-?fi|ssd|hard drive|flash drive|memory card|lamp|night light|desk light|led strip|smart (bulb|plug|light|home|lock)|door lock|doorbell|security camera|baby monitor|organizer|storage|shelf|rack|drawer|container|basket|bins?|hangers?|shoe rack|vacuum bags|knife|knives|cookware|frying pan|pan|pots?|wok|cutting board|kitchen|blender|juicer|coffee (machine|maker|grinder)|kettle|air fryer|food (storage|container)|lunch box|spice rack|utensils?|squishy|needoh|nee doh|fidget|building blocks?|bricks?|lego|magnetic (tiles|blocks|building)|plush|rc car|remote control (car|truck)|kids (camera|printer|toys?)|toys?|puzzle|marble run|screwdriver|drill|tool (set|kit)|tool ?box|laser (level|measure)|backpack|suitcase|luggage|travel bag|packing cubes|water bottle|tumbler|thermos)\\b"
 }
