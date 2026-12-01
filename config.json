@@ -3199,6 +3199,32 @@
       "sid": "pick-ilwh-1005011594844647",
       "note_he": "📦 נשלח ממחסן בישראל · בלי מכס",
       "note_en": "📦 Ships from an Israel warehouse · no import tax"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005013443338171",
+      "require": [],
+      "alt": [],
+      "url": "https://www.aliexpress.com/item/1005013443338171.html",
+      "at": "2026-12-01T09:00:00+00:00",
+      "not_before": "2026-12-01T09:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ilwh-1005013443338171",
+      "note_he": "📦 נשלח ממחסן בישראל · בלי מכס",
+      "note_en": "📦 Ships from an Israel warehouse · no import tax"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005012904240001",
+      "require": [],
+      "alt": [],
+      "url": "https://www.aliexpress.com/item/1005012904240001.html",
+      "at": "2026-12-01T15:30:00+00:00",
+      "not_before": "2026-12-01T15:30:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ilwh-1005012904240001",
+      "note_he": "📦 נשלח ממחסן בישראל · בלי מכס",
+      "note_en": "📦 Ships from an Israel warehouse · no import tax"
     }
   ],
   "giftbox_alternate": true,
