@@ -395,7 +395,7 @@
       "slug": "home-garden/3610841",
       "en": "Home Storage & Organization",
       "he": "אחסון וסידור לבית",
-      "weight": 3
+      "weight": 1
     },
     {
       "slug": "kitchen/510136",
@@ -407,7 +407,7 @@
       "slug": "home-garden/2422430011",
       "en": "Storage Baskets, Bins & Containers",
       "he": "סלים וקופסאות אחסון",
-      "weight": 3
+      "weight": 1
     }
   ],
   "max_posts_per_run": 1,
@@ -909,7 +909,7 @@
       "q": "storage organizer",
       "en": "Home",
       "he": "לבית",
-      "weight": 1
+      "weight": 0.5
     },
     {
       "q": "backpack",
@@ -1207,7 +1207,7 @@
       "q": "magnetic train track toy",
       "en": "Kids toys",
       "he": "צעצועים לילדים",
-      "weight": 2
+      "weight": 1
     },
     {
       "q": "marble run kids",
@@ -1339,7 +1339,7 @@
       "q": "car trunk organizer",
       "en": "Car",
       "he": "לרכב",
-      "weight": 1
+      "weight": 0.5
     },
     {
       "q": "packing cubes travel",
@@ -1459,7 +1459,7 @@
       "q": "desk organizer",
       "en": "School & office",
       "he": "בית ספר ומשרד",
-      "weight": 1
+      "weight": 0.5
     },
     {
       "q": "kids headphones",
@@ -1513,7 +1513,7 @@
       "q": "kitchen storage containers",
       "en": "Kitchen",
       "he": "מטבח",
-      "weight": 1
+      "weight": 0.5
     },
     {
       "q": "electric spin scrubber",
@@ -1699,7 +1699,7 @@
       "q": "glass food storage containers",
       "en": "Kitchen",
       "he": "מטבח",
-      "weight": 1.5
+      "weight": 1
     },
     {
       "q": "bamboo cutting board set",
@@ -1771,49 +1771,49 @@
       "q": "silicone food storage bags",
       "en": "Kitchen storage",
       "he": "אחסון למטבח",
-      "weight": 2
+      "weight": 1
     },
     {
       "q": "vacuum storage bags",
       "en": "Home storage",
       "he": "אחסון לבית",
-      "weight": 3
+      "weight": 1
     },
     {
       "q": "drawer organizer",
       "en": "Home storage",
       "he": "אחסון לבית",
-      "weight": 2
+      "weight": 1
     },
     {
       "q": "closet organizer",
       "en": "Home storage",
       "he": "אחסון לבית",
-      "weight": 2
+      "weight": 1
     },
     {
       "q": "under bed storage",
       "en": "Home storage",
       "he": "אחסון לבית",
-      "weight": 2
+      "weight": 1
     },
     {
       "q": "fridge organizer",
       "en": "Kitchen storage",
       "he": "אחסון למטבח",
-      "weight": 2
+      "weight": 1
     },
     {
       "q": "makeup organizer",
       "en": "Home storage",
       "he": "אחסון לבית",
-      "weight": 1
+      "weight": 0.5
     },
     {
       "q": "toy storage organizer",
       "en": "Home storage",
       "he": "אחסון לבית",
-      "weight": 2
+      "weight": 1
     },
     {
       "q": "travel packing cubes",
@@ -3308,16 +3308,6 @@
         "imarku chef knife",
         "Ninja air fryer",
         "COSORI air fryer",
-        "OXO POP food storage containers",
-        "Rubbermaid Brilliance food storage",
-        "Pyrex glass storage containers",
-        "mDesign pantry organizer",
-        "Vtopmart storage bins",
-        "Simple Houseware closet organizer",
-        "Lifewit storage bags",
-        "Sterilite storage containers",
-        "Joseph Joseph kitchen organizer",
-        "Yamazaki home organizer",
         "KitchenAid kitchen utensils",
         "Zulay kitchen tools"
       ],
@@ -3470,5 +3460,16 @@
     "regex": "\\b(solar|string lights?|fairy lights?|garland|landscape lights?|pathway lights?|outdoor lights?|curtain lights?)\\b",
     "skip_share": 0.75
   },
-  "ali_allow": "\\b(earbuds?|headphones?|headsets?|earphones?|speakers?|soundbar|power ?banks?|chargers?|charging station|smart ?watch|smart ?band|fitness tracker|cameras?|webcam|dash ?cam|projectors?|drones?|robot vacuum|vacuum cleaner|vacuum|mop|window cleaning robot|air purifier|humidifier|fan|heater|monitor|keyboard|mouse|tablet|e-?reader|router|mesh wi-?fi|ssd|hard drive|flash drive|memory card|lamp|night light|desk light|led strip|smart (bulb|plug|light|home|lock)|door lock|doorbell|security camera|baby monitor|organizer|storage|shelf|rack|drawer|container|basket|bins?|hangers?|shoe rack|vacuum bags|knife|knives|cookware|frying pan|pan|pots?|wok|cutting board|kitchen|blender|juicer|coffee (machine|maker|grinder)|kettle|air fryer|food (storage|container)|lunch box|spice rack|utensils?|squishy|needoh|nee doh|fidget|building blocks?|bricks?|lego|magnetic (tiles|blocks|building)|plush|rc car|remote control (car|truck)|kids (camera|printer|toys?)|toys?|puzzle|marble run|screwdriver|drill|tool (set|kit)|tool ?box|laser (level|measure)|backpack|suitcase|luggage|travel bag|packing cubes|water bottle|tumbler|thermos)\\b"
+  "ali_allow": "\\b(earbuds?|headphones?|headsets?|earphones?|speakers?|soundbar|power ?banks?|chargers?|charging station|smart ?watch|smart ?band|fitness tracker|cameras?|webcam|dash ?cam|projectors?|drones?|robot vacuum|vacuum cleaner|vacuum|mop|window cleaning robot|air purifier|humidifier|fan|heater|monitor|keyboard|mouse|tablet|e-?reader|router|mesh wi-?fi|ssd|hard drive|flash drive|memory card|lamp|night light|desk light|led strip|smart (bulb|plug|light|home|lock)|door lock|doorbell|security camera|baby monitor|organizer|storage|shelf|rack|drawer|container|basket|bins?|hangers?|shoe rack|vacuum bags|knife|knives|cookware|frying pan|pan|pots?|wok|cutting board|kitchen|blender|juicer|coffee (machine|maker|grinder)|kettle|air fryer|food (storage|container)|lunch box|spice rack|utensils?|squishy|needoh|nee doh|fidget|building blocks?|bricks?|lego|magnetic (tiles|blocks|building)|plush|rc car|remote control (car|truck)|kids (camera|printer|toys?)|toys?|puzzle|marble run|screwdriver|drill|tool (set|kit)|tool ?box|laser (level|measure)|backpack|suitcase|luggage|travel bag|packing cubes|water bottle|tumbler|thermos)\\b",
+  "buckets": {
+    "fashion": "\\b(shoes?|sneakers?|boots?|slippers?|sandals?|jacket|coat|hoodie|sweater|shirt|t-?shirt|polo|jeans|pants|leggings|dress|handbag|crossbody|wallet|backpack|sunglasses|watch)\\b",
+    "tech": "\\b(earbuds?|headphones?|headset|speaker|soundbar|power ?bank|charger|charging|cable|smart ?watch|smart ?band|camera|webcam|projector|drone|monitor|keyboard|mouse|tablet|kindle|echo|fire tv|router|mesh|ssd|flash drive|memory card|usb|bluetooth|wireless|robot vacuum|gaming|console|laptop|phone)\\b",
+    "organization": "\\b(organizers?|storage|containers?|bins?|drawers?|shelf|shelves|rack|baskets?|hangers?|closet|pantry|caddy|dividers?|vacuum (storage )?bags|cubes)\\b"
+  },
+  "bucket_limits": {
+    "window": 12,
+    "organization": 2,
+    "tech": 5,
+    "other": 5
+  }
 }

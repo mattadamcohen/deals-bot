@@ -1065,6 +1065,17 @@ def group_of(slug):
     return None if g in ("aliexpress", "pick", "") else g
 
 
+def bucket_of(title, slug=None):
+    t = title or ""
+    B = CONFIG.get("buckets", {})
+    if (slug or "").startswith("fashion") or (B.get("fashion") and re.search(B["fashion"], t, re.I)):
+        return "fashion"
+    for b in ("organization", "tech"):
+        if B.get(b) and re.search(B[b], t, re.I):
+            return b
+    return "other"
+
+
 def clashes(state, title, slug=None):
     """Variety across BOTH stores: no same product type in the last few posts, no same brand back to back."""
     if "recent_titles" not in state:  # first run with this rule: start from the posts log
@@ -1089,6 +1100,13 @@ def clashes(state, title, slug=None):
                     if x.get("posted_at", "") >= since and hit(x.get("title")))
             if n >= cap.get("max", 1):
                 return f"weekly cap reached for {cap['name']}"
+    bl = CONFIG.get("bucket_limits")
+    if bl:  # Matt, Dec 1: split between fashion, tech, organization and other top sellers
+        b = bucket_of(title, slug)
+        if b in bl:
+            last = load_json(ROOT / "data" / "posts.json", [])[-bl.get("window", 12):]
+            if sum(1 for x in last if bucket_of(x.get("title"), x.get("category_slug")) == b) >= bl[b]:
+                return f"enough {b} posts lately"
     th = theme_of(slug if slug and not slug.startswith(("aliexpress", "pick")) else None, None, title)
     if th and th in recent_themes(state):
         return f"another {th} item was just posted"
