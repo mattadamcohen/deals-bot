@@ -2679,6 +2679,32 @@
    "sid": "pick-ilwh-1005011594844647",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005011594844647.html"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-01T09:00:00+00:00",
+   "id": "1005013443338171",
+   "not_before": "2026-12-01T09:00:00+00:00",
+   "note_en": "\ud83d\udce6 Ships from an Israel warehouse \u00b7 no import tax",
+   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05d1\u05dc\u05d9 \u05de\u05db\u05e1",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-ilwh-1005013443338171",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005013443338171.html"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-01T15:30:00+00:00",
+   "id": "1005012904240001",
+   "not_before": "2026-12-01T15:30:00+00:00",
+   "note_en": "\ud83d\udce6 Ships from an Israel warehouse \u00b7 no import tax",
+   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05d1\u05dc\u05d9 \u05de\u05db\u05e1",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-ilwh-1005012904240001",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005012904240001.html"
   }
  ],
  "posted": {
@@ -3358,7 +3384,9 @@
   "pick-ilwh-1005011590480079",
   "pick-ilwh-1005011594844647",
   "pick-ilwh-1005012590531601",
+  "pick-ilwh-1005012904240001",
   "pick-ilwh-1005013350295201",
+  "pick-ilwh-1005013443338171",
   "pick-ilwh-1005013457537419",
   "pick-ilwh-1005013462501185",
   "pick-ilwh-1005013463996179",
