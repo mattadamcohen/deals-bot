@@ -1,0 +1,27 @@
+"""Split data/dashboard.json into the JSON row files the IL Deals dashboard artifact reads (out/dash/*.json)."""
+import collections, json
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent
+d = json.loads((ROOT / "data" / "dashboard.json").read_text())
+o = ROOT / "out" / "dash"; o.mkdir(parents=True, exist_ok=True)
+t, p, a, ig = d["telegram"], d["posts"], d["aliexpress"], d.get("instagram", {})
+THEME_HE = {"fashion": "Fashion", "tech": "Tech", "home": "Home & kitchen", "kids": "Kids & toys", "beauty": "Beauty",
+            "sports": "Sports & outdoor", "other": "Other"}
+files = {
+ "kpi": [{"subscribers": t["subscribers"], "ig_followers": ig.get("followers"), "ig_posts": ig.get("posts"),
+          "posts_total": p["total"], "posts_since": p["first"], "ships_il": p["ships_from_israel"],
+          "ali_items": a["items"], "ali_sales": a["sales"], "ali_commission": a["commission"], "ali_settled": a["settled"],
+          "ali_invalid": a["invalid_items"], "giveaway_entries": t["giveaway_entries"],
+          "referral_links": t["referral_links"], "referral_joins": t["referral_joins"], "updated": d["generated_at"][:16].replace("T", " ") + " UTC"}],
+ "subs": [{"date": h["date"], "subscribers": h["subs"]} for h in t["subs_history"]],
+ "entries": [{"date": k, "entries": v} for k, v in t["entries_by_day"]],
+ "posts_daily": [{"date": k, "posts": v} for k, v in p["by_day"]],
+ "themes": [{"category": THEME_HE.get(k, k.title()), "posts": v} for k, v in p["by_theme"].items()],
+ "stores": [{"store": "Amazon" if k == "amazon" else "AliExpress", "posts": v} for k, v in p["by_store"].items()],
+ "ali_daily": [{"date": r[0], "items": r[1], "sales": r[2], "commission": r[3]} for r in a["by_day"]],
+ "ali_orders": [{"n": i + 1, "date": r["date"], "status": "Cancelled" if r["status"] == "Invalid" else r["status"],
+                 "product": r["title"], "sale": r["sale"], "commission": r["commission"]} for i, r in enumerate(reversed(a["orders"]))],
+}
+for k, v in files.items():
+    (o / f"{k}.json").write_text(json.dumps(v, ensure_ascii=False))
+print({k: len(v) for k, v in files.items()})
