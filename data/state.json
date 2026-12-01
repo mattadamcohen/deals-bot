@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-01": 9
+  "2026-12-01": 10
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -129,6 +129,7 @@
   "B0GGQQ2NQ1": "2026-11-19T18:01:09.178092+00:00",
   "B0GHMMYZWC": "2026-11-30T11:01:09.657167+00:00",
   "B0GHMZXX8Y": "2026-11-21T16:01:21.299090+00:00",
+  "B0GJPGGQVS": "2026-12-01T08:15:54.893494+00:00",
   "B0GK125F3B": "2026-11-21T09:34:00.657935+00:00",
   "B0GK8GWZ86": "2026-11-18T05:34:41.618296+00:00",
   "B0GN4Y9MPY": "2026-11-30T10:01:35.586844+00:00",
@@ -713,6 +714,7 @@
   "true wireless earphone noise": "2026-11-18T13:31:21.404512+00:00",
   "tub works ocean rescue": "2026-11-27T10:30:55.363920+00:00",
   "turtle beach recon wired": "2026-11-22T08:15:43.912267+00:00",
+  "tymo automatic rotating curling": "2026-12-01T08:15:54.893500+00:00",
   "u s polo assn": "2026-11-26T08:01:24.207602+00:00",
   "u-shaped neck pillow neck": "2026-11-29T19:02:13.393703+00:00",
   "ugreen pd w power": "2026-11-26T19:46:00.242716+00:00",
@@ -1564,7 +1566,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-01T07:33:57.521341+00:00",
- "last_post_at": "2026-12-01T08:01:22.583750+00:00",
+ "last_post_at": "2026-12-01T08:15:54.893337+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2614,6 +2616,7 @@
   "B0DMNRG4X8": "2026-11-26T20:15:51.903237+00:00",
   "B0DN154461": "2026-11-23T06:31:02.375398+00:00",
   "B0DP2KS5N7": "2026-11-29T14:31:08.775000+00:00",
+  "B0DP542W7G": "2026-12-01T08:15:54.872830+00:00",
   "B0DSVN5T4F": "2026-11-30T15:45:46.534909+00:00",
   "B0DT3P6M5Q": "2026-11-20T08:30:52.968717+00:00",
   "B0DTKL151W": "2026-11-27T13:46:11.071128+00:00",
@@ -3043,31 +3046,30 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "pick",
   "home-garden/2422430011",
   "aliexpress/gaming keyboard mechanical",
-  "pick"
+  "pick",
+  "beauty/11057241"
  ],
  "recent_groups": [
-  "beauty",
   "home-garden",
   "fashion",
   "beauty",
   "hpc",
-  "home-garden"
+  "home-garden",
+  "beauty"
  ],
  "recent_themes": [
-  "other",
   "sport",
   "tech",
   "kids",
   "fashion",
   "home",
   "tech",
-  "tech"
+  "tech",
+  "beauty"
  ],
  "recent_titles": [
-  "For DJI Neo 2 Drone Accessories Storage Box Organizer Portable Travel Bag Battery Slot Holder Protective Cover Case",
   "Gamepad Wireless Gaming Controller Machenike G5 Pro Elite Hall Trigger Joystick Mecha-Tactile Buttons For Switch PC Android IOS",
   "Kingston DataTraveler SE9 USB Flash Drive; 256GB",
   "Boka Toothpaste - Nano Hydroxyapatite Toothpaste, Fluoride Free Toothpaste",
@@ -3078,7 +3080,8 @@
   "Champion Men's Powerblend Hoodie, Midweight Fleece, Tonal Script Logo",
   "GRANNY SAYS 11 Inch Cube Storage Bins, 6-Pack Storage Cube Organizer, Pink",
   "6 Keys 1 Knob RGB Programming Macro Gaming Knob Keypads Mini Custom Programming Keyboard USB Mechanical Keyboard for Photoshop",
-  "Crucial X9 4TB Portable SSD, Up to 1050MB/s, USB 3.2 USB-C, External Solid State Drive, Compatible with Windows, Mac, & Android, Reliable Storage for Games, Files, & Backups, Black - CT4000X9SSD902"
+  "Crucial X9 4TB Portable SSD, Up to 1050MB/s, USB 3.2 USB-C, External Solid State Drive, Compatible with Windows, Mac, & Android, Reliable Storage for Games, Files, & Backups, Black - CT4000X9SSD902",
+  "TYMO Automatic Rotating Curling Iron, TYMO CURLPRO Beach Waves Hair Curler"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3151,6 +3154,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260136308
 }
