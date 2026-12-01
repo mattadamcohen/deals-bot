@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-01": 3
+  "2026-12-01": 4
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -497,6 +497,7 @@
   "magnetic track children's toy": "2026-11-22T11:15:44.386295+00:00",
   "magnetic train set diy": "2026-11-20T10:01:05.815649+00:00",
   "magnetic train toy for": "2026-11-19T15:01:01.313672+00:00",
+  "mah mah camping fan": "2026-12-01T06:15:49.399149+00:00",
   "mai g hardwire kit": "2026-11-16T15:31:30.641719+00:00",
   "makita ddf v lithium": "2026-11-28T20:01:23.739167+00:00",
   "makita dtd v brushless": "2026-11-25T12:31:06.296884+00:00",
@@ -1553,7 +1554,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-01T05:04:25.557573+00:00",
- "last_post_at": "2026-12-01T06:01:04.773602+00:00",
+ "last_post_at": "2026-12-01T06:15:49.399063+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2662,6 +2663,7 @@
   "ali-1005004370747413": "2026-11-20T15:31:03.427709+00:00",
   "ali-1005005040902790": "2026-12-01T06:01:04.587796+00:00",
   "ali-1005005058062191": "2026-11-27T11:16:14.512926+00:00",
+  "ali-1005005108782490": "2026-12-01T06:15:49.201725+00:00",
   "ali-1005005124857670": "2026-11-29T07:15:47.752250+00:00",
   "ali-1005005210163156": "2026-11-22T18:45:55.684321+00:00",
   "ali-1005005266133348": "2026-11-26T13:16:58.791579+00:00",
@@ -3014,10 +3016,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "pick",
   "hpc",
   "aliexpress/1130-1203 Cyber Monday - Big Save",
-  "aliexpress/1130-1203 Cyber Monday - Bestsellers"
+  "aliexpress/1130-1203 Cyber Monday - Bestsellers",
+  "aliexpress/power bank"
  ],
  "recent_groups": [
   "kitchen",
@@ -3028,17 +3030,16 @@
   "hpc"
  ],
  "recent_themes": [
-  "tech",
   "kids",
   "home",
   "tech",
   "tech",
   "beauty",
   "other",
-  "sport"
+  "sport",
+  "tech"
  ],
  "recent_titles": [
-  "Trendy Queen Women's 2 Piece 2026 Fall Fashion Lounge Set with Pockets",
   "medicube NAD EGF Firming Serum for Face & Body, Elasticity & Anti-Aging",
   "Electric Window Cleaning Robot 5600Pa Automatic & Remot Control Limpiacristales Vacuum Glass Washing Robot for Home Appliances",
   "Screenless Pocket Digital Camera with Fill Light, Creative Tech Gift for Teens and Adults",
@@ -3049,7 +3050,8 @@
   "Kingston DataTraveler SE9 USB Flash Drive; 256GB",
   "Boka Toothpaste - Nano Hydroxyapatite Toothpaste, Fluoride Free Toothpaste",
   "CUSU Memoria Ram DDR4 8gb 16gb 3200mhz DDR4 Desktop Memory 288pin Udimm Heatsink for Motherboard",
-  "Original Shimano MT200 MT201 M315 MTB Mountain Bike Hydraulic Disc Brake MT200 Brakes 2 Piston 3 Finger Steel Lever BL-MT200"
+  "Original Shimano MT200 MT201 M315 MTB Mountain Bike Hydraulic Disc Brake MT200 Brakes 2 Piston 3 Finger Steel Lever BL-MT200",
+  "10000mAh 4000mAh Camping Fan Rechargeable Desktop Portable Circulator Wireless Ceiling Electric Fan with Power Bank LED Lighting"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",

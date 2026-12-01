@@ -1,33 +1,5 @@
 [
  {
-  "asin": "B0CMS2FYQT",
-  "title": "Columbia Women's Heavenly Hooded Jacket",
-  "title_he": "מעיל קפוצ'ון שמימי של קולומביה לנשים",
-  "price": "$108.75",
-  "was": "$165.00",
-  "discount": "34%",
-  "rating": "4.7",
-  "reviews": "5,103",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1522,
-  "image": "https://m.media-amazon.com/images/I/61oz1JMptzL._AC_SL1500_.jpg",
-  "variant": 399,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1522,
-   1523
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/df53c2ed-0dc8-4067-9e33-6aa5d28abe7c/default.vertical.jobtemplate.mp4.480.mp4",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-11-30T07:01:47.399556+00:00"
- },
- {
   "asin": "B0D2TPRBSF",
   "title": "Under Armour Men's Tech Textured Half Zip Long Sleeve",
   "title_he": "Under Armour Men's Tech Textured Half Zip Long Sleeve",
@@ -1057,5 +1029,33 @@
   "category_en": "AliExpress sale",
   "category_he": "מבצע אליאקספרס",
   "posted_at": "2026-12-01T06:01:04.771653+00:00"
+ },
+ {
+  "asin": "ali-1005005108782490",
+  "title": "10000mAh 4000mAh Camping Fan Rechargeable Desktop Portable Circulator Wireless Ceiling Electric Fan with Power Bank LED Lighting",
+  "title_he": "10000mAh 4000mAh מאוורר קמפינג נטען שולחני נייד סירקולטור אלחוטי תקרה מאוורר חשמלי עם תאורת LED בנק כוח",
+  "price": "$28.14",
+  "was": "$92.18",
+  "discount": "69%",
+  "rating": "95.4%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 1580,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Scffb0d5b789f4318a2e355d058c15493W.jpg",
+  "variant": 684,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4o5qz9Gc4LHJBPhyywr6gaV7Rtpv9PBqphcTDjewyxdl9gUNNCF1dBZZXVfHwfXjhePcKMqpcoFr6869pVwm9h6hCKnFx346iAnqMWVZJ6l0fJVnuGNvkjxBQG3PagazFj7yqcUutH6tGvq8sY4vdKCJvpWShCN6PM4aidss1ms7MIjMcPpWOxaXf3Se6h4wNZW8sUjdmX3kyG06Lu6j5VAL7hDuQMLTOSVfQT086iXol7c4tqbOXadN9G6mouEGEGcLaIvLDrKLl6Ps1IAG2ip9DI4PgHQyRkEqZ3PxNZdJuZf4d5cbNrC7FWcTl6UxmRo5ICMsdkJGqo4cS00bGgRdZAIKpIYhuQ8TMbUni16FeBSe05XrnJpzq7alkdIttbwzKZ51hD6SLTajjtH9dhhc4aHSQNV11Js92XASTnwEcfm55dx7IdNcrnOS6kp3Lnq0g2eXmFYRYfmiSiVmPNwAjME0fS0PjAeLK3Avuy8zfUDqv7NMTRq8ygGIQFuloNl64MAEnIwIbThBG5sISEFiIiMZjCus1yTcXdrdYcZfELhbdT7YaXGxowWHxhTv0N5ZonHJ1zGu9uxS0VBqdnku7M6QYOavqVY2Q2SKbwlyVz3U5u9oVCmvEM4EHhjQCZFAmeYEYWanTgwZBo7u57QI8HcUETTZyssIJbzn3rEzeBfCJ68oVzOAsyrSiZRJcH9GM0IK3iWjJ1",
+  "sold": "3,000",
+  "album_ids": [
+   1580,
+   1581
+  ],
+  "coupon": "",
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/231989864/p/1/e/6/t/10301/1100105785321.mp4",
+  "category_slug": "aliexpress/power bank",
+  "category_en": "Tech",
+  "category_he": "גאדג'טים",
+  "posted_at": "2026-12-01T06:15:49.397322+00:00"
  }
 ]
