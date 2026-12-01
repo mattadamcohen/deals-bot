@@ -504,7 +504,7 @@ def caption_short(item, title, title_he_name, desc_he):
     ali = item.get("store") == "aliexpress"
     v = item.setdefault("variant", random.randrange(1000))
     il = item.get("ships_il")  # ships from an AliExpress warehouse in Israel: say it up front (Matt, Dec 1)
-    lines = ([f"{RLM}🇮🇱📦 <b>נשלח מישראל · בלי מכס</b>", ""] if il else []) + [f"{RLM}<b>{esc(title_he_name)}</b>"]
+    lines = ([f"{RLM}🇮🇱📦 <b>נשלח מישראל · פטור ממס</b>", ""] if il else []) + [f"{RLM}<b>{esc(title_he_name)}</b>"]
     if desc_he:
         lines.append(f"{RLM}{esc(desc_he)}")
     lines.append("")
@@ -527,11 +527,11 @@ def caption_short(item, title, title_he_name, desc_he):
             r += f" · {esc(str(item['reviews']))} ביקורות"
         lines.append(r)
     if il:
-        lines.append(f"{RLM}🇮🇱 <b>נשלח ממחסן בישראל</b>: משלוח מקומי, בלי מכס ובלי עמלות יבוא")
+        lines.append(f"{RLM}🇮🇱 <b>נשלח ממחסן בישראל</b>: משלוח מקומי, פטור ממס ובלי עמלות יבוא")
     else:
         lines.append(f"{RLM}🇮🇱 " + ("משלוח לארץ, עלות לפי האתר" if ali else "משלוח חינם לישראל בהזמנה מעל $49"))
     for k in ("note_he",):
-        if item.get(k) and not (il and ("מכס" in item[k] or "מחסן" in item[k])):
+        if item.get(k) and not (il and ("מכס" in item[k] or "ממס" in item[k] or "מחסן" in item[k])):
             lines.append(f"{RLM}{esc(item[k])}")
     url = item.get("link") or product_link(item["asin"])
     lines.append(f'{RLM}👉 <a href="{esc(url)}">{"לקנייה באליאקספרס" if ali else "לקנייה באמזון"}</a>')

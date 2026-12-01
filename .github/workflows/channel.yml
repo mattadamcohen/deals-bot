@@ -5,7 +5,7 @@ on:
       action:
         description: "What to change"
         type: choice
-        options: [description, title, photo, pin, repin, delete, giveaway, giveaway-preview, pin-id, whoami, edit-posts, reel-latest, ig-whoami, ig-post, ig-media, fix-prices, cleanup, retitle]
+        options: [description, title, photo, pin, repin, delete, giveaway, giveaway-preview, pin-id, whoami, edit-posts, reel-latest, ig-whoami, ig-post, ig-media, fix-prices, cleanup, retitle, edit-il]
       value:
         description: "New text, or image path in the repo (e.g. assets/ilamazondeals-logo.png)"
         required: false
@@ -31,6 +31,7 @@ jobs:
             fix-prices)  python tools/fix_prices.py ;;
             cleanup)     python tools/cleanup_channel.py ;;
             retitle)     python tools/retitle.py "$VALUE" ;;
+            edit-il)     python tools/edit_il.py ;;
             ig-media)    python tools/instagram.py media ;;
             ig-post)     python tools/ig_post.py ${VALUE:+--asins $VALUE} ;;
             *)           python tools/channel.py "$ACTION" "$VALUE" ;;
