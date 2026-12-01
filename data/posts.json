@@ -1,33 +1,5 @@
 [
  {
-  "asin": "B0051QGCIW",
-  "title": "Diesel Double Down Silicone Three-Hand Analog Men's Watch, Big Face Watch for Men",
-  "title_he": "דיזל דאבל דאון סיליקון שעון גברים אנלוגי תלת ידיים, שעון Big Face לגברים",
-  "price": "$65.00",
-  "was": "$130.00",
-  "discount": "50%",
-  "rating": "4.6",
-  "reviews": "3,268",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1530,
-  "image": "https://m.media-amazon.com/images/I/71MCfEXYGuL._AC_SL1500_.jpg",
-  "variant": 505,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1530,
-   1531
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/v2/08eb5683-8e26-5b9d-9d07-a9d4f12f682d/ShortForm-Generic-480p-16-9-1409173089793-rpcbe5.mp4",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-11-30T09:01:02.052450+00:00"
- },
- {
   "asin": "ali-1005007316581315",
   "title": "ELEGOO Matte PLA Filament 1KG,1.75mm FDM 3D Printer Filament Dimensional Accuracy +/- 0.02mm, 1kg Carboard Spool (2.2lbs)",
   "title_he": "ELEGOO מאט PLA נימה 1 ק\"ג, 1.75 מ\"מ FDM מדפסת תלת מימד דיוק ממדי +/- 0.02 מ\"מ, 1 ק\"ג סליל קרטון (2.2 פאונד)",
@@ -1057,5 +1029,33 @@
   "category_en": "Gaming",
   "category_he": "גיימינג",
   "posted_at": "2026-12-01T07:34:05.235487+00:00"
+ },
+ {
+  "asin": "B0CGVZL1M1",
+  "title": "Crucial X9 4TB Portable SSD, Up to 1050MB/s, USB 3.2 USB-C, External Solid State Drive, Compatible with Windows, Mac, & Android, Reliable Storage for Games, Files, & Backups, Black - CT4000X9SSD902",
+  "title_he": "Crucial X9 4TB Portable SSD, Up to 1050MB/s, USB 3.2 USB-C, External Solid State Drive, Compatible with Windows, Mac, & Android,…",
+  "price": "$699.99",
+  "was": "",
+  "discount": "",
+  "rating": "4.5",
+  "reviews": "8,440",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1588,
+  "image": "https://m.media-amazon.com/images/I/41n+bV47yGL._AC_SL1500_.jpg",
+  "variant": 319,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1588,
+   1589
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/349f8d08-0669-49ee-a560-45709ecfdf95/default.jobtemplate.mp4.480.mp4",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-01T08:01:22.543831+00:00"
  }
 ]

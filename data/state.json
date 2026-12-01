@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-01": 8
+  "2026-12-01": 9
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -63,6 +63,7 @@
   "B0DDT92PWJ": "2026-11-23T06:46:02.457860+00:00",
   "B0DF2KNRHC": "2026-11-23T18:04:28.430496+00:00",
   "B0DF6HJYVW": "2026-11-20T14:01:00.195999+00:00",
+  "B0DG5S7MKY": "2026-12-01T08:01:22.584227+00:00",
   "B0DH6N3VQL": "2026-11-26T16:31:05.011322+00:00",
   "B0DH6YYBRV": "2026-11-30T07:30:54.520136+00:00",
   "B0DHTRP7XV": "2026-11-16T05:34:38.382997+00:00",
@@ -311,6 +312,7 @@
   "crock-pot electric lunch box": "2026-11-18T10:05:20.234985+00:00",
   "cross border stand up": "2026-11-28T18:31:04.289100+00:00",
   "crossgun jet turbo king": "2026-11-28T20:19:41.827584+00:00",
+  "crucial x tb portable": "2026-12-01T08:01:22.584233+00:00",
   "crunchy skin dreamy macaron": "2026-11-18T10:31:16.036445+00:00",
   "cupkin christmas sticker book": "2026-11-29T14:31:08.774998+00:00",
   "custom photo projection necklace": "2026-11-19T08:01:17.368084+00:00",
@@ -821,6 +823,7 @@
   "focus-brand-tech-2026-11-30-10",
   "focus-brand-tech-2026-11-30-15",
   "focus-brand-tech-2026-11-30-20",
+  "focus-brand-tech-2026-12-01-10",
   "focus-kitchen-and-home-2026-11-29-16",
   "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
@@ -1561,7 +1564,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-01T07:33:57.521341+00:00",
- "last_post_at": "2026-12-01T07:34:05.237633+00:00",
+ "last_post_at": "2026-12-01T08:01:22.583750+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2570,6 +2573,7 @@
   "B0CF9Z5SLZ": "2026-11-26T18:33:59.331892+00:00",
   "B0CFCLC9DC": "2026-11-26T16:31:04.927787+00:00",
   "B0CG65PYBV": "2026-11-19T19:30:52.286917+00:00",
+  "B0CGVZL1M1": "2026-12-01T08:01:22.529231+00:00",
   "B0CHY7B7LP": "2026-11-20T14:01:00.195964+00:00",
   "B0CJR9493M": "2026-12-01T07:16:09.790337+00:00",
   "B0CL7JYSP5": "2026-11-25T19:01:09.407757+00:00",
@@ -3039,10 +3043,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/board game family",
   "pick",
   "home-garden/2422430011",
-  "aliexpress/gaming keyboard mechanical"
+  "aliexpress/gaming keyboard mechanical",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -3053,17 +3057,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "beauty",
   "other",
   "sport",
   "tech",
   "kids",
   "fashion",
   "home",
+  "tech",
   "tech"
  ],
  "recent_titles": [
-  "Japan YELL Gashapon Toys Cute Fatty Milky Soft Hamster Flocking Plush Dolls Squeeze Anti Stress Relief Squishy Collect Ornaments",
   "For DJI Neo 2 Drone Accessories Storage Box Organizer Portable Travel Bag Battery Slot Holder Protective Cover Case",
   "Gamepad Wireless Gaming Controller Machenike G5 Pro Elite Hall Trigger Joystick Mecha-Tactile Buttons For Switch PC Android IOS",
   "Kingston DataTraveler SE9 USB Flash Drive; 256GB",
@@ -3074,7 +3077,8 @@
   "4 Player Interactive Memory Matching Board Game - Colorful Fruit & Animal Sliding Puzzle for Family Fun,Ideal for Kids",
   "Champion Men's Powerblend Hoodie, Midweight Fleece, Tonal Script Logo",
   "GRANNY SAYS 11 Inch Cube Storage Bins, 6-Pack Storage Cube Organizer, Pink",
-  "6 Keys 1 Knob RGB Programming Macro Gaming Knob Keypads Mini Custom Programming Keyboard USB Mechanical Keyboard for Photoshop"
+  "6 Keys 1 Knob RGB Programming Macro Gaming Knob Keypads Mini Custom Programming Keyboard USB Mechanical Keyboard for Photoshop",
+  "Crucial X9 4TB Portable SSD, Up to 1050MB/s, USB 3.2 USB-C, External Solid State Drive, Compatible with Windows, Mac, & Android, Reliable Storage for Games, Files, & Backups, Black - CT4000X9SSD902"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3147,6 +3151,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136308
 }
