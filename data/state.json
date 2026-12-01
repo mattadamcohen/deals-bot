@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-01": 35
+  "2026-12-01": 36
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -9,6 +9,7 @@
   "B01MS0IYBR": "2026-11-30T07:01:47.401969+00:00",
   "B01MZBTUOZ": "2026-11-22T05:04:10.388165+00:00",
   "B07F6SYJCJ": "2026-11-29T07:01:33.782557+00:00",
+  "B07GK94R17": "2026-12-01T18:01:47.174114+00:00",
   "B07WV49Q56": "2026-11-22T12:45:48.707561+00:00",
   "B0846KM4RB": "2026-11-18T19:04:43.016428+00:00",
   "B08HGTC7B1": "2026-12-01T12:46:25.527859+00:00",
@@ -268,6 +269,7 @@
   "brushless electric drill tapping": "2026-11-20T18:30:56.548042+00:00",
   "butter stick wax cracking": "2026-11-20T20:16:04.722638+00:00",
   "c gb lossless bluetooth": "2026-11-29T09:46:04.591512+00:00",
+  "calvin klein high rise": "2026-12-01T18:01:47.174122+00:00",
   "calvin klein picio monogram": "2026-11-26T20:45:51.242372+00:00",
   "capacity clothes storage bag": "2026-11-22T15:32:30.042662+00:00",
   "car dvr dash cam": "2026-11-18T08:31:39.245349+00:00",
@@ -798,8 +800,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-2026-11-25-10",
-  "focus-2026-11-25-11",
   "focus-2026-11-25-14",
   "focus-2026-11-25-19",
   "focus-2026-11-26-11",
@@ -831,6 +831,7 @@
   "focus-brand-fashion-2026-11-30-9",
   "focus-brand-fashion-2026-12-01-13",
   "focus-brand-fashion-2026-12-01-17",
+  "focus-brand-fashion-2026-12-01-20",
   "focus-brand-fashion-2026-12-01-9",
   "focus-brand-tech-2026-11-26-15",
   "focus-brand-tech-2026-11-26-20",
@@ -847,6 +848,7 @@
   "focus-brand-tech-2026-11-30-20",
   "focus-brand-tech-2026-12-01-10",
   "focus-brand-tech-2026-12-01-15",
+  "focus-brand-tech-2026-12-01-20",
   "focus-kitchen-and-home-2026-11-29-16",
   "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
@@ -1599,7 +1601,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-01T16:34:12.048748+00:00",
- "last_post_at": "2026-12-01T17:01:31.495771+00:00",
+ "last_post_at": "2026-12-01T18:01:47.173682+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2808,6 +2810,14 @@
    "sid": "pick-1201d-1005008285607100",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005008285607100.html"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-01-20",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -2979,6 +2989,7 @@
   "B0DYTQ5GYQ": "2026-11-21T09:34:00.636336+00:00",
   "B0F1WB2PVS": "2026-11-17T12:01:22.904322+00:00",
   "B0F2F9ZHQT": "2026-11-16T16:31:05.121319+00:00",
+  "B0F3G4NXW7": "2026-12-01T18:01:47.128176+00:00",
   "B0F4GY83Q1": "2026-11-26T05:01:02.338254+00:00",
   "B0F6VKZ4FB": "2026-11-17T16:01:58.081078+00:00",
   "B0F7K6G16L": "2026-11-22T15:46:33.280623+00:00",
@@ -3419,8 +3430,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "kitchen/510136",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -3432,17 +3443,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "other",
   "kitchen",
   "tech",
   "fashion",
   "kitchen",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "LIGE Smart Watch Women Men Full Touch Screen Bluetooth Call Smartwatch Waterproof Sports Fitness Tracker Watches for Android iOS",
   "Xiaomi Air Fryer Essential 6L 1550W Hot Air Fryer 360 Degree Convection Adjustable Temperature and Timer Non Stick Basket Oil Free Healthy Cooking Auto Shut Off White",
   "All-Clad HA1\u00ae Nonstick, 2-Piece Fry Pan Set, Induction Ready",
   "110V/220V Outdoor String Lights LED G40 Festoon Fairy Patio Garland Lamp Wedding Street Camping Garden Party Decoration Lights",
@@ -3453,7 +3463,8 @@
   "Baseus Bass BS2 Lite True Wireless Earbuds Bluetooth 6.0 Semi-in-Ear Earphones 2-Mic AI ENC 40H Playtime IP55 SuperBass Ear buds",
   "New Balance Men's 574 V3 Sneakers",
   "Owala FreeSip Stainless Steel Water Bottle 24 oz Shy Marshmallow",
-  "COLTURA Shabbat Wall Light Zomet Approved Mechanical Shutter Dimming Bedside Reading Lamp Flexible Gooseneck LED Aluminum Sconce for Bedroom"
+  "COLTURA Shabbat Wall Light Zomet Approved Mechanical Shutter Dimming Bedside Reading Lamp Flexible Gooseneck LED Aluminum Sconce for Bedroom",
+  "Calvin Klein Women's High Rise Straight Fit Jeans"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3564,6 +3575,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
- "tg_offset": 260136311
+ "since_ali": 3,
+ "tg_offset": 260136312
 }
