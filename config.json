@@ -3244,6 +3244,15 @@
       "note_he": "📦 נשלח ממחסן בישראל · בלי מכס",
       "note_en": "📦 Ships from an Israel warehouse · no import tax",
       "ships_il": true
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005008299487606",
+      "url": "https://www.aliexpress.com/item/1005008299487606.html",
+      "alt": [],
+      "not_before": "2026-12-01T12:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1201-niimbot-b21"
     }
   ],
   "giftbox_alternate": true,
