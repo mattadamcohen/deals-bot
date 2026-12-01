@@ -2728,12 +2728,86 @@
    "url": "https://www.aliexpress.com/item/1005013263515383.html"
   },
   {
-   "focus": true,
-   "id": "NeeDoh",
+   "alt": [],
+   "id": "1005006965938517",
+   "not_before": "2026-12-02T14:00:00+00:00",
    "over_cap_ok": true,
-   "sid": "focus-2026-12-01-19",
-   "store": "amazon_focus",
-   "url": "focus"
+   "sid": "pick-1201d-1005006965938517",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005006965938517.html"
+  },
+  {
+   "alt": [],
+   "id": "1005006641990725",
+   "not_before": "2026-12-02T17:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1201d-1005006641990725",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005006641990725.html"
+  },
+  {
+   "alt": [],
+   "id": "1005013275842131",
+   "not_before": "2026-12-03T14:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1201d-1005013275842131",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005013275842131.html"
+  },
+  {
+   "alt": [],
+   "id": "1005009802745608",
+   "not_before": "2026-12-03T17:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1201d-1005009802745608",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005009802745608.html"
+  },
+  {
+   "alt": [],
+   "id": "1005012880721722",
+   "not_before": "2026-12-04T06:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1201d-1005012880721722",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005012880721722.html"
+  },
+  {
+   "alt": [],
+   "id": "1005005310387519",
+   "not_before": "2026-12-04T08:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1201d-1005005310387519",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005005310387519.html"
+  },
+  {
+   "alt": [],
+   "id": "1005013114803528",
+   "not_before": "2026-12-04T10:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1201d-1005013114803528",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005013114803528.html"
+  },
+  {
+   "alt": [],
+   "id": "1005012584016845",
+   "not_before": "2026-12-04T13:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1201d-1005012584016845",
+   "store": "aliexpress",
+   "title": "120W Turbo Fast Charger for Xiaomi, POCO and Redmi phones",
+   "url": "https://www.aliexpress.com/item/1005012584016845.html"
+  },
+  {
+   "alt": [],
+   "id": "1005008285607100",
+   "not_before": "2026-12-04T15:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1201d-1005008285607100",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005008285607100.html"
   }
  ],
  "posted": {
@@ -3442,6 +3516,15 @@
   "pick-1201c-1005011806531370",
   "pick-1201c-1005012089647708",
   "pick-1201c-1005013263515383",
+  "pick-1201d-1005005310387519",
+  "pick-1201d-1005006641990725",
+  "pick-1201d-1005006965938517",
+  "pick-1201d-1005008285607100",
+  "pick-1201d-1005009802745608",
+  "pick-1201d-1005012584016845",
+  "pick-1201d-1005012880721722",
+  "pick-1201d-1005013114803528",
+  "pick-1201d-1005013275842131",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
