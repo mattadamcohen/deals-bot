@@ -39,6 +39,8 @@ if sys.argv[1] == "preview":
 elif sys.argv[1] == "reminder":
     call("sendMessage", chat_id=CHAT, parse_mode="HTML", text=(BASE / "reminder.txt").read_text(), reply_markup=bc_btn,
          disable_web_page_preview="true")
+elif sys.argv[1] == "delete":  # delete a channel message by id (argv[2])
+    print("deleteMessage", call("deleteMessage", chat_id=CHAT, message_id=sys.argv[2]))
 elif sys.argv[1] == "reminder_photo":
     # replace the text reminder (message id in argv[2]) with the image version
     if len(sys.argv) > 2:
