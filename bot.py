@@ -503,7 +503,8 @@ def caption_short(item, title, title_he_name, desc_he):
     L = CONFIG["labels"]["he"]
     ali = item.get("store") == "aliexpress"
     v = item.setdefault("variant", random.randrange(1000))
-    lines = [f"{RLM}<b>{esc(title_he_name)}</b>"]
+    il = item.get("ships_il")  # ships from an AliExpress warehouse in Israel: say it up front (Matt, Dec 1)
+    lines = ([f"{RLM}🇮🇱📦 <b>נשלח מישראל · בלי מכס</b>", ""] if il else []) + [f"{RLM}<b>{esc(title_he_name)}</b>"]
     if desc_he:
         lines.append(f"{RLM}{esc(desc_he)}")
     lines.append("")
@@ -525,9 +526,12 @@ def caption_short(item, title, title_he_name, desc_he):
         if item.get("reviews"):
             r += f" · {esc(str(item['reviews']))} ביקורות"
         lines.append(r)
-    lines.append(f"{RLM}🇮🇱 " + ("משלוח לארץ, עלות לפי האתר" if ali else "משלוח חינם לישראל בהזמנה מעל $49"))
+    if il:
+        lines.append(f"{RLM}🇮🇱 <b>נשלח ממחסן בישראל</b>: משלוח מקומי, בלי מכס ובלי עמלות יבוא")
+    else:
+        lines.append(f"{RLM}🇮🇱 " + ("משלוח לארץ, עלות לפי האתר" if ali else "משלוח חינם לישראל בהזמנה מעל $49"))
     for k in ("note_he",):
-        if item.get(k):
+        if item.get(k) and not (il and ("מכס" in item[k] or "מחסן" in item[k])):
             lines.append(f"{RLM}{esc(item[k])}")
     url = item.get("link") or product_link(item["asin"])
     lines.append(f'{RLM}👉 <a href="{esc(url)}">{"לקנייה באליאקספרס" if ali else "לקנייה באמזון"}</a>')
@@ -572,7 +576,7 @@ def remember_post(item, category):
         log(f"  (image save failed: {e})")
     log_file = ROOT / "data" / "posts.json"
     posts = json.loads(log_file.read_text()) if log_file.exists() else []
-    posts.append({k: item.get(k, "") for k in ("asin", "title", "title_he", "price", "was", "discount", "rating", "reviews", "rank", "source", "message_id", "image", "variant", "store", "link", "sold", "album_ids", "coupon", "video")}
+    posts.append({k: item.get(k, "") for k in ("asin", "title", "title_he", "price", "was", "discount", "rating", "reviews", "rank", "source", "message_id", "image", "variant", "store", "link", "sold", "album_ids", "coupon", "video", "ships_il")}
                  | {"category_slug": category["slug"], "category_en": category["en"], "category_he": category["he"],
                     "posted_at": now().isoformat()})
     posts = posts[-40:]
@@ -1881,6 +1885,8 @@ def main():
             for k in ("note_he", "note_en"):  # a line Matt wants added (e.g. import charges)
                 if pk.get(k):
                     info[k] = pk[k]
+            if pk.get("ships_il") or str(pk.get("sid", "")).startswith("pick-ilwh-") or "בישראל" in pk.get("note_he", ""):
+                info["ships_il"] = True
             state["pick_queue"].remove(pk)
             before = posted_now
             post(it, info, category)

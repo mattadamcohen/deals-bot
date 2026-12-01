@@ -47,6 +47,7 @@ def slim(p):
         # "most purchased": AliExpress gives units sold; Amazon gives no sales count, so its review count stands in
         "pop": sold if store == "aliexpress" else reviews,
         "img": p.get("image", ""), "link": p.get("link") or (f"https://www.amazon.com/dp/{p['asin']}?tag={bot.AMAZON_TAG}" if store == "amazon" else ""), "posted_at": p.get("posted_at", ""),
+        "il": bool(p.get("ships_il")),
         "msg": [p.get("message_id")] + list(p.get("album_ids") or []),
     }
 

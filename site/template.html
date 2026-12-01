@@ -78,6 +78,7 @@ select{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);
 .b-store.aliexpress{background:var(--ali)}
 .b-off{left:8px;background:var(--pink)}
 .b-new{left:8px;top:auto;bottom:8px;background:var(--green)}
+.b-il{right:8px;top:auto;bottom:8px;background:#0038b8}
 .body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px;flex:1}
 .t{font-size:14px;font-weight:500;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:38px}
 .price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
@@ -227,7 +228,7 @@ const T = {
   h1:'הדילים <em>הכי חמים</em><br>מאמזון ואליאקספרס', sub:"רבי מכר שנבחרו בקפידה, עם משלוח לישראל ומחירים בשקלים. מתעדכן כל יום.",
   p1:"🇮🇱 משלוח לארץ", p2:"₪ מחירים בשקלים", p3:"⭐ רק מוצרים עם דירוג גבוה", p4:"🔥 חדש כל יום",
   all:"הכל", amazon:"אמזון", ali:"אליאקספרס", s_new:"החדשים ביותר", s_pop:"הכי נמכרים", s_off:"ההנחה הגדולה", s_low:"מחיר: מהנמוך", s_high:"מחיר: מהגבוה",
-  deals:n=>`${n} דילים`, sold:"נמכרו", reviews:"ביקורות", ship:"🇮🇱 משלוח לארץ", buy:"לצפייה בדיל ←", fresh:"חדש היום",
+  deals:n=>`${n} דילים`, sold:"נמכרו", reviews:"ביקורות", ship:"🇮🇱 משלוח לארץ", buy:"לצפייה בדיל ←", fresh:"חדש היום", il:"🇮🇱 נשלח מישראל",
   tgh:"דילים חדשים כל יום בטלגרם", tgp:"הצטרפו לערוץ וקבלו את הדילים הכי חמים ישר לטלפון", tga:"הצטרפו בחינם",
   more:"הצגת דילים נוספים", favs:"המועדפים שלי", added:"נשמר במועדפים ❤️", removed:"הוסר מהמועדפים", nofav1:"עוד אין לכם מועדפים", nofav2:"לחצו על ❤️ ליד דיל כדי לשמור אותו כאן", favnote:"המועדפים נשמרים בדפדפן הזה", left:n=>`(עוד ${n})`, e1:"לא מצאנו דילים כאלה", e2:"נסו מילה אחרת או קטגוריה אחרת",
   f1:"דילים מאמזון ואליאקספרס עם משלוח לישראל.", f2:"המחירים בשקלים הם הערכה לפי שער היום, ועשויים להשתנות. המחיר הסופי, המשלוח והמיסים מוצגים באתר החנות.",
@@ -239,7 +240,7 @@ const T = {
   h1:'The <em>hottest deals</em><br>from Amazon & AliExpress', sub:"Hand-picked best sellers that ship to Israel, with prices in shekels. Updated every day.",
   p1:"🇮🇱 Ships to Israel", p2:"₪ Prices in shekels", p3:"⭐ Highly rated only", p4:"🔥 New every day",
   all:"All", amazon:"Amazon", ali:"AliExpress", s_new:"Newest", s_pop:"Most purchased", s_off:"Biggest discount", s_low:"Price: low to high", s_high:"Price: high to low",
-  deals:n=>`${n} deals`, sold:"sold", reviews:"reviews", ship:"🇮🇱 Ships to Israel", buy:"View deal →", fresh:"New today",
+  deals:n=>`${n} deals`, sold:"sold", reviews:"reviews", ship:"🇮🇱 Ships to Israel", buy:"View deal →", fresh:"New today", il:"🇮🇱 Ships from Israel",
   tgh:"New deals every day on Telegram", tgp:"Join the channel and get the hottest deals straight to your phone", tga:"Join free",
   more:"Show more deals", favs:"My favorites", added:"Saved to favorites ❤️", removed:"Removed from favorites", nofav1:"No favorites yet", nofav2:"Tap ❤️ on a deal to save it here", favnote:"Favorites are saved in this browser", left:n=>`(${n} more)`, e1:"No deals found", e2:"Try another word or category",
   f1:"Amazon and AliExpress deals that ship to Israel.", f2:"Shekel prices are estimates at today's rate and may change. The final price, shipping and taxes are shown on the store's site.",
@@ -331,6 +332,7 @@ function card(p){
       <span class="badge b-store ${p.store}">${p.store==="amazon"?"<i>a</i> Amazon":"AliExpress"}</span>
       ${off>=10?`<span class="badge b-off" dir="ltr">-${off}%</span>`:""}
       ${fresh?`<span class="badge b-new">${t.fresh}</span>`:""}
+      ${p.il?`<span class="badge b-il">${t.il}</span>`:""}
     </a>
     <div class="body">
       <div class="t">${esc(title)}</div>
