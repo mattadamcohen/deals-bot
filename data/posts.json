@@ -1,33 +1,5 @@
 [
  {
-  "asin": "B01GQBVT56",
-  "title": "Wrangler Men's Retro Slim Fit Bootcut Jean",
-  "title_he": "רנגלר גברים רטרו Slim Fit מגפיים ז'אן",
-  "price": "$42.00",
-  "was": "",
-  "discount": "",
-  "rating": "4.4",
-  "reviews": "13,498",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1555,
-  "image": "https://m.media-amazon.com/images/I/71YxaxLl9VL._AC_SL1500_.jpg",
-  "variant": 503,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1555,
-   1556
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/2e63caea-2c98-42f1-ab8a-0581dd34b238/default.jobtemplate.mp4.480.mp4",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-11-30T15:01:31.711569+00:00"
- },
- {
   "asin": "ali-1005006863788773",
   "title": "3pcs/set, Yoga Tension Belt, Elastic Fitness Resistance Band For Men Women, Yoga Stretch Belt For Strength Training",
   "title_he": "3 יח'\\סט, חגורת מתח יוגה, רצועת התנגדות כושר אלסטית לגברים נשים, חגורת מתיחת יוגה לאימון כוח",
@@ -1072,5 +1044,34 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-01T14:01:02.409204+00:00"
+ },
+ {
+  "asin": "B0170TFNXM",
+  "title": "All-Clad HA1® Nonstick, 2-Piece Fry Pan Set, Induction Ready",
+  "title_he": "All-Clad HA1® Nonstick, סט מחבת 2 חלקים, מוכן לאינדוקציה",
+  "price": "$107.94",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "10,917",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1613,
+  "image": "https://m.media-amazon.com/images/I/61+hLUYHEmL._AC_SL1500_.jpg",
+  "variant": 619,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1613,
+   1614
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/1a232239-d98a-4ec6-b305-5e03f418810d/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-01T14:16:50.275726+00:00"
  }
 ]
