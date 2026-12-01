@@ -3417,6 +3417,15 @@
       "not_before": "2026-12-04T15:30:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-1201d-1005008285607100"
+    },
+    {
+      "store": "amazon_focus",
+      "id": "Brand fashion",
+      "url": "focus",
+      "alt": [],
+      "not_before": "2026-12-01T19:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1201-brandfashion-now"
     }
   ],
   "giftbox_alternate": true,
