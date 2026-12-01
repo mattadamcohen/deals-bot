@@ -1384,6 +1384,7 @@ def giveaway_draw(state):
         if is_member(uid):
             w = ent[uid]
             state["giveaway_winner"] = {"id": uid, **w, "at": now().isoformat()}
+            save_state(state)  # save before announcing: a crash later in the run caused a second draw (Dec 1)
             shown = f"@{w['username']}" if w.get("username") else w.get("name") or "זוכה"
             tg("sendMessage", chat_id=TG_CHAT, parse_mode="HTML", text=(
                 f"🎉 <b>יש לנו זוכה!</b>\n\nמזל טוב ל-{esc(shown)} שזכה/תה בגיפט קארד של $50 לאמזון! 🎁\n"
