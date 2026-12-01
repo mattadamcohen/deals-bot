@@ -839,6 +839,8 @@ def ali_ok(p, official=False):
         return False
     if CONFIG.get("ali_allow") and not re.search(CONFIG["ali_allow"], p.get("product_title") or "", re.I):
         return False  # Matt, Dec 1: only the agreed categories (tech, home & storage, kitchen, toys, tools, travel)
+    if re.match(r"(?i)\s*(for|compatible with)\s", p.get("product_title") or ""):
+        return False  # "For DJI/iPhone/Xiaomi ..." = accessory for something else (tech, home & storage, kitchen, toys, tools, travel)
     lo = CONFIG.get("ali_less_often")
     if lo and re.search(lo["regex"], p.get("product_title") or "", re.I) and random.random() < lo.get("skip_share", 0.75):
         return False  # outdoor/decorative lighting: allowed, just much less often (Matt, Nov 30)
