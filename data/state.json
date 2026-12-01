@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-01": 39
+  "2026-12-01": 40
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -204,6 +204,7 @@
   "B0HQ6YZJJ8": "2026-11-17T17:01:01.958967+00:00",
   "B0HQ7ZPHR7": "2026-11-29T10:01:03.483721+00:00",
   "B0HQJLZWFC": "2026-11-17T09:01:31.220132+00:00",
+  "B0HQTY6D5J": "2026-12-01T19:45:48.371264+00:00",
   "B0HR7NZD7Z": "2026-11-24T20:01:43.155022+00:00",
   "B0HR99K3MK": "2026-11-27T10:45:46.039388+00:00",
   "B0HRDR92BX": "2026-11-19T05:30:57.619742+00:00",
@@ -376,6 +377,7 @@
   "everfoams fuzzy slippers warm": "2026-11-17T13:31:29.829634+00:00",
   "everydrop by whirlpool ice": "2026-11-18T18:03:46.029631+00:00",
   "expandable divider punch-free retractable": "2026-11-27T11:31:02.377974+00:00",
+  "extendable magnetic flashlight magnet": "2026-12-01T19:45:48.371269+00:00",
   "extra virgin olive oil": "2026-11-21T08:30:46.232481+00:00",
   "fantech nova ii wgp": "2026-11-25T06:30:59.286417+00:00",
   "fashion mechanical watches business": "2026-11-28T17:31:02.454743+00:00",
@@ -1604,7 +1606,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-01T16:34:12.048748+00:00",
- "last_post_at": "2026-12-01T19:30:57.642185+00:00",
+ "last_post_at": "2026-12-01T19:45:48.371152+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2839,6 +2841,7 @@
   "B01CYZHGC8": "2026-11-20T15:00:56.986352+00:00",
   "B01GQBVT56": "2026-11-30T15:01:31.682881+00:00",
   "B01H1V7WQU": "2026-11-24T05:31:38.762751+00:00",
+  "B01HHRDXWK": "2026-12-01T19:45:48.328317+00:00",
   "B01HIUTCW6": "2026-12-01T15:01:31.405434+00:00",
   "B01KNM3AFQ": "2026-11-17T06:01:17.335441+00:00",
   "B01KWHW2CE": "2026-11-26T11:31:29.657207+00:00",
@@ -3427,31 +3430,30 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/UGREEN",
   "aliexpress/camping lantern",
-  "aliexpress/car trunk organizer"
+  "aliexpress/car trunk organizer",
+  "hi/328182011"
  ],
  "recent_groups": [
-  "beauty",
   "hpc",
   "home-garden",
   "beauty",
   "toys-and-games",
-  "kitchen"
+  "kitchen",
+  "hi"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "kitchen",
   "home",
   "fashion",
   "tech",
   "sport",
-  "car"
+  "car",
+  "home"
  ],
  "recent_titles": [
-  "Mathematical Intelligence Math Toys Funny Frog Scale Children's Early Education Toys Addition Subtraction Balance Enlightenment",
   "Champion Men's Powerblend Pullover Hoodie",
   "LS2 OF616 New Airflow II Open Face Motorcycle Helmet 3/4 Scooter Moped Helmet Matte Black Summer Breathable ECE Approved Visor",
   "250ml Mini Wireless USB Rechargeable Electric Vegetable Chopper Garlic Crusher Food Chopper for Kitchen Gadgets for Garlic",
@@ -3462,7 +3464,8 @@
   "Calvin Klein Women's High Rise Straight Fit Jeans",
   "UGREEN Vertical Laptop Stand For MacBook Pro Aluminum Portable Notebook Stand Laptop Support MacBook Air Pro Tablet Phone Stand",
   "TARKA Ultralight Lantern Stand Tabletop Light Holder Light Hanger Portable Detachable Outdoor Tourist Lighting Lantern Hangers",
-  "Large Car Trunk Storage Bag Soft Felt Organizer Anti-Slip Boot Compartment Accessory for Vehicle Tool And Item Organization"
+  "Large Car Trunk Storage Bag Soft Felt Organizer Anti-Slip Boot Compartment Accessory for Vehicle Tool And Item Organization",
+  "Extendable Magnetic Flashlight Magnet Pickup Tool,Stocking Stuffers for Men"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3573,6 +3576,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136317
 }
