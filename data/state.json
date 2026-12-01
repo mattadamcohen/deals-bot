@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-01": 26
+  "2026-12-01": 27
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -742,6 +742,7 @@
   "under armour tech textured": "2026-11-30T07:30:54.520143+00:00",
   "uno pokemon board game": "2026-11-19T17:30:51.560155+00:00",
   "usb rechargeable led flashlight": "2026-11-29T12:00:55.785651+00:00",
+  "v v outdoor string": "2026-12-01T14:31:05.513051+00:00",
   "vacuum sealed tank coffee": "2026-11-26T15:30:56.024717+00:00",
   "vacuum sealer bags for": "2026-11-27T06:01:05.551693+00:00",
   "vb video baby monitor": "2026-11-17T14:01:29.456823+00:00",
@@ -1591,7 +1592,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-01T11:49:07.463809+00:00",
- "last_post_at": "2026-12-01T14:16:50.278652+00:00",
+ "last_post_at": "2026-12-01T14:31:05.512841+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -3081,6 +3082,7 @@
   "ali-1005007540007398": "2026-11-21T08:00:57.442517+00:00",
   "ali-1005007540124409": "2026-11-24T09:45:55.479241+00:00",
   "ali-1005007567580023": "2026-11-26T19:16:13.561262+00:00",
+  "ali-1005007589172508": "2026-12-01T14:31:05.321879+00:00",
   "ali-1005007604361403": "2026-11-28T19:00:56.366313+00:00",
   "ali-1005007605939585": "2026-11-22T08:45:48.430699+00:00",
   "ali-1005007628433434": "2026-11-23T19:30:56.080876+00:00",
@@ -3342,10 +3344,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/vacuum storage bags",
   "pick",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/solar string lights outdoor"
  ],
  "recent_groups": [
   "fashion",
@@ -3356,17 +3358,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kids",
   "other",
   "tech",
   "kids",
   "home",
   "tech",
   "kitchen",
-  "kitchen"
+  "kitchen",
+  "home"
  ],
  "recent_titles": [
-  "XIAOMI New Smart Camera 4 Dual Camera Edition\uff0c5MP 3K 360\u00b0\uff0cBaby Crying Detection\uff0cPet Detection\uff0cChinese Version With Adapter",
   "Fossil Men's Watch, Grant Quartz Chronograph Watch",
   "Fossil Men's Wallet, Derrick Leather RFID-Blocking Wallet, Bifold with Flip ID, Brown",
   "115 In1 Precision Screwdriver Set, Tool Gifts for Men, for Computer, Macbook, Laptop, Screwdriver Bits Are Made of High-quality",
@@ -3377,7 +3378,8 @@
   "3D Printer Filament Storage Bag PLA ABS PETG TPU Nylon Sealed Filament Bag Pump Dryer Safekeep Humidity Resistant Printer Part",
   "LIGE Smart Watch Women Men Full Touch Screen Bluetooth Call Smartwatch Waterproof Sports Fitness Tracker Watches for Android iOS",
   "Xiaomi Air Fryer Essential 6L 1550W Hot Air Fryer 360 Degree Convection Adjustable Temperature and Timer Non Stick Basket Oil Free Healthy Cooking Auto Shut Off White",
-  "All-Clad HA1\u00ae Nonstick, 2-Piece Fry Pan Set, Induction Ready"
+  "All-Clad HA1\u00ae Nonstick, 2-Piece Fry Pan Set, Induction Ready",
+  "110V/220V Outdoor String Lights LED G40 Festoon Fairy Patio Garland Lamp Wedding Street Camping Garden Party Decoration Lights"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3479,6 +3481,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136310
 }
