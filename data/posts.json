@@ -1,33 +1,5 @@
 [
  {
-  "asin": "B0785VXRX2",
-  "title": "Under Armour Men's Tech 2.0 Short-Sleeve T-Shirt",
-  "title_he": "חולצת טריקו עם שרוולים קצרים, Under Armor Men's Tech 2.0",
-  "price": "$17.50",
-  "was": "$25.00",
-  "discount": "30%",
-  "rating": "4.6",
-  "reviews": "104,443",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1535,
-  "image": "https://m.media-amazon.com/images/I/41+4pHkfssL._AC_SL1000_.jpg",
-  "variant": 427,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1535,
-   1536
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/ccef46a5-4e21-4230-ac39-7a9824c5c4cd/default.vertical.jobtemplate.mp4.480.mp4",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-11-30T10:01:35.583744+00:00"
- },
- {
   "asin": "ali-1005008644425199",
   "title": "Solar Meteor Shower Lights Outdoor Meteor Lights 10Tubes Waterproof LED Falling Raindrop Christmas Halloween Fairy String Lights",
   "title_he": "שמש מטאור מקלחת אורות חיצוני מטאור אורות 10 צינורות עמיד למים LED נופל טיפת גשם ליל כל הקדושים פיות אורות מחרוזת",
@@ -1059,5 +1031,31 @@
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-01T09:00:58.376234+00:00",
   "ships_il": true
+ },
+ {
+  "asin": "ali-1005007476723482",
+  "title": "50L 80L Men's Large Travel Backpack, Separate Shoe Compartment Waterproof Business Backpack Outdoor Sports Black Storage Bag",
+  "title_he": "50L 80L תרמיל נסיעות גדול לגברים, תא נעליים נפרד תרמיל עסקי עמיד למים ספורט חיצוני תיק אחסון שחור",
+  "price": "$37.09",
+  "was": "$74.18",
+  "discount": "50%",
+  "rating": "98.0%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 1593,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S37eb1498cbea466f9b2e6c480fe084f6a.jpg",
+  "variant": 16,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EhFmuLeoKzkJU1F5vvGaWHetfHSNO4TZj7DwnL7OgfvP8FWbezhV16NchSalm1jJketyxUXeCn3ZqFlsnCuTgWYmKkCUcLJoBVq1lA2rTpWChP1jQn8IE0i9GGRXYoPuiFvMIZNTY9p27sp3xnduJ0AyxrdJ2t2kULhWGjRwl0Nlm3svbDhPUeWkRHowamOhVUPpGQC2sJ8ca4ueACgCyOxzOFy3uUffS0xFQUMNkGEXhgiGT8lAAziAmPKvjq9qN7qJzdOVimc2dHk7KtWYt2D7s17zFOkg6G6EeEUguaXuOwGXmaTliOM6NHoIV6Qed9wRGgZSIhDNSrqA3lBeCol0qgiqJz1CkNvYrla5lQC33nqiOYz0LbGNWuw1NXudUT5TNFN3CW9TIgI7KIAe7T1gmPa4MS4wwngpbBIUCngnOdrBlppdM36sAwXW42xD0XMFv3NF05V4Fhzr2PePwSEcGrHtZWUZwBoeoxbHglMg9EA7apoXbksWXJxA9lGTTL3xB9c9AoRKgdQsxANb2Pa8tLlQtjfJlHTOh3GJ5V5MyZeW8arqsWW9uYQSDwcdUMvvH1tJ1vJSVHc7uBD7V4ATMUUcDTJdIB9uwLkUjrDLkPeYMGeiBn6jg7WWxhqmw5AN8O7ag4AGLFOjwBizmSeUqhYgp4Ttse3Ha9MzMsWhTLvW4MgokKaBPoOIhRzdEsih9sViVbQib",
+  "sold": "1,000",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "category_slug": "aliexpress/backpack",
+  "category_en": "Bags",
+  "category_he": "תיקים",
+  "posted_at": "2026-12-01T09:16:57.760931+00:00"
  }
 ]
