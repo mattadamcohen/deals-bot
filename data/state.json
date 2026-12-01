@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-01": 6
+  "2026-12-01": 7
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -144,6 +144,7 @@
   "B0GYPX7F13": "2026-11-29T14:31:08.774976+00:00",
   "B0GYRKHXQL": "2026-11-22T09:45:59.095917+00:00",
   "B0GYRXHQXM": "2026-11-20T16:34:31.176210+00:00",
+  "B0GYS3ZFYP": "2026-12-01T07:16:09.806653+00:00",
   "B0GYWRT3HK": "2026-11-27T05:19:00.873167+00:00",
   "B0GZ4X49K9": "2026-12-01T07:01:48.640790+00:00",
   "B0H1RDP1NS": "2026-11-20T17:31:34.862461+00:00",
@@ -398,6 +399,7 @@
   "gorilla grip extra long": "2026-11-23T13:49:08.988431+00:00",
   "gps bike computer igpsport": "2026-11-24T17:30:59.545223+00:00",
   "grace stella award winning": "2026-11-20T07:33:58.796727+00:00",
+  "granny says cube storage": "2026-12-01T07:16:09.806657+00:00",
   "guess loven sneaker": "2026-11-28T16:04:35.411122+00:00",
   "hair gem stamper kit": "2026-11-29T10:01:03.483728+00:00",
   "hanes beefy-t cotton crewneck": "2026-11-17T06:01:17.389969+00:00",
@@ -1558,7 +1560,7 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-01T05:04:25.557573+00:00",
- "last_post_at": "2026-12-01T07:01:48.640485+00:00",
+ "last_post_at": "2026-12-01T07:16:09.806547+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2556,6 +2558,7 @@
   "B0CFCLC9DC": "2026-11-26T16:31:04.927787+00:00",
   "B0CG65PYBV": "2026-11-19T19:30:52.286917+00:00",
   "B0CHY7B7LP": "2026-11-20T14:01:00.195964+00:00",
+  "B0CJR9493M": "2026-12-01T07:16:09.790337+00:00",
   "B0CL7JYSP5": "2026-11-25T19:01:09.407757+00:00",
   "B0CL7L523F": "2026-11-24T13:34:08.616792+00:00",
   "B0CLGNYKFR": "2026-11-21T17:00:59.256447+00:00",
@@ -3022,31 +3025,30 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/1130-1203 Cyber Monday - Bestsellers",
   "aliexpress/power bank",
   "aliexpress/board game family",
-  "pick"
+  "pick",
+  "home-garden/2422430011"
  ],
  "recent_groups": [
-  "kitchen",
   "beauty",
   "home-garden",
   "fashion",
   "beauty",
-  "hpc"
+  "hpc",
+  "home-garden"
  ],
  "recent_themes": [
-  "tech",
   "tech",
   "beauty",
   "other",
   "sport",
   "tech",
   "kids",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "Screenless Pocket Digital Camera with Fill Light, Creative Tech Gift for Teens and Adults",
   "Yanhama K100 Wet/Dry Vacuum Cleaner, 15,000Pa, 3-in-1 Self-Cleaning, 55-Min Runtime, Lay-Flat Design, Smart Display",
   "Japan YELL Gashapon Toys Cute Fatty Milky Soft Hamster Flocking Plush Dolls Squeeze Anti Stress Relief Squishy Collect Ornaments",
   "For DJI Neo 2 Drone Accessories Storage Box Organizer Portable Travel Bag Battery Slot Holder Protective Cover Case",
@@ -3057,7 +3059,8 @@
   "Original Shimano MT200 MT201 M315 MTB Mountain Bike Hydraulic Disc Brake MT200 Brakes 2 Piston 3 Finger Steel Lever BL-MT200",
   "10000mAh 4000mAh Camping Fan Rechargeable Desktop Portable Circulator Wireless Ceiling Electric Fan with Power Bank LED Lighting",
   "4 Player Interactive Memory Matching Board Game - Colorful Fruit & Animal Sliding Puzzle for Family Fun,Ideal for Kids",
-  "Champion Men's Powerblend Hoodie, Midweight Fleece, Tonal Script Logo"
+  "Champion Men's Powerblend Hoodie, Midweight Fleece, Tonal Script Logo",
+  "GRANNY SAYS 11 Inch Cube Storage Bins, 6-Pack Storage Cube Organizer, Pink"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3130,6 +3133,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260136308
 }
