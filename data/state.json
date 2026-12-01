@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-01": 24
+  "2026-12-01": 25
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -767,6 +767,7 @@
   "wrangler retro slim fit": "2026-11-30T15:01:31.714502+00:00",
   "wurkkos cl lumens rechargeable": "2026-11-25T08:46:11.904580+00:00",
   "x pocket binoculars compact": "2026-11-15T05:46:42.527903+00:00",
+  "xiaomi air fryer essential": "2026-12-01T14:01:02.411816+00:00",
   "xiaomi mijia automatic soap": "2026-11-21T10:01:04.487802+00:00",
   "xiaomi mijia smart jump": "2026-11-20T06:30:51.416653+00:00",
   "xiaomi new electric rechargeable": "2026-11-22T20:45:46.321561+00:00",
@@ -787,7 +788,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-2026-11-23-19",
   "focus-2026-11-24-10",
   "focus-2026-11-24-14",
   "focus-2026-11-24-19",
@@ -843,6 +843,7 @@
   "focus-kitchen-and-home-2026-11-30-11",
   "focus-kitchen-and-home-2026-11-30-16",
   "focus-kitchen-and-home-2026-12-01-11",
+  "focus-kitchen-and-home-2026-12-01-16",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1588,7 +1589,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-01T11:49:07.463809+00:00",
- "last_post_at": "2026-12-01T13:31:02.599190+00:00",
+ "last_post_at": "2026-12-01T14:01:02.411408+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2490,19 +2491,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-01T14:00:00+00:00",
-   "id": "1005013457537419",
-   "not_before": "2026-12-01T14:00:00+00:00",
-   "note_en": "\ud83d\udce6 Ships from an Israel warehouse \u00b7 no import tax",
-   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05d1\u05dc\u05d9 \u05de\u05db\u05e1",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-ilwh-1005013457537419",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005013457537419.html"
-  },
-  {
-   "alt": [],
    "at": "2026-12-01T17:00:00+00:00",
    "id": "1005013350295201",
    "not_before": "2026-12-01T17:00:00+00:00",
@@ -2751,6 +2739,14 @@
    "sid": "pick-1201c-1005013263515383",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005013263515383.html"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-01-16",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3335,6 +3331,7 @@
   "ali-1005013410819294": "2026-11-19T12:30:54.859058+00:00",
   "ali-1005013443338171": "2026-12-01T09:00:58.339238+00:00",
   "ali-1005013457363886": "2026-11-27T15:16:00.772758+00:00",
+  "ali-1005013457537419": "2026-12-01T14:01:02.369967+00:00",
   "ali-1005013463996179": "2026-12-01T12:05:36.404031+00:00",
   "ali-1005013466299104": "2026-11-23T05:15:43.432134+00:00",
   "ali-1005013479947620": "2026-11-30T16:45:45.147027+00:00",
@@ -3350,9 +3347,9 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "pick",
   "toys-and-games",
   "aliexpress/vacuum storage bags",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -3364,17 +3361,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "kids",
   "other",
   "tech",
   "kids",
   "home",
-  "tech"
+  "tech",
+  "kitchen"
  ],
  "recent_titles": [
-  "11/13/16 Inch LCD Writing Board Doodle Drawing Tablet Painting Educational Toy for Kids Aged 3-8 Years Boys Girls Birthday Gifts",
   "Xiaomi Self Install Smart Lock No Drill DIY Retrofit Smart Door Lock Matter over Thread WiFi Bluetooth App Remote Unlock Google Voice Control Auto Lock",
   "XIAOMI New Smart Camera 4 Dual Camera Edition\uff0c5MP 3K 360\u00b0\uff0cBaby Crying Detection\uff0cPet Detection\uff0cChinese Version With Adapter",
   "Fossil Men's Watch, Grant Quartz Chronograph Watch",
@@ -3385,7 +3381,8 @@
   "NiiMbot B21 B21 PRO Bluetooth Adhesive Label Printers Mini Thermal Printer Wireless Barcode Label Maker for Office Clothing",
   "Foam Airplanes - Stocking Stuffers for Kids All Ages 4 5 6 7 8 9 10 Year Old - Best Toy Gift - Boy Toys Stocking Stuffer Gifts - Air Plane Gift Idea - Easter Basket Gifts for Boys & Girls Party Favors",
   "3D Printer Filament Storage Bag PLA ABS PETG TPU Nylon Sealed Filament Bag Pump Dryer Safekeep Humidity Resistant Printer Part",
-  "LIGE Smart Watch Women Men Full Touch Screen Bluetooth Call Smartwatch Waterproof Sports Fitness Tracker Watches for Android iOS"
+  "LIGE Smart Watch Women Men Full Touch Screen Bluetooth Call Smartwatch Waterproof Sports Fitness Tracker Watches for Android iOS",
+  "Xiaomi Air Fryer Essential 6L 1550W Hot Air Fryer 360 Degree Convection Adjustable Temperature and Timer Non Stick Basket Oil Free Healthy Cooking Auto Shut Off White"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
