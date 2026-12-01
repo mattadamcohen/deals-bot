@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-01": 41
+  "2026-12-01": 42
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -71,6 +71,7 @@
   "B0DH6N3VQL": "2026-11-26T16:31:05.011322+00:00",
   "B0DH6YYBRV": "2026-11-30T07:30:54.520136+00:00",
   "B0DHTRP7XV": "2026-11-16T05:34:38.382997+00:00",
+  "B0DJ99G7L7": "2026-12-01T20:16:07.802312+00:00",
   "B0DJWRLJMD": "2026-11-29T15:01:21.018484+00:00",
   "B0DJWTCSML": "2026-11-30T16:03:32.711934+00:00",
   "B0DK4QPTDL": "2026-11-29T18:15:52.636644+00:00",
@@ -722,6 +723,7 @@
   "timemore basic mirror pour": "2026-11-23T17:46:20.002492+00:00",
   "tnce tuya wifi zigbee": "2026-11-27T07:15:48.525966+00:00",
   "tommy hilfiger classic zip": "2026-11-26T11:31:29.677543+00:00",
+  "tommy hilfiger down alternative": "2026-12-01T20:16:07.802317+00:00",
   "tommy hilfiger ultra loft": "2026-11-29T16:01:30.205919+00:00",
   "toocki in- retractable cable": "2026-11-20T05:01:02.300781+00:00",
   "toocki w type c": "2026-11-28T15:34:18.638064+00:00",
@@ -1607,7 +1609,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-01T16:34:12.048748+00:00",
- "last_post_at": "2026-12-01T20:01:38.445258+00:00",
+ "last_post_at": "2026-12-01T20:16:07.802036+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2867,6 +2869,7 @@
   "B07KWSNTQR": "2026-11-24T12:02:22.351155+00:00",
   "B07PBXXNCY": "2026-11-15T05:02:05.967654+00:00",
   "B07QSY7XK6": "2026-11-27T09:49:12.012086+00:00",
+  "B07RMBH84V": "2026-12-01T20:16:07.764192+00:00",
   "B07S1BNNYD": "2026-11-25T16:45:53.545177+00:00",
   "B07V4VFKKD": "2026-11-22T12:45:48.674388+00:00",
   "B07XXSYLL8": "2026-11-21T05:04:19.807607+00:00",
@@ -3432,10 +3435,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/camping lantern",
   "aliexpress/car trunk organizer",
   "hi/328182011",
-  "aliexpress/milk frother"
+  "aliexpress/milk frother",
+  "pick"
  ],
  "recent_groups": [
   "hpc",
@@ -3446,17 +3449,16 @@
   "hi"
  ],
  "recent_themes": [
-  "kitchen",
   "home",
   "fashion",
   "tech",
   "sport",
   "car",
   "home",
-  "kitchen"
+  "kitchen",
+  "fashion"
  ],
  "recent_titles": [
-  "LS2 OF616 New Airflow II Open Face Motorcycle Helmet 3/4 Scooter Moped Helmet Matte Black Summer Breathable ECE Approved Visor",
   "250ml Mini Wireless USB Rechargeable Electric Vegetable Chopper Garlic Crusher Food Chopper for Kitchen Gadgets for Garlic",
   "Baseus Bass BS2 Lite True Wireless Earbuds Bluetooth 6.0 Semi-in-Ear Earphones 2-Mic AI ENC 40H Playtime IP55 SuperBass Ear buds",
   "New Balance Men's 574 V3 Sneakers",
@@ -3467,7 +3469,8 @@
   "TARKA Ultralight Lantern Stand Tabletop Light Holder Light Hanger Portable Detachable Outdoor Tourist Lighting Lantern Hangers",
   "Large Car Trunk Storage Bag Soft Felt Organizer Anti-Slip Boot Compartment Accessory for Vehicle Tool And Item Organization",
   "Extendable Magnetic Flashlight Magnet Pickup Tool,Stocking Stuffers for Men",
-  "Mini Electric Handheld Milk Frother Electric Blender with USB Electrical Maker Whisk Mixer for Milk Frother Cappuccino"
+  "Mini Electric Handheld Milk Frother Electric Blender with USB Electrical Maker Whisk Mixer for Milk Frother Cappuccino",
+  "Tommy Hilfiger Men's Down Alternative Hooded Puffer Jacket (Standard and Big & Tall)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3518,6 +3521,7 @@
   "pick-1130-pocketcam-retry",
   "pick-1130-yanhama",
   "pick-1130-yanhama-retry",
+  "pick-1201-brandfashion-now",
   "pick-1201-hot-1005007031883259",
   "pick-1201-hot-1005010152716801",
   "pick-1201-niimbot-b21",
@@ -3578,6 +3582,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136320
 }
