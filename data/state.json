@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-01": 20
+  "2026-12-01": 21
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -562,6 +562,7 @@
   "new v electric go-kart": "2026-11-20T16:01:03.784343+00:00",
   "new video baby monitor": "2026-11-28T18:45:49.763736+00:00",
   "new zeblaze stratos pro": "2026-11-23T14:31:46.327848+00:00",
+  "niimbot b b pro": "2026-12-01T12:30:59.649277+00:00",
   "niimbot b thermal printer": "2026-11-20T15:31:03.473352+00:00",
   "ninja blast rechargeable game": "2026-11-14T12:25:03.949514+00:00",
   "ninja space saving pc": "2026-11-30T09:32:07.206582+00:00",
@@ -1584,7 +1585,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-01T11:49:07.463809+00:00",
- "last_post_at": "2026-12-01T12:05:36.545604+00:00",
+ "last_post_at": "2026-12-01T12:30:59.648932+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2676,15 +2677,6 @@
    "sid": "pick-ilwh-1005012904240001",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005012904240001.html"
-  },
-  {
-   "alt": [],
-   "id": "1005008299487606",
-   "not_before": "2026-12-01T12:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1201-niimbot-b21",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005008299487606.html"
   }
  ],
  "posted": {
@@ -3053,6 +3045,7 @@
   "ali-1005008135475553": "2026-11-29T09:02:34.103579+00:00",
   "ali-1005008144823603": "2026-11-22T16:46:12.818000+00:00",
   "ali-1005008226452050": "2026-11-21T05:31:25.446745+00:00",
+  "ali-1005008299487606": "2026-12-01T12:30:59.471051+00:00",
   "ali-1005008352874066": "2026-11-27T14:31:00.338732+00:00",
   "ali-1005008372564723": "2026-11-22T18:01:10.891697+00:00",
   "ali-1005008406046993": "2026-11-25T17:46:00.265979+00:00",
@@ -3280,9 +3273,9 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/precision screwdriver set",
   "aliexpress/kids toys",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -3294,17 +3287,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "kids",
   "tech",
   "kids",
   "fashion",
   "fashion",
   "home",
   "kids",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "Crucial X9 4TB Portable SSD, Up to 1050MB/s, USB 3.2 USB-C, External Solid State Drive, Compatible with Windows, Mac, & Android, Reliable Storage for Games, Files, & Backups, Black - CT4000X9SSD902",
   "TYMO Automatic Rotating Curling Iron, TYMO CURLPRO Beach Waves Hair Curler",
   "Xiaomi Vacuum Cleaner G30 Max Cordless Stick Vacuum 280AW 25000Pa Suction LED Dust Detection Floor Brush Anti Tangle Up to 90 Min Runtime Color Display Pet Brush",
   "50L 80L Men's Large Travel Backpack, Separate Shoe Compartment Waterproof Business Backpack Outdoor Sports Black Storage Bag",
@@ -3315,7 +3307,8 @@
   "Fossil Men's Wallet, Derrick Leather RFID-Blocking Wallet, Bifold with Flip ID, Brown",
   "115 In1 Precision Screwdriver Set, Tool Gifts for Men, for Computer, Macbook, Laptop, Screwdriver Bits Are Made of High-quality",
   "11/5/1 PCS Beach Sand Play Water Set Folding Bucket Summer Toys for Children Kids Outdoor Game Sandbox Accessories Color Random",
-  "Electro Max 900W Carbon Tube Radiant Heater Oscillating Tower Warmer 450W/900W Fast Heat Stove Home Living Room Bedroom Foot Warmer Tip-Over Safe Winter Radiator"
+  "Electro Max 900W Carbon Tube Radiant Heater Oscillating Tower Warmer 450W/900W Fast Heat Stove Home Living Room Bedroom Foot Warmer Tip-Over Safe Winter Radiator",
+  "NiiMbot B21 B21 PRO Bluetooth Adhesive Label Printers Mini Thermal Printer Wireless Barcode Label Maker for Office Clothing"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
