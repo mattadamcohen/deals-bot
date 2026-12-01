@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-01": 40
+  "2026-12-01": 41
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -358,6 +358,7 @@
   "ea sports college football": "2026-11-19T07:34:38.275836+00:00",
   "ear and nose hair": "2026-11-26T12:04:31.996575+00:00",
   "ejeas v pro+ motorcycle": "2026-11-17T15:31:26.860159+00:00",
+  "electric handheld milk frother": "2026-12-01T20:01:38.445390+00:00",
   "electric screwdriver precision sets": "2026-11-30T14:46:04.876357+00:00",
   "electric toothbrush mental thin": "2026-11-24T08:45:57.237774+00:00",
   "electric toothbrush rotary rechargeable": "2026-11-27T12:01:43.502801+00:00",
@@ -1606,7 +1607,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-01T16:34:12.048748+00:00",
- "last_post_at": "2026-12-01T19:45:48.371152+00:00",
+ "last_post_at": "2026-12-01T20:01:38.445258+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -3345,6 +3346,7 @@
   "ali-1005012011151438": "2026-11-29T20:31:02.544038+00:00",
   "ali-1005012011159315": "2026-11-26T11:17:11.482043+00:00",
   "ali-1005012013972727": "2026-11-23T08:47:00.265977+00:00",
+  "ali-1005012014108105": "2026-12-01T20:01:38.416260+00:00",
   "ali-1005012014144008": "2026-11-23T12:30:54.356825+00:00",
   "ali-1005012030079876": "2026-11-21T09:00:55.161403+00:00",
   "ali-1005012062436481": "2026-11-25T18:01:06.868045+00:00",
@@ -3430,10 +3432,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/UGREEN",
   "aliexpress/camping lantern",
   "aliexpress/car trunk organizer",
-  "hi/328182011"
+  "hi/328182011",
+  "aliexpress/milk frother"
  ],
  "recent_groups": [
   "hpc",
@@ -3444,17 +3446,16 @@
   "hi"
  ],
  "recent_themes": [
-  "fashion",
   "kitchen",
   "home",
   "fashion",
   "tech",
   "sport",
   "car",
-  "home"
+  "home",
+  "kitchen"
  ],
  "recent_titles": [
-  "Champion Men's Powerblend Pullover Hoodie",
   "LS2 OF616 New Airflow II Open Face Motorcycle Helmet 3/4 Scooter Moped Helmet Matte Black Summer Breathable ECE Approved Visor",
   "250ml Mini Wireless USB Rechargeable Electric Vegetable Chopper Garlic Crusher Food Chopper for Kitchen Gadgets for Garlic",
   "Baseus Bass BS2 Lite True Wireless Earbuds Bluetooth 6.0 Semi-in-Ear Earphones 2-Mic AI ENC 40H Playtime IP55 SuperBass Ear buds",
@@ -3465,7 +3466,8 @@
   "UGREEN Vertical Laptop Stand For MacBook Pro Aluminum Portable Notebook Stand Laptop Support MacBook Air Pro Tablet Phone Stand",
   "TARKA Ultralight Lantern Stand Tabletop Light Holder Light Hanger Portable Detachable Outdoor Tourist Lighting Lantern Hangers",
   "Large Car Trunk Storage Bag Soft Felt Organizer Anti-Slip Boot Compartment Accessory for Vehicle Tool And Item Organization",
-  "Extendable Magnetic Flashlight Magnet Pickup Tool,Stocking Stuffers for Men"
+  "Extendable Magnetic Flashlight Magnet Pickup Tool,Stocking Stuffers for Men",
+  "Mini Electric Handheld Milk Frother Electric Blender with USB Electrical Maker Whisk Mixer for Milk Frother Cappuccino"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3576,6 +3578,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136317
+ "since_ali": 0,
+ "tg_offset": 260136319
 }

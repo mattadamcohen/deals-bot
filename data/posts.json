@@ -1,33 +1,5 @@
 [
  {
-  "asin": "B0BSRFKKZJ",
-  "title": "Boka Toothpaste - Nano Hydroxyapatite Toothpaste, Fluoride Free Toothpaste",
-  "title_he": "משחת שיניים Boka - משחת שיניים ננו הידרוקסיאפטית, משחת שיניים ללא פלואוריד",
-  "price": "$9.99",
-  "was": "",
-  "discount": "23%",
-  "rating": "4.5",
-  "reviews": "65,331",
-  "rank": 17,
-  "source": "bestsellers",
-  "message_id": 1575,
-  "image": "https://m.media-amazon.com/images/I/71oMn1fDADL._AC_SL1500_.jpg",
-  "variant": 969,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1575,
-   1576
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/1a6691c2-4135-447c-a8d2-1141b4ea77a6/default.vertical.jobtemplate.mp4.480.mp4",
-  "category_slug": "hpc",
-  "category_en": "Health & Household",
-  "category_he": "בריאות ומשק בית",
-  "posted_at": "2026-12-01T05:04:33.527779+00:00"
- },
- {
   "asin": "ali-1005007869625249",
   "title": "CUSU Memoria Ram DDR4 8gb 16gb 3200mhz DDR4 Desktop Memory 288pin Udimm Heatsink for Motherboard",
   "title_he": "CUSU Memoria Ram DDR4 8gb 16gb 3200mhz DDR4 זיכרון שולחני 288 פינים אודים קירור ללוח אם",
@@ -1087,5 +1059,31 @@
   "category_en": "Power & Hand Tools",
   "category_he": "כלי עבודה",
   "posted_at": "2026-12-01T19:45:48.369306+00:00"
+ },
+ {
+  "asin": "ali-1005012014108105",
+  "title": "Mini Electric Handheld Milk Frother Electric Blender with USB Electrical Maker Whisk Mixer for Milk Frother Cappuccino",
+  "title_he": "מיני מקציף חלב חשמלי כף יד בלנדר חשמלי עם יצרנית חשמל USB מקציפה מיקסר לקפוצ'ינו מקציף חלב",
+  "price": "$10.89",
+  "was": "$21.89",
+  "discount": "50%",
+  "rating": "98.0%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 1635,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd2750686ef1942d388923d5fe5bfe2c5O.jpg",
+  "variant": 832,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mVhDhysStS0tKtK9XwUeE8YqJmXvdVEI1VvCgJjsNf3o1070YYgHAs6ayduBS6AforKJJPJbUiUDEXSzOT8hdjBnXyQgFZCccFDgpEFAC0dTFS2JVtFtGj6GWgMSmFDXBHqFQBYd97iGo5mwJRkpkaC5FTxSlwHvU6QzJXGgPcjBeGqm5GnI7XF54BELPIK6r4AWED3MfVB3B2TtKxdtiw7IavxLVpxsqaeD9QfmRoT3o7GUQxJeHeholuOZX3jwT9TxUyUKwlTeFYWipAWpWYrOcmAWh0WSn2fb3X9BZBpZJrBSojd5JkTofoEtSA0o0uLIcTJdKDhbRWGCrgLHZeRa3o3oXm4r5BnbKAA8KDyyBWj24aFALQcJh4Zx1c0yNBbWfqxVQ8p7LMJ1j85Y0VD7TDLxJuXMlk9FH3MwI1bAPSTddIhTa6jYAisaUl3LCj8NTFyMgYRA1pwvmjgVP1pe8lb8v592iqetUnQgVzvpl487STDvplWhFuafZn8SsqaF3Qwl4KAJy28yyUUnHmITsHOi5dsYuBe4KbDQ2wmbF9TeOHyyS2mz2lLzcgg5OScagq9jBp87SBnRWglTz2vdHzdJFVh8jbp6BqTKTdiOQ95xpboPVjzGFExShZZzYmllLw8yVcQIAPegjP4wnJ8vbaUtKXvahDHNkAEiQwnUcWOem0KbqVwUlXfokNVL2wJlMRTh2Uv1e",
+  "sold": "1,000",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "category_slug": "aliexpress/milk frother",
+  "category_en": "Coffee & kitchen",
+  "category_he": "קפה ומטבח",
+  "posted_at": "2026-12-01T20:01:38.443510+00:00"
  }
 ]
