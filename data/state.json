@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-01": 42
+  "2026-12-01": 43
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -295,6 +295,7 @@
   "cheetah watches for women": "2026-11-29T15:30:53.155294+00:00",
   "choice lenovo le wireless": "2026-11-25T12:46:29.709699+00:00",
   "christmas advent calendar gift": "2026-11-17T16:31:18.234555+00:00",
+  "christmas dumpling advent calendar": "2026-12-01T20:31:04.199109+00:00",
   "christmas dumpling squishyed advent": "2026-11-26T18:30:54.546608+00:00",
   "christmas projector light patterns": "2026-11-19T11:30:48.621221+00:00",
   "chrleisure leggings with pockets": "2026-11-27T12:31:05.417590+00:00",
@@ -1609,7 +1610,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-01T16:34:12.048748+00:00",
- "last_post_at": "2026-12-01T20:16:07.802036+00:00",
+ "last_post_at": "2026-12-01T20:31:04.198944+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -3403,6 +3404,7 @@
   "ali-1005013129535972": "2026-11-24T12:45:48.790268+00:00",
   "ali-1005013148463497": "2026-11-26T18:30:54.405645+00:00",
   "ali-1005013158482764": "2026-11-19T09:01:16.635977+00:00",
+  "ali-1005013204118021": "2026-12-01T20:31:04.165597+00:00",
   "ali-1005013205564299": "2026-11-17T16:31:17.959626+00:00",
   "ali-1005013212982440": "2026-11-24T08:02:05.199716+00:00",
   "ali-1005013221749099": "2026-11-27T18:00:56.959728+00:00",
@@ -3435,10 +3437,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/car trunk organizer",
   "hi/328182011",
   "aliexpress/milk frother",
-  "pick"
+  "pick",
+  "aliexpress/squishy blind box"
  ],
  "recent_groups": [
   "hpc",
@@ -3449,17 +3451,16 @@
   "hi"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "tech",
   "sport",
   "car",
   "home",
   "kitchen",
-  "fashion"
+  "fashion",
+  "kids"
  ],
  "recent_titles": [
-  "250ml Mini Wireless USB Rechargeable Electric Vegetable Chopper Garlic Crusher Food Chopper for Kitchen Gadgets for Garlic",
   "Baseus Bass BS2 Lite True Wireless Earbuds Bluetooth 6.0 Semi-in-Ear Earphones 2-Mic AI ENC 40H Playtime IP55 SuperBass Ear buds",
   "New Balance Men's 574 V3 Sneakers",
   "Owala FreeSip Stainless Steel Water Bottle 24 oz Shy Marshmallow",
@@ -3470,7 +3471,8 @@
   "Large Car Trunk Storage Bag Soft Felt Organizer Anti-Slip Boot Compartment Accessory for Vehicle Tool And Item Organization",
   "Extendable Magnetic Flashlight Magnet Pickup Tool,Stocking Stuffers for Men",
   "Mini Electric Handheld Milk Frother Electric Blender with USB Electrical Maker Whisk Mixer for Milk Frother Cappuccino",
-  "Tommy Hilfiger Men's Down Alternative Hooded Puffer Jacket (Standard and Big & Tall)"
+  "Tommy Hilfiger Men's Down Alternative Hooded Puffer Jacket (Standard and Big & Tall)",
+  "Christmas Dumpling Advent Calendar 24Pcs Mini Squishy Toys Countdown Blind Box Cute Stress Relief Squeeze Toy Xmas Surprise Gift"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3582,6 +3584,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136320
 }
