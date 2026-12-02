@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 5
+  "2026-12-02": 6
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -156,6 +156,7 @@
   "B0GYWRT3HK": "2026-12-01T16:16:22.514018+00:00",
   "B0GZ4X49K9": "2026-12-01T07:01:48.640790+00:00",
   "B0GZ4ZDWSC": "2026-12-01T15:01:31.462592+00:00",
+  "B0GZWZ5T1Z": "2026-12-02T07:16:41.815652+00:00",
   "B0H1RDP1NS": "2026-11-20T17:31:34.862461+00:00",
   "B0H275Q96B": "2026-11-23T07:31:21.099369+00:00",
   "B0H3C55T9J": "2026-11-29T15:46:11.526481+00:00",
@@ -273,6 +274,7 @@
   "butter stick wax cracking": "2026-11-20T20:16:04.722638+00:00",
   "c gb lossless bluetooth": "2026-11-29T09:46:04.591512+00:00",
   "calvin klein high rise": "2026-12-01T18:01:47.174122+00:00",
+  "calvin klein monogram logo": "2026-12-02T07:16:41.815657+00:00",
   "calvin klein picio monogram": "2026-11-26T20:45:51.242372+00:00",
   "capacity clothes storage bag": "2026-11-22T15:32:30.042662+00:00",
   "car dvr dash cam": "2026-11-18T08:31:39.245349+00:00",
@@ -1616,7 +1618,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T05:19:21.479861+00:00",
- "last_post_at": "2026-12-02T07:01:12.786235+00:00",
+ "last_post_at": "2026-12-02T07:16:41.815338+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2812,14 +2814,6 @@
    "sid": "pick-1201d-1005008285607100",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005008285607100.html"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-02-9",
-   "store": "amazon_focus",
-   "url": "focus"
   }
  ],
  "posted": {
@@ -3040,6 +3034,7 @@
   "B0GYRPLKQ9": "2026-11-22T09:45:59.050772+00:00",
   "B0GZ4PN8BP": "2026-11-29T15:46:11.502597+00:00",
   "B0GZWZH2L8": "2026-11-23T06:00:58.822817+00:00",
+  "B0GZX9VZTZ": "2026-12-02T07:16:41.780017+00:00",
   "B0GZYMJTJH": "2026-11-20T16:34:31.134246+00:00",
   "B0H2FQ5FV1": "2026-11-16T13:46:30.672511+00:00",
   "B0H2K6W7P9": "2026-11-19T07:34:38.231616+00:00",
@@ -3443,9 +3438,9 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/moving sand art lamp",
   "aliexpress/plush toy",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -3457,17 +3452,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "kitchen",
   "fashion",
   "kids",
   "beauty",
   "tech",
   "home",
   "kids",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "UGREEN Vertical Laptop Stand For MacBook Pro Aluminum Portable Notebook Stand Laptop Support MacBook Air Pro Tablet Phone Stand",
   "TARKA Ultralight Lantern Stand Tabletop Light Holder Light Hanger Portable Detachable Outdoor Tourist Lighting Lantern Hangers",
   "Large Car Trunk Storage Bag Soft Felt Organizer Anti-Slip Boot Compartment Accessory for Vehicle Tool And Item Organization",
   "Extendable Magnetic Flashlight Magnet Pickup Tool,Stocking Stuffers for Men",
@@ -3478,7 +3472,8 @@
   "Xiaomi Smart Camera C302 2K Wireless Security Camera 3MP 360 Degree Pan Tilt AI Human and Pet Tracking IR Night Vision Two Way Audio Privacy Mode WiFi 6 IP Camera",
   "16 Colors Water Ripple Projector Dynamic Rotating LED Night Light with Remote Dimming Family Bedroom Romantic Ocean Decor Lamp",
   "Kawaii Cartoon Game Needy Girl Overdose KAngel Cosplay A P Pink Cat COS Sugar A P Cat Plush Toy For kids Birthday Halloween Gift",
-  "POEDAGAR Luxury Men's Watches Waterproof Luminous Date Week Men Watch Stainless Steel Casual Fashion Quartz Man Wristwatch Reloj"
+  "POEDAGAR Luxury Men's Watches Waterproof Luminous Date Week Men Watch Stainless Steel Casual Fashion Quartz Man Wristwatch Reloj",
+  "Calvin Klein Women's Monogram Logo Jersey Boxy Tee"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3590,6 +3585,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136325
 }
