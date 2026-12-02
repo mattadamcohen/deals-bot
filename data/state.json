@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 18
+  "2026-12-02": 19
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -825,6 +825,7 @@
   "yanhama k wet dry": "2026-11-30T16:45:45.185984+00:00",
   "yeoreo ease workout leggings": "2026-11-16T16:01:02.943625+00:00",
   "ykywbike cycling bib shorts": "2026-11-26T13:16:58.887722+00:00",
+  "yoga building blocks cubes": "2026-12-02T11:45:54.372681+00:00",
   "yz for tesla model": "2026-11-16T14:16:40.544463+00:00",
   "zevo flying insect trap": "2026-11-19T08:31:27.609409+00:00",
   "zsus inch portable monitor": "2026-11-16T20:16:54.527996+00:00",
@@ -1632,7 +1633,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T09:49:08.042761+00:00",
- "last_post_at": "2026-12-02T11:16:19.358081+00:00",
+ "last_post_at": "2026-12-02T11:45:54.372520+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -3156,6 +3157,7 @@
   "ali-1005007676922245": "2026-11-23T11:45:50.743383+00:00",
   "ali-1005007700990845": "2026-12-01T19:15:52.744892+00:00",
   "ali-1005007781344048": "2026-11-28T20:19:41.780433+00:00",
+  "ali-1005007791605630": "2026-12-02T11:45:54.285164+00:00",
   "ali-1005007805516838": "2026-11-19T15:31:12.173190+00:00",
   "ali-1005007805563822": "2026-11-18T16:01:31.926969+00:00",
   "ali-1005007805565555": "2026-11-16T13:16:21.004996+00:00",
@@ -3425,10 +3427,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/switch controller",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/yoga mat"
  ],
  "recent_groups": [
   "beauty",
@@ -3439,17 +3441,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "kitchen",
   "fashion",
   "home",
   "fashion",
   "tech",
   "tech",
-  "fashion"
+  "fashion",
+  "sport"
  ],
  "recent_titles": [
-  "Xiaomi MIJIA Wireless Car Vacuum Cleaner 21kPa Suction Type-C Fast Charge 150mL Dust Cup 2400mAh Battery for Home Use",
   "2026 New Classic Smart Watch Men Women HD Screen Bluetooth Call Sleep Monitoring GPS Tracker IP68 Waterproof Sports Smartwatch",
   "Electro Max Shabbat Slow Cooker 3.5L 6.5L Zomet Certified Ceramic Crock Pot Keep Warm Stainless Steel Israeli Plug 180W 315W for Cholent",
   "Kingston 64GB USB Flash Drive 200MB/",
@@ -3460,7 +3461,8 @@
   "Champion Men's Graphic Short Sleeve T-Shirt, Standard Fit, Classic Script Logo, Midweight 100% Cotton",
   "FANTECH NOVA IID WGP16D Wireless Game Controller for PS5 Hall Joystick and Trigger Built-in Gyro Sensor and Speaker Gamepad",
   "2.5K Solar Security Camera Wireless Outdoor WiFi Camera Long Standby,24/7 Recording,Color Vision,AI Detection Surveillance Cam",
-  "Calvin Klein Women's Monogram Logo Crewneck T-Shirt"
+  "Calvin Klein Women's Monogram Logo Crewneck T-Shirt",
+  "Yoga Building Blocks Cubes Pilates Bricks Reinforcement Mats Sports Yoga Supplies Exercise Home Exercise Equipment Fitness Eva"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3572,6 +3574,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136334
+ "since_ali": 0,
+ "tg_offset": 260136336
 }
