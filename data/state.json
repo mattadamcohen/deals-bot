@@ -913,7 +913,7 @@
   },
   "1018598077": {
    "at": "2026-11-26T12:30:56.970401+00:00",
-   "name": "אחינועם",
+   "name": "\u05d0\u05d7\u05d9\u05e0\u05d5\u05e2\u05dd",
    "username": "",
    "via": "join"
   },
@@ -931,7 +931,7 @@
   },
   "1092102856": {
    "at": "2026-11-26T19:00:51.650930+00:00",
-   "name": "יהודה",
+   "name": "\u05d9\u05d4\u05d5\u05d3\u05d4",
    "username": "urienet",
    "via": "join"
   },
@@ -943,7 +943,7 @@
   },
   "1132978336": {
    "at": "2026-11-27T14:45:44.916321+00:00",
-   "name": "☃️",
+   "name": "\u2603\ufe0f",
    "username": "",
    "via": "join"
   },
@@ -979,7 +979,7 @@
   },
   "1524664244": {
    "at": "2026-11-27T08:45:44.632222+00:00",
-   "name": "משה",
+   "name": "\u05de\u05e9\u05d4",
    "username": "",
    "via": "join"
   },
@@ -1021,7 +1021,7 @@
   },
   "1959976443": {
    "at": "2026-11-25T22:01:05.066654+00:00",
-   "name": "יוסף",
+   "name": "\u05d9\u05d5\u05e1\u05e3",
    "username": "Yosef11112",
    "via": "join"
   },
@@ -1129,7 +1129,7 @@
   },
   "5444655623": {
    "at": "2026-11-26T06:00:56.254516+00:00",
-   "name": "עמנואל",
+   "name": "\u05e2\u05de\u05e0\u05d5\u05d0\u05dc",
    "username": "",
    "via": "join"
   },
@@ -1141,7 +1141,7 @@
   },
   "5490868872": {
    "at": "2026-11-25T21:15:51.458510+00:00",
-   "name": "ابو ماهر",
+   "name": "\u0627\u0628\u0648 \u0645\u0627\u0647\u0631",
    "username": "",
    "via": "join"
   },
@@ -1183,7 +1183,7 @@
   },
   "602934508": {
    "at": "2026-11-27T12:01:34.270626+00:00",
-   "name": "צחי",
+   "name": "\u05e6\u05d7\u05d9",
    "username": "megnagy",
    "via": "join"
   },
@@ -1243,7 +1243,7 @@
   },
   "6322429259": {
    "at": "2026-11-26T10:00:56.366670+00:00",
-   "name": "רונה",
+   "name": "\u05e8\u05d5\u05e0\u05d4",
    "username": "",
    "via": "join"
   },
@@ -1291,7 +1291,7 @@
   },
   "6755392893": {
    "at": "2026-11-29T16:45:38.537909+00:00",
-   "name": "שמעון",
+   "name": "\u05e9\u05de\u05e2\u05d5\u05df",
    "username": "",
    "via": "join"
   },
@@ -1321,7 +1321,7 @@
   },
   "7057252430": {
    "at": "2026-11-29T14:15:42.056204+00:00",
-   "name": "עדי",
+   "name": "\u05e2\u05d3\u05d9",
    "username": "",
    "via": "join"
   },
@@ -1333,13 +1333,13 @@
   },
   "7161752473": {
    "at": "2026-11-20T16:00:54.731667+00:00",
-   "name": "שקד",
+   "name": "\u05e9\u05e7\u05d3",
    "username": "",
    "via": "join"
   },
   "7197671097": {
    "at": "2026-11-25T17:30:48.764592+00:00",
-   "name": "𝕾𝖆𝖒𝖞 𝖈𝖆𝖑𝖛𝖎𝖓",
+   "name": "\ud835\udd7e\ud835\udd86\ud835\udd92\ud835\udd9e \ud835\udd88\ud835\udd86\ud835\udd91\ud835\udd9b\ud835\udd8e\ud835\udd93",
    "username": "Samycalvin",
    "via": "join"
   },
@@ -1351,7 +1351,7 @@
   },
   "7289059091": {
    "at": "2026-11-29T16:00:51.065388+00:00",
-   "name": "איציק",
+   "name": "\u05d0\u05d9\u05e6\u05d9\u05e7",
    "username": "",
    "via": "bot"
   },
@@ -1405,7 +1405,7 @@
   },
   "8436711217": {
    "at": "2026-11-26T07:45:41.809800+00:00",
-   "name": "חסום",
+   "name": "\u05d7\u05e1\u05d5\u05dd",
    "username": "hasumm21",
    "via": "join"
   },
@@ -1459,7 +1459,7 @@
   },
   "8942957999": {
    "at": "2026-11-26T17:30:51.248909+00:00",
-   "name": "יהונתן",
+   "name": "\u05d9\u05d4\u05d5\u05e0\u05ea\u05df",
    "username": "",
    "via": "join"
   },
@@ -2578,16 +2578,16 @@
  },
  "pick_queue": [
   {
-   "desc_he": "טלפון ראשון לילדים: שיחות, מיקום ואפליקציה להורים",
+   "desc_he": "\u05d8\u05dc\u05e4\u05d5\u05df \u05e8\u05d0\u05e9\u05d5\u05df \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd: \u05e9\u05d9\u05d7\u05d5\u05ea, \u05de\u05d9\u05e7\u05d5\u05dd \u05d5\u05d0\u05e4\u05dc\u05d9\u05e7\u05e6\u05d9\u05d4 \u05dc\u05d4\u05d5\u05e8\u05d9\u05dd",
    "id": "494925",
    "image": "https://img.ksp.co.il/item/494925/b_1.jpg",
    "not_before": "2026-12-02T14:00:00+00:00",
-   "note_he": "ℹ️ השימוש מותנה בחבילת שירות חודשית (נרכשת בנפרד)",
+   "note_he": "\u2139\ufe0f \u05d4\u05e9\u05d9\u05de\u05d5\u05e9 \u05de\u05d5\u05ea\u05e0\u05d4 \u05d1\u05d7\u05d1\u05d9\u05dc\u05ea \u05e9\u05d9\u05e8\u05d5\u05ea \u05d7\u05d5\u05d3\u05e9\u05d9\u05ea (\u05e0\u05e8\u05db\u05e9\u05ea \u05d1\u05e0\u05e4\u05e8\u05d3)",
    "over_cap_ok": true,
    "price": 149,
    "sid": "pick-ksp-494925-test",
    "store": "ksp",
-   "title": "שעון חכם לילדים 4G עם סים מובנה Kidiwatch 360, כחול",
+   "title": "\u05e9\u05e2\u05d5\u05df \u05d7\u05db\u05dd \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd 4G \u05e2\u05dd \u05e1\u05d9\u05dd \u05de\u05d5\u05d1\u05e0\u05d4 Kidiwatch 360, \u05db\u05d7\u05d5\u05dc",
    "url": "https://ksp.co.il/web/item/494925",
    "was": 299
   },
@@ -2596,8 +2596,8 @@
    "at": "2026-12-02T18:00:00+00:00",
    "id": "1005013462501185",
    "not_before": "2026-12-02T18:00:00+00:00",
-   "note_en": "📦 Ships from an Israel warehouse · no import tax",
-   "note_he": "📦 נשלח ממחסן בישראל · בלי מכס",
+   "note_en": "\ud83d\udce6 Ships from an Israel warehouse \u00b7 no import tax",
+   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05d1\u05dc\u05d9 \u05de\u05db\u05e1",
    "over_cap_ok": true,
    "require": [],
    "sid": "pick-ilwh-1005013462501185",
@@ -2609,8 +2609,8 @@
    "at": "2026-12-03T06:00:00+00:00",
    "id": "1005011590480079",
    "not_before": "2026-12-03T06:00:00+00:00",
-   "note_en": "📦 Ships from an Israel warehouse · no import tax",
-   "note_he": "📦 נשלח ממחסן בישראל · בלי מכס",
+   "note_en": "\ud83d\udce6 Ships from an Israel warehouse \u00b7 no import tax",
+   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05d1\u05dc\u05d9 \u05de\u05db\u05e1",
    "over_cap_ok": true,
    "require": [],
    "sid": "pick-ilwh-1005011590480079",
@@ -2622,8 +2622,8 @@
    "at": "2026-12-03T08:00:00+00:00",
    "id": "1005012590531601",
    "not_before": "2026-12-03T08:00:00+00:00",
-   "note_en": "📦 Ships from an Israel warehouse · no import tax",
-   "note_he": "📦 נשלח ממחסן בישראל · בלי מכס",
+   "note_en": "\ud83d\udce6 Ships from an Israel warehouse \u00b7 no import tax",
+   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05d1\u05dc\u05d9 \u05de\u05db\u05e1",
    "over_cap_ok": true,
    "require": [],
    "sid": "pick-ilwh-1005012590531601",
@@ -2635,8 +2635,8 @@
    "at": "2026-12-03T10:00:00+00:00",
    "id": "1005010729788746",
    "not_before": "2026-12-03T10:00:00+00:00",
-   "note_en": "📦 Ships from an Israel warehouse · no import tax",
-   "note_he": "📦 נשלח ממחסן בישראל · בלי מכס",
+   "note_en": "\ud83d\udce6 Ships from an Israel warehouse \u00b7 no import tax",
+   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05d1\u05dc\u05d9 \u05de\u05db\u05e1",
    "over_cap_ok": true,
    "require": [],
    "sid": "pick-ilwh-1005010729788746",
@@ -2648,8 +2648,8 @@
    "at": "2026-12-03T13:00:00+00:00",
    "id": "1005013477462727",
    "not_before": "2026-12-03T13:00:00+00:00",
-   "note_en": "📦 Ships from an Israel warehouse · no import tax",
-   "note_he": "📦 נשלח ממחסן בישראל · בלי מכס",
+   "note_en": "\ud83d\udce6 Ships from an Israel warehouse \u00b7 no import tax",
+   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05d1\u05dc\u05d9 \u05de\u05db\u05e1",
    "over_cap_ok": true,
    "require": [],
    "sid": "pick-ilwh-1005013477462727",
@@ -2661,8 +2661,8 @@
    "at": "2026-12-03T16:00:00+00:00",
    "id": "1005011594844647",
    "not_before": "2026-12-03T16:00:00+00:00",
-   "note_en": "📦 Ships from an Israel warehouse · no import tax",
-   "note_he": "📦 נשלח ממחסן בישראל · בלי מכס",
+   "note_en": "\ud83d\udce6 Ships from an Israel warehouse \u00b7 no import tax",
+   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05d1\u05dc\u05d9 \u05de\u05db\u05e1",
    "over_cap_ok": true,
    "require": [],
    "sid": "pick-ilwh-1005011594844647",
@@ -2846,7 +2846,7 @@
    "alt": [],
    "id": "1005013464233358",
    "not_before": "2026-12-03T19:30:00+00:00",
-   "note_he": "📦 נשלח ממחסן בישראל · פטור ממס",
+   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05e4\u05d8\u05d5\u05e8 \u05de\u05de\u05e1",
    "over_cap_ok": true,
    "ships_il": true,
    "sid": "pick-ilwh-1005013464233358",
@@ -2857,7 +2857,7 @@
    "alt": [],
    "id": "1005007805644286",
    "not_before": "2026-12-04T17:00:00+00:00",
-   "note_he": "🔌 גרסה סינית (תקע סיני, צריך מתאם לשקע ישראלי)",
+   "note_he": "\ud83d\udd0c \u05d2\u05e8\u05e1\u05d4 \u05e1\u05d9\u05e0\u05d9\u05ea (\u05ea\u05e7\u05e2 \u05e1\u05d9\u05e0\u05d9, \u05e6\u05e8\u05d9\u05da \u05de\u05ea\u05d0\u05dd \u05dc\u05e9\u05e7\u05e2 \u05d9\u05e9\u05e8\u05d0\u05dc\u05d9)",
    "over_cap_ok": true,
    "sid": "pick-1202b-1005007805644286",
    "store": "aliexpress",
@@ -2867,7 +2867,7 @@
    "alt": [],
    "id": "1005013408734362",
    "not_before": "2026-12-05T08:00:00+00:00",
-   "note_he": "🔌 גרסה סינית (תקע סיני, צריך מתאם לשקע ישראלי)",
+   "note_he": "\ud83d\udd0c \u05d2\u05e8\u05e1\u05d4 \u05e1\u05d9\u05e0\u05d9\u05ea (\u05ea\u05e7\u05e2 \u05e1\u05d9\u05e0\u05d9, \u05e6\u05e8\u05d9\u05da \u05de\u05ea\u05d0\u05dd \u05dc\u05e9\u05e7\u05e2 \u05d9\u05e9\u05e8\u05d0\u05dc\u05d9)",
    "over_cap_ok": true,
    "sid": "pick-1202b-1005013408734362",
    "store": "aliexpress",
@@ -2883,7 +2883,7 @@
    "url": "https://www.aliexpress.com/item/1005006615017276.html"
   },
   {
-   "desc_he": "סכין שף מחוזקת עם חריצים, ומשחיז לשמירה על חדות הלהב. 10 שנות אחריות",
+   "desc_he": "\u05e1\u05db\u05d9\u05df \u05e9\u05e3 \u05de\u05d7\u05d5\u05d6\u05e7\u05ea \u05e2\u05dd \u05d7\u05e8\u05d9\u05e6\u05d9\u05dd, \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05dc\u05e9\u05de\u05d9\u05e8\u05d4 \u05e2\u05dc \u05d7\u05d3\u05d5\u05ea \u05d4\u05dc\u05d4\u05d1. 10 \u05e9\u05e0\u05d5\u05ea \u05d0\u05d7\u05e8\u05d9\u05d5\u05ea",
    "id": "488401",
    "image": "https://img.ksp.co.il/item/488401/b_1.jpg",
    "not_before": "2026-12-02T17:30:00+00:00",
@@ -2891,12 +2891,12 @@
    "price": 99,
    "sid": "pick-ksp-488401",
    "store": "ksp",
-   "title": "סט סכין שף 21 ס\"מ ומשחיז מבית Berox",
+   "title": "\u05e1\u05d8 \u05e1\u05db\u05d9\u05df \u05e9\u05e3 21 \u05e1\"\u05de \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d1\u05d9\u05ea Berox",
    "url": "https://ksp.co.il/web/item/488401",
    "was": 269
   },
   {
-   "desc_he": "אלומיניום רב שכבתי, ציפוי נון סטיק וידית נשלפת מהכיריים לתנור",
+   "desc_he": "\u05d0\u05dc\u05d5\u05de\u05d9\u05e0\u05d9\u05d5\u05dd \u05e8\u05d1 \u05e9\u05db\u05d1\u05ea\u05d9, \u05e6\u05d9\u05e4\u05d5\u05d9 \u05e0\u05d5\u05df \u05e1\u05d8\u05d9\u05e7 \u05d5\u05d9\u05d3\u05d9\u05ea \u05e0\u05e9\u05dc\u05e4\u05ea \u05de\u05d4\u05db\u05d9\u05e8\u05d9\u05d9\u05dd \u05dc\u05ea\u05e0\u05d5\u05e8",
    "id": "494698",
    "image": "https://img.ksp.co.il/item/494698/b_1.jpg",
    "not_before": "2026-12-03T06:30:00+00:00",
@@ -2904,12 +2904,12 @@
    "price": 125,
    "sid": "pick-ksp-494698",
    "store": "ksp",
-   "title": "סט כלי בישול 6 חלקים Soltam Clipper, צבע שחור",
+   "title": "\u05e1\u05d8 \u05db\u05dc\u05d9 \u05d1\u05d9\u05e9\u05d5\u05dc 6 \u05d7\u05dc\u05e7\u05d9\u05dd Soltam Clipper, \u05e6\u05d1\u05e2 \u05e9\u05d7\u05d5\u05e8",
    "url": "https://ksp.co.il/web/item/494698",
    "was": 269
   },
   {
-   "desc_he": "סאונדבר עם Dolby Atmos לסרטים, גיימינג וסדרות",
+   "desc_he": "\u05e1\u05d0\u05d5\u05e0\u05d3\u05d1\u05e8 \u05e2\u05dd Dolby Atmos \u05dc\u05e1\u05e8\u05d8\u05d9\u05dd, \u05d2\u05d9\u05d9\u05de\u05d9\u05e0\u05d2 \u05d5\u05e1\u05d3\u05e8\u05d5\u05ea",
    "id": "478349",
    "image": "https://img.ksp.co.il/item/478349/b_1.jpg",
    "not_before": "2026-12-03T10:30:00+00:00",
@@ -2917,12 +2917,12 @@
    "price": 990,
    "sid": "pick-ksp-478349",
    "store": "ksp",
-   "title": "מקרן קול Klipsch Flexus Core 100 Dolby Atmos, 2.1 ערוצים",
+   "title": "\u05de\u05e7\u05e8\u05df \u05e7\u05d5\u05dc Klipsch Flexus Core 100 Dolby Atmos, 2.1 \u05e2\u05e8\u05d5\u05e6\u05d9\u05dd",
    "url": "https://ksp.co.il/web/item/478349",
    "was": 1579
   },
   {
-   "desc_he": "שעון אנלוגי בעיצוב מיוחד, לעבודה וליום יום",
+   "desc_he": "\u05e9\u05e2\u05d5\u05df \u05d0\u05e0\u05dc\u05d5\u05d2\u05d9 \u05d1\u05e2\u05d9\u05e6\u05d5\u05d1 \u05de\u05d9\u05d5\u05d7\u05d3, \u05dc\u05e2\u05d1\u05d5\u05d3\u05d4 \u05d5\u05dc\u05d9\u05d5\u05dd \u05d9\u05d5\u05dd",
    "id": "386596",
    "image": "https://img.ksp.co.il/item/386596/b_1.jpg",
    "not_before": "2026-12-03T13:30:00+00:00",
@@ -2930,12 +2930,12 @@
    "price": 121,
    "sid": "pick-ksp-386596",
    "store": "ksp",
-   "title": "שעון יד Casio MTP-B175 יוניסקס, רצועת סיליקון ירוקה",
+   "title": "\u05e9\u05e2\u05d5\u05df \u05d9\u05d3 Casio MTP-B175 \u05d9\u05d5\u05e0\u05d9\u05e1\u05e7\u05e1, \u05e8\u05e6\u05d5\u05e2\u05ea \u05e1\u05d9\u05dc\u05d9\u05e7\u05d5\u05df \u05d9\u05e8\u05d5\u05e7\u05d4",
    "url": "https://ksp.co.il/web/item/386596",
    "was": 329
   },
   {
-   "desc_he": "שאיבה חזקה, שטיפה וניווט חכם שמסתגל לבית",
+   "desc_he": "\u05e9\u05d0\u05d9\u05d1\u05d4 \u05d7\u05d6\u05e7\u05d4, \u05e9\u05d8\u05d9\u05e4\u05d4 \u05d5\u05e0\u05d9\u05d5\u05d5\u05d8 \u05d7\u05db\u05dd \u05e9\u05de\u05e1\u05ea\u05d2\u05dc \u05dc\u05d1\u05d9\u05ea",
    "id": "441999",
    "image": "https://img.ksp.co.il/item/441999/b_1.jpg",
    "not_before": "2026-12-03T16:30:00+00:00",
@@ -2943,12 +2943,12 @@
    "price": 1561,
    "sid": "pick-ksp-441999",
    "store": "ksp",
-   "title": "שואב ושוטף רובוטי Ezviz RS20 Pro, לבן",
+   "title": "\u05e9\u05d5\u05d0\u05d1 \u05d5\u05e9\u05d5\u05d8\u05e3 \u05e8\u05d5\u05d1\u05d5\u05d8\u05d9 Ezviz RS20 Pro, \u05dc\u05d1\u05df",
    "url": "https://ksp.co.il/web/item/441999",
    "was": 2869
   },
   {
-   "desc_he": "IPL ביתי חכם עם אפליקציה לטיפול מותאם. אחריות יבואן רשמי לשנתיים",
+   "desc_he": "IPL \u05d1\u05d9\u05ea\u05d9 \u05d7\u05db\u05dd \u05e2\u05dd \u05d0\u05e4\u05dc\u05d9\u05e7\u05e6\u05d9\u05d4 \u05dc\u05d8\u05d9\u05e4\u05d5\u05dc \u05de\u05d5\u05ea\u05d0\u05dd. \u05d0\u05d7\u05e8\u05d9\u05d5\u05ea \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9 \u05dc\u05e9\u05e0\u05ea\u05d9\u05d9\u05dd",
    "id": "453663",
    "image": "https://img.ksp.co.il/item/453663/b_1.jpg",
    "not_before": "2026-12-04T09:00:00+00:00",
@@ -2956,12 +2956,12 @@
    "price": 1769,
    "sid": "pick-ksp-453663",
    "store": "ksp",
-   "title": "מסיר שיער Braun Skin i-expert Smart IPL 7 (PL7431)",
+   "title": "\u05de\u05e1\u05d9\u05e8 \u05e9\u05d9\u05e2\u05e8 Braun Skin i-expert Smart IPL 7 (PL7431)",
    "url": "https://ksp.co.il/web/item/453663",
    "was": 3189
   },
   {
-   "desc_he": "קרן אופקית ואנכית עם פילוס עצמי",
+   "desc_he": "\u05e7\u05e8\u05df \u05d0\u05d5\u05e4\u05e7\u05d9\u05ea \u05d5\u05d0\u05e0\u05db\u05d9\u05ea \u05e2\u05dd \u05e4\u05d9\u05dc\u05d5\u05e1 \u05e2\u05e6\u05de\u05d9",
    "id": "515724",
    "image": "https://img.ksp.co.il/item/515724/b_1.jpg",
    "not_before": "2026-12-04T14:30:00+00:00",
@@ -2969,7 +2969,7 @@
    "price": 199,
    "sid": "pick-ksp-515724",
    "store": "ksp",
-   "title": "פלס לייזר קווי אדום Kapro Prolaser Plus 872R",
+   "title": "\u05e4\u05dc\u05e1 \u05dc\u05d9\u05d9\u05d6\u05e8 \u05e7\u05d5\u05d5\u05d9 \u05d0\u05d3\u05d5\u05dd Kapro Prolaser Plus 872R",
    "url": "https://ksp.co.il/web/item/515724",
    "was": 399
   },
@@ -3658,7 +3658,7 @@
   "Lithium Electric Drill Electric Screwdriver Hand Electric Drill Electric Tool Set Multifunctional Accessory Box Packaging",
   "Portable Air Pump Wireless Car Tire Inflator Electric Air Compressor LCD Display Air Injector for Bike Car Motorcycle Tyre Ball",
   "Kids Vacuum Cleaner Toy Electric Realistic Pretend Play Housekeeping Cleaning Set for Toddlers Educational Gift for Boys Girls",
-  "eufy Security Indoor Cam C220 2K Resolution Security Camera with 360° PTZ Plug-In Security Indoor Camera with Wi-Fi Human",
+  "eufy Security Indoor Cam C220 2K Resolution Security Camera with 360\u00b0 PTZ Plug-In Security Indoor Camera with Wi-Fi Human",
   "OLANLY Bathroom Rugs Mat 30x20, Extra Soft Absorbent Microfiber Bath Rugs",
   "Wavytalk Blown Away Ionic Hair Dryer with Diffuser for Curly Hair",
   "Electro Max 2400W Electric Steam Iron with 300ml Tank, Turbo Steam Function, Ceramic Soleplate for Horizontal Ironing"
