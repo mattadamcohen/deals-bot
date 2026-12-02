@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 25
+  "2026-12-02": 26
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -389,6 +389,7 @@
   "essager w usb c": "2026-11-18T15:01:02.608036+00:00",
   "essager w usb type": "2026-11-16T09:01:42.311904+00:00",
   "etenwolf t digital tire": "2026-11-29T18:35:40.496141+00:00",
+  "eufy security indoor cam": "2026-12-02T14:01:11.104824+00:00",
   "eva storage case for": "2026-11-22T16:46:12.861675+00:00",
   "everfoams fuzzy open-toe slippers": "2026-12-02T09:49:13.367016+00:00",
   "everfoams fuzzy slippers warm": "2026-11-17T13:31:29.829634+00:00",
@@ -838,7 +839,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-2026-11-29-19",
   "focus-2026-11-30-11",
   "focus-2026-11-30-19",
   "focus-2026-12-01-11",
@@ -892,6 +892,7 @@
   "focus-kitchen-and-home-2026-12-01-16",
   "focus-kitchen-and-home-2026-12-01-21",
   "focus-kitchen-and-home-2026-12-02-11",
+  "focus-kitchen-and-home-2026-12-02-16",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1639,7 +1640,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T09:49:08.042761+00:00",
- "last_post_at": "2026-12-02T13:46:28.574187+00:00",
+ "last_post_at": "2026-12-02T14:01:11.104448+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2696,15 +2697,6 @@
   },
   {
    "alt": [],
-   "id": "1005006965938517",
-   "not_before": "2026-12-02T14:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1201d-1005006965938517",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005006965938517.html"
-  },
-  {
-   "alt": [],
    "id": "1005006641990725",
    "not_before": "2026-12-02T17:00:00+00:00",
    "over_cap_ok": true,
@@ -2878,6 +2870,14 @@
    "sid": "pick-1202b-1005006615017276",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005006615017276.html"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-02-16",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3167,6 +3167,7 @@
   "ali-1005006904438915": "2026-11-18T08:31:39.200481+00:00",
   "ali-1005006904750083": "2026-11-26T08:30:56.730522+00:00",
   "ali-1005006935772315": "2026-11-27T11:31:02.330035+00:00",
+  "ali-1005006965938517": "2026-12-02T14:01:11.043984+00:00",
   "ali-1005006966100985": "2026-11-27T06:01:05.385208+00:00",
   "ali-1005006966123998": "2026-11-18T08:01:06.593615+00:00",
   "ali-1005006966484188": "2026-12-01T11:49:15.738785+00:00",
@@ -3520,10 +3521,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/tool set home",
   "pick",
-  "aliexpress/kids toys"
+  "aliexpress/kids toys",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -3534,17 +3535,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "sport",
   "other",
   "tech",
   "tech",
   "home",
   "sport",
-  "kids"
+  "kids",
+  "tech"
  ],
  "recent_titles": [
-  "Uwant Y100 Carpet Spot Upholstery Cleaner Machine 600W 18kPa Dual Tank",
   "Champion Men's Graphic Short Sleeve T-Shirt, Standard Fit, Classic Script Logo, Midweight 100% Cotton",
   "FANTECH NOVA IID WGP16D Wireless Game Controller for PS5 Hall Joystick and Trigger Built-in Gyro Sensor and Speaker Gamepad",
   "2.5K Solar Security Camera Wireless Outdoor WiFi Camera Long Standby,24/7 Recording,Color Vision,AI Detection Surveillance Cam",
@@ -3555,7 +3555,8 @@
   "Essager Power Bank 20000mAh Portable PD 65W Fast Charging Mobile Phone External Battery Powerbank For IPhone18 17 16 Laptop Mac",
   "Lithium Electric Drill Electric Screwdriver Hand Electric Drill Electric Tool Set Multifunctional Accessory Box Packaging",
   "Portable Air Pump Wireless Car Tire Inflator Electric Air Compressor LCD Display Air Injector for Bike Car Motorcycle Tyre Ball",
-  "Kids Vacuum Cleaner Toy Electric Realistic Pretend Play Housekeeping Cleaning Set for Toddlers Educational Gift for Boys Girls"
+  "Kids Vacuum Cleaner Toy Electric Realistic Pretend Play Housekeeping Cleaning Set for Toddlers Educational Gift for Boys Girls",
+  "eufy Security Indoor Cam C220 2K Resolution Security Camera with 360\u00b0 PTZ Plug-In Security Indoor Camera with Wi-Fi Human"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
