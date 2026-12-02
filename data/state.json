@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-01": 43
+  "2026-12-02": 1
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -67,6 +67,7 @@
   "B0DDT92PWJ": "2026-11-23T06:46:02.457860+00:00",
   "B0DF2KNRHC": "2026-11-23T18:04:28.430496+00:00",
   "B0DF6HJYVW": "2026-11-20T14:01:00.195999+00:00",
+  "B0DFDZ4RX6": "2026-12-02T05:19:26.047203+00:00",
   "B0DG5S7MKY": "2026-12-01T08:01:22.584227+00:00",
   "B0DH6N3VQL": "2026-11-26T16:31:05.011322+00:00",
   "B0DH6YYBRV": "2026-11-30T07:30:54.520136+00:00",
@@ -339,6 +340,7 @@
   "d printed camera for": "2026-11-21T17:30:54.378778+00:00",
   "d printer filament storage": "2026-12-01T13:15:49.167413+00:00",
   "d'addario ej d phosphor": "2026-11-15T06:33:10.994432+00:00",
+  "dae cactus fruit in": "2026-12-02T05:19:26.047223+00:00",
   "ddpai dash cam n": "2026-11-22T07:45:46.251648+00:00",
   "denokin portable espresso coffee": "2026-11-21T06:01:01.176222+00:00",
   "dewalt wireless brushless high-power": "2026-11-29T20:31:02.589218+00:00",
@@ -1609,8 +1611,8 @@
   "via": "join"
  },
  "last_bundle_day": "2026-11-29",
- "last_harvest_at": "2026-12-02T05:04:36.546836+00:00",
- "last_post_at": "2026-12-01T20:31:04.198944+00:00",
+ "last_harvest_at": "2026-12-02T05:19:21.479861+00:00",
+ "last_post_at": "2026-12-02T05:19:26.046646+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -1953,6 +1955,7 @@
   "B083XFGRHT": "2026-11-19T16:33:08.779795+00:00",
   "B084131T6G": "2026-11-19T06:32:27.267692+00:00",
   "B0841K3CJG": "2026-11-19T16:31:06.215010+00:00",
+  "B084BW599K": "2026-12-02T05:17:20.038946+00:00",
   "B084D2XQ9F": "2026-11-14T12:24:07.477687+00:00",
   "B084TC8D4L": "2026-11-16T05:34:04.383749+00:00",
   "B084W2X4FL": "2026-12-01T07:33:32.220505+00:00",
@@ -2086,6 +2089,7 @@
   "B0B3DN72R8": "2026-11-22T06:02:30.555528+00:00",
   "B0B3TBJ79D": "2026-11-24T13:32:05.058499+00:00",
   "B0B45ZH9M2": "2026-11-30T07:46:26.905464+00:00",
+  "B0B4HKNDLQ": "2026-12-02T05:18:19.358797+00:00",
   "B0B4KJ3MWK": "2026-11-19T07:32:35.718864+00:00",
   "B0B4KK73NB": "2026-11-28T15:30:58.350568+00:00",
   "B0B4T65TYG": "2026-11-28T16:03:53.351989+00:00",
@@ -2105,6 +2109,7 @@
   "B0BGWRWRX2": "2026-12-01T16:33:50.489400+00:00",
   "B0BJ2769FH": "2026-11-27T05:16:01.657112+00:00",
   "B0BJMV9BXJ": "2026-11-18T14:33:01.567716+00:00",
+  "B0BJS1NVKM": "2026-12-02T05:16:00.937732+00:00",
   "B0BLG8NL23": "2026-11-21T05:03:40.506192+00:00",
   "B0BLMQ8BXB": "2026-12-01T16:32:54.698014+00:00",
   "B0BLVCDLTS": "2026-11-30T07:47:43.583227+00:00",
@@ -2447,7 +2452,7 @@
   "B0G2SZQS1C": "2026-11-29T09:16:50.179270+00:00",
   "B0G2T25FMG": "2026-11-26T06:33:32.193795+00:00",
   "B0G35JJHW2": "2026-11-28T20:17:45.993679+00:00",
-  "B0G38FGSKL": "2026-11-25T18:16:22.985764+00:00",
+  "B0G38FGSKL": "2026-12-02T05:18:57.127006+00:00",
   "B0G3GGVJD5": "2026-11-14T07:06:43.583628+00:00",
   "B0G3Y2FSKT": "2026-11-14T07:01:35.558918+00:00",
   "B0G3Y3RNZQ": "2026-11-14T20:16:12.958344+00:00",
@@ -2463,6 +2468,7 @@
   "B0GFQ25QWY": "2026-12-02T05:03:43.287418+00:00",
   "B0GGRSMXKN": "2026-11-27T14:46:10.066387+00:00",
   "B0GH9325VG": "2026-11-30T07:47:56.789805+00:00",
+  "B0GHMZXX8Y": "2026-12-02T05:18:25.321374+00:00",
   "B0GHY4PR3N": "2026-11-30T06:49:13.298274+00:00",
   "B0GJF9Z9TQ": "2026-11-28T15:33:08.894941+00:00",
   "B0GJTFXNRX": "2026-11-30T06:46:21.032239+00:00",
@@ -2979,6 +2985,7 @@
   "B0DDZN76T9": "2026-11-17T15:04:45.276241+00:00",
   "B0DF472VMZ": "2026-11-29T05:04:36.402197+00:00",
   "B0DGPSZVW3": "2026-11-21T12:30:52.946948+00:00",
+  "B0DHLR2TJM": "2026-12-02T05:19:26.018307+00:00",
   "B0DJWNZFMN": "2026-11-21T14:04:37.205457+00:00",
   "B0DJWPP9VN": "2026-11-29T15:01:20.995733+00:00",
   "B0DJWPSST4": "2026-11-17T13:02:07.939021+00:00",
@@ -3442,31 +3449,30 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "hi/328182011",
   "aliexpress/milk frother",
   "pick",
-  "aliexpress/squishy blind box"
+  "aliexpress/squishy blind box",
+  "beauty/11057241"
  ],
  "recent_groups": [
-  "hpc",
   "home-garden",
   "beauty",
   "toys-and-games",
   "kitchen",
-  "hi"
+  "hi",
+  "beauty"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "sport",
   "car",
   "home",
   "kitchen",
   "fashion",
-  "kids"
+  "kids",
+  "beauty"
  ],
  "recent_titles": [
-  "Baseus Bass BS2 Lite True Wireless Earbuds Bluetooth 6.0 Semi-in-Ear Earphones 2-Mic AI ENC 40H Playtime IP55 SuperBass Ear buds",
   "New Balance Men's 574 V3 Sneakers",
   "Owala FreeSip Stainless Steel Water Bottle 24 oz Shy Marshmallow",
   "COLTURA Shabbat Wall Light Zomet Approved Mechanical Shutter Dimming Bedside Reading Lamp Flexible Gooseneck LED Aluminum Sconce for Bedroom",
@@ -3477,7 +3483,8 @@
   "Extendable Magnetic Flashlight Magnet Pickup Tool,Stocking Stuffers for Men",
   "Mini Electric Handheld Milk Frother Electric Blender with USB Electrical Maker Whisk Mixer for Milk Frother Cappuccino",
   "Tommy Hilfiger Men's Down Alternative Hooded Puffer Jacket (Standard and Big & Tall)",
-  "Christmas Dumpling Advent Calendar 24Pcs Mini Squishy Toys Countdown Blind Box Cute Stress Relief Squeeze Toy Xmas Surprise Gift"
+  "Christmas Dumpling Advent Calendar 24Pcs Mini Squishy Toys Countdown Blind Box Cute Stress Relief Squeeze Toy Xmas Surprise Gift",
+  "DAE Cactus Fruit 3-in1 Styling Cream & Taming Wand - Tames Flyaways"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3589,6 +3596,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136324
 }
