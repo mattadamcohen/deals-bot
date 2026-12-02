@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 17
+  "2026-12-02": 18
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -91,6 +91,7 @@
   "B0F29C7KHK": "2026-11-30T15:45:46.614659+00:00",
   "B0F2F9ZHQT": "2026-11-16T16:31:05.157716+00:00",
   "B0F2TTKLPW": "2026-11-27T16:00:59.582367+00:00",
+  "B0F3LRSV2S": "2026-12-02T11:16:19.358433+00:00",
   "B0F495VFT8": "2026-11-23T14:05:33.168623+00:00",
   "B0F4KVRVZC": "2026-11-30T09:01:02.054850+00:00",
   "B0F59CYVPV": "2026-11-27T07:01:19.516001+00:00",
@@ -277,7 +278,7 @@
   "butter stick wax cracking": "2026-11-20T20:16:04.722638+00:00",
   "c gb lossless bluetooth": "2026-11-29T09:46:04.591512+00:00",
   "calvin klein high rise": "2026-12-01T18:01:47.174122+00:00",
-  "calvin klein monogram logo": "2026-12-02T07:16:41.815657+00:00",
+  "calvin klein monogram logo": "2026-12-02T11:16:19.358439+00:00",
   "calvin klein picio monogram": "2026-11-26T20:45:51.242372+00:00",
   "capacity clothes storage bag": "2026-11-22T15:32:30.042662+00:00",
   "car dvr dash cam": "2026-11-18T08:31:39.245349+00:00",
@@ -1631,7 +1632,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T09:49:08.042761+00:00",
- "last_post_at": "2026-12-02T11:01:04.049974+00:00",
+ "last_post_at": "2026-12-02T11:16:19.358081+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2789,14 +2790,6 @@
    "sid": "pick-1201d-1005008285607100",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005008285607100.html"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-02-13",
-   "store": "amazon_focus",
-   "url": "focus"
   }
  ],
  "posted": {
@@ -3006,6 +2999,7 @@
   "B0G545MLV3": "2026-11-23T10:15:54.971116+00:00",
   "B0G5S4Z7GX": "2026-11-27T14:01:09.249569+00:00",
   "B0G5WBGTWK": "2026-11-27T10:30:55.311012+00:00",
+  "B0G75W32MH": "2026-12-02T11:16:19.266762+00:00",
   "B0GCC2JV65": "2026-11-30T16:11:24.490058+00:00",
   "B0GCQT9FL6": "2026-11-27T15:31:22.267965+00:00",
   "B0GD6R7CFJ": "2026-11-20T17:31:34.822649+00:00",
@@ -3432,8 +3426,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/switch controller",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -3445,17 +3439,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "kitchen",
   "fashion",
   "home",
   "fashion",
   "tech",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Calvin Klein Women's Monogram Logo Jersey Boxy Tee",
   "Xiaomi MIJIA Wireless Car Vacuum Cleaner 21kPa Suction Type-C Fast Charge 150mL Dust Cup 2400mAh Battery for Home Use",
   "2026 New Classic Smart Watch Men Women HD Screen Bluetooth Call Sleep Monitoring GPS Tracker IP68 Waterproof Sports Smartwatch",
   "Electro Max Shabbat Slow Cooker 3.5L 6.5L Zomet Certified Ceramic Crock Pot Keep Warm Stainless Steel Israeli Plug 180W 315W for Cholent",
@@ -3466,7 +3459,8 @@
   "Uwant Y100 Carpet Spot Upholstery Cleaner Machine 600W 18kPa Dual Tank",
   "Champion Men's Graphic Short Sleeve T-Shirt, Standard Fit, Classic Script Logo, Midweight 100% Cotton",
   "FANTECH NOVA IID WGP16D Wireless Game Controller for PS5 Hall Joystick and Trigger Built-in Gyro Sensor and Speaker Gamepad",
-  "2.5K Solar Security Camera Wireless Outdoor WiFi Camera Long Standby,24/7 Recording,Color Vision,AI Detection Surveillance Cam"
+  "2.5K Solar Security Camera Wireless Outdoor WiFi Camera Long Standby,24/7 Recording,Color Vision,AI Detection Surveillance Cam",
+  "Calvin Klein Women's Monogram Logo Crewneck T-Shirt"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3578,6 +3572,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136333
 }
