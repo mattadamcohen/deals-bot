@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B008AXURAW",
-  "title": "Fossil Men's Watch, Grant Quartz Chronograph Watch",
-  "title_he": "שעון גברים Fossil, שעון כרונוגרף גרנט קוורץ",
-  "price": "$108.00",
-  "was": "$180.00",
-  "discount": "40%",
-  "rating": "4.6",
-  "reviews": "3,806",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1600,
-  "image": "https://m.media-amazon.com/images/I/71bIzlId7-L._AC_SL1500_.jpg",
-  "variant": 638,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1600,
-   1601
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/v2/1ec1d626-8a5f-51c2-aba9-b793115b10cd/ShortForm-Generic-480p-16-9-1409173089793-rpcbe5.mp4",
-  "ships_il": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-01T10:46:14.869972+00:00"
- },
- {
   "asin": "B00XOXFOWO",
   "title": "Fossil Men's Wallet, Derrick Leather RFID-Blocking Wallet, Bifold with Flip ID, Brown",
   "title_he": "ארנק גברים Fossil, ארנק RFID-חסימת עור דריק, Bifold עם Flip ID, חום",
@@ -1088,5 +1059,34 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-02T09:32:02.248849+00:00"
+ },
+ {
+  "asin": "B0CLGNYKFR",
+  "title": "EverFoams Womens Fuzzy Open-toe Slippers Memory Foam Indoor House Shoes",
+  "title_he": "EverFoams Womens Fuzzy נעלי בית פתוחות זיכרון קצף זיכרון",
+  "price": "$18.97",
+  "was": "$34.99",
+  "discount": "46%",
+  "rating": "4.4",
+  "reviews": "16,936",
+  "rank": 18,
+  "source": "bestsellers",
+  "message_id": 1655,
+  "image": "https://m.media-amazon.com/images/I/81rGYT3pkaL._AC_SL1500_.jpg",
+  "variant": 253,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1655,
+   1656
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/cb39092c-cc31-4b1f-99b8-21481a71702e/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "category_slug": "fashion",
+  "category_en": "Clothing, Shoes & Jewelry",
+  "category_he": "אופנה, נעליים ותכשיטים",
+  "posted_at": "2026-12-02T09:49:13.364466+00:00"
  }
 ]
