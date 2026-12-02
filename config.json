@@ -3661,6 +3661,42 @@
       "not_before": "2026-12-02T15:45:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-ksp-421956"
+    },
+    {
+      "store": "amazon",
+      "id": "B0H269JK8B",
+      "url": "https://www.amazon.com/dp/B0H269JK8B",
+      "alt": [],
+      "not_before": "2026-12-03T07:15:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1202c-B0H269JK8B"
+    },
+    {
+      "store": "amazon",
+      "id": "B09ZCDYPR6",
+      "url": "https://www.amazon.com/dp/B09ZCDYPR6",
+      "alt": [],
+      "not_before": "2026-12-03T11:15:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1202c-B09ZCDYPR6"
+    },
+    {
+      "store": "amazon",
+      "id": "B003URSIKO",
+      "url": "https://www.amazon.com/dp/B003URSIKO",
+      "alt": [],
+      "not_before": "2026-12-03T17:45:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1202c-B003URSIKO"
+    },
+    {
+      "store": "amazon",
+      "id": "B0D8JDPKKS",
+      "url": "https://www.amazon.com/dp/B0D8JDPKKS",
+      "alt": [],
+      "not_before": "2026-12-04T08:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1202c-B0D8JDPKKS"
     }
   ],
   "giftbox_alternate": true,
