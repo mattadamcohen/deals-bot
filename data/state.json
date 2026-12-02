@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 13
+  "2026-12-02": 14
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -772,6 +772,7 @@
   "under armour tech textured": "2026-11-30T07:30:54.520143+00:00",
   "uno pokemon board game": "2026-11-19T17:30:51.560155+00:00",
   "usb rechargeable led flashlight": "2026-11-29T12:00:55.785651+00:00",
+  "uwant y carpet spot": "2026-12-02T10:05:35.329241+00:00",
   "v v outdoor string": "2026-12-01T14:31:05.513051+00:00",
   "vacuum sealed tank coffee": "2026-11-26T15:30:56.024717+00:00",
   "vacuum sealer bags for": "2026-11-27T06:01:05.551693+00:00",
@@ -825,7 +826,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-2026-11-27-19",
   "focus-2026-11-28-19",
   "focus-2026-11-29-11",
   "focus-2026-11-29-19",
@@ -884,7 +884,8 @@
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
   "focus-men-s-brand-fashion-2026-12-01-12",
-  "focus-men-s-brand-fashion-2026-12-01-18"
+  "focus-men-s-brand-fashion-2026-12-01-18",
+  "focus-men-s-brand-fashion-2026-12-02-12"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1626,7 +1627,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T09:49:08.042761+00:00",
- "last_post_at": "2026-12-02T09:49:13.366610+00:00",
+ "last_post_at": "2026-12-02T10:05:35.328879+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2555,19 +2556,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-02T10:00:00+00:00",
-   "id": "1005013522495896",
-   "not_before": "2026-12-02T10:00:00+00:00",
-   "note_en": "\ud83d\udce6 Ships from an Israel warehouse \u00b7 no import tax",
-   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05d1\u05dc\u05d9 \u05de\u05db\u05e1",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-ilwh-1005013522495896",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005013522495896.html"
-  },
-  {
-   "alt": [],
    "at": "2026-12-02T12:00:00+00:00",
    "id": "1005010186009844",
    "not_before": "2026-12-02T12:00:00+00:00",
@@ -2806,6 +2794,14 @@
    "sid": "pick-1201d-1005008285607100",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005008285607100.html"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-02-12",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3426,6 +3422,7 @@
   "ali-1005013479947620": "2026-11-30T16:45:45.147027+00:00",
   "ali-1005013488905199": "2026-11-19T18:30:53.393687+00:00",
   "ali-1005013502804674": "2026-11-30T16:30:56.307451+00:00",
+  "ali-1005013522495896": "2026-12-02T10:05:35.183001+00:00",
   "ali-1005013525500084": "2026-11-19T17:30:51.321754+00:00",
   "ali-1005013547461208": "2026-11-21T17:30:54.319219+00:00",
   "ali-1005013580073078": "2026-12-01T10:05:38.449413+00:00",
@@ -3438,8 +3435,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "fashion"
+  "fashion",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -3450,17 +3447,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "car",
   "tech",
   "kitchen",
   "tech",
   "other",
   "kitchen",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "Xiaomi Smart Camera C302 2K Wireless Security Camera 3MP 360 Degree Pan Tilt AI Human and Pet Tracking IR Night Vision Two Way Audio Privacy Mode WiFi 6 IP Camera",
   "16 Colors Water Ripple Projector Dynamic Rotating LED Night Light with Remote Dimming Family Bedroom Romantic Ocean Decor Lamp",
   "Kawaii Cartoon Game Needy Girl Overdose KAngel Cosplay A P Pink Cat COS Sugar A P Cat Plush Toy For kids Birthday Halloween Gift",
   "POEDAGAR Luxury Men's Watches Waterproof Luminous Date Week Men Watch Stainless Steel Casual Fashion Quartz Man Wristwatch Reloj",
@@ -3471,7 +3467,8 @@
   "Kingston 64GB USB Flash Drive 200MB/",
   "Worx 4V Electric Screwdriver Set WX242/240 Portable Cordless Electric Screwdriver Mini Drill Home Repair Electric Tool",
   "imarku Rolling Knife Sharpener,Magnetic 4-Angle Knife Sharpening Tool,Gift",
-  "EverFoams Womens Fuzzy Open-toe Slippers Memory Foam Indoor House Shoes"
+  "EverFoams Womens Fuzzy Open-toe Slippers Memory Foam Indoor House Shoes",
+  "Uwant Y100 Carpet Spot Upholstery Cleaner Machine 600W 18kPa Dual Tank"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
