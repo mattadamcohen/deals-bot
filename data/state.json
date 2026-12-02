@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 33
+  "2026-12-02": 34
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -545,6 +545,7 @@
   "m led fairy string": "2026-11-28T19:00:56.429181+00:00",
   "m leds christmas lights": "2026-11-24T14:01:03.014986+00:00",
   "m m solar string": "2026-11-22T18:15:51.750745+00:00",
+  "machina": "2026-12-02T16:15:55.093721+00:00",
   "magcubic projector hy pro": "2026-11-30T13:45:48.504194+00:00",
   "magcubic projector k android": "2026-11-24T07:45:43.678226+00:00",
   "magic cube children educational": "2026-11-18T16:31:48.162309+00:00",
@@ -1650,7 +1651,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T14:20:31.348859+00:00",
- "last_post_at": "2026-12-02T16:01:08.210409+00:00",
+ "last_post_at": "2026-12-02T16:15:55.093419+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2957,20 +2958,6 @@
    "was": 399
   },
   {
-   "desc_he": "\u05de\u05e0\u05d5\u05e3 \u05d2\u05d1\u05d5\u05d4 \u05d1\u05e2\u05d9\u05e6\u05d5\u05d1 \u05de\u05e6\u05d9\u05d0\u05d5\u05ea\u05d9: \u05de\u05e8\u05d9\u05de\u05d9\u05dd, \u05de\u05e1\u05d5\u05d1\u05d1\u05d9\u05dd \u05d5\u05de\u05d6\u05d9\u05d6\u05d9\u05dd \u05e6\u05e2\u05e6\u05d5\u05e2\u05d9\u05dd \u05db\u05de\u05d5 \u05de\u05e0\u05d5\u05e3 \u05d0\u05de\u05d9\u05ea\u05d9",
-   "id": "421956",
-   "image": "https://img.ksp.co.il/item/421956/b_1.jpg",
-   "not_before": "2026-12-02T15:45:00+00:00",
-   "note_he": "\ud83c\udf81 \u05d1\u05de\u05d1\u05e6\u05e2 \u05d4\u05e6\u05e2\u05e6\u05d5\u05e2\u05d9\u05dd \u05e9\u05dc KSP: \u05e7\u05e0\u05d9\u05d9\u05d4 \u05d1-\u20aa299 \u05de\u05d4\u05de\u05e9\u05ea\u05ea\u05e4\u05d9\u05dd = \u05e6\u05e2\u05e6\u05d5\u05e2 \u05e0\u05d5\u05e1\u05e3 \u05de\u05ea\u05e0\u05d4",
-   "over_cap_ok": true,
-   "price": 79.9,
-   "sid": "pick-ksp-421956",
-   "store": "ksp",
-   "title": "\u05e7\u05e4\u05d8\u05df \u05e7\u05e8\u05d9\u05d9\u05df: \u05de\u05e0\u05d5\u05e3 \u05e2\u05dc \u05e9\u05dc\u05d8 \u05de\u05d1\u05d9\u05ea Machina",
-   "url": "https://ksp.co.il/web/item/421956",
-   "was": 99
-  },
-  {
    "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
@@ -3623,6 +3610,7 @@
   "ali-32878557142": "2026-11-18T11:01:29.110017+00:00",
   "ali-32934943614": "2026-11-16T15:31:30.606871+00:00",
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00",
+  "ksp-421956": "2026-12-02T16:15:55.035044+00:00",
   "ksp-431458": "2026-12-02T16:01:08.141244+00:00",
   "ksp-494925": "2026-12-02T15:16:05.615585+00:00"
  },
@@ -3641,17 +3629,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "beauty",
   "other",
   "other",
   "fashion",
   "other",
-  "kids"
+  "kids",
+  "other"
  ],
  "recent_titles": [
-  "Essager Power Bank 20000mAh Portable PD 65W Fast Charging Mobile Phone External Battery Powerbank For IPhone18 17 16 Laptop Mac",
   "Lithium Electric Drill Electric Screwdriver Hand Electric Drill Electric Tool Set Multifunctional Accessory Box Packaging",
   "Portable Air Pump Wireless Car Tire Inflator Electric Air Compressor LCD Display Air Injector for Bike Car Motorcycle Tyre Ball",
   "Kids Vacuum Cleaner Toy Electric Realistic Pretend Play Housekeeping Cleaning Set for Toddlers Educational Gift for Boys Girls",
@@ -3662,7 +3649,8 @@
   "\u05e9\u05e2\u05d5\u05df \u05d7\u05db\u05dd \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd 4G \u05e2\u05dd \u05e1\u05d9\u05dd \u05de\u05d5\u05d1\u05e0\u05d4 Kidiwatch 360, \u05db\u05d7\u05d5\u05dc",
   "Dickies Mens Original 874\u00ae Work Pants",
   "Columbia Men's PFG Bonehead Lea",
-  "LEGO Speed Champions 77257 McLaren W1"
+  "LEGO Speed Champions 77257 McLaren W1",
+  "\u05e7\u05e4\u05d8\u05df \u05e7\u05e8\u05d9\u05d9\u05df: \u05de\u05e0\u05d5\u05e3 \u05e2\u05dc \u05e9\u05dc\u05d8 \u05de\u05d1\u05d9\u05ea Machina"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3795,6 +3783,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 6,
+ "since_ali": 7,
  "tg_offset": 260136340
 }
