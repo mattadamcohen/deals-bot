@@ -3753,10 +3753,13 @@
     {
       "name": "Brand fashion",
       "hours": [
+        8,
         9,
         13,
+        14,
         17,
-        20
+        20,
+        22
       ],
       "repost_days": 7,
       "queries_per_run": 3,
@@ -3914,8 +3917,10 @@
     {
       "name": "Men's brand fashion",
       "hours": [
+        11,
         12,
-        18
+        18,
+        21
       ],
       "repost_days": 7,
       "queries_per_run": 3,
