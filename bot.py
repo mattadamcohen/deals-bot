@@ -502,6 +502,7 @@ def caption_short(item, title, title_he_name, desc_he):
     """Hebrew only, ~6 lines so the whole post fits under the photo (Matt, Nov 26). English stays on the website."""
     L = CONFIG["labels"]["he"]
     ali = item.get("store") == "aliexpress"
+    ksp = item.get("store") == "ksp"
     v = item.setdefault("variant", random.randrange(1000))
     il = item.get("ships_il")  # ships from an AliExpress warehouse in Israel: say it up front (Matt, Dec 1)
     lines = ([f"{RLM}🇮🇱📦 <b>נשלח מישראל · פטור ממס</b>", ""] if il else []) + \
@@ -527,7 +528,9 @@ def caption_short(item, title, title_he_name, desc_he):
         if item.get("reviews"):
             r += f" · {esc(str(item['reviews']))} ביקורות"
         lines.append(r)
-    if il:
+    if ksp:
+        lines.append(f"{RLM}🇮🇱 KSP: משלוח בארץ או איסוף מסניף, אחריות בישראל")
+    elif il:
         lines.append(f"{RLM}🇮🇱 <b>נשלח ממחסן בישראל</b>: משלוח מקומי, פטור ממס ובלי עמלות יבוא")
     else:
         lines.append(f"{RLM}🇮🇱 " + ("משלוח לארץ, עלות לפי האתר" if ali else "משלוח חינם לישראל בהזמנה מעל $49"))
@@ -535,7 +538,7 @@ def caption_short(item, title, title_he_name, desc_he):
         if item.get(k) and not (il and ("מכס" in item[k] or "ממס" in item[k] or "מחסן" in item[k])):
             lines.append(f"{RLM}{esc(item[k])}")
     url = item.get("link") or product_link(item["asin"])
-    lines.append(f'{RLM}👉 <a href="{esc(url)}">{"לקנייה באליאקספרס" if ali else "לקנייה באמזון"}</a>')
+    lines.append(f'{RLM}👉 <a href="{esc(url)}">{"לקנייה ב-KSP" if ksp else "לקנייה באליאקספרס" if ali else "לקנייה באמזון"}</a>')
     return "\n".join(lines)
 
 
@@ -549,13 +552,16 @@ def caption(item, category):
         title = f"{brand}-style {rest}"
         item["title"] = title  # the log and the website show the honest name too
         title_he = f"בסגנון {brand}: " + to_hebrew(short(rest))
+    elif item.get("store") == "ksp":
+        title_he = short(title)
     else:
         title_he = to_hebrew(short(title))
     item["title_he"] = title_he
     if CONFIG.get("caption_style") == "short":
         name, rest = split_title(title)
-        name_he = title_he.split(":")[0] + ": " + to_hebrew(short(name, 70)) if item.get("style_of") else to_hebrew(short(name, 70))
-        desc_he = to_hebrew(short(rest, 110)) if rest else ""
+        heb = (lambda t: t) if item.get("store") == "ksp" else to_hebrew
+        name_he = title_he.split(":")[0] + ": " + heb(short(name, 70)) if item.get("style_of") else heb(short(name, 70))
+        desc_he = heb(short(item.get("desc_he") or rest, 110)) if (item.get("desc_he") or rest) else ""
         return caption_short(item, title, name_he, desc_he)
     v = item.setdefault("variant", random.randrange(1000))  # same variant for both languages; stable on re-edits
     he = block(item, category["he"], title_he, L["he"], seasonal_lines(category["slug"], "he") + ([item["note_he"]] if item.get("note_he") else []), v)
@@ -674,9 +680,11 @@ def send_telegram(item, category):
         if r.ok:
             return r.json()["result"]["message_id"]
         log(f"  photo post failed ({r.text[:150]}), sending as text")
-    r = requests.post(f"{api}/sendMessage", data={
-        "chat_id": TG_CHAT, "text": text, "parse_mode": "HTML",
-        "disable_notification": "false" if is_big_deal(item) else "true"}, timeout=30)
+    msg = {"chat_id": TG_CHAT, "text": text, "parse_mode": "HTML",
+           "disable_notification": "false" if is_big_deal(item) else "true"}
+    if item.get("link"):  # no photo could be sent: show the product page's own preview card, large and on top
+        msg["link_preview_options"] = json.dumps({"url": item["link"], "prefer_large_media": True, "show_above_text": True})
+    r = requests.post(f"{api}/sendMessage", data=msg, timeout=30)
     if not r.ok:
         log(f"  ! telegram error: {r.text[:300]}")
         return None
@@ -1492,6 +1500,18 @@ def coupon_deal(st):
 def pick_details(pick, amz_factory):
     """Look up a queued pick. Returns (it, info, category) or a string with the reason it can't be posted."""
     cat = {"slug": "pick", "en": "Our pick", "he": "הבחירה שלנו"}
+    if pick["store"] == "ksp":  # KSP blocks GitHub's servers, so the pick carries its own data (read in Matt's browser)
+        price = float(pick.get("price") or 0)
+        was = float(pick.get("was") or 0)
+        info = {"title": pick.get("title") or "", "price": f"₪{price:,.0f}", "was": f"₪{was:,.0f}" if was > price else "",
+                "discount": f"{round(100 * (1 - price / was))}%" if was > price else "", "rating": "", "store": "ksp",
+                "image": pick.get("image") or "", "images": [u for u in [pick.get("image")] if u], "desc_he": pick.get("desc_he") or "",
+                "link": f"https://ksp.co.il/appkey/{CONFIG.get('ksp_aff', '22544')}/item/{pick['id']}", "sold": ""}
+        for k in ("note_he", "note_en"):
+            if pick.get(k):
+                info[k] = pick[k]
+        return ({"asin": f"ksp-{pick['id']}", "rank": 0, "source": "pick", "store": "ksp"}, info,
+                {"slug": "pick", "en": "KSP deal", "he": "דיל KSP"})
     if pick["store"] == "ali_coupon":
         st = load_json(STATE_FILE, {}) if not isinstance(pick.get("_state"), dict) else pick["_state"]
         return coupon_deal(st) or "no coupon deal right now"

@@ -36,7 +36,8 @@ def num(s):
 
 
 def slim(p):
-    store = "aliexpress" if p.get("store") == "aliexpress" or str(p.get("asin", "")).startswith("ali-") else "amazon"
+    store = "aliexpress" if p.get("store") == "aliexpress" or str(p.get("asin", "")).startswith("ali-") else \
+        "ksp" if p.get("store") == "ksp" or str(p.get("asin", "")).startswith("ksp-") else "amazon"
     th = bot.theme_of(p.get("category_slug"), p.get("category_en"), p.get("title"))
     sold, reviews = num(p.get("sold")), num(p.get("reviews"))
     return {
