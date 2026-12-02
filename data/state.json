@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 14
+  "2026-12-02": 15
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -155,6 +155,7 @@
   "B0GYRXHQXM": "2026-11-20T16:34:31.176210+00:00",
   "B0GYS3ZFYP": "2026-12-01T07:16:09.806653+00:00",
   "B0GYWRT3HK": "2026-12-01T16:16:22.514018+00:00",
+  "B0GZ4TG86H": "2026-12-02T10:31:39.650089+00:00",
   "B0GZ4X49K9": "2026-12-01T07:01:48.640790+00:00",
   "B0GZ4ZDWSC": "2026-12-01T15:01:31.462592+00:00",
   "B0GZWZ5T1Z": "2026-12-02T07:16:41.815652+00:00",
@@ -293,6 +294,7 @@
   "cenrr handheld wireless car": "2026-11-20T05:30:55.605532+00:00",
   "cenrr pa car vacuum": "2026-11-24T06:05:46.293966+00:00",
   "cerave hydrating cleanser with": "2026-11-18T05:34:41.618305+00:00",
+  "champion graphic short sleeve": "2026-12-02T10:31:39.650092+00:00",
   "champion powerblend hoodie": "2026-12-01T07:01:48.640797+00:00",
   "champion powerblend pullover hoodie": "2026-12-01T15:01:31.462597+00:00",
   "champion reverse weave arena": "2026-11-30T11:16:30.663656+00:00",
@@ -1627,7 +1629,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T09:49:08.042761+00:00",
- "last_post_at": "2026-12-02T10:05:35.328879+00:00",
+ "last_post_at": "2026-12-02T10:31:39.649833+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2794,14 +2796,6 @@
    "sid": "pick-1201d-1005008285607100",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005008285607100.html"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-02-12",
-   "store": "amazon_focus",
-   "url": "focus"
   }
  ],
  "posted": {
@@ -2845,6 +2839,7 @@
   "B07C86Y9XL": "2026-11-17T05:04:10.960401+00:00",
   "B07CMS5Q6P": "2026-11-16T10:34:58.515803+00:00",
   "B07D4RN9NH": "2026-11-14T20:17:43.829792+00:00",
+  "B07DJG425F": "2026-12-02T10:31:39.580112+00:00",
   "B07F6V4F8M": "2026-11-29T07:01:33.409591+00:00",
   "B07FPQZG6V": "2026-11-14T14:24:16.485982+00:00",
   "B07GB3NVN1": "2026-11-20T14:01:00.195902+00:00",
@@ -3434,8 +3429,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "fashion",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -3447,17 +3442,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "car",
   "tech",
   "kitchen",
   "tech",
   "other",
   "kitchen",
   "fashion",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "16 Colors Water Ripple Projector Dynamic Rotating LED Night Light with Remote Dimming Family Bedroom Romantic Ocean Decor Lamp",
   "Kawaii Cartoon Game Needy Girl Overdose KAngel Cosplay A P Pink Cat COS Sugar A P Cat Plush Toy For kids Birthday Halloween Gift",
   "POEDAGAR Luxury Men's Watches Waterproof Luminous Date Week Men Watch Stainless Steel Casual Fashion Quartz Man Wristwatch Reloj",
   "Calvin Klein Women's Monogram Logo Jersey Boxy Tee",
@@ -3468,7 +3462,8 @@
   "Worx 4V Electric Screwdriver Set WX242/240 Portable Cordless Electric Screwdriver Mini Drill Home Repair Electric Tool",
   "imarku Rolling Knife Sharpener,Magnetic 4-Angle Knife Sharpening Tool,Gift",
   "EverFoams Womens Fuzzy Open-toe Slippers Memory Foam Indoor House Shoes",
-  "Uwant Y100 Carpet Spot Upholstery Cleaner Machine 600W 18kPa Dual Tank"
+  "Uwant Y100 Carpet Spot Upholstery Cleaner Machine 600W 18kPa Dual Tank",
+  "Champion Men's Graphic Short Sleeve T-Shirt, Standard Fit, Classic Script Logo, Midweight 100% Cotton"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3580,6 +3575,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 4,
  "tg_offset": 260136331
 }
