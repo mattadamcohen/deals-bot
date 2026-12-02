@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 7
+  "2026-12-02": 8
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -578,6 +578,7 @@
   "netac ssd nvme m": "2026-11-16T11:01:01.700334+00:00",
   "new balance": "2026-11-26T05:01:02.372053+00:00",
   "new balance v sneakers": "2026-12-01T16:16:22.514023+00:00",
+  "new classic smart watch": "2026-12-02T07:46:02.669568+00:00",
   "new magnetic building blocks": "2026-11-30T06:15:47.191152+00:00",
   "new mai a dash": "2026-11-25T07:30:49.563851+00:00",
   "new mai dash cam": "2026-11-22T18:01:10.958851+00:00",
@@ -1619,7 +1620,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T05:19:21.479861+00:00",
- "last_post_at": "2026-12-02T07:31:07.507591+00:00",
+ "last_post_at": "2026-12-02T07:46:02.669414+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -3092,6 +3093,7 @@
   "ali-1005006832463652": "2026-11-16T11:01:01.638592+00:00",
   "ali-1005006860726664": "2026-11-26T15:15:54.537419+00:00",
   "ali-1005006860909709": "2026-11-28T19:15:51.246670+00:00",
+  "ali-1005006860956768": "2026-12-02T07:46:02.553487+00:00",
   "ali-1005006860959251": "2026-11-24T06:45:46.165980+00:00",
   "ali-1005006863722805": "2026-11-30T05:46:04.415075+00:00",
   "ali-1005006863788773": "2026-11-30T15:30:56.833506+00:00",
@@ -3440,10 +3442,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/plush toy",
   "pick",
   "pick",
-  "aliexpress/car vacuum cleaner"
+  "aliexpress/car vacuum cleaner",
+  "aliexpress/smart watch"
  ],
  "recent_groups": [
   "home-garden",
@@ -3454,17 +3456,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "kids",
   "beauty",
   "tech",
   "home",
   "kids",
   "fashion",
   "other",
-  "car"
+  "car",
+  "tech"
  ],
  "recent_titles": [
-  "Large Car Trunk Storage Bag Soft Felt Organizer Anti-Slip Boot Compartment Accessory for Vehicle Tool And Item Organization",
   "Extendable Magnetic Flashlight Magnet Pickup Tool,Stocking Stuffers for Men",
   "Mini Electric Handheld Milk Frother Electric Blender with USB Electrical Maker Whisk Mixer for Milk Frother Cappuccino",
   "Tommy Hilfiger Men's Down Alternative Hooded Puffer Jacket (Standard and Big & Tall)",
@@ -3475,7 +3476,8 @@
   "Kawaii Cartoon Game Needy Girl Overdose KAngel Cosplay A P Pink Cat COS Sugar A P Cat Plush Toy For kids Birthday Halloween Gift",
   "POEDAGAR Luxury Men's Watches Waterproof Luminous Date Week Men Watch Stainless Steel Casual Fashion Quartz Man Wristwatch Reloj",
   "Calvin Klein Women's Monogram Logo Jersey Boxy Tee",
-  "Xiaomi MIJIA Wireless Car Vacuum Cleaner 21kPa Suction Type-C Fast Charge 150mL Dust Cup 2400mAh Battery for Home Use"
+  "Xiaomi MIJIA Wireless Car Vacuum Cleaner 21kPa Suction Type-C Fast Charge 150mL Dust Cup 2400mAh Battery for Home Use",
+  "2026 New Classic Smart Watch Men Women HD Screen Bluetooth Call Sleep Monitoring GPS Tracker IP68 Waterproof Sports Smartwatch"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3588,5 +3590,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136326
+ "tg_offset": 260136327
 }
