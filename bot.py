@@ -504,7 +504,8 @@ def caption_short(item, title, title_he_name, desc_he):
     ali = item.get("store") == "aliexpress"
     v = item.setdefault("variant", random.randrange(1000))
     il = item.get("ships_il")  # ships from an AliExpress warehouse in Israel: say it up front (Matt, Dec 1)
-    lines = ([f"{RLM}🇮🇱📦 <b>נשלח מישראל · פטור ממס</b>", ""] if il else []) + [f"{RLM}<b>{esc(title_he_name)}</b>"]
+    lines = ([f"{RLM}🇮🇱📦 <b>נשלח מישראל · פטור ממס</b>", ""] if il else []) + \
+        ([f"{RLM}🎟️ <b>דיל היום עם קופון!</b>", ""] if item.get("coupon_deal") and item.get("coupon") else []) + [f"{RLM}<b>{esc(title_he_name)}</b>"]
     if desc_he:
         lines.append(f"{RLM}{esc(desc_he)}")
     lines.append("")
@@ -1443,9 +1444,45 @@ def focus_ali(fc, st):
             {"slug": "pick", "en": "Our pick", "he": "הבחירה שלנו"})
 
 
+def coupon_deal(st):
+    """Daily coupon deal (Matt, Dec 2): a hot AliExpress product that passes every filter and has a working store code."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import aliexpress
+    cands = []
+    for page in random.sample(range(1, 11), 6):
+        try:
+            prods = aliexpress.hot_products(page=page, page_size=50)
+        except Exception as e:
+            log(f"  coupon deal: hot products failed: {e}")
+            continue
+        for p in prods:
+            key = f"ali-{p.get('product_id')}"
+            if not p.get("promotion_link") or not ali_ok(p) or not ali_coupon(p):
+                continue
+            if st.get("posted", {}).get(key) and is_recent(st["posted"][key], CONFIG.get("repost_after_days", 7)):
+                continue
+            cands.append(p)
+        if len(cands) >= 8:
+            break
+    if not cands:
+        log("  coupon deal: no hot product with a valid code right now")
+        return None
+    # best value: biggest code relative to price, then popularity
+    cands.sort(key=lambda p: -(ali_coupon(p)["off"] / max(money(p.get("target_sale_price")), 1)) * (1 + int(p.get("lastest_volume") or 0) / 5000))
+    p = cands[0]
+    info = ali_info(p)
+    info["coupon_deal"] = True
+    log(f"  coupon deal: {p.get('product_id')} {info['title'][:60]} code {info['coupon']}")
+    return ({"asin": f"ali-{p['product_id']}", "rank": 0, "source": "pick", "store": "aliexpress"}, info,
+            {"slug": "pick", "en": "Coupon deal", "he": "דיל עם קופון"})
+
+
 def pick_details(pick, amz_factory):
     """Look up a queued pick. Returns (it, info, category) or a string with the reason it can't be posted."""
     cat = {"slug": "pick", "en": "Our pick", "he": "הבחירה שלנו"}
+    if pick["store"] == "ali_coupon":
+        st = load_json(STATE_FILE, {}) if not isinstance(pick.get("_state"), dict) else pick["_state"]
+        return coupon_deal(st) or "no coupon deal right now"
     if pick["store"] == "aliexpress_search":
         sys.path.insert(0, str(ROOT / "tools"))
         import aliexpress
@@ -1844,6 +1881,12 @@ def main():
                 state.setdefault("pick_queue", []).append({"store": "amazon_focus", "id": fc.get("name", "focus"),
                                                               "url": "focus", "over_cap_ok": True, "sid": sid, "focus": True})
                 fdone.add(sid)
+    for h in CONFIG.get("coupon_deal_hours", []):  # daily coupon deal slot
+        sid = f"coupon-deal-{today}-{h}"
+        if h <= hr < h + 2 and sid not in fdone and not any(x.get("sid") == sid for x in state.get("pick_queue", [])):
+            state.setdefault("pick_queue", []).append({"store": "ali_coupon", "id": "coupon", "url": "coupon",
+                                                      "over_cap_ok": True, "sid": sid, "focus": True})
+            fdone.add(sid)
     state["focus_done"] = sorted(fdone)[-60:]
     # Matt's own picks (links he sent the bot) go first
     pk = None
