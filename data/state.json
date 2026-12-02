@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 6
+  "2026-12-02": 7
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -798,6 +798,7 @@
   "xiaomi air fryer essential": "2026-12-01T14:01:02.411816+00:00",
   "xiaomi mijia automatic soap": "2026-11-21T10:01:04.487802+00:00",
   "xiaomi mijia smart jump": "2026-11-20T06:30:51.416653+00:00",
+  "xiaomi mijia wireless car": "2026-12-02T07:31:07.507704+00:00",
   "xiaomi new electric rechargeable": "2026-11-22T20:45:46.321561+00:00",
   "xiaomi new smart camera": "2026-12-01T10:30:59.032597+00:00",
   "xiaomi robot vacuum h": "2026-11-27T15:16:00.815332+00:00",
@@ -1618,7 +1619,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T05:19:21.479861+00:00",
- "last_post_at": "2026-12-02T07:16:41.815338+00:00",
+ "last_post_at": "2026-12-02T07:31:07.507591+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -3311,6 +3312,7 @@
   "ali-1005010576787767": "2026-11-23T20:01:08.036088+00:00",
   "ali-1005010606760672": "2026-11-17T14:31:33.179063+00:00",
   "ali-1005010653263794": "2026-11-25T15:01:09.552286+00:00",
+  "ali-1005010653275845": "2026-12-02T07:31:07.463990+00:00",
   "ali-1005010698999267": "2026-11-26T13:46:26.018108+00:00",
   "ali-1005010706581894": "2026-11-25T09:01:42.669224+00:00",
   "ali-1005010706584898": "2026-11-25T08:46:11.841160+00:00",
@@ -3438,10 +3440,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/moving sand art lamp",
   "aliexpress/plush toy",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/car vacuum cleaner"
  ],
  "recent_groups": [
   "home-garden",
@@ -3452,17 +3454,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "fashion",
   "kids",
   "beauty",
   "tech",
   "home",
   "kids",
   "fashion",
-  "other"
+  "other",
+  "car"
  ],
  "recent_titles": [
-  "TARKA Ultralight Lantern Stand Tabletop Light Holder Light Hanger Portable Detachable Outdoor Tourist Lighting Lantern Hangers",
   "Large Car Trunk Storage Bag Soft Felt Organizer Anti-Slip Boot Compartment Accessory for Vehicle Tool And Item Organization",
   "Extendable Magnetic Flashlight Magnet Pickup Tool,Stocking Stuffers for Men",
   "Mini Electric Handheld Milk Frother Electric Blender with USB Electrical Maker Whisk Mixer for Milk Frother Cappuccino",
@@ -3473,7 +3474,8 @@
   "16 Colors Water Ripple Projector Dynamic Rotating LED Night Light with Remote Dimming Family Bedroom Romantic Ocean Decor Lamp",
   "Kawaii Cartoon Game Needy Girl Overdose KAngel Cosplay A P Pink Cat COS Sugar A P Cat Plush Toy For kids Birthday Halloween Gift",
   "POEDAGAR Luxury Men's Watches Waterproof Luminous Date Week Men Watch Stainless Steel Casual Fashion Quartz Man Wristwatch Reloj",
-  "Calvin Klein Women's Monogram Logo Jersey Boxy Tee"
+  "Calvin Klein Women's Monogram Logo Jersey Boxy Tee",
+  "Xiaomi MIJIA Wireless Car Vacuum Cleaner 21kPa Suction Type-C Fast Charge 150mL Dust Cup 2400mAh Battery for Home Use"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3585,6 +3587,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136325
+ "since_ali": 0,
+ "tg_offset": 260136326
 }
