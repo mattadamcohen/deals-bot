@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 2
+  "2026-12-02": 3
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -311,6 +311,7 @@
   "cole haan grand crosscourt": "2026-11-30T16:03:32.711941+00:00",
   "colorful liquid glass crystal": "2026-11-29T11:15:54.776178+00:00",
   "colorful telescopic tubes fidget": "2026-11-21T11:01:03.290707+00:00",
+  "colors water ripple projector": "2026-12-02T06:31:09.601803+00:00",
   "coltura shabbat wall light": "2026-12-01T17:01:31.496220+00:00",
   "columbia ascender ii hooded": "2026-11-27T06:31:14.418163+00:00",
   "columbia benton springs full": "2026-11-23T07:46:01.761921+00:00",
@@ -1613,7 +1614,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T05:19:21.479861+00:00",
- "last_post_at": "2026-12-02T06:01:07.818366+00:00",
+ "last_post_at": "2026-12-02T06:31:09.601674+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -3253,6 +3254,7 @@
   "ali-1005009522437194": "2026-11-17T15:31:26.822197+00:00",
   "ali-1005009523711986": "2026-11-29T13:30:51.896735+00:00",
   "ali-1005009548888829": "2026-11-25T12:46:29.668968+00:00",
+  "ali-1005009627622084": "2026-12-02T06:31:09.548674+00:00",
   "ali-1005009648930864": "2026-11-19T10:00:55.607269+00:00",
   "ali-1005009649261137": "2026-11-30T05:30:54.758963+00:00",
   "ali-1005009663596581": "2026-11-18T14:01:59.988171+00:00",
@@ -3438,10 +3440,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/squishy blind box",
   "beauty/11057241",
-  "pick"
+  "pick",
+  "aliexpress/moving sand art lamp"
  ],
  "recent_groups": [
   "home-garden",
@@ -3452,17 +3454,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "sport",
   "car",
   "home",
   "kitchen",
   "fashion",
   "kids",
   "beauty",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "Owala FreeSip Stainless Steel Water Bottle 24 oz Shy Marshmallow",
   "COLTURA Shabbat Wall Light Zomet Approved Mechanical Shutter Dimming Bedside Reading Lamp Flexible Gooseneck LED Aluminum Sconce for Bedroom",
   "Calvin Klein Women's High Rise Straight Fit Jeans",
   "UGREEN Vertical Laptop Stand For MacBook Pro Aluminum Portable Notebook Stand Laptop Support MacBook Air Pro Tablet Phone Stand",
@@ -3473,7 +3474,8 @@
   "Tommy Hilfiger Men's Down Alternative Hooded Puffer Jacket (Standard and Big & Tall)",
   "Christmas Dumpling Advent Calendar 24Pcs Mini Squishy Toys Countdown Blind Box Cute Stress Relief Squeeze Toy Xmas Surprise Gift",
   "DAE Cactus Fruit 3-in1 Styling Cream & Taming Wand - Tames Flyaways",
-  "Xiaomi Smart Camera C302 2K Wireless Security Camera 3MP 360 Degree Pan Tilt AI Human and Pet Tracking IR Night Vision Two Way Audio Privacy Mode WiFi 6 IP Camera"
+  "Xiaomi Smart Camera C302 2K Wireless Security Camera 3MP 360 Degree Pan Tilt AI Human and Pet Tracking IR Night Vision Two Way Audio Privacy Mode WiFi 6 IP Camera",
+  "16 Colors Water Ripple Projector Dynamic Rotating LED Night Light with Remote Dimming Family Bedroom Romantic Ocean Decor Lamp"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3585,6 +3587,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136324
 }
