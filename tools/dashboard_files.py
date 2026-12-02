@@ -17,7 +17,7 @@ files = {
  "entries": [{"date": k, "entries": v} for k, v in t["entries_by_day"]],
  "posts_daily": [{"date": k, "posts": v} for k, v in p["by_day"]],
  "themes": [{"category": THEME_HE.get(k, k.title()), "posts": v} for k, v in p["by_theme"].items()],
- "stores": [{"store": "Amazon" if k == "amazon" else "AliExpress", "posts": v} for k, v in p["by_store"].items()],
+ "stores": [{"store": {"amazon": "Amazon", "ksp": "KSP"}.get(k, "AliExpress"), "posts": v} for k, v in p["by_store"].items()],
  "ali_daily": [{"date": r[0], "items": r[1], "sales": r[2], "commission": r[3]} for r in a["by_day"]],
  "ali_orders": [{"n": i + 1, "date": r["date"], "status": "Cancelled" if r["status"] == "Invalid" else r["status"],
                  "product": r["title"], "sale": r["sale"], "commission": r["commission"]} for i, r in enumerate(reversed(a["orders"]))],
