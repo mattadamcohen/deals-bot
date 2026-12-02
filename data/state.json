@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 32
+  "2026-12-02": 33
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -518,6 +518,7 @@
   "led wall lights outdoor": "2026-11-21T13:31:03.898090+00:00",
   "lee extreme motion athletic": "2026-11-29T19:31:08.049466+00:00",
   "lego pok mon eevee": "2026-11-26T14:01:14.240166+00:00",
+  "lego speed champions mclaren": "2026-12-02T16:01:08.210723+00:00",
   "lego travel suitcase": "2026-11-26T17:31:03.764209+00:00",
   "lesown portable gaming monitor": "2026-11-21T18:00:54.879853+00:00",
   "letsjoli jelly bras for": "2026-11-17T16:01:58.139179+00:00",
@@ -848,7 +849,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-2026-11-30-19",
   "focus-2026-12-01-11",
   "focus-2026-12-01-19",
   "focus-2026-12-02-11",
@@ -907,7 +907,8 @@
   "focus-men-s-brand-fashion-2026-11-30-18",
   "focus-men-s-brand-fashion-2026-12-01-12",
   "focus-men-s-brand-fashion-2026-12-01-18",
-  "focus-men-s-brand-fashion-2026-12-02-12"
+  "focus-men-s-brand-fashion-2026-12-02-12",
+  "focus-men-s-brand-fashion-2026-12-02-18"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1649,7 +1650,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T14:20:31.348859+00:00",
- "last_post_at": "2026-12-02T15:46:07.882123+00:00",
+ "last_post_at": "2026-12-02T16:01:08.210409+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2956,19 +2957,6 @@
    "was": 399
   },
   {
-   "desc_he": "\u05de\u05db\u05d5\u05e0\u05d9\u05ea \u05e1\u05e4\u05d5\u05e8\u05d8 \u05dc\u05d1\u05e0\u05d9\u05d9\u05d4, \u05dc\u05d2\u05d9\u05dc\u05d0\u05d9 9 \u05d5\u05de\u05e2\u05dc\u05d4. \u05de\u05e2\u05dc 500 \u05e0\u05de\u05db\u05e8\u05d5 \u05d1-KSP",
-   "id": "431458",
-   "image": "https://img.ksp.co.il/item/431458/b_1.jpg",
-   "not_before": "2026-12-02T15:40:00+00:00",
-   "over_cap_ok": true,
-   "price": 77.9,
-   "sid": "pick-ksp-431458",
-   "store": "ksp",
-   "title": "LEGO Speed Champions 77257 McLaren W1",
-   "url": "https://ksp.co.il/web/item/431458",
-   "was": 84.9
-  },
-  {
    "desc_he": "\u05de\u05e0\u05d5\u05e3 \u05d2\u05d1\u05d5\u05d4 \u05d1\u05e2\u05d9\u05e6\u05d5\u05d1 \u05de\u05e6\u05d9\u05d0\u05d5\u05ea\u05d9: \u05de\u05e8\u05d9\u05de\u05d9\u05dd, \u05de\u05e1\u05d5\u05d1\u05d1\u05d9\u05dd \u05d5\u05de\u05d6\u05d9\u05d6\u05d9\u05dd \u05e6\u05e2\u05e6\u05d5\u05e2\u05d9\u05dd \u05db\u05de\u05d5 \u05de\u05e0\u05d5\u05e3 \u05d0\u05de\u05d9\u05ea\u05d9",
    "id": "421956",
    "image": "https://img.ksp.co.il/item/421956/b_1.jpg",
@@ -2981,6 +2969,14 @@
    "title": "\u05e7\u05e4\u05d8\u05df \u05e7\u05e8\u05d9\u05d9\u05df: \u05de\u05e0\u05d5\u05e3 \u05e2\u05dc \u05e9\u05dc\u05d8 \u05de\u05d1\u05d9\u05ea Machina",
    "url": "https://ksp.co.il/web/item/421956",
    "was": 99
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-02-18",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3627,6 +3623,7 @@
   "ali-32878557142": "2026-11-18T11:01:29.110017+00:00",
   "ali-32934943614": "2026-11-16T15:31:30.606871+00:00",
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00",
+  "ksp-431458": "2026-12-02T16:01:08.141244+00:00",
   "ksp-494925": "2026-12-02T15:16:05.615585+00:00"
  },
  "recent_categories": [
@@ -3644,17 +3641,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "kids",
   "tech",
   "home",
   "beauty",
   "other",
   "other",
   "fashion",
-  "other"
+  "other",
+  "kids"
  ],
  "recent_titles": [
-  "ESSAGER 65W GaN Charger PD3.0 PPS QC4.0 Fully Compatible for iPhone 17 16 Samsung S26 MacBook Air Huawei Laptop PD Fast Charger",
   "Essager Power Bank 20000mAh Portable PD 65W Fast Charging Mobile Phone External Battery Powerbank For IPhone18 17 16 Laptop Mac",
   "Lithium Electric Drill Electric Screwdriver Hand Electric Drill Electric Tool Set Multifunctional Accessory Box Packaging",
   "Portable Air Pump Wireless Car Tire Inflator Electric Air Compressor LCD Display Air Injector for Bike Car Motorcycle Tyre Ball",
@@ -3665,7 +3661,8 @@
   "Electro Max 2400W Electric Steam Iron with 300ml Tank, Turbo Steam Function, Ceramic Soleplate for Horizontal Ironing",
   "\u05e9\u05e2\u05d5\u05df \u05d7\u05db\u05dd \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd 4G \u05e2\u05dd \u05e1\u05d9\u05dd \u05de\u05d5\u05d1\u05e0\u05d4 Kidiwatch 360, \u05db\u05d7\u05d5\u05dc",
   "Dickies Mens Original 874\u00ae Work Pants",
-  "Columbia Men's PFG Bonehead Lea"
+  "Columbia Men's PFG Bonehead Lea",
+  "LEGO Speed Champions 77257 McLaren W1"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3798,6 +3795,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 5,
+ "since_ali": 6,
  "tg_offset": 260136340
 }

@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B0F3G4NXW7",
-  "title": "Calvin Klein Women's High Rise Straight Fit Jeans",
-  "title_he": "ג'ינס בגזרה ישרה של קלווין קליין לנשים",
-  "price": "$34.08",
-  "was": "$54.99",
-  "discount": "38%",
-  "rating": "4.0",
-  "reviews": "161",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1627,
-  "image": "https://m.media-amazon.com/images/I/51F-SFdLPVL._AC_SL1414_.jpg",
-  "variant": 619,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1627,
-   1628
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/494542a2-8c72-4960-b76f-ed0f5f72acc5.mov/productVideoOptimized.mp4",
-  "ships_il": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-01T18:01:47.171543+00:00"
- },
- {
   "asin": "ali-1005007345090088",
   "title": "UGREEN Vertical Laptop Stand For MacBook Pro Aluminum Portable Notebook Stand Laptop Support MacBook Air Pro Tablet Phone Stand",
   "title_he": "UGREEN מעמד למחשב נייד אנכי עבור MacBook Pro אלומיניום מעמד למחשב נייד נייד תמיכת מחשב נייד MacBook Air Pro מעמד לטלפון לטאבלט",
@@ -1090,5 +1061,31 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-02T15:46:07.879777+00:00"
+ },
+ {
+  "asin": "ksp-431458",
+  "title": "LEGO Speed Champions 77257 McLaren W1",
+  "title_he": "LEGO Speed Champions 77257 McLaren W1",
+  "price": "₪77.9",
+  "was": "₪84.9",
+  "discount": "8%",
+  "rating": "",
+  "reviews": "",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1682,
+  "image": "https://img.ksp.co.il/item/431458/b_1.jpg",
+  "variant": 817,
+  "store": "ksp",
+  "link": "https://ksp.co.il/appkey/22544/item/431458",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "category_slug": "pick",
+  "category_en": "KSP deal",
+  "category_he": "דיל KSP",
+  "posted_at": "2026-12-02T16:01:08.208475+00:00"
  }
 ]
