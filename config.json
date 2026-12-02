@@ -3647,6 +3647,20 @@
       "not_before": "2026-12-02T15:40:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-ksp-431458"
+    },
+    {
+      "store": "ksp",
+      "id": "421956",
+      "url": "https://ksp.co.il/web/item/421956",
+      "title": "קפטן קריין: מנוף על שלט מבית Machina",
+      "price": 79.9,
+      "was": 99,
+      "desc_he": "מנוף גבוה בעיצוב מציאותי: מרימים, מסובבים ומזיזים צעצועים כמו מנוף אמיתי",
+      "note_he": "🎁 במבצע הצעצועים של KSP: קנייה ב-₪299 מהמשתתפים = צעצוע נוסף מתנה",
+      "image": "https://img.ksp.co.il/item/421956/b_1.jpg",
+      "not_before": "2026-12-02T15:45:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ksp-421956"
     }
   ],
   "giftbox_alternate": true,
