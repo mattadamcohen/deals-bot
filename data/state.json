@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 1
+  "2026-12-02": 2
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -797,6 +797,7 @@
   "xiaomi new smart camera": "2026-12-01T10:30:59.032597+00:00",
   "xiaomi robot vacuum h": "2026-11-27T15:16:00.815332+00:00",
   "xiaomi self install smart": "2026-12-01T10:05:38.475620+00:00",
+  "xiaomi smart camera c": "2026-12-02T06:01:07.818696+00:00",
   "xiaomi smart camera video": "2026-11-26T05:30:54.578906+00:00",
   "xiaomi tv stick k": "2026-11-30T08:02:15.848684+00:00",
   "xiaomi vacuum cleaner g": "2026-12-01T09:00:58.378228+00:00",
@@ -1612,7 +1613,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T05:19:21.479861+00:00",
- "last_post_at": "2026-12-02T05:19:26.046646+00:00",
+ "last_post_at": "2026-12-02T06:01:07.818366+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2535,19 +2536,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-02T06:00:00+00:00",
-   "id": "1005013470798592",
-   "not_before": "2026-12-02T06:00:00+00:00",
-   "note_en": "\ud83d\udce6 Ships from an Israel warehouse \u00b7 no import tax",
-   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05d1\u05dc\u05d9 \u05de\u05db\u05e1",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-ilwh-1005013470798592",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005013470798592.html"
-  },
-  {
-   "alt": [],
    "at": "2026-12-02T08:00:00+00:00",
    "id": "1005010206476028",
    "not_before": "2026-12-02T08:00:00+00:00",
@@ -3436,6 +3424,7 @@
   "ali-1005013457537419": "2026-12-01T14:01:02.369967+00:00",
   "ali-1005013463996179": "2026-12-01T12:05:36.404031+00:00",
   "ali-1005013466299104": "2026-11-23T05:15:43.432134+00:00",
+  "ali-1005013470798592": "2026-12-02T06:01:07.620725+00:00",
   "ali-1005013479947620": "2026-11-30T16:45:45.147027+00:00",
   "ali-1005013488905199": "2026-11-19T18:30:53.393687+00:00",
   "ali-1005013502804674": "2026-11-30T16:30:56.307451+00:00",
@@ -3449,10 +3438,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/milk frother",
   "pick",
   "aliexpress/squishy blind box",
-  "beauty/11057241"
+  "beauty/11057241",
+  "pick"
  ],
  "recent_groups": [
   "home-garden",
@@ -3463,17 +3452,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "tech",
   "sport",
   "car",
   "home",
   "kitchen",
   "fashion",
   "kids",
-  "beauty"
+  "beauty",
+  "tech"
  ],
  "recent_titles": [
-  "New Balance Men's 574 V3 Sneakers",
   "Owala FreeSip Stainless Steel Water Bottle 24 oz Shy Marshmallow",
   "COLTURA Shabbat Wall Light Zomet Approved Mechanical Shutter Dimming Bedside Reading Lamp Flexible Gooseneck LED Aluminum Sconce for Bedroom",
   "Calvin Klein Women's High Rise Straight Fit Jeans",
@@ -3484,7 +3472,8 @@
   "Mini Electric Handheld Milk Frother Electric Blender with USB Electrical Maker Whisk Mixer for Milk Frother Cappuccino",
   "Tommy Hilfiger Men's Down Alternative Hooded Puffer Jacket (Standard and Big & Tall)",
   "Christmas Dumpling Advent Calendar 24Pcs Mini Squishy Toys Countdown Blind Box Cute Stress Relief Squeeze Toy Xmas Surprise Gift",
-  "DAE Cactus Fruit 3-in1 Styling Cream & Taming Wand - Tames Flyaways"
+  "DAE Cactus Fruit 3-in1 Styling Cream & Taming Wand - Tames Flyaways",
+  "Xiaomi Smart Camera C302 2K Wireless Security Camera 3MP 360 Degree Pan Tilt AI Human and Pet Tracking IR Night Vision Two Way Audio Privacy Mode WiFi 6 IP Camera"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
