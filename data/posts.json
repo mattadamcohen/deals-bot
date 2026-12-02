@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B0170TFNXM",
-  "title": "All-Clad HA1® Nonstick, 2-Piece Fry Pan Set, Induction Ready",
-  "title_he": "All-Clad HA1® Nonstick, סט מחבת 2 חלקים, מוכן לאינדוקציה",
-  "price": "$107.94",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "10,917",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1613,
-  "image": "https://m.media-amazon.com/images/I/61+hLUYHEmL._AC_SL1500_.jpg",
-  "variant": 619,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1613,
-   1614
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/1a232239-d98a-4ec6-b305-5e03f418810d/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-01T14:16:50.275726+00:00"
- },
- {
   "asin": "ali-1005007589172508",
   "title": "110V/220V Outdoor String Lights LED G40 Festoon Fairy Patio Garland Lamp Wedding Street Camping Garden Party Decoration Lights",
   "title_he": "110V/220V חיצוני מחרוזת אורות LED G40 Festoon פיות פטיו זר מנורת חתונה רחוב קמפינג גן מסיבת אורות קישוט",
@@ -1090,5 +1061,31 @@
   "category_en": "Coupon deal",
   "category_he": "דיל עם קופון",
   "posted_at": "2026-12-02T12:31:36.737651+00:00"
+ },
+ {
+  "asin": "ali-1005007338522753",
+  "title": "Lithium Electric Drill Electric Screwdriver Hand Electric Drill Electric Tool Set Multifunctional Accessory Box Packaging",
+  "title_he": "Lithium Electric Drill Electric Screwdriver Hand Electric Drill Electric Tool Set Multifunctional Accessory Box Packaging",
+  "price": "$44.79",
+  "was": "$91.41",
+  "discount": "51%",
+  "rating": "93.6%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 1667,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9ae4d2b498224889948d7991b3599519w.png",
+  "variant": 349,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4o5rKU0LlrCPyx2hKHyt4IdQQ5P92xdqD0BAETfAvJO3rrKAWez6DnVv9uIUHNqG95FGSnD3VoInhpRxRwundacVAvmATGdQ2sXUaScXYBBPstNQtIDzXcC4lA0HkMbjGaGQBxzSCkjoPAAPdqglh5Ft4rRbzC15Tn9JwAFGwt1dB231KDEu9SB8ZQWPIGsgCTQGH07J8ygpkeB6onZoEaZdyArK3h1tmAOCjftrgqohI3Heiro3SP4iLRkoLT6KafodgpqluBHODf8GB1UqUzr220To57UZ0XCURa0tM2u9PodndjccuLxP0BVePTIKtWfIhsjXlX1WBhE994N4O2wn3tiJwUjJidVfywQ9CoAjYbEaUADLIxFIpxAMf8dfxor8tXhqMTLtfpBHda3vezwWjdxT37g3YunUD0cNPM1sxqwL1x7xzxHC8KRe2uOfqPdQwzhvxnNHmkFiJh2iIyaDycYji4ap0ntBDEi1GNnt7qa71VeXsrXD8gMe2Pqlhi6V7XFAeYMPIEW2cSoCbUBVdRpvPEngmrMJUgO9HniGLwc6GeZmYNZJqSnCDPecsXuJUFivLXVXLoAnc3xApd7OHh8cnuGxUFx0bomQQ1V3I9MV9BJb7R7QQbAxDHP5VWn3duzSy0jnXMFT9lZD8iB44x4DySHHjacScEmt9bnrwosVyeHhjHK1Nf9ClWV7i6r3IIjSWJ3pbv",
+  "sold": "1,000",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "category_slug": "aliexpress/tool set home",
+  "category_en": "Tools",
+  "category_he": "כלי עבודה",
+  "posted_at": "2026-12-02T13:16:54.115243+00:00"
  }
 ]
