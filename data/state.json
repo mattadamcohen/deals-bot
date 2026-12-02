@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 34
+  "2026-12-02": 35
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -241,6 +241,7 @@
   "amoudo portable monitor x": "2026-11-20T11:00:57.363099+00:00",
   "ankle socks": "2026-11-30T11:01:09.657174+00:00",
   "aothia non-slip waterproof pu": "2026-11-14T07:29:50.467825+00:00",
+  "asometech w gan usb": "2026-12-02T16:30:54.471360+00:00",
   "astroai windshield cleaner tool": "2026-11-25T19:30:54.777020+00:00",
   "attack shark x pro": "2026-11-22T14:46:21.775462+00:00",
   "automatic cat fountain stainless": "2026-11-22T13:15:44.563158+00:00",
@@ -1651,7 +1652,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T14:20:31.348859+00:00",
- "last_post_at": "2026-12-02T16:15:55.093419+00:00",
+ "last_post_at": "2026-12-02T16:30:54.470925+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2664,15 +2665,6 @@
   },
   {
    "alt": [],
-   "id": "1005012089647708",
-   "not_before": "2026-12-02T16:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1201c-1005012089647708",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005012089647708.html"
-  },
-  {
-   "alt": [],
    "id": "1005009457140096",
    "not_before": "2026-12-03T07:00:00+00:00",
    "over_cap_ok": true,
@@ -3524,6 +3516,7 @@
   "ali-1005012014144008": "2026-11-23T12:30:54.356825+00:00",
   "ali-1005012030079876": "2026-11-21T09:00:55.161403+00:00",
   "ali-1005012062436481": "2026-11-25T18:01:06.868045+00:00",
+  "ali-1005012089647708": "2026-12-02T16:30:54.432549+00:00",
   "ali-1005012108230715": "2026-11-27T09:01:07.069090+00:00",
   "ali-1005012126115972": "2026-11-27T10:05:43.829713+00:00",
   "ali-1005012150674127": "2026-12-02T12:16:47.617427+00:00",
@@ -3629,17 +3622,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "home",
   "beauty",
   "other",
   "other",
   "fashion",
   "other",
   "kids",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "Lithium Electric Drill Electric Screwdriver Hand Electric Drill Electric Tool Set Multifunctional Accessory Box Packaging",
   "Portable Air Pump Wireless Car Tire Inflator Electric Air Compressor LCD Display Air Injector for Bike Car Motorcycle Tyre Ball",
   "Kids Vacuum Cleaner Toy Electric Realistic Pretend Play Housekeeping Cleaning Set for Toddlers Educational Gift for Boys Girls",
   "eufy Security Indoor Cam C220 2K Resolution Security Camera with 360\u00b0 PTZ Plug-In Security Indoor Camera with Wi-Fi Human",
@@ -3650,7 +3642,8 @@
   "Dickies Mens Original 874\u00ae Work Pants",
   "Columbia Men's PFG Bonehead Lea",
   "LEGO Speed Champions 77257 McLaren W1",
-  "\u05e7\u05e4\u05d8\u05df \u05e7\u05e8\u05d9\u05d9\u05df: \u05de\u05e0\u05d5\u05e3 \u05e2\u05dc \u05e9\u05dc\u05d8 \u05de\u05d1\u05d9\u05ea Machina"
+  "\u05e7\u05e4\u05d8\u05df \u05e7\u05e8\u05d9\u05d9\u05df: \u05de\u05e0\u05d5\u05e3 \u05e2\u05dc \u05e9\u05dc\u05d8 \u05de\u05d1\u05d9\u05ea Machina",
+  "ASOMETECH 300W GaN USB Charger LED Display Retractable Type C Cable 100W 65W PD3.0 PPS Fast Charger Station For Macbook Samsung"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
