@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 10
+  "2026-12-02": 11
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -792,6 +792,7 @@
   "wireless peak car jump": "2026-11-23T20:01:08.097656+00:00",
   "wireless usb rechargeable electric": "2026-12-01T15:46:11.943226+00:00",
   "women s luxury long": "2026-11-27T17:02:38.933423+00:00",
+  "worx v electric screwdriver": "2026-12-02T09:01:02.007777+00:00",
   "worx v electrical screwdriver": "2026-11-17T17:31:56.535192+00:00",
   "wrangler authentics regular fit": "2026-11-26T15:01:28.855396+00:00",
   "wrangler comfort flex waist": "2026-11-27T10:45:46.039394+00:00",
@@ -822,8 +823,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-2026-11-26-19",
-  "focus-2026-11-27-11",
   "focus-2026-11-27-19",
   "focus-2026-11-28-19",
   "focus-2026-11-29-11",
@@ -832,6 +831,7 @@
   "focus-2026-11-30-19",
   "focus-2026-12-01-11",
   "focus-2026-12-01-19",
+  "focus-2026-12-02-11",
   "focus-brand-fashion-2026-11-25-13",
   "focus-brand-fashion-2026-11-25-17",
   "focus-brand-fashion-2026-11-25-9",
@@ -877,6 +877,7 @@
   "focus-kitchen-and-home-2026-12-01-11",
   "focus-kitchen-and-home-2026-12-01-16",
   "focus-kitchen-and-home-2026-12-01-21",
+  "focus-kitchen-and-home-2026-12-02-11",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1623,7 +1624,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T05:19:21.479861+00:00",
- "last_post_at": "2026-12-02T08:16:46.549803+00:00",
+ "last_post_at": "2026-12-02T09:01:02.007470+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2663,15 +2664,6 @@
   },
   {
    "alt": [],
-   "id": "1005008743381509",
-   "not_before": "2026-12-02T09:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1201c-1005008743381509",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005008743381509.html"
-  },
-  {
-   "alt": [],
    "id": "1005009231092367",
    "not_before": "2026-12-02T11:00:00+00:00",
    "over_cap_ok": true,
@@ -2806,6 +2798,22 @@
    "sid": "pick-1201d-1005008285607100",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005008285607100.html"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-02-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-02-11",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3208,6 +3216,7 @@
   "ali-1005008660141760": "2026-11-22T17:02:02.015534+00:00",
   "ali-1005008678152252": "2026-11-22T20:45:46.294994+00:00",
   "ali-1005008704761553": "2026-11-17T09:30:53.351970+00:00",
+  "ali-1005008743381509": "2026-12-02T09:01:01.958346+00:00",
   "ali-1005008779230421": "2026-11-25T12:01:57.069555+00:00",
   "ali-1005008821131809": "2026-11-25T13:15:48.773340+00:00",
   "ali-1005008870372901": "2026-11-29T10:47:21.686468+00:00",
@@ -3434,8 +3443,8 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/car vacuum cleaner",
   "aliexpress/smart watch",
+  "pick",
   "pick",
   "pick"
  ],
@@ -3448,17 +3457,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "home",
   "kids",
   "fashion",
   "other",
   "car",
   "tech",
   "kitchen",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Tommy Hilfiger Men's Down Alternative Hooded Puffer Jacket (Standard and Big & Tall)",
   "Christmas Dumpling Advent Calendar 24Pcs Mini Squishy Toys Countdown Blind Box Cute Stress Relief Squeeze Toy Xmas Surprise Gift",
   "DAE Cactus Fruit 3-in1 Styling Cream & Taming Wand - Tames Flyaways",
   "Xiaomi Smart Camera C302 2K Wireless Security Camera 3MP 360 Degree Pan Tilt AI Human and Pet Tracking IR Night Vision Two Way Audio Privacy Mode WiFi 6 IP Camera",
@@ -3469,7 +3477,8 @@
   "Xiaomi MIJIA Wireless Car Vacuum Cleaner 21kPa Suction Type-C Fast Charge 150mL Dust Cup 2400mAh Battery for Home Use",
   "2026 New Classic Smart Watch Men Women HD Screen Bluetooth Call Sleep Monitoring GPS Tracker IP68 Waterproof Sports Smartwatch",
   "Electro Max Shabbat Slow Cooker 3.5L 6.5L Zomet Certified Ceramic Crock Pot Keep Warm Stainless Steel Israeli Plug 180W 315W for Cholent",
-  "Kingston 64GB USB Flash Drive 200MB/"
+  "Kingston 64GB USB Flash Drive 200MB/",
+  "Worx 4V Electric Screwdriver Set WX242/240 Portable Cordless Electric Screwdriver Mini Drill Home Repair Electric Tool"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
