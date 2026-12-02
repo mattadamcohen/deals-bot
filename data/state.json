@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 37
+  "2026-12-02": 38
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -269,6 +269,7 @@
   "bedsure gentlesoft throw blanket": "2026-11-15T14:26:34.499976+00:00",
   "bedsure satin pillowcases queen": "2026-11-16T05:34:38.383004+00:00",
   "beqhause dirt trapper door": "2026-11-21T15:00:57.312823+00:00",
+  "berox": "2026-12-02T17:30:50.897903+00:00",
   "big mouth monster cute": "2026-11-21T14:30:53.697669+00:00",
   "big size building blocks": "2026-11-15T19:15:42.408291+00:00",
   "bigfoot shower curtain": "2026-11-17T18:01:00.469469+00:00",
@@ -1655,7 +1656,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T14:20:31.348859+00:00",
- "last_post_at": "2026-12-02T17:05:44.279544+00:00",
+ "last_post_at": "2026-12-02T17:30:50.897583+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2853,19 +2854,6 @@
    "url": "https://www.aliexpress.com/item/1005006615017276.html"
   },
   {
-   "desc_he": "\u05e1\u05db\u05d9\u05df \u05e9\u05e3 \u05de\u05d7\u05d5\u05d6\u05e7\u05ea \u05e2\u05dd \u05d7\u05e8\u05d9\u05e6\u05d9\u05dd, \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05dc\u05e9\u05de\u05d9\u05e8\u05d4 \u05e2\u05dc \u05d7\u05d3\u05d5\u05ea \u05d4\u05dc\u05d4\u05d1. 10 \u05e9\u05e0\u05d5\u05ea \u05d0\u05d7\u05e8\u05d9\u05d5\u05ea",
-   "id": "488401",
-   "image": "https://img.ksp.co.il/item/488401/b_1.jpg",
-   "not_before": "2026-12-02T17:30:00+00:00",
-   "over_cap_ok": true,
-   "price": 99,
-   "sid": "pick-ksp-488401",
-   "store": "ksp",
-   "title": "\u05e1\u05d8 \u05e1\u05db\u05d9\u05df \u05e9\u05e3 21 \u05e1\"\u05de \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d1\u05d9\u05ea Berox",
-   "url": "https://ksp.co.il/web/item/488401",
-   "was": 269
-  },
-  {
    "desc_he": "\u05d0\u05dc\u05d5\u05de\u05d9\u05e0\u05d9\u05d5\u05dd \u05e8\u05d1 \u05e9\u05db\u05d1\u05ea\u05d9, \u05e6\u05d9\u05e4\u05d5\u05d9 \u05e0\u05d5\u05df \u05e1\u05d8\u05d9\u05e7 \u05d5\u05d9\u05d3\u05d9\u05ea \u05e0\u05e9\u05dc\u05e4\u05ea \u05de\u05d4\u05db\u05d9\u05e8\u05d9\u05d9\u05dd \u05dc\u05ea\u05e0\u05d5\u05e8",
    "id": "494698",
    "image": "https://img.ksp.co.il/item/494698/b_1.jpg",
@@ -3637,6 +3625,7 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00",
   "ksp-421956": "2026-12-02T16:15:55.035044+00:00",
   "ksp-431458": "2026-12-02T16:01:08.141244+00:00",
+  "ksp-488401": "2026-12-02T17:30:50.812559+00:00",
   "ksp-494925": "2026-12-02T15:16:05.615585+00:00"
  },
  "recent_categories": [
@@ -3654,17 +3643,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "other",
   "fashion",
   "other",
   "kids",
   "other",
   "tech",
   "other",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "eufy Security Indoor Cam C220 2K Resolution Security Camera with 360\u00b0 PTZ Plug-In Security Indoor Camera with Wi-Fi Human",
   "OLANLY Bathroom Rugs Mat 30x20, Extra Soft Absorbent Microfiber Bath Rugs",
   "Wavytalk Blown Away Ionic Hair Dryer with Diffuser for Curly Hair",
   "Electro Max 2400W Electric Steam Iron with 300ml Tank, Turbo Steam Function, Ceramic Soleplate for Horizontal Ironing",
@@ -3675,7 +3663,8 @@
   "\u05e7\u05e4\u05d8\u05df \u05e7\u05e8\u05d9\u05d9\u05df: \u05de\u05e0\u05d5\u05e3 \u05e2\u05dc \u05e9\u05dc\u05d8 \u05de\u05d1\u05d9\u05ea Machina",
   "ASOMETECH 300W GaN USB Charger LED Display Retractable Type C Cable 100W 65W PD3.0 PPS Fast Charger Station For Macbook Samsung",
   "Hanes Men's Undershirt Crewneck 5-Pack\u2014 Midweight T-Shirts",
-  "New MIJIA Handheld Garment Steamer 2 Iron Home Electric Steam Cleaner Portable Foldable Mite Removal Flat Ironing Machine"
+  "New MIJIA Handheld Garment Steamer 2 Iron Home Electric Steam Cleaner Portable Foldable Mite Removal Flat Ironing Machine",
+  "\u05e1\u05d8 \u05e1\u05db\u05d9\u05df \u05e9\u05e3 21 \u05e1\"\u05de \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d1\u05d9\u05ea Berox"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3812,6 +3801,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 8,
+ "since_ali": 9,
  "tg_offset": 260136340
 }
