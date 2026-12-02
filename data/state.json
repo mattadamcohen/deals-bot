@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 11
+  "2026-12-02": 12
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -216,6 +216,7 @@
   "B0HRSRQYZT": "2026-11-22T10:49:03.022899+00:00",
   "B0HS8HJ4J5": "2026-11-23T13:49:08.988422+00:00",
   "B0HSJ56PGR": "2026-11-26T19:57:25.541471+00:00",
+  "B0HSXN36WF": "2026-12-02T09:32:02.251365+00:00",
   "a pair of plush": "2026-11-25T13:31:24.203850+00:00",
   "acer aspire go ai": "2026-11-23T08:31:07.196751+00:00",
   "acrylic display storage box": "2026-11-28T18:15:52.646377+00:00",
@@ -455,6 +456,7 @@
   "idegg women men no": "2026-11-22T12:45:48.707567+00:00",
   "ikape carrying bag": "2026-11-23T15:15:56.037110+00:00",
   "ikape v impact espresso": "2026-11-22T05:31:18.328577+00:00",
+  "imarku rolling knife sharpener": "2026-12-02T09:32:02.251374+00:00",
   "in precision screwdriver set": "2026-12-01T11:15:59.977549+00:00",
   "in- electric cleaning brush": "2026-11-20T09:01:03.673794+00:00",
   "in- electric spin scrubber": "2026-11-30T06:01:09.375807+00:00",
@@ -1624,7 +1626,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T05:19:21.479861+00:00",
- "last_post_at": "2026-12-02T09:01:02.007470+00:00",
+ "last_post_at": "2026-12-02T09:32:02.250994+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2798,14 +2800,6 @@
    "sid": "pick-1201d-1005008285607100",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005008285607100.html"
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-02-11",
-   "store": "amazon_focus",
-   "url": "focus"
   }
  ],
  "posted": {
@@ -2961,6 +2955,7 @@
   "B0DD8FF6B7": "2026-11-23T06:46:02.335759+00:00",
   "B0DDZN76T9": "2026-11-17T15:04:45.276241+00:00",
   "B0DF472VMZ": "2026-11-29T05:04:36.402197+00:00",
+  "B0DFQ499XV": "2026-12-02T09:32:02.230323+00:00",
   "B0DGPSZVW3": "2026-11-21T12:30:52.946948+00:00",
   "B0DHLR2TJM": "2026-12-02T05:19:26.018307+00:00",
   "B0DJWNZFMN": "2026-11-21T14:04:37.205457+00:00",
@@ -3435,7 +3430,7 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/smart watch",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -3449,17 +3444,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "other",
   "car",
   "tech",
   "kitchen",
   "tech",
-  "other"
+  "other",
+  "kitchen"
  ],
  "recent_titles": [
-  "Christmas Dumpling Advent Calendar 24Pcs Mini Squishy Toys Countdown Blind Box Cute Stress Relief Squeeze Toy Xmas Surprise Gift",
   "DAE Cactus Fruit 3-in1 Styling Cream & Taming Wand - Tames Flyaways",
   "Xiaomi Smart Camera C302 2K Wireless Security Camera 3MP 360 Degree Pan Tilt AI Human and Pet Tracking IR Night Vision Two Way Audio Privacy Mode WiFi 6 IP Camera",
   "16 Colors Water Ripple Projector Dynamic Rotating LED Night Light with Remote Dimming Family Bedroom Romantic Ocean Decor Lamp",
@@ -3470,7 +3464,8 @@
   "2026 New Classic Smart Watch Men Women HD Screen Bluetooth Call Sleep Monitoring GPS Tracker IP68 Waterproof Sports Smartwatch",
   "Electro Max Shabbat Slow Cooker 3.5L 6.5L Zomet Certified Ceramic Crock Pot Keep Warm Stainless Steel Israeli Plug 180W 315W for Cholent",
   "Kingston 64GB USB Flash Drive 200MB/",
-  "Worx 4V Electric Screwdriver Set WX242/240 Portable Cordless Electric Screwdriver Mini Drill Home Repair Electric Tool"
+  "Worx 4V Electric Screwdriver Set WX242/240 Portable Cordless Electric Screwdriver Mini Drill Home Repair Electric Tool",
+  "imarku Rolling Knife Sharpener,Magnetic 4-Angle Knife Sharpening Tool,Gift"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3582,6 +3577,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136328
+ "since_ali": 2,
+ "tg_offset": 260136330
 }
