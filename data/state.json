@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 40
+  "2026-12-02": 41
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -12,6 +12,7 @@
   "B07GK94R17": "2026-12-01T18:01:47.174114+00:00",
   "B07WV49Q56": "2026-11-22T12:45:48.707561+00:00",
   "B0846KM4RB": "2026-11-18T19:04:43.016428+00:00",
+  "B089FH359Q": "2026-12-02T18:16:53.947573+00:00",
   "B08HGTC7B1": "2026-12-01T12:46:25.527859+00:00",
   "B08XMHN6YW": "2026-11-22T17:45:47.029414+00:00",
   "B096XNVFP1": "2026-11-19T16:34:06.926534+00:00",
@@ -529,6 +530,7 @@
   "letsjoli jelly bras for": "2026-11-17T16:01:58.139179+00:00",
   "level massage gun fascia": "2026-11-23T05:45:47.881494+00:00",
   "levi's cinch baggy": "2026-11-29T15:01:21.018493+00:00",
+  "levi's original trucker jacket": "2026-12-02T18:16:53.947578+00:00",
   "levi's ribcage straight full": "2026-11-28T15:01:17.892787+00:00",
   "levi's shaping wide-leg jeans": "2026-11-21T14:04:37.236250+00:00",
   "lifewit clothes storage bins": "2026-11-29T14:06:02.043638+00:00",
@@ -1658,7 +1660,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T14:20:31.348859+00:00",
- "last_post_at": "2026-12-02T18:01:25.535388+00:00",
+ "last_post_at": "2026-12-02T18:16:53.947226+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2958,14 +2960,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-02-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-02-20",
@@ -3005,6 +2999,7 @@
   "B01M16WBW1": "2026-11-26T17:05:06.625425+00:00",
   "B01MSSDEPK": "2026-11-18T05:34:41.583845+00:00",
   "B06W2JSJ4H": "2026-11-16T18:16:27.038328+00:00",
+  "B071158G68": "2026-12-02T18:16:53.866602+00:00",
   "B071NFVVNG": "2026-11-18T14:34:05.343668+00:00",
   "B0725WFLMB": "2026-11-16T05:34:38.325606+00:00",
   "B074PVTPBW": "2026-11-14T10:36:43.410211+00:00",
@@ -3629,8 +3624,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/backpack",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -3642,17 +3637,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "kids",
   "other",
   "tech",
   "other",
   "home",
   "other",
   "fashion",
-  "other"
+  "other",
+  "fashion"
  ],
  "recent_titles": [
-  "Electro Max 2400W Electric Steam Iron with 300ml Tank, Turbo Steam Function, Ceramic Soleplate for Horizontal Ironing",
   "\u05e9\u05e2\u05d5\u05df \u05d7\u05db\u05dd \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd 4G \u05e2\u05dd \u05e1\u05d9\u05dd \u05de\u05d5\u05d1\u05e0\u05d4 Kidiwatch 360, \u05db\u05d7\u05d5\u05dc",
   "Dickies Mens Original 874\u00ae Work Pants",
   "Columbia Men's PFG Bonehead Lea",
@@ -3663,7 +3657,8 @@
   "New MIJIA Handheld Garment Steamer 2 Iron Home Electric Steam Cleaner Portable Foldable Mite Removal Flat Ironing Machine",
   "\u05e1\u05d8 \u05e1\u05db\u05d9\u05df \u05e9\u05e3 21 \u05e1\"\u05de \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d1\u05d9\u05ea Berox",
   "THURAM Outdoor Tactical Bag Backpack Sport Bag Pack Sling Shoulder Backpack for Every Day Carry",
-  "Electro Max 2000W Wall Mounted PTC Ceramic Space Heater Remote Control Air Conditioner Style Blower 12H Timer Fast Warm Home Bedroom Winter Stove Safe"
+  "Electro Max 2000W Wall Mounted PTC Ceramic Space Heater Remote Control Air Conditioner Style Blower 12H Timer Fast Warm Home Bedroom Winter Stove Safe",
+  "Levi's Women's Original Trucker Jacket (Also Available in Plus)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3800,6 +3795,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136341
 }

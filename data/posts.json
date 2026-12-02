@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B0DHLR2TJM",
-  "title": "DAE Cactus Fruit 3-in1 Styling Cream & Taming Wand - Tames Flyaways",
-  "title_he": "DAE Cactus Fruit 3-in1 עיצוב קרם & שרביט אילוף - מאלף פליאוויי",
-  "price": "$20.00",
-  "was": "$33.33",
-  "discount": "40%",
-  "rating": "4.7",
-  "reviews": "2,203",
-  "rank": 5,
-  "source": "bestsellers",
-  "message_id": 1639,
-  "image": "https://m.media-amazon.com/images/I/41SaoFZv-bL._SL1000_.jpg",
-  "variant": 667,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1639,
-   1640
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/f6a084bb-76b5-4052-8f74-661be0ccefd1/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "category_slug": "beauty/11057241",
-  "category_en": "Hair Care",
-  "category_he": "טיפוח השיער",
-  "posted_at": "2026-12-02T05:19:26.044574+00:00"
- },
- {
   "asin": "ali-1005013470798592",
   "title": "Xiaomi Smart Camera C302 2K Wireless Security Camera 3MP 360 Degree Pan Tilt AI Human and Pet Tracking IR Night Vision Two Way Audio Privacy Mode WiFi 6 IP Camera",
   "title_he": "Xiaomi Smart Camera C302 2K מצלמת אבטחה אלחוטית 3MP 360 מעלות Pan Tilt AI מעקב אחר בני אדם וחיות מחמד ראיית לילה דו כיוונית אודיו...",
@@ -1081,5 +1052,34 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-02T18:01:25.533147+00:00"
+ },
+ {
+  "asin": "B071158G68",
+  "title": "Levi's Women's Original Trucker Jacket (Also Available in Plus)",
+  "title_he": "מעיל משאית מקורי לנשים של Levi's (זמין גם ב-Plus)",
+  "price": "$69.03",
+  "was": "$89.95",
+  "discount": "23%",
+  "rating": "4.6",
+  "reviews": "1,495",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1691,
+  "image": "https://m.media-amazon.com/images/I/61LhwbjbiIL._AC_SL1500_.jpg",
+  "variant": 203,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1691,
+   1692
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/1980b325-1496-4249-8cce-6838a1724167.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-02T18:16:53.944777+00:00"
  }
 ]
