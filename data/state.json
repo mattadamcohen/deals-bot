@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 19
+  "2026-12-02": 20
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -378,6 +378,7 @@
   "electric window cleaning robot": "2026-11-30T16:12:21.057783+00:00",
   "electro max shabbat slow": "2026-12-02T08:01:30.837470+00:00",
   "electro max w carbon": "2026-12-01T12:05:36.546044+00:00",
+  "electro max w electric": "2026-12-02T12:01:01.244469+00:00",
   "elegoo matte pla filament": "2026-11-30T09:16:42.890394+00:00",
   "energizer aa and aaa": "2026-11-22T05:04:10.388173+00:00",
   "energizer aa batteries alkaline": "2026-11-18T17:00:58.235302+00:00",
@@ -1633,7 +1634,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T09:49:08.042761+00:00",
- "last_post_at": "2026-12-02T11:45:54.372520+00:00",
+ "last_post_at": "2026-12-02T12:01:01.244080+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2562,19 +2563,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-02T12:00:00+00:00",
-   "id": "1005010186009844",
-   "not_before": "2026-12-02T12:00:00+00:00",
-   "note_en": "\ud83d\udce6 Ships from an Israel warehouse \u00b7 no import tax",
-   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05d1\u05dc\u05d9 \u05de\u05db\u05e1",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-ilwh-1005010186009844",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005010186009844.html"
-  },
-  {
-   "alt": [],
    "at": "2026-12-02T15:00:00+00:00",
    "id": "1005013466972216",
    "not_before": "2026-12-02T15:00:00+00:00",
@@ -2791,6 +2779,14 @@
    "sid": "pick-1201d-1005008285607100",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005008285607100.html"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-02-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -3265,6 +3261,7 @@
   "ali-1005010152716801": "2026-12-01T10:30:58.984723+00:00",
   "ali-1005010154988579": "2026-11-27T08:02:08.039142+00:00",
   "ali-1005010155346114": "2026-12-01T19:30:57.479381+00:00",
+  "ali-1005010186009844": "2026-12-02T12:01:01.211496+00:00",
   "ali-1005010201234119": "2026-12-01T09:46:16.891783+00:00",
   "ali-1005010206476028": "2026-12-02T08:01:30.747140+00:00",
   "ali-1005010228829507": "2026-11-30T06:01:09.265419+00:00",
@@ -3427,10 +3424,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/switch controller",
   "pick",
   "pick",
-  "aliexpress/yoga mat"
+  "aliexpress/yoga mat",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -3441,17 +3438,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kitchen",
   "fashion",
   "home",
   "fashion",
   "tech",
   "tech",
   "fashion",
-  "sport"
+  "sport",
+  "other"
  ],
  "recent_titles": [
-  "2026 New Classic Smart Watch Men Women HD Screen Bluetooth Call Sleep Monitoring GPS Tracker IP68 Waterproof Sports Smartwatch",
   "Electro Max Shabbat Slow Cooker 3.5L 6.5L Zomet Certified Ceramic Crock Pot Keep Warm Stainless Steel Israeli Plug 180W 315W for Cholent",
   "Kingston 64GB USB Flash Drive 200MB/",
   "Worx 4V Electric Screwdriver Set WX242/240 Portable Cordless Electric Screwdriver Mini Drill Home Repair Electric Tool",
@@ -3462,7 +3458,8 @@
   "FANTECH NOVA IID WGP16D Wireless Game Controller for PS5 Hall Joystick and Trigger Built-in Gyro Sensor and Speaker Gamepad",
   "2.5K Solar Security Camera Wireless Outdoor WiFi Camera Long Standby,24/7 Recording,Color Vision,AI Detection Surveillance Cam",
   "Calvin Klein Women's Monogram Logo Crewneck T-Shirt",
-  "Yoga Building Blocks Cubes Pilates Bricks Reinforcement Mats Sports Yoga Supplies Exercise Home Exercise Equipment Fitness Eva"
+  "Yoga Building Blocks Cubes Pilates Bricks Reinforcement Mats Sports Yoga Supplies Exercise Home Exercise Equipment Fitness Eva",
+  "Electro Max 1200W 30cm Electric Crepe Pancake Maker Non-Stick Surface Wooden Spreader & Spatula Included Temperature Control Griddle Machine for Shakshuka Malawach Pita Tortilla Breakfast"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3575,5 +3572,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136336
+ "tg_offset": 260136337
 }
