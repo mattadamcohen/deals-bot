@@ -3426,6 +3426,69 @@
       "not_before": "2026-12-01T19:00:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-1201-brandfashion-now"
+    },
+    {
+      "store": "amazon",
+      "id": "B0DK49XB3J",
+      "url": "https://www.amazon.com/dp/B0DK49XB3J",
+      "alt": [],
+      "not_before": "2026-12-02T15:45:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1202-B0DK49XB3J"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005007805667238",
+      "url": "https://www.aliexpress.com/item/1005007805667238.html",
+      "alt": [],
+      "not_before": "2026-12-02T19:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1202-1005007805667238"
+    },
+    {
+      "store": "amazon",
+      "id": "B07QBMKWGY",
+      "url": "https://www.amazon.com/dp/B07QBMKWGY",
+      "alt": [],
+      "not_before": "2026-12-03T12:15:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1202-B07QBMKWGY"
+    },
+    {
+      "store": "amazon",
+      "id": "B07YH2VD6W",
+      "url": "https://www.amazon.com/dp/B07YH2VD6W",
+      "alt": [],
+      "not_before": "2026-12-03T15:15:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1202-B07YH2VD6W"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005013468934424",
+      "url": "https://www.aliexpress.com/item/1005013468934424.html",
+      "alt": [],
+      "not_before": "2026-12-03T18:30:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1202-1005013468934424"
+    },
+    {
+      "store": "amazon",
+      "id": "B0B8B64PGC",
+      "url": "https://www.amazon.com/dp/B0B8B64PGC",
+      "alt": [],
+      "not_before": "2026-12-04T07:30:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1202-B0B8B64PGC"
+    },
+    {
+      "store": "amazon",
+      "id": "B0CJK2GQ59",
+      "url": "https://www.amazon.com/dp/B0CJK2GQ59",
+      "alt": [],
+      "not_before": "2026-12-04T11:30:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1202-B0CJK2GQ59"
     }
   ],
   "giftbox_alternate": true,
