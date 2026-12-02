@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 3
+  "2026-12-02": 4
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -469,6 +469,7 @@
   "k qhd portable monitor": "2026-11-19T17:00:55.581029+00:00",
   "k webcam ptz web": "2026-11-26T05:15:41.197931+00:00",
   "kawa dash cam pro": "2026-11-25T13:15:48.815555+00:00",
+  "kawaii cartoon game needy": "2026-12-02T06:45:54.110197+00:00",
   "kawaii rainbow dumpling squishy": "2026-11-21T16:31:10.248017+00:00",
   "kemei cordless hair clipper": "2026-11-27T17:45:59.494342+00:00",
   "kerui outdoor waterproof mp": "2026-11-19T10:00:55.679796+00:00",
@@ -1614,7 +1615,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T05:19:21.479861+00:00",
- "last_post_at": "2026-12-02T06:31:09.601674+00:00",
+ "last_post_at": "2026-12-02T06:45:54.110044+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -3287,6 +3288,7 @@
   "ali-1005010228829507": "2026-11-30T06:01:09.265419+00:00",
   "ali-1005010253550400": "2026-11-15T18:13:55.576662+00:00",
   "ali-1005010264262081": "2026-11-30T16:12:21.008946+00:00",
+  "ali-1005010285585107": "2026-12-02T06:45:54.076112+00:00",
   "ali-1005010323750589": "2026-11-19T06:01:02.107095+00:00",
   "ali-1005010323880088": "2026-11-18T17:30:57.396925+00:00",
   "ali-1005010330073102": "2026-11-20T06:00:51.600574+00:00",
@@ -3440,10 +3442,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "aliexpress/squishy blind box",
   "beauty/11057241",
   "pick",
-  "aliexpress/moving sand art lamp"
+  "aliexpress/moving sand art lamp",
+  "aliexpress/plush toy"
  ],
  "recent_groups": [
   "home-garden",
@@ -3454,17 +3456,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "car",
   "home",
   "kitchen",
   "fashion",
   "kids",
   "beauty",
   "tech",
-  "home"
+  "home",
+  "kids"
  ],
  "recent_titles": [
-  "COLTURA Shabbat Wall Light Zomet Approved Mechanical Shutter Dimming Bedside Reading Lamp Flexible Gooseneck LED Aluminum Sconce for Bedroom",
   "Calvin Klein Women's High Rise Straight Fit Jeans",
   "UGREEN Vertical Laptop Stand For MacBook Pro Aluminum Portable Notebook Stand Laptop Support MacBook Air Pro Tablet Phone Stand",
   "TARKA Ultralight Lantern Stand Tabletop Light Holder Light Hanger Portable Detachable Outdoor Tourist Lighting Lantern Hangers",
@@ -3475,7 +3476,8 @@
   "Christmas Dumpling Advent Calendar 24Pcs Mini Squishy Toys Countdown Blind Box Cute Stress Relief Squeeze Toy Xmas Surprise Gift",
   "DAE Cactus Fruit 3-in1 Styling Cream & Taming Wand - Tames Flyaways",
   "Xiaomi Smart Camera C302 2K Wireless Security Camera 3MP 360 Degree Pan Tilt AI Human and Pet Tracking IR Night Vision Two Way Audio Privacy Mode WiFi 6 IP Camera",
-  "16 Colors Water Ripple Projector Dynamic Rotating LED Night Light with Remote Dimming Family Bedroom Romantic Ocean Decor Lamp"
+  "16 Colors Water Ripple Projector Dynamic Rotating LED Night Light with Remote Dimming Family Bedroom Romantic Ocean Decor Lamp",
+  "Kawaii Cartoon Game Needy Girl Overdose KAngel Cosplay A P Pink Cat COS Sugar A P Cat Plush Toy For kids Birthday Halloween Gift"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
