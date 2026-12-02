@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 4
+  "2026-12-02": 5
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -620,6 +620,7 @@
   "piece set travel bag": "2026-11-29T13:49:06.815684+00:00",
   "player interactive memory matching": "2026-12-01T06:45:52.562979+00:00",
   "pocket zipper card binder": "2026-11-22T12:15:46.795919+00:00",
+  "poedagar luxury watches waterproof": "2026-12-02T07:01:12.786524+00:00",
   "pok mon tcg mega": "2026-11-20T18:01:21.598112+00:00",
   "pokemon cards plus a": "2026-11-20T15:00:57.006964+00:00",
   "polo ralph lauren classic": "2026-11-27T15:31:22.380173+00:00",
@@ -814,7 +815,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-2026-11-25-19",
   "focus-2026-11-26-11",
   "focus-2026-11-26-19",
   "focus-2026-11-27-11",
@@ -846,6 +846,7 @@
   "focus-brand-fashion-2026-12-01-17",
   "focus-brand-fashion-2026-12-01-20",
   "focus-brand-fashion-2026-12-01-9",
+  "focus-brand-fashion-2026-12-02-9",
   "focus-brand-tech-2026-11-26-15",
   "focus-brand-tech-2026-11-26-20",
   "focus-brand-tech-2026-11-27-10",
@@ -1615,7 +1616,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T05:19:21.479861+00:00",
- "last_post_at": "2026-12-02T06:45:54.110044+00:00",
+ "last_post_at": "2026-12-02T07:01:12.786235+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2668,15 +2669,6 @@
   },
   {
    "alt": [],
-   "id": "1005009093236884",
-   "not_before": "2026-12-02T07:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1201c-1005009093236884",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005009093236884.html"
-  },
-  {
-   "alt": [],
    "id": "1005008743381509",
    "not_before": "2026-12-02T09:00:00+00:00",
    "over_cap_ok": true,
@@ -2820,6 +2812,14 @@
    "sid": "pick-1201d-1005008285607100",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005008285607100.html"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-02-9",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3228,6 +3228,7 @@
   "ali-1005008993557730": "2026-11-24T14:30:56.320963+00:00",
   "ali-1005009012821000": "2026-11-26T07:45:46.413200+00:00",
   "ali-1005009070126028": "2026-11-25T10:31:31.646083+00:00",
+  "ali-1005009093236884": "2026-12-02T07:01:12.727459+00:00",
   "ali-1005009114677161": "2026-12-01T14:46:22.717569+00:00",
   "ali-1005009120955798": "2026-11-17T05:31:18.582523+00:00",
   "ali-1005009136525831": "2026-11-16T10:01:27.044925+00:00",
@@ -3442,10 +3443,10 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "beauty/11057241",
   "pick",
   "aliexpress/moving sand art lamp",
-  "aliexpress/plush toy"
+  "aliexpress/plush toy",
+  "pick"
  ],
  "recent_groups": [
   "home-garden",
@@ -3456,17 +3457,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "home",
   "kitchen",
   "fashion",
   "kids",
   "beauty",
   "tech",
   "home",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "Calvin Klein Women's High Rise Straight Fit Jeans",
   "UGREEN Vertical Laptop Stand For MacBook Pro Aluminum Portable Notebook Stand Laptop Support MacBook Air Pro Tablet Phone Stand",
   "TARKA Ultralight Lantern Stand Tabletop Light Holder Light Hanger Portable Detachable Outdoor Tourist Lighting Lantern Hangers",
   "Large Car Trunk Storage Bag Soft Felt Organizer Anti-Slip Boot Compartment Accessory for Vehicle Tool And Item Organization",
@@ -3477,7 +3477,8 @@
   "DAE Cactus Fruit 3-in1 Styling Cream & Taming Wand - Tames Flyaways",
   "Xiaomi Smart Camera C302 2K Wireless Security Camera 3MP 360 Degree Pan Tilt AI Human and Pet Tracking IR Night Vision Two Way Audio Privacy Mode WiFi 6 IP Camera",
   "16 Colors Water Ripple Projector Dynamic Rotating LED Night Light with Remote Dimming Family Bedroom Romantic Ocean Decor Lamp",
-  "Kawaii Cartoon Game Needy Girl Overdose KAngel Cosplay A P Pink Cat COS Sugar A P Cat Plush Toy For kids Birthday Halloween Gift"
+  "Kawaii Cartoon Game Needy Girl Overdose KAngel Cosplay A P Pink Cat COS Sugar A P Cat Plush Toy For kids Birthday Halloween Gift",
+  "POEDAGAR Luxury Men's Watches Waterproof Luminous Date Week Men Watch Stainless Steel Casual Fashion Quartz Man Wristwatch Reloj"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
