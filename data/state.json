@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 20
+  "2026-12-02": 21
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -384,6 +384,7 @@
   "energizer aa batteries alkaline": "2026-11-18T17:00:58.235302+00:00",
   "ergonomic memory foam pillow": "2026-11-26T11:17:11.529462+00:00",
   "esr classic hybrid for": "2026-11-26T13:30:56.014257+00:00",
+  "essager w gan charger": "2026-12-02T12:16:47.642762+00:00",
   "essager w usb c": "2026-11-18T15:01:02.608036+00:00",
   "essager w usb type": "2026-11-16T09:01:42.311904+00:00",
   "etenwolf t digital tire": "2026-11-29T18:35:40.496141+00:00",
@@ -1634,7 +1635,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T09:49:08.042761+00:00",
- "last_post_at": "2026-12-02T12:01:01.244080+00:00",
+ "last_post_at": "2026-12-02T12:16:47.642442+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2779,14 +2780,6 @@
    "sid": "pick-1201d-1005008285607100",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005008285607100.html"
-  },
-  {
-   "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-02-14",
-   "store": "ali_coupon",
-   "url": "coupon"
   }
  ],
  "posted": {
@@ -3340,6 +3333,7 @@
   "ali-1005012062436481": "2026-11-25T18:01:06.868045+00:00",
   "ali-1005012108230715": "2026-11-27T09:01:07.069090+00:00",
   "ali-1005012126115972": "2026-11-27T10:05:43.829713+00:00",
+  "ali-1005012150674127": "2026-12-02T12:16:47.617427+00:00",
   "ali-1005012172793474": "2026-11-26T06:15:58.935965+00:00",
   "ali-1005012172855197": "2026-11-29T05:31:05.238341+00:00",
   "ali-1005012218333240": "2026-11-27T17:02:38.848371+00:00",
@@ -3425,8 +3419,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/yoga mat",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -3438,17 +3432,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "fashion",
   "tech",
   "tech",
   "fashion",
   "sport",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "Electro Max Shabbat Slow Cooker 3.5L 6.5L Zomet Certified Ceramic Crock Pot Keep Warm Stainless Steel Israeli Plug 180W 315W for Cholent",
   "Kingston 64GB USB Flash Drive 200MB/",
   "Worx 4V Electric Screwdriver Set WX242/240 Portable Cordless Electric Screwdriver Mini Drill Home Repair Electric Tool",
   "imarku Rolling Knife Sharpener,Magnetic 4-Angle Knife Sharpening Tool,Gift",
@@ -3459,7 +3452,8 @@
   "2.5K Solar Security Camera Wireless Outdoor WiFi Camera Long Standby,24/7 Recording,Color Vision,AI Detection Surveillance Cam",
   "Calvin Klein Women's Monogram Logo Crewneck T-Shirt",
   "Yoga Building Blocks Cubes Pilates Bricks Reinforcement Mats Sports Yoga Supplies Exercise Home Exercise Equipment Fitness Eva",
-  "Electro Max 1200W 30cm Electric Crepe Pancake Maker Non-Stick Surface Wooden Spreader & Spatula Included Temperature Control Griddle Machine for Shakshuka Malawach Pita Tortilla Breakfast"
+  "Electro Max 1200W 30cm Electric Crepe Pancake Maker Non-Stick Surface Wooden Spreader & Spatula Included Temperature Control Griddle Machine for Shakshuka Malawach Pita Tortilla Breakfast",
+  "ESSAGER 65W GaN Charger PD3.0 PPS QC4.0 Fully Compatible for iPhone 17 16 Samsung S26 MacBook Air Huawei Laptop PD Fast Charger"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
