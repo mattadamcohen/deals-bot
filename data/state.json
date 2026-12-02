@@ -835,7 +835,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-2026-11-29-11",
   "focus-2026-11-29-19",
   "focus-2026-11-30-11",
   "focus-2026-11-30-19",
@@ -881,6 +880,7 @@
   "focus-brand-tech-2026-12-01-15",
   "focus-brand-tech-2026-12-01-20",
   "focus-brand-tech-2026-12-02-10",
+  "focus-brand-tech-2026-12-02-15",
   "focus-kitchen-and-home-2026-11-29-16",
   "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
@@ -2844,6 +2844,54 @@
    "sid": "pick-1202-B0CJK2GQ59",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0CJK2GQ59"
+  },
+  {
+   "alt": [],
+   "id": "1005013464233358",
+   "not_before": "2026-12-03T19:30:00+00:00",
+   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05e4\u05d8\u05d5\u05e8 \u05de\u05de\u05e1",
+   "over_cap_ok": true,
+   "ships_il": true,
+   "sid": "pick-ilwh-1005013464233358",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005013464233358.html"
+  },
+  {
+   "alt": [],
+   "id": "1005007805644286",
+   "not_before": "2026-12-04T17:00:00+00:00",
+   "note_he": "\ud83d\udd0c \u05d2\u05e8\u05e1\u05d4 \u05e1\u05d9\u05e0\u05d9\u05ea (\u05ea\u05e7\u05e2 \u05e1\u05d9\u05e0\u05d9, \u05e6\u05e8\u05d9\u05da \u05de\u05ea\u05d0\u05dd \u05dc\u05e9\u05e7\u05e2 \u05d9\u05e9\u05e8\u05d0\u05dc\u05d9)",
+   "over_cap_ok": true,
+   "sid": "pick-1202b-1005007805644286",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005007805644286.html"
+  },
+  {
+   "alt": [],
+   "id": "1005013408734362",
+   "not_before": "2026-12-05T08:00:00+00:00",
+   "note_he": "\ud83d\udd0c \u05d2\u05e8\u05e1\u05d4 \u05e1\u05d9\u05e0\u05d9\u05ea (\u05ea\u05e7\u05e2 \u05e1\u05d9\u05e0\u05d9, \u05e6\u05e8\u05d9\u05da \u05de\u05ea\u05d0\u05dd \u05dc\u05e9\u05e7\u05e2 \u05d9\u05e9\u05e8\u05d0\u05dc\u05d9)",
+   "over_cap_ok": true,
+   "sid": "pick-1202b-1005013408734362",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005013408734362.html"
+  },
+  {
+   "alt": [],
+   "id": "1005006615017276",
+   "not_before": "2026-12-05T10:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1202b-1005006615017276",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005006615017276.html"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-02-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -3598,6 +3646,9 @@
   "pick-1202-B0B8B64PGC",
   "pick-1202-B0CJK2GQ59",
   "pick-1202-B0DK49XB3J",
+  "pick-1202b-1005006615017276",
+  "pick-1202b-1005007805644286",
+  "pick-1202b-1005013408734362",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -3610,6 +3661,7 @@
   "pick-ilwh-1005013457537419",
   "pick-ilwh-1005013462501185",
   "pick-ilwh-1005013463996179",
+  "pick-ilwh-1005013464233358",
   "pick-ilwh-1005013466972216",
   "pick-ilwh-1005013470798592",
   "pick-ilwh-1005013477462727",
