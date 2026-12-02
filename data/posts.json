@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B085DV8T75",
-  "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Shy Marshmallow",
-  "title_he": "Owala FreeSip בקבוק מים מפלדת אל חלד 24 oz Shy Marshmallow",
-  "price": "$29.99",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "154,856",
-  "rank": 2,
-  "source": "bestsellers",
-  "message_id": 1624,
-  "image": "https://m.media-amazon.com/images/I/71mL0rwKWNL._AC_SL1500_.jpg",
-  "variant": 898,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1624,
-   1625
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/46b882f8-b902-497f-a655-9941f582c676/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "category_slug": "kitchen/510136",
-  "category_en": "Kitchen Storage & Organization",
-  "category_he": "אחסון וסידור למטבח",
-  "posted_at": "2026-12-01T16:34:17.973333+00:00"
- },
- {
   "asin": "ali-1005013350295201",
   "title": "COLTURA Shabbat Wall Light Zomet Approved Mechanical Shutter Dimming Bedside Reading Lamp Flexible Gooseneck LED Aluminum Sconce for Bedroom",
   "title_he": "COLTURA שבת אור קיר זומט מאושר תריס מכני עמעום מנורת קריאה ליד המיטה גמיש צוואר אווז LED פמוט אלומיניום לחדר שינה",
@@ -1087,5 +1058,34 @@
   "category_en": "KSP deal",
   "category_he": "דיל KSP",
   "posted_at": "2026-12-02T15:16:05.655477+00:00"
+ },
+ {
+  "asin": "B0D36NXKTB",
+  "title": "Dickies Mens Original 874® Work Pants",
+  "title_he": "מכנסי עבודה של Dickies Mens Original 874®",
+  "price": "$32.94",
+  "was": "",
+  "discount": "",
+  "rating": "4.4",
+  "reviews": "4,253",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1678,
+  "image": "https://m.media-amazon.com/images/I/61N7qODGOdL._AC_SL1500_.jpg",
+  "variant": 515,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1678,
+   1679
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d3d8b6b4-9b65-4ac7-931f-cde0636da75e/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-02T15:31:24.917601+00:00"
  }
 ]

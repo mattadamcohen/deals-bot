@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 30
+  "2026-12-02": 31
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -152,6 +152,7 @@
   "B0GWMM2QRN": "2026-11-24T10:31:25.532727+00:00",
   "B0GWRSTNMJ": "2026-11-24T05:31:38.805664+00:00",
   "B0GX2WYTJL": "2026-11-22T17:16:16.095589+00:00",
+  "B0GY7XWWBL": "2026-12-02T15:31:24.920115+00:00",
   "B0GYPPKBF3": "2026-12-01T05:04:33.534055+00:00",
   "B0GYPX7F13": "2026-11-29T14:31:08.774976+00:00",
   "B0GYRKHXQL": "2026-11-22T09:45:59.095917+00:00",
@@ -355,6 +356,7 @@
   "denokin portable espresso coffee": "2026-11-21T06:01:01.176222+00:00",
   "dewalt wireless brushless high-power": "2026-11-29T20:31:02.589218+00:00",
   "dickies loose fit double": "2026-11-25T19:46:12.927002+00:00",
+  "dickies original work pants": "2026-12-02T15:31:24.920121+00:00",
   "diesel double down silicone": "2026-11-30T09:01:02.054858+00:00",
   "digital camera p vedio": "2026-11-25T14:30:58.408646+00:00",
   "digital camera photography instant": "2026-11-18T07:30:53.023442+00:00",
@@ -1645,7 +1647,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T14:20:31.348859+00:00",
- "last_post_at": "2026-12-02T15:16:05.657317+00:00",
+ "last_post_at": "2026-12-02T15:31:24.919725+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2959,14 +2961,6 @@
    "title": "\u05e4\u05dc\u05e1 \u05dc\u05d9\u05d9\u05d6\u05e8 \u05e7\u05d5\u05d5\u05d9 \u05d0\u05d3\u05d5\u05dd Kapro Prolaser Plus 872R",
    "url": "https://ksp.co.il/web/item/515724",
    "was": 399
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-02-17",
-   "store": "amazon_focus",
-   "url": "focus"
   }
  ],
  "posted": {
@@ -3114,6 +3108,7 @@
   "B0D2TPRBSF": "2026-11-30T07:30:54.482432+00:00",
   "B0D2ZWXRT7": "2026-11-27T16:00:59.500528+00:00",
   "B0D3692N4F": "2026-11-25T19:46:12.908778+00:00",
+  "B0D36NXKTB": "2026-12-02T15:31:24.852154+00:00",
   "B0D4215HCX": "2026-11-26T11:01:02.567115+00:00",
   "B0D5ZN2YL8": "2026-11-29T14:31:08.774981+00:00",
   "B0D6BH6RXN": "2026-11-29T13:01:29.042453+00:00",
@@ -3614,8 +3609,8 @@
   "ksp-494925": "2026-12-02T15:16:05.615585+00:00"
  },
  "recent_categories": [
-  "home-garden/1063278",
   "beauty/11057241",
+  "pick",
   "pick",
   "pick"
  ],
@@ -3628,17 +3623,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "home",
   "sport",
   "kids",
   "tech",
   "home",
   "beauty",
   "other",
-  "other"
+  "other",
+  "fashion"
  ],
  "recent_titles": [
-  "Yoga Building Blocks Cubes Pilates Bricks Reinforcement Mats Sports Yoga Supplies Exercise Home Exercise Equipment Fitness Eva",
   "Electro Max 1200W 30cm Electric Crepe Pancake Maker Non-Stick Surface Wooden Spreader & Spatula Included Temperature Control Griddle Machine for Shakshuka Malawach Pita Tortilla Breakfast",
   "ESSAGER 65W GaN Charger PD3.0 PPS QC4.0 Fully Compatible for iPhone 17 16 Samsung S26 MacBook Air Huawei Laptop PD Fast Charger",
   "Essager Power Bank 20000mAh Portable PD 65W Fast Charging Mobile Phone External Battery Powerbank For IPhone18 17 16 Laptop Mac",
@@ -3649,7 +3643,8 @@
   "OLANLY Bathroom Rugs Mat 30x20, Extra Soft Absorbent Microfiber Bath Rugs",
   "Wavytalk Blown Away Ionic Hair Dryer with Diffuser for Curly Hair",
   "Electro Max 2400W Electric Steam Iron with 300ml Tank, Turbo Steam Function, Ceramic Soleplate for Horizontal Ironing",
-  "\u05e9\u05e2\u05d5\u05df \u05d7\u05db\u05dd \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd 4G \u05e2\u05dd \u05e1\u05d9\u05dd \u05de\u05d5\u05d1\u05e0\u05d4 Kidiwatch 360, \u05db\u05d7\u05d5\u05dc"
+  "\u05e9\u05e2\u05d5\u05df \u05d7\u05db\u05dd \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd 4G \u05e2\u05dd \u05e1\u05d9\u05dd \u05de\u05d5\u05d1\u05e0\u05d4 Kidiwatch 360, \u05db\u05d7\u05d5\u05dc",
+  "Dickies Mens Original 874\u00ae Work Pants"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3780,6 +3775,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 4,
  "tg_offset": 260136340
 }
