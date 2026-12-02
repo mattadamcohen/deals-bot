@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T19:40:00.497036+00:00",
+ "generated_at": "2026-12-02T19:58:57.484850+00:00",
  "telegram": {
-  "subscribers": 97,
+  "subscribers": 109,
   "subs_history": [
    {
     "date": "2026-12-01",
     "subs": 97
+   },
+   {
+    "date": "2026-12-02",
+    "subs": 109
    }
   ],
   "giveaway_entries": 99,
@@ -68,7 +72,7 @@
   "winner_chosen": true
  },
  "posts": {
-  "total": 590,
+  "total": 638,
   "by_day": [
    [
     "2026-11-14",
@@ -100,7 +104,7 @@
    ],
    [
     "2026-11-21",
-    30
+    29
    ],
    [
     "2026-11-22",
@@ -140,39 +144,44 @@
    ],
    [
     "2026-12-01",
-    37
+    43
+   ],
+   [
+    "2026-12-02",
+    43
    ]
   ],
   "by_store": {
-   "aliexpress": 370,
-   "amazon": 220
+   "aliexpress": 399,
+   "amazon": 235,
+   "ksp": 4
   },
   "by_theme": {
-   "tech": 137,
-   "home": 100,
-   "kids": 93,
-   "fashion": 76,
-   "other": 57,
-   "kitchen": 44,
-   "beauty": 34,
-   "sport": 29,
-   "car": 20
+   "tech": 147,
+   "home": 107,
+   "kids": 97,
+   "fashion": 83,
+   "other": 67,
+   "kitchen": 47,
+   "beauty": 36,
+   "sport": 32,
+   "car": 22
   },
-  "ships_from_israel": 8,
+  "ships_from_israel": 14,
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 265,
-  "posts": 61
+  "followers": 266,
+  "posts": 63
  },
  "aliexpress": {
-  "items": 19,
-  "sales": 140.86,
-  "commission": 7.65,
+  "items": 26,
+  "sales": 206.93,
+  "commission": 12.03,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Payment Completed": 19,
+   "Payment Completed": 26,
    "Invalid": 2
   },
   "by_day": [
@@ -208,9 +217,9 @@
    ],
    [
     "2026-12-01",
-    1,
-    3.96,
-    0.27
+    8,
+    70.03,
+    4.65
    ]
   ],
   "orders": [
@@ -353,6 +362,55 @@
     "sale": 6.67,
     "commission": 0.46,
     "title": "36 Sheets Kids Paper Airplane Origami Kit STEM Educational D"
+   },
+   {
+    "date": "2026-12-01",
+    "status": "Payment Completed",
+    "sale": 3.48,
+    "commission": 0.03,
+    "title": "1/5 PCS Self Locking Fluorescent Steel Tape Measure High-Pre"
+   },
+   {
+    "date": "2026-12-01",
+    "status": "Payment Completed",
+    "sale": 4.4,
+    "commission": 0.3,
+    "title": "Sexy Lingerie Women Crotchless Sleepwear Pajamas Lace Night "
+   },
+   {
+    "date": "2026-12-01",
+    "status": "Payment Completed",
+    "sale": 9.31,
+    "commission": 0.65,
+    "title": "Tuya WiFi Switch Garage Door Controller Smart Door Opener Wo"
+   },
+   {
+    "date": "2026-12-01",
+    "status": "Payment Completed",
+    "sale": 4.23,
+    "commission": 0.29,
+    "title": "Barbecue Grill BBQ Brush Clean Tool Grill Accessories Stainl"
+   },
+   {
+    "date": "2026-12-01",
+    "status": "Payment Completed",
+    "sale": 21.15,
+    "commission": 1.48,
+    "title": "LED PIR Motion Sensor Floodlight Outdoor Wall Light AC220V 5"
+   },
+   {
+    "date": "2026-12-01",
+    "status": "Payment Completed",
+    "sale": 17.41,
+    "commission": 1.21,
+    "title": "Genuine Makita LXT Lithium-Ion Battery BL1850 BL1860B 18V 5."
+   },
+   {
+    "date": "2026-12-01",
+    "status": "Payment Completed",
+    "sale": 6.09,
+    "commission": 0.42,
+    "title": "Women Lingerie Set Lace Embroidery Push Up Bra Panties Sets "
    },
    {
     "date": "2026-12-01",
