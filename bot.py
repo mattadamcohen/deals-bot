@@ -1464,8 +1464,20 @@ def coupon_deal(st):
             cands.append(p)
         if len(cands) >= 8:
             break
+    if len(cands) < 3:  # codes are rare on the hot list: also scan a few regular searches
+        qs = [q["q"] if isinstance(q, dict) else q for q in CONFIG.get("ali_queries", [])]
+        for q in random.sample(qs, min(12, len(qs))):
+            try:
+                prods = aliexpress.search(keywords=q, page_size=50)
+            except Exception:
+                continue
+            for p in prods:
+                key = f"ali-{p.get('product_id')}"
+                if p.get("promotion_link") and ali_ok(p) and ali_coupon(p) and not (
+                        st.get("posted", {}).get(key) and is_recent(st["posted"][key], CONFIG.get("repost_after_days", 7))):
+                    cands.append(p)
     if not cands:
-        log("  coupon deal: no hot product with a valid code right now")
+        log("  coupon deal: no product with a valid code right now")
         return None
     # best value: biggest code relative to price, then popularity
     cands.sort(key=lambda p: -(ali_coupon(p)["off"] / max(money(p.get("target_sale_price")), 1)) * (1 + int(p.get("lastest_volume") or 0) / 5000))
