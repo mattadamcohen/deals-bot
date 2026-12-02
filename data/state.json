@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 8
+  "2026-12-02": 9
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -371,6 +371,7 @@
   "electric toothbrush rotary rechargeable": "2026-11-27T12:01:43.502801+00:00",
   "electric vacuum pump": "2026-11-25T16:32:45.136271+00:00",
   "electric window cleaning robot": "2026-11-30T16:12:21.057783+00:00",
+  "electro max shabbat slow": "2026-12-02T08:01:30.837470+00:00",
   "electro max w carbon": "2026-12-01T12:05:36.546044+00:00",
   "elegoo matte pla filament": "2026-11-30T09:16:42.890394+00:00",
   "energizer aa and aaa": "2026-11-22T05:04:10.388173+00:00",
@@ -819,7 +820,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-2026-11-26-11",
   "focus-2026-11-26-19",
   "focus-2026-11-27-11",
   "focus-2026-11-27-19",
@@ -867,6 +867,7 @@
   "focus-brand-tech-2026-12-01-10",
   "focus-brand-tech-2026-12-01-15",
   "focus-brand-tech-2026-12-01-20",
+  "focus-brand-tech-2026-12-02-10",
   "focus-kitchen-and-home-2026-11-29-16",
   "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
@@ -1620,7 +1621,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T05:19:21.479861+00:00",
- "last_post_at": "2026-12-02T07:46:02.669414+00:00",
+ "last_post_at": "2026-12-02T08:01:30.837126+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2543,19 +2544,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-02T08:00:00+00:00",
-   "id": "1005010206476028",
-   "not_before": "2026-12-02T08:00:00+00:00",
-   "note_en": "\ud83d\udce6 Ships from an Israel warehouse \u00b7 no import tax",
-   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05d1\u05dc\u05d9 \u05de\u05db\u05e1",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-ilwh-1005010206476028",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005010206476028.html"
-  },
-  {
-   "alt": [],
    "at": "2026-12-02T10:00:00+00:00",
    "id": "1005013522495896",
    "not_before": "2026-12-02T10:00:00+00:00",
@@ -2816,6 +2804,14 @@
    "sid": "pick-1201d-1005008285607100",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005008285607100.html"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-02-10",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3284,6 +3280,7 @@
   "ali-1005010154988579": "2026-11-27T08:02:08.039142+00:00",
   "ali-1005010155346114": "2026-12-01T19:30:57.479381+00:00",
   "ali-1005010201234119": "2026-12-01T09:46:16.891783+00:00",
+  "ali-1005010206476028": "2026-12-02T08:01:30.747140+00:00",
   "ali-1005010228829507": "2026-11-30T06:01:09.265419+00:00",
   "ali-1005010253550400": "2026-11-15T18:13:55.576662+00:00",
   "ali-1005010264262081": "2026-11-30T16:12:21.008946+00:00",
@@ -3443,9 +3440,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/car vacuum cleaner",
-  "aliexpress/smart watch"
+  "aliexpress/smart watch",
+  "pick"
  ],
  "recent_groups": [
   "home-garden",
@@ -3456,17 +3453,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "beauty",
   "tech",
   "home",
   "kids",
   "fashion",
   "other",
   "car",
-  "tech"
+  "tech",
+  "kitchen"
  ],
  "recent_titles": [
-  "Extendable Magnetic Flashlight Magnet Pickup Tool,Stocking Stuffers for Men",
   "Mini Electric Handheld Milk Frother Electric Blender with USB Electrical Maker Whisk Mixer for Milk Frother Cappuccino",
   "Tommy Hilfiger Men's Down Alternative Hooded Puffer Jacket (Standard and Big & Tall)",
   "Christmas Dumpling Advent Calendar 24Pcs Mini Squishy Toys Countdown Blind Box Cute Stress Relief Squeeze Toy Xmas Surprise Gift",
@@ -3477,7 +3473,8 @@
   "POEDAGAR Luxury Men's Watches Waterproof Luminous Date Week Men Watch Stainless Steel Casual Fashion Quartz Man Wristwatch Reloj",
   "Calvin Klein Women's Monogram Logo Jersey Boxy Tee",
   "Xiaomi MIJIA Wireless Car Vacuum Cleaner 21kPa Suction Type-C Fast Charge 150mL Dust Cup 2400mAh Battery for Home Use",
-  "2026 New Classic Smart Watch Men Women HD Screen Bluetooth Call Sleep Monitoring GPS Tracker IP68 Waterproof Sports Smartwatch"
+  "2026 New Classic Smart Watch Men Women HD Screen Bluetooth Call Sleep Monitoring GPS Tracker IP68 Waterproof Sports Smartwatch",
+  "Electro Max Shabbat Slow Cooker 3.5L 6.5L Zomet Certified Ceramic Crock Pot Keep Warm Stainless Steel Israeli Plug 180W 315W for Cholent"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3590,5 +3587,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136327
+ "tg_offset": 260136328
 }
