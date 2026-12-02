@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B07RMBH84V",
-  "title": "Tommy Hilfiger Men's Down Alternative Hooded Puffer Jacket (Standard and Big & Tall)",
-  "title_he": "מעיל פוך אלטרנטיבי לגברים של טומי הילפיגר (סטנדרטי וגדול וגבוה)",
-  "price": "$103.45",
-  "was": "",
-  "discount": "",
-  "rating": "4.5",
-  "reviews": "9,825",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1636,
-  "image": "https://m.media-amazon.com/images/I/81viW1U3WFL._AC_SL1500_.jpg",
-  "variant": 992,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1636,
-   1637
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/6cc263f1-57c0-4857-bcdd-b5e69f871460.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-01T20:16:07.799868+00:00"
- },
- {
   "asin": "ali-1005013204118021",
   "title": "Christmas Dumpling Advent Calendar 24Pcs Mini Squishy Toys Countdown Blind Box Cute Stress Relief Squeeze Toy Xmas Surprise Gift",
   "title_he": "כופתאות לוח שנה 24 יחידות מיני צעצועי ספירה לאחור עיוורת קופסה עיוורת חמוד הפגת מתחים מתנת הפתעה צעצוע לחיצה",
@@ -1084,5 +1055,31 @@
   "category_en": "KSP deal",
   "category_he": "דיל KSP",
   "posted_at": "2026-12-02T17:30:50.896128+00:00"
+ },
+ {
+  "asin": "ali-1005008159200887",
+  "title": "THURAM Outdoor Tactical Bag Backpack Sport Bag Pack Sling Shoulder Backpack for Every Day Carry",
+  "title_he": "THURAM Outdoor Tactical Bag תרמיל תיק ספורט חבילת Sling כתף תרמיל לכל יום נשיאה",
+  "price": "$13.51",
+  "was": "$32.34",
+  "discount": "58%",
+  "rating": "96.1%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 1689,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa80044cfb9c641bb89997468ca6689e6J.jpg",
+  "variant": 568,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mM0FisRwoIatlDhNxbutorDlVvpCxMC9sUWK0PZUGocfnQHBJP6ZLwdtj4GluorGR4qJ3ULwC0rUVBaV64XVUQoEsAyPPsWF42hdm6te9oyI7yGW3EqzbYCPrKd5Ak6ZWhVA0DKYqZgs24D2odOtp81GbUAYnKwQhKaQR2gEIJFCiSFfc118Xb2WfF8U7meAURi3Xj3rvRiRoM6cvcJIscNMGryH6ryetknGCizWH2SAoHH8VmXIE9FnAQPqKTmn9V9vYW4y2WMz1rP8ECVF0cxKh8mPpENqZM7eUnRO2DBXKnOmIiLDlbqqv80fSf3syiu7QSB52PYYBpdb71ECO3WHWZZl4aFPSOmH9ZkA93dAhnp5gh1lu5wLbaGC1acr3hWxDBAWyVkIYaJuh3faaKFST9HaZCWLXpaEAzwC7WeK8zirYP3TbTfkDK3bgVwG3vwtZ59Ra49SXMCZRwD3YYNGgBc9790ANIzwdLRIL4NhIzK5yqXJyHf6Kk6SUvYc9onDHD6THQxu3dob9o39DiOudfi9Zqs3ioAb1VYjgmmT7YmhMAQf25o5Ut0wNNTP72cLdPUcasmaiyXvKaiCNq9yXxPeZWQFazfcas2Ou3fwroG4lOyoqOZgcLdNciroZuyrd0QZ0JfxqHpC1DapmJTh1KPoV63HlsQuRw4uA3RbcG82FbZwOBe4jWkjIZsmXyWIWRPsQNTDq",
+  "sold": "1,000",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "category_slug": "aliexpress/backpack",
+  "category_en": "Bags",
+  "category_he": "תיקים",
+  "posted_at": "2026-12-02T17:46:56.636900+00:00"
  }
 ]

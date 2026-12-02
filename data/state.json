@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 38
+  "2026-12-02": 39
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -760,6 +760,7 @@
   "thermos funtainer water bottle": "2026-11-29T14:31:08.774979+00:00",
   "thicken camping mat inflatable": "2026-11-29T05:31:05.288848+00:00",
   "thinkrider training mat yoga": "2026-11-27T08:31:00.977436+00:00",
+  "thuram outdoor tactical bag": "2026-12-02T17:46:56.639388+00:00",
   "timemore basic mirror pour": "2026-11-23T17:46:20.002492+00:00",
   "tnce tuya wifi zigbee": "2026-11-27T07:15:48.525966+00:00",
   "tommy hilfiger classic zip": "2026-11-26T11:31:29.677543+00:00",
@@ -1656,7 +1657,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T14:20:31.348859+00:00",
- "last_post_at": "2026-12-02T17:30:50.897583+00:00",
+ "last_post_at": "2026-12-02T17:46:56.639246+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2966,14 +2967,6 @@
    "sid": "pick-1202c-B0D8JDPKKS",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0D8JDPKKS"
-  },
-  {
-   "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-02-19",
-   "store": "amazon_focus",
-   "url": "focus"
   }
  ],
  "posted": {
@@ -3370,6 +3363,7 @@
   "ali-1005008129487750": "2026-11-23T05:00:55.466868+00:00",
   "ali-1005008135475553": "2026-11-29T09:02:34.103579+00:00",
   "ali-1005008144823603": "2026-11-22T16:46:12.818000+00:00",
+  "ali-1005008159200887": "2026-12-02T17:46:56.141065+00:00",
   "ali-1005008226452050": "2026-11-21T05:31:25.446745+00:00",
   "ali-1005008299487606": "2026-12-01T12:30:59.471051+00:00",
   "ali-1005008352874066": "2026-11-27T14:31:00.338732+00:00",
@@ -3632,7 +3626,7 @@
   "pick",
   "pick",
   "pick",
-  "pick"
+  "aliexpress/backpack"
  ],
  "recent_groups": [
   "kitchen",
@@ -3643,17 +3637,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "kids",
   "other",
   "tech",
   "other",
   "home",
-  "other"
+  "other",
+  "fashion"
  ],
  "recent_titles": [
-  "OLANLY Bathroom Rugs Mat 30x20, Extra Soft Absorbent Microfiber Bath Rugs",
   "Wavytalk Blown Away Ionic Hair Dryer with Diffuser for Curly Hair",
   "Electro Max 2400W Electric Steam Iron with 300ml Tank, Turbo Steam Function, Ceramic Soleplate for Horizontal Ironing",
   "\u05e9\u05e2\u05d5\u05df \u05d7\u05db\u05dd \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd 4G \u05e2\u05dd \u05e1\u05d9\u05dd \u05de\u05d5\u05d1\u05e0\u05d4 Kidiwatch 360, \u05db\u05d7\u05d5\u05dc",
@@ -3664,7 +3657,8 @@
   "ASOMETECH 300W GaN USB Charger LED Display Retractable Type C Cable 100W 65W PD3.0 PPS Fast Charger Station For Macbook Samsung",
   "Hanes Men's Undershirt Crewneck 5-Pack\u2014 Midweight T-Shirts",
   "New MIJIA Handheld Garment Steamer 2 Iron Home Electric Steam Cleaner Portable Foldable Mite Removal Flat Ironing Machine",
-  "\u05e1\u05d8 \u05e1\u05db\u05d9\u05df \u05e9\u05e3 21 \u05e1\"\u05de \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d1\u05d9\u05ea Berox"
+  "\u05e1\u05d8 \u05e1\u05db\u05d9\u05df \u05e9\u05e3 21 \u05e1\"\u05de \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d1\u05d9\u05ea Berox",
+  "THURAM Outdoor Tactical Bag Backpack Sport Bag Pack Sling Shoulder Backpack for Every Day Carry"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3801,6 +3795,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 9,
+ "since_ali": 0,
  "tg_offset": 260136340
 }
