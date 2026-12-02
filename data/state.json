@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 27
+  "2026-12-02": 28
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -144,6 +144,7 @@
   "B0GN4Y9MPY": "2026-11-30T10:01:35.586844+00:00",
   "B0GR2L13SV": "2026-11-30T12:05:04.311093+00:00",
   "B0GR574X4L": "2026-11-25T19:46:12.926997+00:00",
+  "B0GS1X69LD": "2026-12-02T14:45:51.490985+00:00",
   "B0GTY387C2": "2026-11-26T07:01:06.810501+00:00",
   "B0GVL5W1BZ": "2026-11-24T15:30:55.738330+00:00",
   "B0GW2XT1FF": "2026-11-29T10:15:52.669441+00:00",
@@ -804,6 +805,7 @@
   "warming mat for food": "2026-11-22T10:49:03.022909+00:00",
   "watch with second hand": "2026-11-29T14:31:08.775016+00:00",
   "watches sports outdoor waterproof": "2026-11-20T14:01:00.196002+00:00",
+  "wavytalk blown away ionic": "2026-12-02T14:45:51.490992+00:00",
   "wiholl fall outfits for": "2026-11-20T16:34:31.176218+00:00",
   "windproof travel umbrella": "2026-11-14T16:08:08.123121+00:00",
   "wireless peak car jump": "2026-11-23T20:01:08.097656+00:00",
@@ -1642,7 +1644,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T14:20:31.348859+00:00",
- "last_post_at": "2026-12-02T14:20:38.752981+00:00",
+ "last_post_at": "2026-12-02T14:45:51.490816+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2994,6 +2996,7 @@
   "B0C3FTCYZL": "2026-11-19T08:31:27.582391+00:00",
   "B0C3V7VTT7": "2026-11-22T11:46:07.952193+00:00",
   "B0C54ZH8WW": "2026-11-24T14:15:43.224739+00:00",
+  "B0C5R836QJ": "2026-12-02T14:45:51.468184+00:00",
   "B0C65S55Q2": "2026-11-22T06:08:59.385292+00:00",
   "B0C69HB8PM": "2026-11-23T14:05:33.168579+00:00",
   "B0C7ZBNWL5": "2026-11-22T16:31:06.474029+00:00",
@@ -3522,31 +3525,30 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/kids toys",
   "pick",
-  "home-garden/1063278"
+  "home-garden/1063278",
+  "beauty/11057241"
  ],
  "recent_groups": [
-  "toys-and-games",
   "kitchen",
   "hi",
   "beauty",
   "fashion",
-  "home-garden"
+  "home-garden",
+  "beauty"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "tech",
   "home",
   "sport",
   "kids",
   "tech",
-  "home"
+  "home",
+  "beauty"
  ],
  "recent_titles": [
-  "FANTECH NOVA IID WGP16D Wireless Game Controller for PS5 Hall Joystick and Trigger Built-in Gyro Sensor and Speaker Gamepad",
   "2.5K Solar Security Camera Wireless Outdoor WiFi Camera Long Standby,24/7 Recording,Color Vision,AI Detection Surveillance Cam",
   "Calvin Klein Women's Monogram Logo Crewneck T-Shirt",
   "Yoga Building Blocks Cubes Pilates Bricks Reinforcement Mats Sports Yoga Supplies Exercise Home Exercise Equipment Fitness Eva",
@@ -3557,7 +3559,8 @@
   "Portable Air Pump Wireless Car Tire Inflator Electric Air Compressor LCD Display Air Injector for Bike Car Motorcycle Tyre Ball",
   "Kids Vacuum Cleaner Toy Electric Realistic Pretend Play Housekeeping Cleaning Set for Toddlers Educational Gift for Boys Girls",
   "eufy Security Indoor Cam C220 2K Resolution Security Camera with 360\u00b0 PTZ Plug-In Security Indoor Camera with Wi-Fi Human",
-  "OLANLY Bathroom Rugs Mat 30x20, Extra Soft Absorbent Microfiber Bath Rugs"
+  "OLANLY Bathroom Rugs Mat 30x20, Extra Soft Absorbent Microfiber Bath Rugs",
+  "Wavytalk Blown Away Ionic Hair Dryer with Diffuser for Curly Hair"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3680,6 +3683,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260136339
 }
