@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 35
+  "2026-12-02": 36
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -144,6 +144,7 @@
   "B0GK8GWZ86": "2026-11-18T05:34:41.618296+00:00",
   "B0GN4Y9MPY": "2026-11-30T10:01:35.586844+00:00",
   "B0GR2L13SV": "2026-11-30T12:05:04.311093+00:00",
+  "B0GR4GWXVW": "2026-12-02T16:46:46.805122+00:00",
   "B0GR574X4L": "2026-11-25T19:46:12.926997+00:00",
   "B0GS1X69LD": "2026-12-02T14:45:51.490985+00:00",
   "B0GTY387C2": "2026-11-26T07:01:06.810501+00:00",
@@ -451,6 +452,7 @@
   "guess loven sneaker": "2026-11-28T16:04:35.411122+00:00",
   "hair gem stamper kit": "2026-11-29T10:01:03.483728+00:00",
   "hanes beefy-t cotton crewneck": "2026-11-17T06:01:17.389969+00:00",
+  "hanes undershirt crewneck pack": "2026-12-02T16:46:46.805126+00:00",
   "happy nuts comfort cream": "2026-11-25T16:45:53.588879+00:00",
   "hat storage box for": "2026-11-30T16:05:11.825286+00:00",
   "haylou watch s gps": "2026-11-26T06:15:58.985706+00:00",
@@ -1652,7 +1654,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T14:20:31.348859+00:00",
- "last_post_at": "2026-12-02T16:30:54.470925+00:00",
+ "last_post_at": "2026-12-02T16:46:46.804865+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2948,14 +2950,6 @@
    "title": "\u05e4\u05dc\u05e1 \u05dc\u05d9\u05d9\u05d6\u05e8 \u05e7\u05d5\u05d5\u05d9 \u05d0\u05d3\u05d5\u05dd Kapro Prolaser Plus 872R",
    "url": "https://ksp.co.il/web/item/515724",
    "was": 399
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-02-18",
-   "store": "amazon_focus",
-   "url": "focus"
   }
  ],
  "posted": {
@@ -3179,6 +3173,7 @@
   "B0GHMZXX8Y": "2026-11-21T16:01:21.144762+00:00",
   "B0GMWYYRQL": "2026-11-28T14:31:38.998016+00:00",
   "B0GN93PVYX": "2026-11-29T10:15:52.620945+00:00",
+  "B0GQVL33CS": "2026-12-02T16:46:46.748821+00:00",
   "B0GTFH1DNL": "2026-11-23T08:31:07.168583+00:00",
   "B0GVVVRP4W": "2026-11-28T15:01:17.845345+00:00",
   "B0GYRPLKQ9": "2026-11-22T09:45:59.050772+00:00",
@@ -3622,17 +3617,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "beauty",
   "other",
   "other",
   "fashion",
   "other",
   "kids",
   "other",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Portable Air Pump Wireless Car Tire Inflator Electric Air Compressor LCD Display Air Injector for Bike Car Motorcycle Tyre Ball",
   "Kids Vacuum Cleaner Toy Electric Realistic Pretend Play Housekeeping Cleaning Set for Toddlers Educational Gift for Boys Girls",
   "eufy Security Indoor Cam C220 2K Resolution Security Camera with 360\u00b0 PTZ Plug-In Security Indoor Camera with Wi-Fi Human",
   "OLANLY Bathroom Rugs Mat 30x20, Extra Soft Absorbent Microfiber Bath Rugs",
@@ -3643,7 +3637,8 @@
   "Columbia Men's PFG Bonehead Lea",
   "LEGO Speed Champions 77257 McLaren W1",
   "\u05e7\u05e4\u05d8\u05df \u05e7\u05e8\u05d9\u05d9\u05df: \u05de\u05e0\u05d5\u05e3 \u05e2\u05dc \u05e9\u05dc\u05d8 \u05de\u05d1\u05d9\u05ea Machina",
-  "ASOMETECH 300W GaN USB Charger LED Display Retractable Type C Cable 100W 65W PD3.0 PPS Fast Charger Station For Macbook Samsung"
+  "ASOMETECH 300W GaN USB Charger LED Display Retractable Type C Cable 100W 65W PD3.0 PPS Fast Charger Station For Macbook Samsung",
+  "Hanes Men's Undershirt Crewneck 5-Pack\u2014 Midweight T-Shirts"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3776,6 +3771,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 7,
+ "since_ali": 8,
  "tg_offset": 260136340
 }
