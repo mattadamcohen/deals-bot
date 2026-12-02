@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B093QMCXMM",
-  "title": "New Balance Men's 574 V3 Sneakers",
-  "title_he": "סניקרס ניו באלאנס 574 V3 לגברים",
-  "price": "$74.00",
-  "was": "$99.99",
-  "discount": "26%",
-  "rating": "4.6",
-  "reviews": "14,595",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1622,
-  "image": "https://m.media-amazon.com/images/I/61uqRLMMYyL._AC_SL1500_.jpg",
-  "variant": 843,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1622,
-   1623
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/0f3db1fe-8334-4e05-9046-0ff17b4b20c7/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-01T16:16:22.511670+00:00"
- },
- {
   "asin": "B085DV8T75",
   "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Shy Marshmallow",
   "title_he": "Owala FreeSip בקבוק מים מפלדת אל חלד 24 oz Shy Marshmallow",
@@ -1090,5 +1061,31 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-02T15:00:44.977783+00:00"
+ },
+ {
+  "asin": "ksp-494925",
+  "title": "שעון חכם לילדים 4G עם סים מובנה Kidiwatch 360, כחול",
+  "title_he": "שעון חכם לילדים 4G עם סים מובנה Kidiwatch 360, כחול",
+  "price": "₪149",
+  "was": "₪299",
+  "discount": "50%",
+  "rating": "",
+  "reviews": "",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1677,
+  "image": "https://img.ksp.co.il/item/494925/b_1.jpg",
+  "variant": 329,
+  "store": "ksp",
+  "link": "https://ksp.co.il/appkey/22544/item/494925",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "category_slug": "pick",
+  "category_en": "KSP deal",
+  "category_he": "דיל KSP",
+  "posted_at": "2026-12-02T15:16:05.655477+00:00"
  }
 ]

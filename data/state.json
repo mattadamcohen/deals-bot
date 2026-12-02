@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 29
+  "2026-12-02": 30
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -425,6 +425,7 @@
   "full body solid silicone": "2026-11-29T12:30:57.087514+00:00",
   "fun boomerang for": "2026-11-24T10:01:08.455492+00:00",
   "g free yoga pants": "2026-11-22T16:31:06.510441+00:00",
+  "g kidiwatch": "2026-12-02T15:16:05.657621+00:00",
   "gamepad wireless gaming controller": "2026-11-30T17:46:41.948301+00:00",
   "gamesir nova lite wireless": "2026-11-27T12:46:24.595065+00:00",
   "gamesir x s mobile": "2026-11-17T12:30:56.593447+00:00",
@@ -1644,7 +1645,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T14:20:31.348859+00:00",
- "last_post_at": "2026-12-02T15:00:44.980157+00:00",
+ "last_post_at": "2026-12-02T15:16:05.657317+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2577,20 +2578,6 @@
   "B0HMVWJF3S": "2026-11-26T12:02:28.056150+00:00"
  },
  "pick_queue": [
-  {
-   "desc_he": "\u05d8\u05dc\u05e4\u05d5\u05df \u05e8\u05d0\u05e9\u05d5\u05df \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd: \u05e9\u05d9\u05d7\u05d5\u05ea, \u05de\u05d9\u05e7\u05d5\u05dd \u05d5\u05d0\u05e4\u05dc\u05d9\u05e7\u05e6\u05d9\u05d4 \u05dc\u05d4\u05d5\u05e8\u05d9\u05dd",
-   "id": "494925",
-   "image": "https://img.ksp.co.il/item/494925/b_1.jpg",
-   "not_before": "2026-12-02T14:00:00+00:00",
-   "note_he": "\u2139\ufe0f \u05d4\u05e9\u05d9\u05de\u05d5\u05e9 \u05de\u05d5\u05ea\u05e0\u05d4 \u05d1\u05d7\u05d1\u05d9\u05dc\u05ea \u05e9\u05d9\u05e8\u05d5\u05ea \u05d7\u05d5\u05d3\u05e9\u05d9\u05ea (\u05e0\u05e8\u05db\u05e9\u05ea \u05d1\u05e0\u05e4\u05e8\u05d3)",
-   "over_cap_ok": true,
-   "price": 149,
-   "sid": "pick-ksp-494925-test",
-   "store": "ksp",
-   "title": "\u05e9\u05e2\u05d5\u05df \u05d7\u05db\u05dd \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd 4G \u05e2\u05dd \u05e1\u05d9\u05dd \u05de\u05d5\u05d1\u05e0\u05d4 Kidiwatch 360, \u05db\u05d7\u05d5\u05dc",
-   "url": "https://ksp.co.il/web/item/494925",
-   "was": 299
-  },
   {
    "alt": [],
    "at": "2026-12-02T18:00:00+00:00",
@@ -3623,12 +3610,13 @@
   "ali-32863704575": "2026-11-17T07:31:35.264773+00:00",
   "ali-32878557142": "2026-11-18T11:01:29.110017+00:00",
   "ali-32934943614": "2026-11-16T15:31:30.606871+00:00",
-  "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00"
+  "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00",
+  "ksp-494925": "2026-12-02T15:16:05.615585+00:00"
  },
  "recent_categories": [
-  "pick",
   "home-garden/1063278",
   "beauty/11057241",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -3640,17 +3628,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "sport",
   "kids",
   "tech",
   "home",
   "beauty",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "Calvin Klein Women's Monogram Logo Crewneck T-Shirt",
   "Yoga Building Blocks Cubes Pilates Bricks Reinforcement Mats Sports Yoga Supplies Exercise Home Exercise Equipment Fitness Eva",
   "Electro Max 1200W 30cm Electric Crepe Pancake Maker Non-Stick Surface Wooden Spreader & Spatula Included Temperature Control Griddle Machine for Shakshuka Malawach Pita Tortilla Breakfast",
   "ESSAGER 65W GaN Charger PD3.0 PPS QC4.0 Fully Compatible for iPhone 17 16 Samsung S26 MacBook Air Huawei Laptop PD Fast Charger",
@@ -3661,7 +3648,8 @@
   "eufy Security Indoor Cam C220 2K Resolution Security Camera with 360\u00b0 PTZ Plug-In Security Indoor Camera with Wi-Fi Human",
   "OLANLY Bathroom Rugs Mat 30x20, Extra Soft Absorbent Microfiber Bath Rugs",
   "Wavytalk Blown Away Ionic Hair Dryer with Diffuser for Curly Hair",
-  "Electro Max 2400W Electric Steam Iron with 300ml Tank, Turbo Steam Function, Ceramic Soleplate for Horizontal Ironing"
+  "Electro Max 2400W Electric Steam Iron with 300ml Tank, Turbo Steam Function, Ceramic Soleplate for Horizontal Ironing",
+  "\u05e9\u05e2\u05d5\u05df \u05d7\u05db\u05dd \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd 4G \u05e2\u05dd \u05e1\u05d9\u05dd \u05de\u05d5\u05d1\u05e0\u05d4 Kidiwatch 360, \u05db\u05d7\u05d5\u05dc"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3792,6 +3780,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260136339
 }
