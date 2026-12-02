@@ -3489,6 +3489,46 @@
       "not_before": "2026-12-04T11:30:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-1202-B0CJK2GQ59"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005013464233358",
+      "url": "https://www.aliexpress.com/item/1005013464233358.html",
+      "alt": [],
+      "not_before": "2026-12-03T19:30:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ilwh-1005013464233358",
+      "ships_il": true,
+      "note_he": "📦 נשלח ממחסן בישראל · פטור ממס"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005007805644286",
+      "url": "https://www.aliexpress.com/item/1005007805644286.html",
+      "alt": [],
+      "not_before": "2026-12-04T17:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1202b-1005007805644286",
+      "note_he": "🔌 גרסה סינית (תקע סיני, צריך מתאם לשקע ישראלי)"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005013408734362",
+      "url": "https://www.aliexpress.com/item/1005013408734362.html",
+      "alt": [],
+      "not_before": "2026-12-05T08:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1202b-1005013408734362",
+      "note_he": "🔌 גרסה סינית (תקע סיני, צריך מתאם לשקע ישראלי)"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005006615017276",
+      "url": "https://www.aliexpress.com/item/1005006615017276.html",
+      "alt": [],
+      "not_before": "2026-12-05T10:30:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1202b-1005006615017276"
     }
   ],
   "giftbox_alternate": true,
