@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-02": 24
+  "2026-12-02": 25
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -784,6 +784,7 @@
   "usb rechargeable led flashlight": "2026-11-29T12:00:55.785651+00:00",
   "uwant y carpet spot": "2026-12-02T10:05:35.329241+00:00",
   "v v outdoor string": "2026-12-01T14:31:05.513051+00:00",
+  "vacuum cleaner toy electric": "2026-12-02T13:46:28.574302+00:00",
   "vacuum sealed tank coffee": "2026-11-26T15:30:56.024717+00:00",
   "vacuum sealer bags for": "2026-11-27T06:01:05.551693+00:00",
   "vb video baby monitor": "2026-11-17T14:01:29.456823+00:00",
@@ -1638,7 +1639,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-02T09:49:08.042761+00:00",
- "last_post_at": "2026-12-02T13:30:55.189120+00:00",
+ "last_post_at": "2026-12-02T13:46:28.574187+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2877,14 +2878,6 @@
    "sid": "pick-1202b-1005006615017276",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005006615017276.html"
-  },
-  {
-   "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-02-14",
-   "store": "ali_coupon",
-   "url": "coupon"
   }
  ],
  "posted": {
@@ -3350,6 +3343,7 @@
   "ali-1005010037325307": "2026-11-22T13:15:44.525647+00:00",
   "ali-1005010041961832": "2026-11-20T11:00:57.309222+00:00",
   "ali-1005010044157341": "2026-11-22T18:30:59.017288+00:00",
+  "ali-1005010044245184": "2026-12-02T13:46:28.537999+00:00",
   "ali-1005010064173908": "2026-11-22T05:31:18.289285+00:00",
   "ali-1005010088935712": "2026-11-24T11:15:53.864996+00:00",
   "ali-1005010088982420": "2026-11-22T07:15:50.588103+00:00",
@@ -3527,9 +3521,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/tool set home",
-  "pick"
+  "pick",
+  "aliexpress/kids toys"
  ],
  "recent_groups": [
   "beauty",
@@ -3540,17 +3534,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "sport",
   "other",
   "tech",
   "tech",
   "home",
-  "sport"
+  "sport",
+  "kids"
  ],
  "recent_titles": [
-  "EverFoams Womens Fuzzy Open-toe Slippers Memory Foam Indoor House Shoes",
   "Uwant Y100 Carpet Spot Upholstery Cleaner Machine 600W 18kPa Dual Tank",
   "Champion Men's Graphic Short Sleeve T-Shirt, Standard Fit, Classic Script Logo, Midweight 100% Cotton",
   "FANTECH NOVA IID WGP16D Wireless Game Controller for PS5 Hall Joystick and Trigger Built-in Gyro Sensor and Speaker Gamepad",
@@ -3561,7 +3554,8 @@
   "ESSAGER 65W GaN Charger PD3.0 PPS QC4.0 Fully Compatible for iPhone 17 16 Samsung S26 MacBook Air Huawei Laptop PD Fast Charger",
   "Essager Power Bank 20000mAh Portable PD 65W Fast Charging Mobile Phone External Battery Powerbank For IPhone18 17 16 Laptop Mac",
   "Lithium Electric Drill Electric Screwdriver Hand Electric Drill Electric Tool Set Multifunctional Accessory Box Packaging",
-  "Portable Air Pump Wireless Car Tire Inflator Electric Air Compressor LCD Display Air Injector for Bike Car Motorcycle Tyre Ball"
+  "Portable Air Pump Wireless Car Tire Inflator Electric Air Compressor LCD Display Air Injector for Bike Car Motorcycle Tyre Ball",
+  "Kids Vacuum Cleaner Toy Electric Realistic Pretend Play Housekeeping Cleaning Set for Toddlers Educational Gift for Boys Girls"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3685,5 +3679,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136338
+ "tg_offset": 260136339
 }
