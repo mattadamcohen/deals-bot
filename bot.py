@@ -1503,7 +1503,8 @@ def pick_details(pick, amz_factory):
     if pick["store"] == "ksp":  # KSP blocks GitHub's servers, so the pick carries its own data (read in Matt's browser)
         price = float(pick.get("price") or 0)
         was = float(pick.get("was") or 0)
-        info = {"title": pick.get("title") or "", "price": f"₪{price:,.0f}", "was": f"₪{was:,.0f}" if was > price else "",
+        ils = lambda v: f"₪{v:,.0f}" if float(v).is_integer() else f"₪{v:,.1f}"
+        info = {"title": pick.get("title") or "", "price": ils(price), "was": ils(was) if was > price else "",
                 "discount": f"{round(100 * (1 - price / was))}%" if was > price else "", "rating": "", "store": "ksp",
                 "image": pick.get("image") or "", "images": [u for u in [pick.get("image")] if u], "desc_he": pick.get("desc_he") or "",
                 "link": f"https://ksp.co.il/appkey/{CONFIG.get('ksp_aff', '22544')}/item/{pick['id']}", "sold": ""}
