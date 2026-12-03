@@ -3939,6 +3939,15 @@
       "note_he": "📰 לפי מאקו: מהמוצרים הנמכרים ביותר באליאקספרס בבלאק פריידי. בארץ: ₪180 עד ₪290",
       "ships_il": true,
       "not_before": "2026-12-03T17:20:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0HN54M6Y2",
+      "url": "https://www.amazon.com/dp/B0HN54M6Y2",
+      "alt": [],
+      "not_before": "2026-12-04T17:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1203c-B0HN54M6Y2"
     }
   ],
   "giftbox_alternate": true,
