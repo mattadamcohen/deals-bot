@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 39
+  "2026-12-03": 40
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -855,6 +855,7 @@
   "vb video baby monitor": "2026-11-17T14:01:29.456823+00:00",
   "veken non slip rug": "2026-11-14T19:32:53.772708+00:00",
   "vention mah power bank": "2026-11-17T14:31:33.248594+00:00",
+  "vention mah w pd": "2026-12-03T19:16:24.573100+00:00",
   "vgn dragonfly master plus": "2026-11-21T19:30:55.965608+00:00",
   "video baby monitor with": "2026-11-24T11:45:51.546585+00:00",
   "video walkie talkies usb": "2026-11-25T07:00:58.089064+00:00",
@@ -1706,7 +1707,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T13:49:59.376015+00:00",
- "last_post_at": "2026-12-03T19:00:59.633445+00:00",
+ "last_post_at": "2026-12-03T19:16:24.572734+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2712,15 +2713,6 @@
   },
   {
    "alt": [],
-   "id": "1005013468934424",
-   "not_before": "2026-12-03T18:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1202-1005013468934424",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005013468934424.html"
-  },
-  {
-   "alt": [],
    "id": "B0B8B64PGC",
    "not_before": "2026-12-04T07:30:00+00:00",
    "over_cap_ok": true,
@@ -3720,6 +3712,7 @@
   "ali-1005013463996179": "2026-12-01T12:05:36.404031+00:00",
   "ali-1005013466299104": "2026-11-23T05:15:43.432134+00:00",
   "ali-1005013466972216": "2026-12-02T15:00:44.944659+00:00",
+  "ali-1005013468934424": "2026-12-03T19:16:24.497860+00:00",
   "ali-1005013470798592": "2026-12-02T06:01:07.620725+00:00",
   "ali-1005013477462727": "2026-12-03T13:16:13.881470+00:00",
   "ali-1005013479947620": "2026-11-30T16:45:45.147027+00:00",
@@ -3762,15 +3755,14 @@
  "recent_themes": [
   "other",
   "other",
-  "other",
   "home",
   "kids",
   "tech",
   "home",
-  "home"
+  "home",
+  "tech"
  ],
  "recent_titles": [
-  "Sony PlayStation 5 Slim 1TB + \u05e9\u05e0\u05d9 \u05de\u05e9\u05d7\u05e7\u05d9\u05dd: Spider-Man 2 \u05d5-GT7",
   "XTEINK X4 Classic (X4 V2) 4.3\" Magnetic Pocket Ebook Reader Ultra Thin 4.9mm E-paper 920mAh Unlocked Official Global Version",
   "Wrangler Men's Comfort Flex Waist Relaxed Fit Jean",
   "Electro Max 2000W Smart Induction Cooker Ultra Thin Touch Control Electric Hot Plate 10 Power Levels Home Kitchen Countertop Hot Pot Stove 3H Timer Cooktop",
@@ -3781,7 +3773,8 @@
   "New 5 inch Video Baby Monitor with Camera and Audio, 4X Zoom, 22Hrs Battery, 1000ft Range 2-Way Audio Temperature Sensor Lullaby",
   "Xiaomi Self Install Smart Lock No Drill DIY Retrofit Smart Door Lock Matter over Thread WiFi Bluetooth App Remote Unlock Google Voice Control Auto Lock",
   "DIVEDEER Water Spray Window Cleaning Robot Intelligent High-Rise Double-Sided Brushless Motor Glass Cleaner Spray Type",
-  "COLTURA Shabbat Wall Light Zomet Approved Mechanical Shutter Dimming Bedside Reading Lamp Flexible Gooseneck LED Aluminum Sconce for Bedroom"
+  "COLTURA Shabbat Wall Light Zomet Approved Mechanical Shutter Dimming Bedside Reading Lamp Flexible Gooseneck LED Aluminum Sconce for Bedroom",
+  "Vention 50000mAh 65W PD PPS Power Bank Supports Laptop Charging With LED Flashlight Portable External Battery 6-Device Charging"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
