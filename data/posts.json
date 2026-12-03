@@ -1,31 +1,5 @@
 [
  {
-  "asin": "B0G75W32MH",
-  "title": "Calvin Klein Women's Monogram Logo Crewneck T-Shirt",
-  "title_he": "חולצת טריקו עם צווארון צווארון מונוגרמה לנשים של קלווין קליין",
-  "price": "$17.43",
-  "was": "",
-  "discount": "",
-  "rating": "4.7",
-  "reviews": "430",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1662,
-  "image": "https://m.media-amazon.com/images/I/61mscDbAczL._AC_SL1500_.jpg",
-  "variant": 714,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-02T11:16:19.355569+00:00"
- },
- {
   "asin": "ali-1005007791605630",
   "title": "Yoga Building Blocks Cubes Pilates Bricks Reinforcement Mats Sports Yoga Supplies Exercise Home Exercise Equipment Fitness Eva",
   "title_he": "אבני בניין יוגה קוביות פילאטיס לבנים מחצלות חיזוק ציוד יוגה ספורט אימון ביתי ציוד כושר אווה",
@@ -1090,5 +1064,34 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-03T10:01:14.226980+00:00"
+ },
+ {
+  "asin": "B0FDH82B2B",
+  "title": "KitchenAid Universal Tool and Gadget Set, 16-Piece, Mineral Water",
+  "title_he": "סט כלים וגאדג'טים אוניברסליים של KitchenAid, 16 חלקים, מים מינרליים",
+  "price": "$57.00",
+  "was": "",
+  "discount": "",
+  "rating": "4.8",
+  "reviews": "729",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1717,
+  "image": "https://m.media-amazon.com/images/I/61cfvJAV-YL._AC_SL1500_.jpg",
+  "variant": 315,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1717,
+   1718
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/223a79cc-27f1-43bc-a4f1-f150eae77cfa.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-03T10:16:35.530422+00:00"
  }
 ]
