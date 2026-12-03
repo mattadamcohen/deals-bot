@@ -76,6 +76,7 @@ select{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--line);
 .b-store{right:8px}
 .b-store.amazon{background:var(--navy)}.b-store.amazon i{color:var(--amazon);font-style:normal}
 .b-store.aliexpress{background:var(--ali)}
+.b-store.ksp{background:#1e5bff}
 .b-off{left:8px;background:var(--pink)}
 .b-new{left:8px;top:auto;bottom:8px;background:var(--green)}
 .b-il{right:8px;top:auto;bottom:8px;background:#0038b8}
@@ -199,7 +200,7 @@ footer{background:#040b30;color:#9fb4ff}
   <div class="filters">
     <div class="chips" id="cats"></div>
     <div class="row2">
-      <div class="seg" id="stores"><button data-s="all" class="on" data-i="all"></button><button data-s="amazon" data-i="amazon"></button><button data-s="aliexpress" data-i="ali"></button></div>
+      <div class="seg" id="stores"><button data-s="all" class="on" data-i="all"></button><button data-s="amazon" data-i="amazon"></button><button data-s="aliexpress" data-i="ali"></button><button data-s="ksp">KSP</button></div>
       <select id="sort"><option value="new" data-i="s_new"></option><option value="pop" data-i="s_pop"></option><option value="off" data-i="s_off"></option><option value="low" data-i="s_low"></option><option value="high" data-i="s_high"></option></select>
       <button class="fbtn" id="fbtn" type="button"></button>
       <span class="count" id="count"></span>
@@ -251,8 +252,10 @@ const T = {
 };
 const ICONS = {all:"🔥",tech:"🎧",home:"🏠",kitchen:"🍳",kids:"🧸",fashion:"👟",beauty:"💄",sport:"🏕️",car:"🚗",other:"✨"};
 const ORDER = ["all","tech","home","kitchen","kids","fashion","beauty","sport","car","other"];
-const usd = s => parseFloat(String(s||"").replace(/[^0-9.]/g,"")) || 0;
-const ils = s => Math.round(usd(s) * RATE).toLocaleString("en-US");
+const num = s => parseFloat(String(s||"").replace(/[^0-9.]/g,"")) || 0;
+const isILS = s => /₪/.test(String(s||""));  /* KSP prices are already in shekels */
+const usd = s => isILS(s) ? num(s) / RATE : num(s);
+const ils = s => isILS(s) ? num(s).toLocaleString("en-US", {maximumFractionDigits: 1}) : Math.round(num(s) * RATE).toLocaleString("en-US");
 const esc = s => String(s||"").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const NOW = Date.now();
 let state = {cat:"all", store:"all", sort:"new", q:"", lang:"he"};
@@ -329,14 +332,14 @@ function card(p){
     <a class="img" data-gc="${esc(p.store)}-${esc(p.id)}" data-gt="${esc(p.title_en||p.title_he||"")}" href="${esc(p.link)}" target="_blank" rel="noopener sponsored">
       <img src="${esc(p.img)}" alt="${esc(title)}" loading="lazy">
       <button class="fav" type="button" data-fav="${esc(p.id)}" aria-label="favorite">${isFav(p.id)?"❤️":"🤍"}</button>
-      <span class="badge b-store ${p.store}">${p.store==="amazon"?"<i>a</i> Amazon":"AliExpress"}</span>
+      <span class="badge b-store ${p.store}">${p.store==="amazon"?"<i>a</i> Amazon":p.store==="ksp"?"KSP":"AliExpress"}</span>
       ${off>=10?`<span class="badge b-off" dir="ltr">-${off}%</span>`:""}
       ${fresh?`<span class="badge b-new">${t.fresh}</span>`:""}
       ${p.il?`<span class="badge b-il">${t.il}</span>`:""}
     </a>
     <div class="body">
       <div class="t">${esc(title)}</div>
-      <div class="price"><span class="now" dir="ltr">₪${ils(p.price)}</span>${p.was&&usd(p.was)>usd(p.price)?`<span class="was" dir="ltr">₪${ils(p.was)}</span>`:""}<span class="usd" dir="ltr">${esc(p.price)}</span></div>
+      <div class="price"><span class="now" dir="ltr">₪${ils(p.price)}</span>${p.was&&usd(p.was)>usd(p.price)?`<span class="was" dir="ltr">₪${ils(p.was)}</span>`:""}${isILS(p.price)?"":`<span class="usd" dir="ltr">${esc(p.price)}</span>`}</div>
       <div class="meta">${meta.join("")}</div>
       <div class="ship">${t.ship}</div>
       <a class="buy" data-gc="${esc(p.store)}-${esc(p.id)}" data-gt="${esc(p.title_en||p.title_he||"")}" href="${esc(p.link)}" target="_blank" rel="noopener sponsored">${t.buy}</a>
