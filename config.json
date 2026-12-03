@@ -3842,6 +3842,15 @@
       "not_before": "2026-12-04T12:00:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-1203-1005013422308954"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005007010433260",
+      "url": "https://www.aliexpress.com/item/1005007010433260.html",
+      "alt": [],
+      "not_before": "2026-12-06T09:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1203-1005007010433260"
     }
   ],
   "giftbox_alternate": true,
