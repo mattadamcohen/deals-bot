@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 6
+  "2026-12-03": 7
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -87,6 +87,7 @@
   "B0DP4KNGWM": "2026-11-18T14:34:05.411603+00:00",
   "B0DQV9PZ8S": "2026-11-17T18:01:00.469465+00:00",
   "B0DWY189WB": "2026-11-19T14:00:59.709483+00:00",
+  "B0DXC8K1S5": "2026-12-03T07:31:30.484236+00:00",
   "B0DYDC75Z6": "2026-12-01T10:46:14.872444+00:00",
   "B0DYDC96JY": "2026-11-16T18:16:27.065903+00:00",
   "B0DZML2RR7": "2026-11-27T06:31:14.418153+00:00",
@@ -335,6 +336,7 @@
   "colors water ripple projector": "2026-12-02T06:31:09.601803+00:00",
   "coltura shabbat wall light": "2026-12-01T17:01:31.496220+00:00",
   "columbia ascender ii hooded": "2026-11-27T06:31:14.418163+00:00",
+  "columbia ascender softshell jacket": "2026-12-03T07:31:30.484242+00:00",
   "columbia benton springs full": "2026-11-23T07:46:01.761921+00:00",
   "columbia heavenly hooded jacket": "2026-11-30T07:01:47.401980+00:00",
   "columbia pfg bonehead lea": "2026-12-02T15:46:07.882543+00:00",
@@ -1671,7 +1673,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T05:05:24.384340+00:00",
- "last_post_at": "2026-12-03T07:15:54.675307+00:00",
+ "last_post_at": "2026-12-03T07:31:30.483891+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2924,14 +2926,6 @@
    "sid": "pick-1202c-B0D8JDPKKS",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0D8JDPKKS"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-03-9",
-   "store": "amazon_focus",
-   "url": "focus"
   }
  ],
  "posted": {
@@ -3068,6 +3062,7 @@
   "B0CLGNYKFR": "2026-12-02T09:49:13.282820+00:00",
   "B0CLQDBRD2": "2026-11-26T06:01:06.240917+00:00",
   "B0CLR7G8MK": "2026-11-27T06:31:14.399238+00:00",
+  "B0CLRB4QLM": "2026-12-03T07:31:30.464134+00:00",
   "B0CM5FL5DS": "2026-11-30T07:49:01.206718+00:00",
   "B0CMS2FYQT": "2026-11-30T07:01:47.382795+00:00",
   "B0CQ8RSTDW": "2026-11-21T11:30:57.438982+00:00",
@@ -3612,17 +3607,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "kids",
   "other",
   "other",
   "other",
   "tech",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "\u05e1\u05d8 \u05e1\u05db\u05d9\u05df \u05e9\u05e3 21 \u05e1\"\u05de \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d1\u05d9\u05ea Berox",
   "THURAM Outdoor Tactical Bag Backpack Sport Bag Pack Sling Shoulder Backpack for Every Day Carry",
   "Electro Max 2000W Wall Mounted PTC Ceramic Space Heater Remote Control Air Conditioner Style Blower 12H Timer Fast Warm Home Bedroom Winter Stove Safe",
   "Levi's Women's Original Trucker Jacket (Also Available in Plus)",
@@ -3633,7 +3627,8 @@
   "Calvin Klein Women's Floral Knit Short Sleeve Top",
   "\u05e1\u05d8 \u05db\u05dc\u05d9 \u05d1\u05d9\u05e9\u05d5\u05dc 6 \u05d7\u05dc\u05e7\u05d9\u05dd Soltam Clipper, \u05e6\u05d1\u05e2 \u05e9\u05d7\u05d5\u05e8",
   "PAIVIROKU 4-in-1 Car Jump Starter with Air Compressor, 150PSI Tire Inflator, Power Bank",
-  "BM2PRO Dual Car Camera Baby Monitor for 2 Kids"
+  "BM2PRO Dual Car Camera Baby Monitor for 2 Kids",
+  "Columbia Men's Ascender Softshell Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3770,6 +3765,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 4,
  "tg_offset": 260136343
 }

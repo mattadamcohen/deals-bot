@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B09X21BH3P",
-  "title": "Kingston 64GB USB Flash Drive 200MB/",
-  "title_he": "Kingston 64GB USB Flash Drive 200MB",
-  "price": "$99.99",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "14",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1650,
-  "image": "https://m.media-amazon.com/images/I/71WaIDcINxL._AC_SL1500_.jpg",
-  "variant": 536,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1650,
-   1651
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/c0cd43cd-2aa6-45a1-b0cf-a33b16ea97e0.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-02T08:16:46.548290+00:00"
- },
- {
   "asin": "ali-1005008743381509",
   "title": "Worx 4V Electric Screwdriver Set WX242/240 Portable Cordless Electric Screwdriver Mini Drill Home Repair Electric Tool",
   "title_he": "סט מברגים חשמליים של Worx 4V WX242/240 מברג חשמלי נייד אלחוטי מיני מקדחה כלי חשמלי לתיקון ביתי",
@@ -1087,5 +1058,34 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-03T07:15:54.673442+00:00"
+ },
+ {
+  "asin": "B0CLRB4QLM",
+  "title": "Columbia Men's Ascender Softshell Jacket",
+  "title_he": "מעיל גברים Ascender Softshell של קולומביה",
+  "price": "$74.99",
+  "was": "$125.00",
+  "discount": "40%",
+  "rating": "4.7",
+  "reviews": "1,801",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1704,
+  "image": "https://m.media-amazon.com/images/I/61trWp7GqWL._AC_SL1500_.jpg",
+  "variant": 127,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1704,
+   1705
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/2575df7c-3125-4cf1-adc0-f1a70b070b89/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-03T07:31:30.481821+00:00"
  }
 ]
