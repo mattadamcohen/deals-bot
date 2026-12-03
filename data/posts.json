@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B0D36NXKTB",
-  "title": "Dickies Mens Original 874® Work Pants",
-  "title_he": "מכנסי עבודה של Dickies Mens Original 874®",
-  "price": "$32.94",
-  "was": "",
-  "discount": "",
-  "rating": "4.4",
-  "reviews": "4,253",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1678,
-  "image": "https://m.media-amazon.com/images/I/61N7qODGOdL._AC_SL1500_.jpg",
-  "variant": 515,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1678,
-   1679
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d3d8b6b4-9b65-4ac7-931f-cde0636da75e/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-02T15:31:24.917601+00:00"
- },
- {
   "asin": "B0DK49XB3J",
   "title": "Columbia Men's PFG Bonehead Lea",
   "title_he": "קולומביה גברים PFG Bonehead Lea",
@@ -1092,5 +1063,31 @@
   "category_en": "Kitchen",
   "category_he": "מטבח",
   "posted_at": "2026-12-03T14:17:30.269286+00:00"
+ },
+ {
+  "asin": "ksp-516379",
+  "title": "Sony PlayStation 5 Slim 1TB + שני משחקים: Spider-Man 2 ו-GT7",
+  "title_he": "Sony PlayStation 5 Slim 1TB + שני משחקים: Spider-Man 2 ו-GT7",
+  "price": "₪3,199",
+  "was": "",
+  "discount": "",
+  "rating": "",
+  "reviews": "",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1739,
+  "image": "https://img.ksp.co.il/item/516379/b_1.jpg",
+  "variant": 108,
+  "store": "ksp",
+  "link": "https://ksp.co.il/appkey/22544/item/516379",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "category_slug": "pick",
+  "category_en": "KSP deal",
+  "category_he": "דיל KSP",
+  "posted_at": "2026-12-03T15:01:04.083074+00:00"
  }
 ]
