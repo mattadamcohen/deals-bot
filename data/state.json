@@ -967,7 +967,7 @@
   },
   "1018598077": {
    "at": "2026-11-26T12:30:56.970401+00:00",
-   "name": "אחינועם",
+   "name": "\u05d0\u05d7\u05d9\u05e0\u05d5\u05e2\u05dd",
    "username": "",
    "via": "join"
   },
@@ -985,7 +985,7 @@
   },
   "1092102856": {
    "at": "2026-11-26T19:00:51.650930+00:00",
-   "name": "יהודה",
+   "name": "\u05d9\u05d4\u05d5\u05d3\u05d4",
    "username": "urienet",
    "via": "join"
   },
@@ -997,7 +997,7 @@
   },
   "1132978336": {
    "at": "2026-11-27T14:45:44.916321+00:00",
-   "name": "☃️",
+   "name": "\u2603\ufe0f",
    "username": "",
    "via": "join"
   },
@@ -1033,7 +1033,7 @@
   },
   "1524664244": {
    "at": "2026-11-27T08:45:44.632222+00:00",
-   "name": "משה",
+   "name": "\u05de\u05e9\u05d4",
    "username": "",
    "via": "join"
   },
@@ -1075,7 +1075,7 @@
   },
   "1959976443": {
    "at": "2026-11-25T22:01:05.066654+00:00",
-   "name": "יוסף",
+   "name": "\u05d9\u05d5\u05e1\u05e3",
    "username": "Yosef11112",
    "via": "join"
   },
@@ -1183,7 +1183,7 @@
   },
   "5444655623": {
    "at": "2026-11-26T06:00:56.254516+00:00",
-   "name": "עמנואל",
+   "name": "\u05e2\u05de\u05e0\u05d5\u05d0\u05dc",
    "username": "",
    "via": "join"
   },
@@ -1195,7 +1195,7 @@
   },
   "5490868872": {
    "at": "2026-11-25T21:15:51.458510+00:00",
-   "name": "ابو ماهر",
+   "name": "\u0627\u0628\u0648 \u0645\u0627\u0647\u0631",
    "username": "",
    "via": "join"
   },
@@ -1237,7 +1237,7 @@
   },
   "602934508": {
    "at": "2026-11-27T12:01:34.270626+00:00",
-   "name": "צחי",
+   "name": "\u05e6\u05d7\u05d9",
    "username": "megnagy",
    "via": "join"
   },
@@ -1297,7 +1297,7 @@
   },
   "6322429259": {
    "at": "2026-11-26T10:00:56.366670+00:00",
-   "name": "רונה",
+   "name": "\u05e8\u05d5\u05e0\u05d4",
    "username": "",
    "via": "join"
   },
@@ -1345,7 +1345,7 @@
   },
   "6755392893": {
    "at": "2026-11-29T16:45:38.537909+00:00",
-   "name": "שמעון",
+   "name": "\u05e9\u05de\u05e2\u05d5\u05df",
    "username": "",
    "via": "join"
   },
@@ -1375,7 +1375,7 @@
   },
   "7057252430": {
    "at": "2026-11-29T14:15:42.056204+00:00",
-   "name": "עדי",
+   "name": "\u05e2\u05d3\u05d9",
    "username": "",
    "via": "join"
   },
@@ -1387,13 +1387,13 @@
   },
   "7161752473": {
    "at": "2026-11-20T16:00:54.731667+00:00",
-   "name": "שקד",
+   "name": "\u05e9\u05e7\u05d3",
    "username": "",
    "via": "join"
   },
   "7197671097": {
    "at": "2026-11-25T17:30:48.764592+00:00",
-   "name": "𝕾𝖆𝖒𝖞 𝖈𝖆𝖑𝖛𝖎𝖓",
+   "name": "\ud835\udd7e\ud835\udd86\ud835\udd92\ud835\udd9e \ud835\udd88\ud835\udd86\ud835\udd91\ud835\udd9b\ud835\udd8e\ud835\udd93",
    "username": "Samycalvin",
    "via": "join"
   },
@@ -1405,7 +1405,7 @@
   },
   "7289059091": {
    "at": "2026-11-29T16:00:51.065388+00:00",
-   "name": "איציק",
+   "name": "\u05d0\u05d9\u05e6\u05d9\u05e7",
    "username": "",
    "via": "bot"
   },
@@ -1459,7 +1459,7 @@
   },
   "8436711217": {
    "at": "2026-11-26T07:45:41.809800+00:00",
-   "name": "חסום",
+   "name": "\u05d7\u05e1\u05d5\u05dd",
    "username": "hasumm21",
    "via": "join"
   },
@@ -1513,7 +1513,7 @@
   },
   "8942957999": {
    "at": "2026-11-26T17:30:51.248909+00:00",
-   "name": "יהונתן",
+   "name": "\u05d9\u05d4\u05d5\u05e0\u05ea\u05df",
    "username": "",
    "via": "join"
   },
@@ -2657,45 +2657,45 @@
  },
  "pick_queue": [
   {
-   "store": "amazon_focus",
    "id": "Rain umbrella",
-   "url": "focus",
    "over_cap_ok": true,
-   "sid": "rain-1203-0"
+   "sid": "rain-1203-0",
+   "store": "amazon_focus",
+   "url": "focus"
   },
   {
-   "store": "amazon_focus",
    "id": "Rain jacket",
-   "url": "focus",
    "over_cap_ok": true,
-   "sid": "rain-1203-1"
-  },
-  {
+   "sid": "rain-1203-1",
    "store": "amazon_focus",
-   "id": "Rain boots",
-   "url": "focus",
-   "over_cap_ok": true,
-   "sid": "rain-1203-2"
+   "url": "focus"
   },
   {
-   "store": "ksp",
+   "id": "Rain boots",
+   "over_cap_ok": true,
+   "sid": "rain-1203-2",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "desc_he": "\u05e7\u05d5\u05e0\u05e1\u05d5\u05dc\u05ea PS5 Slim \u05e2\u05dd \u05db\u05d5\u05e0\u05df Blu-ray, \u05d1\u05d0\u05e0\u05d3\u05dc \u05e2\u05dd \u05e9\u05e0\u05d9 \u05de\u05e9\u05d7\u05e7\u05d9\u05dd. \u05d0\u05d7\u05e8\u05d9\u05d5\u05ea \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9 \u05d9\u05e9\u05e4\u05d0\u05e8, \u05e2\u05d3 12 \u05ea\u05e9\u05dc\u05d5\u05de\u05d9\u05dd \u05dc\u05dc\u05d0 \u05e8\u05d9\u05d1\u05d9\u05ea",
    "id": "516379",
-   "url": "https://ksp.co.il/web/item/516379",
-   "title": "Sony PlayStation 5 Slim 1TB + שני משחקים: Spider-Man 2 ו-GT7",
-   "price": 3199,
-   "was": 0,
-   "desc_he": "קונסולת PS5 Slim עם כונן Blu-ray, באנדל עם שני משחקים. אחריות יבואן רשמי ישפאר, עד 12 תשלומים ללא ריבית",
    "image": "https://img.ksp.co.il/item/516379/b_1.jpg",
    "over_cap_ok": true,
-   "sid": "pick-ksp-516379"
+   "price": 3199,
+   "sid": "pick-ksp-516379",
+   "store": "ksp",
+   "title": "Sony PlayStation 5 Slim 1TB + \u05e9\u05e0\u05d9 \u05de\u05e9\u05d7\u05e7\u05d9\u05dd: Spider-Man 2 \u05d5-GT7",
+   "url": "https://ksp.co.il/web/item/516379",
+   "was": 0
   },
   {
    "alt": [],
    "at": "2026-12-03T16:00:00+00:00",
    "id": "1005011594844647",
    "not_before": "2026-12-03T16:00:00+00:00",
-   "note_en": "📦 Ships from an Israel warehouse · no import tax",
-   "note_he": "📦 נשלח ממחסן בישראל · בלי מכס",
+   "note_en": "\ud83d\udce6 Ships from an Israel warehouse \u00b7 no import tax",
+   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05d1\u05dc\u05d9 \u05de\u05db\u05e1",
    "over_cap_ok": true,
    "require": [],
    "sid": "pick-ilwh-1005011594844647",
@@ -2806,7 +2806,7 @@
    "alt": [],
    "id": "1005013464233358",
    "not_before": "2026-12-03T19:30:00+00:00",
-   "note_he": "📦 נשלח ממחסן בישראל · פטור ממס",
+   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05e4\u05d8\u05d5\u05e8 \u05de\u05de\u05e1",
    "over_cap_ok": true,
    "ships_il": true,
    "sid": "pick-ilwh-1005013464233358",
@@ -2817,7 +2817,7 @@
    "alt": [],
    "id": "1005007805644286",
    "not_before": "2026-12-04T17:00:00+00:00",
-   "note_he": "🔌 גרסה סינית (תקע סיני, צריך מתאם לשקע ישראלי)",
+   "note_he": "\ud83d\udd0c \u05d2\u05e8\u05e1\u05d4 \u05e1\u05d9\u05e0\u05d9\u05ea (\u05ea\u05e7\u05e2 \u05e1\u05d9\u05e0\u05d9, \u05e6\u05e8\u05d9\u05da \u05de\u05ea\u05d0\u05dd \u05dc\u05e9\u05e7\u05e2 \u05d9\u05e9\u05e8\u05d0\u05dc\u05d9)",
    "over_cap_ok": true,
    "sid": "pick-1202b-1005007805644286",
    "store": "aliexpress",
@@ -2827,7 +2827,7 @@
    "alt": [],
    "id": "1005013408734362",
    "not_before": "2026-12-05T08:00:00+00:00",
-   "note_he": "🔌 גרסה סינית (תקע סיני, צריך מתאם לשקע ישראלי)",
+   "note_he": "\ud83d\udd0c \u05d2\u05e8\u05e1\u05d4 \u05e1\u05d9\u05e0\u05d9\u05ea (\u05ea\u05e7\u05e2 \u05e1\u05d9\u05e0\u05d9, \u05e6\u05e8\u05d9\u05da \u05de\u05ea\u05d0\u05dd \u05dc\u05e9\u05e7\u05e2 \u05d9\u05e9\u05e8\u05d0\u05dc\u05d9)",
    "over_cap_ok": true,
    "sid": "pick-1202b-1005013408734362",
    "store": "aliexpress",
@@ -2843,7 +2843,7 @@
    "url": "https://www.aliexpress.com/item/1005006615017276.html"
   },
   {
-   "desc_he": "שאיבה חזקה, שטיפה וניווט חכם שמסתגל לבית",
+   "desc_he": "\u05e9\u05d0\u05d9\u05d1\u05d4 \u05d7\u05d6\u05e7\u05d4, \u05e9\u05d8\u05d9\u05e4\u05d4 \u05d5\u05e0\u05d9\u05d5\u05d5\u05d8 \u05d7\u05db\u05dd \u05e9\u05de\u05e1\u05ea\u05d2\u05dc \u05dc\u05d1\u05d9\u05ea",
    "id": "441999",
    "image": "https://img.ksp.co.il/item/441999/b_1.jpg",
    "not_before": "2026-12-03T16:30:00+00:00",
@@ -2851,12 +2851,12 @@
    "price": 1561,
    "sid": "pick-ksp-441999",
    "store": "ksp",
-   "title": "שואב ושוטף רובוטי Ezviz RS20 Pro, לבן",
+   "title": "\u05e9\u05d5\u05d0\u05d1 \u05d5\u05e9\u05d5\u05d8\u05e3 \u05e8\u05d5\u05d1\u05d5\u05d8\u05d9 Ezviz RS20 Pro, \u05dc\u05d1\u05df",
    "url": "https://ksp.co.il/web/item/441999",
    "was": 2869
   },
   {
-   "desc_he": "IPL ביתי חכם עם אפליקציה לטיפול מותאם. אחריות יבואן רשמי לשנתיים",
+   "desc_he": "IPL \u05d1\u05d9\u05ea\u05d9 \u05d7\u05db\u05dd \u05e2\u05dd \u05d0\u05e4\u05dc\u05d9\u05e7\u05e6\u05d9\u05d4 \u05dc\u05d8\u05d9\u05e4\u05d5\u05dc \u05de\u05d5\u05ea\u05d0\u05dd. \u05d0\u05d7\u05e8\u05d9\u05d5\u05ea \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9 \u05dc\u05e9\u05e0\u05ea\u05d9\u05d9\u05dd",
    "id": "453663",
    "image": "https://img.ksp.co.il/item/453663/b_1.jpg",
    "not_before": "2026-12-04T09:00:00+00:00",
@@ -2864,12 +2864,12 @@
    "price": 1769,
    "sid": "pick-ksp-453663",
    "store": "ksp",
-   "title": "מסיר שיער Braun Skin i-expert Smart IPL 7 (PL7431)",
+   "title": "\u05de\u05e1\u05d9\u05e8 \u05e9\u05d9\u05e2\u05e8 Braun Skin i-expert Smart IPL 7 (PL7431)",
    "url": "https://ksp.co.il/web/item/453663",
    "was": 3189
   },
   {
-   "desc_he": "קרן אופקית ואנכית עם פילוס עצמי",
+   "desc_he": "\u05e7\u05e8\u05df \u05d0\u05d5\u05e4\u05e7\u05d9\u05ea \u05d5\u05d0\u05e0\u05db\u05d9\u05ea \u05e2\u05dd \u05e4\u05d9\u05dc\u05d5\u05e1 \u05e2\u05e6\u05de\u05d9",
    "id": "515724",
    "image": "https://img.ksp.co.il/item/515724/b_1.jpg",
    "not_before": "2026-12-04T14:30:00+00:00",
@@ -2877,7 +2877,7 @@
    "price": 199,
    "sid": "pick-ksp-515724",
    "store": "ksp",
-   "title": "פלס לייזר קווי אדום Kapro Prolaser Plus 872R",
+   "title": "\u05e4\u05dc\u05e1 \u05dc\u05d9\u05d9\u05d6\u05e8 \u05e7\u05d5\u05d5\u05d9 \u05d0\u05d3\u05d5\u05dd Kapro Prolaser Plus 872R",
    "url": "https://ksp.co.il/web/item/515724",
    "was": 399
   },
@@ -3616,7 +3616,7 @@
  ],
  "recent_titles": [
   "KitchenAid Universal Tool and Gadget Set, 16-Piece, Mineral Water",
-  "מקרן קול Klipsch Flexus Core 100 Dolby Atmos, 2.1 ערוצים",
+  "\u05de\u05e7\u05e8\u05df \u05e7\u05d5\u05dc Klipsch Flexus Core 100 Dolby Atmos, 2.1 \u05e2\u05e8\u05d5\u05e6\u05d9\u05dd",
   "Under Armour Men's GL Foundation Short Sleeve T-Shirt",
   "PURE CHAMP Sweatpants for Men 3 Pack Fleece Joggers Athletic Workout Mens Sweatpants with Zipper Pockets Size S-5XL",
   "New Remote Control Car RC Drift Racing Vehicle Off Road Alloy 2.4G Radio High-Speed Trucks With LED Light Climbing Gift Kid Toys",
@@ -3625,7 +3625,7 @@
   "Bodyguard Inverted Umbrella - Large Windproof for Rain & Sun, Compact Reverse With Reflective Stripe, Teflon-Coated for Women Men, Travel Folding With Cover Bag",
   "Ocean Wave Aurora Projector Light USB Remote RGB Water Ripple 16 Colors Night Light Home Office Bar Living Room Ambient Light",
   "Electro Max 1000W Hot Air Curling Brush Professional Styler for Quick Long-Lasting & Voluminous Curls Salon Results at Home",
-  "שעון יד Casio MTP-B175 יוניסקס, רצועת סיליקון ירוקה",
+  "\u05e9\u05e2\u05d5\u05df \u05d9\u05d3 Casio MTP-B175 \u05d9\u05d5\u05e0\u05d9\u05e1\u05e7\u05e1, \u05e8\u05e6\u05d5\u05e2\u05ea \u05e1\u05d9\u05dc\u05d9\u05e7\u05d5\u05df \u05d9\u05e8\u05d5\u05e7\u05d4",
   "6/12pcs Color and Shape Matching Toys, Simulated Egg Shapes with Storage Box - Geometric Shape & Color Learning Toy Set for Kids"
  ],
  "scheduled_picks_done": [
