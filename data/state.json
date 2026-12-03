@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 12
+  "2026-12-03": 13
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -146,6 +146,7 @@
   "B0GK125F3B": "2026-11-21T09:34:00.657935+00:00",
   "B0GK8GWZ86": "2026-11-18T05:34:41.618296+00:00",
   "B0GN4Y9MPY": "2026-11-30T10:01:35.586844+00:00",
+  "B0GN56MFGM": "2026-12-03T09:46:10.612163+00:00",
   "B0GR2L13SV": "2026-11-30T12:05:04.311093+00:00",
   "B0GR4GWXVW": "2026-12-02T16:46:46.805122+00:00",
   "B0GR574X4L": "2026-11-25T19:46:12.926997+00:00",
@@ -816,6 +817,7 @@
   "ugreen vertical laptop stand": "2026-12-01T18:17:13.230005+00:00",
   "ultralight compact self inflating": "2026-11-22T14:16:27.503392+00:00",
   "umatoll toddler balance bike": "2026-11-23T06:15:47.071073+00:00",
+  "under armour rival fleece": "2026-12-03T09:46:10.612171+00:00",
   "under armour tech short-sleeve": "2026-11-30T10:01:35.586851+00:00",
   "under armour tech textured": "2026-11-30T07:30:54.520143+00:00",
   "uno pokemon board game": "2026-11-19T17:30:51.560155+00:00",
@@ -1678,7 +1680,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T09:19:59.822203+00:00",
- "last_post_at": "2026-12-03T09:20:03.957032+00:00",
+ "last_post_at": "2026-12-03T09:46:10.611755+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2925,17 +2927,17 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
+   "id": "Kitchen and home",
    "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-03-11",
+   "sid": "focus-kitchen-and-home-2026-12-03-11",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-03-11",
+   "sid": "focus-2026-12-03-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3147,6 +3149,7 @@
   "B0FV3TY5LH": "2026-11-19T16:34:06.856541+00:00",
   "B0FVF4FLGM": "2026-11-23T07:31:21.047741+00:00",
   "B0FX7MG53F": "2026-11-25T17:01:07.408939+00:00",
+  "B0FXNV9CXF": "2026-12-03T09:46:10.589691+00:00",
   "B0FY4D1Q12": "2026-11-26T19:01:03.144511+00:00",
   "B0FYFDD1WW": "2026-12-03T08:17:23.915322+00:00",
   "B0FYMN9QWG": "2026-11-23T06:15:47.029993+00:00",
@@ -3611,8 +3614,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "fashion/679255011"
+  "fashion/679255011",
+  "pick"
  ],
  "recent_groups": [
   "hi",
@@ -3623,17 +3626,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "kids",
   "fashion",
   "home",
   "tech",
   "tech",
   "sport",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "NEW LED Keyboard Keychain Fidget Toys Crystal Clicker Sensory Toy for Stress Relief Keyboard Keychain Fidget Toy for Adults Kids",
   "Electro MAX 1000W 3-in-1 Sandwich Maker Detachable Non-Stick Plates Waffle Machine Deep Fill Panini Press Contact Grill Portable Toast Breakfast Baker Pie Egg Griddle Multi Functional Cooking Appliance Local Israel Warehouse Fast Shipping",
   "Calvin Klein Women's Floral Knit Short Sleeve Top",
   "\u05e1\u05d8 \u05db\u05dc\u05d9 \u05d1\u05d9\u05e9\u05d5\u05dc 6 \u05d7\u05dc\u05e7\u05d9\u05dd Soltam Clipper, \u05e6\u05d1\u05e2 \u05e9\u05d7\u05d5\u05e8",
@@ -3644,7 +3646,8 @@
   "Electro MAX 2000W Single Burner Infrared Cooker, Smart Touch & Knob Control Ceramic Stove, Universal Pots Compatibility, No Radiation, 3H Timer Electric Cooktop for Israel 230V",
   "UGREEN Nexode Pro 160W GaN USB C Charger, 5-Port Smart Display Charger",
   "99 Speed Professional Muscle Massage Gun Massager Massager for Neck and Back Massage Instrument Dropshipping Fitness Equipment",
-  "Skechers Men's Summits High Range Slip-in"
+  "Skechers Men's Summits High Range Slip-in",
+  "Under Armour Men's Rival Fleece Hooded Sweatshirt"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3781,6 +3784,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260136343
 }
