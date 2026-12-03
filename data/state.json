@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 9
+  "2026-12-03": 10
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -121,6 +121,7 @@
   "B0FPMN9D69": "2026-11-20T13:01:28.306048+00:00",
   "B0FR7RVK1T": "2026-11-22T15:46:33.323604+00:00",
   "B0FY3SNNXH": "2026-11-23T07:15:54.072633+00:00",
+  "B0FYFDD1WW": "2026-12-03T08:17:23.953609+00:00",
   "B0G26TJLWV": "2026-11-29T14:31:08.774996+00:00",
   "B0G2MX1GKP": "2026-11-20T14:01:00.195959+00:00",
   "B0G479TFPY": "2026-11-26T05:01:02.372045+00:00",
@@ -804,6 +805,7 @@
   "tymo automatic rotating curling": "2026-12-01T08:15:54.893500+00:00",
   "u s polo assn": "2026-11-26T08:01:24.207602+00:00",
   "u-shaped neck pillow neck": "2026-11-29T19:02:13.393703+00:00",
+  "ugreen nexode pro w": "2026-12-03T08:17:23.953615+00:00",
   "ugreen pd w power": "2026-11-26T19:46:00.242716+00:00",
   "ugreen revodok pro usb-c": "2026-11-27T13:01:55.192582+00:00",
   "ugreen studio pro db": "2026-11-18T12:01:19.307425+00:00",
@@ -1675,7 +1677,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T05:05:24.384340+00:00",
- "last_post_at": "2026-12-03T08:01:01.024383+00:00",
+ "last_post_at": "2026-12-03T08:17:23.953249+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2915,14 +2917,6 @@
    "sid": "pick-1202c-B0D8JDPKKS",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0D8JDPKKS"
-  },
-  {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-03-10",
-   "store": "amazon_focus",
-   "url": "focus"
   }
  ],
  "posted": {
@@ -3133,6 +3127,7 @@
   "B0FVF4FLGM": "2026-11-23T07:31:21.047741+00:00",
   "B0FX7MG53F": "2026-11-25T17:01:07.408939+00:00",
   "B0FY4D1Q12": "2026-11-26T19:01:03.144511+00:00",
+  "B0FYFDD1WW": "2026-12-03T08:17:23.915322+00:00",
   "B0FYMN9QWG": "2026-11-23T06:15:47.029993+00:00",
   "B0G1VBDXYF": "2026-11-30T12:05:04.265542+00:00",
   "B0G545MLV3": "2026-11-23T10:15:54.971116+00:00",
@@ -3593,8 +3588,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/precision screwdriver set",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -3608,15 +3603,14 @@
  "recent_themes": [
   "other",
   "other",
-  "other",
   "tech",
   "kids",
   "fashion",
   "home",
+  "tech",
   "tech"
  ],
  "recent_titles": [
-  "Levi's Women's Original Trucker Jacket (Also Available in Plus)",
   "Baseus PicoGo Pro AH22 100W USB C Charger 3 Port Fast Smart Display Charger",
   "100+Trading Card Deck Box Storage Holder Organizer Cards Case for Card Collectible Game Card Cases Protectors Container",
   "NEW LED Keyboard Keychain Fidget Toys Crystal Clicker Sensory Toy for Stress Relief Keyboard Keychain Fidget Toy for Adults Kids",
@@ -3627,7 +3621,8 @@
   "BM2PRO Dual Car Camera Baby Monitor for 2 Kids",
   "Columbia Men's Ascender Softshell Jacket",
   "Mini Electric Screwdriver, 12/50/62/120 in 1 Rechargeable Cordless Precision Power Screwdriver Set, LED Lights, Magnetic Mat",
-  "Electro MAX 2000W Single Burner Infrared Cooker, Smart Touch & Knob Control Ceramic Stove, Universal Pots Compatibility, No Radiation, 3H Timer Electric Cooktop for Israel 230V"
+  "Electro MAX 2000W Single Burner Infrared Cooker, Smart Touch & Knob Control Ceramic Stove, Universal Pots Compatibility, No Radiation, 3H Timer Electric Cooktop for Israel 230V",
+  "UGREEN Nexode Pro 160W GaN USB C Charger, 5-Port Smart Display Charger"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3764,6 +3759,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136343
 }

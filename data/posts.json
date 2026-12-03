@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B0CLGNYKFR",
-  "title": "EverFoams Womens Fuzzy Open-toe Slippers Memory Foam Indoor House Shoes",
-  "title_he": "EverFoams Womens Fuzzy נעלי בית פתוחות זיכרון קצף זיכרון",
-  "price": "$18.97",
-  "was": "$34.99",
-  "discount": "46%",
-  "rating": "4.4",
-  "reviews": "16,936",
-  "rank": 18,
-  "source": "bestsellers",
-  "message_id": 1655,
-  "image": "https://m.media-amazon.com/images/I/81rGYT3pkaL._AC_SL1500_.jpg",
-  "variant": 253,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1655,
-   1656
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/cb39092c-cc31-4b1f-99b8-21481a71702e/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "category_slug": "fashion",
-  "category_en": "Clothing, Shoes & Jewelry",
-  "category_he": "אופנה, נעליים ותכשיטים",
-  "posted_at": "2026-12-02T09:49:13.364466+00:00"
- },
- {
   "asin": "ali-1005013522495896",
   "title": "Uwant Y100 Carpet Spot Upholstery Cleaner Machine 600W 18kPa Dual Tank",
   "title_he": "Uwant Y100 שטיח ספוט מכונת ניקוי ריפוד 600W 18kPa מיכל כפול",
@@ -1087,5 +1058,34 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-03T08:01:01.022576+00:00"
+ },
+ {
+  "asin": "B0FYFDD1WW",
+  "title": "UGREEN Nexode Pro 160W GaN USB C Charger, 5-Port Smart Display Charger",
+  "title_he": "מטען UGREEN Nexode Pro 160W GaN USB C, מטען תצוגה חכמה 5 יציאות",
+  "price": "$59.98",
+  "was": "$89.99",
+  "discount": "33%",
+  "rating": "4.7",
+  "reviews": "569",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1709,
+  "image": "https://m.media-amazon.com/images/I/51NMLU5nJBL._AC_SL1500_.jpg",
+  "variant": 990,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1709,
+   1710
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/94ff2903-a5bf-474e-841b-074e99f226db.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-03T08:17:23.951393+00:00"
  }
 ]
