@@ -3823,6 +3823,15 @@
       "not_before": "2026-12-04T18:00:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-1203b-B0989FZ3N6"
+    },
+    {
+      "store": "amazon",
+      "id": "B0G2QPHF9Z",
+      "url": "https://www.amazon.com/dp/B0G2QPHF9Z",
+      "alt": [],
+      "not_before": "2026-12-04T19:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1203b-B0G2QPHF9Z"
     }
   ],
   "giftbox_alternate": true,
