@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 17
+  "2026-12-03": 18
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -159,6 +159,7 @@
   "B0GWHQPFS2": "2026-11-24T12:31:01.926835+00:00",
   "B0GWMM2QRN": "2026-11-24T10:31:25.532727+00:00",
   "B0GWRSTNMJ": "2026-11-24T05:31:38.805664+00:00",
+  "B0GWRWC9YH": "2026-12-03T11:16:24.965123+00:00",
   "B0GX2WYTJL": "2026-11-22T17:16:16.095589+00:00",
   "B0GY7XWWBL": "2026-12-02T15:31:24.920115+00:00",
   "B0GYPPKBF3": "2026-12-01T05:04:33.534055+00:00",
@@ -692,6 +693,7 @@
   "projector p fhd support": "2026-11-26T19:57:25.541478+00:00",
   "puma unisex- accelerator duffel": "2026-11-27T13:46:11.165699+00:00",
   "puma voltaic evo cross": "2026-11-25T19:01:09.425950+00:00",
+  "pure champ sweatpants for": "2026-12-03T11:16:24.965128+00:00",
   "pure sine wave inverter": "2026-11-30T14:05:41.188405+00:00",
   "push up board": "2026-11-24T12:31:01.926840+00:00",
   "quartz watch luxury women": "2026-11-23T13:01:33.084305+00:00",
@@ -1685,7 +1687,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T09:19:59.822203+00:00",
- "last_post_at": "2026-12-03T11:01:44.481822+00:00",
+ "last_post_at": "2026-12-03T11:16:24.964716+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2879,15 +2881,6 @@
   },
   {
    "alt": [],
-   "id": "B09ZCDYPR6",
-   "not_before": "2026-12-03T11:15:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1202c-B09ZCDYPR6",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B09ZCDYPR6"
-  },
-  {
-   "alt": [],
    "id": "B003URSIKO",
    "not_before": "2026-12-03T17:45:00+00:00",
    "over_cap_ok": true,
@@ -3005,6 +2998,7 @@
   "B09X21BH3P": "2026-12-02T08:16:46.462087+00:00",
   "B09YPRWH1T": "2026-11-24T09:19:41.327488+00:00",
   "B09Z65PBXP": "2026-11-27T14:16:00.382246+00:00",
+  "B09ZCDYPR6": "2026-12-03T11:16:24.943571+00:00",
   "B09ZJDPFWT": "2026-11-26T07:01:06.737470+00:00",
   "B09ZV2TX28": "2026-11-29T14:06:02.016122+00:00",
   "B0B1RWJ4QJ": "2026-11-23T18:04:28.402742+00:00",
@@ -3601,17 +3595,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "sport",
   "fashion",
   "other",
   "kitchen",
   "other",
   "other",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "BM2PRO Dual Car Camera Baby Monitor for 2 Kids",
   "Columbia Men's Ascender Softshell Jacket",
   "Mini Electric Screwdriver, 12/50/62/120 in 1 Rechargeable Cordless Precision Power Screwdriver Set, LED Lights, Magnetic Mat",
   "Electro MAX 2000W Single Burner Infrared Cooker, Smart Touch & Knob Control Ceramic Stove, Universal Pots Compatibility, No Radiation, 3H Timer Electric Cooktop for Israel 230V",
@@ -3622,7 +3615,8 @@
   "Electro MAX 30W 200ml Electric Citrus Juicer Lemon Orange Juicer Dual Cones ABS Auto Reverse Fresh Fruit Squeezer Machine Kitchen Appliance Local Israel Warehouse 3-7 Days Delivery",
   "KitchenAid Universal Tool and Gadget Set, 16-Piece, Mineral Water",
   "\u05de\u05e7\u05e8\u05df \u05e7\u05d5\u05dc Klipsch Flexus Core 100 Dolby Atmos, 2.1 \u05e2\u05e8\u05d5\u05e6\u05d9\u05dd",
-  "Under Armour Men's GL Foundation Short Sleeve T-Shirt"
+  "Under Armour Men's GL Foundation Short Sleeve T-Shirt",
+  "PURE CHAMP Sweatpants for Men 3 Pack Fleece Joggers Athletic Workout Mens Sweatpants with Zipper Pockets Size S-5XL"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3759,6 +3753,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 6,
+ "since_ali": 7,
  "tg_offset": 260136343
 }
