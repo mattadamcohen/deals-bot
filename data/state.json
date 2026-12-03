@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 10
+  "2026-12-03": 11
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -748,6 +748,7 @@
   "sonoff sawf- p airguard": "2026-11-16T18:45:48.228424+00:00",
   "sonoff trvzb zigbee thermostatic": "2026-11-29T07:30:54.157944+00:00",
   "space saving tier under": "2026-11-25T05:45:58.769227+00:00",
+  "speed professional muscle massage": "2026-12-03T09:01:00.728956+00:00",
   "springrain wool blend pea": "2026-11-24T12:02:22.390821+00:00",
   "squeeze stress relief dumplings": "2026-11-23T19:00:57.069250+00:00",
   "squishy antistress duck fidgets": "2026-11-17T11:31:42.970864+00:00",
@@ -876,8 +877,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-brand-fashion-2026-11-26-13",
-  "focus-brand-fashion-2026-11-26-17",
   "focus-brand-fashion-2026-11-26-9",
   "focus-brand-fashion-2026-11-27-13",
   "focus-brand-fashion-2026-11-27-17",
@@ -929,13 +928,15 @@
   "focus-kitchen-and-home-2026-12-02-11",
   "focus-kitchen-and-home-2026-12-02-16",
   "focus-kitchen-and-home-2026-12-02-21",
+  "focus-kitchen-and-home-2026-12-03-11",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
   "focus-men-s-brand-fashion-2026-12-01-12",
   "focus-men-s-brand-fashion-2026-12-01-18",
   "focus-men-s-brand-fashion-2026-12-02-12",
-  "focus-men-s-brand-fashion-2026-12-02-18"
+  "focus-men-s-brand-fashion-2026-12-02-18",
+  "focus-men-s-brand-fashion-2026-12-03-11"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1677,7 +1678,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T05:05:24.384340+00:00",
- "last_post_at": "2026-12-03T08:17:23.953249+00:00",
+ "last_post_at": "2026-12-03T09:01:00.728698+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2661,15 +2662,6 @@
   },
   {
    "alt": [],
-   "id": "1005008175176270",
-   "not_before": "2026-12-03T09:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1201c-1005008175176270",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005008175176270.html"
-  },
-  {
-   "alt": [],
    "id": "1005013263515383",
    "not_before": "2026-12-03T11:30:00+00:00",
    "over_cap_ok": true,
@@ -2917,6 +2909,30 @@
    "sid": "pick-1202c-B0D8JDPKKS",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0D8JDPKKS"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-03-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-03-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-03-11",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3322,6 +3338,7 @@
   "ali-1005008135475553": "2026-11-29T09:02:34.103579+00:00",
   "ali-1005008144823603": "2026-11-22T16:46:12.818000+00:00",
   "ali-1005008159200887": "2026-12-02T17:46:56.141065+00:00",
+  "ali-1005008175176270": "2026-12-03T09:01:00.538707+00:00",
   "ali-1005008226452050": "2026-11-21T05:31:25.446745+00:00",
   "ali-1005008299487606": "2026-12-01T12:30:59.471051+00:00",
   "ali-1005008352874066": "2026-11-27T14:31:00.338732+00:00",
@@ -3587,8 +3604,8 @@
   "ksp-494925": "2026-12-02T15:16:05.615585+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/precision screwdriver set",
+  "pick",
   "pick",
   "pick"
  ],
@@ -3602,16 +3619,15 @@
  ],
  "recent_themes": [
   "other",
-  "other",
   "tech",
   "kids",
   "fashion",
   "home",
   "tech",
-  "tech"
+  "tech",
+  "sport"
  ],
  "recent_titles": [
-  "Baseus PicoGo Pro AH22 100W USB C Charger 3 Port Fast Smart Display Charger",
   "100+Trading Card Deck Box Storage Holder Organizer Cards Case for Card Collectible Game Card Cases Protectors Container",
   "NEW LED Keyboard Keychain Fidget Toys Crystal Clicker Sensory Toy for Stress Relief Keyboard Keychain Fidget Toy for Adults Kids",
   "Electro MAX 1000W 3-in-1 Sandwich Maker Detachable Non-Stick Plates Waffle Machine Deep Fill Panini Press Contact Grill Portable Toast Breakfast Baker Pie Egg Griddle Multi Functional Cooking Appliance Local Israel Warehouse Fast Shipping",
@@ -3622,7 +3638,8 @@
   "Columbia Men's Ascender Softshell Jacket",
   "Mini Electric Screwdriver, 12/50/62/120 in 1 Rechargeable Cordless Precision Power Screwdriver Set, LED Lights, Magnetic Mat",
   "Electro MAX 2000W Single Burner Infrared Cooker, Smart Touch & Knob Control Ceramic Stove, Universal Pots Compatibility, No Radiation, 3H Timer Electric Cooktop for Israel 230V",
-  "UGREEN Nexode Pro 160W GaN USB C Charger, 5-Port Smart Display Charger"
+  "UGREEN Nexode Pro 160W GaN USB C Charger, 5-Port Smart Display Charger",
+  "99 Speed Professional Muscle Massage Gun Massager Massager for Neck and Back Massage Instrument Dropshipping Fitness Equipment"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
