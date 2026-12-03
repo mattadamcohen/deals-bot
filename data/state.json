@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 33
+  "2026-12-03": 34
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -601,6 +601,7 @@
   "makita ddf v lithium": "2026-11-28T20:01:23.739167+00:00",
   "makita dtd v brushless": "2026-11-25T12:31:06.296884+00:00",
   "makita dtw v brushless": "2026-11-25T11:01:03.594817+00:00",
+  "makita e- ratchet screwdriver": "2026-12-03T17:05:38.277853+00:00",
   "makita original ddf v": "2026-11-25T09:01:42.747490+00:00",
   "makita v brushless drill": "2026-11-25T06:01:00.926737+00:00",
   "manual pressing garlic grinding": "2026-11-25T10:01:28.702636+00:00",
@@ -1704,7 +1705,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T13:49:59.376015+00:00",
- "last_post_at": "2026-12-03T16:45:46.203836+00:00",
+ "last_post_at": "2026-12-03T17:05:38.277457+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2664,15 +2665,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005009802745608",
-   "not_before": "2026-12-03T17:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1201d-1005009802745608",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005009802745608.html"
-  },
-  {
-   "alt": [],
    "id": "1005012880721722",
    "not_before": "2026-12-04T06:30:00+00:00",
    "over_cap_ok": true,
@@ -2987,6 +2979,14 @@
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-03-18",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-03-19",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3468,6 +3468,7 @@
   "ali-1005009663596581": "2026-11-18T14:01:59.988171+00:00",
   "ali-1005009738330168": "2026-11-28T15:34:18.586323+00:00",
   "ali-1005009759780480": "2026-11-25T05:45:58.722928+00:00",
+  "ali-1005009802745608": "2026-12-03T17:05:38.184136+00:00",
   "ali-1005009806808435": "2026-11-30T16:01:09.226882+00:00",
   "ali-1005009812128178": "2026-11-22T12:15:46.736054+00:00",
   "ali-1005009812219099": "2026-12-01T07:34:05.182504+00:00",
@@ -3695,17 +3696,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "kitchen",
   "other",
   "other",
   "other",
   "tech",
   "other",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "Bodyguard Inverted Umbrella - Large Windproof for Rain & Sun, Compact Reverse With Reflective Stripe, Teflon-Coated for Women Men, Travel Folding With Cover Bag",
   "Ocean Wave Aurora Projector Light USB Remote RGB Water Ripple 16 Colors Night Light Home Office Bar Living Room Ambient Light",
   "Electro Max 1000W Hot Air Curling Brush Professional Styler for Quick Long-Lasting & Voluminous Curls Salon Results at Home",
   "\u05e9\u05e2\u05d5\u05df \u05d9\u05d3 Casio MTP-B175 \u05d9\u05d5\u05e0\u05d9\u05e1\u05e7\u05e1, \u05e8\u05e6\u05d5\u05e2\u05ea \u05e1\u05d9\u05dc\u05d9\u05e7\u05d5\u05df \u05d9\u05e8\u05d5\u05e7\u05d4",
@@ -3716,7 +3716,8 @@
   "Wrangler Men's Comfort Flex Waist Relaxed Fit Jean",
   "Electro Max 2000W Smart Induction Cooker Ultra Thin Touch Control Electric Hot Plate 10 Power Levels Home Kitchen Countertop Hot Pot Stove 3H Timer Cooktop",
   "\u05e9\u05d5\u05d0\u05d1 \u05d5\u05e9\u05d5\u05d8\u05e3 \u05e8\u05d5\u05d1\u05d5\u05d8\u05d9 Ezviz RS20 Pro, \u05dc\u05d1\u05df",
-  "Skin1004 \u05e7\u05e8\u05dd \u05d4\u05d2\u05e0\u05d4 \u05e1\u05e8\u05d5\u05dd \u05e2\u05dd \u05e1\u05e0\u05d8\u05dc\u05d4 SPF50+, 50 \u05de\"\u05dc"
+  "Skin1004 \u05e7\u05e8\u05dd \u05d4\u05d2\u05e0\u05d4 \u05e1\u05e8\u05d5\u05dd \u05e2\u05dd \u05e1\u05e0\u05d8\u05dc\u05d4 SPF50+, 50 \u05de\"\u05dc",
+  "Makita E-25096 Ratchet Screwdriver Hexagonal Sleeve Screwdriver Bits 44PCS Set Tool Attachments"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
