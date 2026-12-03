@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 23
+  "2026-12-03": 24
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -408,6 +408,7 @@
   "electro max shabbat slow": "2026-12-02T08:01:30.837470+00:00",
   "electro max w carbon": "2026-12-01T12:05:36.546044+00:00",
   "electro max w electric": "2026-12-03T10:01:14.228516+00:00",
+  "electro max w hot": "2026-12-03T13:16:13.924672+00:00",
   "electro max w in-": "2026-12-03T06:01:34.646897+00:00",
   "electro max w single": "2026-12-03T08:01:01.024695+00:00",
   "electro max w wall": "2026-12-02T18:01:25.535823+00:00",
@@ -894,7 +895,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-brand-fashion-2026-11-27-9",
   "focus-brand-fashion-2026-11-28-17",
   "focus-brand-fashion-2026-11-29-13",
   "focus-brand-fashion-2026-11-29-17",
@@ -934,6 +934,7 @@
   "focus-brand-tech-2026-12-02-15",
   "focus-brand-tech-2026-12-02-20",
   "focus-brand-tech-2026-12-03-10",
+  "focus-brand-tech-2026-12-03-15",
   "focus-kitchen-and-home-2026-11-29-16",
   "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
@@ -1695,7 +1696,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T09:19:59.822203+00:00",
- "last_post_at": "2026-12-03T12:46:39.706540+00:00",
+ "last_post_at": "2026-12-03T13:16:13.924312+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2653,19 +2654,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-03T13:00:00+00:00",
-   "id": "1005013477462727",
-   "not_before": "2026-12-03T13:00:00+00:00",
-   "note_en": "\ud83d\udce6 Ships from an Israel warehouse \u00b7 no import tax",
-   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05d1\u05dc\u05d9 \u05de\u05db\u05e1",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-ilwh-1005013477462727",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005013477462727.html"
-  },
-  {
-   "alt": [],
    "at": "2026-12-03T16:00:00+00:00",
    "id": "1005011594844647",
    "not_before": "2026-12-03T16:00:00+00:00",
@@ -2886,6 +2874,22 @@
    "sid": "pick-1202c-B0D8JDPKKS",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0D8JDPKKS"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-03-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-03-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -3548,6 +3552,7 @@
   "ali-1005013466299104": "2026-11-23T05:15:43.432134+00:00",
   "ali-1005013466972216": "2026-12-02T15:00:44.944659+00:00",
   "ali-1005013470798592": "2026-12-02T06:01:07.620725+00:00",
+  "ali-1005013477462727": "2026-12-03T13:16:13.881470+00:00",
   "ali-1005013479947620": "2026-11-30T16:45:45.147027+00:00",
   "ali-1005013488905199": "2026-11-19T18:30:53.393687+00:00",
   "ali-1005013502804674": "2026-11-30T16:30:56.307451+00:00",
@@ -3570,8 +3575,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/moving sand art lamp"
+  "aliexpress/moving sand art lamp",
+  "pick"
  ],
  "recent_groups": [
   "hi",
@@ -3582,17 +3587,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "fashion",
   "other",
   "kids",
   "fashion",
   "fashion",
   "fashion",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "Skechers Men's Summits High Range Slip-in",
   "Under Armour Men's Rival Fleece Hooded Sweatshirt",
   "Electro MAX 30W 200ml Electric Citrus Juicer Lemon Orange Juicer Dual Cones ABS Auto Reverse Fresh Fruit Squeezer Machine Kitchen Appliance Local Israel Warehouse 3-7 Days Delivery",
   "KitchenAid Universal Tool and Gadget Set, 16-Piece, Mineral Water",
@@ -3603,7 +3607,8 @@
   "Columbia Men's Powder Lite II Puffer Jacket",
   "Levi's Women's Superlow Loose Jeans",
   "Bodyguard Inverted Umbrella - Large Windproof for Rain & Sun, Compact Reverse With Reflective Stripe, Teflon-Coated for Women Men, Travel Folding With Cover Bag",
-  "Ocean Wave Aurora Projector Light USB Remote RGB Water Ripple 16 Colors Night Light Home Office Bar Living Room Ambient Light"
+  "Ocean Wave Aurora Projector Light USB Remote RGB Water Ripple 16 Colors Night Light Home Office Bar Living Room Ambient Light",
+  "Electro Max 1000W Hot Air Curling Brush Professional Styler for Quick Long-Lasting & Voluminous Curls Salon Results at Home"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
