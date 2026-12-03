@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 3
+  "2026-12-03": 4
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -736,6 +736,7 @@
   "solar powered led motion": "2026-11-26T08:30:56.797303+00:00",
   "solar string light artificial": "2026-11-30T12:31:19.179263+00:00",
   "soloking gka baitcasting reel": "2026-11-24T14:30:56.365570+00:00",
+  "soltam clipper": "2026-12-03T06:31:01.634296+00:00",
   "sonoff sawf- p airguard": "2026-11-16T18:45:48.228424+00:00",
   "sonoff trvzb zigbee thermostatic": "2026-11-29T07:30:54.157944+00:00",
   "space saving tier under": "2026-11-25T05:45:58.769227+00:00",
@@ -1667,7 +1668,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T05:05:24.384340+00:00",
- "last_post_at": "2026-12-03T06:16:12.051648+00:00",
+ "last_post_at": "2026-12-03T06:31:01.633945+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2840,19 +2841,6 @@
    "url": "https://www.aliexpress.com/item/1005006615017276.html"
   },
   {
-   "desc_he": "\u05d0\u05dc\u05d5\u05de\u05d9\u05e0\u05d9\u05d5\u05dd \u05e8\u05d1 \u05e9\u05db\u05d1\u05ea\u05d9, \u05e6\u05d9\u05e4\u05d5\u05d9 \u05e0\u05d5\u05df \u05e1\u05d8\u05d9\u05e7 \u05d5\u05d9\u05d3\u05d9\u05ea \u05e0\u05e9\u05dc\u05e4\u05ea \u05de\u05d4\u05db\u05d9\u05e8\u05d9\u05d9\u05dd \u05dc\u05ea\u05e0\u05d5\u05e8",
-   "id": "494698",
-   "image": "https://img.ksp.co.il/item/494698/b_1.jpg",
-   "not_before": "2026-12-03T06:30:00+00:00",
-   "over_cap_ok": true,
-   "price": 125,
-   "sid": "pick-ksp-494698",
-   "store": "ksp",
-   "title": "\u05e1\u05d8 \u05db\u05dc\u05d9 \u05d1\u05d9\u05e9\u05d5\u05dc 6 \u05d7\u05dc\u05e7\u05d9\u05dd Soltam Clipper, \u05e6\u05d1\u05e2 \u05e9\u05d7\u05d5\u05e8",
-   "url": "https://ksp.co.il/web/item/494698",
-   "was": 269
-  },
-  {
    "desc_he": "\u05e1\u05d0\u05d5\u05e0\u05d3\u05d1\u05e8 \u05e2\u05dd Dolby Atmos \u05dc\u05e1\u05e8\u05d8\u05d9\u05dd, \u05d2\u05d9\u05d9\u05de\u05d9\u05e0\u05d2 \u05d5\u05e1\u05d3\u05e8\u05d5\u05ea",
    "id": "478349",
    "image": "https://img.ksp.co.il/item/478349/b_1.jpg",
@@ -3612,11 +3600,12 @@
   "ksp-421956": "2026-12-02T16:15:55.035044+00:00",
   "ksp-431458": "2026-12-02T16:01:08.141244+00:00",
   "ksp-488401": "2026-12-02T17:30:50.812559+00:00",
+  "ksp-494698": "2026-12-03T06:31:01.581902+00:00",
   "ksp-494925": "2026-12-02T15:16:05.615585+00:00"
  },
  "recent_categories": [
-  "aliexpress/storage organizer",
   "aliexpress/kids toys",
+  "pick",
   "pick",
   "pick"
  ],
@@ -3629,17 +3618,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "fashion",
   "tech",
   "home",
   "kids",
   "other",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "ASOMETECH 300W GaN USB Charger LED Display Retractable Type C Cable 100W 65W PD3.0 PPS Fast Charger Station For Macbook Samsung",
   "Hanes Men's Undershirt Crewneck 5-Pack\u2014 Midweight T-Shirts",
   "New MIJIA Handheld Garment Steamer 2 Iron Home Electric Steam Cleaner Portable Foldable Mite Removal Flat Ironing Machine",
   "\u05e1\u05d8 \u05e1\u05db\u05d9\u05df \u05e9\u05e3 21 \u05e1\"\u05de \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d1\u05d9\u05ea Berox",
@@ -3650,7 +3638,8 @@
   "100+Trading Card Deck Box Storage Holder Organizer Cards Case for Card Collectible Game Card Cases Protectors Container",
   "NEW LED Keyboard Keychain Fidget Toys Crystal Clicker Sensory Toy for Stress Relief Keyboard Keychain Fidget Toy for Adults Kids",
   "Electro MAX 1000W 3-in-1 Sandwich Maker Detachable Non-Stick Plates Waffle Machine Deep Fill Panini Press Contact Grill Portable Toast Breakfast Baker Pie Egg Griddle Multi Functional Cooking Appliance Local Israel Warehouse Fast Shipping",
-  "Calvin Klein Women's Floral Knit Short Sleeve Top"
+  "Calvin Klein Women's Floral Knit Short Sleeve Top",
+  "\u05e1\u05d8 \u05db\u05dc\u05d9 \u05d1\u05d9\u05e9\u05d5\u05dc 6 \u05d7\u05dc\u05e7\u05d9\u05dd Soltam Clipper, \u05e6\u05d1\u05e2 \u05e9\u05d7\u05d5\u05e8"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3787,6 +3776,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260136343
 }
