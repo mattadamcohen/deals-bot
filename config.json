@@ -3986,6 +3986,24 @@
       "not_before": "2026-12-05T08:00:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-1203-1005013108764315"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005006833126281",
+      "url": "https://www.aliexpress.com/item/1005006833126281.html",
+      "alt": [],
+      "not_before": "2026-12-05T11:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1203-1005006833126281"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005010670131898",
+      "url": "https://www.aliexpress.com/item/1005010670131898.html",
+      "alt": [],
+      "not_before": "2026-12-05T14:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1203-1005010670131898"
     }
   ],
   "giftbox_alternate": true,
