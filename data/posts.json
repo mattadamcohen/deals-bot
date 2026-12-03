@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B0C5R836QJ",
-  "title": "Wavytalk Blown Away Ionic Hair Dryer with Diffuser for Curly Hair",
-  "title_he": "Wavytalk Blown Away יונית מייבש שיער עם מפזר לשיער מתולתל",
-  "price": "$34.97",
-  "was": "",
-  "discount": "30%",
-  "rating": "4.3",
-  "reviews": "28,334",
-  "rank": 20,
-  "source": "bestsellers",
-  "message_id": 1673,
-  "image": "https://m.media-amazon.com/images/I/61SQTwMX9UL._AC_SL1500_.jpg",
-  "variant": 220,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1673,
-   1674
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/7b9c4459-068a-4d70-8cdc-e3874a02dd6d/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "category_slug": "beauty/11057241",
-  "category_en": "Hair Care",
-  "category_he": "טיפוח השיער",
-  "posted_at": "2026-12-02T14:45:51.488876+00:00"
- },
- {
   "asin": "ali-1005013466972216",
   "title": "Electro Max 2400W Electric Steam Iron with 300ml Tank, Turbo Steam Function, Ceramic Soleplate for Horizontal Ironing",
   "title_he": "Electro Max 2400W Electric Steam Iron with 300ml Tank, Turbo Steam Function, Ceramic Soleplate for Horizontal Ironing",
@@ -1095,5 +1066,31 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-03T13:16:13.922474+00:00"
+ },
+ {
+  "asin": "ksp-386596",
+  "title": "שעון יד Casio MTP-B175 יוניסקס, רצועת סיליקון ירוקה",
+  "title_he": "שעון יד Casio MTP-B175 יוניסקס, רצועת סיליקון ירוקה",
+  "price": "₪121",
+  "was": "₪329",
+  "discount": "63%",
+  "rating": "",
+  "reviews": "",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1736,
+  "image": "https://img.ksp.co.il/item/386596/b_1.jpg",
+  "variant": 916,
+  "store": "ksp",
+  "link": "https://ksp.co.il/appkey/22544/item/386596",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "category_slug": "pick",
+  "category_en": "KSP deal",
+  "category_he": "דיל KSP",
+  "posted_at": "2026-12-03T13:31:00.835541+00:00"
  }
 ]
