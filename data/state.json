@@ -1,13 +1,14 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 16
+  "2026-12-03": 17
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
   "B01CYZHGC8": "2026-11-20T15:00:57.006955+00:00",
   "B01MS0IYBR": "2026-11-30T07:01:47.401969+00:00",
   "B01MZBTUOZ": "2026-11-22T05:04:10.388165+00:00",
+  "B0796B148H": "2026-12-03T11:01:44.482208+00:00",
   "B07F6SYJCJ": "2026-11-29T07:01:33.782557+00:00",
   "B07GK94R17": "2026-12-01T18:01:47.174114+00:00",
   "B07WV49Q56": "2026-11-22T12:45:48.707561+00:00",
@@ -820,6 +821,7 @@
   "ugreen vertical laptop stand": "2026-12-01T18:17:13.230005+00:00",
   "ultralight compact self inflating": "2026-11-22T14:16:27.503392+00:00",
   "umatoll toddler balance bike": "2026-11-23T06:15:47.071073+00:00",
+  "under armour gl foundation": "2026-12-03T11:01:44.482215+00:00",
   "under armour rival fleece": "2026-12-03T09:46:10.612171+00:00",
   "under armour tech short-sleeve": "2026-11-30T10:01:35.586851+00:00",
   "under armour tech textured": "2026-11-30T07:30:54.520143+00:00",
@@ -882,7 +884,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-brand-fashion-2026-11-27-13",
   "focus-brand-fashion-2026-11-27-17",
   "focus-brand-fashion-2026-11-27-9",
   "focus-brand-fashion-2026-11-28-17",
@@ -900,6 +901,7 @@
   "focus-brand-fashion-2026-12-02-17",
   "focus-brand-fashion-2026-12-02-20",
   "focus-brand-fashion-2026-12-02-9",
+  "focus-brand-fashion-2026-12-03-13",
   "focus-brand-fashion-2026-12-03-8",
   "focus-brand-fashion-2026-12-03-9",
   "focus-brand-tech-2026-11-26-15",
@@ -1683,7 +1685,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T09:19:59.822203+00:00",
- "last_post_at": "2026-12-03T10:31:32.197080+00:00",
+ "last_post_at": "2026-12-03T11:01:44.481822+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2904,9 +2906,9 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
+   "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-03-12",
+   "sid": "focus-brand-fashion-2026-12-03-13",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3022,6 +3024,7 @@
   "B0BY2GD9VC": "2026-11-29T18:35:40.464291+00:00",
   "B0BYNYWKC7": "2026-11-17T13:31:29.780316+00:00",
   "B0BZYCJK89": "2026-11-14T18:08:58.181961+00:00",
+  "B0C12S8QKP": "2026-12-03T11:01:44.462272+00:00",
   "B0C26ZL5JV": "2026-11-14T07:26:49.591232+00:00",
   "B0C3FTCYZL": "2026-11-19T08:31:27.582391+00:00",
   "B0C3V7VTT7": "2026-11-22T11:46:07.952193+00:00",
@@ -3599,16 +3602,15 @@
  ],
  "recent_themes": [
   "tech",
-  "tech",
   "sport",
   "fashion",
   "other",
   "kitchen",
   "other",
-  "other"
+  "other",
+  "fashion"
  ],
  "recent_titles": [
-  "PAIVIROKU 4-in-1 Car Jump Starter with Air Compressor, 150PSI Tire Inflator, Power Bank",
   "BM2PRO Dual Car Camera Baby Monitor for 2 Kids",
   "Columbia Men's Ascender Softshell Jacket",
   "Mini Electric Screwdriver, 12/50/62/120 in 1 Rechargeable Cordless Precision Power Screwdriver Set, LED Lights, Magnetic Mat",
@@ -3619,7 +3621,8 @@
   "Under Armour Men's Rival Fleece Hooded Sweatshirt",
   "Electro MAX 30W 200ml Electric Citrus Juicer Lemon Orange Juicer Dual Cones ABS Auto Reverse Fresh Fruit Squeezer Machine Kitchen Appliance Local Israel Warehouse 3-7 Days Delivery",
   "KitchenAid Universal Tool and Gadget Set, 16-Piece, Mineral Water",
-  "\u05de\u05e7\u05e8\u05df \u05e7\u05d5\u05dc Klipsch Flexus Core 100 Dolby Atmos, 2.1 \u05e2\u05e8\u05d5\u05e6\u05d9\u05dd"
+  "\u05de\u05e7\u05e8\u05df \u05e7\u05d5\u05dc Klipsch Flexus Core 100 Dolby Atmos, 2.1 \u05e2\u05e8\u05d5\u05e6\u05d9\u05dd",
+  "Under Armour Men's GL Foundation Short Sleeve T-Shirt"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3756,6 +3759,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 5,
+ "since_ali": 6,
  "tg_offset": 260136343
 }
