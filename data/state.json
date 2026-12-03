@@ -897,7 +897,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-brand-fashion-2026-11-28-17",
   "focus-brand-fashion-2026-11-29-13",
   "focus-brand-fashion-2026-11-29-17",
   "focus-brand-fashion-2026-11-29-9",
@@ -948,6 +947,7 @@
   "focus-kitchen-and-home-2026-12-02-16",
   "focus-kitchen-and-home-2026-12-02-21",
   "focus-kitchen-and-home-2026-12-03-11",
+  "focus-kitchen-and-home-2026-12-03-16",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -2657,13 +2657,6 @@
  },
  "pick_queue": [
   {
-   "id": "Rain umbrella",
-   "over_cap_ok": true,
-   "sid": "rain-1203-0",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "id": "Rain jacket",
    "over_cap_ok": true,
    "sid": "rain-1203-1",
@@ -2906,6 +2899,64 @@
    "sid": "coupon-deal-2026-12-03-14",
    "store": "ali_coupon",
    "url": "coupon"
+  },
+  {
+   "desc_he": "\u05e7\u05e8\u05dd \u05d4\u05d2\u05e0\u05d4 \u05e7\u05dc\u05d9\u05dc \u05d5\u05dc\u05d7\u05d5\u05ea \u05d4\u05d9\u05d0\u05dc\u05d5\u05e8\u05d5\u05e0\u05d9\u05ea, \u05dc\u05e2\u05d5\u05e8 \u05e8\u05d2\u05d9\u05dc \u05d5\u05d9\u05d1\u05e9. \u05de\u05e2\u05dc 50 \u05e0\u05de\u05db\u05e8\u05d5 \u05d1-KSP",
+   "id": "494632",
+   "image": "https://img.ksp.co.il/item/494632/b_1.jpg",
+   "not_before": "2026-12-03T13:50:00+00:00",
+   "over_cap_ok": true,
+   "price": 69,
+   "sid": "pick-ksp-494632",
+   "store": "ksp",
+   "title": "Skin1004 \u05e7\u05e8\u05dd \u05d4\u05d2\u05e0\u05d4 \u05e1\u05e8\u05d5\u05dd \u05e2\u05dd \u05e1\u05e0\u05d8\u05dc\u05d4 SPF50+, 50 \u05de\"\u05dc",
+   "url": "https://ksp.co.il/web/item/494632",
+   "was": 0
+  },
+  {
+   "alt": [],
+   "id": "1005007265978938",
+   "not_before": "2026-12-03T16:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1203-1005007265978938",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005007265978938.html"
+  },
+  {
+   "alt": [],
+   "id": "1005009211834225",
+   "not_before": "2026-12-04T06:00:00+00:00",
+   "note_he": "\ud83d\udd0b \u05e1\u05d5\u05dc\u05dc\u05d4 \u05dc\u05d0 \u05db\u05dc\u05d5\u05dc\u05d4",
+   "over_cap_ok": true,
+   "sid": "pick-1203-1005009211834225",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005009211834225.html"
+  },
+  {
+   "alt": [],
+   "id": "1005009804837536",
+   "not_before": "2026-12-04T10:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1203-1005009804837536",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005009804837536.html"
+  },
+  {
+   "alt": [],
+   "id": "1005005386788865",
+   "not_before": "2026-12-04T13:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1203-1005005386788865",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005005386788865.html"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-03-16",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3713,6 +3764,10 @@
   "pick-1202c-B09ZCDYPR6",
   "pick-1202c-B0D8JDPKKS",
   "pick-1202c-B0H269JK8B",
+  "pick-1203-1005005386788865",
+  "pick-1203-1005007265978938",
+  "pick-1203-1005009211834225",
+  "pick-1203-1005009804837536",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -3738,6 +3793,7 @@
   "pick-ksp-453663",
   "pick-ksp-478349",
   "pick-ksp-488401",
+  "pick-ksp-494632",
   "pick-ksp-494698",
   "pick-ksp-494925-test",
   "pick-ksp-515724",
