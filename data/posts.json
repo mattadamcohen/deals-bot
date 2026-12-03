@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B0GQVL33CS",
-  "title": "Hanes Men's Undershirt Crewneck 5-Pack— Midweight T-Shirts",
-  "title_he": "Hanes גופיית גברים עם צווארון עגול 5-Pack— חולצות טריקו בינוניות",
-  "price": "$34.48",
-  "was": "",
-  "discount": "",
-  "rating": "4.4",
-  "reviews": "108",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1685,
-  "image": "https://m.media-amazon.com/images/I/61O5UO6iRLL._AC_SL1500_.jpg",
-  "variant": 148,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1685,
-   1686
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/8732b5f3-bd20-49a3-9bce-1c389603b42b/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-02T16:46:46.802957+00:00"
- },
- {
   "asin": "ali-1005006641990725",
   "title": "New MIJIA Handheld Garment Steamer 2 Iron Home Electric Steam Cleaner Portable Foldable Mite Removal Flat Ironing Machine",
   "title_he": "חדש MIJIA מכשיר קיטור כף יד 2 מגהץ בית מנקה קיטור חשמלי נייד מתקפל הסרת קרדית מכונת גיהוץ שטוח",
@@ -1089,5 +1060,31 @@
   "category_en": "KSP deal",
   "category_he": "דיל KSP",
   "posted_at": "2026-12-03T16:31:01.297753+00:00"
+ },
+ {
+  "asin": "ksp-494632",
+  "title": "Skin1004 קרם הגנה סרום עם סנטלה SPF50+, 50 מ\"ל",
+  "title_he": "Skin1004 קרם הגנה סרום עם סנטלה SPF50+, 50 מ\"ל",
+  "price": "₪69",
+  "was": "",
+  "discount": "",
+  "rating": "",
+  "reviews": "",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1745,
+  "image": "https://img.ksp.co.il/item/494632/b_1.jpg",
+  "variant": 540,
+  "store": "ksp",
+  "link": "https://ksp.co.il/appkey/22544/item/494632",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "category_slug": "pick",
+  "category_en": "KSP deal",
+  "category_he": "דיל KSP",
+  "posted_at": "2026-12-03T16:45:46.201431+00:00"
  }
 ]
