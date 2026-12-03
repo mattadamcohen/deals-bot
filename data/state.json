@@ -2658,13 +2658,6 @@
  },
  "pick_queue": [
   {
-   "id": "Rain boots",
-   "over_cap_ok": true,
-   "sid": "rain-1203-2",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "desc_he": "\u05e7\u05d5\u05e0\u05e1\u05d5\u05dc\u05ea PS5 Slim \u05e2\u05dd \u05db\u05d5\u05e0\u05df Blu-ray, \u05d1\u05d0\u05e0\u05d3\u05dc \u05e2\u05dd \u05e9\u05e0\u05d9 \u05de\u05e9\u05d7\u05e7\u05d9\u05dd. \u05d0\u05d7\u05e8\u05d9\u05d5\u05ea \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9 \u05d9\u05e9\u05e4\u05d0\u05e8, \u05e2\u05d3 12 \u05ea\u05e9\u05dc\u05d5\u05de\u05d9\u05dd \u05dc\u05dc\u05d0 \u05e8\u05d9\u05d1\u05d9\u05ea",
    "id": "516379",
    "image": "https://img.ksp.co.il/item/516379/b_1.jpg",
@@ -2951,6 +2944,88 @@
    "sid": "focus-kitchen-and-home-2026-12-03-16",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "B089GYBVSF",
+   "not_before": "2026-12-03T17:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1203b-B089GYBVSF",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B089GYBVSF"
+  },
+  {
+   "alt": [],
+   "id": "B08TPXXCPL",
+   "not_before": "2026-12-04T07:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1203b-B08TPXXCPL",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B08TPXXCPL"
+  },
+  {
+   "alt": [],
+   "id": "B09H25VF96",
+   "not_before": "2026-12-04T09:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1203b-B09H25VF96",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B09H25VF96"
+  },
+  {
+   "alt": [],
+   "id": "B0DJWMXGLB",
+   "not_before": "2026-12-04T11:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1203b-B0DJWMXGLB",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0DJWMXGLB"
+  },
+  {
+   "alt": [],
+   "id": "B0H4WF89N4",
+   "not_before": "2026-12-04T14:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1203b-B0H4WF89N4",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0H4WF89N4"
+  },
+  {
+   "alt": [],
+   "id": "B0GWRR3V9R",
+   "not_before": "2026-12-04T16:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1203b-B0GWRR3V9R",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0GWRR3V9R"
+  },
+  {
+   "alt": [],
+   "id": "B0989FZ3N6",
+   "not_before": "2026-12-04T18:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1203b-B0989FZ3N6",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0989FZ3N6"
+  },
+  {
+   "alt": [],
+   "id": "B0G2QPHF9Z",
+   "not_before": "2026-12-04T19:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1203b-B0G2QPHF9Z",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0G2QPHF9Z"
+  },
+  {
+   "alt": [],
+   "id": "1005013422308954",
+   "not_before": "2026-12-04T12:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1203-1005013422308954",
+   "store": "aliexpress",
+   "title": "G10 Mini Thumb Camera, lipstick-shaped pocket digital camera with wide-angle lens",
+   "url": "https://www.aliexpress.com/item/1005013422308954.html"
   }
  ],
  "posted": {
@@ -3763,6 +3838,15 @@
   "pick-1203-1005007265978938",
   "pick-1203-1005009211834225",
   "pick-1203-1005009804837536",
+  "pick-1203-1005013422308954",
+  "pick-1203b-B089GYBVSF",
+  "pick-1203b-B08TPXXCPL",
+  "pick-1203b-B0989FZ3N6",
+  "pick-1203b-B09H25VF96",
+  "pick-1203b-B0DJWMXGLB",
+  "pick-1203b-B0G2QPHF9Z",
+  "pick-1203b-B0GWRR3V9R",
+  "pick-1203b-B0H4WF89N4",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -3816,5 +3900,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136345
+ "tg_offset": 260136346
 }
