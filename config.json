@@ -4101,6 +4101,64 @@
         "sorbus"
       ],
       "avoid": "\\b(replacement|parts?|filters?|refill|lid only|gasket|for instant pot|for ninja|compatible)\\b"
+    },
+    {
+      "name": "Rain umbrella",
+      "hours": [],
+      "repost_days": 7,
+      "queries": [
+        "Repel windproof travel umbrella",
+        "Totes automatic umbrella",
+        "windproof compact umbrella auto open close",
+        "large golf umbrella windproof",
+        "inverted reverse umbrella"
+      ],
+      "require_any": [
+        "umbrella"
+      ],
+      "avoid": "\\b(kids?|boys?|girls?|toddler|baby|infant|youth|costume|toy|dog|pet)\\b"
+    },
+    {
+      "name": "Rain jacket",
+      "hours": [],
+      "repost_days": 7,
+      "queries_per_run": 3,
+      "queries": [
+        "Columbia men's rain jacket",
+        "Columbia women's rain jacket",
+        "The North Face rain jacket men",
+        "The North Face women's rain jacket",
+        "Helly Hansen rain jacket",
+        "Under Armour rain jacket",
+        "Marmot PreCip rain jacket"
+      ],
+      "require_any": [
+        "columbia",
+        "north face",
+        "helly hansen",
+        "under armour",
+        "marmot",
+        "carhartt",
+        "patagonia"
+      ],
+      "avoid": "\\b(kids?|boys?|girls?|toddler|baby|infant|youth|costume|toy|dog|pet)\\b"
+    },
+    {
+      "name": "Rain boots",
+      "hours": [],
+      "repost_days": 7,
+      "queries": [
+        "Hunter rain boots women",
+        "Crocs rain boots",
+        "Chelsea rain boots women",
+        "men's waterproof rain boots"
+      ],
+      "require_any": [
+        "rain boot",
+        "rainboot",
+        "waterproof"
+      ],
+      "avoid": "\\b(kids?|boys?|girls?|toddler|baby|infant|youth|costume|toy|dog|pet)\\b"
     }
   ],
   "caption_style": "short",
