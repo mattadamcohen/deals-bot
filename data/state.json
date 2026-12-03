@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 40
+  "2026-12-03": 41
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -616,6 +616,7 @@
   "medicube pdrn peptide serum": "2026-11-24T10:31:25.532731+00:00",
   "medicube toner pads zero": "2026-11-27T14:49:08.342471+00:00",
   "medicube wrapping mask collagen": "2026-11-24T13:01:00.222795+00:00",
+  "medusa z folding electric": "2026-12-03T19:30:54.418237+00:00",
   "men business watches fashion": "2026-11-19T15:31:12.228720+00:00",
   "mighty patch hero cosmetics": "2026-11-14T10:36:43.455648+00:00",
   "mijia electric oral irrigator": "2026-11-20T09:30:51.707539+00:00",
@@ -1707,7 +1708,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T13:49:59.376015+00:00",
- "last_post_at": "2026-12-03T19:16:24.572734+00:00",
+ "last_post_at": "2026-12-03T19:30:54.417836+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2731,17 +2732,6 @@
   },
   {
    "alt": [],
-   "id": "1005013464233358",
-   "not_before": "2026-12-03T19:30:00+00:00",
-   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05e4\u05d8\u05d5\u05e8 \u05de\u05de\u05e1",
-   "over_cap_ok": true,
-   "ships_il": true,
-   "sid": "pick-ilwh-1005013464233358",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005013464233358.html"
-  },
-  {
-   "alt": [],
    "id": "1005007805644286",
    "not_before": "2026-12-04T17:00:00+00:00",
    "note_he": "\ud83d\udd0c \u05d2\u05e8\u05e1\u05d4 \u05e1\u05d9\u05e0\u05d9\u05ea (\u05ea\u05e7\u05e2 \u05e1\u05d9\u05e0\u05d9, \u05e6\u05e8\u05d9\u05da \u05de\u05ea\u05d0\u05dd \u05dc\u05e9\u05e7\u05e2 \u05d9\u05e9\u05e8\u05d0\u05dc\u05d9)",
@@ -3710,6 +3700,7 @@
   "ali-1005013457537419": "2026-12-01T14:01:02.369967+00:00",
   "ali-1005013462501185": "2026-12-02T18:01:25.481839+00:00",
   "ali-1005013463996179": "2026-12-01T12:05:36.404031+00:00",
+  "ali-1005013464233358": "2026-12-03T19:30:54.261072+00:00",
   "ali-1005013466299104": "2026-11-23T05:15:43.432134+00:00",
   "ali-1005013466972216": "2026-12-02T15:00:44.944659+00:00",
   "ali-1005013468934424": "2026-12-03T19:16:24.497860+00:00",
@@ -3754,16 +3745,15 @@
  ],
  "recent_themes": [
   "other",
-  "other",
   "home",
   "kids",
   "tech",
   "home",
   "home",
-  "tech"
+  "tech",
+  "sport"
  ],
  "recent_titles": [
-  "XTEINK X4 Classic (X4 V2) 4.3\" Magnetic Pocket Ebook Reader Ultra Thin 4.9mm E-paper 920mAh Unlocked Official Global Version",
   "Wrangler Men's Comfort Flex Waist Relaxed Fit Jean",
   "Electro Max 2000W Smart Induction Cooker Ultra Thin Touch Control Electric Hot Plate 10 Power Levels Home Kitchen Countertop Hot Pot Stove 3H Timer Cooktop",
   "\u05e9\u05d5\u05d0\u05d1 \u05d5\u05e9\u05d5\u05d8\u05e3 \u05e8\u05d5\u05d1\u05d5\u05d8\u05d9 Ezviz RS20 Pro, \u05dc\u05d1\u05df",
@@ -3774,7 +3764,8 @@
   "Xiaomi Self Install Smart Lock No Drill DIY Retrofit Smart Door Lock Matter over Thread WiFi Bluetooth App Remote Unlock Google Voice Control Auto Lock",
   "DIVEDEER Water Spray Window Cleaning Robot Intelligent High-Rise Double-Sided Brushless Motor Glass Cleaner Spray Type",
   "COLTURA Shabbat Wall Light Zomet Approved Mechanical Shutter Dimming Bedside Reading Lamp Flexible Gooseneck LED Aluminum Sconce for Bedroom",
-  "Vention 50000mAh 65W PD PPS Power Bank Supports Laptop Charging With LED Flashlight Portable External Battery 6-Device Charging"
+  "Vention 50000mAh 65W PD PPS Power Bank Supports Laptop Charging With LED Flashlight Portable External Battery 6-Device Charging",
+  "Medusa Z7- Folding Electric Bike 350W 48V 10A, 20 Inch Magnesium Wheels, Shimano 6-Speed, Dual Disc Brakes, Color Display"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
