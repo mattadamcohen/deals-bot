@@ -1,31 +1,5 @@
 [
  {
-  "asin": "ksp-431458",
-  "title": "LEGO Speed Champions 77257 McLaren W1",
-  "title_he": "LEGO Speed Champions 77257 McLaren W1",
-  "price": "₪77.9",
-  "was": "₪84.9",
-  "discount": "8%",
-  "rating": "",
-  "reviews": "",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1682,
-  "image": "https://img.ksp.co.il/item/431458/b_1.jpg",
-  "variant": 817,
-  "store": "ksp",
-  "link": "https://ksp.co.il/appkey/22544/item/431458",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "category_slug": "pick",
-  "category_en": "KSP deal",
-  "category_he": "דיל KSP",
-  "posted_at": "2026-12-02T16:01:08.208475+00:00"
- },
- {
   "asin": "ksp-421956",
   "title": "קפטן קריין: מנוף על שלט מבית Machina",
   "title_he": "קפטן קריין: מנוף על שלט מבית Machina",
@@ -1086,5 +1060,34 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-03T15:15:53.559042+00:00"
+ },
+ {
+  "asin": "B07YH2VD6W",
+  "title": "Wrangler Men's Comfort Flex Waist Relaxed Fit Jean",
+  "title_he": "Wrangler Men's Comfort Flex Waist Relaxed Fit Jean",
+  "price": "$34.09",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "60,941",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1741,
+  "image": "https://m.media-amazon.com/images/I/61GqCa589gL._AC_SL1080_.jpg",
+  "variant": 418,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1741,
+   1742
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/932b6b08-4574-4aa4-9bd0-26de5bfe9321/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-03T15:31:44.673785+00:00"
  }
 ]
