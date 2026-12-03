@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 20
+  "2026-12-03": 21
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -46,6 +46,7 @@
   "B0CL9KDMYD": "2026-11-24T12:02:22.390815+00:00",
   "B0CLGS21T3": "2026-12-02T09:49:13.367010+00:00",
   "B0CLP7HXJ2": "2026-11-29T13:01:29.062788+00:00",
+  "B0CPNRVGLV": "2026-12-03T12:01:36.771665+00:00",
   "B0CQR963W4": "2026-11-30T07:49:01.229428+00:00",
   "B0CS1ZBFXR": "2026-11-25T16:45:53.588873+00:00",
   "B0CTCKXB2P": "2026-11-26T20:45:51.242363+00:00",
@@ -553,6 +554,7 @@
   "levi's original trucker jacket": "2026-12-02T18:16:53.947578+00:00",
   "levi's ribcage straight full": "2026-11-28T15:01:17.892787+00:00",
   "levi's shaping wide-leg jeans": "2026-11-21T14:04:37.236250+00:00",
+  "levi's superlow loose jeans": "2026-12-03T12:01:36.771673+00:00",
   "lifewit clothes storage bins": "2026-11-29T14:06:02.043638+00:00",
   "lige smart watch women": "2026-12-01T13:31:02.599524+00:00",
   "lillusory cardigan for women": "2026-11-17T11:00:52.057190+00:00",
@@ -889,7 +891,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-brand-fashion-2026-11-27-17",
   "focus-brand-fashion-2026-11-27-9",
   "focus-brand-fashion-2026-11-28-17",
   "focus-brand-fashion-2026-11-29-13",
@@ -907,6 +908,7 @@
   "focus-brand-fashion-2026-12-02-20",
   "focus-brand-fashion-2026-12-02-9",
   "focus-brand-fashion-2026-12-03-13",
+  "focus-brand-fashion-2026-12-03-14",
   "focus-brand-fashion-2026-12-03-8",
   "focus-brand-fashion-2026-12-03-9",
   "focus-brand-tech-2026-11-26-15",
@@ -1690,7 +1692,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T09:19:59.822203+00:00",
- "last_post_at": "2026-12-03T11:46:10.121307+00:00",
+ "last_post_at": "2026-12-03T12:01:36.771251+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2890,6 +2892,14 @@
    "sid": "pick-1202c-B0D8JDPKKS",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0D8JDPKKS"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-03-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -3081,6 +3091,7 @@
   "B0F6VKZ4FB": "2026-11-17T16:01:58.081078+00:00",
   "B0F7K6G16L": "2026-11-22T15:46:33.280623+00:00",
   "B0F9SW7V12": "2026-11-30T16:09:52.086965+00:00",
+  "B0F9ZWSXW3": "2026-12-03T12:01:36.751903+00:00",
   "B0FBGR7Z6K": "2026-11-17T11:00:51.987332+00:00",
   "B0FCHQ65TK": "2026-11-26T20:45:51.183367+00:00",
   "B0FCY7L7SZ": "2026-11-26T13:30:55.946273+00:00",
@@ -3583,17 +3594,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "kitchen",
   "other",
   "other",
   "fashion",
   "other",
   "kids",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "Electro MAX 2000W Single Burner Infrared Cooker, Smart Touch & Knob Control Ceramic Stove, Universal Pots Compatibility, No Radiation, 3H Timer Electric Cooktop for Israel 230V",
   "UGREEN Nexode Pro 160W GaN USB C Charger, 5-Port Smart Display Charger",
   "99 Speed Professional Muscle Massage Gun Massager Massager for Neck and Back Massage Instrument Dropshipping Fitness Equipment",
   "Skechers Men's Summits High Range Slip-in",
@@ -3604,7 +3614,8 @@
   "Under Armour Men's GL Foundation Short Sleeve T-Shirt",
   "PURE CHAMP Sweatpants for Men 3 Pack Fleece Joggers Athletic Workout Mens Sweatpants with Zipper Pockets Size S-5XL",
   "New Remote Control Car RC Drift Racing Vehicle Off Road Alloy 2.4G Radio High-Speed Trucks With LED Light Climbing Gift Kid Toys",
-  "Columbia Men's Powder Lite II Puffer Jacket"
+  "Columbia Men's Powder Lite II Puffer Jacket",
+  "Levi's Women's Superlow Loose Jeans"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3741,6 +3752,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 8,
+ "since_ali": 9,
  "tg_offset": 260136344
 }
