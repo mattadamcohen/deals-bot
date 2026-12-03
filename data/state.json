@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 19
+  "2026-12-03": 20
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -51,6 +51,7 @@
   "B0CTCKXB2P": "2026-11-26T20:45:51.242363+00:00",
   "B0CTL2PTWK": "2026-11-25T19:01:09.425942+00:00",
   "B0CV232LPZ": "2026-11-30T18:06:26.634477+00:00",
+  "B0CV64DHSH": "2026-12-03T11:46:10.121629+00:00",
   "B0CYGCLR96": "2026-11-21T15:00:57.312819+00:00",
   "B0CZGWS9MV": "2026-11-16T19:49:00.788634+00:00",
   "B0CZLLQN45": "2026-11-17T13:31:29.829628+00:00",
@@ -346,6 +347,7 @@
   "columbia heavenly hooded jacket": "2026-11-30T07:01:47.401980+00:00",
   "columbia pfg bonehead lea": "2026-12-02T15:46:07.882543+00:00",
   "columbia pfg castback non": "2026-11-26T19:01:03.236953+00:00",
+  "columbia powder lite ii": "2026-12-03T11:46:10.121634+00:00",
   "columbia rugged ridge high": "2026-11-29T18:15:52.636649+00:00",
   "columbia thistletown hills short": "2026-11-26T06:01:06.279011+00:00",
   "columbia voodoo falls turbodown": "2026-11-27T07:01:19.516005+00:00",
@@ -1688,7 +1690,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T09:19:59.822203+00:00",
- "last_post_at": "2026-12-03T11:30:58.168772+00:00",
+ "last_post_at": "2026-12-03T11:46:10.121307+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2888,14 +2890,6 @@
    "sid": "pick-1202c-B0D8JDPKKS",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0D8JDPKKS"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-03-13",
-   "store": "amazon_focus",
-   "url": "focus"
   }
  ],
  "posted": {
@@ -3033,6 +3027,7 @@
   "B0CL7L523F": "2026-11-24T13:34:08.616792+00:00",
   "B0CLGNYKFR": "2026-12-02T09:49:13.282820+00:00",
   "B0CLQDBRD2": "2026-11-26T06:01:06.240917+00:00",
+  "B0CLQY615S": "2026-12-03T11:46:10.081781+00:00",
   "B0CLR7G8MK": "2026-11-27T06:31:14.399238+00:00",
   "B0CLRB4QLM": "2026-12-03T07:31:30.464134+00:00",
   "B0CM5FL5DS": "2026-11-30T07:49:01.206718+00:00",
@@ -3588,17 +3583,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "kitchen",
   "other",
   "other",
   "fashion",
   "other",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "Mini Electric Screwdriver, 12/50/62/120 in 1 Rechargeable Cordless Precision Power Screwdriver Set, LED Lights, Magnetic Mat",
   "Electro MAX 2000W Single Burner Infrared Cooker, Smart Touch & Knob Control Ceramic Stove, Universal Pots Compatibility, No Radiation, 3H Timer Electric Cooktop for Israel 230V",
   "UGREEN Nexode Pro 160W GaN USB C Charger, 5-Port Smart Display Charger",
   "99 Speed Professional Muscle Massage Gun Massager Massager for Neck and Back Massage Instrument Dropshipping Fitness Equipment",
@@ -3609,7 +3603,8 @@
   "\u05de\u05e7\u05e8\u05df \u05e7\u05d5\u05dc Klipsch Flexus Core 100 Dolby Atmos, 2.1 \u05e2\u05e8\u05d5\u05e6\u05d9\u05dd",
   "Under Armour Men's GL Foundation Short Sleeve T-Shirt",
   "PURE CHAMP Sweatpants for Men 3 Pack Fleece Joggers Athletic Workout Mens Sweatpants with Zipper Pockets Size S-5XL",
-  "New Remote Control Car RC Drift Racing Vehicle Off Road Alloy 2.4G Radio High-Speed Trucks With LED Light Climbing Gift Kid Toys"
+  "New Remote Control Car RC Drift Racing Vehicle Off Road Alloy 2.4G Radio High-Speed Trucks With LED Light Climbing Gift Kid Toys",
+  "Columbia Men's Powder Lite II Puffer Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3746,6 +3741,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 7,
+ "since_ali": 8,
  "tg_offset": 260136344
 }
