@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 18
+  "2026-12-03": 19
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -635,6 +635,7 @@
   "new metal magnetic basket": "2026-11-27T10:05:43.998073+00:00",
   "new mijia handheld garment": "2026-12-02T17:05:44.279968+00:00",
   "new p air blower": "2026-11-18T07:01:06.771354+00:00",
+  "new remote control car": "2026-12-03T11:30:58.169180+00:00",
   "new squishy watermelon fidget": "2026-11-21T06:31:24.904936+00:00",
   "new v electric go-kart": "2026-11-20T16:01:03.784343+00:00",
   "new video baby monitor": "2026-11-28T18:45:49.763736+00:00",
@@ -1687,7 +1688,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T09:19:59.822203+00:00",
- "last_post_at": "2026-12-03T11:16:24.964716+00:00",
+ "last_post_at": "2026-12-03T11:30:58.168772+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2671,15 +2672,6 @@
   },
   {
    "alt": [],
-   "id": "1005013263515383",
-   "not_before": "2026-12-03T11:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1201c-1005013263515383",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005013263515383.html"
-  },
-  {
-   "alt": [],
    "id": "1005013275842131",
    "not_before": "2026-12-03T14:30:00+00:00",
    "over_cap_ok": true,
@@ -3544,6 +3536,7 @@
   "ali-1005013221749099": "2026-11-27T18:00:56.959728+00:00",
   "ali-1005013255675231": "2026-11-18T15:01:02.388792+00:00",
   "ali-1005013261781803": "2026-11-21T18:00:54.788125+00:00",
+  "ali-1005013263515383": "2026-12-03T11:30:58.119948+00:00",
   "ali-1005013265794936": "2026-11-26T15:30:55.930355+00:00",
   "ali-1005013266302236": "2026-11-29T08:16:12.959097+00:00",
   "ali-1005013277989107": "2026-11-24T14:01:02.990771+00:00",
@@ -3595,17 +3588,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "sport",
   "fashion",
   "other",
   "kitchen",
   "other",
   "other",
   "fashion",
-  "other"
+  "other",
+  "kids"
  ],
  "recent_titles": [
-  "Columbia Men's Ascender Softshell Jacket",
   "Mini Electric Screwdriver, 12/50/62/120 in 1 Rechargeable Cordless Precision Power Screwdriver Set, LED Lights, Magnetic Mat",
   "Electro MAX 2000W Single Burner Infrared Cooker, Smart Touch & Knob Control Ceramic Stove, Universal Pots Compatibility, No Radiation, 3H Timer Electric Cooktop for Israel 230V",
   "UGREEN Nexode Pro 160W GaN USB C Charger, 5-Port Smart Display Charger",
@@ -3616,7 +3608,8 @@
   "KitchenAid Universal Tool and Gadget Set, 16-Piece, Mineral Water",
   "\u05de\u05e7\u05e8\u05df \u05e7\u05d5\u05dc Klipsch Flexus Core 100 Dolby Atmos, 2.1 \u05e2\u05e8\u05d5\u05e6\u05d9\u05dd",
   "Under Armour Men's GL Foundation Short Sleeve T-Shirt",
-  "PURE CHAMP Sweatpants for Men 3 Pack Fleece Joggers Athletic Workout Mens Sweatpants with Zipper Pockets Size S-5XL"
+  "PURE CHAMP Sweatpants for Men 3 Pack Fleece Joggers Athletic Workout Mens Sweatpants with Zipper Pockets Size S-5XL",
+  "New Remote Control Car RC Drift Racing Vehicle Off Road Alloy 2.4G Radio High-Speed Trucks With LED Light Climbing Gift Kid Toys"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3754,5 +3747,5 @@
   "shot-1121-8"
  ],
  "since_ali": 7,
- "tg_offset": 260136343
+ "tg_offset": 260136344
 }
