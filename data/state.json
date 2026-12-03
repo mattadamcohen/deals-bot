@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 30
+  "2026-12-03": 31
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -414,6 +414,7 @@
   "electro max w hot": "2026-12-03T13:16:13.924672+00:00",
   "electro max w in-": "2026-12-03T06:01:34.646897+00:00",
   "electro max w single": "2026-12-03T08:01:01.024695+00:00",
+  "electro max w smart": "2026-12-03T16:01:57.261744+00:00",
   "electro max w wall": "2026-12-02T18:01:25.535823+00:00",
   "elegoo matte pla filament": "2026-11-30T09:16:42.890394+00:00",
   "energizer aa and aaa": "2026-11-22T05:04:10.388173+00:00",
@@ -900,7 +901,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-brand-fashion-2026-11-29-17",
   "focus-brand-fashion-2026-11-29-9",
   "focus-brand-fashion-2026-11-30-13",
   "focus-brand-fashion-2026-11-30-17",
@@ -959,7 +959,8 @@
   "focus-men-s-brand-fashion-2026-12-02-12",
   "focus-men-s-brand-fashion-2026-12-02-18",
   "focus-men-s-brand-fashion-2026-12-03-11",
-  "focus-men-s-brand-fashion-2026-12-03-12"
+  "focus-men-s-brand-fashion-2026-12-03-12",
+  "focus-men-s-brand-fashion-2026-12-03-18"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1701,7 +1702,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T13:49:59.376015+00:00",
- "last_post_at": "2026-12-03T15:31:44.675230+00:00",
+ "last_post_at": "2026-12-03T16:01:57.261352+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2661,19 +2662,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-03T16:00:00+00:00",
-   "id": "1005011594844647",
-   "not_before": "2026-12-03T16:00:00+00:00",
-   "note_en": "\ud83d\udce6 Ships from an Israel warehouse \u00b7 no import tax",
-   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05d1\u05dc\u05d9 \u05de\u05db\u05e1",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-ilwh-1005011594844647",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005011594844647.html"
-  },
-  {
-   "alt": [],
    "id": "1005009802745608",
    "not_before": "2026-12-03T17:00:00+00:00",
    "over_cap_ok": true,
@@ -3025,6 +3013,14 @@
    "sid": "pick-1203-1005009384400767",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005009384400767.html"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-03-18",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3578,6 +3574,7 @@
   "ali-1005011574489164": "2026-11-23T17:46:19.947172+00:00",
   "ali-1005011587245434": "2026-11-25T11:01:03.546583+00:00",
   "ali-1005011590480079": "2026-12-03T06:01:34.618761+00:00",
+  "ali-1005011594844647": "2026-12-03T16:01:57.050839+00:00",
   "ali-1005011607383928": "2026-11-26T11:45:48.553696+00:00",
   "ali-1005011608627646": "2026-11-20T06:30:51.349599+00:00",
   "ali-1005011624497609": "2026-11-30T12:31:19.154178+00:00",
@@ -3714,7 +3711,7 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "aliexpress/kitchen gadgets",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -3728,17 +3725,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "home",
   "other",
   "other",
   "kids",
   "kitchen",
   "other",
   "other",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "New Remote Control Car RC Drift Racing Vehicle Off Road Alloy 2.4G Radio High-Speed Trucks With LED Light Climbing Gift Kid Toys",
   "Columbia Men's Powder Lite II Puffer Jacket",
   "Levi's Women's Superlow Loose Jeans",
   "Bodyguard Inverted Umbrella - Large Windproof for Rain & Sun, Compact Reverse With Reflective Stripe, Teflon-Coated for Women Men, Travel Folding With Cover Bag",
@@ -3749,7 +3745,8 @@
   "Banana Holder Stand Keep Banana Fresh Modern Rack Hanger Tree Stand Hook for Kitchen Countertop Cute Kitchen Gadget",
   "Sony PlayStation 5 Slim 1TB + \u05e9\u05e0\u05d9 \u05de\u05e9\u05d7\u05e7\u05d9\u05dd: Spider-Man 2 \u05d5-GT7",
   "XTEINK X4 Classic (X4 V2) 4.3\" Magnetic Pocket Ebook Reader Ultra Thin 4.9mm E-paper 920mAh Unlocked Official Global Version",
-  "Wrangler Men's Comfort Flex Waist Relaxed Fit Jean"
+  "Wrangler Men's Comfort Flex Waist Relaxed Fit Jean",
+  "Electro Max 2000W Smart Induction Cooker Ultra Thin Touch Control Electric Hot Plate 10 Power Levels Home Kitchen Countertop Hot Pot Stove 3H Timer Cooktop"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3904,5 +3901,5 @@
   "shot-1121-8"
  ],
  "since_ali": 2,
- "tg_offset": 260136346
+ "tg_offset": 260136347
 }
