@@ -58,6 +58,15 @@ elif sys.argv[1] == "welcome":
         pr = requests.post(f"{API}/pinChatMessage", data=dict(chat_id=CHAT, message_id=mid, disable_notification="true"),
                            timeout=60).json()
         print("pin", pr.get("ok"), pr.get("description", ""))
+elif sys.argv[1] == "pinned":  # channel intro message, no button, pinned silently
+    r = requests.post(f"{API}/sendMessage", data=dict(chat_id=CHAT, parse_mode="HTML", text=(BASE / "pinned.txt").read_text(),
+                      disable_web_page_preview="true", disable_notification="true"), timeout=60).json()
+    mid = r.get("result", {}).get("message_id")
+    print("sendMessage", r.get("ok"), r.get("description", ""), mid)
+    if mid:
+        pr = requests.post(f"{API}/pinChatMessage", data=dict(chat_id=CHAT, message_id=mid, disable_notification="true"),
+                           timeout=60).json()
+        print("pin", pr.get("ok"), pr.get("description", ""))
 elif sys.argv[1] == "publish":
     call("editMessageText", chat_id=CHAT, message_id=RULES_ID, text=rules)
     call("editMessageText", chat_id=CHAT, message_id=PINNED_ID, parse_mode="HTML", text=post,
