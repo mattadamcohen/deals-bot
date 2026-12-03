@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 35
+  "2026-12-03": 36
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -651,7 +651,7 @@
   "new remote control car": "2026-12-03T11:30:58.169180+00:00",
   "new squishy watermelon fidget": "2026-11-21T06:31:24.904936+00:00",
   "new v electric go-kart": "2026-11-20T16:01:03.784343+00:00",
-  "new video baby monitor": "2026-11-28T18:45:49.763736+00:00",
+  "new video baby monitor": "2026-12-03T18:01:01.387013+00:00",
   "new zeblaze stratos pro": "2026-11-23T14:31:46.327848+00:00",
   "niimbot b b pro": "2026-12-01T12:30:59.649277+00:00",
   "niimbot b thermal printer": "2026-11-20T15:31:03.473352+00:00",
@@ -904,8 +904,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-brand-fashion-2026-11-29-9",
-  "focus-brand-fashion-2026-11-30-13",
   "focus-brand-fashion-2026-11-30-17",
   "focus-brand-fashion-2026-11-30-9",
   "focus-brand-fashion-2026-12-01-13",
@@ -919,6 +917,7 @@
   "focus-brand-fashion-2026-12-03-13",
   "focus-brand-fashion-2026-12-03-14",
   "focus-brand-fashion-2026-12-03-17",
+  "focus-brand-fashion-2026-12-03-20",
   "focus-brand-fashion-2026-12-03-8",
   "focus-brand-fashion-2026-12-03-9",
   "focus-brand-tech-2026-11-26-15",
@@ -942,6 +941,7 @@
   "focus-brand-tech-2026-12-02-20",
   "focus-brand-tech-2026-12-03-10",
   "focus-brand-tech-2026-12-03-15",
+  "focus-brand-tech-2026-12-03-20",
   "focus-kitchen-and-home-2026-11-29-16",
   "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
@@ -1705,7 +1705,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T13:49:59.376015+00:00",
- "last_post_at": "2026-12-03T17:30:52.470928+00:00",
+ "last_post_at": "2026-12-03T18:01:01.386575+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2665,16 +2665,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005001604803924",
-   "note_he": "\ud83d\udcf0 \u05dc\u05e4\u05d9 \u05de\u05d0\u05e7\u05d5, \u05de\u05d5\u05e0\u05d9\u05d8\u05d5\u05e8 \u05d5\u05d9\u05d3\u05d0\u05d5 5 \u05d0\u05d9\u05e0\u05e5' \u05dc\u05ea\u05d9\u05e0\u05d5\u05e7 \u05d4\u05d5\u05d0 \u05de\u05d4\u05dc\u05d4\u05d9\u05d8\u05d9\u05dd \u05e9\u05dc \u05d4\u05d1\u05dc\u05d0\u05e7 \u05e4\u05e8\u05d9\u05d9\u05d3\u05d9 (\u05d1\u05d0\u05e8\u05e5: \u20aa450 \u05e2\u05d3 \u20aa680). \ud83d\udd0c \u05dc\u05d1\u05d7\u05d5\u05e8 \u05ea\u05e7\u05e2 EU",
-   "over_cap_ok": true,
-   "repost": true,
-   "sid": "pick-mako-1005001604803924",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005001604803924.html"
-  },
-  {
-   "alt": [],
    "id": "1005013580073078",
    "note_he": "\ud83d\udcf0 \u05dc\u05e4\u05d9 \u05de\u05d0\u05e7\u05d5: \u05de\u05d4\u05de\u05d5\u05e6\u05e8\u05d9\u05dd \u05d4\u05e0\u05de\u05db\u05e8\u05d9\u05dd \u05d1\u05d9\u05d5\u05ea\u05e8 \u05d1\u05d0\u05dc\u05d9\u05d0\u05e7\u05e1\u05e4\u05e8\u05e1 \u05d1\u05d1\u05dc\u05d0\u05e7 \u05e4\u05e8\u05d9\u05d9\u05d3\u05d9. \u05d1\u05d0\u05e8\u05e5: \u20aa690 \u05e2\u05d3 \u20aa1,190",
    "over_cap_ok": true,
@@ -3060,6 +3050,22 @@
    "sid": "pick-1203c-B0HN54M6Y2",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0HN54M6Y2"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-03-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-03-20",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3322,6 +3328,7 @@
   "B0HHJYF7SS": "2026-11-19T13:00:58.376909+00:00",
   "B0HKL7TPQQ": "2026-12-03T06:16:12.025652+00:00",
   "B0HMC3TGW7": "2026-11-21T19:01:11.969851+00:00",
+  "ali-1005001604803924": "2026-12-03T18:01:01.296940+00:00",
   "ali-1005004370747413": "2026-11-20T15:31:03.427709+00:00",
   "ali-1005005040902790": "2026-12-01T06:01:04.587796+00:00",
   "ali-1005005058062191": "2026-11-27T11:16:14.512926+00:00",
@@ -3769,15 +3776,14 @@
  "recent_themes": [
   "other",
   "other",
-  "other",
   "tech",
   "other",
   "other",
   "other",
-  "home"
+  "home",
+  "kids"
  ],
  "recent_titles": [
-  "Electro Max 1000W Hot Air Curling Brush Professional Styler for Quick Long-Lasting & Voluminous Curls Salon Results at Home",
   "\u05e9\u05e2\u05d5\u05df \u05d9\u05d3 Casio MTP-B175 \u05d9\u05d5\u05e0\u05d9\u05e1\u05e7\u05e1, \u05e8\u05e6\u05d5\u05e2\u05ea \u05e1\u05d9\u05dc\u05d9\u05e7\u05d5\u05df \u05d9\u05e8\u05d5\u05e7\u05d4",
   "6/12pcs Color and Shape Matching Toys, Simulated Egg Shapes with Storage Box - Geometric Shape & Color Learning Toy Set for Kids",
   "Banana Holder Stand Keep Banana Fresh Modern Rack Hanger Tree Stand Hook for Kitchen Countertop Cute Kitchen Gadget",
@@ -3788,7 +3794,8 @@
   "\u05e9\u05d5\u05d0\u05d1 \u05d5\u05e9\u05d5\u05d8\u05e3 \u05e8\u05d5\u05d1\u05d5\u05d8\u05d9 Ezviz RS20 Pro, \u05dc\u05d1\u05df",
   "Skin1004 \u05e7\u05e8\u05dd \u05d4\u05d2\u05e0\u05d4 \u05e1\u05e8\u05d5\u05dd \u05e2\u05dd \u05e1\u05e0\u05d8\u05dc\u05d4 SPF50+, 50 \u05de\"\u05dc",
   "Makita E-25096 Ratchet Screwdriver Hexagonal Sleeve Screwdriver Bits 44PCS Set Tool Attachments",
-  "Xiaomi Robot Vacuum H50 Robot Vacuum and Mop 10000Pa Suction LDS Laser Navigation Omni Station Auto Dust Emptying Mop Washing and Drying Auto Mop Lifting Anti Tangle White"
+  "Xiaomi Robot Vacuum H50 Robot Vacuum and Mop 10000Pa Suction LDS Laser Navigation Omni Station Auto Dust Emptying Mop Washing and Drying Auto Mop Lifting Anti Tangle White",
+  "New 5 inch Video Baby Monitor with Camera and Audio, 4X Zoom, 22Hrs Battery, 1000ft Range 2-Way Audio Temperature Sensor Lullaby"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3951,5 +3958,5 @@
   "shot-1121-8"
  ],
  "since_ali": 4,
- "tg_offset": 260136349
+ "tg_offset": 260136350
 }
