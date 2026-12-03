@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 26
+  "2026-12-03": 27
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -264,6 +264,7 @@
   "baby head protector backpack": "2026-11-16T08:01:44.321795+00:00",
   "backpack school bag girl": "2026-11-24T20:31:35.812339+00:00",
   "balance stacking board games": "2026-11-23T15:01:13.989479+00:00",
+  "banana holder stand keep": "2026-12-03T14:17:30.270925+00:00",
   "baseus bass bs lite": "2026-12-01T16:01:08.835956+00:00",
   "baseus bass ep ultra": "2026-11-23T10:31:23.565832+00:00",
   "baseus eh nc anc": "2026-11-20T17:01:02.349362+00:00",
@@ -1698,7 +1699,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T13:49:59.376015+00:00",
- "last_post_at": "2026-12-03T13:50:06.831786+00:00",
+ "last_post_at": "2026-12-03T14:17:30.270737+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2657,13 +2658,6 @@
  },
  "pick_queue": [
   {
-   "id": "Rain jacket",
-   "over_cap_ok": true,
-   "sid": "rain-1203-1",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "id": "Rain boots",
    "over_cap_ok": true,
    "sid": "rain-1203-2",
@@ -3467,6 +3461,7 @@
   "ali-1005010253550400": "2026-11-15T18:13:55.576662+00:00",
   "ali-1005010264262081": "2026-11-30T16:12:21.008946+00:00",
   "ali-1005010285585107": "2026-12-02T06:45:54.076112+00:00",
+  "ali-1005010285587177": "2026-12-03T14:17:30.234155+00:00",
   "ali-1005010323750589": "2026-11-19T06:01:02.107095+00:00",
   "ali-1005010323880088": "2026-11-18T17:30:57.396925+00:00",
   "ali-1005010330073102": "2026-11-20T06:00:51.600574+00:00",
@@ -3642,10 +3637,10 @@
   "ksp-494925": "2026-12-02T15:16:05.615585+00:00"
  },
  "recent_categories": [
-  "aliexpress/moving sand art lamp",
   "pick",
   "pick",
-  "aliexpress/kids toys"
+  "aliexpress/kids toys",
+  "aliexpress/kitchen gadgets"
  ],
  "recent_groups": [
   "hi",
@@ -3656,17 +3651,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "fashion",
   "fashion",
   "home",
   "other",
   "other",
-  "kids"
+  "kids",
+  "kitchen"
  ],
  "recent_titles": [
-  "KitchenAid Universal Tool and Gadget Set, 16-Piece, Mineral Water",
   "\u05de\u05e7\u05e8\u05df \u05e7\u05d5\u05dc Klipsch Flexus Core 100 Dolby Atmos, 2.1 \u05e2\u05e8\u05d5\u05e6\u05d9\u05dd",
   "Under Armour Men's GL Foundation Short Sleeve T-Shirt",
   "PURE CHAMP Sweatpants for Men 3 Pack Fleece Joggers Athletic Workout Mens Sweatpants with Zipper Pockets Size S-5XL",
@@ -3677,7 +3671,8 @@
   "Ocean Wave Aurora Projector Light USB Remote RGB Water Ripple 16 Colors Night Light Home Office Bar Living Room Ambient Light",
   "Electro Max 1000W Hot Air Curling Brush Professional Styler for Quick Long-Lasting & Voluminous Curls Salon Results at Home",
   "\u05e9\u05e2\u05d5\u05df \u05d9\u05d3 Casio MTP-B175 \u05d9\u05d5\u05e0\u05d9\u05e1\u05e7\u05e1, \u05e8\u05e6\u05d5\u05e2\u05ea \u05e1\u05d9\u05dc\u05d9\u05e7\u05d5\u05df \u05d9\u05e8\u05d5\u05e7\u05d4",
-  "6/12pcs Color and Shape Matching Toys, Simulated Egg Shapes with Storage Box - Geometric Shape & Color Learning Toy Set for Kids"
+  "6/12pcs Color and Shape Matching Toys, Simulated Egg Shapes with Storage Box - Geometric Shape & Color Learning Toy Set for Kids",
+  "Banana Holder Stand Keep Banana Fresh Modern Rack Hanger Tree Stand Hook for Kitchen Countertop Cute Kitchen Gadget"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3821,5 +3816,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136344
+ "tg_offset": 260136345
 }
