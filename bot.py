@@ -1948,7 +1948,7 @@ def main():
         except Exception as e:
             found = f"lookup failed ({e})"
         if isinstance(found, tuple) and state["posted"].get(found[0]["asin"]) and \
-                is_recent(state["posted"][found[0]["asin"]], CONFIG["repost_after_days"]):
+                is_recent(state["posted"][found[0]["asin"]], CONFIG["repost_after_days"]) and not pk.get("repost"):
             state["pick_queue"].remove(pk)
             if not pk.get("focus"):
                 tg_owner(f"🔁 Skipped your pick ({pk.get('id')}): it was already posted in the last 7 days")
