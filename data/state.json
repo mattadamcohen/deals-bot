@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 1
+  "2026-12-03": 2
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -391,6 +391,7 @@
   "electro max shabbat slow": "2026-12-02T08:01:30.837470+00:00",
   "electro max w carbon": "2026-12-01T12:05:36.546044+00:00",
   "electro max w electric": "2026-12-02T15:00:44.980587+00:00",
+  "electro max w in-": "2026-12-03T06:01:34.646897+00:00",
   "electro max w wall": "2026-12-02T18:01:25.535823+00:00",
   "elegoo matte pla filament": "2026-11-30T09:16:42.890394+00:00",
   "energizer aa and aaa": "2026-11-22T05:04:10.388173+00:00",
@@ -863,7 +864,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-brand-fashion-2026-11-25-13",
   "focus-brand-fashion-2026-11-25-17",
   "focus-brand-fashion-2026-11-25-9",
   "focus-brand-fashion-2026-11-26-13",
@@ -887,6 +887,7 @@
   "focus-brand-fashion-2026-12-02-17",
   "focus-brand-fashion-2026-12-02-20",
   "focus-brand-fashion-2026-12-02-9",
+  "focus-brand-fashion-2026-12-03-8",
   "focus-brand-tech-2026-11-26-15",
   "focus-brand-tech-2026-11-26-20",
   "focus-brand-tech-2026-11-27-10",
@@ -1664,7 +1665,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T05:05:24.384340+00:00",
- "last_post_at": "2026-12-03T05:16:22.180521+00:00",
+ "last_post_at": "2026-12-03T06:01:34.646458+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2609,19 +2610,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-03T06:00:00+00:00",
-   "id": "1005011590480079",
-   "not_before": "2026-12-03T06:00:00+00:00",
-   "note_en": "\ud83d\udce6 Ships from an Israel warehouse \u00b7 no import tax",
-   "note_he": "\ud83d\udce6 \u05e0\u05e9\u05dc\u05d7 \u05de\u05de\u05d7\u05e1\u05df \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc \u00b7 \u05d1\u05dc\u05d9 \u05de\u05db\u05e1",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-ilwh-1005011590480079",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005011590480079.html"
-  },
-  {
-   "alt": [],
    "at": "2026-12-03T08:00:00+00:00",
    "id": "1005012590531601",
    "not_before": "2026-12-03T08:00:00+00:00",
@@ -2962,6 +2950,14 @@
    "sid": "pick-1202c-B0D8JDPKKS",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0D8JDPKKS"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-03-8",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3495,6 +3491,7 @@
   "ali-1005010759523552": "2026-11-25T19:15:50.022043+00:00",
   "ali-1005011574489164": "2026-11-23T17:46:19.947172+00:00",
   "ali-1005011587245434": "2026-11-25T11:01:03.546583+00:00",
+  "ali-1005011590480079": "2026-12-03T06:01:34.618761+00:00",
   "ali-1005011607383928": "2026-11-26T11:45:48.553696+00:00",
   "ali-1005011608627646": "2026-11-20T06:30:51.349599+00:00",
   "ali-1005011624497609": "2026-11-30T12:31:19.154178+00:00",
@@ -3624,9 +3621,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/storage organizer",
-  "aliexpress/kids toys"
+  "aliexpress/kids toys",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -3637,17 +3634,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "home",
   "other",
   "fashion",
   "other",
   "fashion",
   "tech",
   "home",
-  "kids"
+  "kids",
+  "other"
  ],
  "recent_titles": [
-  "LEGO Speed Champions 77257 McLaren W1",
   "\u05e7\u05e4\u05d8\u05df \u05e7\u05e8\u05d9\u05d9\u05df: \u05de\u05e0\u05d5\u05e3 \u05e2\u05dc \u05e9\u05dc\u05d8 \u05de\u05d1\u05d9\u05ea Machina",
   "ASOMETECH 300W GaN USB Charger LED Display Retractable Type C Cable 100W 65W PD3.0 PPS Fast Charger Station For Macbook Samsung",
   "Hanes Men's Undershirt Crewneck 5-Pack\u2014 Midweight T-Shirts",
@@ -3658,7 +3654,8 @@
   "Levi's Women's Original Trucker Jacket (Also Available in Plus)",
   "Baseus PicoGo Pro AH22 100W USB C Charger 3 Port Fast Smart Display Charger",
   "100+Trading Card Deck Box Storage Holder Organizer Cards Case for Card Collectible Game Card Cases Protectors Container",
-  "NEW LED Keyboard Keychain Fidget Toys Crystal Clicker Sensory Toy for Stress Relief Keyboard Keychain Fidget Toy for Adults Kids"
+  "NEW LED Keyboard Keychain Fidget Toys Crystal Clicker Sensory Toy for Stress Relief Keyboard Keychain Fidget Toy for Adults Kids",
+  "Electro MAX 1000W 3-in-1 Sandwich Maker Detachable Non-Stick Plates Waffle Machine Deep Fill Panini Press Contact Grill Portable Toast Breakfast Baker Pie Egg Griddle Multi Functional Cooking Appliance Local Israel Warehouse Fast Shipping"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
