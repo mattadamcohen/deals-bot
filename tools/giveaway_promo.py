@@ -67,6 +67,10 @@ elif sys.argv[1] == "pinned":  # channel intro message, no button, pinned silent
         pr = requests.post(f"{API}/pinChatMessage", data=dict(chat_id=CHAT, message_id=mid, disable_notification="true"),
                            timeout=60).json()
         print("pin", pr.get("ok"), pr.get("description", ""))
+elif sys.argv[1] == "pin_only":  # unpin everything, then pin just message argv[2]
+    print("unpinAll", requests.post(f"{API}/unpinAllChatMessages", data=dict(chat_id=CHAT), timeout=60).json().get("ok"))
+    print("pin", requests.post(f"{API}/pinChatMessage", data=dict(chat_id=CHAT, message_id=sys.argv[2], disable_notification="true"),
+                               timeout=60).json().get("ok"))
 elif sys.argv[1] == "publish":
     call("editMessageText", chat_id=CHAT, message_id=RULES_ID, text=rules)
     call("editMessageText", chat_id=CHAT, message_id=PINNED_ID, parse_mode="HTML", text=post,
