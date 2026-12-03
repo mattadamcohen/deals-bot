@@ -3958,6 +3958,34 @@
       "not_before": "2026-12-04T10:00:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-1203-32822174868"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005010137645720",
+      "url": "https://www.aliexpress.com/item/1005010137645720.html",
+      "alt": [],
+      "not_before": "2026-12-04T13:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1203-1005010137645720",
+      "note_he": "🎨 המחיר משתנה לפי כמות הצבעים בסט (48 עד 180)"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005013574194572",
+      "url": "https://www.aliexpress.com/item/1005013574194572.html",
+      "alt": [],
+      "not_before": "2026-12-04T16:30:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1203-1005013574194572"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005013108764315",
+      "url": "https://www.aliexpress.com/item/1005013108764315.html",
+      "alt": [],
+      "not_before": "2026-12-05T08:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1203-1005013108764315"
     }
   ],
   "giftbox_alternate": true,
