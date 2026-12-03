@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 4
+  "2026-12-03": 5
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -649,6 +649,7 @@
   "owala tumbler stainless steel": "2026-11-19T13:00:58.397241+00:00",
   "oyifan fashion belt genuine": "2026-11-26T15:45:59.870017+00:00",
   "oyifan men belt genuine": "2026-11-24T07:15:44.445286+00:00",
+  "paiviroku in- car jump": "2026-12-03T07:01:09.286824+00:00",
   "papers trays notebook stand": "2026-11-30T13:31:05.134081+00:00",
   "password cracking board game": "2026-11-29T12:45:53.540532+00:00",
   "pasta storage box transparent": "2026-11-30T08:31:04.467743+00:00",
@@ -867,7 +868,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-brand-fashion-2026-11-25-17",
   "focus-brand-fashion-2026-11-25-9",
   "focus-brand-fashion-2026-11-26-13",
   "focus-brand-fashion-2026-11-26-17",
@@ -891,6 +891,7 @@
   "focus-brand-fashion-2026-12-02-20",
   "focus-brand-fashion-2026-12-02-9",
   "focus-brand-fashion-2026-12-03-8",
+  "focus-brand-fashion-2026-12-03-9",
   "focus-brand-tech-2026-11-26-15",
   "focus-brand-tech-2026-11-26-20",
   "focus-brand-tech-2026-11-27-10",
@@ -1668,7 +1669,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T05:05:24.384340+00:00",
- "last_post_at": "2026-12-03T06:31:01.633945+00:00",
+ "last_post_at": "2026-12-03T07:01:09.286441+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2665,16 +2666,6 @@
   },
   {
    "alt": [],
-   "id": "1005009457140096",
-   "not_before": "2026-12-03T07:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1201c-1005009457140096",
-   "store": "aliexpress",
-   "title": "PAIVIROKU 4-in-1 Car Jump Starter with Air Compressor, 150PSI Tire Inflator, Power Bank",
-   "url": "https://www.aliexpress.com/item/1005009457140096.html"
-  },
-  {
-   "alt": [],
    "id": "1005008175176270",
    "not_before": "2026-12-03T09:00:00+00:00",
    "over_cap_ok": true,
@@ -2940,6 +2931,14 @@
    "sid": "pick-1202c-B0D8JDPKKS",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0D8JDPKKS"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-03-9",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3391,6 +3390,7 @@
   "ali-1005009414655478": "2026-11-25T08:02:23.508532+00:00",
   "ali-1005009426432453": "2026-11-23T11:15:47.752708+00:00",
   "ali-1005009449232221": "2026-11-24T10:46:00.140499+00:00",
+  "ali-1005009457140096": "2026-12-03T07:01:09.217565+00:00",
   "ali-1005009460491755": "2026-11-29T19:02:13.197427+00:00",
   "ali-1005009463011323": "2026-11-20T17:01:02.325132+00:00",
   "ali-1005009464686280": "2026-11-24T16:31:01.594663+00:00",
@@ -3604,7 +3604,7 @@
   "ksp-494925": "2026-12-02T15:16:05.615585+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids toys",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -3618,17 +3618,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "other",
   "fashion",
   "tech",
   "home",
   "kids",
   "other",
   "other",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "Hanes Men's Undershirt Crewneck 5-Pack\u2014 Midweight T-Shirts",
   "New MIJIA Handheld Garment Steamer 2 Iron Home Electric Steam Cleaner Portable Foldable Mite Removal Flat Ironing Machine",
   "\u05e1\u05d8 \u05e1\u05db\u05d9\u05df \u05e9\u05e3 21 \u05e1\"\u05de \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d1\u05d9\u05ea Berox",
   "THURAM Outdoor Tactical Bag Backpack Sport Bag Pack Sling Shoulder Backpack for Every Day Carry",
@@ -3639,7 +3638,8 @@
   "NEW LED Keyboard Keychain Fidget Toys Crystal Clicker Sensory Toy for Stress Relief Keyboard Keychain Fidget Toy for Adults Kids",
   "Electro MAX 1000W 3-in-1 Sandwich Maker Detachable Non-Stick Plates Waffle Machine Deep Fill Panini Press Contact Grill Portable Toast Breakfast Baker Pie Egg Griddle Multi Functional Cooking Appliance Local Israel Warehouse Fast Shipping",
   "Calvin Klein Women's Floral Knit Short Sleeve Top",
-  "\u05e1\u05d8 \u05db\u05dc\u05d9 \u05d1\u05d9\u05e9\u05d5\u05dc 6 \u05d7\u05dc\u05e7\u05d9\u05dd Soltam Clipper, \u05e6\u05d1\u05e2 \u05e9\u05d7\u05d5\u05e8"
+  "\u05e1\u05d8 \u05db\u05dc\u05d9 \u05d1\u05d9\u05e9\u05d5\u05dc 6 \u05d7\u05dc\u05e7\u05d9\u05dd Soltam Clipper, \u05e6\u05d1\u05e2 \u05e9\u05d7\u05d5\u05e8",
+  "PAIVIROKU 4-in-1 Car Jump Starter with Air Compressor, 150PSI Tire Inflator, Power Bank"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
