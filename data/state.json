@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 31
+  "2026-12-03": 32
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -434,6 +434,7 @@
   "expandable divider punch-free retractable": "2026-11-27T11:31:02.377974+00:00",
   "extendable magnetic flashlight magnet": "2026-12-01T19:45:48.371269+00:00",
   "extra virgin olive oil": "2026-11-21T08:30:46.232481+00:00",
+  "ezviz rs pro": "2026-12-03T16:31:01.299638+00:00",
   "fantech nova ii wgp": "2026-11-25T06:30:59.286417+00:00",
   "fantech nova iid wgp": "2026-12-02T10:46:04.532387+00:00",
   "fashion mechanical watches business": "2026-11-28T17:31:02.454743+00:00",
@@ -1702,7 +1703,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T13:49:59.376015+00:00",
- "last_post_at": "2026-12-03T16:01:57.261352+00:00",
+ "last_post_at": "2026-12-03T16:31:01.299343+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2783,19 +2784,6 @@
    "url": "https://www.aliexpress.com/item/1005006615017276.html"
   },
   {
-   "desc_he": "\u05e9\u05d0\u05d9\u05d1\u05d4 \u05d7\u05d6\u05e7\u05d4, \u05e9\u05d8\u05d9\u05e4\u05d4 \u05d5\u05e0\u05d9\u05d5\u05d5\u05d8 \u05d7\u05db\u05dd \u05e9\u05de\u05e1\u05ea\u05d2\u05dc \u05dc\u05d1\u05d9\u05ea",
-   "id": "441999",
-   "image": "https://img.ksp.co.il/item/441999/b_1.jpg",
-   "not_before": "2026-12-03T16:30:00+00:00",
-   "over_cap_ok": true,
-   "price": 1561,
-   "sid": "pick-ksp-441999",
-   "store": "ksp",
-   "title": "\u05e9\u05d5\u05d0\u05d1 \u05d5\u05e9\u05d5\u05d8\u05e3 \u05e8\u05d5\u05d1\u05d5\u05d8\u05d9 Ezviz RS20 Pro, \u05dc\u05d1\u05df",
-   "url": "https://ksp.co.il/web/item/441999",
-   "was": 2869
-  },
-  {
    "desc_he": "IPL \u05d1\u05d9\u05ea\u05d9 \u05d7\u05db\u05dd \u05e2\u05dd \u05d0\u05e4\u05dc\u05d9\u05e7\u05e6\u05d9\u05d4 \u05dc\u05d8\u05d9\u05e4\u05d5\u05dc \u05de\u05d5\u05ea\u05d0\u05dd. \u05d0\u05d7\u05e8\u05d9\u05d5\u05ea \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9 \u05dc\u05e9\u05e0\u05ea\u05d9\u05d9\u05dd",
    "id": "453663",
    "image": "https://img.ksp.co.il/item/453663/b_1.jpg",
@@ -3696,6 +3684,7 @@
   "ksp-386596": "2026-12-03T13:31:00.786570+00:00",
   "ksp-421956": "2026-12-02T16:15:55.035044+00:00",
   "ksp-431458": "2026-12-02T16:01:08.141244+00:00",
+  "ksp-441999": "2026-12-03T16:31:01.221258+00:00",
   "ksp-478349": "2026-12-03T10:31:32.158416+00:00",
   "ksp-488401": "2026-12-02T17:30:50.812559+00:00",
   "ksp-494698": "2026-12-03T06:31:01.581902+00:00",
@@ -3718,16 +3707,15 @@
  ],
  "recent_themes": [
   "other",
-  "other",
   "kids",
   "kitchen",
   "other",
   "other",
   "other",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Columbia Men's Powder Lite II Puffer Jacket",
   "Levi's Women's Superlow Loose Jeans",
   "Bodyguard Inverted Umbrella - Large Windproof for Rain & Sun, Compact Reverse With Reflective Stripe, Teflon-Coated for Women Men, Travel Folding With Cover Bag",
   "Ocean Wave Aurora Projector Light USB Remote RGB Water Ripple 16 Colors Night Light Home Office Bar Living Room Ambient Light",
@@ -3738,7 +3726,8 @@
   "Sony PlayStation 5 Slim 1TB + \u05e9\u05e0\u05d9 \u05de\u05e9\u05d7\u05e7\u05d9\u05dd: Spider-Man 2 \u05d5-GT7",
   "XTEINK X4 Classic (X4 V2) 4.3\" Magnetic Pocket Ebook Reader Ultra Thin 4.9mm E-paper 920mAh Unlocked Official Global Version",
   "Wrangler Men's Comfort Flex Waist Relaxed Fit Jean",
-  "Electro Max 2000W Smart Induction Cooker Ultra Thin Touch Control Electric Hot Plate 10 Power Levels Home Kitchen Countertop Hot Pot Stove 3H Timer Cooktop"
+  "Electro Max 2000W Smart Induction Cooker Ultra Thin Touch Control Electric Hot Plate 10 Power Levels Home Kitchen Countertop Hot Pot Stove 3H Timer Cooktop",
+  "\u05e9\u05d5\u05d0\u05d1 \u05d5\u05e9\u05d5\u05d8\u05e3 \u05e8\u05d5\u05d1\u05d5\u05d8\u05d9 Ezviz RS20 Pro, \u05dc\u05d1\u05df"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3892,6 +3881,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260136349
 }
