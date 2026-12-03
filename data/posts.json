@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B07DJG425F",
-  "title": "Champion Men's Graphic Short Sleeve T-Shirt, Standard Fit, Classic Script Logo, Midweight 100% Cotton",
-  "title_he": "חולצת טריקו גרפית לגברים עם שרוול קצר, התאמה סטנדרטית, לוגו כתב קלאסי, 100% כותנה במשקל בינוני",
-  "price": "$17.25",
-  "was": "$25.00",
-  "discount": "31%",
-  "rating": "4.6",
-  "reviews": "47,203",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1658,
-  "image": "https://m.media-amazon.com/images/I/81ecg6ZodGL._AC_SL1500_.jpg",
-  "variant": 90,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1658,
-   1659
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/c60aab3e-bac1-42da-b134-8cf31c542595/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-02T10:31:39.648072+00:00"
- },
- {
   "asin": "ali-1005012221804328",
   "title": "FANTECH NOVA IID WGP16D Wireless Game Controller for PS5 Hall Joystick and Trigger Built-in Gyro Sensor and Speaker Gamepad",
   "title_he": "FANTECH NOVA IID WGP16D בקר משחק אלחוטי עבור PS5 Hall ג'ויסטיק והדק חיישן ג'יירו מובנה ולוח משחקי רמקול",
@@ -1087,5 +1058,34 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-03T09:01:00.726945+00:00"
+ },
+ {
+  "asin": "B0BJ291V2G",
+  "title": "Skechers Men's Summits High Range Slip-in",
+  "title_he": "Skechers Men's Summits High Range Slip-in",
+  "price": "$57.95",
+  "was": "$84.00",
+  "discount": "31%",
+  "rating": "4.6",
+  "reviews": "29,684",
+  "rank": 13,
+  "source": "bestsellers",
+  "message_id": 1712,
+  "image": "https://m.media-amazon.com/images/I/81u93DKpg9L._AC_SL1500_.jpg",
+  "variant": 693,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1712,
+   1713
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/955cba65-5473-4822-ace4-33b869864db5/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "category_slug": "fashion/679255011",
+  "category_en": "Men's Shoes",
+  "category_he": "נעלי גברים",
+  "posted_at": "2026-12-03T09:20:03.954371+00:00"
  }
 ]
