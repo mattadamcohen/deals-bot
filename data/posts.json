@@ -1,31 +1,5 @@
 [
  {
-  "asin": "B0GZX9VZTZ",
-  "title": "Calvin Klein Women's Monogram Logo Jersey Boxy Tee",
-  "title_he": "קלווין קליין לוגו מונוגרמה לנשים חולצה קופסית",
-  "price": "$25.16",
-  "was": "$34.99",
-  "discount": "28%",
-  "rating": "4.8",
-  "reviews": "27",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1645,
-  "image": "https://m.media-amazon.com/images/I/61vJQKdaEuL._AC_SL1305_.jpg",
-  "variant": 228,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-02T07:16:41.813648+00:00"
- },
- {
   "asin": "ali-1005010653275845",
   "title": "Xiaomi MIJIA Wireless Car Vacuum Cleaner 21kPa Suction Type-C Fast Charge 150mL Dust Cup 2400mAh Battery for Home Use",
   "title_he": "שואב אבק אלחוטי לרכב Xiaomi MIJIA 21kPa יניקה סוג-C טעינה מהירה 150 מ\"ל כוס אבק 2400mAh סוללה לשימוש ביתי",
@@ -1084,5 +1058,34 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-03T06:01:34.644791+00:00"
+ },
+ {
+  "asin": "B0HKL7TPQQ",
+  "title": "Calvin Klein Women's Floral Knit Short Sleeve Top",
+  "title_he": "חולצת סריג פרחוני נשים של קלווין קליין עם שרוולים קצרים",
+  "price": "$29.50",
+  "was": "",
+  "discount": "",
+  "rating": "",
+  "reviews": "",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1698,
+  "image": "https://m.media-amazon.com/images/I/61M4aZPrLVL._AC_SL1500_.jpg",
+  "variant": 427,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1698,
+   1699
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/e2fd3a73-7bb8-418f-99d7-12cab00b8a00.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-03T06:16:12.049357+00:00"
  }
 ]

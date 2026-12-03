@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 2
+  "2026-12-03": 3
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -197,6 +197,7 @@
   "B0HJWL12G4": "2026-11-26T18:01:37.306192+00:00",
   "B0HKMBZ723": "2026-11-15T17:09:36.727949+00:00",
   "B0HKMW4WS7": "2026-11-26T13:30:56.014250+00:00",
+  "B0HKQ9YBYC": "2026-12-03T06:16:12.052023+00:00",
   "B0HLFZJF6T": "2026-11-25T14:45:47.411228+00:00",
   "B0HLMGJH2P": "2026-11-26T17:05:06.681733+00:00",
   "B0HLN1KCQY": "2026-11-18T17:00:58.235297+00:00",
@@ -287,6 +288,7 @@
   "brushless electric drill tapping": "2026-11-20T18:30:56.548042+00:00",
   "butter stick wax cracking": "2026-11-20T20:16:04.722638+00:00",
   "c gb lossless bluetooth": "2026-11-29T09:46:04.591512+00:00",
+  "calvin klein floral knit": "2026-12-03T06:16:12.052030+00:00",
   "calvin klein high rise": "2026-12-01T18:01:47.174122+00:00",
   "calvin klein monogram logo": "2026-12-02T11:16:19.358439+00:00",
   "calvin klein picio monogram": "2026-11-26T20:45:51.242372+00:00",
@@ -1665,7 +1667,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T05:05:24.384340+00:00",
- "last_post_at": "2026-12-03T06:01:34.646458+00:00",
+ "last_post_at": "2026-12-03T06:16:12.051648+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2950,14 +2952,6 @@
    "sid": "pick-1202c-B0D8JDPKKS",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0D8JDPKKS"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-03-8",
-   "store": "amazon_focus",
-   "url": "focus"
   }
  ],
  "posted": {
@@ -3207,6 +3201,7 @@
   "B0HDYQXT81": "2026-11-23T08:15:54.267868+00:00",
   "B0HG3RVZLW": "2026-11-20T18:01:21.562275+00:00",
   "B0HHJYF7SS": "2026-11-19T13:00:58.376909+00:00",
+  "B0HKL7TPQQ": "2026-12-03T06:16:12.025652+00:00",
   "B0HMC3TGW7": "2026-11-21T19:01:11.969851+00:00",
   "ali-1005004370747413": "2026-11-20T15:31:03.427709+00:00",
   "ali-1005005040902790": "2026-12-01T06:01:04.587796+00:00",
@@ -3620,9 +3615,9 @@
   "ksp-494925": "2026-12-02T15:16:05.615585+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/storage organizer",
   "aliexpress/kids toys",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -3634,17 +3629,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "other",
   "fashion",
   "other",
   "fashion",
   "tech",
   "home",
   "kids",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "\u05e7\u05e4\u05d8\u05df \u05e7\u05e8\u05d9\u05d9\u05df: \u05de\u05e0\u05d5\u05e3 \u05e2\u05dc \u05e9\u05dc\u05d8 \u05de\u05d1\u05d9\u05ea Machina",
   "ASOMETECH 300W GaN USB Charger LED Display Retractable Type C Cable 100W 65W PD3.0 PPS Fast Charger Station For Macbook Samsung",
   "Hanes Men's Undershirt Crewneck 5-Pack\u2014 Midweight T-Shirts",
   "New MIJIA Handheld Garment Steamer 2 Iron Home Electric Steam Cleaner Portable Foldable Mite Removal Flat Ironing Machine",
@@ -3655,7 +3649,8 @@
   "Baseus PicoGo Pro AH22 100W USB C Charger 3 Port Fast Smart Display Charger",
   "100+Trading Card Deck Box Storage Holder Organizer Cards Case for Card Collectible Game Card Cases Protectors Container",
   "NEW LED Keyboard Keychain Fidget Toys Crystal Clicker Sensory Toy for Stress Relief Keyboard Keychain Fidget Toy for Adults Kids",
-  "Electro MAX 1000W 3-in-1 Sandwich Maker Detachable Non-Stick Plates Waffle Machine Deep Fill Panini Press Contact Grill Portable Toast Breakfast Baker Pie Egg Griddle Multi Functional Cooking Appliance Local Israel Warehouse Fast Shipping"
+  "Electro MAX 1000W 3-in-1 Sandwich Maker Detachable Non-Stick Plates Waffle Machine Deep Fill Panini Press Contact Grill Portable Toast Breakfast Baker Pie Egg Griddle Multi Functional Cooking Appliance Local Israel Warehouse Fast Shipping",
+  "Calvin Klein Women's Floral Knit Short Sleeve Top"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3792,6 +3787,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136343
 }
