@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-02T19:58:57.484850+00:00",
+ "generated_at": "2026-12-03T19:35:36.409762+00:00",
  "telegram": {
-  "subscribers": 109,
+  "subscribers": 117,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -10,6 +10,10 @@
    {
     "date": "2026-12-02",
     "subs": 109
+   },
+   {
+    "date": "2026-12-03",
+    "subs": 117
    }
   ],
   "giveaway_entries": 99,
@@ -72,7 +76,7 @@
   "winner_chosen": true
  },
  "posts": {
-  "total": 638,
+  "total": 673,
   "by_day": [
    [
     "2026-11-14",
@@ -116,7 +120,7 @@
    ],
    [
     "2026-11-24",
-    43
+    42
    ],
    [
     "2026-11-25",
@@ -128,7 +132,7 @@
    ],
    [
     "2026-11-27",
-    44
+    43
    ],
    [
     "2026-11-28",
@@ -144,44 +148,48 @@
    ],
    [
     "2026-12-01",
-    43
+    41
    ],
    [
     "2026-12-02",
     43
+   ],
+   [
+    "2026-12-03",
+    39
    ]
   ],
   "by_store": {
-   "aliexpress": 399,
-   "amazon": 235,
-   "ksp": 4
+   "aliexpress": 416,
+   "ksp": 10,
+   "amazon": 247
   },
   "by_theme": {
-   "tech": 147,
-   "home": 107,
-   "kids": 97,
-   "fashion": 83,
-   "other": 67,
-   "kitchen": 47,
+   "tech": 151,
+   "home": 110,
+   "kids": 102,
+   "fashion": 88,
+   "other": 82,
+   "kitchen": 49,
    "beauty": 36,
-   "sport": 32,
+   "sport": 33,
    "car": 22
   },
-  "ships_from_israel": 14,
+  "ships_from_israel": 19,
   "first": "2026-11-14"
  },
  "instagram": {
   "followers": 266,
-  "posts": 63
+  "posts": 65
  },
  "aliexpress": {
-  "items": 26,
-  "sales": 206.93,
-  "commission": 12.03,
+  "items": 31,
+  "sales": 227.12,
+  "commission": 13.42,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Payment Completed": 26,
+   "Payment Completed": 31,
    "Invalid": 2
   },
   "by_day": [
@@ -220,6 +228,12 @@
     8,
     70.03,
     4.65
+   ],
+   [
+    "2026-12-03",
+    5,
+    20.19,
+    1.39
    ]
   ],
   "orders": [
@@ -418,6 +432,41 @@
     "sale": 3.96,
     "commission": 0.27,
     "title": "1/2pc Gravity Hook Training Equipment - Dumbbell Wrist Wraps"
+   },
+   {
+    "date": "2026-12-03",
+    "status": "Payment Completed",
+    "sale": 2.84,
+    "commission": 0.19,
+    "title": "Baby Stroller Protective Belt Baby Safety Car Seat Belt Pads"
+   },
+   {
+    "date": "2026-12-03",
+    "status": "Payment Completed",
+    "sale": 6.61,
+    "commission": 0.46,
+    "title": "Rubber Texture Grip Wrap Custom for Glock 43 43X 48 Pistol H"
+   },
+   {
+    "date": "2026-12-03",
+    "status": "Payment Completed",
+    "sale": 3.18,
+    "commission": 0.22,
+    "title": "Car Scratch Remover Paint Care Tools Auto Swirl Remover Scra"
+   },
+   {
+    "date": "2026-12-03",
+    "status": "Payment Completed",
+    "sale": 4.55,
+    "commission": 0.31,
+    "title": "Funny Frog Scale Math Toys for Children Early Education Inte"
+   },
+   {
+    "date": "2026-12-03",
+    "status": "Payment Completed",
+    "sale": 3.01,
+    "commission": 0.21,
+    "title": "NEW LED Keyboard Keychain Fidget Toys Crystal Clicker Sensor"
    }
   ]
  },
