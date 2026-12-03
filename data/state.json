@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 22
+  "2026-12-03": 23
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -653,6 +653,7 @@
   "nodpod patented gentle pressure": "2026-11-23T18:04:28.430506+00:00",
   "nooni korean lip oil": "2026-11-25T18:19:10.695935+00:00",
   "nrobot window cleaner for": "2026-11-22T06:45:56.730169+00:00",
+  "ocean wave aurora projector": "2026-12-03T12:46:39.706766+00:00",
   "oeak jelly bras wireless": "2026-11-15T16:02:06.149375+00:00",
   "olanly bathroom rugs mat": "2026-12-02T14:20:38.753400+00:00",
   "olight imini rechargeable edc": "2026-11-24T14:15:43.283637+00:00",
@@ -1694,7 +1695,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T09:19:59.822203+00:00",
- "last_post_at": "2026-12-03T12:31:11.371396+00:00",
+ "last_post_at": "2026-12-03T12:46:39.706540+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2885,14 +2886,6 @@
    "sid": "pick-1202c-B0D8JDPKKS",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0D8JDPKKS"
-  },
-  {
-   "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-03-14",
-   "store": "ali_coupon",
-   "url": "coupon"
   }
  ],
  "posted": {
@@ -3375,6 +3368,7 @@
   "ali-1005009812128178": "2026-11-22T12:15:46.736054+00:00",
   "ali-1005009812219099": "2026-12-01T07:34:05.182504+00:00",
   "ali-1005009870602905": "2026-11-25T06:30:59.209764+00:00",
+  "ali-1005009888234857": "2026-12-03T12:46:39.624944+00:00",
   "ali-1005009937260935": "2026-11-20T11:31:01.224284+00:00",
   "ali-1005009959986967": "2026-11-24T05:45:49.349217+00:00",
   "ali-1005009967550358": "2026-11-29T06:15:46.776656+00:00",
@@ -3577,7 +3571,7 @@
   "pick",
   "pick",
   "pick",
-  "pick"
+  "aliexpress/moving sand art lamp"
  ],
  "recent_groups": [
   "hi",
@@ -3589,16 +3583,15 @@
  ],
  "recent_themes": [
   "other",
-  "other",
   "fashion",
   "other",
   "kids",
   "fashion",
   "fashion",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "99 Speed Professional Muscle Massage Gun Massager Massager for Neck and Back Massage Instrument Dropshipping Fitness Equipment",
   "Skechers Men's Summits High Range Slip-in",
   "Under Armour Men's Rival Fleece Hooded Sweatshirt",
   "Electro MAX 30W 200ml Electric Citrus Juicer Lemon Orange Juicer Dual Cones ABS Auto Reverse Fresh Fruit Squeezer Machine Kitchen Appliance Local Israel Warehouse 3-7 Days Delivery",
@@ -3609,7 +3602,8 @@
   "New Remote Control Car RC Drift Racing Vehicle Off Road Alloy 2.4G Radio High-Speed Trucks With LED Light Climbing Gift Kid Toys",
   "Columbia Men's Powder Lite II Puffer Jacket",
   "Levi's Women's Superlow Loose Jeans",
-  "Bodyguard Inverted Umbrella - Large Windproof for Rain & Sun, Compact Reverse With Reflective Stripe, Teflon-Coated for Women Men, Travel Folding With Cover Bag"
+  "Bodyguard Inverted Umbrella - Large Windproof for Rain & Sun, Compact Reverse With Reflective Stripe, Teflon-Coated for Women Men, Travel Folding With Cover Bag",
+  "Ocean Wave Aurora Projector Light USB Remote RGB Water Ripple 16 Colors Night Light Home Office Bar Living Room Ambient Light"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3746,6 +3740,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 10,
+ "since_ali": 0,
  "tg_offset": 260136344
 }
