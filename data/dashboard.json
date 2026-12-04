@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-03T19:35:36.409762+00:00",
+ "generated_at": "2026-12-04T12:58:23.663252+00:00",
  "telegram": {
-  "subscribers": 117,
+  "subscribers": 122,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -14,6 +14,10 @@
    {
     "date": "2026-12-03",
     "subs": 117
+   },
+   {
+    "date": "2026-12-04",
+    "subs": 122
    }
   ],
   "giveaway_entries": 99,
@@ -76,7 +80,7 @@
   "winner_chosen": true
  },
  "posts": {
-  "total": 673,
+  "total": 698,
   "by_day": [
    [
     "2026-11-14",
@@ -156,40 +160,44 @@
    ],
    [
     "2026-12-03",
-    39
+    46
+   ],
+   [
+    "2026-12-04",
+    18
    ]
   ],
   "by_store": {
-   "aliexpress": 416,
-   "ksp": 10,
-   "amazon": 247
+   "aliexpress": 429,
+   "amazon": 258,
+   "ksp": 11
   },
   "by_theme": {
-   "tech": 151,
+   "tech": 159,
    "home": 110,
-   "kids": 102,
-   "fashion": 88,
-   "other": 82,
+   "kids": 104,
+   "fashion": 92,
+   "other": 89,
    "kitchen": 49,
    "beauty": 36,
-   "sport": 33,
-   "car": 22
+   "sport": 35,
+   "car": 24
   },
-  "ships_from_israel": 19,
+  "ships_from_israel": 20,
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 266,
-  "posts": 65
+  "followers": 267,
+  "posts": 66
  },
  "aliexpress": {
-  "items": 31,
-  "sales": 227.12,
-  "commission": 13.42,
+  "items": 32,
+  "sales": 231.17,
+  "commission": 13.78,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Payment Completed": 31,
+   "Payment Completed": 32,
    "Invalid": 2
   },
   "by_day": [
@@ -231,9 +239,9 @@
    ],
    [
     "2026-12-03",
-    5,
-    20.19,
-    1.39
+    6,
+    24.24,
+    1.75
    ]
   ],
   "orders": [
@@ -432,6 +440,13 @@
     "sale": 3.96,
     "commission": 0.27,
     "title": "1/2pc Gravity Hook Training Equipment - Dumbbell Wrist Wraps"
+   },
+   {
+    "date": "2026-12-03",
+    "status": "Payment Completed",
+    "sale": 4.05,
+    "commission": 0.36,
+    "title": "Solar Ultrasonic Bird Repellent Deer Repellent Cat Repellent"
    },
    {
     "date": "2026-12-03",
