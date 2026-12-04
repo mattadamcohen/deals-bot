@@ -1348,6 +1348,8 @@ def inbox(state):
             if ent.get("url"):
                 urls.append(ent["url"])
         if not urls:
+            if text.strip() and not text.startswith("/") and not m.get("photo") and CONFIG.get("finder_on", True):
+                finder_request(state, m, test=True)  # Matt's plain-text messages run the finder too
             continue
         if not explicit:
             tg_owner("👀 Got the link, but I didn't queue it. To post it to the channel, send it again with the word "
