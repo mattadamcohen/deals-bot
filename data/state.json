@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-04": 21
+  "2026-12-04": 22
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -653,6 +653,7 @@
   "monster ultra sugar-free energy": "2026-11-30T13:02:07.029642+00:00",
   "morf worm d sensory": "2026-11-27T16:00:59.582372+00:00",
   "mount cleverest original edition": "2026-11-20T14:01:00.195962+00:00",
+  "mr multifunctional nail clippers": "2026-12-04T13:45:46.618747+00:00",
   "multi purpose convenient foldable": "2026-12-03T20:02:10.813362+00:00",
   "multifunction wireless charger stand": "2026-12-04T05:31:19.940766+00:00",
   "multifunctional foldable camping cooler": "2026-11-21T15:30:50.781999+00:00",
@@ -1746,7 +1747,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T05:20:17.968163+00:00",
- "last_post_at": "2026-12-04T13:17:03.811394+00:00",
+ "last_post_at": "2026-12-04T13:45:46.618379+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2777,15 +2778,6 @@
   },
   {
    "alt": [],
-   "id": "1005005386788865",
-   "not_before": "2026-12-04T13:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1203-1005005386788865",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005005386788865.html"
-  },
-  {
-   "alt": [],
    "id": "B0H4WF89N4",
    "not_before": "2026-12-04T14:00:00+00:00",
    "over_cap_ok": true,
@@ -3101,6 +3093,58 @@
    "sid": "focus-brand-tech-2026-12-04-15",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "desc_he": "\u05de\u05e9\u05d8\u05d7 MDF \u05d1\u05e6\u05d9\u05e4\u05d5\u05d9 UV, \u05e8\u05d2\u05dc\u05d9 \u05de\u05ea\u05db\u05ea \u05d9\u05e6\u05d9\u05d1\u05d5\u05ea \u05d5\u05d2\u05dc\u05d2\u05dc\u05d9\u05dd \u05d2\u05d3\u05d5\u05dc\u05d9\u05dd \u05e2\u05dd \u05d1\u05dc\u05de\u05d9\u05dd. \u05de\u05ea\u05e7\u05e4\u05dc \u05dc\u05d0\u05d7\u05e1\u05d5\u05df, \u05d5\u05d2\u05dd \u05d7\u05e6\u05d9 \u05de\u05e7\u05d5\u05e4\u05dc \u05dc\u05de\u05e9\u05d7\u05e7 \u05dc\u05d1\u05d3",
+   "id": "428696",
+   "image": "https://img.ksp.co.il/item/428696/b_1.jpg",
+   "not_before": "2026-12-04T13:35:00+00:00",
+   "over_cap_ok": true,
+   "price": 1090,
+   "sid": "pick-ksp-428696",
+   "store": "ksp",
+   "title": "\u05e9\u05d5\u05dc\u05d7\u05df \u05d8\u05e0\u05d9\u05e1 \u05e4\u05e0\u05d9\u05dd \u05de\u05ea\u05e7\u05e4\u05dc OLYMPIC \u05d3\u05d2\u05dd 1500",
+   "url": "https://ksp.co.il/web/item/428696",
+   "was": 0
+  },
+  {
+   "desc_he": "\u05d8\u05d0\u05d1\u05dc\u05d8 \u05e7\u05dc \u05d5\u05e7\u05d5\u05de\u05e4\u05e7\u05d8\u05d9 \u05dc\u05dc\u05d9\u05de\u05d5\u05d3\u05d9\u05dd, \u05d2\u05dc\u05d9\u05e9\u05d4 \u05d5\u05d1\u05d9\u05d3\u05d5\u05e8, \u05e2\u05dd 128GB \u05e0\u05e4\u05d7 \u05d0\u05d7\u05e1\u05d5\u05df \u05d5\u05db\u05d9\u05e1\u05d5\u05d9 \u05de\u05d2\u05df \u05d1\u05d0\u05e8\u05d9\u05d6\u05d4",
+   "id": "491912",
+   "image": "https://img.ksp.co.il/item/491912/b_1.jpg",
+   "not_before": "2026-12-04T13:40:00+00:00",
+   "over_cap_ok": true,
+   "price": 599,
+   "sid": "pick-ksp-491912",
+   "store": "ksp",
+   "title": "\u05d8\u05d0\u05d1\u05dc\u05d8 Acer Iconia Tab A8 \u05d1\u05d2\u05d5\u05d3\u05dc 8 \u05d0\u05d9\u05e0\u05e5', 4GB + 128GB, \u05db\u05d5\u05dc\u05dc \u05db\u05d9\u05e1\u05d5\u05d9 Bumper",
+   "url": "https://ksp.co.il/web/item/491912",
+   "was": 0
+  },
+  {
+   "desc_he": "\u05d4\u05d3\u05d5\u05e8 \u05d4\u05d7\u05d3\u05e9 \u05e9\u05dc \u05d4\u05e7\u05d5\u05e0\u05e1\u05d5\u05dc\u05d4 \u05d4\u05d4\u05d9\u05d1\u05e8\u05d9\u05d3\u05d9\u05ea, \u05e2\u05dd Joy-Con \u05de\u05e9\u05d5\u05d3\u05e8\u05d2\u05d9\u05dd \u05d5\u05ea\u05d0\u05d9\u05de\u05d5\u05ea \u05dc\u05de\u05e9\u05d7\u05e7\u05d9 Switch \u05d4\u05e7\u05d5\u05d3\u05de\u05ea. \u05d0\u05d7\u05e8\u05d9\u05d5\u05ea \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9",
+   "id": "378011",
+   "image": "https://img.ksp.co.il/item/378011/b_1.jpg",
+   "not_before": "2026-12-04T13:45:00+00:00",
+   "over_cap_ok": true,
+   "price": 2349,
+   "sid": "pick-ksp-378011",
+   "store": "ksp",
+   "title": "\u05e7\u05d5\u05e0\u05e1\u05d5\u05dc\u05ea Nintendo Switch 2 \u05d1\u05e0\u05e4\u05d7 256GB, \u05de\u05d4\u05d3\u05d5\u05e8\u05ea Mario World, \u05d0\u05d3\u05d5\u05dd/\u05db\u05d7\u05d5\u05dc",
+   "url": "https://ksp.co.il/web/item/378011",
+   "was": 0
+  },
+  {
+   "desc_he": "\u05e9\u05dc\u05d3\u05ea \u05d0\u05dc\u05d5\u05de\u05d9\u05e0\u05d9\u05d5\u05dd \u05e7\u05dc\u05d4, \u05e2\u05e8\u05d9\u05e1\u05ea \u05e9\u05db\u05d9\u05d1\u05d4 \u05d5\u05d8\u05d9\u05d5\u05dc\u05d5\u05df \u05d3\u05d5-\u05db\u05d9\u05d5\u05d5\u05e0\u05d9 \u05e9\u05de\u05ea\u05e7\u05e4\u05dc \u05d1\u05d9\u05d3 \u05d0\u05d7\u05ea",
+   "id": "512873",
+   "image": "https://img.ksp.co.il/item/512873/b_1.jpg",
+   "not_before": "2026-12-04T13:50:00+00:00",
+   "over_cap_ok": true,
+   "price": 2990,
+   "sid": "pick-ksp-512873",
+   "store": "ksp",
+   "title": "\u05e2\u05d2\u05dc\u05d4 \u05de\u05e9\u05d5\u05dc\u05d1\u05ea \u05d8\u05d9\u05d5\u05dc\u05d5\u05df Cybex Mios 3, \u05e9\u05d7\u05d5\u05e8 \u05e1\u05e4\u05d9\u05d4 \u05e2\u05dd \u05e9\u05dc\u05d3\u05ea \u05db\u05e8\u05d5\u05dd \u05d7\u05d5\u05dd",
+   "url": "https://ksp.co.il/web/item/512873",
+   "was": 3990
   }
  ],
  "posted": {
@@ -3385,6 +3429,7 @@
   "ali-1005005266133348": "2026-11-26T13:16:58.791579+00:00",
   "ali-1005005269415897": "2026-12-03T07:46:18.017599+00:00",
   "ali-1005005310387519": "2026-12-04T08:30:57.248304+00:00",
+  "ali-1005005386788865": "2026-12-04T13:45:46.552365+00:00",
   "ali-1005005441545741": "2026-11-27T08:45:54.133503+00:00",
   "ali-1005005510242471": "2026-11-19T08:01:17.332531+00:00",
   "ali-1005005703405239": "2026-11-23T11:01:10.622447+00:00",
@@ -3826,8 +3871,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/kids headphones"
+  "aliexpress/kids headphones",
+  "pick"
  ],
  "recent_groups": [
   "hi",
@@ -3838,17 +3883,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "pets",
   "sport",
   "other",
   "fashion",
   "tech",
   "fashion",
   "tech",
-  "home"
+  "home",
+  "kitchen"
  ],
  "recent_titles": [
-  "YOFIDRA 200Bar High Pressure Washer Gun 6 IN 1 Electric Car Wash Water Gun Garden Cleaning Tool for Makita 21V Battery Pins",
   "\u05de\u05e1\u05d9\u05e8 \u05e9\u05d9\u05e2\u05e8 Braun Skin i-expert Smart IPL 7 (PL7431)",
   "Hasbro Gaming Monopoly Junior Bluey Edition Board Game | Kids Play as Bluey, Bingo, Mum & Dad for Girls & Boys | Ages 5+ (Amazon Exclusive)",
   "High Quality Magnetic OTT-BOX With Packet Case For IPhone 18 Pro Max 17 Air 16 15 14 Plus 13 Hybrid Dual Layer Armor Back Cover",
@@ -3859,7 +3903,8 @@
   "G10 Mini Thumb Camera, lipstick-shaped pocket digital camera with wide-angle lens",
   "Nautica Men's Lightweight Sailing Jacket",
   "120W Turbo Fast Charger for Xiaomi, POCO and Redmi phones",
-  "Stereo P47 Wireless Headphone Bluetooth 5.0 Folding Series HIFI Bass Earphone Kid Girl Helmet Gift With Microphone For Cellphone"
+  "Stereo P47 Wireless Headphone Bluetooth 5.0 Folding Series HIFI Bass Earphone Kid Girl Helmet Gift With Microphone For Cellphone",
+  "MR.GREEN Multifunctional Nail Clippers Six Functions Nail Files Bottle Opener Small Scissor Nail Cutter Stainless Steel"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3990,10 +4035,12 @@
   "pick-ilwh-1005013522495896",
   "pick-ilwh-1005013580073078",
   "pick-ksp-283076",
+  "pick-ksp-378011",
   "pick-ksp-386596",
   "pick-ksp-387729",
   "pick-ksp-404848",
   "pick-ksp-421956",
+  "pick-ksp-428696",
   "pick-ksp-431458",
   "pick-ksp-436767",
   "pick-ksp-441999",
@@ -4001,11 +4048,13 @@
   "pick-ksp-453663",
   "pick-ksp-478349",
   "pick-ksp-488401",
+  "pick-ksp-491912",
   "pick-ksp-494632",
   "pick-ksp-494698",
   "pick-ksp-494720",
   "pick-ksp-494925-test",
   "pick-ksp-510801",
+  "pick-ksp-512873",
   "pick-ksp-515724",
   "pick-ksp-516379",
   "pick-mako-1005001604803924",
@@ -4036,5 +4085,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136359
+ "tg_offset": 260136361
 }
