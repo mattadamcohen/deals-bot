@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-04": 18
+  "2026-12-04": 19
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -156,6 +156,7 @@
   "B0GGQQ2NQ1": "2026-11-19T18:01:09.178092+00:00",
   "B0GHMMYZWC": "2026-11-30T11:01:09.657167+00:00",
   "B0GHMZXX8Y": "2026-11-21T16:01:21.299090+00:00",
+  "B0GHPG83YK": "2026-12-04T12:31:20.820532+00:00",
   "B0GJPGGQVS": "2026-12-01T08:15:54.893494+00:00",
   "B0GK125F3B": "2026-11-21T09:34:00.657935+00:00",
   "B0GK8GWZ86": "2026-11-18T05:34:41.618296+00:00",
@@ -660,6 +661,7 @@
   "n m gears inch": "2026-11-23T09:05:43.844086+00:00",
   "native aluminum-free deodorant for": "2026-11-20T14:01:00.195934+00:00",
   "nautica basic crew neck": "2026-11-29T07:01:33.782562+00:00",
+  "nautica lightweight sailing jacket": "2026-12-04T12:31:20.820540+00:00",
   "nautica quarter-zip sweater": "2026-11-18T19:04:43.016436+00:00",
   "needoh cloud pleaser slow": "2026-11-22T16:16:26.968771+00:00",
   "needoh fuzz ball smile": "2026-11-23T08:47:00.308445+00:00",
@@ -1742,7 +1744,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T05:20:17.968163+00:00",
- "last_post_at": "2026-12-04T12:01:00.433173+00:00",
+ "last_post_at": "2026-12-04T12:31:20.819995+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2856,14 +2858,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-03-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-03-21",
@@ -3311,6 +3305,7 @@
   "B0DWXMVSRP": "2026-11-26T13:01:07.468240+00:00",
   "B0DYTQ5GYQ": "2026-11-21T09:34:00.636336+00:00",
   "B0F1WB2PVS": "2026-11-17T12:01:22.904322+00:00",
+  "B0F1ZGHVY9": "2026-12-04T12:31:20.734323+00:00",
   "B0F2F9ZHQT": "2026-11-16T16:31:05.121319+00:00",
   "B0F3G4NXW7": "2026-12-01T18:01:47.128176+00:00",
   "B0F4GY83Q1": "2026-11-26T05:01:02.338254+00:00",
@@ -3849,17 +3844,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "kids",
   "other",
   "pets",
   "sport",
   "other",
   "fashion",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Hasbro Gaming Connect 4 Marvel Spider-Man Edition, Strategy Board Game for 2 Players, Ages 6 and Up (Amazon Exclusive)",
   "CamelBak Eddy+ Kids Water Bottle with Bite Valve Straw, Leak\u2011Resistant Easy Sip Design for Everyday Hydration, 14oz",
   "Frameo 10.1\" WiFi Digital Picture Frame, 32GB Electronic Photo Frames",
   "YOFIDRA 200Bar High Pressure Washer Gun 6 IN 1 Electric Car Wash Water Gun Garden Cleaning Tool for Makita 21V Battery Pins",
@@ -3870,7 +3864,8 @@
   "Retevis 3pcs Walkie Talkie PMR446 License-free Type-C LCD VOX Portable Two Way Radio Long Range For Family Camping Trip Hiking",
   "adidas FIFA World Cup 26\u2122 Trionda Soccer Ball",
   "DKNY Mens Pants - Slim Fit Ultimate Stretch Chinos, 5-Pocket Business Casual Slacks - Work & Travel Pants for Men",
-  "G10 Mini Thumb Camera, lipstick-shaped pocket digital camera with wide-angle lens"
+  "G10 Mini Thumb Camera, lipstick-shaped pocket digital camera with wide-angle lens",
+  "Nautica Men's Lightweight Sailing Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4046,6 +4041,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 7,
+ "since_ali": 8,
  "tg_offset": 260136359
 }
