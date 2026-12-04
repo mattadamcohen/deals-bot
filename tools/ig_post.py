@@ -310,6 +310,16 @@ def main():
         print("Instagram posts: not configured")
         return
 
+    if "--front" in sys.argv:  # the 3 pinned profile posts (data/ig/front_3 first, so front_1 ends up leftmost)
+        tail = "\n\n📲 כל הדילים והקישורים בערוץ הטלגרם: t.me/ilamazondeals\n🌐 israelideals.com\n\n#דילים #אמזון #אליאקספרס #KSP #קניותאונליין #ישראל"
+        caps = {3: "👋 ברוכים הבאים ל-IL DEALS, ערוץ הדילים של ישראל!\nמוצרים שווים במחירים של דיל, כל יום.",
+                2: "🔥 הדילים הכי שווים מאמזון, אליאקספרס ו-KSP\nדילים חדשים עולים כל יום, עם משלוח לישראל.",
+                1: "📲 איך זה עובד?\n1. מצטרפים לערוץ בטלגרם (הלינק בביו)\n2. מקבלים דילים חדשים כל יום\n3. מחפשים משהו מסוים? כתבו לבוט שלנו ונמצא לכם"}
+        for i in (3, 2, 1):
+            media = publish([RAW.format(f"front_{i}")], caps[i] + tail)
+            print("front", i, media)
+            time.sleep(20)
+        return
     if "--links" in sys.argv:  # re-post the links comment: --links <media_id> (asins from the saved media list)
         mid = sys.argv[sys.argv.index("--links") + 1]
         m = next(x for x in st.get("media", []) if x["id"] == mid)
