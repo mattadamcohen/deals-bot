@@ -4189,6 +4189,15 @@
       "not_before": "2026-12-04T14:25:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-ksp-481314"
+    },
+    {
+      "store": "amazon",
+      "id": "B0FYJ1FJF6",
+      "url": "https://www.amazon.com/dp/B0FYJ1FJF6",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1204-B0FYJ1FJF6",
+      "not_before": "2026-12-04T14:40:00+00:00"
     }
   ],
   "giftbox_alternate": true,
