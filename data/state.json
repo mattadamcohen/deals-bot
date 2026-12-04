@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-04": 8
+  "2026-12-04": 9
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -208,6 +208,7 @@
   "B0HG3RVZLW": "2026-11-20T18:01:21.598106+00:00",
   "B0HHK9HHPD": "2026-11-19T13:00:58.397236+00:00",
   "B0HHSBF35P": "2026-12-02T18:46:20.744475+00:00",
+  "B0HJ23SWJZ": "2026-12-04T08:01:52.109423+00:00",
   "B0HJC2GBYP": "2026-11-15T18:45:41.691794+00:00",
   "B0HJLJ87KD": "2026-11-21T19:01:12.081604+00:00",
   "B0HJWL12G4": "2026-11-26T18:01:37.306192+00:00",
@@ -464,6 +465,7 @@
   "fossil minimalist quartz stainless": "2026-11-16T18:16:27.065909+00:00",
   "fossil wallet": "2026-12-01T11:01:51.819237+00:00",
   "fossil watch": "2026-12-01T10:46:14.872450+00:00",
+  "frameo wifi digital picture": "2026-12-04T08:01:52.109431+00:00",
   "friends city street view": "2026-11-28T19:15:51.336331+00:00",
   "friends princess luxury ice": "2026-11-18T05:01:00.254571+00:00",
   "frost buddy universal can": "2026-11-24T20:01:43.155026+00:00",
@@ -927,7 +929,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-brand-fashion-2026-12-01-9",
   "focus-brand-fashion-2026-12-02-13",
   "focus-brand-fashion-2026-12-02-17",
   "focus-brand-fashion-2026-12-02-20",
@@ -963,6 +964,7 @@
   "focus-brand-tech-2026-12-03-10",
   "focus-brand-tech-2026-12-03-15",
   "focus-brand-tech-2026-12-03-20",
+  "focus-brand-tech-2026-12-04-10",
   "focus-kitchen-and-home-2026-11-29-16",
   "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
@@ -1728,7 +1730,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T05:20:17.968163+00:00",
- "last_post_at": "2026-12-04T07:31:07.837018+00:00",
+ "last_post_at": "2026-12-04T08:01:52.109046+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2809,15 +2811,6 @@
   },
   {
    "alt": [],
-   "id": "B0D8JDPKKS",
-   "not_before": "2026-12-04T08:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1202c-B0D8JDPKKS",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0D8JDPKKS"
-  },
-  {
-   "alt": [],
    "id": "1005009804837536",
    "not_before": "2026-12-04T10:00:00+00:00",
    "over_cap_ok": true,
@@ -3031,6 +3024,14 @@
    "sid": "focus-brand-fashion-2026-12-04-9",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-04-10",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3195,6 +3196,7 @@
   "B0D6BH6RXN": "2026-11-29T13:01:29.042453+00:00",
   "B0D8FJVTBG": "2026-11-15T16:02:05.882080+00:00",
   "B0D8HYLBFS": "2026-11-19T05:30:57.561688+00:00",
+  "B0D8JDPKKS": "2026-12-04T08:01:51.996241+00:00",
   "B0D9RPX853": "2026-11-17T19:46:09.833335+00:00",
   "B0DBF65JYY": "2026-11-24T10:31:25.512658+00:00",
   "B0DBHG7DBP": "2026-11-29T15:30:53.127960+00:00",
@@ -3741,8 +3743,8 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/gaming headset",
+  "pick",
   "pick",
   "pick"
  ],
@@ -3755,17 +3757,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "other",
   "other",
   "other",
   "tech",
   "tech",
-  "kids"
+  "kids",
+  "tech"
  ],
  "recent_titles": [
-  "Multi Purpose Convenient Foldable Car Windshield Sunshades Interior Protechor Accessorie Part Auto Parasol Umbrella Front Covers",
   "QCY MeloBuds A30 Wireless Earbuds 60dB Adaptive AI Scene ANC 8-Mic 3-Device Connect Bluetooth Earphones LDAC Hi-Res Headphones",
   "Monopoly Junior: Unicorn Edition Board Game (Amazon Exclusive)",
   "Calvin Klein Women's Performance Logo High Rise 7/8 Leggings",
@@ -3776,7 +3777,8 @@
   "\u3010World Premiere\u3011Global Version POCO F9 Ultra Smartphone Snapdragon 8 Elite Gen 5 200MP 6.9\" 185Hz AMOLED display 8050mAh battery",
   "BINNUNE 2.4GHz Wireless Gaming Headset with Mic for PS5 PS4 PC Mac Playstation Bluetooth Gaming Headset with Microphone",
   "Hasbro Gaming Connect 4 Marvel Spider-Man Edition, Strategy Board Game for 2 Players, Ages 6 and Up (Amazon Exclusive)",
-  "CamelBak Eddy+ Kids Water Bottle with Bite Valve Straw, Leak\u2011Resistant Easy Sip Design for Everyday Hydration, 14oz"
+  "CamelBak Eddy+ Kids Water Bottle with Bite Valve Straw, Leak\u2011Resistant Easy Sip Design for Everyday Hydration, 14oz",
+  "Frameo 10.1\" WiFi Digital Picture Frame, 32GB Electronic Photo Frames"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3944,6 +3946,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260136356
 }

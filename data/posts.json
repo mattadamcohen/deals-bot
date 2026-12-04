@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B0FDH82B2B",
-  "title": "KitchenAid Universal Tool and Gadget Set, 16-Piece, Mineral Water",
-  "title_he": "סט כלים וגאדג'טים אוניברסליים של KitchenAid, 16 חלקים, מים מינרליים",
-  "price": "$57.00",
-  "was": "",
-  "discount": "",
-  "rating": "4.8",
-  "reviews": "729",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1717,
-  "image": "https://m.media-amazon.com/images/I/61cfvJAV-YL._AC_SL1500_.jpg",
-  "variant": 315,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1717,
-   1718
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/223a79cc-27f1-43bc-a4f1-f150eae77cfa.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-03T10:16:35.530422+00:00"
- },
- {
   "asin": "ksp-478349",
   "title": "מקרן קול Klipsch Flexus Core 100 Dolby Atmos, 2.1 ערוצים",
   "title_he": "מקרן קול Klipsch Flexus Core 100 Dolby Atmos, 2.1 ערוצים",
@@ -1080,5 +1051,34 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-04T07:31:07.834810+00:00"
+ },
+ {
+  "asin": "B0D8JDPKKS",
+  "title": "Frameo 10.1\" WiFi Digital Picture Frame, 32GB Electronic Photo Frames",
+  "title_he": "Frameo 10.1 אינץ' מסגרת תמונה דיגיטלית WiFi, 32GB מסגרות תמונה אלקטרוניות",
+  "price": "$59.99",
+  "was": "$69.99",
+  "discount": "14%",
+  "rating": "4.6",
+  "reviews": "2,863",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1774,
+  "image": "https://m.media-amazon.com/images/I/81mhPUK4EGL._AC_SL1500_.jpg",
+  "variant": 237,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1774,
+   1775
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/a7c182ba-7b51-4ff0-97b8-7ad78600c8c4/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-04T08:01:52.107349+00:00"
  }
 ]
