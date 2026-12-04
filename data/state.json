@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-04": 9
+  "2026-12-04": 10
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -922,6 +922,7 @@
   "yanhama k wet dry": "2026-11-30T16:45:45.185984+00:00",
   "yeoreo ease workout leggings": "2026-11-16T16:01:02.943625+00:00",
   "ykywbike cycling bib shorts": "2026-11-26T13:16:58.887722+00:00",
+  "yofidra bar high pressure": "2026-12-04T08:30:59.009873+00:00",
   "yoga building blocks cubes": "2026-12-02T11:45:54.372681+00:00",
   "yz for tesla model": "2026-11-16T14:16:40.544463+00:00",
   "zevo flying insect trap": "2026-11-19T08:31:27.609409+00:00",
@@ -1730,7 +1731,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T05:20:17.968163+00:00",
- "last_post_at": "2026-12-04T08:01:52.109046+00:00",
+ "last_post_at": "2026-12-04T08:30:59.009561+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2710,15 +2711,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005005310387519",
-   "not_before": "2026-12-04T08:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1201d-1005005310387519",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005005310387519.html"
-  },
-  {
-   "alt": [],
    "id": "1005013114803528",
    "not_before": "2026-12-04T10:30:00+00:00",
    "over_cap_ok": true,
@@ -3032,6 +3024,43 @@
    "sid": "focus-brand-tech-2026-12-04-10",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "desc_he": "\u05de\u05e6\u05dc\u05de\u05ea \u05db\u05d9\u05e1 \u05d3\u05e7\u05d4 \u05e2\u05dd \u05d6\u05d5\u05dd \u05d0\u05d5\u05e4\u05d8\u05d9 12x, \u05d5\u05d9\u05d3\u05d0\u05d5 Full HD \u05d5\u05e9\u05d9\u05ea\u05d5\u05e3 \u05d1-Wi-Fi \u05d5-NFC",
+   "id": "447511",
+   "image": "https://img.ksp.co.il/item/447511/b_1.jpg",
+   "not_before": "2026-12-04T08:15:00+00:00",
+   "note_he": "\u2139\ufe0f \u05ea\u05e4\u05e8\u05d9\u05d8 \u05d4\u05de\u05e6\u05dc\u05de\u05d4 \u05dc\u05dc\u05d0 \u05e2\u05d1\u05e8\u05d9\u05ea",
+   "over_cap_ok": true,
+   "price": 1139,
+   "sid": "pick-ksp-447511",
+   "store": "ksp",
+   "title": "\u05de\u05e6\u05dc\u05de\u05d4 \u05d3\u05d9\u05d2\u05d9\u05d8\u05dc\u05d9\u05ea Canon IXY 650 m, \u05e9\u05d7\u05d5\u05e8",
+   "url": "https://ksp.co.il/web/item/447511",
+   "was": 0
+  },
+  {
+   "desc_he": "\u05de\u05e1\u05db\u05d5\u05ea \u05d4\u05d9\u05d3\u05e8\u05d5\u05d2'\u05dc \u05dc\u05dc\u05d7\u05d5\u05ea \u05d5\u05d4\u05d6\u05e0\u05d4, \u05de\u05ea\u05d0\u05d9\u05de\u05d5\u05ea \u05dc\u05db\u05dc \u05e1\u05d5\u05d2\u05d9 \u05d4\u05e2\u05d5\u05e8. \u05de\u05e2\u05dc 250 \u05e0\u05de\u05db\u05e8\u05d5 \u05d1-KSP",
+   "id": "436767",
+   "image": "https://img.ksp.co.il/item/436767/b_1.jpg",
+   "not_before": "2026-12-04T08:20:00+00:00",
+   "over_cap_ok": true,
+   "price": 56,
+   "sid": "pick-ksp-436767",
+   "store": "ksp",
+   "title": "BioDance \u05de\u05d0\u05e8\u05d6 4 \u05de\u05e1\u05db\u05d5\u05ea \u05d1\u05d9\u05d5 \u05e7\u05d5\u05dc\u05d2\u05df \u05d4\u05d9\u05d3\u05e8\u05d5\u05d2'\u05dc \u05dc\u05e4\u05e0\u05d9\u05dd",
+   "url": "https://ksp.co.il/web/item/436767",
+   "was": 64
+  },
+  {
+   "alt": [],
+   "id": "1005007792098176",
+   "not_before": "2026-12-05T16:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1204-1005007792098176",
+   "store": "aliexpress",
+   "title": "Car scratch remover and polishing compound kit",
+   "url": "https://www.aliexpress.com/item/1005007792098176.html"
   }
  ],
  "posted": {
@@ -3311,6 +3340,7 @@
   "ali-1005005210163156": "2026-11-22T18:45:55.684321+00:00",
   "ali-1005005266133348": "2026-11-26T13:16:58.791579+00:00",
   "ali-1005005269415897": "2026-12-03T07:46:18.017599+00:00",
+  "ali-1005005310387519": "2026-12-04T08:30:57.248304+00:00",
   "ali-1005005441545741": "2026-11-27T08:45:54.133503+00:00",
   "ali-1005005510242471": "2026-11-19T08:01:17.332531+00:00",
   "ali-1005005703405239": "2026-11-23T11:01:10.622447+00:00",
@@ -3743,7 +3773,7 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "aliexpress/gaming headset",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -3757,17 +3787,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "other",
   "other",
   "tech",
   "tech",
   "kids",
-  "tech"
+  "tech",
+  "car"
  ],
  "recent_titles": [
-  "QCY MeloBuds A30 Wireless Earbuds 60dB Adaptive AI Scene ANC 8-Mic 3-Device Connect Bluetooth Earphones LDAC Hi-Res Headphones",
   "Monopoly Junior: Unicorn Edition Board Game (Amazon Exclusive)",
   "Calvin Klein Women's Performance Logo High Rise 7/8 Leggings",
   "Under Armour Men's Armour Fleece Big Logo Hoodie",
@@ -3778,7 +3807,8 @@
   "BINNUNE 2.4GHz Wireless Gaming Headset with Mic for PS5 PS4 PC Mac Playstation Bluetooth Gaming Headset with Microphone",
   "Hasbro Gaming Connect 4 Marvel Spider-Man Edition, Strategy Board Game for 2 Players, Ages 6 and Up (Amazon Exclusive)",
   "CamelBak Eddy+ Kids Water Bottle with Bite Valve Straw, Leak\u2011Resistant Easy Sip Design for Everyday Hydration, 14oz",
-  "Frameo 10.1\" WiFi Digital Picture Frame, 32GB Electronic Photo Frames"
+  "Frameo 10.1\" WiFi Digital Picture Frame, 32GB Electronic Photo Frames",
+  "YOFIDRA 200Bar High Pressure Washer Gun 6 IN 1 Electric Car Wash Water Gun Garden Cleaning Tool for Makita 21V Battery Pins"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3889,6 +3919,7 @@
   "pick-1203b-B0GWRR3V9R",
   "pick-1203b-B0H4WF89N4",
   "pick-1203c-B0HN54M6Y2",
+  "pick-1204-1005007792098176",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -3910,7 +3941,9 @@
   "pick-ksp-386596",
   "pick-ksp-421956",
   "pick-ksp-431458",
+  "pick-ksp-436767",
   "pick-ksp-441999",
+  "pick-ksp-447511",
   "pick-ksp-453663",
   "pick-ksp-478349",
   "pick-ksp-488401",
