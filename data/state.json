@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-04": 22
+  "2026-12-04": 23
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -106,6 +106,7 @@
   "B0F1Y8WH4Y": "2026-11-23T06:31:02.420314+00:00",
   "B0F29C7KHK": "2026-11-30T15:45:46.614659+00:00",
   "B0F2F9ZHQT": "2026-11-16T16:31:05.157716+00:00",
+  "B0F2GTFX66": "2026-12-04T14:05:41.156755+00:00",
   "B0F2TTKLPW": "2026-11-27T16:00:59.582367+00:00",
   "B0F3LRSV2S": "2026-12-02T11:16:19.358433+00:00",
   "B0F495VFT8": "2026-11-23T14:05:33.168623+00:00",
@@ -525,6 +526,7 @@
   "hy portable projector": "2026-11-22T20:16:14.350326+00:00",
   "hydrojug ease o insulated": "2026-11-29T10:15:52.669445+00:00",
   "hydrojug traveler": "2026-11-16T13:46:30.722463+00:00",
+  "hydrojug traveler water bottle": "2026-12-04T14:05:41.156759+00:00",
   "ibayam art supplies": "2026-11-16T17:01:49.105023+00:00",
   "idegg women men no": "2026-11-22T12:45:48.707567+00:00",
   "ikape carrying bag": "2026-11-23T15:15:56.037110+00:00",
@@ -946,7 +948,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-brand-fashion-2026-12-03-17",
   "focus-brand-fashion-2026-12-03-20",
   "focus-brand-fashion-2026-12-03-22",
   "focus-brand-fashion-2026-12-03-8",
@@ -993,6 +994,7 @@
   "focus-kitchen-and-home-2026-12-03-16",
   "focus-kitchen-and-home-2026-12-03-21",
   "focus-kitchen-and-home-2026-12-04-11",
+  "focus-kitchen-and-home-2026-12-04-16",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1747,7 +1749,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T05:20:17.968163+00:00",
- "last_post_at": "2026-12-04T13:45:46.618379+00:00",
+ "last_post_at": "2026-12-04T14:05:41.156511+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2778,15 +2780,6 @@
   },
   {
    "alt": [],
-   "id": "B0H4WF89N4",
-   "not_before": "2026-12-04T14:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1203b-B0H4WF89N4",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0H4WF89N4"
-  },
-  {
-   "alt": [],
    "id": "B0GWRR3V9R",
    "not_before": "2026-12-04T16:00:00+00:00",
    "over_cap_ok": true,
@@ -3145,6 +3138,23 @@
    "title": "\u05e2\u05d2\u05dc\u05d4 \u05de\u05e9\u05d5\u05dc\u05d1\u05ea \u05d8\u05d9\u05d5\u05dc\u05d5\u05df Cybex Mios 3, \u05e9\u05d7\u05d5\u05e8 \u05e1\u05e4\u05d9\u05d4 \u05e2\u05dd \u05e9\u05dc\u05d3\u05ea \u05db\u05e8\u05d5\u05dd \u05d7\u05d5\u05dd",
    "url": "https://ksp.co.il/web/item/512873",
    "was": 3990
+  },
+  {
+   "alt": [],
+   "id": "B0F7MJN497",
+   "not_before": "2026-12-05T09:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1204-B0F7MJN497",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0F7MJN497"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-04-16",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3403,6 +3413,7 @@
   "B0H2FQ5FV1": "2026-11-16T13:46:30.672511+00:00",
   "B0H2K6W7P9": "2026-11-19T07:34:38.231616+00:00",
   "B0H2NCJDDD": "2026-11-30T09:32:07.177302+00:00",
+  "B0H4WF89N4": "2026-12-04T14:05:41.139578+00:00",
   "B0H4ZG39CY": "2026-11-17T09:01:31.172010+00:00",
   "B0H51TZRMM": "2026-11-30T05:04:35.665836+00:00",
   "B0H6CT6NQX": "2026-12-01T07:01:48.615460+00:00",
@@ -3870,8 +3881,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/kids headphones",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -3883,17 +3894,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "sport",
   "other",
   "fashion",
   "tech",
   "fashion",
   "tech",
   "home",
-  "kitchen"
+  "kitchen",
+  "kids"
  ],
  "recent_titles": [
-  "\u05de\u05e1\u05d9\u05e8 \u05e9\u05d9\u05e2\u05e8 Braun Skin i-expert Smart IPL 7 (PL7431)",
   "Hasbro Gaming Monopoly Junior Bluey Edition Board Game | Kids Play as Bluey, Bingo, Mum & Dad for Girls & Boys | Ages 5+ (Amazon Exclusive)",
   "High Quality Magnetic OTT-BOX With Packet Case For IPhone 18 Pro Max 17 Air 16 15 14 Plus 13 Hybrid Dual Layer Armor Back Cover",
   "RC Robot Dog with voice commands, programmable stunts, sings and dances",
@@ -3904,7 +3914,8 @@
   "Nautica Men's Lightweight Sailing Jacket",
   "120W Turbo Fast Charger for Xiaomi, POCO and Redmi phones",
   "Stereo P47 Wireless Headphone Bluetooth 5.0 Folding Series HIFI Bass Earphone Kid Girl Helmet Gift With Microphone For Cellphone",
-  "MR.GREEN Multifunctional Nail Clippers Six Functions Nail Files Bottle Opener Small Scissor Nail Cutter Stainless Steel"
+  "MR.GREEN Multifunctional Nail Clippers Six Functions Nail Files Bottle Opener Small Scissor Nail Cutter Stainless Steel",
+  "HydroJug Traveler 20oz Kids Water Bottle with Handle, Fruit Punch"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4016,6 +4027,7 @@
   "pick-1203b-B0H4WF89N4",
   "pick-1203c-B0HN54M6Y2",
   "pick-1204-1005007792098176",
+  "pick-1204-B0F7MJN497",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -4084,6 +4096,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136364
 }
