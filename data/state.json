@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-04": 23
+  "2026-12-04": 24
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -550,6 +550,7 @@
   "k qhd portable monitor": "2026-11-19T17:00:55.581029+00:00",
   "k solar security camera": "2026-12-02T11:01:04.050375+00:00",
   "k webcam ptz web": "2026-11-26T05:15:41.197931+00:00",
+  "kapro prolaser plus r": "2026-12-04T14:30:57.451936+00:00",
   "kawa dash cam pro": "2026-11-25T13:15:48.815555+00:00",
   "kawaii cartoon game needy": "2026-12-02T06:45:54.110197+00:00",
   "kawaii rainbow dumpling squishy": "2026-11-21T16:31:10.248017+00:00",
@@ -1749,7 +1750,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T05:20:17.968163+00:00",
- "last_post_at": "2026-12-04T14:05:41.156511+00:00",
+ "last_post_at": "2026-12-04T14:30:57.451478+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2766,19 +2767,6 @@
    "url": "https://www.aliexpress.com/item/1005006615017276.html"
   },
   {
-   "desc_he": "\u05e7\u05e8\u05df \u05d0\u05d5\u05e4\u05e7\u05d9\u05ea \u05d5\u05d0\u05e0\u05db\u05d9\u05ea \u05e2\u05dd \u05e4\u05d9\u05dc\u05d5\u05e1 \u05e2\u05e6\u05de\u05d9",
-   "id": "515724",
-   "image": "https://img.ksp.co.il/item/515724/b_1.jpg",
-   "not_before": "2026-12-04T14:30:00+00:00",
-   "over_cap_ok": true,
-   "price": 199,
-   "sid": "pick-ksp-515724",
-   "store": "ksp",
-   "title": "\u05e4\u05dc\u05e1 \u05dc\u05d9\u05d9\u05d6\u05e8 \u05e7\u05d5\u05d5\u05d9 \u05d0\u05d3\u05d5\u05dd Kapro Prolaser Plus 872R",
-   "url": "https://ksp.co.il/web/item/515724",
-   "was": 399
-  },
-  {
    "alt": [],
    "id": "B0GWRR3V9R",
    "not_before": "2026-12-04T16:00:00+00:00",
@@ -3155,6 +3143,28 @@
    "sid": "focus-kitchen-and-home-2026-12-04-16",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "B0CYTK3DXR",
+   "not_before": "2026-12-05T11:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1204-B0CYTK3DXR",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0CYTK3DXR"
+  },
+  {
+   "desc_he": "\u05d3\u05d2\u05dd \u05ea\u05e6\u05d5\u05d2\u05d4 \u05d0\u05e4\u05d9 \u05e9\u05dc \u05e9\u05dc\u05d5\u05e9\u05ea \u05e4\u05d5\u05e7\u05d9\u05de\u05d5\u05e0\u05d9 \u05d4\u05e4\u05ea\u05d9\u05d7\u05d4 \u05d1\u05e6\u05d5\u05e8\u05ea\u05dd \u05d4\u05d0\u05d1\u05d5\u05dc\u05d5\u05e6\u05d9\u05d5\u05e0\u05d9\u05ea \u05d4\u05e1\u05d5\u05e4\u05d9\u05ea: \u05d3\u05e9\u05d0, \u05d0\u05e9 \u05d5\u05de\u05d9\u05dd. \u05e0\u05de\u05db\u05e8\u05d5 250+ \u05d1-KSP",
+   "id": "481314",
+   "image": "https://img.ksp.co.il/item/481314/b_1.jpg",
+   "not_before": "2026-12-04T14:25:00+00:00",
+   "over_cap_ok": true,
+   "price": 2399,
+   "sid": "pick-ksp-481314",
+   "store": "ksp",
+   "title": "\u05e1\u05d8 LEGO Pok\u00e9mon 72153 \u05dc\u05de\u05d1\u05d5\u05d2\u05e8\u05d9\u05dd: \u05d5\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8, \u05e6'\u05d0\u05e8\u05d9\u05d6\u05d0\u05e8\u05d3 \u05d5\u05d1\u05dc\u05e1\u05d8\u05d5\u05d9\u05d6",
+   "url": "https://ksp.co.il/web/item/481314",
+   "was": 0
   }
  ],
  "posted": {
@@ -3877,11 +3887,12 @@
   "ksp-494632": "2026-12-03T16:45:46.167577+00:00",
   "ksp-494698": "2026-12-03T06:31:01.581902+00:00",
   "ksp-494925": "2026-12-02T15:16:05.615585+00:00",
+  "ksp-515724": "2026-12-04T14:30:57.399581+00:00",
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/kids headphones",
+  "pick",
   "pick",
   "pick"
  ],
@@ -3894,17 +3905,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "fashion",
   "tech",
   "fashion",
   "tech",
   "home",
   "kitchen",
-  "kids"
+  "kids",
+  "other"
  ],
  "recent_titles": [
-  "Hasbro Gaming Monopoly Junior Bluey Edition Board Game | Kids Play as Bluey, Bingo, Mum & Dad for Girls & Boys | Ages 5+ (Amazon Exclusive)",
   "High Quality Magnetic OTT-BOX With Packet Case For IPhone 18 Pro Max 17 Air 16 15 14 Plus 13 Hybrid Dual Layer Armor Back Cover",
   "RC Robot Dog with voice commands, programmable stunts, sings and dances",
   "Retevis 3pcs Walkie Talkie PMR446 License-free Type-C LCD VOX Portable Two Way Radio Long Range For Family Camping Trip Hiking",
@@ -3915,7 +3925,8 @@
   "120W Turbo Fast Charger for Xiaomi, POCO and Redmi phones",
   "Stereo P47 Wireless Headphone Bluetooth 5.0 Folding Series HIFI Bass Earphone Kid Girl Helmet Gift With Microphone For Cellphone",
   "MR.GREEN Multifunctional Nail Clippers Six Functions Nail Files Bottle Opener Small Scissor Nail Cutter Stainless Steel",
-  "HydroJug Traveler 20oz Kids Water Bottle with Handle, Fruit Punch"
+  "HydroJug Traveler 20oz Kids Water Bottle with Handle, Fruit Punch",
+  "\u05e4\u05dc\u05e1 \u05dc\u05d9\u05d9\u05d6\u05e8 \u05e7\u05d5\u05d5\u05d9 \u05d0\u05d3\u05d5\u05dd Kapro Prolaser Plus 872R"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4027,6 +4038,7 @@
   "pick-1203b-B0H4WF89N4",
   "pick-1203c-B0HN54M6Y2",
   "pick-1204-1005007792098176",
+  "pick-1204-B0CYTK3DXR",
   "pick-1204-B0F7MJN497",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
@@ -4059,6 +4071,7 @@
   "pick-ksp-447511",
   "pick-ksp-453663",
   "pick-ksp-478349",
+  "pick-ksp-481314",
   "pick-ksp-488401",
   "pick-ksp-491912",
   "pick-ksp-494632",
@@ -4096,6 +4109,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136364
+ "since_ali": 2,
+ "tg_offset": 260136365
 }

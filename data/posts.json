@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B07YH2VD6W",
-  "title": "Wrangler Men's Comfort Flex Waist Relaxed Fit Jean",
-  "title_he": "Wrangler Men's Comfort Flex Waist Relaxed Fit Jean",
-  "price": "$34.09",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "60,941",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1741,
-  "image": "https://m.media-amazon.com/images/I/61GqCa589gL._AC_SL1080_.jpg",
-  "variant": 418,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1741,
-   1742
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/932b6b08-4574-4aa4-9bd0-26de5bfe9321/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-03T15:31:44.673785+00:00"
- },
- {
   "asin": "ali-1005011594844647",
   "title": "Electro Max 2000W Smart Induction Cooker Ultra Thin Touch Control Electric Hot Plate 10 Power Levels Home Kitchen Countertop Hot Pot Stove 3H Timer Cooktop",
   "title_he": "אלקטרו מקס 2000W סיר אינדוקציה חכם בקרת מגע דק במיוחד פלטה חשמלית 10 רמות הספק בית מטבח משטח חם סיר חם...",
@@ -1091,5 +1062,32 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-04T14:05:41.155085+00:00"
+ },
+ {
+  "asin": "ksp-515724",
+  "title": "פלס לייזר קווי אדום Kapro Prolaser Plus 872R",
+  "title_he": "פלס לייזר קווי אדום Kapro Prolaser Plus 872R",
+  "price": "₪199",
+  "was": "₪399",
+  "discount": "50%",
+  "rating": "",
+  "reviews": "",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1796,
+  "image": "https://img.ksp.co.il/item/515724/b_1.jpg",
+  "variant": 853,
+  "store": "ksp",
+  "link": "https://ksp.co.il/appkey/22544/item/515724",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "img/ksp-515724.jpg",
+  "category_slug": "pick",
+  "category_en": "KSP deal",
+  "category_he": "דיל KSP",
+  "posted_at": "2026-12-04T14:30:57.448825+00:00"
  }
 ]
