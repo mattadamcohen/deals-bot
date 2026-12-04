@@ -1186,6 +1186,90 @@ def parse_pick(url):
     return None
 
 
+# ---------------------------------------------------------------- deal finder (people send the bot what they want)
+
+FINDER_WELCOME = ("👋 היי! כאן הבוט של IL Deals.\n\n"
+                  "🔎 כתבו לי מה אתם מחפשים ואמצא לכם את הדילים הכי שווים באליאקספרס: מחיר טוב, דירוג גבוה ומשלוח לישראל.\n\n"
+                  "✍️ למשל: \"אוזניות אלחוטיות עד 100 ש״ח\" או \"מתנה לילד בן 8\"")
+
+
+def to_english(text):
+    try:
+        r = requests.get("https://translate.googleapis.com/translate_a/single",
+                         params={"client": "gtx", "sl": "auto", "tl": "en", "dt": "t", "q": text}, timeout=15)
+        return "".join(part[0] for part in r.json()[0] if part and part[0]).strip() or text
+    except Exception:
+        return text
+
+
+def finder_request(state, m, test=False):
+    """Search AliExpress for what someone asked for and reply with the 3 best options (Matt gets a copy)."""
+    user, chat = m.get("from") or {}, (m.get("chat") or {}).get("id")
+    text = re.sub(r"^(?:חפש|find)\s*[:：]?\s*", "", (m.get("text") or "").strip(), flags=re.I)[:200]
+    if len(text) < 2:
+        return
+    day = israel_now().date().isoformat()
+    lim = state.setdefault("finder_limits", {})
+    key = f"{user.get('id')}:{day}"
+    lim[key] = lim.get(key, 0) + 1
+    state["finder_limits"] = {k: v for k, v in lim.items() if k.endswith(day)}
+    if lim[key] > CONFIG.get("finder_per_day", 5) and not test:
+        tg("sendMessage", chat_id=chat, text="הגעתם למכסת החיפושים להיום 🙏 נסו שוב מחר, ובינתיים יש המון דילים בערוץ: t.me/ilamazondeals")
+        return
+    rate = usd_ils() or 3.7
+    mx = re.search(r"(?:עד|מתחת\s*ל-?|under|below|max)\s*(\d{2,5})", text, re.I)
+    max_usd = int(mx.group(1)) / rate if mx else None
+    if mx and re.search(r"\$|dollar|דולר", text, re.I):
+        max_usd = int(mx.group(1))
+    query = to_english(re.sub(r"(?:עד|מתחת\s*ל-?|under|below|max)\s*\d{2,5}\s*(?:ש\"?ח|ש״ח|שקל\S*|₪|\$|dollars?|דולר)?", "", text, flags=re.I))
+    query = re.sub(r"(?i)\b(i'?m looking for|looking for|i want|want|please|search|find)\b", "", query).strip(" .,!?")
+    sys.path.insert(0, str(ROOT / "tools"))
+    import aliexpress
+    try:
+        prods = aliexpress.search(keywords=query, page_size=50)
+    except Exception as e:
+        log(f"  finder search failed: {e}")
+        prods = []
+    good = []
+    for p in prods:
+        price = money(p.get("target_sale_price"))
+        if not p.get("promotion_link") or not price or (max_usd and price > max_usd):
+            continue
+        if not ali_ok(p) or int(p.get("lastest_volume") or 0) < 100:
+            continue
+        good.append(p)
+    import math
+    good.sort(key=lambda p: -(money(p.get("evaluate_rate")) * math.log10(10 + int(p.get("lastest_volume") or 0))))
+    top = good[:3]
+    who = f"@{user['username']}" if user.get("username") else (user.get("first_name") or "someone")
+    if not top:
+        tg("sendMessage", chat_id=chat, text="לא מצאתי כרגע משהו שעומד בסטנדרט שלנו (דירוג גבוה ומשלוח לישראל) 🤔\n"
+                                             "נסו לנסח קצת אחרת, ואנחנו נבדוק גם ידנית ונחזור אליכם 🙏")
+        tg_owner(f"🔎 Finder: {who} asked \"{text}\" (searched: {query}). No good match, maybe answer by hand.")
+        return
+    tg("sendMessage", chat_id=chat, text=f"🔎 הנה מה שמצאתי בשבילכם: \"{text}\"")
+    lines = []
+    for i, p in enumerate(top, 1):
+        info = ali_info(p)
+        try:
+            url = aliexpress.link(f"https://www.aliexpress.com/item/{p['product_id']}.html") or info["link"]
+        except Exception:
+            url = info["link"]
+        name = to_hebrew(short(info["title"], 70))
+        cap = (f"{RLM}{i}. <b>{esc(name)}</b>\n{RLM}💰 {shekels(info['price'])}"
+               + (f" · ⭐ {esc(info['rating'])}" if info.get("rating") else "")
+               + (f" · נמכרו {esc(info['sold'])}" if info.get("sold") else "")
+               + f"\n{RLM}👉 <a href=\"{esc(url)}\">לקנייה באליאקספרס</a>")
+        r = tg("sendPhoto", chat_id=chat, photo=info["image"], caption=cap, parse_mode="HTML")
+        if not r.get("ok"):
+            tg("sendMessage", chat_id=chat, text=cap, parse_mode="HTML", disable_web_page_preview="true")
+        lines.append(f"{i}. {info['title'][:60]} {info['price']} ali-{p['product_id']}")
+    tg("sendMessage", chat_id=chat, text="🛍️ רוצים עוד? פשוט כתבו חיפוש נוסף. ועוד דילים כל יום בערוץ: t.me/ilamazondeals",
+       disable_web_page_preview="true")
+    tg_owner(f"🔎 Finder: {who} asked \"{text}\" (searched: {query})\n" + "\n".join(lines))
+    log(f"  finder: {who} '{text}' -> {len(top)} results")
+
+
 def inbox(state):
     """Read messages Matt sent to the bot; product links go into the queue."""
     if not TG_TOKEN or DRY_RUN:
@@ -1207,6 +1291,12 @@ def inbox(state):
         if (m.get("text") or "").strip().lower() in ("/status", "סטטוס", "status") and giveaway_open():
             giveaway_status(state, m)
             continue
+        if (m.get("text") or "").startswith("/start") and not giveaway_open() and "giveaway" not in (m.get("text") or ""):
+            tg("sendMessage", chat_id=(m.get("chat") or {}).get("id"), text=FINDER_WELCOME)
+            continue
+        if str((m.get("chat") or {}).get("id")) == owner and re.match(r"^(?:חפש|find)\s*[:：]", (m.get("text") or "").strip(), re.I):
+            finder_request(state, m, test=True)  # Matt can test the finder: "חפש: ..."
+            continue
         if (m.get("text") or "").startswith("/start") or (m.get("text") or "").strip() in ("הגרלה", "giveaway"):
             if str((m.get("chat") or {}).get("id")) != owner or "giveaway" in (m.get("text") or ""):
                 giveaway_start(state, m)
@@ -1218,6 +1308,8 @@ def inbox(state):
                 tg("sendMessage", chat_id=m["chat"]["id"], text="תודה! קיבלנו, נשלח לך את הגיפט קארד בקרוב 🎁")
             elif giveaway_open() and (m.get("text") or "").strip():
                 giveaway_start(state, m)
+            elif (m.get("text") or "").strip() and CONFIG.get("finder_on", True):
+                finder_request(state, m)
             continue
         text = (m.get("text") or m.get("caption") or "")
         if m.get("forward_origin") or m.get("forward_from") or m.get("forward_from_chat") or m.get("forward_date"):

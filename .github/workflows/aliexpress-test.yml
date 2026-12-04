@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
-      - run: python ${{ inputs.keywords == 'sale' && 'tools/sale_probe.py' || inputs.keywords == 'access' && 'tools/api_probe.py' || inputs.keywords == 'orders' && 'tools/ali_orders.py' || inputs.keywords == 'coupon' && 'tools/coupon_probe.py' || inputs.keywords == 'ksp' && 'tools/ksp.py' || inputs.keywords == 'find' && 'tools/find_probe.py' || format('tools/aliexpress.py {0}', inputs.keywords == 'promos' && 'promos' || format('test {0}', inputs.keywords)) }}
+      - run: python ${{ inputs.keywords == 'sale' && 'tools/sale_probe.py' || inputs.keywords == 'access' && 'tools/api_probe.py' || inputs.keywords == 'orders' && 'tools/ali_orders.py' || inputs.keywords == 'coupon' && 'tools/coupon_probe.py' || inputs.keywords == 'ksp' && 'tools/ksp.py' || inputs.keywords == 'find' && 'tools/find_probe.py' || inputs.keywords == 'finder' && 'tools/finder_test.py' || format('tools/aliexpress.py {0}', inputs.keywords == 'promos' && 'promos' || format('test {0}', inputs.keywords)) }}
         env:
           ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
           ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
