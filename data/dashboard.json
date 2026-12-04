@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T12:58:23.663252+00:00",
+ "generated_at": "2026-12-04T20:33:11.714168+00:00",
  "telegram": {
-  "subscribers": 122,
+  "subscribers": 135,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -17,7 +17,7 @@
    },
    {
     "date": "2026-12-04",
-    "subs": 122
+    "subs": 135
    }
   ],
   "giveaway_entries": 99,
@@ -80,7 +80,7 @@
   "winner_chosen": true
  },
  "posts": {
-  "total": 698,
+  "total": 707,
   "by_day": [
    [
     "2026-11-14",
@@ -164,21 +164,21 @@
    ],
    [
     "2026-12-04",
-    18
+    27
    ]
   ],
   "by_store": {
-   "aliexpress": 429,
-   "amazon": 258,
-   "ksp": 11
+   "aliexpress": 434,
+   "amazon": 261,
+   "ksp": 12
   },
   "by_theme": {
-   "tech": 159,
-   "home": 110,
-   "kids": 104,
-   "fashion": 92,
-   "other": 89,
-   "kitchen": 49,
+   "tech": 161,
+   "home": 112,
+   "kids": 105,
+   "fashion": 93,
+   "other": 91,
+   "kitchen": 50,
    "beauty": 36,
    "sport": 35,
    "car": 24
@@ -187,17 +187,17 @@
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 267,
-  "posts": 66
+  "followers": 265,
+  "posts": 71
  },
  "aliexpress": {
-  "items": 32,
-  "sales": 231.17,
-  "commission": 13.78,
+  "items": 35,
+  "sales": 249.33,
+  "commission": 15.15,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Payment Completed": 32,
+   "Payment Completed": 35,
    "Invalid": 2
   },
   "by_day": [
@@ -242,6 +242,12 @@
     6,
     24.24,
     1.75
+   ],
+   [
+    "2026-12-04",
+    3,
+    18.16,
+    1.37
    ]
   ],
   "orders": [
@@ -482,6 +488,27 @@
     "sale": 3.01,
     "commission": 0.21,
     "title": "NEW LED Keyboard Keychain Fidget Toys Crystal Clicker Sensor"
+   },
+   {
+    "date": "2026-12-04",
+    "status": "Payment Completed",
+    "sale": 11.63,
+    "commission": 0.93,
+    "title": "Invisible Privacy Coating Spray For Glass Privacy Protection"
+   },
+   {
+    "date": "2026-12-04",
+    "status": "Payment Completed",
+    "sale": 5.12,
+    "commission": 0.35,
+    "title": "Night Light with Twilight Sensor, 5 Brightness Levels, ON/OF"
+   },
+   {
+    "date": "2026-12-04",
+    "status": "Payment Completed",
+    "sale": 1.41,
+    "commission": 0.09,
+    "title": "Ultra-strong Double Sided Adhesive Monster Tape Home Applian"
    }
   ]
  },
