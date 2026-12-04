@@ -64,16 +64,17 @@ def build():
     ox = 1080
     T(d, (ox + 540, 225), "הדילים הכי שווים", heb(900, 84), NAVY)
     T(d, (ox + 540, 315), "מאמזון, אליאקספרס ו-KSP", heb(800, 44), BLUE)
-    picks = ["B0FYJ1FJF6", "ksp-515724", "ali-1005009384400767", "B0H4WF89N4"]
-    boxes = [(ox + 150, 390, ox + 520, 760), (ox + 560, 390, ox + 930, 760),
-             (ox + 150, 790, ox + 520, 1160), (ox + 560, 790, ox + 930, 1160)]
-    for a, b in zip(picks, boxes):
-        path = image_path({"asin": a})
-        if path:
+    ad = REPO / "data/ad"
+    picks = [ad / "shoes.jpg", REPO / "data/images/B0F1ZGHVY9.jpg",  # New Balance 574, Nautica men's jacket
+             ad / "lego.jpg", ad / "cam2.jpg", ad / "p47.jpg"]  # LEGO, Xiaomi cam, P47
+    boxes = [(ox + 150, 390, ox + 525, 730), (ox + 555, 390, ox + 930, 730),
+             (ox + 150, 820, ox + 400, 1110), (ox + 415, 820, ox + 665, 1110), (ox + 680, 820, ox + 930, 1110)]
+    for path, b in zip(picks, boxes):
+        if path.exists():
             photo_tile(im, path, b)
     d = ImageDraw.Draw(im)
-    d.rounded_rectangle([ox + 365, 735, ox + 715, 815], 40, fill=YEL)
-    T(d, (ox + 540, 775), "חדשים כל יום", heb(900, 44), NAVY)
+    d.rounded_rectangle([ox + 365, 735, ox + 715, 805], 36, fill=YEL)
+    T(d, (ox + 540, 770), "חדשים כל יום", heb(900, 44), NAVY)
 
     # ---- left tile (1): how it works
     ox = 0
