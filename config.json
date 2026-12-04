@@ -4725,7 +4725,7 @@
     "wrangler"
   ],
   "ali_only_block": "\\b(cream|serum|lotion|ointment|balm|gel|patch(es)?|plaster|essence|essential oil|whitening|anti[- ]?aging|wrinkle|acne|slime|putty|earrings?|necklaces?|bracelets?|jewelry|jewellery|rings? set|hair (gem|jewel)|wig|eyelash|nail (art|sticker|polish)|tattoo|sticker|solution|detergent|cleaning liquid|for [a-z]+ (series|models?)|all series)\\b",
-  "pause_until": "2026-11-29T18:10:00+00:00",
+  "pause_until": "2026-12-05T15:30:00+00:00",
   "ali_less_often": {
     "regex": "\\b(solar|string lights?|fairy lights?|garland|landscape lights?|pathway lights?|outdoor lights?|curtain lights?)\\b",
     "skip_share": 0.75
@@ -4746,5 +4746,6 @@
   "coupon_deal_hours": [
     14
   ],
-  "ksp_aff": "22544"
+  "ksp_aff": "22544",
+  "pause_from": "2026-12-04T15:30:00+00:00"
 }

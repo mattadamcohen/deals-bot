@@ -1019,7 +1019,7 @@
   },
   "1018598077": {
    "at": "2026-11-26T12:30:56.970401+00:00",
-   "name": "\u05d0\u05d7\u05d9\u05e0\u05d5\u05e2\u05dd",
+   "name": "אחינועם",
    "username": "",
    "via": "join"
   },
@@ -1037,7 +1037,7 @@
   },
   "1092102856": {
    "at": "2026-11-26T19:00:51.650930+00:00",
-   "name": "\u05d9\u05d4\u05d5\u05d3\u05d4",
+   "name": "יהודה",
    "username": "urienet",
    "via": "join"
   },
@@ -1049,7 +1049,7 @@
   },
   "1132978336": {
    "at": "2026-11-27T14:45:44.916321+00:00",
-   "name": "\u2603\ufe0f",
+   "name": "☃️",
    "username": "",
    "via": "join"
   },
@@ -1085,7 +1085,7 @@
   },
   "1524664244": {
    "at": "2026-11-27T08:45:44.632222+00:00",
-   "name": "\u05de\u05e9\u05d4",
+   "name": "משה",
    "username": "",
    "via": "join"
   },
@@ -1127,7 +1127,7 @@
   },
   "1959976443": {
    "at": "2026-11-25T22:01:05.066654+00:00",
-   "name": "\u05d9\u05d5\u05e1\u05e3",
+   "name": "יוסף",
    "username": "Yosef11112",
    "via": "join"
   },
@@ -1235,7 +1235,7 @@
   },
   "5444655623": {
    "at": "2026-11-26T06:00:56.254516+00:00",
-   "name": "\u05e2\u05de\u05e0\u05d5\u05d0\u05dc",
+   "name": "עמנואל",
    "username": "",
    "via": "join"
   },
@@ -1247,7 +1247,7 @@
   },
   "5490868872": {
    "at": "2026-11-25T21:15:51.458510+00:00",
-   "name": "\u0627\u0628\u0648 \u0645\u0627\u0647\u0631",
+   "name": "ابو ماهر",
    "username": "",
    "via": "join"
   },
@@ -1289,7 +1289,7 @@
   },
   "602934508": {
    "at": "2026-11-27T12:01:34.270626+00:00",
-   "name": "\u05e6\u05d7\u05d9",
+   "name": "צחי",
    "username": "megnagy",
    "via": "join"
   },
@@ -1349,7 +1349,7 @@
   },
   "6322429259": {
    "at": "2026-11-26T10:00:56.366670+00:00",
-   "name": "\u05e8\u05d5\u05e0\u05d4",
+   "name": "רונה",
    "username": "",
    "via": "join"
   },
@@ -1397,7 +1397,7 @@
   },
   "6755392893": {
    "at": "2026-11-29T16:45:38.537909+00:00",
-   "name": "\u05e9\u05de\u05e2\u05d5\u05df",
+   "name": "שמעון",
    "username": "",
    "via": "join"
   },
@@ -1427,7 +1427,7 @@
   },
   "7057252430": {
    "at": "2026-11-29T14:15:42.056204+00:00",
-   "name": "\u05e2\u05d3\u05d9",
+   "name": "עדי",
    "username": "",
    "via": "join"
   },
@@ -1439,13 +1439,13 @@
   },
   "7161752473": {
    "at": "2026-11-20T16:00:54.731667+00:00",
-   "name": "\u05e9\u05e7\u05d3",
+   "name": "שקד",
    "username": "",
    "via": "join"
   },
   "7197671097": {
    "at": "2026-11-25T17:30:48.764592+00:00",
-   "name": "\ud835\udd7e\ud835\udd86\ud835\udd92\ud835\udd9e \ud835\udd88\ud835\udd86\ud835\udd91\ud835\udd9b\ud835\udd8e\ud835\udd93",
+   "name": "𝕾𝖆𝖒𝖞 𝖈𝖆𝖑𝖛𝖎𝖓",
    "username": "Samycalvin",
    "via": "join"
   },
@@ -1457,7 +1457,7 @@
   },
   "7289059091": {
    "at": "2026-11-29T16:00:51.065388+00:00",
-   "name": "\u05d0\u05d9\u05e6\u05d9\u05e7",
+   "name": "איציק",
    "username": "",
    "via": "bot"
   },
@@ -1511,7 +1511,7 @@
   },
   "8436711217": {
    "at": "2026-11-26T07:45:41.809800+00:00",
-   "name": "\u05d7\u05e1\u05d5\u05dd",
+   "name": "חסום",
    "username": "hasumm21",
    "via": "join"
   },
@@ -1565,7 +1565,7 @@
   },
   "8942957999": {
    "at": "2026-11-26T17:30:51.248909+00:00",
-   "name": "\u05d9\u05d4\u05d5\u05e0\u05ea\u05df",
+   "name": "יהונתן",
    "username": "",
    "via": "join"
   },
@@ -2729,6 +2729,20 @@
  },
  "pick_queue": [
   {
+   "store": "amazon_focus",
+   "id": "Brand tech",
+   "url": "focus",
+   "over_cap_ok": true,
+   "sid": "endday-1204-tech"
+  },
+  {
+   "store": "amazon_focus",
+   "id": "Brand fashion",
+   "url": "focus",
+   "over_cap_ok": true,
+   "sid": "endday-1204-fashion"
+  },
+  {
    "alt": [],
    "id": "1005008285607100",
    "not_before": "2026-12-04T15:30:00+00:00",
@@ -2741,7 +2755,7 @@
    "alt": [],
    "id": "1005007805644286",
    "not_before": "2026-12-04T17:00:00+00:00",
-   "note_he": "\ud83d\udd0c \u05d2\u05e8\u05e1\u05d4 \u05e1\u05d9\u05e0\u05d9\u05ea (\u05ea\u05e7\u05e2 \u05e1\u05d9\u05e0\u05d9, \u05e6\u05e8\u05d9\u05da \u05de\u05ea\u05d0\u05dd \u05dc\u05e9\u05e7\u05e2 \u05d9\u05e9\u05e8\u05d0\u05dc\u05d9)",
+   "note_he": "🔌 גרסה סינית (תקע סיני, צריך מתאם לשקע ישראלי)",
    "over_cap_ok": true,
    "sid": "pick-1202b-1005007805644286",
    "store": "aliexpress",
@@ -2751,7 +2765,7 @@
    "alt": [],
    "id": "1005013408734362",
    "not_before": "2026-12-05T08:00:00+00:00",
-   "note_he": "\ud83d\udd0c \u05d2\u05e8\u05e1\u05d4 \u05e1\u05d9\u05e0\u05d9\u05ea (\u05ea\u05e7\u05e2 \u05e1\u05d9\u05e0\u05d9, \u05e6\u05e8\u05d9\u05da \u05de\u05ea\u05d0\u05dd \u05dc\u05e9\u05e7\u05e2 \u05d9\u05e9\u05e8\u05d0\u05dc\u05d9)",
+   "note_he": "🔌 גרסה סינית (תקע סיני, צריך מתאם לשקע ישראלי)",
    "over_cap_ok": true,
    "sid": "pick-1202b-1005013408734362",
    "store": "aliexpress",
@@ -2806,7 +2820,7 @@
    "alt": [],
    "id": "1005009384400767",
    "not_before": "2026-12-04T15:00:00+00:00",
-   "note_he": "\ud83d\udcf1 \u05e2\u05d5\u05d1\u05d3 \u05e2\u05dd \u05d0\u05d9\u05d9\u05e4\u05d5\u05df \u05d1\u05dc\u05d1\u05d3 (Apple Find My)",
+   "note_he": "📱 עובד עם אייפון בלבד (Apple Find My)",
    "over_cap_ok": true,
    "sid": "pick-1203-1005009384400767",
    "store": "aliexpress",
@@ -2833,7 +2847,7 @@
    "alt": [],
    "id": "32822174868",
    "not_before": "2026-12-04T10:00:00+00:00",
-   "note_he": "\ud83d\udd2d \u05d4\u05de\u05d7\u05d9\u05e8 \u05de\u05e9\u05ea\u05e0\u05d4 \u05dc\u05e4\u05d9 \u05d4\u05d2\u05d5\u05d3\u05dc (50/60/70 \u05de\"\u05de)",
+   "note_he": "🔭 המחיר משתנה לפי הגודל (50/60/70 מ\"מ)",
    "over_cap_ok": true,
    "sid": "pick-1203-32822174868",
    "store": "aliexpress",
@@ -2843,7 +2857,7 @@
    "alt": [],
    "id": "1005010137645720",
    "not_before": "2026-12-04T13:00:00+00:00",
-   "note_he": "\ud83c\udfa8 \u05d4\u05de\u05d7\u05d9\u05e8 \u05de\u05e9\u05ea\u05e0\u05d4 \u05dc\u05e4\u05d9 \u05db\u05de\u05d5\u05ea \u05d4\u05e6\u05d1\u05e2\u05d9\u05dd \u05d1\u05e1\u05d8 (48 \u05e2\u05d3 180)",
+   "note_he": "🎨 המחיר משתנה לפי כמות הצבעים בסט (48 עד 180)",
    "over_cap_ok": true,
    "sid": "pick-1203-1005010137645720",
    "store": "aliexpress",
@@ -2910,21 +2924,21 @@
    "url": "focus"
   },
   {
-   "desc_he": "\u05de\u05e6\u05dc\u05de\u05ea \u05db\u05d9\u05e1 \u05d3\u05e7\u05d4 \u05e2\u05dd \u05d6\u05d5\u05dd \u05d0\u05d5\u05e4\u05d8\u05d9 12x, \u05d5\u05d9\u05d3\u05d0\u05d5 Full HD \u05d5\u05e9\u05d9\u05ea\u05d5\u05e3 \u05d1-Wi-Fi \u05d5-NFC",
+   "desc_he": "מצלמת כיס דקה עם זום אופטי 12x, וידאו Full HD ושיתוף ב-Wi-Fi ו-NFC",
    "id": "447511",
    "image": "https://img.ksp.co.il/item/447511/b_1.jpg",
    "not_before": "2026-12-04T08:15:00+00:00",
-   "note_he": "\u2139\ufe0f \u05ea\u05e4\u05e8\u05d9\u05d8 \u05d4\u05de\u05e6\u05dc\u05de\u05d4 \u05dc\u05dc\u05d0 \u05e2\u05d1\u05e8\u05d9\u05ea",
+   "note_he": "ℹ️ תפריט המצלמה ללא עברית",
    "over_cap_ok": true,
    "price": 1139,
    "sid": "pick-ksp-447511",
    "store": "ksp",
-   "title": "\u05de\u05e6\u05dc\u05de\u05d4 \u05d3\u05d9\u05d2\u05d9\u05d8\u05dc\u05d9\u05ea Canon IXY 650 m, \u05e9\u05d7\u05d5\u05e8",
+   "title": "מצלמה דיגיטלית Canon IXY 650 m, שחור",
    "url": "https://ksp.co.il/web/item/447511",
    "was": 0
   },
   {
-   "desc_he": "\u05de\u05e1\u05db\u05d5\u05ea \u05d4\u05d9\u05d3\u05e8\u05d5\u05d2'\u05dc \u05dc\u05dc\u05d7\u05d5\u05ea \u05d5\u05d4\u05d6\u05e0\u05d4, \u05de\u05ea\u05d0\u05d9\u05de\u05d5\u05ea \u05dc\u05db\u05dc \u05e1\u05d5\u05d2\u05d9 \u05d4\u05e2\u05d5\u05e8. \u05de\u05e2\u05dc 250 \u05e0\u05de\u05db\u05e8\u05d5 \u05d1-KSP",
+   "desc_he": "מסכות הידרוג'ל ללחות והזנה, מתאימות לכל סוגי העור. מעל 250 נמכרו ב-KSP",
    "id": "436767",
    "image": "https://img.ksp.co.il/item/436767/b_1.jpg",
    "not_before": "2026-12-04T08:20:00+00:00",
@@ -2932,7 +2946,7 @@
    "price": 56,
    "sid": "pick-ksp-436767",
    "store": "ksp",
-   "title": "BioDance \u05de\u05d0\u05e8\u05d6 4 \u05de\u05e1\u05db\u05d5\u05ea \u05d1\u05d9\u05d5 \u05e7\u05d5\u05dc\u05d2\u05df \u05d4\u05d9\u05d3\u05e8\u05d5\u05d2'\u05dc \u05dc\u05e4\u05e0\u05d9\u05dd",
+   "title": "BioDance מארז 4 מסכות ביו קולגן הידרוג'ל לפנים",
    "url": "https://ksp.co.il/web/item/436767",
    "was": 64
   },
@@ -2979,7 +2993,7 @@
    "url": "focus"
   },
   {
-   "desc_he": "\u05de\u05e1\u05da QLED \u05dc\u05dc\u05d0 \u05de\u05e1\u05d2\u05e8\u05ea, HDR10, \u05e6\u05dc\u05d9\u05dc Dolby Audio \u05d5-Google TV \u05de\u05d5\u05d1\u05e0\u05d4. \u05e2\u05d3 4 \u05ea\u05e9\u05dc\u05d5\u05de\u05d9\u05dd \u05dc\u05dc\u05d0 \u05e8\u05d9\u05d1\u05d9\u05ea",
+   "desc_he": "מסך QLED ללא מסגרת, HDR10, צליל Dolby Audio ו-Google TV מובנה. עד 4 תשלומים ללא ריבית",
    "id": "404848",
    "image": "https://img.ksp.co.il/item/404848/b_1.jpg",
    "not_before": "2026-12-04T10:30:00+00:00",
@@ -2987,12 +3001,12 @@
    "price": 1069,
    "sid": "pick-ksp-404848",
    "store": "ksp",
-   "title": "\u05d8\u05dc\u05d5\u05d5\u05d9\u05d6\u05d9\u05d4 \u05d7\u05db\u05de\u05d4 40 \u05d0\u05d9\u05e0\u05e5' TCL S5K FHD QLED \u05e2\u05dd Google TV",
+   "title": "טלוויזיה חכמה 40 אינץ' TCL S5K FHD QLED עם Google TV",
    "url": "https://ksp.co.il/web/item/404848",
    "was": 0
   },
   {
-   "desc_he": "\u05de\u05d6\u05d5\u05d5\u05d3\u05d5\u05ea ABS \u05e7\u05dc\u05d5\u05ea \u05d5\u05e7\u05e9\u05d9\u05d7\u05d5\u05ea, \u05d2\u05dc\u05d2\u05dc\u05d9 \u05e1\u05d9\u05dc\u05d9\u05e7\u05d5\u05df \u05e8\u05d1 \u05db\u05d9\u05d5\u05d5\u05e0\u05d9\u05d9\u05dd \u05d5\u05de\u05e0\u05e2\u05d5\u05dc \u05e7\u05d5\u05de\u05d1\u05d9\u05e0\u05e6\u05d9\u05d4. \u05d9\u05e9 \u05e2\u05d5\u05d3 \u05e6\u05d1\u05e2\u05d9\u05dd \u05d1\u05d0\u05ea\u05e8",
+   "desc_he": "מזוודות ABS קלות וקשיחות, גלגלי סיליקון רב כיווניים ומנעול קומבינציה. יש עוד צבעים באתר",
    "id": "387729",
    "image": "https://img.ksp.co.il/item/387729/b_1.jpg",
    "not_before": "2026-12-04T10:35:00+00:00",
@@ -3000,12 +3014,12 @@
    "price": 299,
    "sid": "pick-ksp-387729",
    "store": "ksp",
-   "title": "\u05e1\u05d8 3 \u05de\u05d6\u05d5\u05d5\u05d3\u05d5\u05ea \u05e7\u05e9\u05d9\u05d7\u05d5\u05ea Swiss Voyager Berlin (20+25+30 \u05d0\u05d9\u05e0\u05e5'), \u05e9\u05de\u05e4\u05e0\u05d9\u05d4",
+   "title": "סט 3 מזוודות קשיחות Swiss Voyager Berlin (20+25+30 אינץ'), שמפניה",
    "url": "https://ksp.co.il/web/item/387729",
    "was": 330
   },
   {
-   "desc_he": "\u05e4\u05d9\u05d9\u05d4 \u05e0\u05e4\u05ea\u05d7\u05ea \u05d1\u05dc\u05d7\u05d9\u05e6\u05ea \u05db\u05e4\u05ea\u05d5\u05e8, \u05e9\u05e1\u05ea\u05d5\u05dd \u05e0\u05d2\u05d3 \u05d8\u05e4\u05d8\u05d5\u05e4\u05d9\u05dd \u05d5\u05db\u05d9\u05e1\u05d5\u05d9 \u05dc\u05e4\u05d9\u05d9\u05d4. \u05e7\u05dc\u05d9\u05dd \u05dc\u05e0\u05d9\u05e7\u05d5\u05d9",
+   "desc_he": "פייה נפתחת בלחיצת כפתור, שסתום נגד טפטופים וכיסוי לפייה. קלים לניקוי",
    "id": "510801",
    "image": "https://img.ksp.co.il/item/510801/b_1.jpg",
    "not_before": "2026-12-04T10:40:00+00:00",
@@ -3013,12 +3027,12 @@
    "price": 82,
    "sid": "pick-ksp-510801",
    "store": "ksp",
-   "title": "\u05d6\u05d5\u05d2 \u05d1\u05e7\u05d1\u05d5\u05e7\u05d9 \u05e9\u05ea\u05d9\u05d9\u05d4 \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd Contigo Easy Clean, 420 \u05de\"\u05dc, \u05d3\u05d9\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8\u05d9\u05dd \u05d5\u05db\u05e8\u05d9\u05e9\u05d9\u05dd",
+   "title": "זוג בקבוקי שתייה לילדים Contigo Easy Clean, 420 מ\"ל, דינוזאורים וכרישים",
    "url": "https://ksp.co.il/web/item/510801",
    "was": 115
   },
   {
-   "desc_he": "\u05e1\u05db\u05d9\u05e0\u05d9\u05dd \u05e8\u05d1 \u05ea\u05db\u05dc\u05d9\u05ea\u05d9\u05d9\u05dd \u05d5\u05de\u05e2\u05de\u05d3 \u05e2\u05dd \u05de\u05e9\u05d7\u05d9\u05d6 StaySharp \u05de\u05d5\u05d1\u05e0\u05d4, \u05dc\u05d7\u05d3\u05d5\u05ea \u05dc\u05d0\u05d5\u05e8\u05da \u05d6\u05de\u05df",
+   "desc_he": "סכינים רב תכליתיים ומעמד עם משחיז StaySharp מובנה, לחדות לאורך זמן",
    "id": "283076",
    "image": "https://img.ksp.co.il/item/283076/b_1.jpg",
    "not_before": "2026-12-04T10:45:00+00:00",
@@ -3026,12 +3040,12 @@
    "price": 499,
    "sid": "pick-ksp-283076",
    "store": "ksp",
-   "title": "\u05e2\u05e8\u05db\u05ea 6 \u05e1\u05db\u05d9\u05e0\u05d9\u05dd Ninja K32006 \u05e2\u05dd \u05de\u05e2\u05de\u05d3 \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d5\u05d1\u05e0\u05d4",
+   "title": "ערכת 6 סכינים Ninja K32006 עם מעמד ומשחיז מובנה",
    "url": "https://ksp.co.il/web/item/283076",
    "was": 549
   },
   {
-   "desc_he": "\u05de\u05db\u05d9\u05e0\u05d4 \u05d1\u05e8\u05d3, \u05e9\u05d9\u05d9\u05e7\u05d9\u05dd \u05e7\u05e4\u05d5\u05d0\u05d9\u05dd \u05d5\u05d2\u05dc\u05d9\u05d3\u05d4 \u05e8\u05db\u05d4 \u05d1\u05dc\u05d9 \u05dc\u05d4\u05d5\u05e1\u05d9\u05e3 \u05e7\u05e8\u05d7. 3 \u05de\u05e6\u05d1\u05d9 \u05e7\u05d9\u05e8\u05d5\u05e8 \u05d5\u05ea\u05e6\u05d5\u05d2\u05d4 \u05d3\u05d9\u05d2\u05d9\u05d8\u05dc\u05d9\u05ea",
+   "desc_he": "מכינה ברד, שייקים קפואים וגלידה רכה בלי להוסיף קרח. 3 מצבי קירור ותצוגה דיגיטלית",
    "id": "494720",
    "image": "https://img.ksp.co.il/item/494720/b_1.jpg",
    "not_before": "2026-12-04T10:50:00+00:00",
@@ -3039,7 +3053,7 @@
    "price": 599,
    "sid": "pick-ksp-494720",
    "store": "ksp",
-   "title": "\u05de\u05db\u05d5\u05e0\u05ea \u05d1\u05e8\u05d3 \u05d5\u05de\u05e9\u05e7\u05d0\u05d5\u05ea \u05e7\u05e4\u05d5\u05d0\u05d9\u05dd Neovix NV-A02C, 1.5 \u05dc\u05d9\u05d8\u05e8",
+   "title": "מכונת ברד ומשקאות קפואים Neovix NV-A02C, 1.5 ליטר",
    "url": "https://ksp.co.il/web/item/494720",
    "was": 0
   },
@@ -3076,7 +3090,7 @@
    "url": "focus"
   },
   {
-   "desc_he": "\u05de\u05e9\u05d8\u05d7 MDF \u05d1\u05e6\u05d9\u05e4\u05d5\u05d9 UV, \u05e8\u05d2\u05dc\u05d9 \u05de\u05ea\u05db\u05ea \u05d9\u05e6\u05d9\u05d1\u05d5\u05ea \u05d5\u05d2\u05dc\u05d2\u05dc\u05d9\u05dd \u05d2\u05d3\u05d5\u05dc\u05d9\u05dd \u05e2\u05dd \u05d1\u05dc\u05de\u05d9\u05dd. \u05de\u05ea\u05e7\u05e4\u05dc \u05dc\u05d0\u05d7\u05e1\u05d5\u05df, \u05d5\u05d2\u05dd \u05d7\u05e6\u05d9 \u05de\u05e7\u05d5\u05e4\u05dc \u05dc\u05de\u05e9\u05d7\u05e7 \u05dc\u05d1\u05d3",
+   "desc_he": "משטח MDF בציפוי UV, רגלי מתכת יציבות וגלגלים גדולים עם בלמים. מתקפל לאחסון, וגם חצי מקופל למשחק לבד",
    "id": "428696",
    "image": "https://img.ksp.co.il/item/428696/b_1.jpg",
    "not_before": "2026-12-04T13:35:00+00:00",
@@ -3084,12 +3098,12 @@
    "price": 1090,
    "sid": "pick-ksp-428696",
    "store": "ksp",
-   "title": "\u05e9\u05d5\u05dc\u05d7\u05df \u05d8\u05e0\u05d9\u05e1 \u05e4\u05e0\u05d9\u05dd \u05de\u05ea\u05e7\u05e4\u05dc OLYMPIC \u05d3\u05d2\u05dd 1500",
+   "title": "שולחן טניס פנים מתקפל OLYMPIC דגם 1500",
    "url": "https://ksp.co.il/web/item/428696",
    "was": 0
   },
   {
-   "desc_he": "\u05d8\u05d0\u05d1\u05dc\u05d8 \u05e7\u05dc \u05d5\u05e7\u05d5\u05de\u05e4\u05e7\u05d8\u05d9 \u05dc\u05dc\u05d9\u05de\u05d5\u05d3\u05d9\u05dd, \u05d2\u05dc\u05d9\u05e9\u05d4 \u05d5\u05d1\u05d9\u05d3\u05d5\u05e8, \u05e2\u05dd 128GB \u05e0\u05e4\u05d7 \u05d0\u05d7\u05e1\u05d5\u05df \u05d5\u05db\u05d9\u05e1\u05d5\u05d9 \u05de\u05d2\u05df \u05d1\u05d0\u05e8\u05d9\u05d6\u05d4",
+   "desc_he": "טאבלט קל וקומפקטי ללימודים, גלישה ובידור, עם 128GB נפח אחסון וכיסוי מגן באריזה",
    "id": "491912",
    "image": "https://img.ksp.co.il/item/491912/b_1.jpg",
    "not_before": "2026-12-04T13:40:00+00:00",
@@ -3097,12 +3111,12 @@
    "price": 599,
    "sid": "pick-ksp-491912",
    "store": "ksp",
-   "title": "\u05d8\u05d0\u05d1\u05dc\u05d8 Acer Iconia Tab A8 \u05d1\u05d2\u05d5\u05d3\u05dc 8 \u05d0\u05d9\u05e0\u05e5', 4GB + 128GB, \u05db\u05d5\u05dc\u05dc \u05db\u05d9\u05e1\u05d5\u05d9 Bumper",
+   "title": "טאבלט Acer Iconia Tab A8 בגודל 8 אינץ', 4GB + 128GB, כולל כיסוי Bumper",
    "url": "https://ksp.co.il/web/item/491912",
    "was": 0
   },
   {
-   "desc_he": "\u05d4\u05d3\u05d5\u05e8 \u05d4\u05d7\u05d3\u05e9 \u05e9\u05dc \u05d4\u05e7\u05d5\u05e0\u05e1\u05d5\u05dc\u05d4 \u05d4\u05d4\u05d9\u05d1\u05e8\u05d9\u05d3\u05d9\u05ea, \u05e2\u05dd Joy-Con \u05de\u05e9\u05d5\u05d3\u05e8\u05d2\u05d9\u05dd \u05d5\u05ea\u05d0\u05d9\u05de\u05d5\u05ea \u05dc\u05de\u05e9\u05d7\u05e7\u05d9 Switch \u05d4\u05e7\u05d5\u05d3\u05de\u05ea. \u05d0\u05d7\u05e8\u05d9\u05d5\u05ea \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9",
+   "desc_he": "הדור החדש של הקונסולה ההיברידית, עם Joy-Con משודרגים ותאימות למשחקי Switch הקודמת. אחריות יבואן רשמי",
    "id": "378011",
    "image": "https://img.ksp.co.il/item/378011/b_1.jpg",
    "not_before": "2026-12-04T13:45:00+00:00",
@@ -3110,12 +3124,12 @@
    "price": 2349,
    "sid": "pick-ksp-378011",
    "store": "ksp",
-   "title": "\u05e7\u05d5\u05e0\u05e1\u05d5\u05dc\u05ea Nintendo Switch 2 \u05d1\u05e0\u05e4\u05d7 256GB, \u05de\u05d4\u05d3\u05d5\u05e8\u05ea Mario World, \u05d0\u05d3\u05d5\u05dd/\u05db\u05d7\u05d5\u05dc",
+   "title": "קונסולת Nintendo Switch 2 בנפח 256GB, מהדורת Mario World, אדום/כחול",
    "url": "https://ksp.co.il/web/item/378011",
    "was": 0
   },
   {
-   "desc_he": "\u05e9\u05dc\u05d3\u05ea \u05d0\u05dc\u05d5\u05de\u05d9\u05e0\u05d9\u05d5\u05dd \u05e7\u05dc\u05d4, \u05e2\u05e8\u05d9\u05e1\u05ea \u05e9\u05db\u05d9\u05d1\u05d4 \u05d5\u05d8\u05d9\u05d5\u05dc\u05d5\u05df \u05d3\u05d5-\u05db\u05d9\u05d5\u05d5\u05e0\u05d9 \u05e9\u05de\u05ea\u05e7\u05e4\u05dc \u05d1\u05d9\u05d3 \u05d0\u05d7\u05ea",
+   "desc_he": "שלדת אלומיניום קלה, עריסת שכיבה וטיולון דו-כיווני שמתקפל ביד אחת",
    "id": "512873",
    "image": "https://img.ksp.co.il/item/512873/b_1.jpg",
    "not_before": "2026-12-04T13:50:00+00:00",
@@ -3123,7 +3137,7 @@
    "price": 2990,
    "sid": "pick-ksp-512873",
    "store": "ksp",
-   "title": "\u05e2\u05d2\u05dc\u05d4 \u05de\u05e9\u05d5\u05dc\u05d1\u05ea \u05d8\u05d9\u05d5\u05dc\u05d5\u05df Cybex Mios 3, \u05e9\u05d7\u05d5\u05e8 \u05e1\u05e4\u05d9\u05d4 \u05e2\u05dd \u05e9\u05dc\u05d3\u05ea \u05db\u05e8\u05d5\u05dd \u05d7\u05d5\u05dd",
+   "title": "עגלה משולבת טיולון Cybex Mios 3, שחור ספיה עם שלדת כרום חום",
    "url": "https://ksp.co.il/web/item/512873",
    "was": 3990
   },
@@ -3154,7 +3168,7 @@
    "url": "https://www.amazon.com/dp/B0CYTK3DXR"
   },
   {
-   "desc_he": "\u05d3\u05d2\u05dd \u05ea\u05e6\u05d5\u05d2\u05d4 \u05d0\u05e4\u05d9 \u05e9\u05dc \u05e9\u05dc\u05d5\u05e9\u05ea \u05e4\u05d5\u05e7\u05d9\u05de\u05d5\u05e0\u05d9 \u05d4\u05e4\u05ea\u05d9\u05d7\u05d4 \u05d1\u05e6\u05d5\u05e8\u05ea\u05dd \u05d4\u05d0\u05d1\u05d5\u05dc\u05d5\u05e6\u05d9\u05d5\u05e0\u05d9\u05ea \u05d4\u05e1\u05d5\u05e4\u05d9\u05ea: \u05d3\u05e9\u05d0, \u05d0\u05e9 \u05d5\u05de\u05d9\u05dd. \u05e0\u05de\u05db\u05e8\u05d5 250+ \u05d1-KSP",
+   "desc_he": "דגם תצוגה אפי של שלושת פוקימוני הפתיחה בצורתם האבולוציונית הסופית: דשא, אש ומים. נמכרו 250+ ב-KSP",
    "id": "481314",
    "image": "https://img.ksp.co.il/item/481314/b_1.jpg",
    "not_before": "2026-12-04T14:25:00+00:00",
@@ -3162,7 +3176,7 @@
    "price": 2399,
    "sid": "pick-ksp-481314",
    "store": "ksp",
-   "title": "\u05e1\u05d8 LEGO Pok\u00e9mon 72153 \u05dc\u05de\u05d1\u05d5\u05d2\u05e8\u05d9\u05dd: \u05d5\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8, \u05e6'\u05d0\u05e8\u05d9\u05d6\u05d0\u05e8\u05d3 \u05d5\u05d1\u05dc\u05e1\u05d8\u05d5\u05d9\u05d6",
+   "title": "סט LEGO Pokémon 72153 למבוגרים: ונוזאור, צ'אריזארד ובלסטויז",
    "url": "https://ksp.co.il/web/item/481314",
    "was": 0
   }
@@ -3918,7 +3932,7 @@
   "High Quality Magnetic OTT-BOX With Packet Case For IPhone 18 Pro Max 17 Air 16 15 14 Plus 13 Hybrid Dual Layer Armor Back Cover",
   "RC Robot Dog with voice commands, programmable stunts, sings and dances",
   "Retevis 3pcs Walkie Talkie PMR446 License-free Type-C LCD VOX Portable Two Way Radio Long Range For Family Camping Trip Hiking",
-  "adidas FIFA World Cup 26\u2122 Trionda Soccer Ball",
+  "adidas FIFA World Cup 26™ Trionda Soccer Ball",
   "DKNY Mens Pants - Slim Fit Ultimate Stretch Chinos, 5-Pocket Business Casual Slacks - Work & Travel Pants for Men",
   "G10 Mini Thumb Camera, lipstick-shaped pocket digital camera with wide-angle lens",
   "Nautica Men's Lightweight Sailing Jacket",
@@ -3926,7 +3940,7 @@
   "Stereo P47 Wireless Headphone Bluetooth 5.0 Folding Series HIFI Bass Earphone Kid Girl Helmet Gift With Microphone For Cellphone",
   "MR.GREEN Multifunctional Nail Clippers Six Functions Nail Files Bottle Opener Small Scissor Nail Cutter Stainless Steel",
   "HydroJug Traveler 20oz Kids Water Bottle with Handle, Fruit Punch",
-  "\u05e4\u05dc\u05e1 \u05dc\u05d9\u05d9\u05d6\u05e8 \u05e7\u05d5\u05d5\u05d9 \u05d0\u05d3\u05d5\u05dd Kapro Prolaser Plus 872R"
+  "פלס לייזר קווי אדום Kapro Prolaser Plus 872R"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",

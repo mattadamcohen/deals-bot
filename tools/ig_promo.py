@@ -351,7 +351,8 @@ def black_friday_today():
 
 def due_slot(st):
     pause = CONFIG.get("pause_until")
-    if pause and datetime.fromisoformat(pause) > datetime.now(timezone.utc):
+    start = CONFIG.get("pause_from")  # optional: the pause begins later (e.g. Shabbat)
+    if pause and datetime.fromisoformat(pause) > datetime.now(timezone.utc) and (not start or datetime.fromisoformat(start) <= datetime.now(timezone.utc)):
         print("Posting paused until", pause)
         return None, None
     local = datetime.now(TZ)

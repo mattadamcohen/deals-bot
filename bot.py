@@ -1866,7 +1866,8 @@ def post_due(state):
     if arg("category") or arg("force") or DRY_RUN or OWNER_TEST:
         return True
     pause = CONFIG.get("pause_until")
-    if pause and datetime.fromisoformat(pause) > now():
+    start = CONFIG.get("pause_from")  # optional: the pause begins later (e.g. Shabbat)
+    if pause and datetime.fromisoformat(pause) > now() and (not start or datetime.fromisoformat(start) <= now()):
         log(f"Posting paused until {pause} (config pause_until)")
         return False
     local = israel_now()
