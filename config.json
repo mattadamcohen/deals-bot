@@ -4080,6 +4080,19 @@
       "not_before": "2026-12-04T10:40:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-ksp-510801"
+    },
+    {
+      "store": "ksp",
+      "id": "283076",
+      "url": "https://ksp.co.il/web/item/283076",
+      "title": "ערכת 6 סכינים Ninja K32006 עם מעמד ומשחיז מובנה",
+      "price": 499,
+      "was": 549,
+      "desc_he": "סכינים רב תכליתיים ומעמד עם משחיז StaySharp מובנה, לחדות לאורך זמן",
+      "image": "https://img.ksp.co.il/item/283076/b_1.jpg",
+      "not_before": "2026-12-04T10:45:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ksp-283076"
     }
   ],
   "giftbox_alternate": true,
