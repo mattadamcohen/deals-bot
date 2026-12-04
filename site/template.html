@@ -178,6 +178,7 @@ body{background:linear-gradient(180deg,#0a1a6e 0,#06124f 520px,#050e3d 100%) fix
 .more{background:linear-gradient(90deg,var(--yel),var(--org));color:#06124f;border:0;font-weight:900;transform:skewX(-6deg)}
 footer{background:#040b30;color:#9fb4ff}
 .empty{color:#cfd9ff}
+.noimg{object-fit:contain!important;padding:22%;opacity:.85}
 </style>
 </head>
 <body>
@@ -330,7 +331,7 @@ function card(p){
   const title = state.lang==="en" ? (p.title_en||p.title_he) : (p.title_he||p.title_en);
   return `<article class="card">
     <a class="img" data-gc="${esc(p.store)}-${esc(p.id)}" data-gt="${esc(p.title_en||p.title_he||"")}" href="${esc(p.link)}" target="_blank" rel="noopener sponsored">
-      <img src="${esc(p.img)}" alt="${esc(title)}" loading="lazy">
+      <img src="${esc(p.img)}" alt="${esc(title)}" loading="lazy" onerror="this.onerror=null;this.src='logo.png';this.classList.add('noimg')">
       <button class="fav" type="button" data-fav="${esc(p.id)}" aria-label="favorite">${isFav(p.id)?"❤️":"🤍"}</button>
       <span class="badge b-store ${p.store}">${p.store==="amazon"?"<i>a</i> Amazon":p.store==="ksp"?"KSP":"AliExpress"}</span>
       ${off>=10?`<span class="badge b-off" dir="ltr">-${off}%</span>`:""}

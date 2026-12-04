@@ -47,7 +47,7 @@ def slim(p):
         "rating": p.get("rating", ""), "reviews": p.get("reviews", ""), "sold": p.get("sold", ""),
         # "most purchased": AliExpress gives units sold; Amazon gives no sales count, so its review count stands in
         "pop": sold if store == "aliexpress" else reviews,
-        "img": p.get("image", ""), "link": p.get("link") or (f"https://www.amazon.com/dp/{p['asin']}?tag={bot.AMAZON_TAG}" if store == "amazon" else ""), "posted_at": p.get("posted_at", ""),
+        "img": p.get("site_image") or p.get("image", ""), "link": p.get("link") or (f"https://www.amazon.com/dp/{p['asin']}?tag={bot.AMAZON_TAG}" if store == "amazon" else ""), "posted_at": p.get("posted_at", ""),
         "il": bool(p.get("ships_il")),
         "msg": [p.get("message_id")] + list(p.get("album_ids") or []),
     }
@@ -93,6 +93,8 @@ def main():
     (DIST / "index.html").write_text(html)
     (DIST / "CNAME").write_text(DOMAIN + "\n")
     shutil.copy(ROOT / "assets" / "ilamazondeals-logo.png", DIST / "logo.png")
+    if (ROOT / "data" / "site_img").exists():  # photos kept from Telegram (KSP), served from our own domain
+        shutil.copytree(ROOT / "data" / "site_img", DIST / "img")
     print(f"site: {len(pub)} deals, rate {rate}, -> {DIST}")
 
 

@@ -583,7 +583,7 @@ def remember_post(item, category):
         log(f"  (image save failed: {e})")
     log_file = ROOT / "data" / "posts.json"
     posts = json.loads(log_file.read_text()) if log_file.exists() else []
-    posts.append({k: item.get(k, "") for k in ("asin", "title", "title_he", "price", "was", "discount", "rating", "reviews", "rank", "source", "message_id", "image", "variant", "store", "link", "sold", "album_ids", "coupon", "video", "ships_il")}
+    posts.append({k: item.get(k, "") for k in ("asin", "title", "title_he", "price", "was", "discount", "rating", "reviews", "rank", "source", "message_id", "image", "variant", "store", "link", "sold", "album_ids", "coupon", "video", "ships_il", "site_image")}
                  | {"category_slug": category["slug"], "category_en": category["en"], "category_he": category["he"],
                     "posted_at": now().isoformat()})
     posts = posts[-40:]
@@ -678,7 +678,10 @@ def send_telegram(item, category):
         else:
             r = requests.post(f"{api}/sendPhoto", data={**data, "photo": item["image"]}, timeout=30)
         if r.ok:
-            return r.json()["result"]["message_id"]
+            res = r.json()["result"]
+            if not photo and item.get("store") == "ksp":  # KSP images can't be loaded from other sites: keep Telegram's copy for the website
+                keep_tg_photo(api, res, item)
+            return res["message_id"]
         log(f"  photo post failed ({r.text[:150]}), sending as text")
     msg = {"chat_id": TG_CHAT, "text": text, "parse_mode": "HTML",
            "disable_notification": "false" if is_big_deal(item) else "true"}
@@ -689,6 +692,21 @@ def send_telegram(item, category):
         log(f"  ! telegram error: {r.text[:300]}")
         return None
     return r.json()["result"]["message_id"]
+
+
+def keep_tg_photo(api, res, item):
+    """Save the largest size of a photo we just posted to data/site_img/, so the website shows it from our own domain."""
+    try:
+        fid = (res.get("photo") or [])[-1]["file_id"]
+        path = requests.get(f"{api}/getFile", params={"file_id": fid}, timeout=30).json()["result"]["file_path"]
+        data = requests.get(f"{api.replace('/bot', '/file/bot', 1)}/{path}", timeout=60).content
+        name = re.sub(r"[^A-Za-z0-9_-]", "_", str(item.get("asin") or item.get("id"))) + ".jpg"
+        out = ROOT / "data" / "site_img"
+        out.mkdir(parents=True, exist_ok=True)
+        (out / name).write_bytes(data)
+        item["site_image"] = f"img/{name}"
+    except Exception as e:
+        log(f"  could not keep the Telegram photo: {e}")
 
 
 # ---------------------------------------------------------------- main
