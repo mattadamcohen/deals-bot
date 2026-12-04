@@ -724,6 +724,7 @@
     }
   ],
   "ig_post_each_deal": false,
+  "ig_batch_every": 9,
   "carousel_delay_minutes": 90,
   "posts_per_day": 37,
   "post_window": [
@@ -4245,10 +4246,7 @@
       "avoid": "advent|calendar|blind box|100\\+ pieces"
     }
   },
-  "promo_slots": [
-    12,
-    20
-  ],
+  "promo_slots": [],
   "promo_bf_until": "2026-11-29",
   "focus_extra": [
     {

@@ -15,6 +15,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reel  # shared fonts, colors, helpers
+import il_card  # IL Deals card style (Matt, Dec 4)
 bot = reel.bot
 
 REPO = reel.REPO
@@ -224,6 +225,56 @@ def carousel_caption(items, n):
     return "\n".join(lines)
 
 
+def batch_caption(items, n):
+    openers = ["🔥 {k} הדילים החמים של היום מהערוץ 🇮🇱", "👀 {k} מציאות שעלו היום בערוץ הדילים 🇮🇱",
+               "⚡ {k} דילים שווים מהיום, החליקו לכולם 👉", "🛒 מה עלה היום בערוץ? {k} דילים נבחרים 🇮🇱"]
+    lines = [openers[n % len(openers)].format(k=len(items)), ""]
+    for i, p in enumerate(items, 1):
+        price = p.get("price") or ""
+        price = price if "₪" in price else bot.shekels(price)
+        bits = [x for x in (price, f"{pct(p)}% הנחה" if pct(p) else "") if x]
+        lines.append(f"{i}. {il_card.short_name(p)}" + (f" | {' | '.join(bits)}" if bits else ""))
+    stores = {p.get("store") or "amazon" for p in items}
+    lines.append("")
+    if "amazon" in stores:
+        lines.append("📦 אמזון: משלוח חינם לישראל בהזמנה מעל $49")
+    if "ksp" in stores:
+        lines.append("🇮🇱 KSP: משלוח בארץ או איסוף מסניף")
+    lines += ["", "💬 כתבו \"לינק\" בתגובות ונשלח לכם את הקישורים בהודעה פרטית",
+              reel.links_text(items) if reel.LINKS_IN_CAPTION else "🔗 הקישורים לכל המוצרים גם בתגובה הראשונה",
+              "👈 עוד מאות דילים כל יום בערוץ הטלגרם, הקישור בביו", ""]
+    tags = ["#דילים", "#אמזון", "#אליאקספרס", "#קניותאונליין", "#מבצעים", "#חנוכה", "#מתנותלחנוכה",
+            "#amazonfinds", "#aliexpressfinds", "#israel", "#דיליםמאמזון", "#KSP"]
+    random.Random(n).shuffle(tags)
+    lines.append(" ".join(tags[:9]))
+    return "\n".join(lines)
+
+
+def post_batch(items, st):
+    """Matt's style carousel: cover + one card per deal (max 9, Instagram's API limit is 10 slides)."""
+    items = items[:9]
+    n = st.get("post_count", 0)
+    stamp = f"batch-{datetime.now(timezone.utc):%Y%m%d%H%M}"
+    images = {f"{stamp}-cover": il_card.cover(items)}
+    for i, p in enumerate(items):
+        images[f"{stamp}-{i}"] = il_card.card(p)
+    urls = host(images)
+    media = publish(list(urls.values()), batch_caption(items, n))
+    st["post_count"] = n + 1
+    if media:
+        reel.add_links(media, items, st)
+        st.setdefault("media", []).append({"id": media, "asins": [p["asin"] for p in items],
+                                           "at": datetime.now(timezone.utc).isoformat(), "kind": "batch"})
+        st["media"] = st["media"][-30:]
+    return media
+
+
+def paused():
+    pause, start = CONFIG.get("pause_until"), CONFIG.get("pause_from")
+    now = datetime.now(timezone.utc)
+    return bool(pause and datetime.fromisoformat(pause) > now and (not start or datetime.fromisoformat(start) <= now))
+
+
 def post_carousel(items, st):
     n = st.get("post_count", 0)
     images = {f"cover-{items[0]['asin']}": cover(items, n)}
@@ -259,10 +310,35 @@ def main():
         print("Instagram posts: not configured")
         return
 
-    has_img = lambda a: a in by_asin and (IMG_DIR / f"{a}.jpg").exists()
-    if "--asins" in sys.argv:  # post these deals now, as one post / carousel
-        asins = [a for a in sys.argv[sys.argv.index("--asins") + 1].split(",") if has_img(a)]
-        batches = [asins] if asins else []
+    has_img = lambda a: a in by_asin and il_card.image_path(by_asin[a]) is not None
+    every = CONFIG.get("ig_batch_every", 0)
+    if every and "--asins" not in sys.argv:  # one carousel per `every` Telegram posts (Matt, Dec 4)
+        fresh = [p for p in posts if (p.get("message_id") or 0) > st.get("batch_last_msg", 0) and has_img(p["asin"])]
+        if "batch_last_msg" not in st:
+            st["batch_last_msg"] = max(p.get("message_id") or 0 for p in posts)
+            print("batch carousel: starting count from now")
+        elif paused():
+            print("Posting paused")
+        elif len(fresh) >= every:
+            items = fresh[-every:]
+            media = post_batch(items, st)
+            if media:
+                st["batch_last_msg"] = max(p.get("message_id") or 0 for p in items)
+            print(f"instagram batch {'posted ' + media if media else 'FAILED'}: {[p['asin'] for p in items]}")
+        else:
+            print(f"batch carousel: {len(fresh)}/{every} new posts")
+        st_f.write_text(json.dumps(st))
+        return
+    if "--asins" in sys.argv:  # post these deals now, as one carousel in the IL style
+        items = [by_asin[a] for a in sys.argv[sys.argv.index("--asins") + 1].split(",") if has_img(a)]
+        media = post_batch(items, st) if items else None
+        if media:
+            st["batch_last_msg"] = max([st.get("batch_last_msg", 0)] + [p.get("message_id") or 0 for p in items])
+        print(f"instagram {'posted ' + media if media else 'FAILED'}: {[p['asin'] for p in items]}")
+        st_f.write_text(json.dumps(st))
+        return
+    if False:
+        batches = []
     else:  # daily carousel slot(s): the best 4 deals since the last carousel
         slot = reel.due_slot(st, "carousel_slots", "carousel_slots_done")
         if not slot:
