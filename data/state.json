@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-04": 15
+  "2026-12-04": 16
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -94,6 +94,7 @@
   "B0DNHPJMCM": "2026-12-03T12:31:11.371709+00:00",
   "B0DP4KNGWM": "2026-11-18T14:34:05.411603+00:00",
   "B0DPJKQ7NS": "2026-12-04T05:46:10.249847+00:00",
+  "B0DQK5FQQY": "2026-12-04T11:15:53.384144+00:00",
   "B0DQV9PZ8S": "2026-11-17T18:01:00.469465+00:00",
   "B0DWY189WB": "2026-11-19T14:00:59.709483+00:00",
   "B0DXC8K1S5": "2026-12-03T07:31:30.484236+00:00",
@@ -251,6 +252,7 @@
   "acrylic display storage box": "2026-11-28T18:15:52.646377+00:00",
   "acrylic organizer for collectible": "2026-11-24T05:45:49.450248+00:00",
   "adidas essentials warm-up slim": "2026-11-27T11:01:26.144017+00:00",
+  "adidas fifa world cup": "2026-12-04T11:15:53.384150+00:00",
   "adidas genuine originals durable": "2026-11-16T19:17:07.482572+00:00",
   "adidas runfalcon": "2026-11-23T07:31:21.099373+00:00",
   "adjustable light up inline": "2026-11-22T09:45:59.095922+00:00",
@@ -936,7 +938,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-brand-fashion-2026-12-02-9",
   "focus-brand-fashion-2026-12-03-13",
   "focus-brand-fashion-2026-12-03-14",
   "focus-brand-fashion-2026-12-03-17",
@@ -944,6 +945,7 @@
   "focus-brand-fashion-2026-12-03-22",
   "focus-brand-fashion-2026-12-03-8",
   "focus-brand-fashion-2026-12-03-9",
+  "focus-brand-fashion-2026-12-04-13",
   "focus-brand-fashion-2026-12-04-8",
   "focus-brand-fashion-2026-12-04-9",
   "focus-brand-tech-2026-11-26-15",
@@ -1737,7 +1739,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T05:20:17.968163+00:00",
- "last_post_at": "2026-12-04T10:46:27.287718+00:00",
+ "last_post_at": "2026-12-04T11:15:53.383728+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2796,15 +2798,6 @@
   },
   {
    "alt": [],
-   "id": "B0DJWMXGLB",
-   "not_before": "2026-12-04T11:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1203b-B0DJWMXGLB",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0DJWMXGLB"
-  },
-  {
-   "alt": [],
    "id": "B0H4WF89N4",
    "not_before": "2026-12-04T14:00:00+00:00",
    "over_cap_ok": true,
@@ -3114,6 +3107,14 @@
    "title": "\u05de\u05db\u05d5\u05e0\u05ea \u05d1\u05e8\u05d3 \u05d5\u05de\u05e9\u05e7\u05d0\u05d5\u05ea \u05e7\u05e4\u05d5\u05d0\u05d9\u05dd Neovix NV-A02C, 1.5 \u05dc\u05d9\u05d8\u05e8",
    "url": "https://ksp.co.il/web/item/494720",
    "was": 0
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-04-13",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3289,6 +3290,7 @@
   "B0DFQ499XV": "2026-12-02T09:32:02.230323+00:00",
   "B0DGPSZVW3": "2026-11-21T12:30:52.946948+00:00",
   "B0DHLR2TJM": "2026-12-02T05:19:26.018307+00:00",
+  "B0DJWMXGLB": "2026-12-04T11:15:53.349555+00:00",
   "B0DJWNZFMN": "2026-11-21T14:04:37.205457+00:00",
   "B0DJWPP9VN": "2026-11-29T15:01:20.995733+00:00",
   "B0DJWPSST4": "2026-11-17T13:02:07.939021+00:00",
@@ -3845,17 +3847,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "tech",
   "car",
   "tech",
   "kids",
   "other",
   "pets",
-  "sport"
+  "sport",
+  "other"
  ],
  "recent_titles": [
-  "Modern Simple Wall Clock, Silent Quartz Clock, Bedroom Clock Living Room Sofa Background Decoration Wall Clock, No Battery",
   "\u3010World Premiere\u3011Global Version POCO F9 Ultra Smartphone Snapdragon 8 Elite Gen 5 200MP 6.9\" 185Hz AMOLED display 8050mAh battery",
   "BINNUNE 2.4GHz Wireless Gaming Headset with Mic for PS5 PS4 PC Mac Playstation Bluetooth Gaming Headset with Microphone",
   "Hasbro Gaming Connect 4 Marvel Spider-Man Edition, Strategy Board Game for 2 Players, Ages 6 and Up (Amazon Exclusive)",
@@ -3866,7 +3867,8 @@
   "Hasbro Gaming Monopoly Junior Bluey Edition Board Game | Kids Play as Bluey, Bingo, Mum & Dad for Girls & Boys | Ages 5+ (Amazon Exclusive)",
   "High Quality Magnetic OTT-BOX With Packet Case For IPhone 18 Pro Max 17 Air 16 15 14 Plus 13 Hybrid Dual Layer Armor Back Cover",
   "RC Robot Dog with voice commands, programmable stunts, sings and dances",
-  "Retevis 3pcs Walkie Talkie PMR446 License-free Type-C LCD VOX Portable Two Way Radio Long Range For Family Camping Trip Hiking"
+  "Retevis 3pcs Walkie Talkie PMR446 License-free Type-C LCD VOX Portable Two Way Radio Long Range For Family Camping Trip Hiking",
+  "adidas FIFA World Cup 26\u2122 Trionda Soccer Ball"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4042,6 +4044,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 5,
+ "since_ali": 6,
  "tg_offset": 260136357
 }
