@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-04": 6
+  "2026-12-04": 7
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -24,6 +24,7 @@
   "B098L2XJGH": "2026-11-27T11:01:26.144011+00:00",
   "B09JFMBWJX": "2026-11-23T14:05:33.168573+00:00",
   "B09QT4DRMB": "2026-11-26T15:01:28.855389+00:00",
+  "B09S19H7SP": "2026-12-04T07:05:39.881595+00:00",
   "B09SXLKFPH": "2026-11-26T11:31:29.677536+00:00",
   "B09X1VJFF2": "2026-11-27T12:31:05.417582+00:00",
   "B09X21BH3P": "2026-12-02T08:16:46.550102+00:00",
@@ -493,6 +494,7 @@
   "hanes beefy-t cotton crewneck": "2026-11-17T06:01:17.389969+00:00",
   "hanes undershirt crewneck pack": "2026-12-02T16:46:46.805126+00:00",
   "happy nuts comfort cream": "2026-11-25T16:45:53.588879+00:00",
+  "hasbro gaming connect marvel": "2026-12-04T07:05:39.881599+00:00",
   "hat storage box for": "2026-11-30T16:05:11.825286+00:00",
   "haylou watch s gps": "2026-11-26T06:15:58.985706+00:00",
   "herd mentality board game": "2026-11-25T15:30:57.727908+00:00",
@@ -923,7 +925,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-brand-fashion-2026-12-01-20",
   "focus-brand-fashion-2026-12-01-9",
   "focus-brand-fashion-2026-12-02-13",
   "focus-brand-fashion-2026-12-02-17",
@@ -937,6 +938,7 @@
   "focus-brand-fashion-2026-12-03-8",
   "focus-brand-fashion-2026-12-03-9",
   "focus-brand-fashion-2026-12-04-8",
+  "focus-brand-fashion-2026-12-04-9",
   "focus-brand-tech-2026-11-26-15",
   "focus-brand-tech-2026-11-26-20",
   "focus-brand-tech-2026-11-27-10",
@@ -1724,7 +1726,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T05:20:17.968163+00:00",
- "last_post_at": "2026-12-04T06:47:11.850952+00:00",
+ "last_post_at": "2026-12-04T07:05:39.881287+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2841,15 +2843,6 @@
   },
   {
    "alt": [],
-   "id": "B08TPXXCPL",
-   "not_before": "2026-12-04T07:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1203b-B08TPXXCPL",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B08TPXXCPL"
-  },
-  {
-   "alt": [],
    "id": "B09H25VF96",
    "not_before": "2026-12-04T09:00:00+00:00",
    "over_cap_ok": true,
@@ -3037,6 +3030,14 @@
    "sid": "focus-brand-fashion-2026-12-04-8",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-04-9",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3119,6 +3120,7 @@
   "B08HN2V7GY": "2026-11-24T10:01:08.434484+00:00",
   "B08JCD4PS6": "2026-11-16T17:01:49.041986+00:00",
   "B08M84GGYP": "2026-11-27T11:01:26.027608+00:00",
+  "B08TPXXCPL": "2026-12-04T07:05:39.649078+00:00",
   "B08XTWF6DH": "2026-11-21T10:30:52.729303+00:00",
   "B08YHLVJN3": "2026-11-29T09:19:04.712498+00:00",
   "B093HBBMPT": "2026-11-25T15:30:57.638656+00:00",
@@ -3747,8 +3749,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/gaming headset"
+  "aliexpress/gaming headset",
+  "pick"
  ],
  "recent_groups": [
   "hi",
@@ -3759,17 +3761,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "fashion",
   "fashion",
   "tech",
   "other",
   "other",
   "other",
+  "tech",
   "tech"
  ],
  "recent_titles": [
-  "Medusa Z7- Folding Electric Bike 350W 48V 10A, 20 Inch Magnesium Wheels, Shimano 6-Speed, Dual Disc Brakes, Color Display",
   "Casio G-Shock GD100-1B | Men's Tough Digital Watch | 200M Water Resistant | High-Brightness LED | Dual Time & 7-Year Battery",
   "Multi Purpose Convenient Foldable Car Windshield Sunshades Interior Protechor Accessorie Part Auto Parasol Umbrella Front Covers",
   "QCY MeloBuds A30 Wireless Earbuds 60dB Adaptive AI Scene ANC 8-Mic 3-Device Connect Bluetooth Earphones LDAC Hi-Res Headphones",
@@ -3780,7 +3781,8 @@
   "UGG Women's Tasman II Slipper",
   "Modern Simple Wall Clock, Silent Quartz Clock, Bedroom Clock Living Room Sofa Background Decoration Wall Clock, No Battery",
   "\u3010World Premiere\u3011Global Version POCO F9 Ultra Smartphone Snapdragon 8 Elite Gen 5 200MP 6.9\" 185Hz AMOLED display 8050mAh battery",
-  "BINNUNE 2.4GHz Wireless Gaming Headset with Mic for PS5 PS4 PC Mac Playstation Bluetooth Gaming Headset with Microphone"
+  "BINNUNE 2.4GHz Wireless Gaming Headset with Mic for PS5 PS4 PC Mac Playstation Bluetooth Gaming Headset with Microphone",
+  "Hasbro Gaming Connect 4 Marvel Spider-Man Edition, Strategy Board Game for 2 Players, Ages 6 and Up (Amazon Exclusive)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3948,6 +3950,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136354
 }
