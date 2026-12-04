@@ -296,9 +296,22 @@ def build(posts, n=0):
 LINKS_IN_CAPTION = False  # set when commenting links on a post failed before; then links go in the caption
 
 
+_SHORT = {}
+
+
 def item_link(p):
-    if p.get("link"):
-        return p["link"]
+    link = p.get("link") or ""
+    if link and len(link) > 100 and p["asin"].startswith("ali-"):  # Instagram comments have a length limit
+        if p["asin"] not in _SHORT:
+            try:
+                import aliexpress
+                _SHORT[p["asin"]] = aliexpress.link(f"https://www.aliexpress.com/item/{p['asin'][4:]}.html") or link
+            except Exception as e:
+                print("short link failed", e)
+                _SHORT[p["asin"]] = link
+        return _SHORT[p["asin"]]
+    if link:
+        return link
     tag = CONFIG.get("amazon_tag", "")
     return f"https://www.amazon.com/dp/{p['asin']}" + (f"?tag={tag}" if tag else "")
 
@@ -316,14 +329,25 @@ def add_links(media, posts, st):
         return True
     token = os.getenv("IG_ACCESS_TOKEN", "").strip()
     import time
-    for wait in (0, 15, 30, 45):  # a brand-new post can take a moment before it accepts comments ("Media ID is not found")
-        time.sleep(wait)
-        r = requests.post(f"https://graph.facebook.com/v23.0/{media}/comments",
-                          data={"message": links_text(posts), "access_token": token}, timeout=30)
-        print("links comment:", r.status_code, r.text[:500])
-        if r.ok or "not found" not in r.text:
+    lines = links_text(posts).split("\n")
+    chunks, cur = [], ""
+    for ln in lines:  # keep each comment short
+        if cur and len(cur) + len(ln) > 900:
+            chunks.append(cur)
+            cur = ""
+        cur = (cur + "\n" + ln).strip("\n")
+    chunks.append(cur)
+    for text in chunks:
+        for wait in (0, 15, 30):  # a brand-new post can take a moment before it accepts comments
+            time.sleep(wait)
+            r = requests.post(f"https://graph.facebook.com/v23.0/{media}/comments",
+                              data={"message": text, "access_token": token}, timeout=30)
+            print("links comment:", r.status_code, r.text[:300])
+            if r.ok or "too long" in r.text.lower():
+                break
+        if not r.ok:
             break
-    if not r.ok and "not found" not in r.text:
+    if not r.ok and "too long" not in r.text.lower():
         st["ig_links_in_caption"] = True
         owner = str(CONFIG.get("owner_chat_id") or "")
         tok = os.getenv("TELEGRAM_BOT_TOKEN", "")
