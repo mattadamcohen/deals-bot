@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B0C12S8QKP",
-  "title": "Under Armour Men's GL Foundation Short Sleeve T-Shirt",
-  "title_he": "חולצת טריקו עם שרוול קצר של אנדר ארמור גברים GL Foundation",
-  "price": "$18.61",
-  "was": "$28.00",
-  "discount": "34%",
-  "rating": "4.6",
-  "reviews": "6,429",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1720,
-  "image": "https://m.media-amazon.com/images/I/61ESq-7FKFL._AC_SL1500_.jpg",
-  "variant": 520,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1720,
-   1721
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/52992187-f852-4ab4-af3f-70d470d816f6.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-03T11:01:44.479767+00:00"
- },
- {
   "asin": "B09ZCDYPR6",
   "title": "PURE CHAMP Sweatpants for Men 3 Pack Fleece Joggers Athletic Workout Mens Sweatpants with Zipper Pockets Size S-5XL",
   "title_he": "מכנסי טרנינג לגברים PURE CHAMP 3 חבילות ג'וגרי צמר אימון אתלטי מכנסי טרנינג לגברים עם כיסי רוכסן מידה S-5XL",
@@ -1085,5 +1056,31 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-04T08:30:59.007595+00:00"
+ },
+ {
+  "asin": "ksp-453663",
+  "title": "מסיר שיער Braun Skin i-expert Smart IPL 7 (PL7431)",
+  "title_he": "מסיר שיער Braun Skin i-expert Smart IPL 7 (PL7431)",
+  "price": "₪1,769",
+  "was": "₪3,189",
+  "discount": "45%",
+  "rating": "",
+  "reviews": "",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1777,
+  "image": "https://img.ksp.co.il/item/453663/b_1.jpg",
+  "variant": 595,
+  "store": "ksp",
+  "link": "https://ksp.co.il/appkey/22544/item/453663",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "category_slug": "pick",
+  "category_en": "KSP deal",
+  "category_he": "דיל KSP",
+  "posted_at": "2026-12-04T09:00:56.413134+00:00"
  }
 ]

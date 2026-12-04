@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-04": 10
+  "2026-12-04": 11
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -307,6 +307,7 @@
   "bodyguard inverted umbrella": "2026-12-03T12:31:11.371714+00:00",
   "boka toothpaste": "2026-12-01T05:04:33.534062+00:00",
   "bottle bottle insulated water": "2026-11-22T11:46:07.988435+00:00",
+  "braun skin i-expert smart": "2026-12-04T09:00:56.415438+00:00",
   "brushless electric drill tapping": "2026-11-20T18:30:56.548042+00:00",
   "butter stick wax cracking": "2026-11-20T20:16:04.722638+00:00",
   "c gb lossless bluetooth": "2026-11-29T09:46:04.591512+00:00",
@@ -930,8 +931,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-brand-fashion-2026-12-02-13",
-  "focus-brand-fashion-2026-12-02-17",
   "focus-brand-fashion-2026-12-02-20",
   "focus-brand-fashion-2026-12-02-9",
   "focus-brand-fashion-2026-12-03-13",
@@ -979,6 +978,7 @@
   "focus-kitchen-and-home-2026-12-03-11",
   "focus-kitchen-and-home-2026-12-03-16",
   "focus-kitchen-and-home-2026-12-03-21",
+  "focus-kitchen-and-home-2026-12-04-11",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -989,7 +989,8 @@
   "focus-men-s-brand-fashion-2026-12-03-11",
   "focus-men-s-brand-fashion-2026-12-03-12",
   "focus-men-s-brand-fashion-2026-12-03-18",
-  "focus-men-s-brand-fashion-2026-12-03-21"
+  "focus-men-s-brand-fashion-2026-12-03-21",
+  "focus-men-s-brand-fashion-2026-12-04-11"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1731,7 +1732,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T05:20:17.968163+00:00",
- "last_post_at": "2026-12-04T08:30:59.009561+00:00",
+ "last_post_at": "2026-12-04T09:00:56.415076+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2776,19 +2777,6 @@
    "url": "https://www.aliexpress.com/item/1005006615017276.html"
   },
   {
-   "desc_he": "IPL \u05d1\u05d9\u05ea\u05d9 \u05d7\u05db\u05dd \u05e2\u05dd \u05d0\u05e4\u05dc\u05d9\u05e7\u05e6\u05d9\u05d4 \u05dc\u05d8\u05d9\u05e4\u05d5\u05dc \u05de\u05d5\u05ea\u05d0\u05dd. \u05d0\u05d7\u05e8\u05d9\u05d5\u05ea \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9 \u05dc\u05e9\u05e0\u05ea\u05d9\u05d9\u05dd",
-   "id": "453663",
-   "image": "https://img.ksp.co.il/item/453663/b_1.jpg",
-   "not_before": "2026-12-04T09:00:00+00:00",
-   "over_cap_ok": true,
-   "price": 1769,
-   "sid": "pick-ksp-453663",
-   "store": "ksp",
-   "title": "\u05de\u05e1\u05d9\u05e8 \u05e9\u05d9\u05e2\u05e8 Braun Skin i-expert Smart IPL 7 (PL7431)",
-   "url": "https://ksp.co.il/web/item/453663",
-   "was": 3189
-  },
-  {
    "desc_he": "\u05e7\u05e8\u05df \u05d0\u05d5\u05e4\u05e7\u05d9\u05ea \u05d5\u05d0\u05e0\u05db\u05d9\u05ea \u05e2\u05dd \u05e4\u05d9\u05dc\u05d5\u05e1 \u05e2\u05e6\u05de\u05d9",
    "id": "515724",
    "image": "https://img.ksp.co.il/item/515724/b_1.jpg",
@@ -3061,6 +3049,30 @@
    "store": "aliexpress",
    "title": "Car scratch remover and polishing compound kit",
    "url": "https://www.aliexpress.com/item/1005007792098176.html"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-04-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-04-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-04-11",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3765,6 +3777,7 @@
   "ksp-421956": "2026-12-02T16:15:55.035044+00:00",
   "ksp-431458": "2026-12-02T16:01:08.141244+00:00",
   "ksp-441999": "2026-12-03T16:31:01.221258+00:00",
+  "ksp-453663": "2026-12-04T09:00:56.380248+00:00",
   "ksp-478349": "2026-12-03T10:31:32.158416+00:00",
   "ksp-488401": "2026-12-02T17:30:50.812559+00:00",
   "ksp-494632": "2026-12-03T16:45:46.167577+00:00",
@@ -3789,15 +3802,14 @@
  "recent_themes": [
   "other",
   "other",
-  "other",
   "tech",
   "tech",
   "kids",
   "tech",
-  "car"
+  "car",
+  "tech"
  ],
  "recent_titles": [
-  "Monopoly Junior: Unicorn Edition Board Game (Amazon Exclusive)",
   "Calvin Klein Women's Performance Logo High Rise 7/8 Leggings",
   "Under Armour Men's Armour Fleece Big Logo Hoodie",
   "Multifunction Wireless Charger Stand Pad RGB Light Alarm Clock Speaker For iPhone Samsung Xiaomi Mini Fast Charging Dock Station",
@@ -3808,7 +3820,8 @@
   "Hasbro Gaming Connect 4 Marvel Spider-Man Edition, Strategy Board Game for 2 Players, Ages 6 and Up (Amazon Exclusive)",
   "CamelBak Eddy+ Kids Water Bottle with Bite Valve Straw, Leak\u2011Resistant Easy Sip Design for Everyday Hydration, 14oz",
   "Frameo 10.1\" WiFi Digital Picture Frame, 32GB Electronic Photo Frames",
-  "YOFIDRA 200Bar High Pressure Washer Gun 6 IN 1 Electric Car Wash Water Gun Garden Cleaning Tool for Makita 21V Battery Pins"
+  "YOFIDRA 200Bar High Pressure Washer Gun 6 IN 1 Electric Car Wash Water Gun Garden Cleaning Tool for Makita 21V Battery Pins",
+  "\u05de\u05e1\u05d9\u05e8 \u05e9\u05d9\u05e2\u05e8 Braun Skin i-expert Smart IPL 7 (PL7431)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3979,6 +3992,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 4,
  "tg_offset": 260136356
 }
