@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B0CLRB4QLM",
-  "title": "Columbia Men's Ascender Softshell Jacket",
-  "title_he": "מעיל גברים Ascender Softshell של קולומביה",
-  "price": "$74.99",
-  "was": "$125.00",
-  "discount": "40%",
-  "rating": "4.7",
-  "reviews": "1,801",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1704,
-  "image": "https://m.media-amazon.com/images/I/61trWp7GqWL._AC_SL1500_.jpg",
-  "variant": 127,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1704,
-   1705
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/2575df7c-3125-4cf1-adc0-f1a70b070b89/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-03T07:31:30.481821+00:00"
- },
- {
   "asin": "ali-1005005269415897",
   "title": "Mini Electric Screwdriver, 12/50/62/120 in 1 Rechargeable Cordless Precision Power Screwdriver Set, LED Lights, Magnetic Mat",
   "title_he": "מברג מיני חשמלי, 12/50/62/120 ב-1 סט מברגים חשמלי דיוק אלחוטי נטענים, נורות LED, מחצלת מגנטית",
@@ -1089,5 +1060,31 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-03T20:46:04.588750+00:00"
+ },
+ {
+  "asin": "B0FXNV8LQT",
+  "title": "Under Armour Men's Armour Fleece Big Logo Hoodie",
+  "title_he": "קפוצ'ון לוגו גדול של Under Armour לגברים",
+  "price": "$39.00",
+  "was": "$65.00",
+  "discount": "40%",
+  "rating": "4.7",
+  "reviews": "2,240",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1764,
+  "image": "https://m.media-amazon.com/images/I/519OEu3+34L._AC_SL1000_.jpg",
+  "variant": 780,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-04T05:01:21.332145+00:00"
  }
 ]

@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-03": 46
+  "2026-12-04": 1
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -13,6 +13,7 @@
   "B07F6SYJCJ": "2026-11-29T07:01:33.782557+00:00",
   "B07GK94R17": "2026-12-01T18:01:47.174114+00:00",
   "B07WV49Q56": "2026-11-22T12:45:48.707561+00:00",
+  "B07YXLS1JR": "2026-12-04T05:01:21.334726+00:00",
   "B0846KM4RB": "2026-11-18T19:04:43.016428+00:00",
   "B089FH359Q": "2026-12-02T18:16:53.947573+00:00",
   "B089GYBVSF": "2026-12-03T20:31:01.336686+00:00",
@@ -850,6 +851,7 @@
   "ugreen vertical laptop stand": "2026-12-01T18:17:13.230005+00:00",
   "ultralight compact self inflating": "2026-11-22T14:16:27.503392+00:00",
   "umatoll toddler balance bike": "2026-11-23T06:15:47.071073+00:00",
+  "under armour armour fleece": "2026-12-04T05:01:21.334751+00:00",
   "under armour gl foundation": "2026-12-03T11:01:44.482215+00:00",
   "under armour rival fleece": "2026-12-03T09:46:10.612171+00:00",
   "under armour tech short-sleeve": "2026-11-30T10:01:35.586851+00:00",
@@ -1716,7 +1718,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-03T20:20:05.536687+00:00",
- "last_post_at": "2026-12-03T20:46:04.590683+00:00",
+ "last_post_at": "2026-12-04T05:01:21.334279+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2942,14 +2944,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-03-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-03-19",
@@ -3298,6 +3292,7 @@
   "B0FV3TY5LH": "2026-11-19T16:34:06.856541+00:00",
   "B0FVF4FLGM": "2026-11-23T07:31:21.047741+00:00",
   "B0FX7MG53F": "2026-11-25T17:01:07.408939+00:00",
+  "B0FXNV8LQT": "2026-12-04T05:01:21.167198+00:00",
   "B0FXNV9CXF": "2026-12-03T09:46:10.589691+00:00",
   "B0FY4D1Q12": "2026-11-26T19:01:03.144511+00:00",
   "B0FYFDD1WW": "2026-12-03T08:17:23.915322+00:00",
@@ -3782,8 +3777,8 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/wireless earbuds",
+  "pick",
   "pick",
   "pick"
  ],
@@ -3796,17 +3791,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "home",
   "tech",
   "sport",
   "fashion",
   "car",
   "tech",
   "other",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "Xiaomi Robot Vacuum H50 Robot Vacuum and Mop 10000Pa Suction LDS Laser Navigation Omni Station Auto Dust Emptying Mop Washing and Drying Auto Mop Lifting Anti Tangle White",
   "New 5 inch Video Baby Monitor with Camera and Audio, 4X Zoom, 22Hrs Battery, 1000ft Range 2-Way Audio Temperature Sensor Lullaby",
   "Xiaomi Self Install Smart Lock No Drill DIY Retrofit Smart Door Lock Matter over Thread WiFi Bluetooth App Remote Unlock Google Voice Control Auto Lock",
   "DIVEDEER Water Spray Window Cleaning Robot Intelligent High-Rise Double-Sided Brushless Motor Glass Cleaner Spray Type",
@@ -3817,7 +3811,8 @@
   "Multi Purpose Convenient Foldable Car Windshield Sunshades Interior Protechor Accessorie Part Auto Parasol Umbrella Front Covers",
   "QCY MeloBuds A30 Wireless Earbuds 60dB Adaptive AI Scene ANC 8-Mic 3-Device Connect Bluetooth Earphones LDAC Hi-Res Headphones",
   "Monopoly Junior: Unicorn Edition Board Game (Amazon Exclusive)",
-  "Calvin Klein Women's Performance Logo High Rise 7/8 Leggings"
+  "Calvin Klein Women's Performance Logo High Rise 7/8 Leggings",
+  "Under Armour Men's Armour Fleece Big Logo Hoodie"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3985,6 +3980,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260136354
 }
