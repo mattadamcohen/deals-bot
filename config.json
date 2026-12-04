@@ -4167,6 +4167,15 @@
       "not_before": "2026-12-05T09:00:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-1204-B0F7MJN497"
+    },
+    {
+      "store": "amazon",
+      "id": "B0CYTK3DXR",
+      "url": "https://www.amazon.com/dp/B0CYTK3DXR",
+      "alt": [],
+      "not_before": "2026-12-05T11:30:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1204-B0CYTK3DXR"
     }
   ],
   "giftbox_alternate": true,
