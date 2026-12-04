@@ -310,6 +310,14 @@ def main():
         print("Instagram posts: not configured")
         return
 
+    if "--links" in sys.argv:  # re-post the links comment: --links <media_id> (asins from the saved media list)
+        mid = sys.argv[sys.argv.index("--links") + 1]
+        m = next(x for x in st.get("media", []) if x["id"] == mid)
+        st.pop("ig_links_in_caption", None)
+        reel.LINKS_IN_CAPTION = False
+        print("links:", reel.add_links(mid, [by_asin[a] for a in m["asins"] if a in by_asin], st))
+        st_f.write_text(json.dumps(st))
+        return
     has_img = lambda a: a in by_asin and il_card.image_path(by_asin[a]) is not None
     every = CONFIG.get("ig_batch_every", 0)
     if every and "--asins" not in sys.argv:  # one carousel per `every` Telegram posts (Matt, Dec 4)

@@ -315,10 +315,15 @@ def add_links(media, posts, st):
     if not media or LINKS_IN_CAPTION or st.get("ig_links_in_caption"):
         return True
     token = os.getenv("IG_ACCESS_TOKEN", "").strip()
-    r = requests.post(f"https://graph.facebook.com/v23.0/{media}/comments",
-                      data={"message": links_text(posts), "access_token": token}, timeout=30)
-    print("links comment:", r.status_code, r.text[:150])
-    if not r.ok:
+    import time
+    for wait in (0, 15, 30, 60):  # a brand-new post can take a moment before it accepts comments ("Media ID is not found")
+        time.sleep(wait)
+        r = requests.post(f"https://graph.facebook.com/v23.0/{media}/comments",
+                          data={"message": links_text(posts), "access_token": token}, timeout=30)
+        print("links comment:", r.status_code, r.text[:150])
+        if r.ok or "not found" not in r.text:
+            break
+    if not r.ok and "not found" not in r.text:
         st["ig_links_in_caption"] = True
         owner = str(CONFIG.get("owner_chat_id") or "")
         tok = os.getenv("TELEGRAM_BOT_TOKEN", "")
