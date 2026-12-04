@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-04": 1
+  "2026-12-04": 2
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -635,6 +635,7 @@
   "morf worm d sensory": "2026-11-27T16:00:59.582372+00:00",
   "mount cleverest original edition": "2026-11-20T14:01:00.195962+00:00",
   "multi purpose convenient foldable": "2026-12-03T20:02:10.813362+00:00",
+  "multifunction wireless charger stand": "2026-12-04T05:31:19.940766+00:00",
   "multifunctional foldable camping cooler": "2026-11-21T15:30:50.781999+00:00",
   "multifunctional vegetable cutter slicer": "2026-11-17T10:31:40.721471+00:00",
   "music boxing machine for": "2026-11-19T05:30:57.619746+00:00",
@@ -1718,7 +1719,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T05:20:17.968163+00:00",
- "last_post_at": "2026-12-04T05:01:21.334279+00:00",
+ "last_post_at": "2026-12-04T05:31:19.940422+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2946,16 +2947,6 @@
   },
   {
    "alt": [],
-   "id": "1005013138365436",
-   "not_before": "2026-12-03T17:15:00+00:00",
-   "note_he": "\ud83d\udca1 \u05d1\u05d7\u05e0\u05d5\u05d9\u05d5\u05ea \u05d1\u05d0\u05e8\u05e5 \u05e0\u05de\u05db\u05e8 \u05d1\u05d9\u05d5\u05ea\u05e8 \u05de-\u20aa120",
-   "over_cap_ok": true,
-   "sid": "pick-1203-1005013138365436",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005013138365436.html"
-  },
-  {
-   "alt": [],
    "id": "1005012531971015",
    "not_before": "2026-12-04T08:30:00+00:00",
    "over_cap_ok": true,
@@ -3717,6 +3708,7 @@
   "ali-1005013110942778": "2026-11-23T12:02:06.237017+00:00",
   "ali-1005013125741328": "2026-11-19T17:00:55.530593+00:00",
   "ali-1005013129535972": "2026-11-24T12:45:48.790268+00:00",
+  "ali-1005013138365436": "2026-12-04T05:31:19.878933+00:00",
   "ali-1005013148463497": "2026-11-26T18:30:54.405645+00:00",
   "ali-1005013158482764": "2026-11-19T09:01:16.635977+00:00",
   "ali-1005013204118021": "2026-12-01T20:31:04.165597+00:00",
@@ -3771,7 +3763,7 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "aliexpress/wireless earbuds",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -3785,17 +3777,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "sport",
   "fashion",
   "car",
   "tech",
   "other",
   "fashion",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "New 5 inch Video Baby Monitor with Camera and Audio, 4X Zoom, 22Hrs Battery, 1000ft Range 2-Way Audio Temperature Sensor Lullaby",
   "Xiaomi Self Install Smart Lock No Drill DIY Retrofit Smart Door Lock Matter over Thread WiFi Bluetooth App Remote Unlock Google Voice Control Auto Lock",
   "DIVEDEER Water Spray Window Cleaning Robot Intelligent High-Rise Double-Sided Brushless Motor Glass Cleaner Spray Type",
   "COLTURA Shabbat Wall Light Zomet Approved Mechanical Shutter Dimming Bedside Reading Lamp Flexible Gooseneck LED Aluminum Sconce for Bedroom",
@@ -3806,7 +3797,8 @@
   "QCY MeloBuds A30 Wireless Earbuds 60dB Adaptive AI Scene ANC 8-Mic 3-Device Connect Bluetooth Earphones LDAC Hi-Res Headphones",
   "Monopoly Junior: Unicorn Edition Board Game (Amazon Exclusive)",
   "Calvin Klein Women's Performance Logo High Rise 7/8 Leggings",
-  "Under Armour Men's Armour Fleece Big Logo Hoodie"
+  "Under Armour Men's Armour Fleece Big Logo Hoodie",
+  "Multifunction Wireless Charger Stand Pad RGB Light Alarm Clock Speaker For iPhone Samsung Xiaomi Mini Fast Charging Dock Station"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
