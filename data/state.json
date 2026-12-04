@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-04": 20
+  "2026-12-04": 21
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -815,6 +815,7 @@
   "stainless steel can opener": "2026-11-16T07:01:27.354021+00:00",
   "stainless steel oil pot": "2026-11-19T09:30:56.971727+00:00",
   "stanley everyday camp mug": "2026-11-22T15:46:33.323611+00:00",
+  "stereo p wireless headphone": "2026-12-04T13:17:03.811648+00:00",
   "stylish pu leather belt": "2026-11-23T10:45:57.548567+00:00",
   "stylus pen for apple": "2026-11-16T11:31:03.848182+00:00",
   "succebuy in- wi-fi weather": "2026-11-21T07:01:01.406269+00:00",
@@ -1745,7 +1746,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T05:20:17.968163+00:00",
- "last_post_at": "2026-12-04T13:01:03.880780+00:00",
+ "last_post_at": "2026-12-04T13:17:03.811394+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2849,14 +2850,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-03-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-03-22",
@@ -3474,6 +3467,7 @@
   "ali-1005007171005590": "2026-11-28T17:45:50.873915+00:00",
   "ali-1005007171042908": "2026-11-24T11:45:51.446318+00:00",
   "ali-1005007171109909": "2026-11-28T20:01:23.715936+00:00",
+  "ali-1005007171256069": "2026-12-04T13:17:03.760507+00:00",
   "ali-1005007171640079": "2026-11-29T12:30:57.039003+00:00",
   "ali-1005007187792794": "2026-12-04T06:47:11.787418+00:00",
   "ali-1005007189832730": "2026-11-30T13:45:48.461367+00:00",
@@ -3833,7 +3827,7 @@
   "pick",
   "pick",
   "pick",
-  "pick"
+  "aliexpress/kids headphones"
  ],
  "recent_groups": [
   "hi",
@@ -3844,17 +3838,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "pets",
   "sport",
   "other",
   "fashion",
   "tech",
   "fashion",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "Frameo 10.1\" WiFi Digital Picture Frame, 32GB Electronic Photo Frames",
   "YOFIDRA 200Bar High Pressure Washer Gun 6 IN 1 Electric Car Wash Water Gun Garden Cleaning Tool for Makita 21V Battery Pins",
   "\u05de\u05e1\u05d9\u05e8 \u05e9\u05d9\u05e2\u05e8 Braun Skin i-expert Smart IPL 7 (PL7431)",
   "Hasbro Gaming Monopoly Junior Bluey Edition Board Game | Kids Play as Bluey, Bingo, Mum & Dad for Girls & Boys | Ages 5+ (Amazon Exclusive)",
@@ -3865,7 +3858,8 @@
   "DKNY Mens Pants - Slim Fit Ultimate Stretch Chinos, 5-Pocket Business Casual Slacks - Work & Travel Pants for Men",
   "G10 Mini Thumb Camera, lipstick-shaped pocket digital camera with wide-angle lens",
   "Nautica Men's Lightweight Sailing Jacket",
-  "120W Turbo Fast Charger for Xiaomi, POCO and Redmi phones"
+  "120W Turbo Fast Charger for Xiaomi, POCO and Redmi phones",
+  "Stereo P47 Wireless Headphone Bluetooth 5.0 Folding Series HIFI Bass Earphone Kid Girl Helmet Gift With Microphone For Cellphone"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4041,6 +4035,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 8,
+ "since_ali": 0,
  "tg_offset": 260136359
 }
