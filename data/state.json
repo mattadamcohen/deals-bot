@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-04": 5
+  "2026-12-04": 6
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -293,6 +293,7 @@
   "big mouth monster cute": "2026-11-21T14:30:53.697669+00:00",
   "big size building blocks": "2026-11-15T19:15:42.408291+00:00",
   "bigfoot shower curtain": "2026-11-17T18:01:00.469469+00:00",
+  "binnune ghz wireless gaming": "2026-12-04T06:47:11.851099+00:00",
   "biodance bio-collagen real deep": "2026-11-20T13:01:28.306052+00:00",
   "biodance hydrogel eye patches": "2026-11-20T17:31:34.862466+00:00",
   "bitdo m g wireless": "2026-11-20T19:30:59.986978+00:00",
@@ -1723,7 +1724,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T05:20:17.968163+00:00",
- "last_post_at": "2026-12-04T06:30:52.422104+00:00",
+ "last_post_at": "2026-12-04T06:47:11.850952+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2951,14 +2952,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-03-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-03-21",
@@ -3403,6 +3396,7 @@
   "ali-1005007171042908": "2026-11-24T11:45:51.446318+00:00",
   "ali-1005007171109909": "2026-11-28T20:01:23.715936+00:00",
   "ali-1005007171640079": "2026-11-29T12:30:57.039003+00:00",
+  "ali-1005007187792794": "2026-12-04T06:47:11.787418+00:00",
   "ali-1005007189832730": "2026-11-30T13:45:48.461367+00:00",
   "ali-1005007247038480": "2026-11-26T14:15:53.917667+00:00",
   "ali-1005007252721742": "2026-11-29T09:46:04.572670+00:00",
@@ -3754,7 +3748,7 @@
   "pick",
   "pick",
   "pick",
-  "pick"
+  "aliexpress/gaming headset"
  ],
  "recent_groups": [
   "hi",
@@ -3765,17 +3759,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "fashion",
   "fashion",
   "tech",
   "other",
   "other",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "Vention 50000mAh 65W PD PPS Power Bank Supports Laptop Charging With LED Flashlight Portable External Battery 6-Device Charging",
   "Medusa Z7- Folding Electric Bike 350W 48V 10A, 20 Inch Magnesium Wheels, Shimano 6-Speed, Dual Disc Brakes, Color Display",
   "Casio G-Shock GD100-1B | Men's Tough Digital Watch | 200M Water Resistant | High-Brightness LED | Dual Time & 7-Year Battery",
   "Multi Purpose Convenient Foldable Car Windshield Sunshades Interior Protechor Accessorie Part Auto Parasol Umbrella Front Covers",
@@ -3786,7 +3779,8 @@
   "Multifunction Wireless Charger Stand Pad RGB Light Alarm Clock Speaker For iPhone Samsung Xiaomi Mini Fast Charging Dock Station",
   "UGG Women's Tasman II Slipper",
   "Modern Simple Wall Clock, Silent Quartz Clock, Bedroom Clock Living Room Sofa Background Decoration Wall Clock, No Battery",
-  "\u3010World Premiere\u3011Global Version POCO F9 Ultra Smartphone Snapdragon 8 Elite Gen 5 200MP 6.9\" 185Hz AMOLED display 8050mAh battery"
+  "\u3010World Premiere\u3011Global Version POCO F9 Ultra Smartphone Snapdragon 8 Elite Gen 5 200MP 6.9\" 185Hz AMOLED display 8050mAh battery",
+  "BINNUNE 2.4GHz Wireless Gaming Headset with Mic for PS5 PS4 PC Mac Playstation Bluetooth Gaming Headset with Microphone"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3954,6 +3948,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 4,
+ "since_ali": 0,
  "tg_offset": 260136354
 }
