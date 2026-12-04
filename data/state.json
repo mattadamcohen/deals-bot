@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-04": 17
+  "2026-12-04": 18
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -482,6 +482,7 @@
   "fun boomerang for": "2026-11-24T10:01:08.455492+00:00",
   "g free yoga pants": "2026-11-22T16:31:06.510441+00:00",
   "g kidiwatch": "2026-12-02T15:16:05.657621+00:00",
+  "g thumb camera": "2026-12-04T12:01:00.433572+00:00",
   "gamepad wireless gaming controller": "2026-11-30T17:46:41.948301+00:00",
   "gamesir nova lite wireless": "2026-11-27T12:46:24.595065+00:00",
   "gamesir x s mobile": "2026-11-17T12:30:56.593447+00:00",
@@ -940,7 +941,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-brand-fashion-2026-12-03-13",
   "focus-brand-fashion-2026-12-03-14",
   "focus-brand-fashion-2026-12-03-17",
   "focus-brand-fashion-2026-12-03-20",
@@ -948,6 +948,7 @@
   "focus-brand-fashion-2026-12-03-8",
   "focus-brand-fashion-2026-12-03-9",
   "focus-brand-fashion-2026-12-04-13",
+  "focus-brand-fashion-2026-12-04-14",
   "focus-brand-fashion-2026-12-04-8",
   "focus-brand-fashion-2026-12-04-9",
   "focus-brand-tech-2026-11-26-15",
@@ -1741,7 +1742,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T05:20:17.968163+00:00",
- "last_post_at": "2026-12-04T11:31:01.987385+00:00",
+ "last_post_at": "2026-12-04T12:01:00.433173+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2827,16 +2828,6 @@
   },
   {
    "alt": [],
-   "id": "1005013422308954",
-   "not_before": "2026-12-04T12:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1203-1005013422308954",
-   "store": "aliexpress",
-   "title": "G10 Mini Thumb Camera, lipstick-shaped pocket digital camera with wide-angle lens",
-   "url": "https://www.aliexpress.com/item/1005013422308954.html"
-  },
-  {
-   "alt": [],
    "id": "1005007010433260",
    "not_before": "2026-12-06T09:00:00+00:00",
    "over_cap_ok": true,
@@ -3108,6 +3099,22 @@
    "sid": "focus-brand-fashion-2026-12-04-13",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-04-14",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-04-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -3791,6 +3798,7 @@
   "ali-1005013387679616": "2026-11-28T14:44:00.980159+00:00",
   "ali-1005013410767445": "2026-11-20T05:01:02.226983+00:00",
   "ali-1005013410819294": "2026-11-19T12:30:54.859058+00:00",
+  "ali-1005013422308954": "2026-12-04T12:01:00.391164+00:00",
   "ali-1005013443338171": "2026-12-01T09:00:58.339238+00:00",
   "ali-1005013457363886": "2026-12-03T17:30:52.376381+00:00",
   "ali-1005013457537419": "2026-12-01T14:01:02.369967+00:00",
@@ -3841,17 +3849,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "car",
   "tech",
   "kids",
   "other",
   "pets",
   "sport",
   "other",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "BINNUNE 2.4GHz Wireless Gaming Headset with Mic for PS5 PS4 PC Mac Playstation Bluetooth Gaming Headset with Microphone",
   "Hasbro Gaming Connect 4 Marvel Spider-Man Edition, Strategy Board Game for 2 Players, Ages 6 and Up (Amazon Exclusive)",
   "CamelBak Eddy+ Kids Water Bottle with Bite Valve Straw, Leak\u2011Resistant Easy Sip Design for Everyday Hydration, 14oz",
   "Frameo 10.1\" WiFi Digital Picture Frame, 32GB Electronic Photo Frames",
@@ -3862,7 +3869,8 @@
   "RC Robot Dog with voice commands, programmable stunts, sings and dances",
   "Retevis 3pcs Walkie Talkie PMR446 License-free Type-C LCD VOX Portable Two Way Radio Long Range For Family Camping Trip Hiking",
   "adidas FIFA World Cup 26\u2122 Trionda Soccer Ball",
-  "DKNY Mens Pants - Slim Fit Ultimate Stretch Chinos, 5-Pocket Business Casual Slacks - Work & Travel Pants for Men"
+  "DKNY Mens Pants - Slim Fit Ultimate Stretch Chinos, 5-Pocket Business Casual Slacks - Work & Travel Pants for Men",
+  "G10 Mini Thumb Camera, lipstick-shaped pocket digital camera with wide-angle lens"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4039,5 +4047,5 @@
   "shot-1121-8"
  ],
  "since_ali": 7,
- "tg_offset": 260136358
+ "tg_offset": 260136359
 }
