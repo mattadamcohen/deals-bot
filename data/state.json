@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-04": 4
+  "2026-12-04": 5
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -888,6 +888,7 @@
   "wireless peak car jump": "2026-11-23T20:01:08.097656+00:00",
   "wireless usb rechargeable electric": "2026-12-01T15:46:11.943226+00:00",
   "women s luxury long": "2026-11-27T17:02:38.933423+00:00",
+  "world premiere global version": "2026-12-04T06:30:52.422370+00:00",
   "worx v electric screwdriver": "2026-12-02T09:01:02.007777+00:00",
   "worx v electrical screwdriver": "2026-11-17T17:31:56.535192+00:00",
   "wrangler authentics regular fit": "2026-11-26T15:01:28.855396+00:00",
@@ -1722,7 +1723,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T05:20:17.968163+00:00",
- "last_post_at": "2026-12-04T06:01:05.249419+00:00",
+ "last_post_at": "2026-12-04T06:30:52.422104+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2702,15 +2703,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005012880721722",
-   "not_before": "2026-12-04T06:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1201d-1005012880721722",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005012880721722.html"
-  },
-  {
-   "alt": [],
    "id": "1005005310387519",
    "not_before": "2026-12-04T08:30:00+00:00",
    "over_cap_ok": true,
@@ -3687,6 +3679,7 @@
   "ali-1005012774641418": "2026-11-29T14:45:47.445824+00:00",
   "ali-1005012863295710": "2026-11-21T15:30:50.640872+00:00",
   "ali-1005012873002832": "2026-11-25T12:31:06.008110+00:00",
+  "ali-1005012880721722": "2026-12-04T06:30:52.305091+00:00",
   "ali-1005012890022315": "2026-11-20T05:30:55.529521+00:00",
   "ali-1005012904240001": "2026-12-01T15:31:13.332510+00:00",
   "ali-1005012910443615": "2026-11-28T17:01:05.325482+00:00",
@@ -3772,17 +3765,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "car",
   "tech",
   "other",
   "fashion",
   "fashion",
   "tech",
+  "other",
   "other",
   "other"
  ],
  "recent_titles": [
-  "COLTURA Shabbat Wall Light Zomet Approved Mechanical Shutter Dimming Bedside Reading Lamp Flexible Gooseneck LED Aluminum Sconce for Bedroom",
   "Vention 50000mAh 65W PD PPS Power Bank Supports Laptop Charging With LED Flashlight Portable External Battery 6-Device Charging",
   "Medusa Z7- Folding Electric Bike 350W 48V 10A, 20 Inch Magnesium Wheels, Shimano 6-Speed, Dual Disc Brakes, Color Display",
   "Casio G-Shock GD100-1B | Men's Tough Digital Watch | 200M Water Resistant | High-Brightness LED | Dual Time & 7-Year Battery",
@@ -3793,7 +3785,8 @@
   "Under Armour Men's Armour Fleece Big Logo Hoodie",
   "Multifunction Wireless Charger Stand Pad RGB Light Alarm Clock Speaker For iPhone Samsung Xiaomi Mini Fast Charging Dock Station",
   "UGG Women's Tasman II Slipper",
-  "Modern Simple Wall Clock, Silent Quartz Clock, Bedroom Clock Living Room Sofa Background Decoration Wall Clock, No Battery"
+  "Modern Simple Wall Clock, Silent Quartz Clock, Bedroom Clock Living Room Sofa Background Decoration Wall Clock, No Battery",
+  "\u3010World Premiere\u3011Global Version POCO F9 Ultra Smartphone Snapdragon 8 Elite Gen 5 200MP 6.9\" 185Hz AMOLED display 8050mAh battery"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
