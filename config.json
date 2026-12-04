@@ -4093,6 +4093,19 @@
       "not_before": "2026-12-04T10:45:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-ksp-283076"
+    },
+    {
+      "store": "ksp",
+      "id": "494720",
+      "url": "https://ksp.co.il/web/item/494720",
+      "title": "מכונת ברד ומשקאות קפואים Neovix NV-A02C, 1.5 ליטר",
+      "price": 599,
+      "was": 0,
+      "desc_he": "מכינה ברד, שייקים קפואים וגלידה רכה בלי להוסיף קרח. 3 מצבי קירור ותצוגה דיגיטלית",
+      "image": "https://img.ksp.co.il/item/494720/b_1.jpg",
+      "not_before": "2026-12-04T10:50:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ksp-494720"
     }
   ],
   "giftbox_alternate": true,
