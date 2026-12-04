@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-04": 14
+  "2026-12-04": 15
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -753,6 +753,7 @@
   "refrigerator storage box fridge": "2026-11-26T05:46:01.710083+00:00",
   "remote control air mouse": "2026-11-23T12:30:54.387393+00:00",
   "replacement for samsung tv": "2026-11-17T15:04:45.301786+00:00",
+  "retevis walkie talkie pmr": "2026-12-04T10:46:27.288118+00:00",
   "rice washer strainer bowl": "2026-11-26T17:45:56.827419+00:00",
   "rolling laptop tripod stand": "2026-11-16T16:31:05.157723+00:00",
   "roofpax waterless car wash": "2026-11-28T14:14:12.465779+00:00",
@@ -1736,7 +1737,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T05:20:17.968163+00:00",
- "last_post_at": "2026-12-04T10:15:45.445121+00:00",
+ "last_post_at": "2026-12-04T10:46:27.287718+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2716,15 +2717,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005013114803528",
-   "not_before": "2026-12-04T10:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1201d-1005013114803528",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005013114803528.html"
-  },
-  {
-   "alt": [],
    "id": "1005012584016845",
    "not_before": "2026-12-04T13:00:00+00:00",
    "over_cap_ok": true,
@@ -3057,6 +3049,71 @@
    "sid": "focus-men-s-brand-fashion-2026-12-04-12",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "desc_he": "\u05de\u05e1\u05da QLED \u05dc\u05dc\u05d0 \u05de\u05e1\u05d2\u05e8\u05ea, HDR10, \u05e6\u05dc\u05d9\u05dc Dolby Audio \u05d5-Google TV \u05de\u05d5\u05d1\u05e0\u05d4. \u05e2\u05d3 4 \u05ea\u05e9\u05dc\u05d5\u05de\u05d9\u05dd \u05dc\u05dc\u05d0 \u05e8\u05d9\u05d1\u05d9\u05ea",
+   "id": "404848",
+   "image": "https://img.ksp.co.il/item/404848/b_1.jpg",
+   "not_before": "2026-12-04T10:30:00+00:00",
+   "over_cap_ok": true,
+   "price": 1069,
+   "sid": "pick-ksp-404848",
+   "store": "ksp",
+   "title": "\u05d8\u05dc\u05d5\u05d5\u05d9\u05d6\u05d9\u05d4 \u05d7\u05db\u05de\u05d4 40 \u05d0\u05d9\u05e0\u05e5' TCL S5K FHD QLED \u05e2\u05dd Google TV",
+   "url": "https://ksp.co.il/web/item/404848",
+   "was": 0
+  },
+  {
+   "desc_he": "\u05de\u05d6\u05d5\u05d5\u05d3\u05d5\u05ea ABS \u05e7\u05dc\u05d5\u05ea \u05d5\u05e7\u05e9\u05d9\u05d7\u05d5\u05ea, \u05d2\u05dc\u05d2\u05dc\u05d9 \u05e1\u05d9\u05dc\u05d9\u05e7\u05d5\u05df \u05e8\u05d1 \u05db\u05d9\u05d5\u05d5\u05e0\u05d9\u05d9\u05dd \u05d5\u05de\u05e0\u05e2\u05d5\u05dc \u05e7\u05d5\u05de\u05d1\u05d9\u05e0\u05e6\u05d9\u05d4. \u05d9\u05e9 \u05e2\u05d5\u05d3 \u05e6\u05d1\u05e2\u05d9\u05dd \u05d1\u05d0\u05ea\u05e8",
+   "id": "387729",
+   "image": "https://img.ksp.co.il/item/387729/b_1.jpg",
+   "not_before": "2026-12-04T10:35:00+00:00",
+   "over_cap_ok": true,
+   "price": 299,
+   "sid": "pick-ksp-387729",
+   "store": "ksp",
+   "title": "\u05e1\u05d8 3 \u05de\u05d6\u05d5\u05d5\u05d3\u05d5\u05ea \u05e7\u05e9\u05d9\u05d7\u05d5\u05ea Swiss Voyager Berlin (20+25+30 \u05d0\u05d9\u05e0\u05e5'), \u05e9\u05de\u05e4\u05e0\u05d9\u05d4",
+   "url": "https://ksp.co.il/web/item/387729",
+   "was": 330
+  },
+  {
+   "desc_he": "\u05e4\u05d9\u05d9\u05d4 \u05e0\u05e4\u05ea\u05d7\u05ea \u05d1\u05dc\u05d7\u05d9\u05e6\u05ea \u05db\u05e4\u05ea\u05d5\u05e8, \u05e9\u05e1\u05ea\u05d5\u05dd \u05e0\u05d2\u05d3 \u05d8\u05e4\u05d8\u05d5\u05e4\u05d9\u05dd \u05d5\u05db\u05d9\u05e1\u05d5\u05d9 \u05dc\u05e4\u05d9\u05d9\u05d4. \u05e7\u05dc\u05d9\u05dd \u05dc\u05e0\u05d9\u05e7\u05d5\u05d9",
+   "id": "510801",
+   "image": "https://img.ksp.co.il/item/510801/b_1.jpg",
+   "not_before": "2026-12-04T10:40:00+00:00",
+   "over_cap_ok": true,
+   "price": 82,
+   "sid": "pick-ksp-510801",
+   "store": "ksp",
+   "title": "\u05d6\u05d5\u05d2 \u05d1\u05e7\u05d1\u05d5\u05e7\u05d9 \u05e9\u05ea\u05d9\u05d9\u05d4 \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd Contigo Easy Clean, 420 \u05de\"\u05dc, \u05d3\u05d9\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8\u05d9\u05dd \u05d5\u05db\u05e8\u05d9\u05e9\u05d9\u05dd",
+   "url": "https://ksp.co.il/web/item/510801",
+   "was": 115
+  },
+  {
+   "desc_he": "\u05e1\u05db\u05d9\u05e0\u05d9\u05dd \u05e8\u05d1 \u05ea\u05db\u05dc\u05d9\u05ea\u05d9\u05d9\u05dd \u05d5\u05de\u05e2\u05de\u05d3 \u05e2\u05dd \u05de\u05e9\u05d7\u05d9\u05d6 StaySharp \u05de\u05d5\u05d1\u05e0\u05d4, \u05dc\u05d7\u05d3\u05d5\u05ea \u05dc\u05d0\u05d5\u05e8\u05da \u05d6\u05de\u05df",
+   "id": "283076",
+   "image": "https://img.ksp.co.il/item/283076/b_1.jpg",
+   "not_before": "2026-12-04T10:45:00+00:00",
+   "over_cap_ok": true,
+   "price": 499,
+   "sid": "pick-ksp-283076",
+   "store": "ksp",
+   "title": "\u05e2\u05e8\u05db\u05ea 6 \u05e1\u05db\u05d9\u05e0\u05d9\u05dd Ninja K32006 \u05e2\u05dd \u05de\u05e2\u05de\u05d3 \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d5\u05d1\u05e0\u05d4",
+   "url": "https://ksp.co.il/web/item/283076",
+   "was": 549
+  },
+  {
+   "desc_he": "\u05de\u05db\u05d9\u05e0\u05d4 \u05d1\u05e8\u05d3, \u05e9\u05d9\u05d9\u05e7\u05d9\u05dd \u05e7\u05e4\u05d5\u05d0\u05d9\u05dd \u05d5\u05d2\u05dc\u05d9\u05d3\u05d4 \u05e8\u05db\u05d4 \u05d1\u05dc\u05d9 \u05dc\u05d4\u05d5\u05e1\u05d9\u05e3 \u05e7\u05e8\u05d7. 3 \u05de\u05e6\u05d1\u05d9 \u05e7\u05d9\u05e8\u05d5\u05e8 \u05d5\u05ea\u05e6\u05d5\u05d2\u05d4 \u05d3\u05d9\u05d2\u05d9\u05d8\u05dc\u05d9\u05ea",
+   "id": "494720",
+   "image": "https://img.ksp.co.il/item/494720/b_1.jpg",
+   "not_before": "2026-12-04T10:50:00+00:00",
+   "over_cap_ok": true,
+   "price": 599,
+   "sid": "pick-ksp-494720",
+   "store": "ksp",
+   "title": "\u05de\u05db\u05d5\u05e0\u05ea \u05d1\u05e8\u05d3 \u05d5\u05de\u05e9\u05e7\u05d0\u05d5\u05ea \u05e7\u05e4\u05d5\u05d0\u05d9\u05dd Neovix NV-A02C, 1.5 \u05dc\u05d9\u05d8\u05e8",
+   "url": "https://ksp.co.il/web/item/494720",
+   "was": 0
   }
  ],
  "posted": {
@@ -3715,6 +3772,7 @@
   "ali-1005013040550311": "2026-11-22T16:16:26.938851+00:00",
   "ali-1005013067433161": "2026-11-22T20:01:26.753313+00:00",
   "ali-1005013110942778": "2026-11-23T12:02:06.237017+00:00",
+  "ali-1005013114803528": "2026-12-04T10:46:27.201797+00:00",
   "ali-1005013125741328": "2026-11-19T17:00:55.530593+00:00",
   "ali-1005013129535972": "2026-11-24T12:45:48.790268+00:00",
   "ali-1005013138365436": "2026-12-04T05:31:19.878933+00:00",
@@ -3787,17 +3845,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "kids",
   "tech",
   "car",
   "tech",
   "kids",
   "other",
-  "pets"
+  "pets",
+  "sport"
  ],
  "recent_titles": [
-  "UGG Women's Tasman II Slipper",
   "Modern Simple Wall Clock, Silent Quartz Clock, Bedroom Clock Living Room Sofa Background Decoration Wall Clock, No Battery",
   "\u3010World Premiere\u3011Global Version POCO F9 Ultra Smartphone Snapdragon 8 Elite Gen 5 200MP 6.9\" 185Hz AMOLED display 8050mAh battery",
   "BINNUNE 2.4GHz Wireless Gaming Headset with Mic for PS5 PS4 PC Mac Playstation Bluetooth Gaming Headset with Microphone",
@@ -3808,7 +3865,8 @@
   "\u05de\u05e1\u05d9\u05e8 \u05e9\u05d9\u05e2\u05e8 Braun Skin i-expert Smart IPL 7 (PL7431)",
   "Hasbro Gaming Monopoly Junior Bluey Edition Board Game | Kids Play as Bluey, Bingo, Mum & Dad for Girls & Boys | Ages 5+ (Amazon Exclusive)",
   "High Quality Magnetic OTT-BOX With Packet Case For IPhone 18 Pro Max 17 Air 16 15 14 Plus 13 Hybrid Dual Layer Armor Back Cover",
-  "RC Robot Dog with voice commands, programmable stunts, sings and dances"
+  "RC Robot Dog with voice commands, programmable stunts, sings and dances",
+  "Retevis 3pcs Walkie Talkie PMR446 License-free Type-C LCD VOX Portable Two Way Radio Long Range For Family Camping Trip Hiking"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3938,7 +3996,10 @@
   "pick-ilwh-1005013477462727",
   "pick-ilwh-1005013522495896",
   "pick-ilwh-1005013580073078",
+  "pick-ksp-283076",
   "pick-ksp-386596",
+  "pick-ksp-387729",
+  "pick-ksp-404848",
   "pick-ksp-421956",
   "pick-ksp-431458",
   "pick-ksp-436767",
@@ -3949,7 +4010,9 @@
   "pick-ksp-488401",
   "pick-ksp-494632",
   "pick-ksp-494698",
+  "pick-ksp-494720",
   "pick-ksp-494925-test",
+  "pick-ksp-510801",
   "pick-ksp-515724",
   "pick-ksp-516379",
   "pick-mako-1005001604803924",
