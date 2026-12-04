@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-04": 2
+  "2026-12-04": 3
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -92,6 +92,7 @@
   "B0DNG29JFN": "2026-11-20T12:04:43.973831+00:00",
   "B0DNHPJMCM": "2026-12-03T12:31:11.371709+00:00",
   "B0DP4KNGWM": "2026-11-18T14:34:05.411603+00:00",
+  "B0DPJKQ7NS": "2026-12-04T05:46:10.249847+00:00",
   "B0DQV9PZ8S": "2026-11-17T18:01:00.469465+00:00",
   "B0DWY189WB": "2026-11-19T14:00:59.709483+00:00",
   "B0DXC8K1S5": "2026-12-03T07:31:30.484236+00:00",
@@ -842,6 +843,7 @@
   "tymo automatic rotating curling": "2026-12-01T08:15:54.893500+00:00",
   "u s polo assn": "2026-11-26T08:01:24.207602+00:00",
   "u-shaped neck pillow neck": "2026-11-29T19:02:13.393703+00:00",
+  "ugg tasman ii slipper": "2026-12-04T05:46:10.249851+00:00",
   "ugreen nexode pro w": "2026-12-03T08:17:23.953615+00:00",
   "ugreen pd w power": "2026-11-26T19:46:00.242716+00:00",
   "ugreen revodok pro usb-c": "2026-11-27T13:01:55.192582+00:00",
@@ -1719,7 +1721,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T05:20:17.968163+00:00",
- "last_post_at": "2026-12-04T05:31:19.940422+00:00",
+ "last_post_at": "2026-12-04T05:46:10.249614+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2966,14 +2968,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-03-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-03-20",
@@ -3241,6 +3235,7 @@
   "B0DN154461": "2026-11-23T06:31:02.375398+00:00",
   "B0DP2KS5N7": "2026-11-29T14:31:08.775000+00:00",
   "B0DP542W7G": "2026-12-01T08:15:54.872830+00:00",
+  "B0DPJJW76X": "2026-12-04T05:46:10.230735+00:00",
   "B0DSVN5T4F": "2026-11-30T15:45:46.534909+00:00",
   "B0DT3P6M5Q": "2026-11-20T08:30:52.968717+00:00",
   "B0DTKL151W": "2026-11-27T13:46:11.071128+00:00",
@@ -3777,17 +3772,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "sport",
   "fashion",
   "car",
   "tech",
   "other",
   "fashion",
   "fashion",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Xiaomi Self Install Smart Lock No Drill DIY Retrofit Smart Door Lock Matter over Thread WiFi Bluetooth App Remote Unlock Google Voice Control Auto Lock",
   "DIVEDEER Water Spray Window Cleaning Robot Intelligent High-Rise Double-Sided Brushless Motor Glass Cleaner Spray Type",
   "COLTURA Shabbat Wall Light Zomet Approved Mechanical Shutter Dimming Bedside Reading Lamp Flexible Gooseneck LED Aluminum Sconce for Bedroom",
   "Vention 50000mAh 65W PD PPS Power Bank Supports Laptop Charging With LED Flashlight Portable External Battery 6-Device Charging",
@@ -3798,7 +3792,8 @@
   "Monopoly Junior: Unicorn Edition Board Game (Amazon Exclusive)",
   "Calvin Klein Women's Performance Logo High Rise 7/8 Leggings",
   "Under Armour Men's Armour Fleece Big Logo Hoodie",
-  "Multifunction Wireless Charger Stand Pad RGB Light Alarm Clock Speaker For iPhone Samsung Xiaomi Mini Fast Charging Dock Station"
+  "Multifunction Wireless Charger Stand Pad RGB Light Alarm Clock Speaker For iPhone Samsung Xiaomi Mini Fast Charging Dock Station",
+  "UGG Women's Tasman II Slipper"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3966,6 +3961,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 4,
  "tg_offset": 260136354
 }
