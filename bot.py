@@ -1225,13 +1225,33 @@ def finder_request(state, m, test=False):
     query = re.sub(r"(?i)\b(i'?m looking for|looking for|i want|want|please|search|find)\b", "", query).strip(" .,!?")
     sys.path.insert(0, str(ROOT / "tools"))
     import aliexpress
-    try:
-        prods = aliexpress.search(keywords=query, page_size=50)
-    except Exception as e:
-        log(f"  finder search failed: {e}")
-        prods = []
-    good = []
+    stop = r"\b(a|an|the|for|of|my|to|with|and|some|that|is|year|years|old)\b"
+    simple = re.sub(r"\s+", " ", re.sub(stop, " ", re.sub(r"\d+", " ", query.lower()))).strip()
+    simple = re.sub(r"\b(boy|girl)\b", lambda x: x.group(1) + "s", simple)
+    if re.search(r"\bgift\b", simple):
+        simple = re.sub(r"\bgift\b", "", simple).strip() + (" toys" if re.search(r"boy|girl|kid|child", simple) else " gift")
+    variants = [query, simple, " ".join(simple.split()[-2:])]
+    prods, seen_q = [], set()
+    for q in variants:
+        q = q.strip()
+        if not q or q in seen_q:
+            continue
+        seen_q.add(q)
+        try:
+            prods += aliexpress.search(keywords=q, page_size=50)
+        except Exception as e:
+            log(f"  finder search failed ({q}): {e}")
+        if sum(1 for p in prods if ali_ok(p)) >= 8:
+            break
+    good, seen_ids, seen_names = [], set(), set()
     for p in prods:
+        if p.get("product_id") in seen_ids:
+            continue
+        seen_ids.add(p.get("product_id"))
+        name_key = " ".join(re.findall(r"[a-z0-9]+", (p.get("product_title") or "").lower())[:4])
+        if name_key in seen_names:
+            continue  # same product from another seller: keep the options different
+        seen_names.add(name_key)
         price = money(p.get("target_sale_price"))
         if not p.get("promotion_link") or not price or (max_usd and price > max_usd):
             continue
