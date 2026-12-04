@@ -4106,6 +4106,58 @@
       "not_before": "2026-12-04T10:50:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-ksp-494720"
+    },
+    {
+      "store": "ksp",
+      "id": "428696",
+      "url": "https://ksp.co.il/web/item/428696",
+      "title": "שולחן טניס פנים מתקפל OLYMPIC דגם 1500",
+      "price": 1090,
+      "was": 0,
+      "desc_he": "משטח MDF בציפוי UV, רגלי מתכת יציבות וגלגלים גדולים עם בלמים. מתקפל לאחסון, וגם חצי מקופל למשחק לבד",
+      "image": "https://img.ksp.co.il/item/428696/b_1.jpg",
+      "not_before": "2026-12-04T13:35:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ksp-428696"
+    },
+    {
+      "store": "ksp",
+      "id": "491912",
+      "url": "https://ksp.co.il/web/item/491912",
+      "title": "טאבלט Acer Iconia Tab A8 בגודל 8 אינץ', 4GB + 128GB, כולל כיסוי Bumper",
+      "price": 599,
+      "was": 0,
+      "desc_he": "טאבלט קל וקומפקטי ללימודים, גלישה ובידור, עם 128GB נפח אחסון וכיסוי מגן באריזה",
+      "image": "https://img.ksp.co.il/item/491912/b_1.jpg",
+      "not_before": "2026-12-04T13:40:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ksp-491912"
+    },
+    {
+      "store": "ksp",
+      "id": "378011",
+      "url": "https://ksp.co.il/web/item/378011",
+      "title": "קונסולת Nintendo Switch 2 בנפח 256GB, מהדורת Mario World, אדום/כחול",
+      "price": 2349,
+      "was": 0,
+      "desc_he": "הדור החדש של הקונסולה ההיברידית, עם Joy-Con משודרגים ותאימות למשחקי Switch הקודמת. אחריות יבואן רשמי",
+      "image": "https://img.ksp.co.il/item/378011/b_1.jpg",
+      "not_before": "2026-12-04T13:45:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ksp-378011"
+    },
+    {
+      "store": "ksp",
+      "id": "512873",
+      "url": "https://ksp.co.il/web/item/512873",
+      "title": "עגלה משולבת טיולון Cybex Mios 3, שחור ספיה עם שלדת כרום חום",
+      "price": 2990,
+      "was": 3990,
+      "desc_he": "שלדת אלומיניום קלה, עריסת שכיבה וטיולון דו-כיווני שמתקפל ביד אחת",
+      "image": "https://img.ksp.co.il/item/512873/b_1.jpg",
+      "not_before": "2026-12-04T13:50:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ksp-512873"
     }
   ],
   "giftbox_alternate": true,
