@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-04": 16
+  "2026-12-04": 17
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -37,6 +37,7 @@
   "B0BPMD7HR2": "2026-11-29T16:01:30.205914+00:00",
   "B0BVLDFF2S": "2026-11-16T11:31:03.848175+00:00",
   "B0C2FNTR64": "2026-11-29T19:16:19.220093+00:00",
+  "B0C2RHN878": "2026-12-04T11:31:01.987749+00:00",
   "B0C4VBPV6F": "2026-12-01T14:16:50.279098+00:00",
   "B0C54VQ5R7": "2026-11-24T14:15:43.283632+00:00",
   "B0C5TZ5DYT": "2026-11-26T19:01:03.236946+00:00",
@@ -411,6 +412,7 @@
   "diy assemble mechanical marble": "2026-11-27T06:45:51.237321+00:00",
   "diy automatic doll machine": "2026-11-22T07:15:50.624225+00:00",
   "diy cartoon animal d": "2026-11-27T07:30:56.615418+00:00",
+  "dkny pants": "2026-12-04T11:31:01.987757+00:00",
   "dodot baby dry": "2026-11-28T14:43:04.654254+00:00",
   "dotwise psi portable outdoor": "2026-11-24T15:01:21.189409+00:00",
   "duracell coppertop aa batteries": "2026-11-19T14:00:59.709488+00:00",
@@ -1739,7 +1741,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T05:20:17.968163+00:00",
- "last_post_at": "2026-12-04T11:15:53.383728+00:00",
+ "last_post_at": "2026-12-04T11:31:01.987385+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2738,15 +2740,6 @@
   },
   {
    "alt": [],
-   "id": "B0CJK2GQ59",
-   "not_before": "2026-12-04T11:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1202-B0CJK2GQ59",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0CJK2GQ59"
-  },
-  {
-   "alt": [],
    "id": "1005007805644286",
    "not_before": "2026-12-04T17:00:00+00:00",
    "note_he": "\ud83d\udd0c \u05d2\u05e8\u05e1\u05d4 \u05e1\u05d9\u05e0\u05d9\u05ea (\u05ea\u05e7\u05e2 \u05e1\u05d9\u05e0\u05d9, \u05e6\u05e8\u05d9\u05da \u05de\u05ea\u05d0\u05dd \u05dc\u05e9\u05e7\u05e2 \u05d9\u05e9\u05e8\u05d0\u05dc\u05d9)",
@@ -3254,6 +3247,7 @@
   "B0CG65PYBV": "2026-11-19T19:30:52.286917+00:00",
   "B0CGVZL1M1": "2026-12-01T08:01:22.529231+00:00",
   "B0CHY7B7LP": "2026-11-20T14:01:00.195964+00:00",
+  "B0CJK2GQ59": "2026-12-04T11:31:01.959542+00:00",
   "B0CJR9493M": "2026-12-01T07:16:09.790337+00:00",
   "B0CL7JYSP5": "2026-11-25T19:01:09.407757+00:00",
   "B0CL7L523F": "2026-11-24T13:34:08.616792+00:00",
@@ -3847,17 +3841,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "car",
   "tech",
   "kids",
   "other",
   "pets",
   "sport",
-  "other"
+  "other",
+  "fashion"
  ],
  "recent_titles": [
-  "\u3010World Premiere\u3011Global Version POCO F9 Ultra Smartphone Snapdragon 8 Elite Gen 5 200MP 6.9\" 185Hz AMOLED display 8050mAh battery",
   "BINNUNE 2.4GHz Wireless Gaming Headset with Mic for PS5 PS4 PC Mac Playstation Bluetooth Gaming Headset with Microphone",
   "Hasbro Gaming Connect 4 Marvel Spider-Man Edition, Strategy Board Game for 2 Players, Ages 6 and Up (Amazon Exclusive)",
   "CamelBak Eddy+ Kids Water Bottle with Bite Valve Straw, Leak\u2011Resistant Easy Sip Design for Everyday Hydration, 14oz",
@@ -3868,7 +3861,8 @@
   "High Quality Magnetic OTT-BOX With Packet Case For IPhone 18 Pro Max 17 Air 16 15 14 Plus 13 Hybrid Dual Layer Armor Back Cover",
   "RC Robot Dog with voice commands, programmable stunts, sings and dances",
   "Retevis 3pcs Walkie Talkie PMR446 License-free Type-C LCD VOX Portable Two Way Radio Long Range For Family Camping Trip Hiking",
-  "adidas FIFA World Cup 26\u2122 Trionda Soccer Ball"
+  "adidas FIFA World Cup 26\u2122 Trionda Soccer Ball",
+  "DKNY Mens Pants - Slim Fit Ultimate Stretch Chinos, 5-Pocket Business Casual Slacks - Work & Travel Pants for Men"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4044,6 +4038,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 6,
- "tg_offset": 260136357
+ "since_ali": 7,
+ "tg_offset": 260136358
 }
