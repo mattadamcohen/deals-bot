@@ -1230,7 +1230,13 @@ def finder_request(state, m, test=False):
     simple = re.sub(r"\b(boy|girl)\b", lambda x: x.group(1) + "s", simple)
     if re.search(r"\bgift\b", simple):
         simple = re.sub(r"\bgift\b", "", simple).strip() + (" toys" if re.search(r"boy|girl|kid|child", simple) else " gift")
-    variants = [query, simple, " ".join(simple.split()[-2:])]
+    variants = [query, simple, " ".join(simple.split()[:2])]
+    words = [w.rstrip("s").replace("'", "") for w in re.findall(r"[a-z']{3,}", simple) if w not in ("room", "home", "kids", "kid")] or \
+            [w.rstrip("s") for w in re.findall(r"[a-z']{3,}", simple)]
+
+    def relevance(p):
+        t = (p.get("product_title") or "").lower()
+        return sum(1 for w in words if w and w in t) / max(1, len(words))
     prods, seen_q = [], set()
     for q in variants:
         q = q.strip()
@@ -1257,9 +1263,11 @@ def finder_request(state, m, test=False):
             continue
         if not ali_ok(p) or int(p.get("lastest_volume") or 0) < 100:
             continue
+        if relevance(p) < (0.5 if len(words) > 1 else 1):
+            continue  # must actually be what they asked for
         good.append(p)
     import math
-    good.sort(key=lambda p: -(money(p.get("evaluate_rate")) * math.log10(10 + int(p.get("lastest_volume") or 0))))
+    good.sort(key=lambda p: (-round(relevance(p), 1), -(money(p.get("evaluate_rate")) * math.log10(10 + int(p.get("lastest_volume") or 0)))))
     top = good[:3]
     who = f"@{user['username']}" if user.get("username") else (user.get("first_name") or "someone")
     if not top:
