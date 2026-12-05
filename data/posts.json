@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B089GYBVSF",
-  "title": "Monopoly Junior: Unicorn Edition Board Game (Amazon Exclusive)",
-  "title_he": "Monopoly Junior: Unicorn Edition משחק לוח (בלעדי לאמזון)",
-  "price": "$17.99",
-  "was": "",
-  "discount": "",
-  "rating": "4.8",
-  "reviews": "9,168",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1761,
-  "image": "https://m.media-amazon.com/images/I/81BbnDxI5SL._AC_SL1500_.jpg",
-  "variant": 172,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1761,
-   1762
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/6511c5d1-2a11-48f4-b1e4-f9fac1f90a0a/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-03T20:31:01.334077+00:00"
- },
- {
   "asin": "B0GBZ1LYGN",
   "title": "Calvin Klein Women's Performance Logo High Rise 7/8 Leggings",
   "title_he": "לוגו ביצועים לנשים של קלווין קליין קלווין קליין חותלות גבוהות 7/8",
@@ -1109,5 +1080,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-05T17:45:50.792387+00:00"
+ },
+ {
+  "asin": "B0FXNS71HM",
+  "title": "Under Armour Women's Rival Fleece Hoodie",
+  "title_he": "Under Armour Women's Rival Fleece Hoodie",
+  "price": "$36.00",
+  "was": "$60.00",
+  "discount": "40%",
+  "rating": "4.7",
+  "reviews": "982",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1817,
+  "image": "https://m.media-amazon.com/images/I/41UoCCoNYML._AC_SL1000_.jpg",
+  "variant": 580,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1817,
+   1818
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/2c376b17-9a77-4b15-9329-5f1fdf637252.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-05T18:01:24.493609+00:00"
  }
 ]
