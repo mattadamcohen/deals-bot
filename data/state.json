@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-05": 22
+  "2026-12-05": 23
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -313,6 +313,7 @@
   "big size building blocks": "2026-11-15T19:15:42.408291+00:00",
   "bigfoot shower curtain": "2026-11-17T18:01:00.469469+00:00",
   "binnune ghz wireless gaming": "2026-12-04T06:47:11.851099+00:00",
+  "biodance": "2026-12-05T20:45:44.291871+00:00",
   "biodance bio-collagen real deep": "2026-11-20T13:01:28.306052+00:00",
   "biodance hydrogel eye patches": "2026-11-20T17:31:34.862466+00:00",
   "bitdo m g wireless": "2026-11-20T19:30:59.986978+00:00",
@@ -1778,7 +1779,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-05T16:03:07.015384+00:00",
- "last_post_at": "2026-12-05T20:30:53.575153+00:00",
+ "last_post_at": "2026-12-05T20:45:44.291589+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 16,
@@ -2786,19 +2787,6 @@
    "sid": "pick-1203-1005007010433260",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005007010433260.html"
-  },
-  {
-   "desc_he": "\u05de\u05e1\u05db\u05d5\u05ea \u05d4\u05d9\u05d3\u05e8\u05d5\u05d2'\u05dc \u05dc\u05dc\u05d7\u05d5\u05ea \u05d5\u05d4\u05d6\u05e0\u05d4, \u05de\u05ea\u05d0\u05d9\u05de\u05d5\u05ea \u05dc\u05db\u05dc \u05e1\u05d5\u05d2\u05d9 \u05d4\u05e2\u05d5\u05e8. \u05de\u05e2\u05dc 250 \u05e0\u05de\u05db\u05e8\u05d5 \u05d1-KSP",
-   "id": "436767",
-   "image": "https://img.ksp.co.il/item/436767/b_1.jpg",
-   "not_before": "2026-12-04T08:20:00+00:00",
-   "over_cap_ok": true,
-   "price": 56,
-   "sid": "pick-ksp-436767",
-   "store": "ksp",
-   "title": "BioDance \u05de\u05d0\u05e8\u05d6 4 \u05de\u05e1\u05db\u05d5\u05ea \u05d1\u05d9\u05d5 \u05e7\u05d5\u05dc\u05d2\u05df \u05d4\u05d9\u05d3\u05e8\u05d5\u05d2'\u05dc \u05dc\u05e4\u05e0\u05d9\u05dd",
-   "url": "https://ksp.co.il/web/item/436767",
-   "was": 64
   },
   {
    "alt": [],
@@ -3921,6 +3909,7 @@
   "ksp-386596": "2026-12-03T13:31:00.786570+00:00",
   "ksp-421956": "2026-12-02T16:15:55.035044+00:00",
   "ksp-431458": "2026-12-02T16:01:08.141244+00:00",
+  "ksp-436767": "2026-12-05T20:45:44.235825+00:00",
   "ksp-441999": "2026-12-03T16:31:01.221258+00:00",
   "ksp-447511": "2026-12-05T20:30:53.528114+00:00",
   "ksp-453663": "2026-12-04T09:00:56.380248+00:00",
@@ -3934,8 +3923,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/drawer organizer",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -3947,17 +3936,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "home",
   "other",
   "kids",
   "fashion",
   "fashion",
   "home",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "DIY Squishy Making Kit, Squishy Maker Kit, Creative Sensory Toy for 5-12",
   "Under Armour Women's Rival Fleece Hoodie",
   "Svbony SV28plus 50/60/70mm Spotting Scope Powerful Zoom Telescope Long Range PORRO Prism Suit Archery Target Shooting Camping",
   "48-180 Colors Dual Tip Brush & Chisel Permanent Art Marker Pens Drawing Supplies Kit for Coloring Illustrations Back to School",
@@ -3968,7 +3956,8 @@
   "Champion Men's Powerblend Pullover Hoodie",
   "Nautica Men's Quarter-Zip Sweater",
   "Space Saving Drawer Pliers Rack Sturdy Tool Organizer Storage Holds Up to Ten Pliers for Toolbox",
-  "\u05de\u05e6\u05dc\u05de\u05d4 \u05d3\u05d9\u05d2\u05d9\u05d8\u05dc\u05d9\u05ea Canon IXY 650 m, \u05e9\u05d7\u05d5\u05e8"
+  "\u05de\u05e6\u05dc\u05de\u05d4 \u05d3\u05d9\u05d2\u05d9\u05d8\u05dc\u05d9\u05ea Canon IXY 650 m, \u05e9\u05d7\u05d5\u05e8",
+  "BioDance \u05de\u05d0\u05e8\u05d6 4 \u05de\u05e1\u05db\u05d5\u05ea \u05d1\u05d9\u05d5 \u05e7\u05d5\u05dc\u05d2\u05df \u05d4\u05d9\u05d3\u05e8\u05d5\u05d2'\u05dc \u05dc\u05e4\u05e0\u05d9\u05dd"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4162,6 +4151,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260136398
 }
