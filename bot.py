@@ -1202,8 +1202,67 @@ def to_english(text):
         return text
 
 
+def amazon_session(state):
+    """An Amazon session delivering to Israel, or None (blocked / location failed)."""
+    if state.get("blocked_until", "") > now().isoformat():
+        return None
+    try:
+        a = Amazon("safari")
+        a.load_cookies()
+        if COOKIES_F.exists() and a.location_is_israel():
+            return a
+        for profile in ("safari", "chrome"):
+            a = Amazon(profile)
+            if a.set_location_israel():
+                a.save_cookies()
+                return a
+    except Exception as e:
+        log(f"  amazon session failed: {e}")
+    return None
+
+
+def finder_amazon(state, queries, words, max_usd, want=2):
+    """Up to `want` relevant Amazon items with a price and free shipping to Israel: [(asin, info)]."""
+    amz = amazon_session(state)
+    if not amz:
+        return []
+    def rel(t):
+        t = t.lower()
+        return sum(1 for w in words if w and w in t) / max(1, len(words))
+    cands = []
+    for q in queries[:2]:
+        try:
+            for asin, title in amz.search_all(q):
+                if asin not in [c[0] for c in cands] and rel(title) >= (0.5 if len(words) > 1 else 1):
+                    cands.append((asin, title))
+        except Exception as e:
+            log(f"  finder amazon search failed ({q}): {e}")
+            break
+        if len(cands) >= 6:
+            break
+    out = []
+    for asin, _ in cands[:6]:
+        try:
+            info = amz.product(asin)
+        except Exception as e:
+            log(f"  finder amazon product failed ({asin}): {e}")
+            break
+        price = money(info.get("price"))
+        if not price or info.get("shipping") in ("paid", "no") or (max_usd and price > max_usd):
+            continue
+        try:
+            if info.get("rating") and float(info["rating"]) < 4.0:
+                continue
+        except ValueError:
+            pass
+        out.append((asin, info))
+        if len(out) >= want:
+            break
+    return out
+
+
 def finder_request(state, m, test=False):
-    """Search AliExpress for what someone asked for and reply with the 3 best options (Matt gets a copy)."""
+    """Search Amazon and AliExpress for what someone asked for and reply with the 3 best options (Matt gets a copy)."""
     user, chat = m.get("from") or {}, (m.get("chat") or {}).get("id")
     text = re.sub(r"^(?:חפש|find)\s*[:：]?\s*", "", (m.get("text") or "").strip(), flags=re.I)[:200]
     if len(text) < 2:
@@ -1268,7 +1327,8 @@ def finder_request(state, m, test=False):
         good.append(p)
     import math
     good.sort(key=lambda p: (-round(relevance(p), 1), -(money(p.get("evaluate_rate")) * math.log10(10 + int(p.get("lastest_volume") or 0)))))
-    top = good[:3]
+    amz_top = finder_amazon(state, [query, simple], words, max_usd) if CONFIG.get("finder_amazon", True) else []
+    top = [("amazon", a) for a in amz_top] + [("ali", p) for p in good[:3 - len(amz_top)]]
     who = f"@{user['username']}" if user.get("username") else (user.get("first_name") or "someone")
     if not top:
         tg("sendMessage", chat_id=chat, text="לא מצאתי כרגע משהו שעומד בסטנדרט שלנו (דירוג גבוה ומשלוח לישראל) 🤔\n"
@@ -1277,21 +1337,27 @@ def finder_request(state, m, test=False):
         return
     tg("sendMessage", chat_id=chat, text=f"🔎 הנה מה שמצאתי בשבילכם: \"{text}\"")
     lines = []
-    for i, p in enumerate(top, 1):
-        info = ali_info(p)
-        try:
-            url = aliexpress.link(f"https://www.aliexpress.com/item/{p['product_id']}.html") or info["link"]
-        except Exception:
-            url = info["link"]
+    for i, (store, p) in enumerate(top, 1):
+        if store == "amazon":
+            asin, info = p
+            url, shop = product_link(asin), "לקנייה באמזון"
+            extra = f"\n{RLM}🚚 משלוח חינם לישראל בהזמנה מעל $49"
+        else:
+            info = ali_info(p)
+            try:
+                url = aliexpress.link(f"https://www.aliexpress.com/item/{p['product_id']}.html") or info["link"]
+            except Exception:
+                url = info["link"]
+            shop, extra = "לקנייה באליאקספרס", ""
         name = to_hebrew(short(info["title"], 70))
         cap = (f"{RLM}{i}. <b>{esc(name)}</b>\n{RLM}💰 {shekels(info['price'])}"
                + (f" · ⭐ {esc(info['rating'])}" if info.get("rating") else "")
                + (f" · נמכרו {esc(info['sold'])}" if info.get("sold") else "")
-               + f"\n{RLM}👉 <a href=\"{esc(url)}\">לקנייה באליאקספרס</a>")
-        r = tg("sendPhoto", chat_id=chat, photo=info["image"], caption=cap, parse_mode="HTML")
+               + extra + f"\n{RLM}👉 <a href=\"{esc(url)}\">{shop}</a>")
+        r = tg("sendPhoto", chat_id=chat, photo=info["image"], caption=cap, parse_mode="HTML") if info.get("image") else {}
         if not r.get("ok"):
             tg("sendMessage", chat_id=chat, text=cap, parse_mode="HTML", disable_web_page_preview="true")
-        lines.append(f"{i}. {info['title'][:60]} {info['price']} ali-{p['product_id']}")
+        lines.append(f"{i}. [{store}] {info['title'][:60]} {info['price']} " + (p[0] if store == "amazon" else f"ali-{p['product_id']}"))
     tg("sendMessage", chat_id=chat, text="🛍️ רוצים עוד? פשוט כתבו חיפוש נוסף. ועוד דילים כל יום בערוץ: t.me/ilamazondeals",
        disable_web_page_preview="true")
     tg_owner(f"🔎 Finder: {who} asked \"{text}\" (searched: {query})\n" + "\n".join(lines))
