@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-05": 19
+  "2026-12-05": 20
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -15,7 +15,7 @@
   "B07WV49Q56": "2026-11-22T12:45:48.707561+00:00",
   "B07YXLS1JR": "2026-12-04T05:01:21.334726+00:00",
   "B07YXMPW1M": "2026-12-05T18:01:24.496068+00:00",
-  "B0846KM4RB": "2026-11-18T19:04:43.016428+00:00",
+  "B0846KM4RB": "2026-12-05T20:01:22.940229+00:00",
   "B089FH359Q": "2026-12-02T18:16:53.947573+00:00",
   "B089GYBVSF": "2026-12-03T20:31:01.336686+00:00",
   "B08HGTC7B1": "2026-12-01T12:46:25.527859+00:00",
@@ -686,7 +686,7 @@
   "native aluminum-free deodorant for": "2026-11-20T14:01:00.195934+00:00",
   "nautica basic crew neck": "2026-11-29T07:01:33.782562+00:00",
   "nautica lightweight sailing jacket": "2026-12-04T12:31:20.820540+00:00",
-  "nautica quarter-zip sweater": "2026-11-18T19:04:43.016436+00:00",
+  "nautica quarter-zip sweater": "2026-12-05T20:01:22.940250+00:00",
   "needoh cloud pleaser slow": "2026-11-22T16:16:26.968771+00:00",
   "needoh fuzz ball smile": "2026-11-23T08:47:00.308445+00:00",
   "needoh halloween christmas squeeze": "2026-11-24T08:02:05.266202+00:00",
@@ -975,9 +975,9 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-brand-fashion-2026-12-04-9",
   "focus-brand-fashion-2026-12-05-17",
   "focus-brand-fashion-2026-12-05-20",
+  "focus-brand-fashion-2026-12-05-22",
   "focus-brand-tech-2026-11-26-15",
   "focus-brand-tech-2026-11-26-20",
   "focus-brand-tech-2026-11-27-10",
@@ -1776,11 +1776,11 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-05T16:03:07.015384+00:00",
- "last_post_at": "2026-12-05T19:46:20.419951+00:00",
+ "last_post_at": "2026-12-05T20:01:22.939992+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 14,
-   "left": 2
+   "left": 3
   }
  },
  "next_category": 12,
@@ -2787,14 +2787,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-04-9",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-04-10",
@@ -3202,6 +3194,14 @@
    "sid": "focus-kitchen-and-home-2026-12-05-21",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-05-22",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3271,6 +3271,7 @@
   "B082PN4X5J": "2026-11-19T06:34:11.167876+00:00",
   "B083JHCCV2": "2026-11-22T09:15:55.313274+00:00",
   "B0846KKHK2": "2026-11-18T19:04:42.905275+00:00",
+  "B0846L1432": "2026-12-05T20:01:22.871464+00:00",
   "B085DV8T75": "2026-12-01T16:34:17.940342+00:00",
   "B086BLQZ5L": "2026-11-14T07:29:50.441732+00:00",
   "B087GMJXMC": "2026-11-22T05:04:10.307317+00:00",
@@ -3964,17 +3965,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "sport",
   "other",
   "kids",
   "home",
   "other",
   "kids",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "Away Toy Story 5 Kids Carry-On Luggage, 19-inch Lightweight Suitcase",
   "YMI Bozcaada Magnetic Travel Backgammon Set, 9.3 in",
   "Padel Racket Set of 2 \u2013 2 Player Paddle Racquet Kit with Bag & 3 Balls \u2013 Lightweight Foam Core for Beginners & Intermediate Players \u2013 Outdoor Padel Paddle Set",
   "DIY Squishy Making Kit, Squishy Maker Kit, Creative Sensory Toy for 5-12",
@@ -3985,7 +3985,8 @@
   "Solar Light Outdoor Super Bright Motion Sensor Solar Strong Power 234LED Garden Wall Lamp IP65 Waterproof 3 Working Mode",
   "REVASRI Golf Laser Rangefinder Type-C Charge 600M/1000M 6X Magnification Monocular Telescope Range Finder for Outdoor Sports",
   "Foldable Kids Sofa Baby Seat Chair Foam Filled Toddler Sleeping Couch Reading Armchair for Reading Relaxing Nursery Bedroom",
-  "Champion Men's Powerblend Pullover Hoodie"
+  "Champion Men's Powerblend Pullover Hoodie",
+  "Nautica Men's Quarter-Zip Sweater"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4179,6 +4180,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 8,
- "tg_offset": 260136395
+ "since_ali": 9,
+ "tg_offset": 260136396
 }
