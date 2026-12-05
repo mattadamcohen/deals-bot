@@ -4663,6 +4663,45 @@
         "waterproof"
       ],
       "avoid": "\\b(kids?|boys?|girls?|toddler|baby|infant|youth|costume|toy|dog|pet)\\b"
+    },
+    {
+      "name": "New Balance shoes",
+      "hours": [],
+      "repost_days": 7,
+      "queries": [
+        "New Balance men's sneakers",
+        "New Balance women's sneakers",
+        "New Balance 574",
+        "New Balance 990",
+        "New Balance 530",
+        "New Balance Fresh Foam running shoes"
+      ],
+      "require_any": [
+        "new balance"
+      ],
+      "avoid": "socks|insole|laces|kids|toddler|little kid|big kid"
+    },
+    {
+      "name": "Brand jeans",
+      "hours": [],
+      "repost_days": 7,
+      "queries": [
+        "Levi's men's 501 jeans",
+        "Levi's men's 511 slim jeans",
+        "Levi's women's jeans",
+        "Wrangler men's jeans",
+        "Lee men's jeans",
+        "Calvin Klein men's jeans",
+        "Tommy Hilfiger men's jeans"
+      ],
+      "require_any": [
+        "levi",
+        "wrangler",
+        "lee ",
+        "calvin klein",
+        "tommy hilfiger"
+      ],
+      "avoid": "shorts|jacket|kids|boys|girls|belt"
     }
   ],
   "caption_style": "short",
