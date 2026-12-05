@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-05": 18
+  "2026-12-05": 19
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -188,6 +188,7 @@
   "B0GZ4TG86H": "2026-12-02T10:31:39.650089+00:00",
   "B0GZ4X49K9": "2026-12-01T07:01:48.640790+00:00",
   "B0GZ4ZDWSC": "2026-12-01T15:01:31.462592+00:00",
+  "B0GZ4ZGGS9": "2026-12-05T19:46:20.420243+00:00",
   "B0GZWZ5T1Z": "2026-12-02T07:16:41.815652+00:00",
   "B0H1RDP1NS": "2026-11-20T17:31:34.862461+00:00",
   "B0H275Q96B": "2026-11-23T07:31:21.099369+00:00",
@@ -351,7 +352,7 @@
   "cerave hydrating cleanser with": "2026-11-18T05:34:41.618305+00:00",
   "champion graphic short sleeve": "2026-12-02T10:31:39.650092+00:00",
   "champion powerblend hoodie": "2026-12-01T07:01:48.640797+00:00",
-  "champion powerblend pullover hoodie": "2026-12-01T15:01:31.462597+00:00",
+  "champion powerblend pullover hoodie": "2026-12-05T19:46:20.420248+00:00",
   "champion reverse weave arena": "2026-11-30T11:16:30.663656+00:00",
   "channel wifi dash cam": "2026-11-28T17:01:05.431219+00:00",
   "cheetah watches for women": "2026-11-29T15:30:53.155294+00:00",
@@ -1775,10 +1776,10 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-05T16:03:07.015384+00:00",
- "last_post_at": "2026-12-05T19:30:55.094378+00:00",
+ "last_post_at": "2026-12-05T19:46:20.419951+00:00",
  "member_log": {
   "2026-12-05": {
-   "joined": 13,
+   "joined": 14,
    "left": 2
   }
  },
@@ -2788,14 +2789,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-04-8",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-04-9",
    "store": "amazon_focus",
    "url": "focus"
@@ -3249,6 +3242,7 @@
   "B0725WFLMB": "2026-11-16T05:34:38.325606+00:00",
   "B074PVTPBW": "2026-11-14T10:36:43.410211+00:00",
   "B0785VXRX2": "2026-11-30T10:01:35.523248+00:00",
+  "B078GL8MD6": "2026-12-05T19:46:20.398575+00:00",
   "B07BHKQ8SM": "2026-11-29T19:31:08.029642+00:00",
   "B07C83SPCP": "2026-11-26T15:01:28.821749+00:00",
   "B07C86Y9XL": "2026-11-17T05:04:10.960401+00:00",
@@ -3970,17 +3964,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "sport",
   "other",
   "kids",
   "home",
   "other",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "8Pcs Matte Black Cocktail Shaker Set Wine Martini Drink Mixer Barware tools Bartending Equipment Bartender Kit for Home Bar",
   "Away Toy Story 5 Kids Carry-On Luggage, 19-inch Lightweight Suitcase",
   "YMI Bozcaada Magnetic Travel Backgammon Set, 9.3 in",
   "Padel Racket Set of 2 \u2013 2 Player Paddle Racquet Kit with Bag & 3 Balls \u2013 Lightweight Foam Core for Beginners & Intermediate Players \u2013 Outdoor Padel Paddle Set",
@@ -3991,7 +3984,8 @@
   "LED Light Up Magic UFO Deformation Flying Saucer Ball Dog Toy Outdoor Interactive Throw Flying Disc Pet Chew Toy Puppy Dogs",
   "Solar Light Outdoor Super Bright Motion Sensor Solar Strong Power 234LED Garden Wall Lamp IP65 Waterproof 3 Working Mode",
   "REVASRI Golf Laser Rangefinder Type-C Charge 600M/1000M 6X Magnification Monocular Telescope Range Finder for Outdoor Sports",
-  "Foldable Kids Sofa Baby Seat Chair Foam Filled Toddler Sleeping Couch Reading Armchair for Reading Relaxing Nursery Bedroom"
+  "Foldable Kids Sofa Baby Seat Chair Foam Filled Toddler Sleeping Couch Reading Armchair for Reading Relaxing Nursery Bedroom",
+  "Champion Men's Powerblend Pullover Hoodie"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4185,6 +4179,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 7,
- "tg_offset": 260136394
+ "since_ali": 8,
+ "tg_offset": 260136395
 }
