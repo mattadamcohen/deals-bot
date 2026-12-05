@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-05": 2
+  "2026-12-05": 3
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -380,6 +380,7 @@
   "columbia thistletown hills short": "2026-11-26T06:01:06.279011+00:00",
   "columbia voodoo falls turbodown": "2026-11-27T07:01:19.516005+00:00",
   "comfier back massager with": "2026-11-26T13:01:07.488118+00:00",
+  "compression packing cube set": "2026-12-05T16:04:42.089818+00:00",
   "controller gaming accessories for": "2026-11-24T08:30:48.600340+00:00",
   "coofandy t shirt short": "2026-11-23T10:15:55.012446+00:00",
   "coospo hw armband heart": "2026-11-22T17:30:56.726454+00:00",
@@ -954,7 +955,6 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-brand-fashion-2026-12-03-9",
   "focus-brand-fashion-2026-12-04-13",
   "focus-brand-fashion-2026-12-04-14",
   "focus-brand-fashion-2026-12-04-17",
@@ -1013,7 +1013,8 @@
   "focus-men-s-brand-fashion-2026-12-03-18",
   "focus-men-s-brand-fashion-2026-12-03-21",
   "focus-men-s-brand-fashion-2026-12-04-11",
-  "focus-men-s-brand-fashion-2026-12-04-12"
+  "focus-men-s-brand-fashion-2026-12-04-12",
+  "focus-men-s-brand-fashion-2026-12-05-18"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1755,7 +1756,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-05T16:03:07.015384+00:00",
- "last_post_at": "2026-12-05T15:46:15.111308+00:00",
+ "last_post_at": "2026-12-05T16:04:42.089691+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2751,14 +2752,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "Brand jeans",
-   "over_cap_ok": true,
-   "sid": "pick-1205-jeans-now",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "alt": [],
    "id": "1005013408734362",
    "not_before": "2026-12-05T08:00:00+00:00",
    "note_he": "\ud83d\udd0c \u05d2\u05e8\u05e1\u05d4 \u05e1\u05d9\u05e0\u05d9\u05ea (\u05ea\u05e7\u05e2 \u05e1\u05d9\u05e0\u05d9, \u05e6\u05e8\u05d9\u05da \u05de\u05ea\u05d0\u05dd \u05dc\u05e9\u05e7\u05e2 \u05d9\u05e9\u05e8\u05d0\u05dc\u05d9)",
@@ -3207,6 +3200,14 @@
    "sid": "focus-kitchen-and-home-2026-12-05-16",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-05-18",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3633,6 +3634,7 @@
   "ali-1005007869625249": "2026-12-01T05:30:55.638223+00:00",
   "ali-1005007901992686": "2026-11-29T12:00:55.723951+00:00",
   "ali-1005007904830534": "2026-11-24T08:45:57.104028+00:00",
+  "ali-1005007937943782": "2026-12-05T16:04:42.016571+00:00",
   "ali-1005007938071478": "2026-11-25T14:30:58.338140+00:00",
   "ali-1005007987706793": "2026-11-21T10:01:04.429315+00:00",
   "ali-1005007987710373": "2026-11-25T10:01:28.657555+00:00",
@@ -3941,7 +3943,7 @@
   "pick",
   "pick",
   "pick",
-  "pick"
+  "aliexpress/travel packing cubes"
  ],
  "recent_groups": [
   "hi",
@@ -3952,17 +3954,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kitchen",
   "kids",
   "other",
   "home",
   "other",
   "tech",
   "tech",
-  "beauty"
+  "beauty",
+  "home"
  ],
  "recent_titles": [
-  "G10 Mini Thumb Camera, lipstick-shaped pocket digital camera with wide-angle lens",
   "Nautica Men's Lightweight Sailing Jacket",
   "120W Turbo Fast Charger for Xiaomi, POCO and Redmi phones",
   "Stereo P47 Wireless Headphone Bluetooth 5.0 Folding Series HIFI Bass Earphone Kid Girl Helmet Gift With Microphone For Cellphone",
@@ -3973,7 +3974,8 @@
   "Columbia Women's Fire Side Reignited Overlay Full Zip",
   "\u30102-Pack\u3011 Smart Tag Bluetooth Tracker, Keys Finder Item Locator SmartTag Up to 2 Year Battery For iPhone Apple Find My (only IOS)",
   "Baseus Qi2.2 25W Car Magnetic Wireless Charger For iPhone 17 16 15 Fast Charging For Samsung Xiaomi Car Phone Holder Cooling Fan",
-  "MIJIA H501 SE High Speed Hair Dryer 62m/s Wind Speed Negative Ion Hair Care 110,000 Rpm Professional Dry 220V CN Version"
+  "MIJIA H501 SE High Speed Hair Dryer 62m/s Wind Speed Negative Ion Hair Care 110,000 Rpm Professional Dry 220V CN Version",
+  "Compression Packing Cube Set Expandable Mesh Travel Bag Luggage Organizers Bag for Trip Home Storage Travel Gear Accessories"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4159,6 +4161,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136377
 }
