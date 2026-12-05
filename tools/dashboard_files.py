@@ -5,6 +5,8 @@ ROOT = Path(__file__).resolve().parent.parent
 d = json.loads((ROOT / "data" / "dashboard.json").read_text())
 o = ROOT / "out" / "dash"; o.mkdir(parents=True, exist_ok=True)
 t, p, a, ig = d["telegram"], d["posts"], d["aliexpress"], d.get("instagram", {})
+kf = ROOT / "data" / "ksp_manual.json"
+ksp = json.loads(kf.read_text()) if kf.exists() else {}
 THEME_HE = {"fashion": "Fashion", "tech": "Tech", "home": "Home & kitchen", "kids": "Kids & toys", "beauty": "Beauty",
             "sports": "Sports & outdoor", "other": "Other"}
 files = {
@@ -15,7 +17,9 @@ files = {
           "referral_links": t["referral_links"], "referral_joins": t["referral_joins"],
           "amz_clicks": d.get("amazon", {}).get("clicks"), "amz_items": d.get("amazon", {}).get("items_ordered"),
           "amz_revenue": d.get("amazon", {}).get("revenue"), "amz_commission": d.get("amazon", {}).get("commission"),
-          "amz_as_of": d.get("amazon", {}).get("as_of"), "updated": d["generated_at"][:16].replace("T", " ") + " UTC"}],
+          "amz_as_of": d.get("amazon", {}).get("as_of"),
+          "ksp_orders": ksp.get("orders"), "ksp_sales": ksp.get("sales"), "ksp_commission": ksp.get("commission"),
+          "ksp_as_of": ksp.get("as_of"), "updated": d["generated_at"][:16].replace("T", " ") + " UTC"}],
  "subs": [{"date": h["date"], "subscribers": h["subs"]} for h in t["subs_history"]],
  "entries": [{"date": k, "entries": v} for k, v in t["entries_by_day"]],
  "posts_daily": [{"date": k, "posts": v} for k, v in p["by_day"]],
