@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-05": 1
+  "2026-12-05": 2
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -650,6 +650,7 @@
   "men business watches fashion": "2026-11-19T15:31:12.228720+00:00",
   "mighty patch hero cosmetics": "2026-11-14T10:36:43.455648+00:00",
   "mijia electric oral irrigator": "2026-11-20T09:30:51.707539+00:00",
+  "mijia h se high": "2026-12-05T15:46:15.111522+00:00",
   "military ww moc leopard": "2026-11-27T05:01:01.180459+00:00",
   "miracase silicone magnetic for": "2026-11-17T17:01:01.958971+00:00",
   "mk new technical classic": "2026-11-24T13:16:21.252130+00:00",
@@ -1754,7 +1755,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T14:46:47.603734+00:00",
- "last_post_at": "2026-12-05T15:30:50.251040+00:00",
+ "last_post_at": "2026-12-05T15:46:15.111308+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2748,16 +2749,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005007805644286",
-   "not_before": "2026-12-04T17:00:00+00:00",
-   "note_he": "\ud83d\udd0c \u05d2\u05e8\u05e1\u05d4 \u05e1\u05d9\u05e0\u05d9\u05ea (\u05ea\u05e7\u05e2 \u05e1\u05d9\u05e0\u05d9, \u05e6\u05e8\u05d9\u05da \u05de\u05ea\u05d0\u05dd \u05dc\u05e9\u05e7\u05e2 \u05d9\u05e9\u05e8\u05d0\u05dc\u05d9)",
-   "over_cap_ok": true,
-   "sid": "pick-1202b-1005007805644286",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005007805644286.html"
-  },
-  {
-   "alt": [],
    "id": "1005013408734362",
    "not_before": "2026-12-05T08:00:00+00:00",
    "note_he": "\ud83d\udd0c \u05d2\u05e8\u05e1\u05d4 \u05e1\u05d9\u05e0\u05d9\u05ea (\u05ea\u05e7\u05e2 \u05e1\u05d9\u05e0\u05d9, \u05e6\u05e8\u05d9\u05da \u05de\u05ea\u05d0\u05dd \u05dc\u05e9\u05e7\u05e2 \u05d9\u05e9\u05e8\u05d0\u05dc\u05d9)",
@@ -3624,6 +3615,7 @@
   "ali-1005007805563822": "2026-11-18T16:01:31.926969+00:00",
   "ali-1005007805565555": "2026-11-16T13:16:21.004996+00:00",
   "ali-1005007805602378": "2026-11-17T18:30:57.032243+00:00",
+  "ali-1005007805644286": "2026-12-05T15:46:15.039939+00:00",
   "ali-1005007805771153": "2026-11-27T12:01:43.422702+00:00",
   "ali-1005007806183543": "2026-11-24T16:46:17.360259+00:00",
   "ali-1005007857255208": "2026-11-24T06:05:46.229490+00:00",
@@ -3936,7 +3928,7 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "aliexpress/precision screwdriver set",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -3950,17 +3942,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "home",
   "kitchen",
   "kids",
   "other",
   "home",
   "other",
   "tech",
-  "tech"
+  "tech",
+  "beauty"
  ],
  "recent_titles": [
-  "DKNY Mens Pants - Slim Fit Ultimate Stretch Chinos, 5-Pocket Business Casual Slacks - Work & Travel Pants for Men",
   "G10 Mini Thumb Camera, lipstick-shaped pocket digital camera with wide-angle lens",
   "Nautica Men's Lightweight Sailing Jacket",
   "120W Turbo Fast Charger for Xiaomi, POCO and Redmi phones",
@@ -3971,7 +3962,8 @@
   "Worx 4V Mini Electrical Screwdriver Set WX242 WX241 WX240 Smart Cordless Electric Screwdrivers USB Rechargeable Hand Drill Tools",
   "Columbia Women's Fire Side Reignited Overlay Full Zip",
   "\u30102-Pack\u3011 Smart Tag Bluetooth Tracker, Keys Finder Item Locator SmartTag Up to 2 Year Battery For iPhone Apple Find My (only IOS)",
-  "Baseus Qi2.2 25W Car Magnetic Wireless Charger For iPhone 17 16 15 Fast Charging For Samsung Xiaomi Car Phone Holder Cooling Fan"
+  "Baseus Qi2.2 25W Car Magnetic Wireless Charger For iPhone 17 16 15 Fast Charging For Samsung Xiaomi Car Phone Holder Cooling Fan",
+  "MIJIA H501 SE High Speed Hair Dryer 62m/s Wind Speed Negative Ion Hair Care 110,000 Rpm Professional Dry 220V CN Version"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4158,5 +4150,5 @@
   "shot-1121-8"
  ],
  "since_ali": 1,
- "tg_offset": 260136372
+ "tg_offset": 260136375
 }
