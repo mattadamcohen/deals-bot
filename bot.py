@@ -1677,7 +1677,8 @@ def pick_details(pick, amz_factory):
         amz = amz_factory()
         if not amz:
             return None
-        fc = next((f for f in all_focus() if f.get("name") == pick.get("id")), CONFIG.get("focus", {}))
+        every = [CONFIG.get("focus") or {}] + list(CONFIG.get("focus_extra", []))  # incl. manual-only lists (hours [])
+        fc = next((f for f in every if f.get("name") == pick.get("id")), CONFIG.get("focus", {}))
         st = load_json(STATE_FILE, {}) if not isinstance(pick.get("_state"), dict) else pick["_state"]
         recent_days = fc.get("repost_days", 14)
         seen = []
