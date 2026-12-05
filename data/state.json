@@ -977,6 +977,9 @@
   "zsus inch portable monitor": "2026-11-16T20:16:54.527996+00:00",
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
+ "finder_limits": {
+  "754199560:2026-12-05": 3
+ },
  "focus_done": [
   "focus-brand-fashion-2026-12-05-17",
   "focus-brand-fashion-2026-12-05-20",
@@ -1782,7 +1785,7 @@
  "last_post_at": "2026-12-05T20:45:44.291589+00:00",
  "member_log": {
   "2026-12-05": {
-   "joined": 18,
+   "joined": 19,
    "left": 3
   }
  },
@@ -4152,5 +4155,5 @@
   "shot-1121-8"
  ],
  "since_ali": 2,
- "tg_offset": 260136400
+ "tg_offset": 260136406
 }
