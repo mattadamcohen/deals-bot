@@ -1,34 +1,5 @@
 [
  {
-  "asin": "B0D8JDPKKS",
-  "title": "Frameo 10.1\" WiFi Digital Picture Frame, 32GB Electronic Photo Frames",
-  "title_he": "Frameo 10.1 אינץ' מסגרת תמונה דיגיטלית WiFi, 32GB מסגרות תמונה אלקטרוניות",
-  "price": "$59.99",
-  "was": "$69.99",
-  "discount": "14%",
-  "rating": "4.6",
-  "reviews": "2,863",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1774,
-  "image": "https://m.media-amazon.com/images/I/81mhPUK4EGL._AC_SL1500_.jpg",
-  "variant": 237,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1774,
-   1775
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/a7c182ba-7b51-4ff0-97b8-7ad78600c8c4/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-04T08:01:52.107349+00:00"
- },
- {
   "asin": "ali-1005005310387519",
   "title": "YOFIDRA 200Bar High Pressure Washer Gun 6 IN 1 Electric Car Wash Water Gun Garden Cleaning Tool for Makita 21V Battery Pins",
   "title_he": "YOFIDRA 200Bar אקדח מכונת שטיפה בלחץ גבוה 6 ב-1 אקדח מים לשטיפת רכב חשמלי אקדח ניקוי גן כלי עבור מקיטה 21V פיני סוללה",
@@ -1119,5 +1090,32 @@
   "category_en": "Home storage",
   "category_he": "אחסון לבית",
   "posted_at": "2026-12-05T20:17:17.795970+00:00"
+ },
+ {
+  "asin": "ksp-447511",
+  "title": "מצלמה דיגיטלית Canon IXY 650 m, שחור",
+  "title_he": "מצלמה דיגיטלית Canon IXY 650 m, שחור",
+  "price": "₪1,139",
+  "was": "",
+  "discount": "",
+  "rating": "",
+  "reviews": "",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1832,
+  "image": "https://img.ksp.co.il/item/447511/b_1.jpg",
+  "variant": 960,
+  "store": "ksp",
+  "link": "https://ksp.co.il/appkey/22544/item/447511",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "img/ksp-447511.jpg",
+  "category_slug": "pick",
+  "category_en": "KSP deal",
+  "category_he": "דיל KSP",
+  "posted_at": "2026-12-05T20:30:53.572851+00:00"
  }
 ]

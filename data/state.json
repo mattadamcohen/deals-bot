@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-05": 21
+  "2026-12-05": 22
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -333,6 +333,7 @@
   "calvin klein performance logo": "2026-12-03T20:46:04.591094+00:00",
   "calvin klein picio monogram": "2026-11-26T20:45:51.242372+00:00",
   "camelbak eddy+ water bottle": "2026-12-04T07:31:07.837392+00:00",
+  "canon ixy m": "2026-12-05T20:30:53.575554+00:00",
   "capacity clothes storage bag": "2026-11-22T15:32:30.042662+00:00",
   "car dvr dash cam": "2026-11-18T08:31:39.245349+00:00",
   "car mirror radio multimedia": "2026-11-20T19:00:59.482341+00:00",
@@ -1777,10 +1778,10 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-05T16:03:07.015384+00:00",
- "last_post_at": "2026-12-05T20:17:17.798180+00:00",
+ "last_post_at": "2026-12-05T20:30:53.575153+00:00",
  "member_log": {
   "2026-12-05": {
-   "joined": 14,
+   "joined": 16,
    "left": 3
   }
  },
@@ -2785,20 +2786,6 @@
    "sid": "pick-1203-1005007010433260",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005007010433260.html"
-  },
-  {
-   "desc_he": "\u05de\u05e6\u05dc\u05de\u05ea \u05db\u05d9\u05e1 \u05d3\u05e7\u05d4 \u05e2\u05dd \u05d6\u05d5\u05dd \u05d0\u05d5\u05e4\u05d8\u05d9 12x, \u05d5\u05d9\u05d3\u05d0\u05d5 Full HD \u05d5\u05e9\u05d9\u05ea\u05d5\u05e3 \u05d1-Wi-Fi \u05d5-NFC",
-   "id": "447511",
-   "image": "https://img.ksp.co.il/item/447511/b_1.jpg",
-   "not_before": "2026-12-04T08:15:00+00:00",
-   "note_he": "\u2139\ufe0f \u05ea\u05e4\u05e8\u05d9\u05d8 \u05d4\u05de\u05e6\u05dc\u05de\u05d4 \u05dc\u05dc\u05d0 \u05e2\u05d1\u05e8\u05d9\u05ea",
-   "over_cap_ok": true,
-   "price": 1139,
-   "sid": "pick-ksp-447511",
-   "store": "ksp",
-   "title": "\u05de\u05e6\u05dc\u05de\u05d4 \u05d3\u05d9\u05d2\u05d9\u05d8\u05dc\u05d9\u05ea Canon IXY 650 m, \u05e9\u05d7\u05d5\u05e8",
-   "url": "https://ksp.co.il/web/item/447511",
-   "was": 0
   },
   {
    "desc_he": "\u05de\u05e1\u05db\u05d5\u05ea \u05d4\u05d9\u05d3\u05e8\u05d5\u05d2'\u05dc \u05dc\u05dc\u05d7\u05d5\u05ea \u05d5\u05d4\u05d6\u05e0\u05d4, \u05de\u05ea\u05d0\u05d9\u05de\u05d5\u05ea \u05dc\u05db\u05dc \u05e1\u05d5\u05d2\u05d9 \u05d4\u05e2\u05d5\u05e8. \u05de\u05e2\u05dc 250 \u05e0\u05de\u05db\u05e8\u05d5 \u05d1-KSP",
@@ -3935,6 +3922,7 @@
   "ksp-421956": "2026-12-02T16:15:55.035044+00:00",
   "ksp-431458": "2026-12-02T16:01:08.141244+00:00",
   "ksp-441999": "2026-12-03T16:31:01.221258+00:00",
+  "ksp-447511": "2026-12-05T20:30:53.528114+00:00",
   "ksp-453663": "2026-12-04T09:00:56.380248+00:00",
   "ksp-478349": "2026-12-03T10:31:32.158416+00:00",
   "ksp-488401": "2026-12-02T17:30:50.812559+00:00",
@@ -3947,8 +3935,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/drawer organizer"
+  "aliexpress/drawer organizer",
+  "pick"
  ],
  "recent_groups": [
   "hi",
@@ -3959,17 +3947,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "kids",
   "home",
   "other",
   "kids",
   "fashion",
   "fashion",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "Padel Racket Set of 2 \u2013 2 Player Paddle Racquet Kit with Bag & 3 Balls \u2013 Lightweight Foam Core for Beginners & Intermediate Players \u2013 Outdoor Padel Paddle Set",
   "DIY Squishy Making Kit, Squishy Maker Kit, Creative Sensory Toy for 5-12",
   "Under Armour Women's Rival Fleece Hoodie",
   "Svbony SV28plus 50/60/70mm Spotting Scope Powerful Zoom Telescope Long Range PORRO Prism Suit Archery Target Shooting Camping",
@@ -3980,7 +3967,8 @@
   "Foldable Kids Sofa Baby Seat Chair Foam Filled Toddler Sleeping Couch Reading Armchair for Reading Relaxing Nursery Bedroom",
   "Champion Men's Powerblend Pullover Hoodie",
   "Nautica Men's Quarter-Zip Sweater",
-  "Space Saving Drawer Pliers Rack Sturdy Tool Organizer Storage Holds Up to Ten Pliers for Toolbox"
+  "Space Saving Drawer Pliers Rack Sturdy Tool Organizer Storage Holds Up to Ten Pliers for Toolbox",
+  "\u05de\u05e6\u05dc\u05de\u05d4 \u05d3\u05d9\u05d2\u05d9\u05d8\u05dc\u05d9\u05ea Canon IXY 650 m, \u05e9\u05d7\u05d5\u05e8"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4174,6 +4162,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136396
+ "since_ali": 1,
+ "tg_offset": 260136398
 }
