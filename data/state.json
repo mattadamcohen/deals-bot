@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-05": 12
+  "2026-12-05": 13
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -843,6 +843,7 @@
   "succebuy in- wi-fi weather": "2026-11-21T07:01:01.406269+00:00",
   "suction cup toy": "2026-11-29T07:15:47.813905+00:00",
   "supfine magnetic for iphone": "2026-11-23T09:34:52.107223+00:00",
+  "svbony sv plus spotting": "2026-12-05T18:16:00.659868+00:00",
   "szuk cordless handheld car": "2026-11-23T05:00:55.556931+00:00",
   "t shirts soft cotton": "2026-11-21T10:30:52.763992+00:00",
   "taba squishy cheese cube": "2026-11-25T18:01:06.925470+00:00",
@@ -1769,10 +1770,10 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-05T16:03:07.015384+00:00",
- "last_post_at": "2026-12-05T18:01:24.495694+00:00",
+ "last_post_at": "2026-12-05T18:16:00.659490+00:00",
  "member_log": {
   "2026-12-05": {
-   "joined": 8,
+   "joined": 10,
    "left": 2
   }
  },
@@ -2777,16 +2778,6 @@
    "sid": "pick-1203-1005007010433260",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005007010433260.html"
-  },
-  {
-   "alt": [],
-   "id": "32822174868",
-   "not_before": "2026-12-04T10:00:00+00:00",
-   "note_he": "\ud83d\udd2d \u05d4\u05de\u05d7\u05d9\u05e8 \u05de\u05e9\u05ea\u05e0\u05d4 \u05dc\u05e4\u05d9 \u05d4\u05d2\u05d5\u05d3\u05dc (50/60/70 \u05de\"\u05de)",
-   "over_cap_ok": true,
-   "sid": "pick-1203-32822174868",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/32822174868.html"
   },
   {
    "alt": [],
@@ -3965,6 +3956,7 @@
   "ali-1005013525500084": "2026-11-19T17:30:51.321754+00:00",
   "ali-1005013547461208": "2026-11-21T17:30:54.319219+00:00",
   "ali-1005013580073078": "2026-12-03T18:30:58.788428+00:00",
+  "ali-32822174868": "2026-12-05T18:16:00.574364+00:00",
   "ali-32835019753": "2026-11-17T14:01:29.414213+00:00",
   "ali-32863704575": "2026-11-17T07:31:35.264773+00:00",
   "ali-32878557142": "2026-11-18T11:01:29.110017+00:00",
@@ -3998,17 +3990,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "other",
   "kids",
   "other",
   "fashion",
   "kids",
-  "fashion"
+  "fashion",
+  "sport"
  ],
  "recent_titles": [
-  "Baseus Qi2.2 25W Car Magnetic Wireless Charger For iPhone 17 16 15 Fast Charging For Samsung Xiaomi Car Phone Holder Cooling Fan",
   "MIJIA H501 SE High Speed Hair Dryer 62m/s Wind Speed Negative Ion Hair Care 110,000 Rpm Professional Dry 220V CN Version",
   "Compression Packing Cube Set Expandable Mesh Travel Bag Luggage Organizers Bag for Trip Home Storage Travel Gear Accessories",
   "New Balance Men's 574 V3 Sneakers",
@@ -4019,7 +4010,8 @@
   "YMI Bozcaada Magnetic Travel Backgammon Set, 9.3 in",
   "Padel Racket Set of 2 \u2013 2 Player Paddle Racquet Kit with Bag & 3 Balls \u2013 Lightweight Foam Core for Beginners & Intermediate Players \u2013 Outdoor Padel Paddle Set",
   "DIY Squishy Making Kit, Squishy Maker Kit, Creative Sensory Toy for 5-12",
-  "Under Armour Women's Rival Fleece Hoodie"
+  "Under Armour Women's Rival Fleece Hoodie",
+  "Svbony SV28plus 50/60/70mm Spotting Scope Powerful Zoom Telescope Long Range PORRO Prism Suit Archery Target Shooting Camping"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4214,5 +4206,5 @@
   "shot-1121-8"
  ],
  "since_ali": 7,
- "tg_offset": 260136389
+ "tg_offset": 260136391
 }
