@@ -515,13 +515,14 @@
  "amazon": {
   "connected": false,
   "note": "Amazon Associates has no reporting API for this account; numbers are entered by hand.",
-  "source": "Amazon Associates report screenshot sent by Matt (Dec 4)",
-  "clicks": 173,
-  "items_ordered": 3,
-  "items_shipped": 1,
-  "revenue": 57.93,
-  "commission_rate": 0.04,
-  "commission": 2.32,
-  "as_of": "2026-12-04"
+  "source": "Amazon Associates earnings report, Nov 5 - Dec 4 2026 (read from Associates Central, Dec 5)",
+  "clicks": 185,
+  "items_ordered": 4,
+  "items_shipped": 4,
+  "revenue": 117.3,
+  "commission_rate": 0.0372,
+  "commission": 4.36,
+  "as_of": "2026-12-04",
+  "items_returned": 0
  }
 }
