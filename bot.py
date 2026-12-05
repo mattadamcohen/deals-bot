@@ -1313,6 +1313,7 @@ def inbox(state):
     for u in r.get("result", []):
         state["tg_offset"] = u["update_id"] + 1
         if u.get("chat_member"):
+            track_members(state, u["chat_member"])
             giveaway_join(state, u["chat_member"])
             continue
         m = u.get("message") or {}
@@ -1455,6 +1456,19 @@ def giveaway_status(state, m):
         f"🎟️ יש לך {n} כרטיסים בהגרלה (מתוך 11 אפשריים)\n"
         f"👥 חברים שהצטרפו דרכך: {n - 1}\n\n"
         f"כל חבר שמצטרף דרך הקישור האישי שלך = עוד כרטיס 🎁\n👉 {link}"))
+
+
+def track_members(state, cm):
+    """Count channel joins and leaves per Israel day (Matt, Dec 5). Telegram only reports these to admins' bots."""
+    new = (cm.get("new_chat_member") or {}).get("status")
+    old = (cm.get("old_chat_member") or {}).get("status")
+    inside = ("member", "administrator", "creator", "restricted")
+    kind = "joined" if new in inside and old not in inside else "left" if old in inside and new not in inside else ""
+    if kind:
+        day = israel_now().date().isoformat()
+        d = state.setdefault("member_log", {}).setdefault(day, {"joined": 0, "left": 0})
+        d[kind] += 1
+        state["member_log"] = dict(sorted(state["member_log"].items())[-90:])
 
 
 def giveaway_join(state, cm):
