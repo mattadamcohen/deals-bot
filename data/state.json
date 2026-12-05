@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-04": 27
+  "2026-12-05": 1
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -289,6 +289,7 @@
   "baseus mc pro ear": "2026-11-27T15:45:58.718298+00:00",
   "baseus picogo pro ah": "2026-12-02T18:46:20.744481+00:00",
   "baseus qi magnetic power": "2026-11-29T08:45:49.716590+00:00",
+  "baseus qi w car": "2026-12-05T15:30:50.251260+00:00",
   "baseus security b outdoor": "2026-11-16T12:07:54.639367+00:00",
   "baseus w power bank": "2026-11-24T16:01:32.500546+00:00",
   "bath bombs for with": "2026-11-26T18:33:59.350521+00:00",
@@ -952,14 +953,13 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "focus_done": [
-  "focus-brand-fashion-2026-12-03-22",
-  "focus-brand-fashion-2026-12-03-8",
   "focus-brand-fashion-2026-12-03-9",
   "focus-brand-fashion-2026-12-04-13",
   "focus-brand-fashion-2026-12-04-14",
   "focus-brand-fashion-2026-12-04-17",
   "focus-brand-fashion-2026-12-04-8",
   "focus-brand-fashion-2026-12-04-9",
+  "focus-brand-fashion-2026-12-05-17",
   "focus-brand-tech-2026-11-26-15",
   "focus-brand-tech-2026-11-26-20",
   "focus-brand-tech-2026-11-27-10",
@@ -999,6 +999,7 @@
   "focus-kitchen-and-home-2026-12-03-21",
   "focus-kitchen-and-home-2026-12-04-11",
   "focus-kitchen-and-home-2026-12-04-16",
+  "focus-kitchen-and-home-2026-12-05-16",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1753,7 +1754,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-04T14:46:47.603734+00:00",
- "last_post_at": "2026-12-04T15:15:54.272033+00:00",
+ "last_post_at": "2026-12-05T15:30:50.251040+00:00",
  "next_category": 12,
  "not_free": {
   "1338603450": "2026-11-26T06:34:06.121616+00:00",
@@ -2747,15 +2748,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005008285607100",
-   "not_before": "2026-12-04T15:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1201d-1005008285607100",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005008285607100.html"
-  },
-  {
-   "alt": [],
    "id": "1005007805644286",
    "not_before": "2026-12-04T17:00:00+00:00",
    "note_he": "\ud83d\udd0c \u05d2\u05e8\u05e1\u05d4 \u05e1\u05d9\u05e0\u05d9\u05ea (\u05ea\u05e7\u05e2 \u05e1\u05d9\u05e0\u05d9, \u05e6\u05e8\u05d9\u05da \u05de\u05ea\u05d0\u05dd \u05dc\u05e9\u05e7\u05e2 \u05d9\u05e9\u05e8\u05d0\u05dc\u05d9)",
@@ -3178,6 +3170,40 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-04-17",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "1005006656931458",
+   "not_before": "2026-12-05T15:45:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1205-1005006656931458",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c37foehT"
+  },
+  {
+   "alt": [],
+   "id": "1005009588145624",
+   "not_before": "2026-12-05T16:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1205-1005009588145624",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c2yKu0Yt"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-05-17",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-05-16",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3617,6 +3643,7 @@
   "ali-1005008159200887": "2026-12-02T17:46:56.141065+00:00",
   "ali-1005008175176270": "2026-12-03T09:01:00.538707+00:00",
   "ali-1005008226452050": "2026-11-21T05:31:25.446745+00:00",
+  "ali-1005008285607100": "2026-12-05T15:30:50.165268+00:00",
   "ali-1005008299487606": "2026-12-01T12:30:59.471051+00:00",
   "ali-1005008352874066": "2026-11-27T14:31:00.338732+00:00",
   "ali-1005008372564723": "2026-11-22T18:01:10.891697+00:00",
@@ -3909,8 +3936,8 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/precision screwdriver set",
+  "pick",
   "pick",
   "pick"
  ],
@@ -3923,17 +3950,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "kitchen",
   "kids",
   "other",
   "home",
   "other",
+  "tech",
   "tech"
  ],
  "recent_titles": [
-  "adidas FIFA World Cup 26\u2122 Trionda Soccer Ball",
   "DKNY Mens Pants - Slim Fit Ultimate Stretch Chinos, 5-Pocket Business Casual Slacks - Work & Travel Pants for Men",
   "G10 Mini Thumb Camera, lipstick-shaped pocket digital camera with wide-angle lens",
   "Nautica Men's Lightweight Sailing Jacket",
@@ -3944,7 +3970,8 @@
   "\u05e4\u05dc\u05e1 \u05dc\u05d9\u05d9\u05d6\u05e8 \u05e7\u05d5\u05d5\u05d9 \u05d0\u05d3\u05d5\u05dd Kapro Prolaser Plus 872R",
   "Worx 4V Mini Electrical Screwdriver Set WX242 WX241 WX240 Smart Cordless Electric Screwdrivers USB Rechargeable Hand Drill Tools",
   "Columbia Women's Fire Side Reignited Overlay Full Zip",
-  "\u30102-Pack\u3011 Smart Tag Bluetooth Tracker, Keys Finder Item Locator SmartTag Up to 2 Year Battery For iPhone Apple Find My (only IOS)"
+  "\u30102-Pack\u3011 Smart Tag Bluetooth Tracker, Keys Finder Item Locator SmartTag Up to 2 Year Battery For iPhone Apple Find My (only IOS)",
+  "Baseus Qi2.2 25W Car Magnetic Wireless Charger For iPhone 17 16 15 Fast Charging For Samsung Xiaomi Car Phone Holder Cooling Fan"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4059,6 +4086,8 @@
   "pick-1204-B0CYTK3DXR",
   "pick-1204-B0F7MJN497",
   "pick-1204-B0FYJ1FJF6",
+  "pick-1205-1005006656931458",
+  "pick-1205-1005009588145624",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
