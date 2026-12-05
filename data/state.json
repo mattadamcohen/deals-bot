@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-05": 9
+  "2026-12-05": 10
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -215,6 +215,7 @@
   "B0HDYQXT81": "2026-11-23T08:15:54.292655+00:00",
   "B0HFK98KBK": "2026-11-23T08:31:07.196747+00:00",
   "B0HG3RVZLW": "2026-11-20T18:01:21.598106+00:00",
+  "B0HHGV523Z": "2026-12-05T17:30:56.330902+00:00",
   "B0HHK9HHPD": "2026-11-19T13:00:58.397236+00:00",
   "B0HHSBF35P": "2026-12-02T18:46:20.744475+00:00",
   "B0HJ23SWJZ": "2026-12-04T08:01:52.109423+00:00",
@@ -725,6 +726,7 @@
   "oyifan fashion belt genuine": "2026-11-26T15:45:59.870017+00:00",
   "oyifan men belt genuine": "2026-11-24T07:15:44.445286+00:00",
   "pack smart tag bluetooth": "2026-12-04T15:15:54.272248+00:00",
+  "padel racket set of": "2026-12-05T17:30:56.330910+00:00",
   "paiviroku in- car jump": "2026-12-03T07:01:09.286824+00:00",
   "papers trays notebook stand": "2026-11-30T13:31:05.134081+00:00",
   "password cracking board game": "2026-11-29T12:45:53.540532+00:00",
@@ -1764,10 +1766,10 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-05T16:03:07.015384+00:00",
- "last_post_at": "2026-12-05T17:15:54.916087+00:00",
+ "last_post_at": "2026-12-05T17:30:56.330510+00:00",
  "member_log": {
   "2026-12-05": {
-   "joined": 4,
+   "joined": 5,
    "left": 1
   }
  },
@@ -2766,15 +2768,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B0G2QPHF9Z",
-   "not_before": "2026-12-04T19:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1203b-B0G2QPHF9Z",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0G2QPHF9Z"
-  },
-  {
-   "alt": [],
    "id": "1005007010433260",
    "not_before": "2026-12-06T09:00:00+00:00",
    "over_cap_ok": true,
@@ -3428,6 +3421,7 @@
   "B0FYJ1FJF6": "2026-12-04T14:48:58.179819+00:00",
   "B0FYMN9QWG": "2026-11-23T06:15:47.029993+00:00",
   "B0G1VBDXYF": "2026-11-30T12:05:04.265542+00:00",
+  "B0G2QPHF9Z": "2026-12-05T17:30:56.293269+00:00",
   "B0G545MLV3": "2026-11-23T10:15:54.971116+00:00",
   "B0G5S4Z7GX": "2026-11-27T14:01:09.249569+00:00",
   "B0G5WBGTWK": "2026-11-27T10:30:55.311012+00:00",
@@ -3945,17 +3939,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "beauty",
   "home",
   "fashion",
   "fashion",
   "home",
   "other",
   "kids",
-  "other"
+  "other",
+  "fashion"
  ],
  "recent_titles": [
-  "Worx 4V Mini Electrical Screwdriver Set WX242 WX241 WX240 Smart Cordless Electric Screwdrivers USB Rechargeable Hand Drill Tools",
   "Columbia Women's Fire Side Reignited Overlay Full Zip",
   "\u30102-Pack\u3011 Smart Tag Bluetooth Tracker, Keys Finder Item Locator SmartTag Up to 2 Year Battery For iPhone Apple Find My (only IOS)",
   "Baseus Qi2.2 25W Car Magnetic Wireless Charger For iPhone 17 16 15 Fast Charging For Samsung Xiaomi Car Phone Holder Cooling Fan",
@@ -3966,7 +3959,8 @@
   "MIJIA Mite Remover 2 For Home Bed Quilt UV Sterilization Disinfection Vacuum Cleaners 12kPa cyclone Suction\uff08Chinese version\uff09220V",
   "8Pcs Matte Black Cocktail Shaker Set Wine Martini Drink Mixer Barware tools Bartending Equipment Bartender Kit for Home Bar",
   "Away Toy Story 5 Kids Carry-On Luggage, 19-inch Lightweight Suitcase",
-  "YMI Bozcaada Magnetic Travel Backgammon Set, 9.3 in"
+  "YMI Bozcaada Magnetic Travel Backgammon Set, 9.3 in",
+  "Padel Racket Set of 2 \u2013 2 Player Paddle Racquet Kit with Bag & 3 Balls \u2013 Lightweight Foam Core for Beginners & Intermediate Players \u2013 Outdoor Padel Paddle Set"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4154,6 +4148,6 @@
   "pick-1205-nb-now2",
   "pick-1205-jeans-now2"
  ],
- "since_ali": 4,
- "tg_offset": 260136384
+ "since_ali": 5,
+ "tg_offset": 260136385
 }
