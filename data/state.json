@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 15
+  "2026-12-06": 16
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -26,7 +26,7 @@
   "B09JFMBWJX": "2026-11-23T14:05:33.168573+00:00",
   "B09QT4DRMB": "2026-11-26T15:01:28.855389+00:00",
   "B09S19H7SP": "2026-12-04T07:05:39.881595+00:00",
-  "B09SXLKFPH": "2026-11-26T11:31:29.677536+00:00",
+  "B09SXLKFPH": "2026-12-06T10:01:18.080144+00:00",
   "B09X1VJFF2": "2026-11-27T12:31:05.417582+00:00",
   "B09X21BH3P": "2026-12-02T08:16:46.550102+00:00",
   "B09XB4SHTB": "2026-11-26T06:01:06.279002+00:00",
@@ -886,7 +886,7 @@
   "thuram outdoor tactical bag": "2026-12-02T17:46:56.639388+00:00",
   "timemore basic mirror pour": "2026-11-23T17:46:20.002492+00:00",
   "tnce tuya wifi zigbee": "2026-11-27T07:15:48.525966+00:00",
-  "tommy hilfiger classic zip": "2026-11-26T11:31:29.677543+00:00",
+  "tommy hilfiger classic zip": "2026-12-06T10:01:18.080150+00:00",
   "tommy hilfiger down alternative": "2026-12-01T20:16:07.802317+00:00",
   "tommy hilfiger long sleeve": "2026-12-06T06:39:06.530272+00:00",
   "tommy hilfiger ultra loft": "2026-11-29T16:01:30.205919+00:00",
@@ -998,7 +998,6 @@
   "742752145:2026-12-06": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-11-26-15",
   "focus-brand-tech-2026-11-26-20",
   "focus-brand-tech-2026-11-27-10",
   "focus-brand-tech-2026-11-27-15",
@@ -1057,7 +1056,8 @@
   "focus-men-s-brand-fashion-2026-12-04-12",
   "focus-men-s-brand-fashion-2026-12-05-18",
   "focus-men-s-brand-fashion-2026-12-05-21",
-  "focus-men-s-brand-fashion-2026-12-06-11"
+  "focus-men-s-brand-fashion-2026-12-06-11",
+  "focus-men-s-brand-fashion-2026-12-06-12"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1799,7 +1799,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T05:20:59.574646+00:00",
- "last_post_at": "2026-12-06T09:31:15.016526+00:00",
+ "last_post_at": "2026-12-06T10:01:18.079892+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2809,14 +2809,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-04-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "coupon",
    "over_cap_ok": true,
    "sid": "coupon-deal-2026-12-04-14",
@@ -3122,6 +3114,14 @@
    "sid": "focus-kitchen-and-home-2026-12-06-11",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-06-12",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3152,7 +3152,7 @@
   "B01HHRDXWK": "2026-12-01T19:45:48.328317+00:00",
   "B01HIUTCW6": "2026-12-01T15:01:31.405434+00:00",
   "B01KNM3AFQ": "2026-11-17T06:01:17.335441+00:00",
-  "B01KWHW2CE": "2026-11-26T11:31:29.657207+00:00",
+  "B01KWHW2CE": "2026-12-06T10:01:18.017082+00:00",
   "B01M0AGUPO": "2026-11-16T12:46:27.773496+00:00",
   "B01M16WBW1": "2026-11-26T17:05:06.625425+00:00",
   "B01MSSDEPK": "2026-11-18T05:34:41.583845+00:00",
@@ -3903,17 +3903,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kitchen",
   "other",
   "tech",
   "home",
   "other",
   "other",
   "car",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "adidas Unisex-Adult Samba Indoor Sneakers",
   "\u05d8\u05dc\u05d5\u05d5\u05d9\u05d6\u05d9\u05d4 \u05d7\u05db\u05de\u05d4 40 \u05d0\u05d9\u05e0\u05e5' TCL S5K FHD QLED \u05e2\u05dd Google TV",
   "Tommy Hilfiger Men's Long Sleeve Oxford Shirts in Regular Fit, Men's Button Down Shirts, Also Available in Big and Tall",
   "\u05e1\u05d8 3 \u05de\u05d6\u05d5\u05d5\u05d3\u05d5\u05ea \u05e7\u05e9\u05d9\u05d7\u05d5\u05ea Swiss Voyager Berlin (20+25+30 \u05d0\u05d9\u05e0\u05e5'), \u05e9\u05de\u05e4\u05e0\u05d9\u05d4",
@@ -3924,7 +3923,8 @@
   "\u05e2\u05e8\u05db\u05ea 6 \u05e1\u05db\u05d9\u05e0\u05d9\u05dd Ninja K32006 \u05e2\u05dd \u05de\u05e2\u05de\u05d3 \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d5\u05d1\u05e0\u05d4",
   "\u05de\u05db\u05d5\u05e0\u05ea \u05d1\u05e8\u05d3 \u05d5\u05de\u05e9\u05e7\u05d0\u05d5\u05ea \u05e7\u05e4\u05d5\u05d0\u05d9\u05dd Neovix NV-A02C, 1.5 \u05dc\u05d9\u05d8\u05e8",
   "LEIBOO Wireless Car Air Compressor Air Pump Electric Tire Inflator Pump for Motorcycle Bicycle AUTO Tyre with Digital Display",
-  "Fossil Women's Watch, Raquel Quartz Stainless Steel Watch for Women"
+  "Fossil Women's Watch, Raquel Quartz Stainless Steel Watch for Women",
+  "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4122,6 +4122,6 @@
   "pick-1206-il-1005013562273432",
   "pick-1206-il-1005013470856438"
  ],
- "since_ali": 9,
+ "since_ali": 10,
  "tg_offset": 260136424
 }

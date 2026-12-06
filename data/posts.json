@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0FYJ1FJF6",
-  "title": "Columbia Women's Fire Side Reignited Overlay Full Zip",
-  "title_he": "Columbia Women's Fire Side Regnited Overlay Full Zip",
-  "price": "$65.71",
-  "was": "$100.00",
-  "discount": "34%",
-  "rating": "4.5",
-  "reviews": "8",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1799,
-  "image": "https://m.media-amazon.com/images/I/71G5IUHOQTL._AC_SL1500_.jpg",
-  "variant": 358,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1799,
-   1800
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/b3d356b6-5f6e-4235-90e0-1dd6e77cf095/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-04T14:48:58.259496+00:00"
- },
- {
   "asin": "ali-1005009384400767",
   "title": "【2-Pack】 Smart Tag Bluetooth Tracker, Keys Finder Item Locator SmartTag Up to 2 Year Battery For iPhone Apple Find My (only IOS)",
   "title_he": "【2 חבילות】 Smart Tag Bluetooth Tracker, Keys Finder איתור פריטים SmartTag עד שנתיים סוללה עבור iPhone Apple Find My (רק IOS)",
@@ -1117,5 +1087,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-06T09:31:15.014456+00:00"
+ },
+ {
+  "asin": "B01KWHW2CE",
+  "title": "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
+  "title_he": "טומי הילפיגר ז'קט פליסה פולארי קלאסי עם רוכסן לגברים",
+  "price": "$49.38",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "8,130",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1855,
+  "image": "https://m.media-amazon.com/images/I/81rETb9793L._AC_SL1500_.jpg",
+  "variant": 234,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1855,
+   1856
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/be56f7d5-8e7a-48fd-9de6-c16fb429c76a/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-06T10:01:18.078374+00:00"
  }
 ]
