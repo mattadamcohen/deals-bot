@@ -1,32 +1,5 @@
 [
  {
-  "asin": "B0GWRR3V9R",
-  "title": "Away Toy Story 5 Kids Carry-On Luggage, 19-inch Lightweight Suitcase",
-  "title_he": "Away Toy Story 5 מטען נשיאה לילדים, מזוודה קלת משקל בגודל 19 אינץ'",
-  "price": "$278.00",
-  "was": "",
-  "discount": "",
-  "rating": "5.0",
-  "reviews": "32",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1810,
-  "image": "https://m.media-amazon.com/images/I/618p4+xo+9L._AC_SL1500_.jpg",
-  "variant": 164,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-05T17:01:05.979961+00:00"
- },
- {
   "asin": "B0989FZ3N6",
   "title": "YMI Bozcaada Magnetic Travel Backgammon Set, 9.3 in",
   "title_he": "ערכת שש-בש לנסיעות מגנטי של YMI Bozcaada, 9.3 אינץ'",
@@ -1135,5 +1108,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-06T13:01:09.306448+00:00"
+ },
+ {
+  "asin": "B0C7LK7N4G",
+  "title": "Lee Men's All Purpose Classic Fit Long Sleeve Shirt",
+  "title_he": "חולצת שרוולים ארוכים בהתאמה קלאסית לגברים לכל מטרה לגברים",
+  "price": "$32.20",
+  "was": "",
+  "discount": "",
+  "rating": "4.5",
+  "reviews": "704",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1872,
+  "image": "https://m.media-amazon.com/images/I/71NzVEOMJZL._AC_SL1500_.jpg",
+  "variant": 148,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1872,
+   1873
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d4ce3175-5a38-42e7-b080-9590575b6934/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-06T13:15:54.240585+00:00"
  }
 ]
