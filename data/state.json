@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 18
+  "2026-12-06": 19
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -126,6 +126,7 @@
   "B0FDX9T6DF": "2026-11-26T10:45:57.114796+00:00",
   "B0FFTNDVLH": "2026-12-03T10:16:35.533754+00:00",
   "B0FG22LPQN": "2026-11-16T16:01:02.943620+00:00",
+  "B0FH1MTM2X": "2026-12-06T11:31:27.480120+00:00",
   "B0FH21JLRJ": "2026-11-29T14:31:08.775014+00:00",
   "B0FHSQT1QS": "2026-11-22T08:15:43.912262+00:00",
   "B0FKWK2ZT8": "2026-11-30T11:16:30.663649+00:00",
@@ -306,6 +307,7 @@
   "baseus qi w car": "2026-12-05T15:30:50.251260+00:00",
   "baseus security b outdoor": "2026-11-16T12:07:54.639367+00:00",
   "baseus w power bank": "2026-11-24T16:01:32.500546+00:00",
+  "baseus w usb c": "2026-12-06T11:31:27.480126+00:00",
   "bath bombs for with": "2026-11-26T18:33:59.350521+00:00",
   "beach sand play water": "2026-12-01T11:49:15.830287+00:00",
   "beard trimmer for men": "2026-11-19T18:01:09.178097+00:00",
@@ -1802,7 +1804,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T05:20:59.574646+00:00",
- "last_post_at": "2026-12-06T11:01:41.548113+00:00",
+ "last_post_at": "2026-12-06T11:31:27.479703+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2810,14 +2812,6 @@
  },
  "pick_queue": [
   {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-04-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "desc_he": "\u05de\u05e9\u05d8\u05d7 MDF \u05d1\u05e6\u05d9\u05e4\u05d5\u05d9 UV, \u05e8\u05d2\u05dc\u05d9 \u05de\u05ea\u05db\u05ea \u05d9\u05e6\u05d9\u05d1\u05d5\u05ea \u05d5\u05d2\u05dc\u05d2\u05dc\u05d9\u05dd \u05d2\u05d3\u05d5\u05dc\u05d9\u05dd \u05e2\u05dd \u05d1\u05dc\u05de\u05d9\u05dd. \u05de\u05ea\u05e7\u05e4\u05dc \u05dc\u05d0\u05d7\u05e1\u05d5\u05df, \u05d5\u05d2\u05dd \u05d7\u05e6\u05d9 \u05de\u05e7\u05d5\u05e4\u05dc \u05dc\u05de\u05e9\u05d7\u05e7 \u05dc\u05d1\u05d3",
    "id": "428696",
    "image": "https://img.ksp.co.il/item/428696/b_1.jpg",
@@ -3337,6 +3331,7 @@
   "B0F9SW7V12": "2026-11-30T16:09:52.086965+00:00",
   "B0F9ZWSXW3": "2026-12-03T12:01:36.751903+00:00",
   "B0FBGR7Z6K": "2026-11-17T11:00:51.987332+00:00",
+  "B0FBWXH36X": "2026-12-06T11:31:27.367789+00:00",
   "B0FCHQ65TK": "2026-11-26T20:45:51.183367+00:00",
   "B0FCY7L7SZ": "2026-11-26T13:30:55.946273+00:00",
   "B0FDH82B2B": "2026-12-03T10:16:35.506836+00:00",
@@ -3895,8 +3890,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/glass food storage containers"
+  "aliexpress/glass food storage containers",
+  "pick"
  ],
  "recent_groups": [
   "hi",
@@ -3907,17 +3902,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "home",
   "other",
   "other",
   "car",
   "fashion",
   "fashion",
   "home",
-  "kitchen"
+  "kitchen",
+  "tech"
  ],
  "recent_titles": [
-  "\u05e1\u05d8 3 \u05de\u05d6\u05d5\u05d5\u05d3\u05d5\u05ea \u05e7\u05e9\u05d9\u05d7\u05d5\u05ea Swiss Voyager Berlin (20+25+30 \u05d0\u05d9\u05e0\u05e5'), \u05e9\u05de\u05e4\u05e0\u05d9\u05d4",
   "Xiaomi Semi Automatic Espresso Machine 20 Bar Pump 1350W Coffee Maker Pre Infusion Precise Temperature Control Steam Wand Milk Frother Touch Screen 0.9L Water Tank",
   "Electro Max 1200W Electric Quartz Heater Wall Mounted Patio Heater Stainless Steel 2-Speed Electric Space Heater Air Warmer for Israel 230V",
   "Xiaomi Sound Outdoor 30W Portable Bluetooth Speaker IP67 Waterproof Deep Bass 12H Battery TWS Stereo Pairing Bluetooth 5.4 Built in Mic Outdoor Wireless Speaker",
@@ -3928,7 +3922,8 @@
   "Fossil Women's Watch, Raquel Quartz Stainless Steel Watch for Women",
   "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
   "Bedsure Comforter Duvet Insert, Quilted Bedding Blanket, Oeko-TEX",
-  "HTMCK Manual Vacuum Sealed Coffee Jar High Borosilicate Glass Moisture Proof Tea Storage Container for Kitchen Food Preservation"
+  "HTMCK Manual Vacuum Sealed Coffee Jar High Borosilicate Glass Moisture Proof Tea Storage Container for Kitchen Food Preservation",
+  "Baseus 2 Pack 65W USB C Charger Block, PPS 3-Port Fast Compact USB C Brick"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4127,6 +4122,6 @@
   "pick-1206-il-1005013470856438",
   "pick-1206-B07YKLSMFM"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136427
 }
