@@ -2159,7 +2159,15 @@ def main():
                     a.save_cookies()
                     return a
             return None
-        ready = [x for x in state["pick_queue"] if x.get("not_before", "") <= now().isoformat()]
+        # Matt's own picks (sid "pick-...") go before the automatic focus/coupon slots, and only the
+        # newest few automatic slots are kept so they can't pile up (Matt, Dec 6)
+        q = state["pick_queue"]
+        mine = lambda x: str(x.get("sid", "")).startswith("pick-")
+        auto = [x for x in q if not mine(x)]
+        for x in auto[:-CONFIG.get("max_auto_slots", 4)]:
+            q.remove(x)
+        ready = [x for x in q if x.get("not_before", "") <= now().isoformat()]
+        ready = [x for x in ready if mine(x)] + [x for x in ready if not mine(x)]
         pk = ready[0] if ready else None
     if due and not targeted and not OWNER_TEST and state.get("pick_queue") and pk:
         try:
