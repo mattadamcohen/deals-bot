@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 42
+  "2026-12-06": 43
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -585,6 +585,7 @@
   "in- hair straightener curler": "2026-11-23T11:15:47.931315+00:00",
   "in- hand-cranked rotating fruit": "2026-11-25T06:45:51.498182+00:00",
   "instant camera gift set": "2026-11-21T13:01:04.756891+00:00",
+  "intelligent sensor trash can": "2026-12-06T18:45:47.830798+00:00",
   "ip waterproof solar outdoor": "2026-11-19T19:01:02.117170+00:00",
   "iphone charger fast charging": "2026-11-23T14:05:33.168604+00:00",
   "j ver dress shirts": "2026-11-23T14:05:33.168577+00:00",
@@ -1839,14 +1840,14 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-06T14:19:29.935353+00:00",
- "last_post_at": "2026-12-06T18:30:57.974216+00:00",
+ "last_post_at": "2026-12-06T18:45:47.830425+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
    "left": 3
   },
   "2026-12-06": {
-   "joined": 37,
+   "joined": 38,
    "left": 1
   }
  },
@@ -2868,15 +2869,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005011859754912",
-   "not_before": "2026-12-06T15:06:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1206d-1005011859754912",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c4ngSGln"
-  },
-  {
-   "alt": [],
    "id": "1005012794571643",
    "not_before": "2026-12-06T15:06:00+00:00",
    "over_cap_ok": true,
@@ -3585,6 +3577,7 @@
   "ali-1005011824570634": "2026-11-25T06:15:44.405638+00:00",
   "ali-1005011838321895": "2026-11-19T10:31:04.189215+00:00",
   "ali-1005011845448126": "2026-11-25T16:32:45.096499+00:00",
+  "ali-1005011859754912": "2026-12-06T18:45:47.702097+00:00",
   "ali-1005011867786289": "2026-11-23T17:02:27.373183+00:00",
   "ali-1005011875665074": "2026-11-27T07:15:48.451699+00:00",
   "ali-1005011891908925": "2026-11-23T16:15:54.598844+00:00",
@@ -3753,17 +3746,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "other",
   "other",
   "kitchen",
   "tech",
   "tech",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "\u05d8\u05d0\u05d1\u05dc\u05d8 Acer Iconia Tab A8 \u05d1\u05d2\u05d5\u05d3\u05dc 8 \u05d0\u05d9\u05e0\u05e5', 4GB + 128GB, \u05db\u05d5\u05dc\u05dc \u05db\u05d9\u05e1\u05d5\u05d9 Bumper",
   "\u05e7\u05d5\u05e0\u05e1\u05d5\u05dc\u05ea Nintendo Switch 2 \u05d1\u05e0\u05e4\u05d7 256GB, \u05de\u05d4\u05d3\u05d5\u05e8\u05ea Mario World, \u05d0\u05d3\u05d5\u05dd/\u05db\u05d7\u05d5\u05dc",
   "\u05e2\u05d2\u05dc\u05d4 \u05de\u05e9\u05d5\u05dc\u05d1\u05ea \u05d8\u05d9\u05d5\u05dc\u05d5\u05df Cybex Mios 3, \u05e9\u05d7\u05d5\u05e8 \u05e1\u05e4\u05d9\u05d4 \u05e2\u05dd \u05e9\u05dc\u05d3\u05ea \u05db\u05e8\u05d5\u05dd \u05d7\u05d5\u05dd",
   "Baseus 20000mAh Car Jump Starter Power Bank 2000A 20000mAh Car Battery Charger Auto Emergency Booster Starting Device Jump Start",
@@ -3774,7 +3766,8 @@
   "Book Cutting Board Set, Acacia Wooden Cutting Boards for Kitchen, Cutting Boards That Look Like Books for Charcuterie Vegetables Cheese Meat, 3pcs Chopping Board for Home Cooks & Decor",
   "Shower Speaker, 2026 New Shower Phone Holder, Wireless Wireless Speaker - IPX5 Rating, 360-Degree Rotating Visible Shower Phone",
   "3-in-1 Charging Station for Apple Device, Foldable Magnetic Wireless Fast Charger Stand Compatible with MagSafe for iPhone 18/17/16/15/14/13/12/Air/Duo Series, Apple Watch & AirPods-Black",
-  "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Christmas Birthday Gifts for Women Mom Her Girls, Cozy Fleece Thanksgiving Blanket, Off White, 50x60 in"
+  "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Christmas Birthday Gifts for Women Mom Her Girls, Cozy Fleece Thanksgiving Blanket, Off White, 50x60 in",
+  "Intelligent sensor trash can - Home opening lid type - Bathroom electric trash can - Living room and bedroom versatile trash can"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3986,5 +3979,5 @@
   "shot-1121-8"
  ],
  "since_ali": 11,
- "tg_offset": 260136451
+ "tg_offset": 260136452
 }
