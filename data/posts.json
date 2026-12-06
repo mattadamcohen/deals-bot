@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0FXNS71HM",
-  "title": "Under Armour Women's Rival Fleece Hoodie",
-  "title_he": "Under Armour Women's Rival Fleece Hoodie",
-  "price": "$36.00",
-  "was": "$60.00",
-  "discount": "40%",
-  "rating": "4.7",
-  "reviews": "982",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1817,
-  "image": "https://m.media-amazon.com/images/I/41UoCCoNYML._AC_SL1000_.jpg",
-  "variant": 580,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1817,
-   1818
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/2c376b17-9a77-4b15-9329-5f1fdf637252.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-05T18:01:24.493609+00:00"
- },
- {
   "asin": "ali-32822174868",
   "title": "Svbony SV28plus 50/60/70mm Spotting Scope Powerful Zoom Telescope Long Range PORRO Prism Suit Archery Target Shooting Camping",
   "title_he": "Svbony SV28plus 50/60/70mm Spotting Scope Powerful Zoom Telescope Long Range PORRO Prism Suit Archery Target Shooting Camping",
@@ -1135,5 +1105,32 @@
   "category_en": "Smart home",
   "category_he": "בית חכם",
   "posted_at": "2026-12-06T14:19:43.829795+00:00"
+ },
+ {
+  "asin": "ksp-428696",
+  "title": "שולחן טניס פנים מתקפל OLYMPIC דגם 1500",
+  "title_he": "שולחן טניס פנים מתקפל OLYMPIC דגם 1500",
+  "price": "₪1,090",
+  "was": "",
+  "discount": "",
+  "rating": "",
+  "reviews": "",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1879,
+  "image": "https://img.ksp.co.il/item/428696/b_1.jpg",
+  "variant": 653,
+  "store": "ksp",
+  "link": "https://ksp.co.il/appkey/22544/item/428696",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "img/ksp-428696.jpg",
+  "category_slug": "pick",
+  "category_en": "KSP deal",
+  "category_he": "דיל KSP",
+  "posted_at": "2026-12-06T14:45:43.116669+00:00"
  }
 ]

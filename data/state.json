@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 28
+  "2026-12-06": 29
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -746,6 +746,7 @@
   "oeak jelly bras wireless": "2026-11-15T16:02:06.149375+00:00",
   "olanly bathroom rugs mat": "2026-12-02T14:20:38.753400+00:00",
   "olight imini rechargeable edc": "2026-11-24T14:15:43.283637+00:00",
+  "olympic": "2026-12-06T14:45:43.119922+00:00",
   "oneplus charger original w": "2026-11-18T06:00:57.960511+00:00",
   "orico-nvme enclosure for pcie": "2026-11-23T19:46:10.711924+00:00",
   "original broadlink rm pro": "2026-11-19T14:30:55.884073+00:00",
@@ -1817,7 +1818,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T14:19:29.935353+00:00",
- "last_post_at": "2026-12-06T14:19:43.832516+00:00",
+ "last_post_at": "2026-12-06T14:45:43.119512+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2845,19 +2846,6 @@
  },
  "pick_queue": [
   {
-   "desc_he": "\u05de\u05e9\u05d8\u05d7 MDF \u05d1\u05e6\u05d9\u05e4\u05d5\u05d9 UV, \u05e8\u05d2\u05dc\u05d9 \u05de\u05ea\u05db\u05ea \u05d9\u05e6\u05d9\u05d1\u05d5\u05ea \u05d5\u05d2\u05dc\u05d2\u05dc\u05d9\u05dd \u05d2\u05d3\u05d5\u05dc\u05d9\u05dd \u05e2\u05dd \u05d1\u05dc\u05de\u05d9\u05dd. \u05de\u05ea\u05e7\u05e4\u05dc \u05dc\u05d0\u05d7\u05e1\u05d5\u05df, \u05d5\u05d2\u05dd \u05d7\u05e6\u05d9 \u05de\u05e7\u05d5\u05e4\u05dc \u05dc\u05de\u05e9\u05d7\u05e7 \u05dc\u05d1\u05d3",
-   "id": "428696",
-   "image": "https://img.ksp.co.il/item/428696/b_1.jpg",
-   "not_before": "2026-12-06T14:35:00+00:00",
-   "over_cap_ok": true,
-   "price": 1090,
-   "sid": "pick-ksp-428696",
-   "store": "ksp",
-   "title": "\u05e9\u05d5\u05dc\u05d7\u05df \u05d8\u05e0\u05d9\u05e1 \u05e4\u05e0\u05d9\u05dd \u05de\u05ea\u05e7\u05e4\u05dc OLYMPIC \u05d3\u05d2\u05dd 1500",
-   "url": "https://ksp.co.il/web/item/428696",
-   "was": 0
-  },
-  {
    "desc_he": "\u05d8\u05d0\u05d1\u05dc\u05d8 \u05e7\u05dc \u05d5\u05e7\u05d5\u05de\u05e4\u05e7\u05d8\u05d9 \u05dc\u05dc\u05d9\u05de\u05d5\u05d3\u05d9\u05dd, \u05d2\u05dc\u05d9\u05e9\u05d4 \u05d5\u05d1\u05d9\u05d3\u05d5\u05e8, \u05e2\u05dd 128GB \u05e0\u05e4\u05d7 \u05d0\u05d7\u05e1\u05d5\u05df \u05d5\u05db\u05d9\u05e1\u05d5\u05d9 \u05de\u05d2\u05df \u05d1\u05d0\u05e8\u05d9\u05d6\u05d4",
    "id": "491912",
    "image": "https://img.ksp.co.il/item/491912/b_1.jpg",
@@ -3784,6 +3772,7 @@
   "ksp-387729": "2026-12-06T07:01:09.156668+00:00",
   "ksp-404848": "2026-12-06T06:30:51.495261+00:00",
   "ksp-421956": "2026-12-02T16:15:55.035044+00:00",
+  "ksp-428696": "2026-12-06T14:45:43.081835+00:00",
   "ksp-431458": "2026-12-02T16:01:08.141244+00:00",
   "ksp-436767": "2026-12-05T20:45:44.235825+00:00",
   "ksp-441999": "2026-12-03T16:31:01.221258+00:00",
@@ -3802,8 +3791,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/wifi security camera outdoor"
+  "aliexpress/wifi security camera outdoor",
+  "pick"
  ],
  "recent_groups": [
   "hi",
@@ -3815,16 +3804,15 @@
  ],
  "recent_themes": [
   "kids",
-  "kids",
   "tech",
   "car",
   "fashion",
   "home",
   "kids",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Bedsure Comforter Duvet Insert, Quilted Bedding Blanket, Oeko-TEX",
   "HTMCK Manual Vacuum Sealed Coffee Jar High Borosilicate Glass Moisture Proof Tea Storage Container for Kitchen Food Preservation",
   "Baseus 2 Pack 65W USB C Charger Block, PPS 3-Port Fast Compact USB C Brick",
   "Lacoste Sport Stripe 100% Cotton 6-Piece Towel Set, Meteorite",
@@ -3835,7 +3823,8 @@
   "Lee Men's All Purpose Classic Fit Long Sleeve Shirt",
   "Scrub Daddy BBQ Steam Cleaning Grill Scrubber Brush + 1 Refill Head",
   "2 Player Light Up Reaction Game for Kids, Handheld Color Matching Toy",
-  "Ourlife WiFi Mini Camera Smart Home Outdoor Security Camera Monitor Camcorders Video Surveillance Camera With Motion Tracking"
+  "Ourlife WiFi Mini Camera Smart Home Outdoor Security Camera Monitor Camcorders Video Surveillance Camera With Motion Tracking",
+  "\u05e9\u05d5\u05dc\u05d7\u05df \u05d8\u05e0\u05d9\u05e1 \u05e4\u05e0\u05d9\u05dd \u05de\u05ea\u05e7\u05e4\u05dc OLYMPIC \u05d3\u05d2\u05dd 1500"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4042,6 +4031,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136437
 }
