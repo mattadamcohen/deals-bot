@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 34
+  "2026-12-06": 35
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -38,6 +38,7 @@
   "B0BLXPNPQV": "2026-11-23T07:46:01.761914+00:00",
   "B0BM73QYBL": "2026-11-29T19:31:08.049458+00:00",
   "B0BPMD7HR2": "2026-11-29T16:01:30.205914+00:00",
+  "B0BTZCTZ7N": "2026-12-06T16:18:56.745761+00:00",
   "B0BVLDFF2S": "2026-11-16T11:31:03.848175+00:00",
   "B0C2FNTR64": "2026-11-29T19:16:19.220093+00:00",
   "B0C2RHN878": "2026-12-04T11:31:01.987749+00:00",
@@ -536,6 +537,7 @@
   "goodr og polarized sunglasses": "2026-11-30T05:04:35.777882+00:00",
   "gorilla grip bath rug": "2026-11-14T14:24:16.655661+00:00",
   "gorilla grip extra long": "2026-11-23T13:49:08.988431+00:00",
+  "govee rgbic floor lamp": "2026-12-06T16:18:56.745771+00:00",
   "gps bike computer igpsport": "2026-11-24T17:30:59.545223+00:00",
   "grace stella award winning": "2026-11-20T07:33:58.796727+00:00",
   "granny says cube storage": "2026-12-01T07:16:09.806657+00:00",
@@ -1823,14 +1825,14 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T14:19:29.935353+00:00",
- "last_post_at": "2026-12-06T16:03:20.019360+00:00",
+ "last_post_at": "2026-12-06T16:18:56.745053+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
    "left": 3
   },
   "2026-12-06": {
-   "joined": 29,
+   "joined": 30,
    "left": 1
   }
  },
@@ -2852,15 +2854,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B099WTN2TR",
-   "not_before": "2026-12-06T11:45:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1206b-B099WTN2TR",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B099WTN2TR"
-  },
-  {
-   "alt": [],
    "id": "B0CCP5M5BS",
    "not_before": "2026-12-06T11:45:00+00:00",
    "over_cap_ok": true,
@@ -3091,6 +3084,7 @@
   "B0971NTY4Q": "2026-11-23T07:15:54.050627+00:00",
   "B0989FZ3N6": "2026-12-05T17:15:54.837313+00:00",
   "B098NSHBQK": "2026-11-26T12:04:31.905234+00:00",
+  "B099WTN2TR": "2026-12-06T16:18:56.697783+00:00",
   "B09BDG5RP3": "2026-11-18T10:05:20.176356+00:00",
   "B09H25VF96": "2026-12-04T09:30:56.631931+00:00",
   "B09JFV7HHY": "2026-11-23T14:05:33.168530+00:00",
@@ -3792,17 +3786,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "tech",
   "other",
   "other",
   "other",
   "other",
   "tech",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "2K Wifi Magnetic Battery Security Camera Indoor/Outdoor 5MP Wireless IP Camera Color Night Vision Motion Tracking Surveillance",
   "RoofPax Waterless Car Wash Kit with Foam Gun, No Hose Car Sprayer Kit",
   "Lee Men's All Purpose Classic Fit Long Sleeve Shirt",
   "Scrub Daddy BBQ Steam Cleaning Grill Scrubber Brush + 1 Refill Head",
@@ -3813,7 +3806,8 @@
   "\u05e7\u05d5\u05e0\u05e1\u05d5\u05dc\u05ea Nintendo Switch 2 \u05d1\u05e0\u05e4\u05d7 256GB, \u05de\u05d4\u05d3\u05d5\u05e8\u05ea Mario World, \u05d0\u05d3\u05d5\u05dd/\u05db\u05d7\u05d5\u05dc",
   "\u05e2\u05d2\u05dc\u05d4 \u05de\u05e9\u05d5\u05dc\u05d1\u05ea \u05d8\u05d9\u05d5\u05dc\u05d5\u05df Cybex Mios 3, \u05e9\u05d7\u05d5\u05e8 \u05e1\u05e4\u05d9\u05d4 \u05e2\u05dd \u05e9\u05dc\u05d3\u05ea \u05db\u05e8\u05d5\u05dd \u05d7\u05d5\u05dd",
   "Baseus 20000mAh Car Jump Starter Power Bank 2000A 20000mAh Car Battery Charger Auto Emergency Booster Starting Device Jump Start",
-  "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket"
+  "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
+  "Govee RGBIC Floor Lamp Basic, 1000lm LED Corner Lamp"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4024,6 +4018,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 5,
- "tg_offset": 260136443
+ "since_ali": 6,
+ "tg_offset": 260136444
 }
