@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 8
+  "2026-12-06": 9
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -453,7 +453,7 @@
   "electric window cleaning robot": "2026-11-30T16:12:21.057783+00:00",
   "electro max shabbat slow": "2026-12-02T08:01:30.837470+00:00",
   "electro max w carbon": "2026-12-01T12:05:36.546044+00:00",
-  "electro max w electric": "2026-12-03T10:01:14.228516+00:00",
+  "electro max w electric": "2026-12-06T07:04:06.673605+00:00",
   "electro max w hot": "2026-12-03T13:16:13.924672+00:00",
   "electro max w in-": "2026-12-03T06:01:34.646897+00:00",
   "electro max w single": "2026-12-03T08:01:01.024695+00:00",
@@ -1793,7 +1793,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T05:20:59.574646+00:00",
- "last_post_at": "2026-12-06T07:03:15.973493+00:00",
+ "last_post_at": "2026-12-06T07:04:06.673305+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2801,15 +2801,6 @@
   "B0HMVWJF3S": "2026-11-26T12:02:28.056150+00:00"
  },
  "pick_queue": [
-  {
-   "alt": [],
-   "id": "1005013562273432",
-   "over_cap_ok": true,
-   "ships_il": true,
-   "sid": "pick-1206-il-1005013562273432",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005013562273432.html"
-  },
   {
    "alt": [],
    "id": "1005013457857017",
@@ -3892,6 +3883,7 @@
   "ali-1005013522495896": "2026-12-02T10:05:35.183001+00:00",
   "ali-1005013525500084": "2026-11-19T17:30:51.321754+00:00",
   "ali-1005013547461208": "2026-11-21T17:30:54.319219+00:00",
+  "ali-1005013562273432": "2026-12-06T07:04:06.625395+00:00",
   "ali-1005013574194572": "2026-12-05T18:45:55.587429+00:00",
   "ali-1005013580073078": "2026-12-03T18:30:58.788428+00:00",
   "ali-32822174868": "2026-12-05T18:16:00.574364+00:00",
@@ -3932,17 +3924,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "car",
   "home",
   "kitchen",
   "fashion",
   "other",
   "other",
   "other",
-  "kitchen"
+  "kitchen",
+  "other"
  ],
  "recent_titles": [
-  "Nautica Men's Quarter-Zip Sweater",
   "Space Saving Drawer Pliers Rack Sturdy Tool Organizer Storage Holds Up to Ten Pliers for Toolbox",
   "\u05de\u05e6\u05dc\u05de\u05d4 \u05d3\u05d9\u05d2\u05d9\u05d8\u05dc\u05d9\u05ea Canon IXY 650 m, \u05e9\u05d7\u05d5\u05e8",
   "BioDance \u05de\u05d0\u05e8\u05d6 4 \u05de\u05e1\u05db\u05d5\u05ea \u05d1\u05d9\u05d5 \u05e7\u05d5\u05dc\u05d2\u05df \u05d4\u05d9\u05d3\u05e8\u05d5\u05d2'\u05dc \u05dc\u05e4\u05e0\u05d9\u05dd",
@@ -3953,7 +3944,8 @@
   "\u05d8\u05dc\u05d5\u05d5\u05d9\u05d6\u05d9\u05d4 \u05d7\u05db\u05de\u05d4 40 \u05d0\u05d9\u05e0\u05e5' TCL S5K FHD QLED \u05e2\u05dd Google TV",
   "Tommy Hilfiger Men's Long Sleeve Oxford Shirts in Regular Fit, Men's Button Down Shirts, Also Available in Big and Tall",
   "\u05e1\u05d8 3 \u05de\u05d6\u05d5\u05d5\u05d3\u05d5\u05ea \u05e7\u05e9\u05d9\u05d7\u05d5\u05ea Swiss Voyager Berlin (20+25+30 \u05d0\u05d9\u05e0\u05e5'), \u05e9\u05de\u05e4\u05e0\u05d9\u05d4",
-  "Xiaomi Semi Automatic Espresso Machine 20 Bar Pump 1350W Coffee Maker Pre Infusion Precise Temperature Control Steam Wand Milk Frother Touch Screen 0.9L Water Tank"
+  "Xiaomi Semi Automatic Espresso Machine 20 Bar Pump 1350W Coffee Maker Pre Infusion Precise Temperature Control Steam Wand Milk Frother Touch Screen 0.9L Water Tank",
+  "Electro Max 1200W Electric Quartz Heater Wall Mounted Patio Heater Stainless Steel 2-Speed Electric Space Heater Air Warmer for Israel 230V"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
