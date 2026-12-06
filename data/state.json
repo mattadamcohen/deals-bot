@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 13
+  "2026-12-06": 14
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -608,6 +608,7 @@
   "lego pok mon eevee": "2026-11-26T14:01:14.240166+00:00",
   "lego speed champions mclaren": "2026-12-02T16:01:08.210723+00:00",
   "lego travel suitcase": "2026-11-26T17:31:03.764209+00:00",
+  "leiboo wireless car air": "2026-12-06T09:01:10.132786+00:00",
   "lesown portable gaming monitor": "2026-11-21T18:00:54.879853+00:00",
   "letsjoli jelly bras for": "2026-11-17T16:01:58.139179+00:00",
   "level massage gun fascia": "2026-11-23T05:45:47.881494+00:00",
@@ -996,8 +997,6 @@
   "742752145:2026-12-06": 1
  },
  "focus_done": [
-  "focus-brand-fashion-2026-12-06-8",
-  "focus-brand-fashion-2026-12-06-9",
   "focus-brand-tech-2026-11-26-15",
   "focus-brand-tech-2026-11-26-20",
   "focus-brand-tech-2026-11-27-10",
@@ -1041,6 +1040,7 @@
   "focus-kitchen-and-home-2026-12-04-16",
   "focus-kitchen-and-home-2026-12-05-16",
   "focus-kitchen-and-home-2026-12-05-21",
+  "focus-kitchen-and-home-2026-12-06-11",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1055,7 +1055,8 @@
   "focus-men-s-brand-fashion-2026-12-04-11",
   "focus-men-s-brand-fashion-2026-12-04-12",
   "focus-men-s-brand-fashion-2026-12-05-18",
-  "focus-men-s-brand-fashion-2026-12-05-21"
+  "focus-men-s-brand-fashion-2026-12-05-21",
+  "focus-men-s-brand-fashion-2026-12-06-11"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1797,7 +1798,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T05:20:59.574646+00:00",
- "last_post_at": "2026-12-06T08:31:23.083969+00:00",
+ "last_post_at": "2026-12-06T09:01:10.132443+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2806,15 +2807,6 @@
  },
  "pick_queue": [
   {
-   "alt": [],
-   "id": "1005007010433260",
-   "not_before": "2026-12-06T09:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1203-1005007010433260",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005007010433260.html"
-  },
-  {
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
@@ -3111,6 +3103,30 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-06-10",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-06-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-06-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-06-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3478,6 +3494,7 @@
   "ali-1005007009906215": "2026-11-29T06:01:00.253537+00:00",
   "ali-1005007010160781": "2026-11-24T20:31:35.757108+00:00",
   "ali-1005007010322211": "2026-11-22T14:16:27.476149+00:00",
+  "ali-1005007010433260": "2026-12-06T09:01:10.111466+00:00",
   "ali-1005007010462402": "2026-11-29T13:49:06.749992+00:00",
   "ali-1005007010579208": "2026-11-15T19:15:42.273142+00:00",
   "ali-1005007011535785": "2026-11-19T11:01:21.077597+00:00",
@@ -3893,16 +3910,15 @@
  ],
  "recent_themes": [
   "other",
-  "other",
   "kitchen",
   "other",
   "tech",
   "home",
   "other",
-  "other"
+  "other",
+  "car"
  ],
  "recent_titles": [
-  "Cute Cartoon Dinosaur Baby Backpacks Kindergarten Schoolbag Children Boys Girls School Bags Adjustable Animals Kid Backpack",
   "Zulay Kitchen 9-Piece Teak Wooden Utensils for Cooking - Natural Teak Utensil Set with Premium Gift Box - Non-Stick Wooden Spoons for Cooking - Kitchen Gift Set - Comfortable Grip Wooden Utensil Set",
   "adidas Unisex-Adult Samba Indoor Sneakers",
   "\u05d8\u05dc\u05d5\u05d5\u05d9\u05d6\u05d9\u05d4 \u05d7\u05db\u05de\u05d4 40 \u05d0\u05d9\u05e0\u05e5' TCL S5K FHD QLED \u05e2\u05dd Google TV",
@@ -3913,7 +3929,8 @@
   "Xiaomi Sound Outdoor 30W Portable Bluetooth Speaker IP67 Waterproof Deep Bass 12H Battery TWS Stereo Pairing Bluetooth 5.4 Built in Mic Outdoor Wireless Speaker",
   "\u05d6\u05d5\u05d2 \u05d1\u05e7\u05d1\u05d5\u05e7\u05d9 \u05e9\u05ea\u05d9\u05d9\u05d4 \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd Contigo Easy Clean, 420 \u05de\"\u05dc, \u05d3\u05d9\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8\u05d9\u05dd \u05d5\u05db\u05e8\u05d9\u05e9\u05d9\u05dd",
   "\u05e2\u05e8\u05db\u05ea 6 \u05e1\u05db\u05d9\u05e0\u05d9\u05dd Ninja K32006 \u05e2\u05dd \u05de\u05e2\u05de\u05d3 \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d5\u05d1\u05e0\u05d4",
-  "\u05de\u05db\u05d5\u05e0\u05ea \u05d1\u05e8\u05d3 \u05d5\u05de\u05e9\u05e7\u05d0\u05d5\u05ea \u05e7\u05e4\u05d5\u05d0\u05d9\u05dd Neovix NV-A02C, 1.5 \u05dc\u05d9\u05d8\u05e8"
+  "\u05de\u05db\u05d5\u05e0\u05ea \u05d1\u05e8\u05d3 \u05d5\u05de\u05e9\u05e7\u05d0\u05d5\u05ea \u05e7\u05e4\u05d5\u05d0\u05d9\u05dd Neovix NV-A02C, 1.5 \u05dc\u05d9\u05d8\u05e8",
+  "LEIBOO Wireless Car Air Compressor Air Pump Electric Tire Inflator Pump for Motorcycle Bicycle AUTO Tyre with Digital Display"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
