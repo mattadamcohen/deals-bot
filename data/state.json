@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 29
+  "2026-12-06": 30
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -271,6 +271,7 @@
   "B0HSXN36WF": "2026-12-02T09:32:02.251365+00:00",
   "a pair of plush": "2026-11-25T13:31:24.203850+00:00",
   "acer aspire go ai": "2026-11-23T08:31:07.196751+00:00",
+  "acer iconia tab a": "2026-12-06T15:01:19.706366+00:00",
   "acrylic display storage box": "2026-11-28T18:15:52.646377+00:00",
   "acrylic organizer for collectible": "2026-11-24T05:45:49.450248+00:00",
   "adidas essentials warm-up slim": "2026-11-27T11:01:26.144017+00:00",
@@ -1818,14 +1819,14 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T14:19:29.935353+00:00",
- "last_post_at": "2026-12-06T14:45:43.119512+00:00",
+ "last_post_at": "2026-12-06T15:01:19.705982+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
    "left": 3
   },
   "2026-12-06": {
-   "joined": 27,
+   "joined": 28,
    "left": 1
   }
  },
@@ -2846,19 +2847,6 @@
  },
  "pick_queue": [
   {
-   "desc_he": "\u05d8\u05d0\u05d1\u05dc\u05d8 \u05e7\u05dc \u05d5\u05e7\u05d5\u05de\u05e4\u05e7\u05d8\u05d9 \u05dc\u05dc\u05d9\u05de\u05d5\u05d3\u05d9\u05dd, \u05d2\u05dc\u05d9\u05e9\u05d4 \u05d5\u05d1\u05d9\u05d3\u05d5\u05e8, \u05e2\u05dd 128GB \u05e0\u05e4\u05d7 \u05d0\u05d7\u05e1\u05d5\u05df \u05d5\u05db\u05d9\u05e1\u05d5\u05d9 \u05de\u05d2\u05df \u05d1\u05d0\u05e8\u05d9\u05d6\u05d4",
-   "id": "491912",
-   "image": "https://img.ksp.co.il/item/491912/b_1.jpg",
-   "not_before": "2026-12-06T14:35:00+00:00",
-   "over_cap_ok": true,
-   "price": 599,
-   "sid": "pick-ksp-491912",
-   "store": "ksp",
-   "title": "\u05d8\u05d0\u05d1\u05dc\u05d8 Acer Iconia Tab A8 \u05d1\u05d2\u05d5\u05d3\u05dc 8 \u05d0\u05d9\u05e0\u05e5', 4GB + 128GB, \u05db\u05d5\u05dc\u05dc \u05db\u05d9\u05e1\u05d5\u05d9 Bumper",
-   "url": "https://ksp.co.il/web/item/491912",
-   "was": 0
-  },
-  {
    "desc_he": "\u05d4\u05d3\u05d5\u05e8 \u05d4\u05d7\u05d3\u05e9 \u05e9\u05dc \u05d4\u05e7\u05d5\u05e0\u05e1\u05d5\u05dc\u05d4 \u05d4\u05d4\u05d9\u05d1\u05e8\u05d9\u05d3\u05d9\u05ea, \u05e2\u05dd Joy-Con \u05de\u05e9\u05d5\u05d3\u05e8\u05d2\u05d9\u05dd \u05d5\u05ea\u05d0\u05d9\u05de\u05d5\u05ea \u05dc\u05de\u05e9\u05d7\u05e7\u05d9 Switch \u05d4\u05e7\u05d5\u05d3\u05de\u05ea. \u05d0\u05d7\u05e8\u05d9\u05d5\u05ea \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9",
    "id": "378011",
    "image": "https://img.ksp.co.il/item/378011/b_1.jpg",
@@ -2972,14 +2960,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-06-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "coupon",
    "over_cap_ok": true,
    "sid": "coupon-deal-2026-12-06-14",
@@ -3008,6 +2988,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-06-16",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-06-17",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3780,6 +3768,7 @@
   "ksp-453663": "2026-12-04T09:00:56.380248+00:00",
   "ksp-478349": "2026-12-03T10:31:32.158416+00:00",
   "ksp-488401": "2026-12-02T17:30:50.812559+00:00",
+  "ksp-491912": "2026-12-06T15:01:19.661999+00:00",
   "ksp-494632": "2026-12-03T16:45:46.167577+00:00",
   "ksp-494698": "2026-12-03T06:31:01.581902+00:00",
   "ksp-494720": "2026-12-06T08:31:23.055151+00:00",
@@ -3790,8 +3779,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/wifi security camera outdoor",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -3803,17 +3792,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "tech",
   "car",
   "fashion",
   "home",
   "kids",
   "tech",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "HTMCK Manual Vacuum Sealed Coffee Jar High Borosilicate Glass Moisture Proof Tea Storage Container for Kitchen Food Preservation",
   "Baseus 2 Pack 65W USB C Charger Block, PPS 3-Port Fast Compact USB C Brick",
   "Lacoste Sport Stripe 100% Cotton 6-Piece Towel Set, Meteorite",
   "Tom\u2019s of Maine Fruity Natural Kids Fluoride Toothpaste Variety Pack, 5.1 oz",
@@ -3824,7 +3812,8 @@
   "Scrub Daddy BBQ Steam Cleaning Grill Scrubber Brush + 1 Refill Head",
   "2 Player Light Up Reaction Game for Kids, Handheld Color Matching Toy",
   "Ourlife WiFi Mini Camera Smart Home Outdoor Security Camera Monitor Camcorders Video Surveillance Camera With Motion Tracking",
-  "\u05e9\u05d5\u05dc\u05d7\u05df \u05d8\u05e0\u05d9\u05e1 \u05e4\u05e0\u05d9\u05dd \u05de\u05ea\u05e7\u05e4\u05dc OLYMPIC \u05d3\u05d2\u05dd 1500"
+  "\u05e9\u05d5\u05dc\u05d7\u05df \u05d8\u05e0\u05d9\u05e1 \u05e4\u05e0\u05d9\u05dd \u05de\u05ea\u05e7\u05e4\u05dc OLYMPIC \u05d3\u05d2\u05dd 1500",
+  "\u05d8\u05d0\u05d1\u05dc\u05d8 Acer Iconia Tab A8 \u05d1\u05d2\u05d5\u05d3\u05dc 8 \u05d0\u05d9\u05e0\u05e5', 4GB + 128GB, \u05db\u05d5\u05dc\u05dc \u05db\u05d9\u05e1\u05d5\u05d9 Bumper"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4031,6 +4020,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136437
+ "since_ali": 2,
+ "tg_offset": 260136438
 }
