@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 23
+  "2026-12-06": 24
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -91,7 +91,7 @@
   "B0DJWTCSML": "2026-11-30T16:03:32.711934+00:00",
   "B0DK4BMP6Y": "2026-12-02T15:46:07.882535+00:00",
   "B0DK4QPTDL": "2026-11-29T18:15:52.636644+00:00",
-  "B0DKP41HGB": "2026-11-28T14:14:12.465771+00:00",
+  "B0DKP41HGB": "2026-12-06T13:01:09.308413+00:00",
   "B0DMNRG4X8": "2026-11-26T20:15:51.955042+00:00",
   "B0DMXB35V4": "2026-11-26T12:04:31.996568+00:00",
   "B0DNG29JFN": "2026-11-20T12:04:43.973831+00:00",
@@ -813,7 +813,7 @@
   "revasri golf laser rangefinder": "2026-12-05T19:15:52.319513+00:00",
   "rice washer strainer bowl": "2026-11-26T17:45:56.827419+00:00",
   "rolling laptop tripod stand": "2026-11-16T16:31:05.157723+00:00",
-  "roofpax waterless car wash": "2026-11-28T14:14:12.465779+00:00",
+  "roofpax waterless car wash": "2026-12-06T13:01:09.308418+00:00",
   "running hydration vest for": "2026-11-15T20:15:52.324385+00:00",
   "safer home flying insect": "2026-11-21T11:30:57.493045+00:00",
   "salon hair dryer w": "2026-11-27T06:15:45.631030+00:00",
@@ -1009,7 +1009,6 @@
   "742752145:2026-12-06": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-11-26-20",
   "focus-brand-tech-2026-11-27-10",
   "focus-brand-tech-2026-11-27-15",
   "focus-brand-tech-2026-11-27-20",
@@ -1034,6 +1033,7 @@
   "focus-brand-tech-2026-12-04-15",
   "focus-brand-tech-2026-12-05-20",
   "focus-brand-tech-2026-12-06-10",
+  "focus-brand-tech-2026-12-06-15",
   "focus-kitchen-and-home-2026-11-29-16",
   "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
@@ -1810,14 +1810,14 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T05:20:59.574646+00:00",
- "last_post_at": "2026-12-06T12:46:02.413444+00:00",
+ "last_post_at": "2026-12-06T13:01:09.308142+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
    "left": 3
   },
   "2026-12-06": {
-   "joined": 23,
+   "joined": 26,
    "left": 1
   }
  },
@@ -2884,16 +2884,6 @@
   },
   {
    "alt": [],
-   "id": "B0DKP41HGB",
-   "not_before": "2026-12-05T17:50:00+00:00",
-   "over_cap_ok": true,
-   "repost": true,
-   "sid": "pick-1205c-B0DKP41HGB",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0DKP41HGB"
-  },
-  {
-   "alt": [],
    "id": "B0C7LK7N4G",
    "not_before": "2026-12-05T17:50:00+00:00",
    "over_cap_ok": true,
@@ -3003,14 +2993,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-06-12",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-06-13",
@@ -3041,6 +3023,14 @@
    "sid": "pick-1206c-1005013048457023",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c3MP6A6V"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-06-15",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3233,7 +3223,7 @@
   "B0DK49XB3J": "2026-12-02T15:46:07.847198+00:00",
   "B0DK4MWMFP": "2026-11-29T18:15:52.617034+00:00",
   "B0DK4Y2YP3": "2026-11-22T15:19:53.142312+00:00",
-  "B0DKP41HGB": "2026-11-28T14:14:12.441649+00:00",
+  "B0DKP41HGB": "2026-12-06T13:01:09.264152+00:00",
   "B0DMNRG4X8": "2026-11-26T20:15:51.903237+00:00",
   "B0DN154461": "2026-11-23T06:31:02.375398+00:00",
   "B0DP2KS5N7": "2026-11-29T14:31:08.775000+00:00",
@@ -3829,17 +3819,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "kitchen",
   "tech",
   "home",
   "kids",
   "kids",
-  "tech"
+  "tech",
+  "car"
  ],
  "recent_titles": [
-  "\u05e2\u05e8\u05db\u05ea 6 \u05e1\u05db\u05d9\u05e0\u05d9\u05dd Ninja K32006 \u05e2\u05dd \u05de\u05e2\u05de\u05d3 \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d5\u05d1\u05e0\u05d4",
   "\u05de\u05db\u05d5\u05e0\u05ea \u05d1\u05e8\u05d3 \u05d5\u05de\u05e9\u05e7\u05d0\u05d5\u05ea \u05e7\u05e4\u05d5\u05d0\u05d9\u05dd Neovix NV-A02C, 1.5 \u05dc\u05d9\u05d8\u05e8",
   "LEIBOO Wireless Car Air Compressor Air Pump Electric Tire Inflator Pump for Motorcycle Bicycle AUTO Tyre with Digital Display",
   "Fossil Women's Watch, Raquel Quartz Stainless Steel Watch for Women",
@@ -3850,7 +3839,8 @@
   "Lacoste Sport Stripe 100% Cotton 6-Piece Towel Set, Meteorite",
   "Tom\u2019s of Maine Fruity Natural Kids Fluoride Toothpaste Variety Pack, 5.1 oz",
   "2026 New Induction laser target Auto-reset Laser toy guns Shoot training targets The best gift for parent-child interactive game",
-  "2K Wifi Magnetic Battery Security Camera Indoor/Outdoor 5MP Wireless IP Camera Color Night Vision Motion Tracking Surveillance"
+  "2K Wifi Magnetic Battery Security Camera Indoor/Outdoor 5MP Wireless IP Camera Color Night Vision Motion Tracking Surveillance",
+  "RoofPax Waterless Car Wash Kit with Foam Gun, No Hose Car Sprayer Kit"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4057,6 +4047,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
- "tg_offset": 260136433
+ "since_ali": 4,
+ "tg_offset": 260136436
 }
