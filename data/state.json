@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 11
+  "2026-12-06": 12
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -720,6 +720,7 @@
   "niimbot b b pro": "2026-12-01T12:30:59.649277+00:00",
   "niimbot b thermal printer": "2026-11-20T15:31:03.473352+00:00",
   "ninja blast rechargeable game": "2026-11-14T12:25:03.949514+00:00",
+  "ninja k": "2026-12-06T08:00:58.498122+00:00",
   "ninja space saving pc": "2026-11-30T09:32:07.206582+00:00",
   "nodpod patented gentle pressure": "2026-11-23T18:04:28.430506+00:00",
   "nooni korean lip oil": "2026-11-25T18:19:10.695935+00:00",
@@ -994,7 +995,6 @@
   "742752145:2026-12-06": 1
  },
  "focus_done": [
-  "focus-brand-fashion-2026-12-05-22",
   "focus-brand-fashion-2026-12-06-8",
   "focus-brand-fashion-2026-12-06-9",
   "focus-brand-tech-2026-11-26-15",
@@ -1022,6 +1022,7 @@
   "focus-brand-tech-2026-12-04-10",
   "focus-brand-tech-2026-12-04-15",
   "focus-brand-tech-2026-12-05-20",
+  "focus-brand-tech-2026-12-06-10",
   "focus-kitchen-and-home-2026-11-29-16",
   "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
@@ -1795,7 +1796,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T05:20:59.574646+00:00",
- "last_post_at": "2026-12-06T07:30:52.366591+00:00",
+ "last_post_at": "2026-12-06T08:00:58.497775+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2813,19 +2814,6 @@
    "url": "https://www.aliexpress.com/item/1005007010433260.html"
   },
   {
-   "desc_he": "\u05e1\u05db\u05d9\u05e0\u05d9\u05dd \u05e8\u05d1 \u05ea\u05db\u05dc\u05d9\u05ea\u05d9\u05d9\u05dd \u05d5\u05de\u05e2\u05de\u05d3 \u05e2\u05dd \u05de\u05e9\u05d7\u05d9\u05d6 StaySharp \u05de\u05d5\u05d1\u05e0\u05d4, \u05dc\u05d7\u05d3\u05d5\u05ea \u05dc\u05d0\u05d5\u05e8\u05da \u05d6\u05de\u05df",
-   "id": "283076",
-   "image": "https://img.ksp.co.il/item/283076/b_1.jpg",
-   "not_before": "2026-12-04T10:45:00+00:00",
-   "over_cap_ok": true,
-   "price": 499,
-   "sid": "pick-ksp-283076",
-   "store": "ksp",
-   "title": "\u05e2\u05e8\u05db\u05ea 6 \u05e1\u05db\u05d9\u05e0\u05d9\u05dd Ninja K32006 \u05e2\u05dd \u05de\u05e2\u05de\u05d3 \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d5\u05d1\u05e0\u05d4",
-   "url": "https://ksp.co.il/web/item/283076",
-   "was": 549
-  },
-  {
    "desc_he": "\u05de\u05db\u05d9\u05e0\u05d4 \u05d1\u05e8\u05d3, \u05e9\u05d9\u05d9\u05e7\u05d9\u05dd \u05e7\u05e4\u05d5\u05d0\u05d9\u05dd \u05d5\u05d2\u05dc\u05d9\u05d3\u05d4 \u05e8\u05db\u05d4 \u05d1\u05dc\u05d9 \u05dc\u05d4\u05d5\u05e1\u05d9\u05e3 \u05e7\u05e8\u05d7. 3 \u05de\u05e6\u05d1\u05d9 \u05e7\u05d9\u05e8\u05d5\u05e8 \u05d5\u05ea\u05e6\u05d5\u05d2\u05d4 \u05d3\u05d9\u05d2\u05d9\u05d8\u05dc\u05d9\u05ea",
    "id": "494720",
    "image": "https://img.ksp.co.il/item/494720/b_1.jpg",
@@ -3127,6 +3115,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-06-9",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-06-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3873,6 +3869,7 @@
   "ali-32878557142": "2026-11-18T11:01:29.110017+00:00",
   "ali-32934943614": "2026-11-16T15:31:30.606871+00:00",
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00",
+  "ksp-283076": "2026-12-06T08:00:58.437462+00:00",
   "ksp-386596": "2026-12-03T13:31:00.786570+00:00",
   "ksp-387729": "2026-12-06T07:01:09.156668+00:00",
   "ksp-404848": "2026-12-06T06:30:51.495261+00:00",
@@ -3906,17 +3903,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "other",
   "other",
   "kitchen",
   "other",
   "tech",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "BioDance \u05de\u05d0\u05e8\u05d6 4 \u05de\u05e1\u05db\u05d5\u05ea \u05d1\u05d9\u05d5 \u05e7\u05d5\u05dc\u05d2\u05df \u05d4\u05d9\u05d3\u05e8\u05d5\u05d2'\u05dc \u05dc\u05e4\u05e0\u05d9\u05dd",
   "Car scratch remover and polishing compound kit",
   "Cute Cartoon Dinosaur Baby Backpacks Kindergarten Schoolbag Children Boys Girls School Bags Adjustable Animals Kid Backpack",
   "Zulay Kitchen 9-Piece Teak Wooden Utensils for Cooking - Natural Teak Utensil Set with Premium Gift Box - Non-Stick Wooden Spoons for Cooking - Kitchen Gift Set - Comfortable Grip Wooden Utensil Set",
@@ -3927,7 +3923,8 @@
   "Xiaomi Semi Automatic Espresso Machine 20 Bar Pump 1350W Coffee Maker Pre Infusion Precise Temperature Control Steam Wand Milk Frother Touch Screen 0.9L Water Tank",
   "Electro Max 1200W Electric Quartz Heater Wall Mounted Patio Heater Stainless Steel 2-Speed Electric Space Heater Air Warmer for Israel 230V",
   "Xiaomi Sound Outdoor 30W Portable Bluetooth Speaker IP67 Waterproof Deep Bass 12H Battery TWS Stereo Pairing Bluetooth 5.4 Built in Mic Outdoor Wireless Speaker",
-  "\u05d6\u05d5\u05d2 \u05d1\u05e7\u05d1\u05d5\u05e7\u05d9 \u05e9\u05ea\u05d9\u05d9\u05d4 \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd Contigo Easy Clean, 420 \u05de\"\u05dc, \u05d3\u05d9\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8\u05d9\u05dd \u05d5\u05db\u05e8\u05d9\u05e9\u05d9\u05dd"
+  "\u05d6\u05d5\u05d2 \u05d1\u05e7\u05d1\u05d5\u05e7\u05d9 \u05e9\u05ea\u05d9\u05d9\u05d4 \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd Contigo Easy Clean, 420 \u05de\"\u05dc, \u05d3\u05d9\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8\u05d9\u05dd \u05d5\u05db\u05e8\u05d9\u05e9\u05d9\u05dd",
+  "\u05e2\u05e8\u05db\u05ea 6 \u05e1\u05db\u05d9\u05e0\u05d9\u05dd Ninja K32006 \u05e2\u05dd \u05de\u05e2\u05de\u05d3 \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d5\u05d1\u05e0\u05d4"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4125,6 +4122,6 @@
   "pick-1206-il-1005013562273432",
   "pick-1206-il-1005013470856438"
  ],
- "since_ali": 6,
+ "since_ali": 7,
  "tg_offset": 260136419
 }
