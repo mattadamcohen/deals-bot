@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-05T17:46:29.176053+00:00",
+ "generated_at": "2026-12-06T08:07:33.816519+00:00",
  "telegram": {
-  "subscribers": 147,
+  "subscribers": 170,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -22,6 +22,10 @@
    {
     "date": "2026-12-05",
     "subs": 147
+   },
+   {
+    "date": "2026-12-06",
+    "subs": 170
    }
   ],
   "giveaway_entries": 99,
@@ -84,7 +88,7 @@
   "winner_chosen": true
  },
  "posts": {
-  "total": 715,
+  "total": 740,
   "by_day": [
    [
     "2026-11-14",
@@ -172,40 +176,44 @@
    ],
    [
     "2026-12-05",
-    8
+    23
+   ],
+   [
+    "2026-12-06",
+    10
    ]
   ],
   "by_store": {
-   "amazon": 264,
-   "aliexpress": 439,
-   "ksp": 12
+   "aliexpress": 451,
+   "ksp": 16,
+   "amazon": 273
   },
   "by_theme": {
-   "tech": 162,
-   "home": 114,
-   "kids": 106,
-   "fashion": 95,
-   "other": 92,
-   "kitchen": 50,
+   "tech": 163,
+   "home": 117,
+   "kids": 109,
+   "other": 101,
+   "fashion": 100,
+   "kitchen": 52,
    "beauty": 37,
-   "sport": 35,
-   "car": 24
+   "sport": 36,
+   "car": 25
   },
-  "ships_from_israel": 20,
+  "ships_from_israel": 23,
   "first": "2026-11-14"
  },
  "instagram": {
   "followers": 266,
-  "posts": 72
+  "posts": 74
  },
  "aliexpress": {
-  "items": 35,
-  "sales": 249.33,
-  "commission": 15.15,
+  "items": 39,
+  "sales": 257.47,
+  "commission": 15.8,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Payment Completed": 35,
+   "Payment Completed": 39,
    "Invalid": 2
   },
   "by_day": [
@@ -256,6 +264,12 @@
     3,
     18.16,
     1.37
+   ],
+   [
+    "2026-12-05",
+    4,
+    8.14,
+    0.65
    ]
   ],
   "orders": [
@@ -517,6 +531,34 @@
     "sale": 1.41,
     "commission": 0.09,
     "title": "Ultra-strong Double Sided Adhesive Monster Tape Home Applian"
+   },
+   {
+    "date": "2026-12-05",
+    "status": "Payment Completed",
+    "sale": 1.02,
+    "commission": 0.07,
+    "title": "1pcs/2pcs/6pcs Hand Woven Umbrella Rope Outdoor Keychain Wri"
+   },
+   {
+    "date": "2026-12-05",
+    "status": "Payment Completed",
+    "sale": 4.55,
+    "commission": 0.41,
+    "title": "5 Pairs Kids Socks Cartoon Cat Pattern Comfortable Breathabl"
+   },
+   {
+    "date": "2026-12-05",
+    "status": "Payment Completed",
+    "sale": 0.85,
+    "commission": 0.05,
+    "title": "Sewing Clips-Easy To Use,Suitable For Beginners,Housewives,T"
+   },
+   {
+    "date": "2026-12-05",
+    "status": "Payment Completed",
+    "sale": 1.72,
+    "commission": 0.12,
+    "title": "10-30X Gold/Silver Boxed Portable Blinds Folding Three Piece"
    }
   ]
  },
