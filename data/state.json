@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 31
+  "2026-12-06": 32
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -427,6 +427,7 @@
   "cute expression alarm clock": "2026-11-23T05:30:55.624052+00:00",
   "cute kawaii cat squishy": "2026-11-22T16:01:17.525099+00:00",
   "cute little spider little": "2026-11-30T05:30:54.786929+00:00",
+  "cybex mios": "2026-12-06T15:30:46.734278+00:00",
   "d printed camera for": "2026-11-21T17:30:54.378778+00:00",
   "d printer filament storage": "2026-12-01T13:15:49.167413+00:00",
   "d'addario ej d phosphor": "2026-11-15T06:33:10.994432+00:00",
@@ -1820,7 +1821,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T14:19:29.935353+00:00",
- "last_post_at": "2026-12-06T15:15:46.064724+00:00",
+ "last_post_at": "2026-12-06T15:30:46.734027+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2848,19 +2849,6 @@
  },
  "pick_queue": [
   {
-   "desc_he": "\u05e9\u05dc\u05d3\u05ea \u05d0\u05dc\u05d5\u05de\u05d9\u05e0\u05d9\u05d5\u05dd \u05e7\u05dc\u05d4, \u05e2\u05e8\u05d9\u05e1\u05ea \u05e9\u05db\u05d9\u05d1\u05d4 \u05d5\u05d8\u05d9\u05d5\u05dc\u05d5\u05df \u05d3\u05d5-\u05db\u05d9\u05d5\u05d5\u05e0\u05d9 \u05e9\u05de\u05ea\u05e7\u05e4\u05dc \u05d1\u05d9\u05d3 \u05d0\u05d7\u05ea",
-   "id": "512873",
-   "image": "https://img.ksp.co.il/item/512873/b_1.jpg",
-   "not_before": "2026-12-06T14:35:00+00:00",
-   "over_cap_ok": true,
-   "price": 2990,
-   "sid": "pick-ksp-512873",
-   "store": "ksp",
-   "title": "\u05e2\u05d2\u05dc\u05d4 \u05de\u05e9\u05d5\u05dc\u05d1\u05ea \u05d8\u05d9\u05d5\u05dc\u05d5\u05df Cybex Mios 3, \u05e9\u05d7\u05d5\u05e8 \u05e1\u05e4\u05d9\u05d4 \u05e2\u05dd \u05e9\u05dc\u05d3\u05ea \u05db\u05e8\u05d5\u05dd \u05d7\u05d5\u05dd",
-   "url": "https://ksp.co.il/web/item/512873",
-   "was": 3990
-  },
-  {
    "desc_he": "\u05d3\u05d2\u05dd \u05ea\u05e6\u05d5\u05d2\u05d4 \u05d0\u05e4\u05d9 \u05e9\u05dc \u05e9\u05dc\u05d5\u05e9\u05ea \u05e4\u05d5\u05e7\u05d9\u05de\u05d5\u05e0\u05d9 \u05d4\u05e4\u05ea\u05d9\u05d7\u05d4 \u05d1\u05e6\u05d5\u05e8\u05ea\u05dd \u05d4\u05d0\u05d1\u05d5\u05dc\u05d5\u05e6\u05d9\u05d5\u05e0\u05d9\u05ea \u05d4\u05e1\u05d5\u05e4\u05d9\u05ea: \u05d3\u05e9\u05d0, \u05d0\u05e9 \u05d5\u05de\u05d9\u05dd. \u05e0\u05de\u05db\u05e8\u05d5 250+ \u05d1-KSP",
    "id": "481314",
    "image": "https://img.ksp.co.il/item/481314/b_1.jpg",
@@ -3799,11 +3787,12 @@
   "ksp-494720": "2026-12-06T08:31:23.055151+00:00",
   "ksp-494925": "2026-12-02T15:16:05.615585+00:00",
   "ksp-510801": "2026-12-06T07:30:52.301661+00:00",
+  "ksp-512873": "2026-12-06T15:30:46.680525+00:00",
   "ksp-515724": "2026-12-04T14:30:57.399581+00:00",
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "aliexpress/wifi security camera outdoor",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -3817,17 +3806,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "car",
   "fashion",
   "home",
   "kids",
   "tech",
   "other",
   "other",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "Lacoste Sport Stripe 100% Cotton 6-Piece Towel Set, Meteorite",
   "Tom\u2019s of Maine Fruity Natural Kids Fluoride Toothpaste Variety Pack, 5.1 oz",
   "2026 New Induction laser target Auto-reset Laser toy guns Shoot training targets The best gift for parent-child interactive game",
   "2K Wifi Magnetic Battery Security Camera Indoor/Outdoor 5MP Wireless IP Camera Color Night Vision Motion Tracking Surveillance",
@@ -3838,7 +3826,8 @@
   "Ourlife WiFi Mini Camera Smart Home Outdoor Security Camera Monitor Camcorders Video Surveillance Camera With Motion Tracking",
   "\u05e9\u05d5\u05dc\u05d7\u05df \u05d8\u05e0\u05d9\u05e1 \u05e4\u05e0\u05d9\u05dd \u05de\u05ea\u05e7\u05e4\u05dc OLYMPIC \u05d3\u05d2\u05dd 1500",
   "\u05d8\u05d0\u05d1\u05dc\u05d8 Acer Iconia Tab A8 \u05d1\u05d2\u05d5\u05d3\u05dc 8 \u05d0\u05d9\u05e0\u05e5', 4GB + 128GB, \u05db\u05d5\u05dc\u05dc \u05db\u05d9\u05e1\u05d5\u05d9 Bumper",
-  "\u05e7\u05d5\u05e0\u05e1\u05d5\u05dc\u05ea Nintendo Switch 2 \u05d1\u05e0\u05e4\u05d7 256GB, \u05de\u05d4\u05d3\u05d5\u05e8\u05ea Mario World, \u05d0\u05d3\u05d5\u05dd/\u05db\u05d7\u05d5\u05dc"
+  "\u05e7\u05d5\u05e0\u05e1\u05d5\u05dc\u05ea Nintendo Switch 2 \u05d1\u05e0\u05e4\u05d7 256GB, \u05de\u05d4\u05d3\u05d5\u05e8\u05ea Mario World, \u05d0\u05d3\u05d5\u05dd/\u05db\u05d7\u05d5\u05dc",
+  "\u05e2\u05d2\u05dc\u05d4 \u05de\u05e9\u05d5\u05dc\u05d1\u05ea \u05d8\u05d9\u05d5\u05dc\u05d5\u05df Cybex Mios 3, \u05e9\u05d7\u05d5\u05e8 \u05e1\u05e4\u05d9\u05d4 \u05e2\u05dd \u05e9\u05dc\u05d3\u05ea \u05db\u05e8\u05d5\u05dd \u05d7\u05d5\u05dd"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4049,6 +4038,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 4,
  "tg_offset": 260136438
 }
