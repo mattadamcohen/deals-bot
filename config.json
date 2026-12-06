@@ -5076,5 +5076,26 @@
         "avoid": "\\b(case|cover|replacement|ear ?tips?|cushions?|pads?|stand|mount|holder|cable)\\b"
       }
     ]
+  },
+  "manual_reply": {
+    "chat_id": "6464359626",
+    "send": false,
+    "count": 5,
+    "max_usd": 75,
+    "min_rating": 4.0,
+    "intro_he": "🔎 הנה 5 מעילי קולומביה לגברים עד $75, עם משלוח חינם לישראל:",
+    "queries": [
+      "Columbia men's jacket",
+      "Columbia men's puffer jacket",
+      "Columbia men's fleece jacket",
+      "Columbia men's rain jacket",
+      "Columbia men's softshell jacket",
+      "Columbia men's winter jacket"
+    ],
+    "require_any": [
+      "columbia"
+    ],
+    "need": "jacket|coat|parka|puffer|anorak|windbreaker",
+    "avoid": "\\b(women'?s?|womens|ladies|girls?|boys?|kids?|toddler|baby|infant|youth|vest|pants|shirt|hat|gloves?|boots?)\\b"
   }
 }

@@ -1978,6 +1978,57 @@ def group_post(state, test=False, force=False):
     return True
 
 
+def manual_reply(state):
+    """Hand-made answer to a finder user (Matt's request): config "manual_reply" = {chat_id, intro_he, queries,
+    require_any, need, avoid, max_usd, count, send}. send=false only logs the picks and tells Matt."""
+    m = CONFIG.get("manual_reply") or {}
+    amz = amazon_israel(state)
+    if not m or not amz:
+        log("manual reply: no config or Amazon unreachable")
+        return
+    seen = []
+    for q in m.get("queries", []):
+        for asin, title in amz.search_all(q, m.get("require_any", [])):
+            if asin in seen or (m.get("avoid") and re.search(m["avoid"], title, re.I)) or \
+                    (m.get("need") and not re.search(m["need"], title, re.I)):
+                continue
+            seen.append(asin)
+    out, fams = [], set()
+    for asin in seen[:m.get("lookups", 20)]:
+        info = amz.product(asin)
+        usd = money(info.get("price"))
+        if not usd or usd > m.get("max_usd", 9999) or info.get("shipping") in ("paid", "no") or not info.get("image") \
+                or float(info.get("rating") or 0) < m.get("min_rating", 4.0):
+            continue
+        fam = info.get("parent_asin") or title_family(info.get("title"))
+        if fam and fam in fams:
+            continue
+        fams.add(fam)
+        out.append((asin, info))
+        if len(out) >= m.get("count", 5):
+            break
+    report = [f"{a} {i.get('price')} ship={i.get('shipping')} ⭐{i.get('rating')} {i.get('title', '')[:70]}" for a, i in out]
+    log("manual reply picks:\n" + "\n".join(report))
+    if not m.get("send"):
+        tg_owner("📝 Manual reply draft (not sent):\n" + "\n".join(report))
+        return
+    chat = str(m["chat_id"])
+    tg("sendMessage", chat_id=chat, text=m.get("intro_he", "🔎 מצאתי בשבילכם עוד אפשרויות:"))
+    for n, (asin, info) in enumerate(out, 1):
+        name = to_hebrew(short(split_title(strip_junk(info["title"]))[0], 70))
+        p = f"{RLM}💰 <b>{esc(shekels(info['price']).replace('~', ''))}</b>"
+        if info.get("was"):
+            p += f" במקום <s>{esc(shekels(info['was']).replace('~', ''))}</s>"
+        cap = (f"{RLM}{n}. <b>{esc(name)}</b>\n{p}" + (f" · ⭐ {esc(info['rating'])}" if info.get("rating") else "")
+               + f"\n{RLM}🚚 משלוח חינם לישראל בהזמנה מעל $49\n{RLM}👉 <a href=\"{esc(product_link(asin))}\">לקנייה באמזון</a>")
+        r = tg("sendPhoto", chat_id=chat, photo=info["image"], caption=cap, parse_mode="HTML")
+        if not r.get("ok"):
+            tg("sendMessage", chat_id=chat, text=cap, parse_mode="HTML", disable_web_page_preview="true")
+    tg("sendMessage", chat_id=chat, text="🛍️ רוצים עוד? פשוט כתבו חיפוש נוסף. ועוד דילים כל יום בערוץ: t.me/ilamazondeals",
+       disable_web_page_preview="true")
+    tg_owner(f"✅ Sent {len(out)} options to {chat}:\n" + "\n".join(report))
+
+
 def bundle_post(state):
     """Every few days: 3 cheap, top-rated Amazon add-ons in one post (to fill a $49 free-shipping cart)."""
     today = israel_now().date()
@@ -2153,6 +2204,10 @@ def main():
     state = load_state()
     inbox(state)
     giveaway_draw(state)
+    if arg("store") == "manual-reply":
+        manual_reply(state)
+        save_state(state)
+        return
     if arg("store") in ("group-test", "group-now"):  # grouped post on demand: to Matt only, or to the channel now
         group_post(state, test=arg("store") == "group-test", force=True)
         save_state(state)
