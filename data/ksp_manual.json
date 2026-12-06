@@ -1,1 +1,19 @@
-{"source": "KSP affiliate panel (read in Matt's Chrome). Not checked yet.", "orders": null, "sales": null, "commission": null, "as_of": null}
+{
+ "source": "KSP affiliate panel order emails (Matt, Dec 6). Sale value from the product's KSP price.",
+ "orders": 1,
+ "sales_ils": 99.0,
+ "commission_ils": 1.59,
+ "sales": 30.13,
+ "commission": 0.48,
+ "as_of": "2026-12-06",
+ "items": [
+  {
+   "date": "2026-12-06",
+   "order": "961255004",
+   "sku": "236880",
+   "product": "אלספה MAX אומגה 3 אלטמן, 100 כמוסות",
+   "sale_ils": 99.0,
+   "commission_ils": 1.59
+  }
+ ]
+}
