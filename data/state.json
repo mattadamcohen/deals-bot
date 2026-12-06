@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 30
+  "2026-12-06": 31
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -740,6 +740,7 @@
   "ninja blast rechargeable game": "2026-11-14T12:25:03.949514+00:00",
   "ninja k": "2026-12-06T08:00:58.498122+00:00",
   "ninja space saving pc": "2026-11-30T09:32:07.206582+00:00",
+  "nintendo switch gb": "2026-12-06T15:15:46.064950+00:00",
   "nodpod patented gentle pressure": "2026-11-23T18:04:28.430506+00:00",
   "nooni korean lip oil": "2026-11-25T18:19:10.695935+00:00",
   "nrobot window cleaner for": "2026-11-22T06:45:56.730169+00:00",
@@ -1819,7 +1820,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T14:19:29.935353+00:00",
- "last_post_at": "2026-12-06T15:01:19.705982+00:00",
+ "last_post_at": "2026-12-06T15:15:46.064724+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2847,19 +2848,6 @@
  },
  "pick_queue": [
   {
-   "desc_he": "\u05d4\u05d3\u05d5\u05e8 \u05d4\u05d7\u05d3\u05e9 \u05e9\u05dc \u05d4\u05e7\u05d5\u05e0\u05e1\u05d5\u05dc\u05d4 \u05d4\u05d4\u05d9\u05d1\u05e8\u05d9\u05d3\u05d9\u05ea, \u05e2\u05dd Joy-Con \u05de\u05e9\u05d5\u05d3\u05e8\u05d2\u05d9\u05dd \u05d5\u05ea\u05d0\u05d9\u05de\u05d5\u05ea \u05dc\u05de\u05e9\u05d7\u05e7\u05d9 Switch \u05d4\u05e7\u05d5\u05d3\u05de\u05ea. \u05d0\u05d7\u05e8\u05d9\u05d5\u05ea \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9",
-   "id": "378011",
-   "image": "https://img.ksp.co.il/item/378011/b_1.jpg",
-   "not_before": "2026-12-06T14:35:00+00:00",
-   "over_cap_ok": true,
-   "price": 2349,
-   "sid": "pick-ksp-378011",
-   "store": "ksp",
-   "title": "\u05e7\u05d5\u05e0\u05e1\u05d5\u05dc\u05ea Nintendo Switch 2 \u05d1\u05e0\u05e4\u05d7 256GB, \u05de\u05d4\u05d3\u05d5\u05e8\u05ea Mario World, \u05d0\u05d3\u05d5\u05dd/\u05db\u05d7\u05d5\u05dc",
-   "url": "https://ksp.co.il/web/item/378011",
-   "was": 0
-  },
-  {
    "desc_he": "\u05e9\u05dc\u05d3\u05ea \u05d0\u05dc\u05d5\u05de\u05d9\u05e0\u05d9\u05d5\u05dd \u05e7\u05dc\u05d4, \u05e2\u05e8\u05d9\u05e1\u05ea \u05e9\u05db\u05d9\u05d1\u05d4 \u05d5\u05d8\u05d9\u05d5\u05dc\u05d5\u05df \u05d3\u05d5-\u05db\u05d9\u05d5\u05d5\u05e0\u05d9 \u05e9\u05de\u05ea\u05e7\u05e4\u05dc \u05d1\u05d9\u05d3 \u05d0\u05d7\u05ea",
    "id": "512873",
    "image": "https://img.ksp.co.il/item/512873/b_1.jpg",
@@ -2998,6 +2986,42 @@
    "sid": "focus-brand-fashion-2026-12-06-17",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "1005011859754912",
+   "not_before": "2026-12-06T15:06:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1206d-1005011859754912",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4ngSGln"
+  },
+  {
+   "alt": [],
+   "id": "1005012794571643",
+   "not_before": "2026-12-06T15:06:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1206d-1005012794571643",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4C5jEtX"
+  },
+  {
+   "alt": [],
+   "id": "1005007832994653",
+   "not_before": "2026-12-06T15:06:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1206d-1005007832994653",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3gsQbaz"
+  },
+  {
+   "alt": [],
+   "id": "1005009077776416",
+   "not_before": "2026-12-06T15:08:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1206e-1005009077776416",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4Pvx1HT"
   }
  ],
  "posted": {
@@ -3756,6 +3780,7 @@
   "ali-32934943614": "2026-11-16T15:31:30.606871+00:00",
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00",
   "ksp-283076": "2026-12-06T08:00:58.437462+00:00",
+  "ksp-378011": "2026-12-06T15:15:46.012353+00:00",
   "ksp-386596": "2026-12-03T13:31:00.786570+00:00",
   "ksp-387729": "2026-12-06T07:01:09.156668+00:00",
   "ksp-404848": "2026-12-06T06:30:51.495261+00:00",
@@ -3778,8 +3803,8 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/wifi security camera outdoor",
+  "pick",
   "pick",
   "pick"
  ],
@@ -3792,17 +3817,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "car",
   "fashion",
   "home",
   "kids",
   "tech",
   "other",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "Baseus 2 Pack 65W USB C Charger Block, PPS 3-Port Fast Compact USB C Brick",
   "Lacoste Sport Stripe 100% Cotton 6-Piece Towel Set, Meteorite",
   "Tom\u2019s of Maine Fruity Natural Kids Fluoride Toothpaste Variety Pack, 5.1 oz",
   "2026 New Induction laser target Auto-reset Laser toy guns Shoot training targets The best gift for parent-child interactive game",
@@ -3813,7 +3837,8 @@
   "2 Player Light Up Reaction Game for Kids, Handheld Color Matching Toy",
   "Ourlife WiFi Mini Camera Smart Home Outdoor Security Camera Monitor Camcorders Video Surveillance Camera With Motion Tracking",
   "\u05e9\u05d5\u05dc\u05d7\u05df \u05d8\u05e0\u05d9\u05e1 \u05e4\u05e0\u05d9\u05dd \u05de\u05ea\u05e7\u05e4\u05dc OLYMPIC \u05d3\u05d2\u05dd 1500",
-  "\u05d8\u05d0\u05d1\u05dc\u05d8 Acer Iconia Tab A8 \u05d1\u05d2\u05d5\u05d3\u05dc 8 \u05d0\u05d9\u05e0\u05e5', 4GB + 128GB, \u05db\u05d5\u05dc\u05dc \u05db\u05d9\u05e1\u05d5\u05d9 Bumper"
+  "\u05d8\u05d0\u05d1\u05dc\u05d8 Acer Iconia Tab A8 \u05d1\u05d2\u05d5\u05d3\u05dc 8 \u05d0\u05d9\u05e0\u05e5', 4GB + 128GB, \u05db\u05d5\u05dc\u05dc \u05db\u05d9\u05e1\u05d5\u05d9 Bumper",
+  "\u05e7\u05d5\u05e0\u05e1\u05d5\u05dc\u05ea Nintendo Switch 2 \u05d1\u05e0\u05e4\u05d7 256GB, \u05de\u05d4\u05d3\u05d5\u05e8\u05ea Mario World, \u05d0\u05d3\u05d5\u05dd/\u05db\u05d7\u05d5\u05dc"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3951,6 +3976,10 @@
   "pick-1206b-B0GQH2QVG7",
   "pick-1206b-B0H4HMC3BN",
   "pick-1206c-1005013048457023",
+  "pick-1206d-1005007832994653",
+  "pick-1206d-1005011859754912",
+  "pick-1206d-1005012794571643",
+  "pick-1206e-1005009077776416",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -4020,6 +4049,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260136438
 }
