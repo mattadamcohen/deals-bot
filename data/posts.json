@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B093QL739B",
-  "title": "New Balance Men's 574 V3 Sneakers",
-  "title_he": "New Balance Men's 574 V3 Sneakers",
-  "price": "$92.00",
-  "was": "$99.99",
-  "discount": "8%",
-  "rating": "4.6",
-  "reviews": "14,612",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1805,
-  "image": "https://m.media-amazon.com/images/I/61bgYUJXHPL._AC_SL1500_.jpg",
-  "variant": 283,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1805,
-   1806
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d23437a7-05c6-4c3e-bb76-3a254ca2c552/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-05T16:06:44.892420+00:00"
- },
- {
   "asin": "B0GVVNJ359",
   "title": "Levi's Men's 501 Original Fit Jeans",
   "title_he": "ג'ינס 501 Original Fit לגברים של Levi's",
@@ -1126,5 +1096,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-06T12:01:14.806496+00:00"
+ },
+ {
+  "asin": "B0CYTK3DXR",
+  "title": "Tom’s of Maine Fruity Natural Kids Fluoride Toothpaste Variety Pack, 5.1 oz",
+  "title_he": "מארז מגוון משחת שיניים של טום אוף מיין פירותי Natural Kids פלואוריד, 5.1 אונקיות",
+  "price": "$15.32",
+  "was": "",
+  "discount": "",
+  "rating": "4.5",
+  "reviews": "1,521",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1864,
+  "image": "https://m.media-amazon.com/images/I/81fduQDHEXL._AC_SL1500_.jpg",
+  "variant": 118,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1864,
+   1865
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/77b994e0-9e70-4125-8958-08ab02170c54/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-06T12:15:56.136312+00:00"
  }
 ]

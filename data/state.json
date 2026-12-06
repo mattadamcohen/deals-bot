@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 20
+  "2026-12-06": 21
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -98,6 +98,7 @@
   "B0DNHPJMCM": "2026-12-03T12:31:11.371709+00:00",
   "B0DP4KNGWM": "2026-11-18T14:34:05.411603+00:00",
   "B0DPJKQ7NS": "2026-12-04T05:46:10.249847+00:00",
+  "B0DPLDG17T": "2026-12-06T12:15:56.138200+00:00",
   "B0DQK5FQQY": "2026-12-04T11:15:53.384144+00:00",
   "B0DQV9PZ8S": "2026-11-17T18:01:00.469465+00:00",
   "B0DWY189WB": "2026-11-19T14:00:59.709483+00:00",
@@ -893,6 +894,7 @@
   "thuram outdoor tactical bag": "2026-12-02T17:46:56.639388+00:00",
   "timemore basic mirror pour": "2026-11-23T17:46:20.002492+00:00",
   "tnce tuya wifi zigbee": "2026-11-27T07:15:48.525966+00:00",
+  "tom s of maine": "2026-12-06T12:15:56.138205+00:00",
   "tommy hilfiger classic zip": "2026-12-06T10:01:18.080150+00:00",
   "tommy hilfiger down alternative": "2026-12-01T20:16:07.802317+00:00",
   "tommy hilfiger long sleeve": "2026-12-06T06:39:06.530272+00:00",
@@ -1806,14 +1808,14 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T05:20:59.574646+00:00",
- "last_post_at": "2026-12-06T12:01:14.808776+00:00",
+ "last_post_at": "2026-12-06T12:15:56.137929+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
    "left": 3
   },
   "2026-12-06": {
-   "joined": 20,
+   "joined": 21,
    "left": 1
   }
  },
@@ -2866,15 +2868,6 @@
    "was": 3990
   },
   {
-   "alt": [],
-   "id": "B0CYTK3DXR",
-   "not_before": "2026-12-05T11:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1204-B0CYTK3DXR",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0CYTK3DXR"
-  },
-  {
    "desc_he": "\u05d3\u05d2\u05dd \u05ea\u05e6\u05d5\u05d2\u05d4 \u05d0\u05e4\u05d9 \u05e9\u05dc \u05e9\u05dc\u05d5\u05e9\u05ea \u05e4\u05d5\u05e7\u05d9\u05de\u05d5\u05e0\u05d9 \u05d4\u05e4\u05ea\u05d9\u05d7\u05d4 \u05d1\u05e6\u05d5\u05e8\u05ea\u05dd \u05d4\u05d0\u05d1\u05d5\u05dc\u05d5\u05e6\u05d9\u05d5\u05e0\u05d9\u05ea \u05d4\u05e1\u05d5\u05e4\u05d9\u05ea: \u05d3\u05e9\u05d0, \u05d0\u05e9 \u05d5\u05de\u05d9\u05dd. \u05e0\u05de\u05db\u05e8\u05d5 250+ \u05d1-KSP",
    "id": "481314",
    "image": "https://img.ksp.co.il/item/481314/b_1.jpg",
@@ -3217,6 +3210,7 @@
   "B0CSDF3YFB": "2026-11-21T15:00:57.223672+00:00",
   "B0CT938GLB": "2026-11-30T18:06:26.528308+00:00",
   "B0CX4RLCXW": "2026-11-26T06:34:57.578137+00:00",
+  "B0CYTK3DXR": "2026-12-06T12:15:56.115238+00:00",
   "B0CZ89PFG3": "2026-11-16T19:49:00.727765+00:00",
   "B0CZJMQXSY": "2026-11-25T18:19:10.654476+00:00",
   "B0D1XLNWP2": "2026-11-27T13:01:55.177613+00:00",
@@ -3826,8 +3820,8 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/glass food storage containers",
+  "pick",
   "pick",
   "pick"
  ],
@@ -3840,17 +3834,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "car",
   "fashion",
   "fashion",
   "home",
   "kitchen",
   "tech",
-  "home"
+  "home",
+  "kids"
  ],
  "recent_titles": [
-  "Electro Max 1200W Electric Quartz Heater Wall Mounted Patio Heater Stainless Steel 2-Speed Electric Space Heater Air Warmer for Israel 230V",
   "Xiaomi Sound Outdoor 30W Portable Bluetooth Speaker IP67 Waterproof Deep Bass 12H Battery TWS Stereo Pairing Bluetooth 5.4 Built in Mic Outdoor Wireless Speaker",
   "\u05d6\u05d5\u05d2 \u05d1\u05e7\u05d1\u05d5\u05e7\u05d9 \u05e9\u05ea\u05d9\u05d9\u05d4 \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd Contigo Easy Clean, 420 \u05de\"\u05dc, \u05d3\u05d9\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8\u05d9\u05dd \u05d5\u05db\u05e8\u05d9\u05e9\u05d9\u05dd",
   "\u05e2\u05e8\u05db\u05ea 6 \u05e1\u05db\u05d9\u05e0\u05d9\u05dd Ninja K32006 \u05e2\u05dd \u05de\u05e2\u05de\u05d3 \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d5\u05d1\u05e0\u05d4",
@@ -3861,7 +3854,8 @@
   "Bedsure Comforter Duvet Insert, Quilted Bedding Blanket, Oeko-TEX",
   "HTMCK Manual Vacuum Sealed Coffee Jar High Borosilicate Glass Moisture Proof Tea Storage Container for Kitchen Food Preservation",
   "Baseus 2 Pack 65W USB C Charger Block, PPS 3-Port Fast Compact USB C Brick",
-  "Lacoste Sport Stripe 100% Cotton 6-Piece Towel Set, Meteorite"
+  "Lacoste Sport Stripe 100% Cotton 6-Piece Towel Set, Meteorite",
+  "Tom\u2019s of Maine Fruity Natural Kids Fluoride Toothpaste Variety Pack, 5.1 oz"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4067,6 +4061,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
- "tg_offset": 260136430
+ "since_ali": 3,
+ "tg_offset": 260136431
 }
