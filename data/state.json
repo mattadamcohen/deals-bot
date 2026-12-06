@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 14
+  "2026-12-06": 15
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -103,6 +103,7 @@
   "B0DXC8K1S5": "2026-12-03T07:31:30.484236+00:00",
   "B0DYDC75Z6": "2026-12-01T10:46:14.872444+00:00",
   "B0DYDC96JY": "2026-11-16T18:16:27.065903+00:00",
+  "B0DYDJ3T5B": "2026-12-06T09:31:15.016775+00:00",
   "B0DZ2T631C": "2026-12-04T07:31:07.837384+00:00",
   "B0DZML2RR7": "2026-11-27T06:31:14.418153+00:00",
   "B0F1Y8WH4Y": "2026-11-23T06:31:02.420314+00:00",
@@ -496,7 +497,7 @@
   "for tineco floor one": "2026-11-29T13:30:51.966425+00:00",
   "fossil minimalist quartz stainless": "2026-11-16T18:16:27.065909+00:00",
   "fossil wallet": "2026-12-01T11:01:51.819237+00:00",
-  "fossil watch": "2026-12-01T10:46:14.872450+00:00",
+  "fossil watch": "2026-12-06T09:31:15.016780+00:00",
   "frameo wifi digital picture": "2026-12-04T08:01:52.109431+00:00",
   "friends city street view": "2026-11-28T19:15:51.336331+00:00",
   "friends princess luxury ice": "2026-11-18T05:01:00.254571+00:00",
@@ -1798,7 +1799,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T05:20:59.574646+00:00",
- "last_post_at": "2026-12-06T09:01:10.132443+00:00",
+ "last_post_at": "2026-12-06T09:31:15.016526+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2810,14 +2811,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-04-13",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-04-14",
    "store": "amazon_focus",
    "url": "focus"
@@ -3239,6 +3232,7 @@
   "B0B1RWJ4QJ": "2026-11-23T18:04:28.402742+00:00",
   "B0B2RM68G2": "2026-11-20T13:01:28.290700+00:00",
   "B0B3HTQ4YT": "2026-11-27T12:31:05.205673+00:00",
+  "B0B4H6K6J7": "2026-12-06T09:31:14.956245+00:00",
   "B0B6B25BKW": "2026-11-20T14:01:00.195937+00:00",
   "B0B73XM8ZB": "2026-11-24T12:31:01.844488+00:00",
   "B0B7535QC3": "2026-11-16T11:31:03.776706+00:00",
@@ -3909,17 +3903,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "kitchen",
   "other",
   "tech",
   "home",
   "other",
   "other",
-  "car"
+  "car",
+  "fashion"
  ],
  "recent_titles": [
-  "Zulay Kitchen 9-Piece Teak Wooden Utensils for Cooking - Natural Teak Utensil Set with Premium Gift Box - Non-Stick Wooden Spoons for Cooking - Kitchen Gift Set - Comfortable Grip Wooden Utensil Set",
   "adidas Unisex-Adult Samba Indoor Sneakers",
   "\u05d8\u05dc\u05d5\u05d5\u05d9\u05d6\u05d9\u05d4 \u05d7\u05db\u05de\u05d4 40 \u05d0\u05d9\u05e0\u05e5' TCL S5K FHD QLED \u05e2\u05dd Google TV",
   "Tommy Hilfiger Men's Long Sleeve Oxford Shirts in Regular Fit, Men's Button Down Shirts, Also Available in Big and Tall",
@@ -3930,7 +3923,8 @@
   "\u05d6\u05d5\u05d2 \u05d1\u05e7\u05d1\u05d5\u05e7\u05d9 \u05e9\u05ea\u05d9\u05d9\u05d4 \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd Contigo Easy Clean, 420 \u05de\"\u05dc, \u05d3\u05d9\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8\u05d9\u05dd \u05d5\u05db\u05e8\u05d9\u05e9\u05d9\u05dd",
   "\u05e2\u05e8\u05db\u05ea 6 \u05e1\u05db\u05d9\u05e0\u05d9\u05dd Ninja K32006 \u05e2\u05dd \u05de\u05e2\u05de\u05d3 \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d5\u05d1\u05e0\u05d4",
   "\u05de\u05db\u05d5\u05e0\u05ea \u05d1\u05e8\u05d3 \u05d5\u05de\u05e9\u05e7\u05d0\u05d5\u05ea \u05e7\u05e4\u05d5\u05d0\u05d9\u05dd Neovix NV-A02C, 1.5 \u05dc\u05d9\u05d8\u05e8",
-  "LEIBOO Wireless Car Air Compressor Air Pump Electric Tire Inflator Pump for Motorcycle Bicycle AUTO Tyre with Digital Display"
+  "LEIBOO Wireless Car Air Compressor Air Pump Electric Tire Inflator Pump for Motorcycle Bicycle AUTO Tyre with Digital Display",
+  "Fossil Women's Watch, Raquel Quartz Stainless Steel Watch for Women"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4128,6 +4122,6 @@
   "pick-1206-il-1005013562273432",
   "pick-1206-il-1005013470856438"
  ],
- "since_ali": 8,
+ "since_ali": 9,
  "tg_offset": 260136423
 }
