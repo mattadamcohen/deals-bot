@@ -1957,6 +1957,12 @@ def post_due(state):
         log(f"Outside posting hours ({start}:00-{end}:00 Israel), nothing to do")
         return False
     per_day = CONFIG.get("posts_per_day", 20)
+    nowi0, done0 = now().isoformat(), set(state.get("scheduled_picks_done", []))
+    backlog = [x for x in state.get("pick_queue", []) if str(x.get("sid", "")).startswith("pick-") and x.get("not_before", "") <= nowi0] + \
+              [x for x in CONFIG.get("scheduled_picks", []) if x["sid"] not in done0 and x.get("not_before", "") <= nowi0]
+    if len(backlog) >= CONFIG.get("backlog_min", 4):  # Matt: go up to 45 a day while his picks are backed up (Dec 6)
+        per_day = max(per_day, CONFIG.get("posts_per_day_backlog", 45))
+        log(f"  {len(backlog)} of Matt's picks waiting: pacing at {per_day} posts a day")
     today = local.date().isoformat()
     if state.get("day_counts", {}).get(today, 0) >= per_day:
         # Matt's own picks still go out after the daily cap (they were silently skipped before)
