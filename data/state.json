@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 3
+  "2026-12-06": 4
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -195,6 +195,7 @@
   "B0H3C55T9J": "2026-11-29T15:46:11.526481+00:00",
   "B0H3KM4F3Q": "2026-11-26T11:01:02.608201+00:00",
   "B0H3M9B3JN": "2026-12-05T17:01:05.982113+00:00",
+  "B0H487S4HK": "2026-12-06T06:16:26.744024+00:00",
   "B0H4JNX1SB": "2026-12-04T09:30:56.660362+00:00",
   "B0H5KS154B": "2026-11-19T07:34:38.275829+00:00",
   "B0H5WRQK7Q": "2026-11-16T10:34:59.369539+00:00",
@@ -267,6 +268,7 @@
   "adidas fifa world cup": "2026-12-04T11:15:53.384150+00:00",
   "adidas genuine originals durable": "2026-11-16T19:17:07.482572+00:00",
   "adidas runfalcon": "2026-11-23T07:31:21.099373+00:00",
+  "adidas unisex- samba indoor": "2026-12-06T06:16:26.744030+00:00",
   "adjustable light up inline": "2026-11-22T09:45:59.095922+00:00",
   "ai hand warmers rechargeable": "2026-11-19T19:30:52.415196+00:00",
   "ailun screen protector camera": "2026-11-15T18:45:41.691801+00:00",
@@ -1786,7 +1788,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T05:20:59.574646+00:00",
- "last_post_at": "2026-12-06T06:01:29.503985+00:00",
+ "last_post_at": "2026-12-06T06:16:26.743750+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2804,14 +2806,6 @@
    "url": "https://www.aliexpress.com/item/1005007010433260.html"
   },
   {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-04-12",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "desc_he": "\u05de\u05e1\u05da QLED \u05dc\u05dc\u05d0 \u05de\u05e1\u05d2\u05e8\u05ea, HDR10, \u05e6\u05dc\u05d9\u05dc Dolby Audio \u05d5-Google TV \u05de\u05d5\u05d1\u05e0\u05d4. \u05e2\u05d3 4 \u05ea\u05e9\u05dc\u05d5\u05de\u05d9\u05dd \u05dc\u05dc\u05d0 \u05e8\u05d9\u05d1\u05d9\u05ea",
    "id": "404848",
    "image": "https://img.ksp.co.il/item/404848/b_1.jpg",
@@ -3305,6 +3299,7 @@
   "B0CHY7B7LP": "2026-11-20T14:01:00.195964+00:00",
   "B0CJK2GQ59": "2026-12-04T11:31:01.959542+00:00",
   "B0CJR9493M": "2026-12-01T07:16:09.790337+00:00",
+  "B0CKMK7YR7": "2026-12-06T06:16:26.722960+00:00",
   "B0CL7JYSP5": "2026-11-25T19:01:09.407757+00:00",
   "B0CL7L523F": "2026-11-24T13:34:08.616792+00:00",
   "B0CLGNYKFR": "2026-12-02T09:49:13.282820+00:00",
@@ -3915,8 +3910,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/kids school backpack",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -3929,16 +3924,15 @@
  ],
  "recent_themes": [
   "fashion",
-  "fashion",
   "home",
   "other",
   "other",
   "car",
   "home",
-  "kitchen"
+  "kitchen",
+  "fashion"
  ],
  "recent_titles": [
-  "LED Light Up Magic UFO Deformation Flying Saucer Ball Dog Toy Outdoor Interactive Throw Flying Disc Pet Chew Toy Puppy Dogs",
   "Solar Light Outdoor Super Bright Motion Sensor Solar Strong Power 234LED Garden Wall Lamp IP65 Waterproof 3 Working Mode",
   "REVASRI Golf Laser Rangefinder Type-C Charge 600M/1000M 6X Magnification Monocular Telescope Range Finder for Outdoor Sports",
   "Foldable Kids Sofa Baby Seat Chair Foam Filled Toddler Sleeping Couch Reading Armchair for Reading Relaxing Nursery Bedroom",
@@ -3949,7 +3943,8 @@
   "BioDance \u05de\u05d0\u05e8\u05d6 4 \u05de\u05e1\u05db\u05d5\u05ea \u05d1\u05d9\u05d5 \u05e7\u05d5\u05dc\u05d2\u05df \u05d4\u05d9\u05d3\u05e8\u05d5\u05d2'\u05dc \u05dc\u05e4\u05e0\u05d9\u05dd",
   "Car scratch remover and polishing compound kit",
   "Cute Cartoon Dinosaur Baby Backpacks Kindergarten Schoolbag Children Boys Girls School Bags Adjustable Animals Kid Backpack",
-  "Zulay Kitchen 9-Piece Teak Wooden Utensils for Cooking - Natural Teak Utensil Set with Premium Gift Box - Non-Stick Wooden Spoons for Cooking - Kitchen Gift Set - Comfortable Grip Wooden Utensil Set"
+  "Zulay Kitchen 9-Piece Teak Wooden Utensils for Cooking - Natural Teak Utensil Set with Premium Gift Box - Non-Stick Wooden Spoons for Cooking - Kitchen Gift Set - Comfortable Grip Wooden Utensil Set",
+  "adidas Unisex-Adult Samba Indoor Sneakers"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4143,6 +4138,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260136417
 }
