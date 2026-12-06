@@ -2174,6 +2174,17 @@ def main():
             q.remove(x)
         ready = [x for x in q if x.get("not_before", "") <= now().isoformat()]
         ready = [x for x in ready if mine(x)] + [x for x in ready if not mine(x)]
+        # Never more than 6 Amazon posts in a row, even if Matt's picks wait a little (Matt, Dec 6)
+        streak = 0
+        for x in reversed(load_json(ROOT / "data" / "posts.json", [])):
+            if (x.get("store") or "amazon") != "amazon":
+                break
+            streak += 1
+        if streak >= CONFIG.get("max_amazon_streak", 6):
+            ready = [x for x in ready if x.get("store") not in ("amazon", "amazon_focus")]
+            if not ready:
+                state["since_ali"] = CONFIG.get("aliexpress_every", 3)  # force an AliExpress turn instead
+            log(f"  {streak} Amazon posts in a row: next post must be AliExpress/KSP")
         pk = ready[0] if ready else None
     if due and not targeted and not OWNER_TEST and state.get("pick_queue") and pk:
         try:
