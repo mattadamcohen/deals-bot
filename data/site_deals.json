@@ -1,5 +1,51 @@
 [
 {
+"id": "B01KWHW2CE",
+"store": "amazon",
+"theme": "fashion",
+"title_he": "טומי הילפיגר ז'קט פליסה פולארי קלאסי עם רוכסן לגברים",
+"title_en": "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
+"price": "$49.38",
+"was": "",
+"discount": "",
+"rating": "4.6",
+"reviews": "8,130",
+"sold": "",
+"pop": 8130.0,
+"img": "https://m.media-amazon.com/images/I/81rETb9793L._AC_SL1500_.jpg",
+"link": "https://www.amazon.com/dp/B01KWHW2CE?tag=ilamazondeals-20",
+"posted_at": "2026-12-06T10:01:18.078374+00:00",
+"il": false,
+"msg": [
+1855,
+1855,
+1856
+]
+},
+{
+"id": "B0B4H6K6J7",
+"store": "amazon",
+"theme": "fashion",
+"title_he": "שעון נשים Fossil, שעון נירוסטה Raquel Quartz לנשים",
+"title_en": "Fossil Women's Watch, Raquel Quartz Stainless Steel Watch for Women",
+"price": "$130.39",
+"was": "$195.00",
+"discount": "33%",
+"rating": "4.7",
+"reviews": "558",
+"sold": "",
+"pop": 558.0,
+"img": "https://m.media-amazon.com/images/I/61z9wvRJTcL._AC_SL1500_.jpg",
+"link": "https://www.amazon.com/dp/B0B4H6K6J7?tag=ilamazondeals-20",
+"posted_at": "2026-12-06T09:31:15.014456+00:00",
+"il": false,
+"msg": [
+1853,
+1853,
+1854
+]
+},
+{
 "id": "ali-1005007010433260",
 "store": "aliexpress",
 "theme": "car",
@@ -8122,29 +8168,6 @@
 1122,
 1123,
 1124
-]
-},
-{
-"id": "B01KWHW2CE",
-"store": "amazon",
-"theme": "fashion",
-"title_he": "טומי הילפיגר ז'קט פליסה פולארי קלאסי רוכסן לגברים",
-"title_en": "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
-"price": "$49.33",
-"was": "",
-"discount": "",
-"rating": "4.7",
-"reviews": "8,090",
-"sold": "",
-"pop": 8090.0,
-"img": "https://m.media-amazon.com/images/I/81rETb9793L._AC_SL1500_.jpg",
-"link": "https://www.amazon.com/dp/B01KWHW2CE?tag=ilamazondeals-20",
-"posted_at": "2026-11-26T11:31:29.674750+00:00",
-"msg": [
-1119,
-1119,
-1120,
-1121
 ]
 },
 {
