@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-05": 23
+  "2026-12-06": 1
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -338,6 +338,7 @@
   "capacity clothes storage bag": "2026-11-22T15:32:30.042662+00:00",
   "car dvr dash cam": "2026-11-18T08:31:39.245349+00:00",
   "car mirror radio multimedia": "2026-11-20T19:00:59.482341+00:00",
+  "car scratch remover and": "2026-12-06T05:01:48.235410+00:00",
   "car seat headrest adjustable": "2026-11-28T14:44:01.005776+00:00",
   "car trunk storage bag": "2026-12-01T19:30:57.642329+00:00",
   "car vacuum cleaner pa": "2026-11-26T15:15:54.674647+00:00",
@@ -978,7 +979,7 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "finder_limits": {
-  "754199560:2026-12-05": 3
+  "742752145:2026-12-06": 1
  },
  "focus_done": [
   "focus-brand-fashion-2026-12-05-17",
@@ -1782,7 +1783,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-05T16:03:07.015384+00:00",
- "last_post_at": "2026-12-05T20:45:44.291589+00:00",
+ "last_post_at": "2026-12-06T05:01:48.235060+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2796,16 +2797,6 @@
    "url": "https://www.aliexpress.com/item/1005007010433260.html"
   },
   {
-   "alt": [],
-   "id": "1005007792098176",
-   "not_before": "2026-12-05T16:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1204-1005007792098176",
-   "store": "aliexpress",
-   "title": "Car scratch remover and polishing compound kit",
-   "url": "https://www.aliexpress.com/item/1005007792098176.html"
-  },
-  {
    "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
@@ -3602,6 +3593,7 @@
   "ali-1005007700990845": "2026-12-01T19:15:52.744892+00:00",
   "ali-1005007781344048": "2026-11-28T20:19:41.780433+00:00",
   "ali-1005007791605630": "2026-12-02T11:45:54.285164+00:00",
+  "ali-1005007792098176": "2026-12-06T05:01:48.200210+00:00",
   "ali-1005007805516838": "2026-11-19T15:31:12.173190+00:00",
   "ali-1005007805563822": "2026-11-18T16:01:31.926969+00:00",
   "ali-1005007805565555": "2026-11-16T13:16:21.004996+00:00",
@@ -3929,8 +3921,8 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/drawer organizer",
+  "pick",
   "pick",
   "pick"
  ],
@@ -3943,17 +3935,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "home",
   "other",
   "kids",
   "fashion",
   "fashion",
   "home",
   "other",
-  "other"
+  "other",
+  "car"
  ],
  "recent_titles": [
-  "Under Armour Women's Rival Fleece Hoodie",
   "Svbony SV28plus 50/60/70mm Spotting Scope Powerful Zoom Telescope Long Range PORRO Prism Suit Archery Target Shooting Camping",
   "48-180 Colors Dual Tip Brush & Chisel Permanent Art Marker Pens Drawing Supplies Kit for Coloring Illustrations Back to School",
   "LED Light Up Magic UFO Deformation Flying Saucer Ball Dog Toy Outdoor Interactive Throw Flying Disc Pet Chew Toy Puppy Dogs",
@@ -3964,7 +3955,8 @@
   "Nautica Men's Quarter-Zip Sweater",
   "Space Saving Drawer Pliers Rack Sturdy Tool Organizer Storage Holds Up to Ten Pliers for Toolbox",
   "\u05de\u05e6\u05dc\u05de\u05d4 \u05d3\u05d9\u05d2\u05d9\u05d8\u05dc\u05d9\u05ea Canon IXY 650 m, \u05e9\u05d7\u05d5\u05e8",
-  "BioDance \u05de\u05d0\u05e8\u05d6 4 \u05de\u05e1\u05db\u05d5\u05ea \u05d1\u05d9\u05d5 \u05e7\u05d5\u05dc\u05d2\u05df \u05d4\u05d9\u05d3\u05e8\u05d5\u05d2'\u05dc \u05dc\u05e4\u05e0\u05d9\u05dd"
+  "BioDance \u05de\u05d0\u05e8\u05d6 4 \u05de\u05e1\u05db\u05d5\u05ea \u05d1\u05d9\u05d5 \u05e7\u05d5\u05dc\u05d2\u05df \u05d4\u05d9\u05d3\u05e8\u05d5\u05d2'\u05dc \u05dc\u05e4\u05e0\u05d9\u05dd",
+  "Car scratch remover and polishing compound kit"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4159,5 +4151,5 @@
   "shot-1121-8"
  ],
  "since_ali": 2,
- "tg_offset": 260136413
+ "tg_offset": 260136415
 }
