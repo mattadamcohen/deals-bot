@@ -2153,6 +2153,10 @@ def main():
     state = load_state()
     inbox(state)
     giveaway_draw(state)
+    if arg("store") in ("group-test", "group-now"):  # grouped post on demand: to Matt only, or to the channel now
+        group_post(state, test=arg("store") == "group-test", force=True)
+        save_state(state)
+        return
     due = post_due(state)
     if not due:
         save_state(state)
@@ -2296,10 +2300,6 @@ def main():
                                                       "over_cap_ok": True, "sid": sid, "focus": True})
             fdone.add(sid)
     state["focus_done"] = sorted(fdone)[-60:]
-    if arg("store") in ("group-test", "group-now"):  # grouped post on demand: to Matt only, or to the channel now
-        group_post(state, test=arg("store") == "group-test", force=True)
-        save_state(state)
-        return
     # Matt's own picks (links he sent the bot) go first
     pk = None
     if due and not targeted and not OWNER_TEST and state.get("pick_queue"):
