@@ -4272,6 +4272,15 @@
       "over_cap_ok": true,
       "sid": "pick-1205d-1005003118120456",
       "not_before": "2026-12-05T17:55:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B01KWHXTOE",
+      "url": "https://www.amazon.com/dp/B01KWHXTOE",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1206-B01KWHXTOE",
+      "not_before": "2026-12-06T11:40:00+00:00"
     }
   ],
   "giftbox_alternate": true,
