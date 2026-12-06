@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 12
+  "2026-12-06": 13
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -701,6 +701,7 @@
   "needoh halloween christmas squeeze": "2026-11-24T08:02:05.266202+00:00",
   "needoh holographic ribbon squeeze": "2026-11-23T05:15:43.489626+00:00",
   "needoh textured slow rebound": "2026-11-22T17:02:02.059944+00:00",
+  "neovix nv-a c": "2026-12-06T08:31:23.084294+00:00",
   "netac ssd nvme m": "2026-11-16T11:01:01.700334+00:00",
   "new balance": "2026-11-26T05:01:02.372053+00:00",
   "new balance v sneakers": "2026-12-05T16:06:44.894687+00:00",
@@ -1796,14 +1797,14 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T05:20:59.574646+00:00",
- "last_post_at": "2026-12-06T08:00:58.497775+00:00",
+ "last_post_at": "2026-12-06T08:31:23.083969+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
    "left": 3
   },
   "2026-12-06": {
-   "joined": 13,
+   "joined": 14,
    "left": 0
   }
  },
@@ -2812,19 +2813,6 @@
    "sid": "pick-1203-1005007010433260",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005007010433260.html"
-  },
-  {
-   "desc_he": "\u05de\u05db\u05d9\u05e0\u05d4 \u05d1\u05e8\u05d3, \u05e9\u05d9\u05d9\u05e7\u05d9\u05dd \u05e7\u05e4\u05d5\u05d0\u05d9\u05dd \u05d5\u05d2\u05dc\u05d9\u05d3\u05d4 \u05e8\u05db\u05d4 \u05d1\u05dc\u05d9 \u05dc\u05d4\u05d5\u05e1\u05d9\u05e3 \u05e7\u05e8\u05d7. 3 \u05de\u05e6\u05d1\u05d9 \u05e7\u05d9\u05e8\u05d5\u05e8 \u05d5\u05ea\u05e6\u05d5\u05d2\u05d4 \u05d3\u05d9\u05d2\u05d9\u05d8\u05dc\u05d9\u05ea",
-   "id": "494720",
-   "image": "https://img.ksp.co.il/item/494720/b_1.jpg",
-   "not_before": "2026-12-04T10:50:00+00:00",
-   "over_cap_ok": true,
-   "price": 599,
-   "sid": "pick-ksp-494720",
-   "store": "ksp",
-   "title": "\u05de\u05db\u05d5\u05e0\u05ea \u05d1\u05e8\u05d3 \u05d5\u05de\u05e9\u05e7\u05d0\u05d5\u05ea \u05e7\u05e4\u05d5\u05d0\u05d9\u05dd Neovix NV-A02C, 1.5 \u05dc\u05d9\u05d8\u05e8",
-   "url": "https://ksp.co.il/web/item/494720",
-   "was": 0
   },
   {
    "focus": true,
@@ -3883,6 +3871,7 @@
   "ksp-488401": "2026-12-02T17:30:50.812559+00:00",
   "ksp-494632": "2026-12-03T16:45:46.167577+00:00",
   "ksp-494698": "2026-12-03T06:31:01.581902+00:00",
+  "ksp-494720": "2026-12-06T08:31:23.055151+00:00",
   "ksp-494925": "2026-12-02T15:16:05.615585+00:00",
   "ksp-510801": "2026-12-06T07:30:52.301661+00:00",
   "ksp-515724": "2026-12-04T14:30:57.399581+00:00",
@@ -3905,15 +3894,14 @@
  "recent_themes": [
   "other",
   "other",
-  "other",
   "kitchen",
   "other",
   "tech",
   "home",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "Car scratch remover and polishing compound kit",
   "Cute Cartoon Dinosaur Baby Backpacks Kindergarten Schoolbag Children Boys Girls School Bags Adjustable Animals Kid Backpack",
   "Zulay Kitchen 9-Piece Teak Wooden Utensils for Cooking - Natural Teak Utensil Set with Premium Gift Box - Non-Stick Wooden Spoons for Cooking - Kitchen Gift Set - Comfortable Grip Wooden Utensil Set",
   "adidas Unisex-Adult Samba Indoor Sneakers",
@@ -3924,7 +3912,8 @@
   "Electro Max 1200W Electric Quartz Heater Wall Mounted Patio Heater Stainless Steel 2-Speed Electric Space Heater Air Warmer for Israel 230V",
   "Xiaomi Sound Outdoor 30W Portable Bluetooth Speaker IP67 Waterproof Deep Bass 12H Battery TWS Stereo Pairing Bluetooth 5.4 Built in Mic Outdoor Wireless Speaker",
   "\u05d6\u05d5\u05d2 \u05d1\u05e7\u05d1\u05d5\u05e7\u05d9 \u05e9\u05ea\u05d9\u05d9\u05d4 \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd Contigo Easy Clean, 420 \u05de\"\u05dc, \u05d3\u05d9\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8\u05d9\u05dd \u05d5\u05db\u05e8\u05d9\u05e9\u05d9\u05dd",
-  "\u05e2\u05e8\u05db\u05ea 6 \u05e1\u05db\u05d9\u05e0\u05d9\u05dd Ninja K32006 \u05e2\u05dd \u05de\u05e2\u05de\u05d3 \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d5\u05d1\u05e0\u05d4"
+  "\u05e2\u05e8\u05db\u05ea 6 \u05e1\u05db\u05d9\u05e0\u05d9\u05dd Ninja K32006 \u05e2\u05dd \u05de\u05e2\u05de\u05d3 \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d5\u05d1\u05e0\u05d4",
+  "\u05de\u05db\u05d5\u05e0\u05ea \u05d1\u05e8\u05d3 \u05d5\u05de\u05e9\u05e7\u05d0\u05d5\u05ea \u05e7\u05e4\u05d5\u05d0\u05d9\u05dd Neovix NV-A02C, 1.5 \u05dc\u05d9\u05d8\u05e8"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4122,6 +4111,6 @@
   "pick-1206-il-1005013562273432",
   "pick-1206-il-1005013470856438"
  ],
- "since_ali": 7,
- "tg_offset": 260136422
+ "since_ali": 8,
+ "tg_offset": 260136423
 }
