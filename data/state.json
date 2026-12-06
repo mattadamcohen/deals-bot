@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 10
+  "2026-12-06": 11
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -397,6 +397,7 @@
   "columbia voodoo falls turbodown": "2026-11-27T07:01:19.516005+00:00",
   "comfier back massager with": "2026-11-26T13:01:07.488118+00:00",
   "compression packing cube set": "2026-12-05T16:04:42.089818+00:00",
+  "contigo easy clean": "2026-12-06T07:30:52.366883+00:00",
   "controller gaming accessories for": "2026-11-24T08:30:48.600340+00:00",
   "coofandy t shirt short": "2026-11-23T10:15:55.012446+00:00",
   "coospo hw armband heart": "2026-11-22T17:30:56.726454+00:00",
@@ -1794,14 +1795,14 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T05:20:59.574646+00:00",
- "last_post_at": "2026-12-06T07:04:50.998279+00:00",
+ "last_post_at": "2026-12-06T07:30:52.366591+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
    "left": 3
   },
   "2026-12-06": {
-   "joined": 9,
+   "joined": 10,
    "left": 0
   }
  },
@@ -2810,19 +2811,6 @@
    "sid": "pick-1203-1005007010433260",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005007010433260.html"
-  },
-  {
-   "desc_he": "\u05e4\u05d9\u05d9\u05d4 \u05e0\u05e4\u05ea\u05d7\u05ea \u05d1\u05dc\u05d7\u05d9\u05e6\u05ea \u05db\u05e4\u05ea\u05d5\u05e8, \u05e9\u05e1\u05ea\u05d5\u05dd \u05e0\u05d2\u05d3 \u05d8\u05e4\u05d8\u05d5\u05e4\u05d9\u05dd \u05d5\u05db\u05d9\u05e1\u05d5\u05d9 \u05dc\u05e4\u05d9\u05d9\u05d4. \u05e7\u05dc\u05d9\u05dd \u05dc\u05e0\u05d9\u05e7\u05d5\u05d9",
-   "id": "510801",
-   "image": "https://img.ksp.co.il/item/510801/b_1.jpg",
-   "not_before": "2026-12-04T10:40:00+00:00",
-   "over_cap_ok": true,
-   "price": 82,
-   "sid": "pick-ksp-510801",
-   "store": "ksp",
-   "title": "\u05d6\u05d5\u05d2 \u05d1\u05e7\u05d1\u05d5\u05e7\u05d9 \u05e9\u05ea\u05d9\u05d9\u05d4 \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd Contigo Easy Clean, 420 \u05de\"\u05dc, \u05d3\u05d9\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8\u05d9\u05dd \u05d5\u05db\u05e8\u05d9\u05e9\u05d9\u05dd",
-   "url": "https://ksp.co.il/web/item/510801",
-   "was": 115
   },
   {
    "desc_he": "\u05e1\u05db\u05d9\u05e0\u05d9\u05dd \u05e8\u05d1 \u05ea\u05db\u05dc\u05d9\u05ea\u05d9\u05d9\u05dd \u05d5\u05de\u05e2\u05de\u05d3 \u05e2\u05dd \u05de\u05e9\u05d7\u05d9\u05d6 StaySharp \u05de\u05d5\u05d1\u05e0\u05d4, \u05dc\u05d7\u05d3\u05d5\u05ea \u05dc\u05d0\u05d5\u05e8\u05da \u05d6\u05de\u05df",
@@ -3899,6 +3887,7 @@
   "ksp-494632": "2026-12-03T16:45:46.167577+00:00",
   "ksp-494698": "2026-12-03T06:31:01.581902+00:00",
   "ksp-494925": "2026-12-02T15:16:05.615585+00:00",
+  "ksp-510801": "2026-12-06T07:30:52.301661+00:00",
   "ksp-515724": "2026-12-04T14:30:57.399581+00:00",
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
@@ -3917,17 +3906,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kitchen",
   "fashion",
   "other",
   "other",
   "other",
   "kitchen",
   "other",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "\u05de\u05e6\u05dc\u05de\u05d4 \u05d3\u05d9\u05d2\u05d9\u05d8\u05dc\u05d9\u05ea Canon IXY 650 m, \u05e9\u05d7\u05d5\u05e8",
   "BioDance \u05de\u05d0\u05e8\u05d6 4 \u05de\u05e1\u05db\u05d5\u05ea \u05d1\u05d9\u05d5 \u05e7\u05d5\u05dc\u05d2\u05df \u05d4\u05d9\u05d3\u05e8\u05d5\u05d2'\u05dc \u05dc\u05e4\u05e0\u05d9\u05dd",
   "Car scratch remover and polishing compound kit",
   "Cute Cartoon Dinosaur Baby Backpacks Kindergarten Schoolbag Children Boys Girls School Bags Adjustable Animals Kid Backpack",
@@ -3938,7 +3926,8 @@
   "\u05e1\u05d8 3 \u05de\u05d6\u05d5\u05d5\u05d3\u05d5\u05ea \u05e7\u05e9\u05d9\u05d7\u05d5\u05ea Swiss Voyager Berlin (20+25+30 \u05d0\u05d9\u05e0\u05e5'), \u05e9\u05de\u05e4\u05e0\u05d9\u05d4",
   "Xiaomi Semi Automatic Espresso Machine 20 Bar Pump 1350W Coffee Maker Pre Infusion Precise Temperature Control Steam Wand Milk Frother Touch Screen 0.9L Water Tank",
   "Electro Max 1200W Electric Quartz Heater Wall Mounted Patio Heater Stainless Steel 2-Speed Electric Space Heater Air Warmer for Israel 230V",
-  "Xiaomi Sound Outdoor 30W Portable Bluetooth Speaker IP67 Waterproof Deep Bass 12H Battery TWS Stereo Pairing Bluetooth 5.4 Built in Mic Outdoor Wireless Speaker"
+  "Xiaomi Sound Outdoor 30W Portable Bluetooth Speaker IP67 Waterproof Deep Bass 12H Battery TWS Stereo Pairing Bluetooth 5.4 Built in Mic Outdoor Wireless Speaker",
+  "\u05d6\u05d5\u05d2 \u05d1\u05e7\u05d1\u05d5\u05e7\u05d9 \u05e9\u05ea\u05d9\u05d9\u05d4 \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd Contigo Easy Clean, 420 \u05de\"\u05dc, \u05d3\u05d9\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8\u05d9\u05dd \u05d5\u05db\u05e8\u05d9\u05e9\u05d9\u05dd"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4136,6 +4125,6 @@
   "pick-1206-il-1005013562273432",
   "pick-1206-il-1005013470856438"
  ],
- "since_ali": 5,
- "tg_offset": 260136418
+ "since_ali": 6,
+ "tg_offset": 260136419
 }
