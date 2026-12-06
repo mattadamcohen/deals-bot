@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B078GL8MD6",
-  "title": "Champion Men's Powerblend Pullover Hoodie",
-  "title_he": "קפוצ'ון Powerblend סוודר אלוף לגברים",
-  "price": "$33.06",
-  "was": "$55.00",
-  "discount": "40%",
-  "rating": "4.7",
-  "reviews": "50,363",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1825,
-  "image": "https://m.media-amazon.com/images/I/51UStNtA3RL._AC_SL1001_.jpg",
-  "variant": 545,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1825,
-   1826
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/7db73ff6-433f-4941-a77a-8ea3f973f556/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-05T19:46:20.417400+00:00"
- },
- {
   "asin": "B0846L1432",
   "title": "Nautica Men's Quarter-Zip Sweater",
   "title_he": "סוודר עם רבע רוכסן לגברים של Nautica",
@@ -1141,5 +1111,32 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-06T16:18:56.742681+00:00"
+ },
+ {
+  "asin": "B0CCP5M5BS",
+  "title": "Whiskey Barrel Coasters Set of 6 - Bar Coasters & Whiskey Gifts for Men",
+  "title_he": "תחתיות חביות וויסקי סט של 6 - תחתיות בר ומתנות וויסקי לגברים",
+  "price": "$23.79",
+  "was": "",
+  "discount": "15%",
+  "rating": "4.8",
+  "reviews": "3,588",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1889,
+  "image": "https://m.media-amazon.com/images/I/91GooO43bIL._AC_SL1500_.jpg",
+  "variant": 222,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-06T16:45:54.776436+00:00"
  }
 ]
