@@ -5079,7 +5079,7 @@
   },
   "manual_reply": {
     "chat_id": "6464359626",
-    "send": false,
+    "send": true,
     "count": 5,
     "max_usd": 75,
     "min_rating": 4.0,
