@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0CJK2GQ59",
-  "title": "DKNY Mens Pants - Slim Fit Ultimate Stretch Chinos, 5-Pocket Business Casual Slacks - Work & Travel Pants for Men",
-  "title_he": "מכנסי גברים DKNY - Slim Fit Ultimate Stretch Chinos, 5 כיסים Business Casual Slacks - מכנסי עבודה ונסיעות לגברים",
-  "price": "$47.40",
-  "was": "",
-  "discount": "",
-  "rating": "4.4",
-  "reviews": "291",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1785,
-  "image": "https://m.media-amazon.com/images/I/61SLQNFAOLL._AC_SL1500_.jpg",
-  "variant": 479,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1785,
-   1786
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/421ad9ad-fa5a-4467-af43-5a0a3da22295.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-04T11:31:01.985483+00:00"
- },
- {
   "asin": "ali-1005013422308954",
   "title": "G10 Mini Thumb Camera, lipstick-shaped pocket digital camera with wide-angle lens",
   "title_he": "G10 Mini Thumb Camera, מצלמת כיס דיגיטלית בצורת שפתון עם עדשה רחבה",
@@ -1120,5 +1090,32 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-06T06:39:06.528187+00:00"
+ },
+ {
+  "asin": "ksp-387729",
+  "title": "סט 3 מזוודות קשיחות Swiss Voyager Berlin (20+25+30 אינץ'), שמפניה",
+  "title_he": "סט 3 מזוודות קשיחות Swiss Voyager Berlin (20+25+30 אינץ'), שמפניה",
+  "price": "₪299",
+  "was": "₪330",
+  "discount": "9%",
+  "rating": "",
+  "reviews": "",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1843,
+  "image": "https://img.ksp.co.il/item/387729/b_1.jpg",
+  "variant": 244,
+  "store": "ksp",
+  "link": "https://ksp.co.il/appkey/22544/item/387729",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "img/ksp-387729.jpg",
+  "category_slug": "pick",
+  "category_en": "KSP deal",
+  "category_he": "דיל KSP",
+  "posted_at": "2026-12-06T07:01:09.201497+00:00"
  }
 ]
