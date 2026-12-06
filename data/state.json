@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 44
+  "2026-12-06": 45
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -899,6 +899,7 @@
   "stylus pen for apple": "2026-11-16T11:31:03.848182+00:00",
   "succebuy in- wi-fi weather": "2026-11-21T07:01:01.406269+00:00",
   "suction cup toy": "2026-11-29T07:15:47.813905+00:00",
+  "super warm winter non-slip": "2026-12-06T19:15:48.621577+00:00",
   "supfine magnetic for iphone": "2026-11-23T09:34:52.107223+00:00",
   "svbony sv plus spotting": "2026-12-05T18:16:00.659868+00:00",
   "swiss voyager berlin": "2026-12-06T07:01:09.203919+00:00",
@@ -1841,7 +1842,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-06T14:19:29.935353+00:00",
- "last_post_at": "2026-12-06T19:01:05.344695+00:00",
+ "last_post_at": "2026-12-06T19:15:48.621203+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2870,15 +2871,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005007832994653",
-   "not_before": "2026-12-06T15:06:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1206d-1005007832994653",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3gsQbaz"
-  },
-  {
-   "alt": [],
    "id": "1005009077776416",
    "not_before": "2026-12-06T15:08:00+00:00",
    "over_cap_ok": true,
@@ -2930,6 +2922,15 @@
    "sid": "focus-kitchen-and-home-2026-12-06-21",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "1005005518762300",
+   "not_before": "2026-12-06T19:06:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1206f-1005005518762300",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4prSs3F"
   }
  ],
  "posted": {
@@ -3388,6 +3389,7 @@
   "ali-1005007805644286": "2026-12-05T15:46:15.039939+00:00",
   "ali-1005007805771153": "2026-11-27T12:01:43.422702+00:00",
   "ali-1005007806183543": "2026-11-24T16:46:17.360259+00:00",
+  "ali-1005007832994653": "2026-12-06T19:15:48.506467+00:00",
   "ali-1005007857255208": "2026-11-24T06:05:46.229490+00:00",
   "ali-1005007857279234": "2026-11-18T05:01:00.183846+00:00",
   "ali-1005007869625249": "2026-12-01T05:30:55.638223+00:00",
@@ -3740,16 +3742,15 @@
  ],
  "recent_themes": [
   "other",
-  "other",
   "kitchen",
   "tech",
   "tech",
   "home",
   "other",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "\u05e2\u05d2\u05dc\u05d4 \u05de\u05e9\u05d5\u05dc\u05d1\u05ea \u05d8\u05d9\u05d5\u05dc\u05d5\u05df Cybex Mios 3, \u05e9\u05d7\u05d5\u05e8 \u05e1\u05e4\u05d9\u05d4 \u05e2\u05dd \u05e9\u05dc\u05d3\u05ea \u05db\u05e8\u05d5\u05dd \u05d7\u05d5\u05dd",
   "Baseus 20000mAh Car Jump Starter Power Bank 2000A 20000mAh Car Battery Charger Auto Emergency Booster Starting Device Jump Start",
   "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
   "Govee RGBIC Floor Lamp Basic, 1000lm LED Corner Lamp",
@@ -3760,7 +3761,8 @@
   "3-in-1 Charging Station for Apple Device, Foldable Magnetic Wireless Fast Charger Stand Compatible with MagSafe for iPhone 18/17/16/15/14/13/12/Air/Duo Series, Apple Watch & AirPods-Black",
   "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Christmas Birthday Gifts for Women Mom Her Girls, Cozy Fleece Thanksgiving Blanket, Off White, 50x60 in",
   "Intelligent sensor trash can - Home opening lid type - Bathroom electric trash can - Living room and bedroom versatile trash can",
-  "304 Stainless Steel Divided Food Plate Dish With Lid Reusable Students Kids 3-Compartment Dinning Plate Microwave Safe Tableware"
+  "304 Stainless Steel Divided Food Plate Dish With Lid Reusable Students Kids 3-Compartment Dinning Plate Microwave Safe Tableware",
+  "Super Warm Winter Non-slip Floor Socks Women Men Snow Socks Sleep Carpet Socks Slippers Socks Women Velvet Boot Unsiex Home Wear"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3902,6 +3904,7 @@
   "pick-1206d-1005011859754912",
   "pick-1206d-1005012794571643",
   "pick-1206e-1005009077776416",
+  "pick-1206f-1005005518762300",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
