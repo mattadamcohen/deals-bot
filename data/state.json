@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 4
+  "2026-12-06": 5
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -868,6 +868,7 @@
   "tarka foldable camping chairs": "2026-11-27T16:15:52.350057+00:00",
   "tarka ultralight lantern stand": "2026-12-01T19:15:52.798455+00:00",
   "tauri for iphone pro": "2026-11-17T09:01:31.220137+00:00",
+  "tcl s k fhd": "2026-12-06T06:30:51.545735+00:00",
   "telesin mah battery slots": "2026-11-18T11:01:29.136545+00:00",
   "temppro tempswift tp h": "2026-11-21T05:04:19.867262+00:00",
   "the children's place boys'": "2026-11-14T07:26:49.650902+00:00",
@@ -1788,7 +1789,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T05:20:59.574646+00:00",
- "last_post_at": "2026-12-06T06:16:26.743750+00:00",
+ "last_post_at": "2026-12-06T06:30:51.545399+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2804,19 +2805,6 @@
    "sid": "pick-1203-1005007010433260",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005007010433260.html"
-  },
-  {
-   "desc_he": "\u05de\u05e1\u05da QLED \u05dc\u05dc\u05d0 \u05de\u05e1\u05d2\u05e8\u05ea, HDR10, \u05e6\u05dc\u05d9\u05dc Dolby Audio \u05d5-Google TV \u05de\u05d5\u05d1\u05e0\u05d4. \u05e2\u05d3 4 \u05ea\u05e9\u05dc\u05d5\u05de\u05d9\u05dd \u05dc\u05dc\u05d0 \u05e8\u05d9\u05d1\u05d9\u05ea",
-   "id": "404848",
-   "image": "https://img.ksp.co.il/item/404848/b_1.jpg",
-   "not_before": "2026-12-04T10:30:00+00:00",
-   "over_cap_ok": true,
-   "price": 1069,
-   "sid": "pick-ksp-404848",
-   "store": "ksp",
-   "title": "\u05d8\u05dc\u05d5\u05d5\u05d9\u05d6\u05d9\u05d4 \u05d7\u05db\u05de\u05d4 40 \u05d0\u05d9\u05e0\u05e5' TCL S5K FHD QLED \u05e2\u05dd Google TV",
-   "url": "https://ksp.co.il/web/item/404848",
-   "was": 0
   },
   {
    "desc_he": "\u05de\u05d6\u05d5\u05d5\u05d3\u05d5\u05ea ABS \u05e7\u05dc\u05d5\u05ea \u05d5\u05e7\u05e9\u05d9\u05d7\u05d5\u05ea, \u05d2\u05dc\u05d2\u05dc\u05d9 \u05e1\u05d9\u05dc\u05d9\u05e7\u05d5\u05df \u05e8\u05d1 \u05db\u05d9\u05d5\u05d5\u05e0\u05d9\u05d9\u05dd \u05d5\u05de\u05e0\u05e2\u05d5\u05dc \u05e7\u05d5\u05de\u05d1\u05d9\u05e0\u05e6\u05d9\u05d4. \u05d9\u05e9 \u05e2\u05d5\u05d3 \u05e6\u05d1\u05e2\u05d9\u05dd \u05d1\u05d0\u05ea\u05e8",
@@ -3894,6 +3882,7 @@
   "ali-32934943614": "2026-11-16T15:31:30.606871+00:00",
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00",
   "ksp-386596": "2026-12-03T13:31:00.786570+00:00",
+  "ksp-404848": "2026-12-06T06:30:51.495261+00:00",
   "ksp-421956": "2026-12-02T16:15:55.035044+00:00",
   "ksp-431458": "2026-12-02T16:01:08.141244+00:00",
   "ksp-436767": "2026-12-05T20:45:44.235825+00:00",
@@ -3909,8 +3898,8 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/kids school backpack",
+  "pick",
   "pick",
   "pick"
  ],
@@ -3923,17 +3912,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "other",
   "other",
   "car",
   "home",
   "kitchen",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "Solar Light Outdoor Super Bright Motion Sensor Solar Strong Power 234LED Garden Wall Lamp IP65 Waterproof 3 Working Mode",
   "REVASRI Golf Laser Rangefinder Type-C Charge 600M/1000M 6X Magnification Monocular Telescope Range Finder for Outdoor Sports",
   "Foldable Kids Sofa Baby Seat Chair Foam Filled Toddler Sleeping Couch Reading Armchair for Reading Relaxing Nursery Bedroom",
   "Champion Men's Powerblend Pullover Hoodie",
@@ -3944,7 +3932,8 @@
   "Car scratch remover and polishing compound kit",
   "Cute Cartoon Dinosaur Baby Backpacks Kindergarten Schoolbag Children Boys Girls School Bags Adjustable Animals Kid Backpack",
   "Zulay Kitchen 9-Piece Teak Wooden Utensils for Cooking - Natural Teak Utensil Set with Premium Gift Box - Non-Stick Wooden Spoons for Cooking - Kitchen Gift Set - Comfortable Grip Wooden Utensil Set",
-  "adidas Unisex-Adult Samba Indoor Sneakers"
+  "adidas Unisex-Adult Samba Indoor Sneakers",
+  "\u05d8\u05dc\u05d5\u05d5\u05d9\u05d6\u05d9\u05d4 \u05d7\u05db\u05de\u05d4 40 \u05d0\u05d9\u05e0\u05e5' TCL S5K FHD QLED \u05e2\u05dd Google TV"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4138,6 +4127,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260136417
 }
