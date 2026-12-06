@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0DJWMXGLB",
-  "title": "adidas FIFA World Cup 26™ Trionda Soccer Ball",
-  "title_he": "adidas FIFA World Cup 26™ Trionda כדור כדורגל",
-  "price": "$39.95",
-  "was": "",
-  "discount": "",
-  "rating": "4.5",
-  "reviews": "3,750",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1783,
-  "image": "https://m.media-amazon.com/images/I/71BirAZbzXL._AC_SL1500_.jpg",
-  "variant": 764,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1783,
-   1784
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-west-2-prod/5f05cb44-4b80-4283-bdc2-02114ef4e376/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-04T11:15:53.381369+00:00"
- },
- {
   "asin": "B0CJK2GQ59",
   "title": "DKNY Mens Pants - Slim Fit Ultimate Stretch Chinos, 5-Pocket Business Casual Slacks - Work & Travel Pants for Men",
   "title_he": "מכנסי גברים DKNY - Slim Fit Ultimate Stretch Chinos, 5 כיסים Business Casual Slacks - מכנסי עבודה ונסיעות לגברים",
@@ -1120,5 +1090,35 @@
   "category_en": "KSP deal",
   "category_he": "דיל KSP",
   "posted_at": "2026-12-06T06:30:51.543726+00:00"
+ },
+ {
+  "asin": "B0FVYP9C57",
+  "title": "Tommy Hilfiger Men's Long Sleeve Oxford Shirts in Regular Fit, Men's Button Down Shirts, Also Available in Big and Tall",
+  "title_he": "חולצות אוקספורד עם שרוולים ארוכים של טומי הילפיגר בגזרה רגילה, חולצות כפתור לגברים, זמינות גם בגדול ובגדול",
+  "price": "$54.57",
+  "was": "",
+  "discount": "",
+  "rating": "4.7",
+  "reviews": "1,706",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1841,
+  "image": "https://m.media-amazon.com/images/I/61pRT5Rx7eL._AC_SL1500_.jpg",
+  "variant": 242,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1841,
+   1842
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/fd302fc7-f814-4ef2-9169-76bdc4f2c40c.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-06T06:39:06.528187+00:00"
  }
 ]
