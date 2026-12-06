@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 45
+  "2026-12-06": 46
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -824,6 +824,7 @@
   "rc robot dog with": "2026-12-04T10:15:45.445485+00:00",
   "realistic finished reborn doll": "2026-11-25T07:45:43.797000+00:00",
   "rear view monitor ips": "2026-11-18T09:01:37.043876+00:00",
+  "record voice activated recorder": "2026-12-06T19:31:02.286519+00:00",
   "reebok aniwa running shoes": "2026-11-27T14:01:09.304681+00:00",
   "reebok club c double": "2026-11-23T07:15:54.072641+00:00",
   "reebok court advance sneakers": "2026-11-26T07:01:06.810508+00:00",
@@ -1842,7 +1843,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-06T14:19:29.935353+00:00",
- "last_post_at": "2026-12-06T19:15:48.621203+00:00",
+ "last_post_at": "2026-12-06T19:31:02.286206+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2870,15 +2871,6 @@
  },
  "pick_queue": [
   {
-   "alt": [],
-   "id": "1005009077776416",
-   "not_before": "2026-12-06T15:08:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1206e-1005009077776416",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c4Pvx1HT"
-  },
-  {
    "desc_he": "\u05d3\u05d2\u05dd \u05ea\u05e6\u05d5\u05d2\u05d4 \u05d0\u05e4\u05d9 \u05e9\u05dc \u05e9\u05dc\u05d5\u05e9\u05ea \u05e4\u05d5\u05e7\u05d9\u05de\u05d5\u05e0\u05d9 \u05d4\u05e4\u05ea\u05d9\u05d7\u05d4 \u05d1\u05e6\u05d5\u05e8\u05ea\u05dd \u05d4\u05d0\u05d1\u05d5\u05dc\u05d5\u05e6\u05d9\u05d5\u05e0\u05d9\u05ea \u05d4\u05e1\u05d5\u05e4\u05d9\u05ea: \u05d3\u05e9\u05d0, \u05d0\u05e9 \u05d5\u05de\u05d9\u05dd. \u05e0\u05de\u05db\u05e8\u05d5 250+ \u05d1-KSP",
    "id": "481314",
    "image": "https://img.ksp.co.il/item/481314/b_1.jpg",
@@ -3438,6 +3430,7 @@
   "ali-1005008993557730": "2026-11-24T14:30:56.320963+00:00",
   "ali-1005009012821000": "2026-11-26T07:45:46.413200+00:00",
   "ali-1005009070126028": "2026-11-25T10:31:31.646083+00:00",
+  "ali-1005009077776416": "2026-12-06T19:31:02.240129+00:00",
   "ali-1005009093236884": "2026-12-02T07:01:12.727459+00:00",
   "ali-1005009114677161": "2026-12-01T14:46:22.717569+00:00",
   "ali-1005009120955798": "2026-11-17T05:31:18.582523+00:00",
@@ -3741,17 +3734,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "kitchen",
   "tech",
   "tech",
   "home",
   "other",
   "kids",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "Baseus 20000mAh Car Jump Starter Power Bank 2000A 20000mAh Car Battery Charger Auto Emergency Booster Starting Device Jump Start",
   "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
   "Govee RGBIC Floor Lamp Basic, 1000lm LED Corner Lamp",
   "Whiskey Barrel Coasters Set of 6 - Bar Coasters & Whiskey Gifts for Men",
@@ -3762,7 +3754,8 @@
   "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Christmas Birthday Gifts for Women Mom Her Girls, Cozy Fleece Thanksgiving Blanket, Off White, 50x60 in",
   "Intelligent sensor trash can - Home opening lid type - Bathroom electric trash can - Living room and bedroom versatile trash can",
   "304 Stainless Steel Divided Food Plate Dish With Lid Reusable Students Kids 3-Compartment Dinning Plate Microwave Safe Tableware",
-  "Super Warm Winter Non-slip Floor Socks Women Men Snow Socks Sleep Carpet Socks Slippers Socks Women Velvet Boot Unsiex Home Wear"
+  "Super Warm Winter Non-slip Floor Socks Women Men Snow Socks Sleep Carpet Socks Slippers Socks Women Velvet Boot Unsiex Home Wear",
+  "Mini Record Voice Activated Recorder Digital Recording Device Sound Professional Dictaphone Audio Micro Listen Small Player"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
