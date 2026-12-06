@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 22
+  "2026-12-06": 23
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -582,6 +582,7 @@
   "k qhd portable monitor": "2026-11-19T17:00:55.581029+00:00",
   "k solar security camera": "2026-12-02T11:01:04.050375+00:00",
   "k webcam ptz web": "2026-11-26T05:15:41.197931+00:00",
+  "k wifi magnetic battery": "2026-12-06T12:46:02.413680+00:00",
   "kapro prolaser plus r": "2026-12-04T14:30:57.451936+00:00",
   "kawa dash cam pro": "2026-11-25T13:15:48.815555+00:00",
   "kawaii cartoon game needy": "2026-12-02T06:45:54.110197+00:00",
@@ -1809,14 +1810,14 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T05:20:59.574646+00:00",
- "last_post_at": "2026-12-06T12:30:58.833766+00:00",
+ "last_post_at": "2026-12-06T12:46:02.413444+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
    "left": 3
   },
   "2026-12-06": {
-   "joined": 22,
+   "joined": 23,
    "left": 1
   }
  },
@@ -2883,15 +2884,6 @@
   },
   {
    "alt": [],
-   "id": "1005009588145624",
-   "not_before": "2026-12-05T16:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1205-1005009588145624",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c2yKu0Yt"
-  },
-  {
-   "alt": [],
    "id": "B0DKP41HGB",
    "not_before": "2026-12-05T17:50:00+00:00",
    "over_cap_ok": true,
@@ -3040,6 +3032,15 @@
    "sid": "coupon-deal-2026-12-06-14",
    "store": "ali_coupon",
    "url": "coupon"
+  },
+  {
+   "alt": [],
+   "id": "1005013048457023",
+   "not_before": "2026-12-06T12:37:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1206c-1005013048457023",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3MP6A6V"
   }
  ],
  "posted": {
@@ -3565,6 +3566,7 @@
   "ali-1005009522437194": "2026-11-17T15:31:26.822197+00:00",
   "ali-1005009523711986": "2026-11-29T13:30:51.896735+00:00",
   "ali-1005009548888829": "2026-11-25T12:46:29.668968+00:00",
+  "ali-1005009588145624": "2026-12-06T12:46:02.216507+00:00",
   "ali-1005009627622084": "2026-12-02T06:31:09.548674+00:00",
   "ali-1005009648930864": "2026-11-19T10:00:55.607269+00:00",
   "ali-1005009649261137": "2026-11-30T05:30:54.758963+00:00",
@@ -3828,16 +3830,15 @@
  ],
  "recent_themes": [
   "fashion",
-  "fashion",
   "home",
   "kitchen",
   "tech",
   "home",
   "kids",
-  "kids"
+  "kids",
+  "tech"
  ],
  "recent_titles": [
-  "\u05d6\u05d5\u05d2 \u05d1\u05e7\u05d1\u05d5\u05e7\u05d9 \u05e9\u05ea\u05d9\u05d9\u05d4 \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd Contigo Easy Clean, 420 \u05de\"\u05dc, \u05d3\u05d9\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8\u05d9\u05dd \u05d5\u05db\u05e8\u05d9\u05e9\u05d9\u05dd",
   "\u05e2\u05e8\u05db\u05ea 6 \u05e1\u05db\u05d9\u05e0\u05d9\u05dd Ninja K32006 \u05e2\u05dd \u05de\u05e2\u05de\u05d3 \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d5\u05d1\u05e0\u05d4",
   "\u05de\u05db\u05d5\u05e0\u05ea \u05d1\u05e8\u05d3 \u05d5\u05de\u05e9\u05e7\u05d0\u05d5\u05ea \u05e7\u05e4\u05d5\u05d0\u05d9\u05dd Neovix NV-A02C, 1.5 \u05dc\u05d9\u05d8\u05e8",
   "LEIBOO Wireless Car Air Compressor Air Pump Electric Tire Inflator Pump for Motorcycle Bicycle AUTO Tyre with Digital Display",
@@ -3848,7 +3849,8 @@
   "Baseus 2 Pack 65W USB C Charger Block, PPS 3-Port Fast Compact USB C Brick",
   "Lacoste Sport Stripe 100% Cotton 6-Piece Towel Set, Meteorite",
   "Tom\u2019s of Maine Fruity Natural Kids Fluoride Toothpaste Variety Pack, 5.1 oz",
-  "2026 New Induction laser target Auto-reset Laser toy guns Shoot training targets The best gift for parent-child interactive game"
+  "2026 New Induction laser target Auto-reset Laser toy guns Shoot training targets The best gift for parent-child interactive game",
+  "2K Wifi Magnetic Battery Security Camera Indoor/Outdoor 5MP Wireless IP Camera Color Night Vision Motion Tracking Surveillance"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3985,6 +3987,7 @@
   "pick-1206b-B0CCP5M5BS",
   "pick-1206b-B0GQH2QVG7",
   "pick-1206b-B0H4HMC3BN",
+  "pick-1206c-1005013048457023",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -4055,5 +4058,5 @@
   "shot-1121-8"
  ],
  "since_ali": 3,
- "tg_offset": 260136432
+ "tg_offset": 260136433
 }
