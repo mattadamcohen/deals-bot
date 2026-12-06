@@ -2000,10 +2000,12 @@ def manual_reply(state):
         if not usd or usd > m.get("max_usd", 9999) or info.get("shipping") in ("paid", "no") or not info.get("image") \
                 or float(info.get("rating") or 0) < m.get("min_rating", 4.0):
             continue
-        fam = info.get("parent_asin") or title_family(info.get("title"))
-        if fam and fam in fams:
-            continue
-        fams.add(fam)
+        words = [w for w in re.sub(r"[^a-z0-9 ]", " ", (info.get("title") or "").lower()).split()
+                 if w not in ("columbia", "men", "mens", "s", "the")]
+        keys = {info.get("parent_asin"), title_family(info.get("title")), " ".join(words[:3])} - {None, ""}
+        if keys & fams:
+            continue  # same jacket in another colour/size
+        fams |= keys
         out.append((asin, info))
         if len(out) >= m.get("count", 5):
             break
