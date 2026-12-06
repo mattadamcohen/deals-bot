@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 41
+  "2026-12-06": 42
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -48,7 +48,7 @@
   "B0C5TZ5DYT": "2026-11-26T19:01:03.236946+00:00",
   "B0C65V5FGJ": "2026-11-22T06:08:59.423262+00:00",
   "B0C9S3ZD41": "2026-11-23T08:01:13.266307+00:00",
-  "B0CF2DP48G": "2026-11-15T14:26:34.499970+00:00",
+  "B0CF2DP48G": "2026-12-06T18:30:57.974560+00:00",
   "B0CGD5TGFX": "2026-11-22T11:46:07.988429+00:00",
   "B0CGGQQWD3": "2026-11-16T12:46:27.821697+00:00",
   "B0CHN6XY9C": "2026-12-01T11:01:51.819230+00:00",
@@ -326,7 +326,7 @@
   "bed sheet organizers and": "2026-11-30T15:45:46.614663+00:00",
   "bedsure comforter duvet insert": "2026-12-06T10:28:28.213911+00:00",
   "bedsure fleece bed blankets": "2026-11-16T06:31:23.838497+00:00",
-  "bedsure gentlesoft throw blanket": "2026-11-15T14:26:34.499976+00:00",
+  "bedsure gentlesoft throw blanket": "2026-12-06T18:30:57.974567+00:00",
   "bedsure satin pillowcases queen": "2026-11-16T05:34:38.383004+00:00",
   "beqhause dirt trapper door": "2026-11-21T15:00:57.312823+00:00",
   "berox": "2026-12-02T17:30:50.897903+00:00",
@@ -1839,7 +1839,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-06T14:19:29.935353+00:00",
- "last_post_at": "2026-12-06T18:15:55.406564+00:00",
+ "last_post_at": "2026-12-06T18:30:57.974216+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2868,16 +2868,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B0BPLB81LX",
-   "not_before": "2026-12-06T11:45:00+00:00",
-   "over_cap_ok": true,
-   "repost": true,
-   "sid": "pick-1206b-B0BPLB81LX",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0BPLB81LX"
-  },
-  {
-   "alt": [],
    "id": "1005011859754912",
    "not_before": "2026-12-06T15:06:00+00:00",
    "over_cap_ok": true,
@@ -3078,7 +3068,7 @@
   "B0BFP4VZCP": "2026-11-25T09:34:09.588963+00:00",
   "B0BGWYD9KC": "2026-11-14T12:25:03.919624+00:00",
   "B0BJ291V2G": "2026-12-03T09:20:03.898654+00:00",
-  "B0BPLB81LX": "2026-11-15T14:26:34.179535+00:00",
+  "B0BPLB81LX": "2026-12-06T18:30:57.948194+00:00",
   "B0BR3M8XHK": "2026-11-26T18:01:37.272955+00:00",
   "B0BRMYHMS5": "2026-11-24T13:01:00.201591+00:00",
   "B0BSRFKKZJ": "2026-12-01T05:04:33.467292+00:00",
@@ -3763,17 +3753,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "home",
   "other",
   "other",
   "kitchen",
   "tech",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "\u05e9\u05d5\u05dc\u05d7\u05df \u05d8\u05e0\u05d9\u05e1 \u05e4\u05e0\u05d9\u05dd \u05de\u05ea\u05e7\u05e4\u05dc OLYMPIC \u05d3\u05d2\u05dd 1500",
   "\u05d8\u05d0\u05d1\u05dc\u05d8 Acer Iconia Tab A8 \u05d1\u05d2\u05d5\u05d3\u05dc 8 \u05d0\u05d9\u05e0\u05e5', 4GB + 128GB, \u05db\u05d5\u05dc\u05dc \u05db\u05d9\u05e1\u05d5\u05d9 Bumper",
   "\u05e7\u05d5\u05e0\u05e1\u05d5\u05dc\u05ea Nintendo Switch 2 \u05d1\u05e0\u05e4\u05d7 256GB, \u05de\u05d4\u05d3\u05d5\u05e8\u05ea Mario World, \u05d0\u05d3\u05d5\u05dd/\u05db\u05d7\u05d5\u05dc",
   "\u05e2\u05d2\u05dc\u05d4 \u05de\u05e9\u05d5\u05dc\u05d1\u05ea \u05d8\u05d9\u05d5\u05dc\u05d5\u05df Cybex Mios 3, \u05e9\u05d7\u05d5\u05e8 \u05e1\u05e4\u05d9\u05d4 \u05e2\u05dd \u05e9\u05dc\u05d3\u05ea \u05db\u05e8\u05d5\u05dd \u05d7\u05d5\u05dd",
@@ -3784,7 +3773,8 @@
   "Set of 3 Premium Scented Soy Candles Gift Set | Dusk to Dawn Collection - Canadian Cedar, Black Amber & Sandalwood | Crackling Wood Wick | Luxury Candles for Relaxation, Home D\u00e9cor, Gifts | 9.8oz Each",
   "Book Cutting Board Set, Acacia Wooden Cutting Boards for Kitchen, Cutting Boards That Look Like Books for Charcuterie Vegetables Cheese Meat, 3pcs Chopping Board for Home Cooks & Decor",
   "Shower Speaker, 2026 New Shower Phone Holder, Wireless Wireless Speaker - IPX5 Rating, 360-Degree Rotating Visible Shower Phone",
-  "3-in-1 Charging Station for Apple Device, Foldable Magnetic Wireless Fast Charger Stand Compatible with MagSafe for iPhone 18/17/16/15/14/13/12/Air/Duo Series, Apple Watch & AirPods-Black"
+  "3-in-1 Charging Station for Apple Device, Foldable Magnetic Wireless Fast Charger Stand Compatible with MagSafe for iPhone 18/17/16/15/14/13/12/Air/Duo Series, Apple Watch & AirPods-Black",
+  "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Christmas Birthday Gifts for Women Mom Her Girls, Cozy Fleece Thanksgiving Blanket, Off White, 50x60 in"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3995,6 +3985,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 10,
+ "since_ali": 11,
  "tg_offset": 260136451
 }
