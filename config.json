@@ -5085,17 +5085,22 @@
     "min_rating": 4.0,
     "intro_he": "🔎 הנה 5 מעילי קולומביה לגברים עד $75, עם משלוח חינם לישראל:",
     "queries": [
+      "Columbia Steens Mountain full zip fleece jacket men",
+      "Columbia Watertight II rain jacket men",
+      "Columbia Glennaker rain jacket men",
+      "Columbia Lake 22 down jacket men",
+      "Columbia Powder Lite jacket men",
+      "Columbia Fast Trek fleece jacket men",
+      "Columbia men's windbreaker jacket",
       "Columbia men's jacket",
       "Columbia men's puffer jacket",
-      "Columbia men's fleece jacket",
-      "Columbia men's rain jacket",
-      "Columbia men's softshell jacket",
-      "Columbia men's winter jacket"
+      "Columbia men's softshell jacket"
     ],
     "require_any": [
       "columbia"
     ],
     "need": "jacket|coat|parka|puffer|anorak|windbreaker",
-    "avoid": "\\b(women'?s?|womens|ladies|girls?|boys?|kids?|toddler|baby|infant|youth|vest|pants|shirt|hat|gloves?|boots?)\\b"
+    "avoid": "\\b(women'?s?|womens|ladies|girls?|boys?|kids?|toddler|baby|infant|youth|vest|pants|shirt|hat|gloves?|boots?)\\b",
+    "lookups": 35
   }
 }
