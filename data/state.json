@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 9
+  "2026-12-06": 10
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -971,6 +971,7 @@
   "xiaomi semi automatic espresso": "2026-12-06T07:03:15.973781+00:00",
   "xiaomi smart camera c": "2026-12-02T06:01:07.818696+00:00",
   "xiaomi smart camera video": "2026-11-26T05:30:54.578906+00:00",
+  "xiaomi sound outdoor w": "2026-12-06T07:04:50.998683+00:00",
   "xiaomi tv stick k": "2026-11-30T08:02:15.848684+00:00",
   "xiaomi vacuum cleaner g": "2026-12-01T09:00:58.378228+00:00",
   "xteink x classic magnetic": "2026-12-03T15:15:53.561817+00:00",
@@ -1793,7 +1794,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T05:20:59.574646+00:00",
- "last_post_at": "2026-12-06T07:04:06.673305+00:00",
+ "last_post_at": "2026-12-06T07:04:50.998279+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2801,15 +2802,6 @@
   "B0HMVWJF3S": "2026-11-26T12:02:28.056150+00:00"
  },
  "pick_queue": [
-  {
-   "alt": [],
-   "id": "1005013457857017",
-   "over_cap_ok": true,
-   "ships_il": true,
-   "sid": "pick-1206-il-1005013457857017",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005013457857017.html"
-  },
   {
    "alt": [],
    "id": "1005007010433260",
@@ -3868,6 +3860,7 @@
   "ali-1005013443338171": "2026-12-01T09:00:58.339238+00:00",
   "ali-1005013457363886": "2026-12-03T17:30:52.376381+00:00",
   "ali-1005013457537419": "2026-12-01T14:01:02.369967+00:00",
+  "ali-1005013457857017": "2026-12-06T07:04:50.957655+00:00",
   "ali-1005013462501185": "2026-12-02T18:01:25.481839+00:00",
   "ali-1005013463996179": "2026-12-01T12:05:36.404031+00:00",
   "ali-1005013464233358": "2026-12-03T19:30:54.261072+00:00",
@@ -3924,17 +3917,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "home",
   "kitchen",
   "fashion",
   "other",
   "other",
   "other",
   "kitchen",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "Space Saving Drawer Pliers Rack Sturdy Tool Organizer Storage Holds Up to Ten Pliers for Toolbox",
   "\u05de\u05e6\u05dc\u05de\u05d4 \u05d3\u05d9\u05d2\u05d9\u05d8\u05dc\u05d9\u05ea Canon IXY 650 m, \u05e9\u05d7\u05d5\u05e8",
   "BioDance \u05de\u05d0\u05e8\u05d6 4 \u05de\u05e1\u05db\u05d5\u05ea \u05d1\u05d9\u05d5 \u05e7\u05d5\u05dc\u05d2\u05df \u05d4\u05d9\u05d3\u05e8\u05d5\u05d2'\u05dc \u05dc\u05e4\u05e0\u05d9\u05dd",
   "Car scratch remover and polishing compound kit",
@@ -3945,7 +3937,8 @@
   "Tommy Hilfiger Men's Long Sleeve Oxford Shirts in Regular Fit, Men's Button Down Shirts, Also Available in Big and Tall",
   "\u05e1\u05d8 3 \u05de\u05d6\u05d5\u05d5\u05d3\u05d5\u05ea \u05e7\u05e9\u05d9\u05d7\u05d5\u05ea Swiss Voyager Berlin (20+25+30 \u05d0\u05d9\u05e0\u05e5'), \u05e9\u05de\u05e4\u05e0\u05d9\u05d4",
   "Xiaomi Semi Automatic Espresso Machine 20 Bar Pump 1350W Coffee Maker Pre Infusion Precise Temperature Control Steam Wand Milk Frother Touch Screen 0.9L Water Tank",
-  "Electro Max 1200W Electric Quartz Heater Wall Mounted Patio Heater Stainless Steel 2-Speed Electric Space Heater Air Warmer for Israel 230V"
+  "Electro Max 1200W Electric Quartz Heater Wall Mounted Patio Heater Stainless Steel 2-Speed Electric Space Heater Air Warmer for Israel 230V",
+  "Xiaomi Sound Outdoor 30W Portable Bluetooth Speaker IP67 Waterproof Deep Bass 12H Battery TWS Stereo Pairing Bluetooth 5.4 Built in Mic Outdoor Wireless Speaker"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
