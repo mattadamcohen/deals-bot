@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 17
+  "2026-12-06": 18
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -550,6 +550,7 @@
   "htc ne tws bluetooth": "2026-11-30T11:46:03.139826+00:00",
   "htmck electric smart robotic": "2026-11-20T14:30:56.295405+00:00",
   "htmck in cat scratching": "2026-11-30T16:01:09.284179+00:00",
+  "htmck manual vacuum sealed": "2026-12-06T11:01:41.548262+00:00",
   "hy portable projector": "2026-11-22T20:16:14.350326+00:00",
   "hydrojug ease o insulated": "2026-11-29T10:15:52.669445+00:00",
   "hydrojug traveler": "2026-11-16T13:46:30.722463+00:00",
@@ -1801,7 +1802,7 @@
  },
  "last_bundle_day": "2026-11-29",
  "last_harvest_at": "2026-12-06T05:20:59.574646+00:00",
- "last_post_at": "2026-12-06T10:28:28.213500+00:00",
+ "last_post_at": "2026-12-06T11:01:41.548113+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2810,14 +2811,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-04-14",
-   "store": "ali_coupon",
-   "url": "coupon"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-04-15",
@@ -3121,6 +3114,14 @@
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-06-12",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-06-13",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3556,6 +3557,7 @@
   "ali-1005007781344048": "2026-11-28T20:19:41.780433+00:00",
   "ali-1005007791605630": "2026-12-02T11:45:54.285164+00:00",
   "ali-1005007792098176": "2026-12-06T05:01:48.200210+00:00",
+  "ali-1005007805425983": "2026-12-06T11:01:41.514880+00:00",
   "ali-1005007805516838": "2026-11-19T15:31:12.173190+00:00",
   "ali-1005007805563822": "2026-11-18T16:01:31.926969+00:00",
   "ali-1005007805565555": "2026-11-16T13:16:21.004996+00:00",
@@ -3894,7 +3896,7 @@
   "pick",
   "pick",
   "pick",
-  "pick"
+  "aliexpress/glass food storage containers"
  ],
  "recent_groups": [
   "hi",
@@ -3905,17 +3907,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "other",
   "other",
   "car",
   "fashion",
   "fashion",
-  "home"
+  "home",
+  "kitchen"
  ],
  "recent_titles": [
-  "Tommy Hilfiger Men's Long Sleeve Oxford Shirts in Regular Fit, Men's Button Down Shirts, Also Available in Big and Tall",
   "\u05e1\u05d8 3 \u05de\u05d6\u05d5\u05d5\u05d3\u05d5\u05ea \u05e7\u05e9\u05d9\u05d7\u05d5\u05ea Swiss Voyager Berlin (20+25+30 \u05d0\u05d9\u05e0\u05e5'), \u05e9\u05de\u05e4\u05e0\u05d9\u05d4",
   "Xiaomi Semi Automatic Espresso Machine 20 Bar Pump 1350W Coffee Maker Pre Infusion Precise Temperature Control Steam Wand Milk Frother Touch Screen 0.9L Water Tank",
   "Electro Max 1200W Electric Quartz Heater Wall Mounted Patio Heater Stainless Steel 2-Speed Electric Space Heater Air Warmer for Israel 230V",
@@ -3926,7 +3927,8 @@
   "LEIBOO Wireless Car Air Compressor Air Pump Electric Tire Inflator Pump for Motorcycle Bicycle AUTO Tyre with Digital Display",
   "Fossil Women's Watch, Raquel Quartz Stainless Steel Watch for Women",
   "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
-  "Bedsure Comforter Duvet Insert, Quilted Bedding Blanket, Oeko-TEX"
+  "Bedsure Comforter Duvet Insert, Quilted Bedding Blanket, Oeko-TEX",
+  "HTMCK Manual Vacuum Sealed Coffee Jar High Borosilicate Glass Moisture Proof Tea Storage Container for Kitchen Food Preservation"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4125,6 +4127,6 @@
   "pick-1206-il-1005013470856438",
   "pick-1206-B07YKLSMFM"
  ],
- "since_ali": 11,
+ "since_ali": 0,
  "tg_offset": 260136426
 }
