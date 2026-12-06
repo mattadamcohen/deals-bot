@@ -1926,7 +1926,14 @@ def group_post(state, test=False, force=False):
     items = []
     for n, (asin, info) in enumerate(found, 1):
         title = strip_junk(drop_christmas(info.get("title") or ""))
-        name_he = to_hebrew(short(split_title(title)[0], 60))
+        name_en = short(split_title(title)[0], 60)
+        b = brand_of(title)
+        m = re.search(r"(?:the\s+)?" + re.escape(b), name_en, re.I) if b else None
+        if m:  # brand stays in English, the rest in Hebrew (Matt, Dec 6): "Columbia מעיל פוך ..."
+            rest = (name_en[:m.start()] + " " + name_en[m.end():]).strip(" ,-'’s")
+            name_he = f"{name_en[m.start():m.end()]} {to_hebrew(rest)}".strip() if rest else name_en[m.start():m.end()]
+        else:
+            name_he = to_hebrew(name_en)
         lines.append(f"{R}{GROUP_NUMS[n - 1]} <b>{esc(name_he)}</b>")
         p = f"{R}💰 <b>{esc(shekels(info['price']).replace('~', ''))}</b>"
         if info.get("was"):
