@@ -4975,5 +4975,106 @@
     14
   ],
   "ksp_aff": "22544",
-  "pause_from": "2026-12-04T15:30:00+00:00"
+  "pause_from": "2026-12-04T15:30:00+00:00",
+  "group_posts": {
+    "enabled": true,
+    "hour": 19,
+    "max_tries_per_day": 3,
+    "rotation": [
+      {
+        "name": "Men's jackets",
+        "emoji": "🧥",
+        "title_he": "3 ג'קטים של מותגים לגברים",
+        "queries": [
+          "Columbia men's jacket",
+          "The North Face men's jacket",
+          "Tommy Hilfiger men's jacket",
+          "Carhartt men's jacket",
+          "Levi's men's trucker jacket",
+          "Nautica men's jacket",
+          "Under Armour men's jacket",
+          "Columbia men's puffer jacket",
+          "Calvin Klein men's jacket"
+        ],
+        "focus": "Men's brand fashion",
+        "need": "jacket|coat|parka|puffer|anorak|windbreaker",
+        "avoid": "\\b(women'?s?|womens|ladies|girls?|boys?|kids?|toddler|baby|infant|youth|costume|dog|pet)\\b"
+      },
+      {
+        "name": "Tech",
+        "emoji": "🔌",
+        "title_he": "3 גאדג'טים של מותגים",
+        "focus": "Brand tech"
+      },
+      {
+        "name": "Jeans",
+        "emoji": "👖",
+        "title_he": "3 ג'ינסים של מותגים",
+        "focus": "Brand jeans",
+        "need": "jean"
+      },
+      {
+        "name": "Kitchen and home",
+        "emoji": "🏠",
+        "title_he": "3 מוצרים מותגים למטבח ולבית",
+        "focus": "Kitchen and home"
+      },
+      {
+        "name": "Sneakers",
+        "emoji": "👟",
+        "title_he": "3 זוגות סניקרס של מותגים",
+        "queries": [
+          "New Balance 574 sneakers",
+          "New Balance 530",
+          "adidas men's sneakers",
+          "Nike men's sneakers",
+          "Puma men's sneakers",
+          "Skechers men's sneakers",
+          "Converse Chuck Taylor",
+          "Vans Old Skool",
+          "ASICS men's running shoes",
+          "Reebok Club C"
+        ],
+        "require_any": [
+          "new balance",
+          "adidas",
+          "nike",
+          "puma",
+          "skechers",
+          "converse",
+          "vans",
+          "asics",
+          "reebok"
+        ],
+        "need": "sneaker|shoe|trainer|runner|chuck|old skool|club c|574|530",
+        "avoid": "\\b(kids?|boys?|girls?|toddler|baby|infant|little kid|big kid|youth|socks?|insoles?|laces?|slides?|sandals?)\\b"
+      },
+      {
+        "name": "Audio",
+        "emoji": "🎧",
+        "title_he": "3 אוזניות ורמקולים של מותגים",
+        "queries": [
+          "JBL Bluetooth speaker",
+          "JBL earbuds",
+          "Sony headphones",
+          "Soundcore earbuds",
+          "Soundcore speaker",
+          "Bose headphones",
+          "Beats earbuds",
+          "Edifier speakers"
+        ],
+        "require_any": [
+          "jbl",
+          "sony",
+          "soundcore",
+          "anker",
+          "bose",
+          "beats",
+          "edifier"
+        ],
+        "need": "speaker|earbud|headphone|earphone|soundbar",
+        "avoid": "\\b(case|cover|replacement|ear ?tips?|cushions?|pads?|stand|mount|holder|cable)\\b"
+      }
+    ]
+  }
 }

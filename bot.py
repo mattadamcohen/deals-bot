@@ -1831,6 +1831,153 @@ def pick_details(pick, amz_factory):
 
 # ---------------------------------------------------------------- coupon posts
 
+def amazon_israel(state):
+    """An Amazon session that delivers to Israel, or None (blocked / location not set)."""
+    if state.get("blocked_until", "") > now().isoformat():
+        return None
+    a = Amazon("safari")
+    a.load_cookies()
+    if COOKIES_F.exists() and a.location_is_israel():
+        return a
+    for profile in ("safari", "chrome"):
+        a = Amazon(profile)
+        if a.set_location_israel():
+            a.save_cookies()
+            return a
+    return None
+
+
+GROUP_NUMS = ["1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣"]
+
+
+def numbered_photo(photo, n):
+    """Put a navy/gold number badge in the photo's corner so the album matches the caption's 1-2-3."""
+    from io import BytesIO
+    from PIL import Image, ImageDraw, ImageFont
+    im = Image.open(BytesIO(photo)).convert("RGB")
+    d = ImageDraw.Draw(im)
+    r, c = 70, 110
+    d.ellipse((c - r, c - r, c + r, c + r), fill=(16, 28, 58), outline=(214, 170, 84), width=8)
+    d.text((c, c - 6), str(n), font=ImageFont.truetype(str(ROOT / "assets" / "fonts" / "Heebo-900.ttf"), 92),
+           fill=(255, 255, 255), anchor="mm")
+    buf = BytesIO()
+    im.save(buf, "JPEG", quality=90)
+    return buf.getvalue()
+
+
+def group_post(state, test=False, force=False):
+    """Once a day: 3 items from one category (men's jackets, jeans, sneakers, tech...) in one album, numbered photos,
+    one caption with a link per item (Matt, Dec 6). The category rotates daily. test=True sends to Matt only."""
+    cfg = CONFIG.get("group_posts") or {}
+    rot = cfg.get("rotation") or []
+    if not rot or (not cfg.get("enabled", True) and not test):
+        return False
+    today = israel_now().date().isoformat()
+    tries = state.get("group_tries", {}).get(today, 0)
+    if not force and (israel_now().hour < cfg.get("hour", 19) or state.get("last_group_day") == today
+                      or tries >= cfg.get("max_tries_per_day", 3)):
+        return False
+    amz = amazon_israel(state)
+    if not amz:
+        log("Group post: Amazon isn't reachable right now")
+        return False
+    idx = state.get("group_idx", 0) % len(rot)
+    g = rot[idx]
+    every = [CONFIG.get("focus") or {}] + list(CONFIG.get("focus_extra", []))
+    fc = next((f for f in every if f.get("name") == g.get("focus")), {})
+    queries = list(g.get("queries") or fc.get("queries", []))
+    random.shuffle(queries)
+    req = g.get("require_any", fc.get("require_any", []))
+    avoid = g.get("avoid", fc.get("avoid"))
+    need = g.get("need")
+    seen = []
+    for q in queries[:g.get("queries_per_run", 3)]:
+        for asin, title in amz.search_all(q, req):
+            if asin in seen or (avoid and re.search(avoid, title, re.I)) or (need and not re.search(need, title, re.I)) or blocked(title.lower()):
+                continue
+            if state["posted"].get(asin) and is_recent(state["posted"][asin], g.get("repost_days", 14)):
+                continue
+            seen.append(asin)
+    random.shuffle(seen)
+    found, brands, fams = [], set(), set()
+    for asin in seen[:g.get("lookups", 10)]:
+        info = amz.product(asin)
+        if not info.get("price") or info.get("shipping") in ("paid", "no") or not info.get("image") \
+                or float(info.get("rating") or 0) < g.get("min_rating", 4.2):
+            continue
+        b, fam = brand_of(info.get("title")), title_family(info.get("title"))
+        if (b and b in brands) or (fam and fam in fams):
+            continue  # three different brands/products, not three colours of one jacket
+        if not info.get("discount") and discount_pct(info):
+            info["discount"] = f"{discount_pct(info)}%"
+        found.append((asin, info))
+        brands.add(b); fams.add(fam)
+    found.sort(key=lambda x: discount_pct(x[1]), reverse=True)
+    found = found[:3]
+    if len(found) < 3:
+        log(f"Group post ({g.get('name')}): only {len(found)} good items, trying the next category later")
+        if not test:
+            state.setdefault("group_tries", {})[today] = tries + 1
+            state["group_tries"] = {today: state["group_tries"][today]}
+            state["group_idx"] = idx + 1
+        return False
+    R = RLM
+    lines = [f"{R}{g.get('emoji', '🔥')} <b>{esc(g['title_he'])}</b>", f"{R}{esc(g.get('sub_he', 'בחרו את שלכם:'))}", ""]
+    items = []
+    for n, (asin, info) in enumerate(found, 1):
+        title = strip_junk(drop_christmas(info.get("title") or ""))
+        name_he = to_hebrew(short(split_title(title)[0], 60))
+        lines.append(f"{R}{GROUP_NUMS[n - 1]} <b>{esc(name_he)}</b>")
+        p = f"{R}💰 <b>{esc(shekels(info['price']).replace('~', ''))}</b>"
+        if info.get("was"):
+            p += f" במקום <s>{esc(shekels(info['was']).replace('~', ''))}</s>"
+        if info.get("discount"):
+            p += f" · {esc(info['discount'])} הנחה"
+        if info.get("rating"):
+            p += f" · ⭐ {esc(info['rating'])}"
+        lines.append(p)
+        url = product_link(asin)
+        lines.append(f'{R}👉 <a href="{esc(url)}">לקנייה באמזון</a>')
+        lines.append("")
+        items.append({"asin": asin, "rank": 0, "source": "group", "store": "amazon", **{k: v for k, v in info.items() if v},
+                      "title": title, "title_he": name_he, "link": url})
+    lines.append(f"{R}🇮🇱 משלוח חינם לישראל בהזמנה מעל $49")
+    text = "\n".join(lines)
+    if DRY_RUN:
+        log("---- DRY RUN group post ----\n" + text)
+        return True
+    files, media = {}, []
+    for n, it in enumerate(items, 1):
+        ph = square_photo(it["image"])
+        if not ph:
+            log(f"Group post: no photo for {it['asin']}")
+            return False
+        files[f"p{n}"] = (f"p{n}.jpg", numbered_photo(ph, n), "image/jpeg")
+        media.append({"type": "photo", "media": f"attach://p{n}"})
+    media[0].update(caption=text, parse_mode="HTML")
+    chat = str(CONFIG.get("owner_chat_id")) if test else TG_CHAT
+    r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendMediaGroup",
+                      data={"chat_id": chat, "media": json.dumps(media), "disable_notification": "true"}, files=files, timeout=180)
+    log(f"Group post ({g.get('name')}{', test to Matt' if test else ''}): {r.status_code} {r.text[:120]}")
+    if not r.ok or test or OWNER_TEST:
+        return r.ok
+    ids = [m["message_id"] for m in r.json()["result"]]
+    cat = {"slug": "group", "en": g.get("name", "Group"), "he": g["title_he"]}
+    for it, mid in zip(items, ids):
+        state["posted"][it["asin"]] = now().isoformat()
+        it["message_id"] = mid
+        it["album_ids"] = ids
+        remember_post(it, cat)
+        f = title_family(it.get("title"))
+        if f:
+            state.setdefault("families", {})[f] = now().isoformat()
+    state["last_group_day"] = today
+    state["group_idx"] = idx + 1
+    state["last_post_at"] = now().isoformat()
+    state["day_counts"] = {today: state.get("day_counts", {}).get(today, 0) + 1}
+    return True
+
+
 def bundle_post(state):
     """Every few days: 3 cheap, top-rated Amazon add-ons in one post (to fill a $49 free-shipping cart)."""
     today = israel_now().date()
@@ -2149,6 +2296,10 @@ def main():
                                                       "over_cap_ok": True, "sid": sid, "focus": True})
             fdone.add(sid)
     state["focus_done"] = sorted(fdone)[-60:]
+    if arg("store") in ("group-test", "group-now"):  # grouped post on demand: to Matt only, or to the channel now
+        group_post(state, test=arg("store") == "group-test", force=True)
+        save_state(state)
+        return
     # Matt's own picks (links he sent the bot) go first
     pk = None
     if due and not targeted and not OWNER_TEST and state.get("pick_queue"):
@@ -2232,7 +2383,7 @@ def main():
         else:
             log("Matt's pick (Amazon) waiting: Amazon isn't reachable right now")
 
-    if due is True and not targeted and not OWNER_TEST and (coupon_post(state) or bundle_post(state)):
+    if due is True and not targeted and not OWNER_TEST and (coupon_post(state) or group_post(state) or bundle_post(state)):
         save_state(state)
         return
 
