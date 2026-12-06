@@ -4998,26 +4998,34 @@
         ],
         "focus": "Men's brand fashion",
         "need": "jacket|coat|parka|puffer|anorak|windbreaker",
-        "avoid": "\\b(women'?s?|womens|ladies|girls?|boys?|kids?|toddler|baby|infant|youth|costume|dog|pet)\\b"
+        "avoid": "\\b(women'?s?|womens|ladies|girls?|boys?|kids?|toddler|baby|infant|youth|costume|dog|pet)\\b",
+        "queries_per_run": 5,
+        "lookups": 16
       },
       {
         "name": "Tech",
         "emoji": "🔌",
         "title_he": "3 גאדג'טים של מותגים",
-        "focus": "Brand tech"
+        "focus": "Brand tech",
+        "queries_per_run": 5,
+        "lookups": 16
       },
       {
         "name": "Jeans",
         "emoji": "👖",
         "title_he": "3 ג'ינסים של מותגים",
         "focus": "Brand jeans",
-        "need": "jean"
+        "need": "jean",
+        "queries_per_run": 5,
+        "lookups": 16
       },
       {
         "name": "Kitchen and home",
         "emoji": "🏠",
         "title_he": "3 מוצרים מותגים למטבח ולבית",
-        "focus": "Kitchen and home"
+        "focus": "Kitchen and home",
+        "queries_per_run": 5,
+        "lookups": 16
       },
       {
         "name": "Sneakers",
@@ -5047,7 +5055,9 @@
           "reebok"
         ],
         "need": "sneaker|shoe|trainer|runner|chuck|old skool|club c|574|530",
-        "avoid": "\\b(kids?|boys?|girls?|toddler|baby|infant|little kid|big kid|youth|socks?|insoles?|laces?|slides?|sandals?)\\b"
+        "avoid": "\\b(kids?|boys?|girls?|toddler|baby|infant|little kid|big kid|youth|socks?|insoles?|laces?|slides?|sandals?)\\b",
+        "queries_per_run": 5,
+        "lookups": 16
       },
       {
         "name": "Audio",
@@ -5073,7 +5083,9 @@
           "edifier"
         ],
         "need": "speaker|earbud|headphone|earphone|soundbar",
-        "avoid": "\\b(case|cover|replacement|ear ?tips?|cushions?|pads?|stand|mount|holder|cable)\\b"
+        "avoid": "\\b(case|cover|replacement|ear ?tips?|cushions?|pads?|stand|mount|holder|cable)\\b",
+        "queries_per_run": 5,
+        "lookups": 16
       }
     ]
   },
