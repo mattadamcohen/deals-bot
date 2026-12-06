@@ -2364,6 +2364,10 @@ def main():
                                                       "over_cap_ok": True, "sid": sid, "focus": True})
             fdone.add(sid)
     state["focus_done"] = sorted(fdone)[-60:]
+    # the daily group post goes out at its hour even when Matt's picks are waiting (it's only once a day)
+    if due is True and not targeted and not OWNER_TEST and group_post(state):
+        save_state(state)
+        return
     # Matt's own picks (links he sent the bot) go first
     pk = None
     if due and not targeted and not OWNER_TEST and state.get("pick_queue"):
@@ -2447,7 +2451,7 @@ def main():
         else:
             log("Matt's pick (Amazon) waiting: Amazon isn't reachable right now")
 
-    if due is True and not targeted and not OWNER_TEST and (coupon_post(state) or group_post(state) or bundle_post(state)):
+    if due is True and not targeted and not OWNER_TEST and (coupon_post(state) or bundle_post(state)):
         save_state(state)
         return
 
