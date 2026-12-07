@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 24
+  "2026-12-07": 25
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -989,6 +989,7 @@
   "ugreen usb c hub": "2026-11-26T18:01:37.306197+00:00",
   "ugreen usb hub k": "2026-11-17T07:31:35.312508+00:00",
   "ugreen vertical laptop stand": "2026-12-01T18:17:13.230005+00:00",
+  "ultra-strong double sided adhesive": "2026-12-07T15:01:14.993239+00:00",
   "ultralight compact self inflating": "2026-11-22T14:16:27.503392+00:00",
   "umatoll toddler balance bike": "2026-11-23T06:15:47.071073+00:00",
   "under armour armour fleece": "2026-12-04T05:01:21.334751+00:00",
@@ -1873,7 +1874,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-07T11:35:50.758794+00:00",
- "last_post_at": "2026-12-07T14:31:16.719781+00:00",
+ "last_post_at": "2026-12-07T15:01:14.992751+00:00",
  "manual_groups_done": [],
  "member_log": {
   "2026-12-05": {
@@ -2929,15 +2930,6 @@
   },
   {
    "alt": [],
-   "id": "1005006926453576",
-   "not_before": "2026-12-07T15:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1207d-1005006926453576",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c4dThMlX"
-  },
-  {
-   "alt": [],
    "id": "1005011990816267",
    "not_before": "2026-12-07T18:00:00+00:00",
    "over_cap_ok": true,
@@ -2994,6 +2986,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-07-16",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-07-17",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3373,6 +3373,7 @@
   "ali-1005006863903100": "2026-11-16T08:01:44.254640+00:00",
   "ali-1005006904438915": "2026-11-18T08:31:39.200481+00:00",
   "ali-1005006904750083": "2026-11-26T08:30:56.730522+00:00",
+  "ali-1005006926453576": "2026-12-07T15:01:14.967246+00:00",
   "ali-1005006935772315": "2026-11-27T11:31:02.330035+00:00",
   "ali-1005006965938517": "2026-12-02T14:01:11.043984+00:00",
   "ali-1005006966100985": "2026-11-27T06:01:05.385208+00:00",
@@ -3830,17 +3831,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "kids",
   "home",
   "fashion",
   "other",
   "fashion",
   "tech",
   "other",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "Splash Place SWIM GOGGLES with Fabric Strap - Adult & Kids Swim Goggles - PINKS & PURPLES",
   "NeeDoh-style Fuzz Ball Smile Soft Jellyfish Squish Squeeze Toy Stress Anxiety Relief Stress Sensory Waterproof Water Play Sensory Toy",
   "POLO RALPH LAUREN Cable-Knit Cotton Sweater",
   "New Balance Men's 515",
@@ -3851,7 +3851,8 @@
   "Nautica Men's Bifold Leather Wallet | RFID Blocking | ID Window | Card Slots | Organization | Durable | Stylish",
   "UGREEN 4K FHD 1080P Webcam 8MP for PC, PDAF Auto Focus, Dual Noise-Cancelling Mics, Web cam Camera for Zoom/Teams/Google Meet",
   "Cole Haan Men's Grand Crosscourt Winner Sneaker",
-  "\u05e4\u05d9\u05dc\u05d9\u05e4\u05e1 OneBlade 360 \u05de\u05db\u05e9\u05d9\u05e8 \u05dc\u05e4\u05e0\u05d9\u05dd \u05d5\u05dc\u05d2\u05d5\u05e3, \u05e2\u05dd \u05d0\u05e4\u05dc\u05d9\u05e7\u05e6\u05d9\u05d4, 3 \u05d0\u05d1\u05d9\u05d6\u05e8\u05d9\u05dd, \u05e8\u05d0\u05e9 \u05e0\u05d5\u05e1\u05e3 \u05d5\u05e0\u05e8\u05ea\u05d9\u05e7 \u05e0\u05e1\u05d9\u05e2\u05d4 (QP4631/65)"
+  "\u05e4\u05d9\u05dc\u05d9\u05e4\u05e1 OneBlade 360 \u05de\u05db\u05e9\u05d9\u05e8 \u05dc\u05e4\u05e0\u05d9\u05dd \u05d5\u05dc\u05d2\u05d5\u05e3, \u05e2\u05dd \u05d0\u05e4\u05dc\u05d9\u05e7\u05e6\u05d9\u05d4, 3 \u05d0\u05d1\u05d9\u05d6\u05e8\u05d9\u05dd, \u05e8\u05d0\u05e9 \u05e0\u05d5\u05e1\u05e3 \u05d5\u05e0\u05e8\u05ea\u05d9\u05e7 \u05e0\u05e1\u05d9\u05e2\u05d4 (QP4631/65)",
+  "Ultra-strong Double Sided Adhesive Monster Tape Home Appliance Waterproof Wall Stickers Home Improvement Resistant Tapes"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
