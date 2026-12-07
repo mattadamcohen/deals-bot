@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 17
+  "2026-12-07": 18
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -784,6 +784,7 @@
   "original roborock s maxv": "2026-11-17T18:30:57.115494+00:00",
   "original shimano mt mt": "2026-12-01T06:01:04.773697+00:00",
   "ourlife wifi camera smart": "2026-12-06T14:19:43.832694+00:00",
+  "outdoor christmas light solar": "2026-12-07T12:00:59.889804+00:00",
   "outdoor led solar fairy": "2026-11-21T07:30:51.988022+00:00",
   "outdoor solar lights bubble": "2026-11-20T12:31:27.470074+00:00",
   "owala freesip stainless steel": "2026-12-01T16:34:17.976564+00:00",
@@ -1865,7 +1866,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-07T11:35:50.758794+00:00",
- "last_post_at": "2026-12-07T11:35:58.203847+00:00",
+ "last_post_at": "2026-12-07T12:00:59.889484+00:00",
  "manual_groups_done": [],
  "member_log": {
   "2026-12-05": {
@@ -1877,7 +1878,7 @@
    "left": 1
   },
   "2026-12-07": {
-   "joined": 7,
+   "joined": 9,
    "left": 2
   }
  },
@@ -2940,15 +2941,6 @@
   },
   {
    "alt": [],
-   "id": "1005013484127251",
-   "not_before": "2026-12-07T12:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1207d-1005013484127251",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c4tpRrml"
-  },
-  {
-   "alt": [],
    "id": "1005006926453576",
    "not_before": "2026-12-07T15:00:00+00:00",
    "over_cap_ok": true,
@@ -2967,14 +2959,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-07-12",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-07-11",
@@ -2988,6 +2972,22 @@
    "sid": "focus-brand-fashion-2026-12-07-13",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-07-14",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-07-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -3761,6 +3761,7 @@
   "ali-1005013470856438": "2026-12-06T07:03:15.932254+00:00",
   "ali-1005013477462727": "2026-12-03T13:16:13.881470+00:00",
   "ali-1005013479947620": "2026-11-30T16:45:45.147027+00:00",
+  "ali-1005013484127251": "2026-12-07T12:00:59.816828+00:00",
   "ali-1005013488905199": "2026-11-19T18:30:53.393687+00:00",
   "ali-1005013502804674": "2026-11-30T16:30:56.307451+00:00",
   "ali-1005013522495896": "2026-12-02T10:05:35.183001+00:00",
@@ -3803,8 +3804,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/kids toys"
+  "aliexpress/kids toys",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -3815,17 +3816,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "tech",
   "kids",
   "kids",
   "tech",
   "other",
-  "kids"
+  "kids",
+  "home"
  ],
  "recent_titles": [
-  "EUDELE Adhesive Shower Caddy, 5 Pack Rustproof Organizer with Hooks",
   "Mighty Patch Hero Cosmetics Original Nighttime Acne Pimple Patches, 36 Ct",
   "Squishy Snowflake Ice Cubes Slow Rising Sensory Fidget Toy Soft Ice Cubes Stress Relief Squeeze Toy Hand Exercise Calming Tool",
   "Carhartt Men's Force Relaxed Fit Midweight Short-Sleeve Pocket T-Shirt",
@@ -3836,7 +3836,8 @@
   "NeeDoh-style Fuzz Ball Smile Soft Jellyfish Squish Squeeze Toy Stress Anxiety Relief Stress Sensory Waterproof Water Play Sensory Toy",
   "POLO RALPH LAUREN Cable-Knit Cotton Sweater",
   "New Balance Men's 515",
-  "30cm The Binding of Isaac Plush Toys ISAAC With Black Cat Plush Soft Stuffed Animals Toys Doll Gifts for Children Kids"
+  "30cm The Binding of Isaac Plush Toys ISAAC With Black Cat Plush Soft Stuffed Animals Toys Doll Gifts for Children Kids",
+  "Outdoor Christmas Light Solar LED Icicle String Lights 3.5M 96Leds/7M 162Leds/13M 216Leds IP65 Solar Fairy Lights for Halloween"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4061,5 +4062,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136466
+ "tg_offset": 260136468
 }
