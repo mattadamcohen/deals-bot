@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 27
+  "2026-12-07": 28
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -360,6 +360,7 @@
   "bodyguard inverted umbrella": "2026-12-03T12:31:11.371714+00:00",
   "boka toothpaste": "2026-12-01T05:04:33.534062+00:00",
   "book cutting board set": "2026-12-06T17:15:51.514688+00:00",
+  "bosch professional v": "2026-12-07T16:30:48.848914+00:00",
   "bottle bottle insulated water": "2026-11-22T11:46:07.988435+00:00",
   "braun skin i-expert smart": "2026-12-04T09:00:56.415438+00:00",
   "brushless electric drill tapping": "2026-11-20T18:30:56.548042+00:00",
@@ -1878,7 +1879,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-07T11:35:50.758794+00:00",
- "last_post_at": "2026-12-07T16:05:40.845784+00:00",
+ "last_post_at": "2026-12-07T16:30:48.848387+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2944,20 +2945,6 @@
    "url": "https://s.click.aliexpress.com/e/_c4dCh2df"
   },
   {
-   "desc_he": "\u05e2\u05e8\u05db\u05d4 \u05de\u05dc\u05d0\u05d4: \u05de\u05d1\u05e8\u05d2\u05d4 \u05e8\u05d5\u05d8\u05d8\u05ea 18V, \u05e9\u05ea\u05d9 \u05e1\u05d5\u05dc\u05dc\u05d5\u05ea, \u05de\u05d8\u05e2\u05df \u05d5\u05de\u05d6\u05d5\u05d5\u05d3\u05ea \u05e0\u05e9\u05d9\u05d0\u05d4",
-   "id": "332367",
-   "image": "https://raw.githubusercontent.com/mattadamcohen/deals-bot/main/data/ksp_img/332367.jpg",
-   "not_before": "2026-12-07T16:30:00+00:00",
-   "note_he": "\ud83c\udf9f\ufe0f \u05e7\u05d5\u05e4\u05d5\u05df 50\u20aa \u05d4\u05e0\u05d7\u05d4 \u05d1\u05d0\u05ea\u05e8 KSP",
-   "over_cap_ok": true,
-   "price": 549,
-   "sid": "pick-ksp-332367",
-   "store": "ksp",
-   "title": "\u05de\u05d1\u05e8\u05d2\u05d4/\u05de\u05e7\u05d3\u05d7\u05d4 \u05e8\u05d5\u05d8\u05d8\u05ea BOSCH Professional 18V \u05e2\u05dd 2 \u05e1\u05d5\u05dc\u05dc\u05d5\u05ea, \u05de\u05d8\u05e2\u05df \u05d5\u05de\u05d6\u05d5\u05d5\u05d3\u05d4",
-   "url": "https://ksp.co.il/web/item/332367",
-   "was": 599
-  },
-  {
    "desc_he": "\u05d1\u05d9\u05ea \u05d1\u05d5\u05d1\u05d5\u05ea \u05e2\u05e0\u05e7 \u05d1\u05e9\u05dc\u05d5\u05e9 \u05e7\u05d5\u05de\u05d5\u05ea \u05e2\u05dd \u05d1\u05e8\u05d9\u05db\u05d4, \u05de\u05d2\u05dc\u05e9\u05d4 \u05d5\u05de\u05e2\u05dc\u05d9\u05ea",
    "id": "494409",
    "image": "https://raw.githubusercontent.com/mattadamcohen/deals-bot/main/data/ksp_img/494409.jpg",
@@ -3802,6 +3789,7 @@
   "ali-32934943614": "2026-11-16T15:31:30.606871+00:00",
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00",
   "ksp-283076": "2026-12-06T08:00:58.437462+00:00",
+  "ksp-332367": "2026-12-07T16:30:48.829579+00:00",
   "ksp-378011": "2026-12-06T15:15:46.012353+00:00",
   "ksp-386596": "2026-12-03T13:31:00.786570+00:00",
   "ksp-387729": "2026-12-06T07:01:09.156668+00:00",
@@ -3842,17 +3830,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "fashion",
   "tech",
   "other",
   "other",
   "other",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "POLO RALPH LAUREN Cable-Knit Cotton Sweater",
   "New Balance Men's 515",
   "30cm The Binding of Isaac Plush Toys ISAAC With Black Cat Plush Soft Stuffed Animals Toys Doll Gifts for Children Kids",
   "Outdoor Christmas Light Solar LED Icicle String Lights 3.5M 96Leds/7M 162Leds/13M 216Leds IP65 Solar Fairy Lights for Halloween",
@@ -3863,7 +3850,8 @@
   "Cole Haan Men's Grand Crosscourt Winner Sneaker",
   "\u05e4\u05d9\u05dc\u05d9\u05e4\u05e1 OneBlade 360 \u05de\u05db\u05e9\u05d9\u05e8 \u05dc\u05e4\u05e0\u05d9\u05dd \u05d5\u05dc\u05d2\u05d5\u05e3, \u05e2\u05dd \u05d0\u05e4\u05dc\u05d9\u05e7\u05e6\u05d9\u05d4, 3 \u05d0\u05d1\u05d9\u05d6\u05e8\u05d9\u05dd, \u05e8\u05d0\u05e9 \u05e0\u05d5\u05e1\u05e3 \u05d5\u05e0\u05e8\u05ea\u05d9\u05e7 \u05e0\u05e1\u05d9\u05e2\u05d4 (QP4631/65)",
   "Ultra-strong Double Sided Adhesive Monster Tape Home Appliance Waterproof Wall Stickers Home Improvement Resistant Tapes",
-  "Logitech G305 Lightspeed Wireless Gaming Mouse, Hero 12K Sensor - Blue | 12,000 DPI, Lightweight, 6 programmable Buttons, 250h Battery Life, on-Board Memory, PC/Mac, Lightweight Gaming Mouse"
+  "Logitech G305 Lightspeed Wireless Gaming Mouse, Hero 12K Sensor - Blue | 12,000 DPI, Lightweight, 6 programmable Buttons, 250h Battery Life, on-Board Memory, PC/Mac, Lightweight Gaming Mouse",
+  "\u05de\u05d1\u05e8\u05d2\u05d4/\u05de\u05e7\u05d3\u05d7\u05d4 \u05e8\u05d5\u05d8\u05d8\u05ea BOSCH Professional 18V \u05e2\u05dd 2 \u05e1\u05d5\u05dc\u05dc\u05d5\u05ea, \u05de\u05d8\u05e2\u05df \u05d5\u05de\u05d6\u05d5\u05d5\u05d3\u05d4"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4090,6 +4078,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 6,
+ "since_ali": 7,
  "tg_offset": 260136471
 }
