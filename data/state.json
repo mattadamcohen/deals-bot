@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 32
+  "2026-12-07": 33
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -321,6 +321,7 @@
   "backpack school bag girl": "2026-11-24T20:31:35.812339+00:00",
   "balance stacking board games": "2026-11-23T15:01:13.989479+00:00",
   "banana holder stand keep": "2026-12-03T14:17:30.270925+00:00",
+  "barbie dreamhouse mattel": "2026-12-07T18:30:55.673291+00:00",
   "baseus bass bs lite": "2026-12-01T16:01:08.835956+00:00",
   "baseus bass ep ultra": "2026-11-23T10:31:23.565832+00:00",
   "baseus eh nc anc": "2026-11-20T17:01:02.349362+00:00",
@@ -1888,7 +1889,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-07T17:08:40.712514+00:00",
- "last_post_at": "2026-12-07T18:01:11.032799+00:00",
+ "last_post_at": "2026-12-07T18:30:55.672850+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1902,7 +1903,7 @@
    "left": 1
   },
   "2026-12-07": {
-   "joined": 16,
+   "joined": 18,
    "left": 3
   }
  },
@@ -2940,20 +2941,6 @@
  },
  "pick_queue": [
   {
-   "desc_he": "\u05d1\u05d9\u05ea \u05d1\u05d5\u05d1\u05d5\u05ea \u05e2\u05e0\u05e7 \u05d1\u05e9\u05dc\u05d5\u05e9 \u05e7\u05d5\u05de\u05d5\u05ea \u05e2\u05dd \u05d1\u05e8\u05d9\u05db\u05d4, \u05de\u05d2\u05dc\u05e9\u05d4 \u05d5\u05de\u05e2\u05dc\u05d9\u05ea",
-   "id": "494409",
-   "image": "https://raw.githubusercontent.com/mattadamcohen/deals-bot/main/data/ksp_img/494409.jpg",
-   "not_before": "2026-12-07T18:30:00+00:00",
-   "note_he": "\ud83c\udf81 \u05d1\u05e8\u05d1\u05d9 29 \u05e1\u05f4\u05de \u05e2\u05dd \u05e9\u05de\u05dc\u05ea \u05e4\u05e8\u05e4\u05e8\u05d9\u05dd \u05d1\u05de\u05ea\u05e0\u05d4 \u05dc\u05e8\u05d5\u05db\u05e9\u05d9\u05dd",
-   "over_cap_ok": true,
-   "price": 799,
-   "sid": "pick-ksp-494409",
-   "store": "ksp",
-   "title": "\u05d1\u05d9\u05ea \u05d4\u05d7\u05dc\u05d5\u05de\u05d5\u05ea \u05e9\u05dc \u05d1\u05e8\u05d1\u05d9 Barbie DreamHouse \u05de\u05d1\u05d9\u05ea Mattel",
-   "url": "https://ksp.co.il/web/item/494409",
-   "was": 1299
-  },
-  {
    "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
@@ -2984,6 +2971,15 @@
    "sid": "focus-brand-tech-2026-12-07-20",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "1005007476752514",
+   "not_before": "2026-12-07T18:04:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1207e-1005007476752514",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3lalhfP"
   }
  ],
  "posted": {
@@ -3807,6 +3803,7 @@
   "ksp-481314": "2026-12-07T05:01:02.830822+00:00",
   "ksp-488401": "2026-12-02T17:30:50.812559+00:00",
   "ksp-491912": "2026-12-06T15:01:19.661999+00:00",
+  "ksp-494409": "2026-12-07T18:30:55.571454+00:00",
   "ksp-494632": "2026-12-03T16:45:46.167577+00:00",
   "ksp-494698": "2026-12-03T06:31:01.581902+00:00",
   "ksp-494720": "2026-12-06T08:31:23.055151+00:00",
@@ -3817,8 +3814,8 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "kitchen",
+  "pick",
   "pick",
   "pick"
  ],
@@ -3833,15 +3830,14 @@
  "recent_themes": [
   "other",
   "other",
-  "other",
   "tech",
   "other",
   "kitchen",
   "other",
-  "kids"
+  "kids",
+  "other"
  ],
  "recent_titles": [
-  "Where's Wally Amazing Adventures and Activities 8 Books Bag Collection Set ( Where's Wally, Now?,The Fantastic Journey, In Hollywood, In Outer Space, At Sea, Across Lands & Takes Flight)",
   "Levi's Women's Cinch Baggy",
   "Nautica Men's Bifold Leather Wallet | RFID Blocking | ID Window | Card Slots | Organization | Durable | Stylish",
   "UGREEN 4K FHD 1080P Webcam 8MP for PC, PDAF Auto Focus, Dual Noise-Cancelling Mics, Web cam Camera for Zoom/Teams/Google Meet",
@@ -3852,7 +3848,8 @@
   "\u05de\u05d1\u05e8\u05d2\u05d4/\u05de\u05e7\u05d3\u05d7\u05d4 \u05e8\u05d5\u05d8\u05d8\u05ea BOSCH Professional 18V \u05e2\u05dd 2 \u05e1\u05d5\u05dc\u05dc\u05d5\u05ea, \u05de\u05d8\u05e2\u05df \u05d5\u05de\u05d6\u05d5\u05d5\u05d3\u05d4",
   "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream",
   "Cole Haan Men's Grandpro Ashland Stitchlite Sneaker",
-  "Night Light with Twilight Sensor, 5 Brightness Levels, ON/OFF/AUTO Lighting Mode, 3000K Warm White Children's Night Light"
+  "Night Light with Twilight Sensor, 5 Brightness Levels, ON/OFF/AUTO Lighting Mode, 3000K Warm White Children's Night Light",
+  "\u05d1\u05d9\u05ea \u05d4\u05d7\u05dc\u05d5\u05de\u05d5\u05ea \u05e9\u05dc \u05d1\u05e8\u05d1\u05d9 Barbie DreamHouse \u05de\u05d1\u05d9\u05ea Mattel"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4007,6 +4004,7 @@
   "pick-1207d-1005006926453576",
   "pick-1207d-1005011990816267",
   "pick-1207d-1005013484127251",
+  "pick-1207e-1005007476752514",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -4079,6 +4077,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 9,
- "tg_offset": 260136476
+ "since_ali": 10,
+ "tg_offset": 260136478
 }
