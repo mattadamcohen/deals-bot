@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 16
+  "2026-12-07": 17
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -938,6 +938,7 @@
   "tcl s k fhd": "2026-12-06T06:30:51.545735+00:00",
   "telesin mah battery slots": "2026-11-18T11:01:29.136545+00:00",
   "temppro tempswift tp h": "2026-11-21T05:04:19.867262+00:00",
+  "the binding of isaac": "2026-12-07T11:35:58.204081+00:00",
   "the children's place boys'": "2026-11-14T07:26:49.650902+00:00",
   "the uzzle board game": "2026-11-25T09:34:09.659230+00:00",
   "thermos funtainer water bottle": "2026-11-29T14:31:08.774979+00:00",
@@ -1863,8 +1864,8 @@
  "group_idx": 1,
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
- "last_harvest_at": "2026-12-07T06:50:24.243848+00:00",
- "last_post_at": "2026-12-07T11:01:16.108857+00:00",
+ "last_harvest_at": "2026-12-07T11:35:50.758794+00:00",
+ "last_post_at": "2026-12-07T11:35:58.203847+00:00",
  "manual_groups_done": [],
  "member_log": {
   "2026-12-05": {
@@ -1876,7 +1877,7 @@
    "left": 1
   },
   "2026-12-07": {
-   "joined": 6,
+   "joined": 7,
    "left": 2
   }
  },
@@ -2233,7 +2234,7 @@
   "B07X3XTCHW": "2026-11-22T15:18:56.246511+00:00",
   "B07X64Z8RM": "2026-11-29T05:02:15.315337+00:00",
   "B07XXPHQZK": "2026-11-30T12:02:00.317766+00:00",
-  "B07XYSLTHT": "2026-11-29T13:46:41.618941+00:00",
+  "B07XYSLTHT": "2026-12-07T11:34:32.104650+00:00",
   "B07Y36FWTT": "2026-12-06T14:18:23.455008+00:00",
   "B07YD3KQ5S": "2026-11-28T20:16:15.906567+00:00",
   "B07YFDF3YK": "2026-11-16T10:32:57.904104+00:00",
@@ -2502,6 +2503,7 @@
   "B0CCYMV1T1": "2026-11-30T05:01:42.670459+00:00",
   "B0CF97GFS1": "2026-12-01T16:33:06.449102+00:00",
   "B0CFBBBSHY": "2026-11-14T07:02:21.477801+00:00",
+  "B0CFDKRBWY": "2026-12-07T11:34:55.251960+00:00",
   "B0CFGYFCYL": "2026-12-06T05:19:17.069257+00:00",
   "B0CFMXYHCC": "2026-11-24T13:31:38.059184+00:00",
   "B0CFPJYX7P": "2026-11-30T06:47:31.806012+00:00",
@@ -2559,7 +2561,7 @@
   "B0CS1KZYH5": "2026-11-27T14:48:35.402537+00:00",
   "B0CS3B7MD8": "2026-11-29T18:32:26.776924+00:00",
   "B0CSPP7G91": "2026-12-03T20:19:23.402969+00:00",
-  "B0CSVDYW2X": "2026-11-29T13:47:01.520751+00:00",
+  "B0CSVDYW2X": "2026-12-07T11:33:10.264674+00:00",
   "B0CSZ7WBYW": "2026-12-05T16:03:01.936210+00:00",
   "B0CTD36YKK": "2026-12-01T05:02:00.150051+00:00",
   "B0CTJGJL2T": "2026-12-06T05:18:38.113897+00:00",
@@ -2582,6 +2584,7 @@
   "B0D1CFZ5L8": "2026-11-30T07:48:45.834819+00:00",
   "B0D1H3W5K7": "2026-11-23T09:31:44.135156+00:00",
   "B0D1LGTTS6": "2026-11-26T07:20:14.541550+00:00",
+  "B0D1TJFSKG": "2026-12-07T11:35:02.452276+00:00",
   "B0D1VMFWYN": "2026-11-16T05:32:53.237961+00:00",
   "B0D1VZVDNM": "2026-11-27T14:46:56.967712+00:00",
   "B0D2HKCMBP": "2026-11-23T18:02:11.345350+00:00",
@@ -2666,6 +2669,7 @@
   "B0DMZT3JT2": "2026-12-01T07:32:02.313974+00:00",
   "B0DN2ZCZX6": "2026-11-22T06:01:30.880313+00:00",
   "B0DN45YMP6": "2026-11-23T18:04:08.851705+00:00",
+  "B0DP2KS5N7": "2026-12-07T11:34:21.212290+00:00",
   "B0DP5F54X9": "2026-11-29T13:48:04.352771+00:00",
   "B0DP5JNLQR": "2026-11-27T14:48:16.128311+00:00",
   "B0DP7GYWF7": "2026-11-19T06:33:42.107155+00:00",
@@ -2785,6 +2789,7 @@
   "B0FLB3D1M9": "2026-11-29T09:17:36.480395+00:00",
   "B0FM8QQGQG": "2026-11-27T09:48:46.275824+00:00",
   "B0FN4NH4K8": "2026-12-01T05:02:38.120185+00:00",
+  "B0FNCSYN2W": "2026-12-07T11:33:38.964027+00:00",
   "B0FNQKK1C1": "2026-11-25T14:04:27.786835+00:00",
   "B0FNQLTK83": "2026-11-28T15:33:15.381047+00:00",
   "B0FNWCYLZN": "2026-11-23T18:02:39.739430+00:00",
@@ -2858,6 +2863,7 @@
   "B0GVTPKJVT": "2026-11-15T17:07:44.232201+00:00",
   "B0GVVJZDQV": "2026-11-28T20:18:31.987633+00:00",
   "B0GWSD4RW9": "2026-11-24T17:46:39.317685+00:00",
+  "B0GX151CVP": "2026-12-07T11:33:45.774417+00:00",
   "B0GX5Q1HQP": "2026-11-22T06:04:05.454208+00:00",
   "B0GXF7ZQPY": "2026-11-27T14:47:47.335941+00:00",
   "B0GXGMPM5D": "2026-11-22T06:07:24.852142+00:00",
@@ -2931,14 +2937,6 @@
    "sid": "pick-1207b-9124131717",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/9124131717?tag=ilamazondeals-20"
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-07-11",
-   "store": "amazon_focus",
-   "url": "focus"
   },
   {
    "alt": [],
@@ -3436,6 +3434,7 @@
   "ali-1005007539842734": "2026-11-28T20:45:51.966766+00:00",
   "ali-1005007539958713": "2026-11-25T17:16:48.693461+00:00",
   "ali-1005007540007398": "2026-11-21T08:00:57.442517+00:00",
+  "ali-1005007540052089": "2026-12-07T11:35:58.150465+00:00",
   "ali-1005007540124409": "2026-11-24T09:45:55.479241+00:00",
   "ali-1005007567580023": "2026-11-26T19:16:13.561262+00:00",
   "ali-1005007589172508": "2026-12-01T14:31:05.321879+00:00",
@@ -3805,7 +3804,7 @@
   "pick",
   "pick",
   "pick",
-  "pick"
+  "aliexpress/kids toys"
  ],
  "recent_groups": [
   "beauty",
@@ -3817,16 +3816,15 @@
  ],
  "recent_themes": [
   "fashion",
-  "fashion",
   "tech",
   "tech",
   "kids",
   "kids",
   "tech",
-  "other"
+  "other",
+  "kids"
  ],
  "recent_titles": [
-  "Columbia Men's Powder Lite II Puffer Jacket",
   "EUDELE Adhesive Shower Caddy, 5 Pack Rustproof Organizer with Hooks",
   "Mighty Patch Hero Cosmetics Original Nighttime Acne Pimple Patches, 36 Ct",
   "Squishy Snowflake Ice Cubes Slow Rising Sensory Fidget Toy Soft Ice Cubes Stress Relief Squeeze Toy Hand Exercise Calming Tool",
@@ -3837,7 +3835,8 @@
   "Splash Place SWIM GOGGLES with Fabric Strap - Adult & Kids Swim Goggles - PINKS & PURPLES",
   "NeeDoh-style Fuzz Ball Smile Soft Jellyfish Squish Squeeze Toy Stress Anxiety Relief Stress Sensory Waterproof Water Play Sensory Toy",
   "POLO RALPH LAUREN Cable-Knit Cotton Sweater",
-  "New Balance Men's 515"
+  "New Balance Men's 515",
+  "30cm The Binding of Isaac Plush Toys ISAAC With Black Cat Plush Soft Stuffed Animals Toys Doll Gifts for Children Kids"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4061,6 +4060,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 6,
- "tg_offset": 260136463
+ "since_ali": 0,
+ "tg_offset": 260136466
 }
