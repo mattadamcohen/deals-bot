@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 12
+  "2026-12-07": 13
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -35,6 +35,7 @@
   "B09ZL9LQ9L": "2026-11-16T08:30:50.657512+00:00",
   "B0B9WN3PFY": "2026-11-24T09:19:41.368315+00:00",
   "B0B9XB3TQS": "2026-12-05T17:15:54.916458+00:00",
+  "B0BDBJ69RG": "2026-12-07T09:46:32.400003+00:00",
   "B0BGT8RYVC": "2026-11-24T10:01:08.455485+00:00",
   "B0BLXPNPQV": "2026-11-23T07:46:01.761914+00:00",
   "B0BM73QYBL": "2026-11-29T19:31:08.049458+00:00",
@@ -902,6 +903,7 @@
   "space saving drawer pliers": "2026-12-05T20:17:17.798313+00:00",
   "space saving tier under": "2026-11-25T05:45:58.769227+00:00",
   "speed professional muscle massage": "2026-12-03T09:01:00.728956+00:00",
+  "splash place swim goggles": "2026-12-07T09:46:32.400010+00:00",
   "springrain wool blend pea": "2026-11-24T12:02:22.390821+00:00",
   "squeeze stress relief dumplings": "2026-11-23T19:00:57.069250+00:00",
   "squishy antistress duck fidgets": "2026-11-17T11:31:42.970864+00:00",
@@ -1860,7 +1862,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-07T06:50:24.243848+00:00",
- "last_post_at": "2026-12-07T09:31:20.279931+00:00",
+ "last_post_at": "2026-12-07T09:46:32.399635+00:00",
  "manual_groups_done": [],
  "member_log": {
   "2026-12-05": {
@@ -2929,15 +2931,6 @@
   },
   {
    "alt": [],
-   "id": "B0C3BP6RJ6",
-   "not_before": "2026-12-07T09:45:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1207b-B0C3BP6RJ6",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0C3BP6RJ6?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "9124131717",
    "not_before": "2026-12-07T12:30:00+00:00",
    "note_he": "\ud83d\udca1 \u05d1\u05d7\u05e0\u05d5\u05d9\u05d5\u05ea \u05d1\u05d0\u05e8\u05e5 \u05e1\u05e4\u05e8 \u05db\u05d6\u05d4 \u05e2\u05d5\u05dc\u05d4 70 \u05e9\u05f4\u05d7 \u05d5\u05de\u05e2\u05dc\u05d4",
@@ -3131,6 +3124,7 @@
   "B0C12S8QKP": "2026-12-03T11:01:44.462272+00:00",
   "B0C21CW5MK": "2026-12-06T06:01:29.432699+00:00",
   "B0C26ZL5JV": "2026-11-14T07:26:49.591232+00:00",
+  "B0C3BP6RJ6": "2026-12-07T09:46:32.355144+00:00",
   "B0C3FTCYZL": "2026-11-19T08:31:27.582391+00:00",
   "B0C3V7VTT7": "2026-11-22T11:46:07.952193+00:00",
   "B0C54ZH8WW": "2026-11-24T14:15:43.224739+00:00",
@@ -3819,17 +3813,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "other",
   "kids",
   "fashion",
   "fashion",
   "tech",
-  "tech"
+  "tech",
+  "kids"
  ],
  "recent_titles": [
-  "\u05e1\u05d8 LEGO Pok\u00e9mon 72153 \u05dc\u05de\u05d1\u05d5\u05d2\u05e8\u05d9\u05dd: \u05d5\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8, \u05e6'\u05d0\u05e8\u05d9\u05d6\u05d0\u05e8\u05d3 \u05d5\u05d1\u05dc\u05e1\u05d8\u05d5\u05d9\u05d6",
   "Columbia Women's Fast Trek II Jacket",
   "JBL Tune 310C - Wired Hi-Res in-Ear Headphones, Tangle-Free Flat Cable, 3-Button Remote with Microphone (White)",
   "Women's Slip On Elastic Chelsea Ankle Boots",
@@ -3840,7 +3833,8 @@
   "Carhartt Men's Force Relaxed Fit Midweight Short-Sleeve Pocket T-Shirt",
   "Reebok Womens Club C Double Revenge Platform Tennis Shoes for Women, Fashion Womens Sneakers",
   "Baseus 10000mAh Power Bank 22.5W Built-In Dual USB-C Cable Thinner Fast Charging for iPhone 17 Pro Max Samsung S25 Xiaomi Poco",
-  "Samsung T9 Portable SSD 2TB, USB 3.2 Gen 2x2 External SSD, Up to 2,000 MB/s"
+  "Samsung T9 Portable SSD 2TB, USB 3.2 Gen 2x2 External SSD, Up to 2,000 MB/s",
+  "Splash Place SWIM GOGGLES with Fabric Strap - Adult & Kids Swim Goggles - PINKS & PURPLES"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4064,6 +4058,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 4,
  "tg_offset": 260136461
 }
