@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 8
+  "2026-12-07": 9
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -91,6 +91,7 @@
   "B0DH6YYBRV": "2026-11-30T07:30:54.520136+00:00",
   "B0DHTRP7XV": "2026-11-16T05:34:38.382997+00:00",
   "B0DJ99G7L7": "2026-12-01T20:16:07.802312+00:00",
+  "B0DJPCC7C9": "2026-12-07T08:16:08.989795+00:00",
   "B0DJWRLJMD": "2026-11-29T15:01:21.018484+00:00",
   "B0DJWTCSML": "2026-11-30T16:03:32.711934+00:00",
   "B0DK4BMP6Y": "2026-12-02T15:46:07.882535+00:00",
@@ -370,6 +371,7 @@
   "car trunk storage bag": "2026-12-01T19:30:57.642329+00:00",
   "car vacuum cleaner pa": "2026-11-26T15:15:54.674647+00:00",
   "car vacuum cleaner wireless": "2026-11-18T17:30:57.470212+00:00",
+  "carhartt force relaxed fit": "2026-12-07T08:16:08.989802+00:00",
   "carote ceramic nonstick qt": "2026-11-26T10:45:57.114803+00:00",
   "casio a wa series": "2026-11-20T12:04:43.973839+00:00",
   "casio g-shock gd b": "2026-12-03T19:46:00.012984+00:00",
@@ -1052,7 +1054,6 @@
   "742752145:2026-12-06": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-11-29-10",
   "focus-brand-tech-2026-11-29-15",
   "focus-brand-tech-2026-11-29-20",
   "focus-brand-tech-2026-11-30-10",
@@ -1073,6 +1074,7 @@
   "focus-brand-tech-2026-12-06-10",
   "focus-brand-tech-2026-12-06-15",
   "focus-brand-tech-2026-12-06-20",
+  "focus-brand-tech-2026-12-07-10",
   "focus-kitchen-and-home-2026-11-29-16",
   "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
@@ -1855,7 +1857,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-07T06:50:24.243848+00:00",
- "last_post_at": "2026-12-07T07:45:54.816911+00:00",
+ "last_post_at": "2026-12-07T08:16:08.989366+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2931,14 +2933,6 @@
    "url": "https://www.amazon.com/dp/B09NTNXZ5V?tag=ilamazondeals-20"
   },
   {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-07-8",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "alt": [],
    "id": "B0C3BP6RJ6",
    "not_before": "2026-12-07T09:45:00+00:00",
@@ -2962,6 +2956,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-07-9",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-07-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3132,6 +3134,7 @@
   "B0CLRBNCG9": "2026-12-06T17:33:01.121150+00:00",
   "B0CM5FL5DS": "2026-11-30T07:49:01.206718+00:00",
   "B0CMS2FYQT": "2026-11-30T07:01:47.382795+00:00",
+  "B0CN7Z563F": "2026-12-07T08:16:08.963497+00:00",
   "B0CQ8RSTDW": "2026-11-21T11:30:57.438982+00:00",
   "B0CSDF3YFB": "2026-11-21T15:00:57.223672+00:00",
   "B0CT938GLB": "2026-11-30T18:06:26.528308+00:00",
@@ -3769,10 +3772,10 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "home-garden/3610841",
   "pick",
-  "aliexpress/fidget toy"
+  "aliexpress/fidget toy",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -3783,17 +3786,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "tech",
   "fashion",
   "fashion",
   "home",
   "other",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "304 Stainless Steel Divided Food Plate Dish With Lid Reusable Students Kids 3-Compartment Dinning Plate Microwave Safe Tableware",
   "Super Warm Winter Non-slip Floor Socks Women Men Snow Socks Sleep Carpet Socks Slippers Socks Women Velvet Boot Unsiex Home Wear",
   "Mini Record Voice Activated Recorder Digital Recording Device Sound Professional Dictaphone Audio Micro Listen Small Player",
   "LED Digital Kitchen Timer For Cooking Shower Magnetic Electronic Digital Timer Smart Timer Mechanical Remind Alarm Kitchen Tool",
@@ -3804,7 +3806,8 @@
   "Columbia Men's Powder Lite II Puffer Jacket",
   "EUDELE Adhesive Shower Caddy, 5 Pack Rustproof Organizer with Hooks",
   "Mighty Patch Hero Cosmetics Original Nighttime Acne Pimple Patches, 36 Ct",
-  "Squishy Snowflake Ice Cubes Slow Rising Sensory Fidget Toy Soft Ice Cubes Stress Relief Squeeze Toy Hand Exercise Calming Tool"
+  "Squishy Snowflake Ice Cubes Slow Rising Sensory Fidget Toy Soft Ice Cubes Stress Relief Squeeze Toy Hand Exercise Calming Tool",
+  "Carhartt Men's Force Relaxed Fit Midweight Short-Sleeve Pocket T-Shirt"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4024,6 +4027,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136457
 }
