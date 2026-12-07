@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 11
+  "2026-12-07": 12
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -54,6 +54,7 @@
   "B0CGGQQWD3": "2026-11-16T12:46:27.821697+00:00",
   "B0CHN6XY9C": "2026-12-01T11:01:51.819230+00:00",
   "B0CHX77XKK": "2026-11-29T09:19:04.751519+00:00",
+  "B0CKDJSCCR": "2026-12-07T09:31:20.280399+00:00",
   "B0CL9KDMYD": "2026-11-24T12:02:22.390815+00:00",
   "B0CLGS21T3": "2026-12-02T09:49:13.367010+00:00",
   "B0CLP7HXJ2": "2026-11-29T13:01:29.062788+00:00",
@@ -855,6 +856,7 @@
   "safer home flying insect": "2026-11-21T11:30:57.493045+00:00",
   "salon hair dryer w": "2026-11-27T06:15:45.631030+00:00",
   "samsung haf-qin exp genuine": "2026-11-18T14:34:05.411608+00:00",
+  "samsung t portable ssd": "2026-12-07T09:31:20.280406+00:00",
   "sandisk tb extreme portable": "2026-11-28T14:31:39.099629+00:00",
   "scentsicles winter fir scented": "2026-11-23T14:05:33.168625+00:00",
   "schylling nee doh soft": "2026-11-28T16:31:08.179290+00:00",
@@ -1858,7 +1860,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-07T06:50:24.243848+00:00",
- "last_post_at": "2026-12-07T09:01:06.055516+00:00",
+ "last_post_at": "2026-12-07T09:31:20.279931+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2945,14 +2947,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-07-10",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-07-11",
@@ -2974,6 +2968,33 @@
    "sid": "focus-kitchen-and-home-2026-12-07-11",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "1005013484127251",
+   "not_before": "2026-12-07T12:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1207d-1005013484127251",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4tpRrml"
+  },
+  {
+   "alt": [],
+   "id": "1005006926453576",
+   "not_before": "2026-12-07T15:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1207d-1005006926453576",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4dThMlX"
+  },
+  {
+   "alt": [],
+   "id": "1005011990816267",
+   "not_before": "2026-12-07T18:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1207d-1005011990816267",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4dCh2df"
   }
  ],
  "posted": {
@@ -3128,6 +3149,7 @@
   "B0CFCLC9DC": "2026-11-26T16:31:04.927787+00:00",
   "B0CG65PYBV": "2026-11-19T19:30:52.286917+00:00",
   "B0CGVZL1M1": "2026-12-01T08:01:22.529231+00:00",
+  "B0CHFS9K14": "2026-12-07T09:31:20.177910+00:00",
   "B0CHY7B7LP": "2026-11-20T14:01:00.195964+00:00",
   "B0CJK2GQ59": "2026-12-04T11:31:01.959542+00:00",
   "B0CJR9493M": "2026-12-01T07:16:09.790337+00:00",
@@ -3782,7 +3804,7 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "aliexpress/fidget toy",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -3797,16 +3819,15 @@
  ],
  "recent_themes": [
   "fashion",
-  "fashion",
   "home",
   "other",
   "kids",
   "fashion",
   "fashion",
+  "tech",
   "tech"
  ],
  "recent_titles": [
-  "LED Digital Kitchen Timer For Cooking Shower Magnetic Electronic Digital Timer Smart Timer Mechanical Remind Alarm Kitchen Tool",
   "\u05e1\u05d8 LEGO Pok\u00e9mon 72153 \u05dc\u05de\u05d1\u05d5\u05d2\u05e8\u05d9\u05dd: \u05d5\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8, \u05e6'\u05d0\u05e8\u05d9\u05d6\u05d0\u05e8\u05d3 \u05d5\u05d1\u05dc\u05e1\u05d8\u05d5\u05d9\u05d6",
   "Columbia Women's Fast Trek II Jacket",
   "JBL Tune 310C - Wired Hi-Res in-Ear Headphones, Tangle-Free Flat Cable, 3-Button Remote with Microphone (White)",
@@ -3817,7 +3838,8 @@
   "Squishy Snowflake Ice Cubes Slow Rising Sensory Fidget Toy Soft Ice Cubes Stress Relief Squeeze Toy Hand Exercise Calming Tool",
   "Carhartt Men's Force Relaxed Fit Midweight Short-Sleeve Pocket T-Shirt",
   "Reebok Womens Club C Double Revenge Platform Tennis Shoes for Women, Fashion Womens Sneakers",
-  "Baseus 10000mAh Power Bank 22.5W Built-In Dual USB-C Cable Thinner Fast Charging for iPhone 17 Pro Max Samsung S25 Xiaomi Poco"
+  "Baseus 10000mAh Power Bank 22.5W Built-In Dual USB-C Cable Thinner Fast Charging for iPhone 17 Pro Max Samsung S25 Xiaomi Poco",
+  "Samsung T9 Portable SSD 2TB, USB 3.2 Gen 2x2 External SSD, Up to 2,000 MB/s"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3969,6 +3991,9 @@
   "pick-1207b-B074PVTPBW",
   "pick-1207b-B0C3BP6RJ6",
   "pick-1207c-1005010425880598",
+  "pick-1207d-1005006926453576",
+  "pick-1207d-1005011990816267",
+  "pick-1207d-1005013484127251",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -4038,6 +4063,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260136461
 }
