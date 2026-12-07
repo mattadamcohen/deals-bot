@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0B4H6K6J7",
-  "title": "Fossil Women's Watch, Raquel Quartz Stainless Steel Watch for Women",
-  "title_he": "שעון נשים Fossil, שעון נירוסטה Raquel Quartz לנשים",
-  "price": "$130.39",
-  "was": "$195.00",
-  "discount": "33%",
-  "rating": "4.7",
-  "reviews": "558",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1853,
-  "image": "https://m.media-amazon.com/images/I/61z9wvRJTcL._AC_SL1500_.jpg",
-  "variant": 210,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1853,
-   1854
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/09b4ac75-6dca-43a3-afd0-a52619587356/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-06T09:31:15.014456+00:00"
- },
- {
   "asin": "B01KWHW2CE",
   "title": "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
   "title_he": "טומי הילפיגר ז'קט פליסה פולארי קלאסי עם רוכסן לגברים",
@@ -1162,5 +1132,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-07T06:31:15.749257+00:00"
+ },
+ {
+  "asin": "B0BLSCY6PR",
+  "title": "EUDELE Adhesive Shower Caddy, 5 Pack Rustproof Organizer with Hooks",
+  "title_he": "תא מקלחת דביק של EUDELE, ארגונית 5 חבילות עמידה בפני חלודה עם ווים",
+  "price": "$19.99",
+  "was": "",
+  "discount": "23%",
+  "rating": "4.4",
+  "reviews": "50,502",
+  "rank": 20,
+  "source": "bestsellers",
+  "message_id": 1917,
+  "image": "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_SL1500_.jpg",
+  "variant": 726,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1917,
+   1918
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/23cab1dd-b9f8-4afa-be59-337215a9db61/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "home-garden/3610841",
+  "category_en": "Home Storage & Organization",
+  "category_he": "אחסון וסידור לבית",
+  "posted_at": "2026-12-07T06:50:30.398523+00:00"
  }
 ]
