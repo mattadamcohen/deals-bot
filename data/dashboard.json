@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T15:40:51.307979+00:00",
+ "generated_at": "2026-12-07T18:02:17.414654+00:00",
  "telegram": {
-  "subscribers": 208,
+  "subscribers": 212,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -29,7 +29,7 @@
    },
    {
     "date": "2026-12-07",
-    "subs": 208
+    "subs": 212
    }
   ],
   "giveaway_entries": 99,
@@ -92,7 +92,7 @@
   "winner_chosen": true
  },
  "posts": {
-  "total": 797,
+  "total": 806,
   "by_day": [
    [
     "2026-11-14",
@@ -188,21 +188,21 @@
    ],
    [
     "2026-12-07",
-    23
+    32
    ]
   ],
   "by_store": {
-   "amazon": 305,
-   "aliexpress": 468,
-   "ksp": 24
+   "amazon": 311,
+   "ksp": 26,
+   "aliexpress": 469
   },
   "by_theme": {
-   "tech": 175,
+   "tech": 176,
    "home": 124,
+   "other": 118,
+   "fashion": 118,
    "kids": 117,
-   "other": 115,
-   "fashion": 114,
-   "kitchen": 54,
+   "kitchen": 55,
    "sport": 36,
    "beauty": 36,
    "car": 26
@@ -212,16 +212,16 @@
  },
  "instagram": {
   "followers": 268,
-  "posts": 81
+  "posts": 82
  },
  "aliexpress": {
-  "items": 43,
-  "sales": 292.45,
-  "commission": 18.23,
+  "items": 45,
+  "sales": 365.09,
+  "commission": 19.41,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Payment Completed": 43,
+   "Payment Completed": 45,
    "Invalid": 2
   },
   "by_day": [
@@ -284,6 +284,12 @@
     4,
     34.98,
     2.43
+   ],
+   [
+    "2026-12-07",
+    2,
+    72.64,
+    1.18
    ]
   ],
   "orders": [
@@ -601,6 +607,20 @@
     "sale": 8.06,
     "commission": 0.56,
     "title": "Panasonic 3V Lithium Coin Cell Battery CR2032 CR2025 CR2016 "
+   },
+   {
+    "date": "2026-12-07",
+    "status": "Payment Completed",
+    "sale": 64.79,
+    "commission": 0.64,
+    "title": "15MP Security Camera ICsee 3-HD Screens Auto Tracking WiFi I"
+   },
+   {
+    "date": "2026-12-07",
+    "status": "Payment Completed",
+    "sale": 7.85,
+    "commission": 0.54,
+    "title": "Ourlife WiFi Mini Camera Smart Home Outdoor Security Camera "
    }
   ]
  },
