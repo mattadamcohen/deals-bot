@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0C7LK7N4G",
-  "title": "Lee Men's All Purpose Classic Fit Long Sleeve Shirt",
-  "title_he": "חולצת שרוולים ארוכים בהתאמה קלאסית לגברים לכל מטרה לגברים",
-  "price": "$32.20",
-  "was": "",
-  "discount": "",
-  "rating": "4.5",
-  "reviews": "704",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1872,
-  "image": "https://m.media-amazon.com/images/I/71NzVEOMJZL._AC_SL1500_.jpg",
-  "variant": 148,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1872,
-   1873
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d4ce3175-5a38-42e7-b080-9590575b6934/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-06T13:15:54.240585+00:00"
- },
- {
   "asin": "B0F1HGL69D",
   "title": "Scrub Daddy BBQ Steam Cleaning Grill Scrubber Brush + 1 Refill Head",
   "title_he": "לשפשף אבא BBQ ניקוי בקיטור גריל מברשת מקרצפת + 1 ראש מילוי",
@@ -1156,5 +1126,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-07T10:31:17.330771+00:00"
+ },
+ {
+  "asin": "B0DJV36GVL",
+  "title": "New Balance Men's 515",
+  "title_he": "ניו באלאנס 515 לגברים",
+  "price": "$59.04",
+  "was": "$79.99",
+  "discount": "26%",
+  "rating": "4.5",
+  "reviews": "13,695",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1934,
+  "image": "https://m.media-amazon.com/images/I/81JEmMteQPL._AC_SL1500_.jpg",
+  "variant": 762,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1934,
+   1935
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/f0ccd75e-2931-4c9c-a051-15c117b7bf0d.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-07T11:01:16.106398+00:00"
  }
 ]

@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 15
+  "2026-12-07": 16
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -155,7 +155,7 @@
   "B0FYJ5NKQQ": "2026-12-04T14:48:58.261548+00:00",
   "B0G26TJLWV": "2026-11-29T14:31:08.774996+00:00",
   "B0G2MX1GKP": "2026-11-20T14:01:00.195959+00:00",
-  "B0G479TFPY": "2026-11-26T05:01:02.372045+00:00",
+  "B0G479TFPY": "2026-12-07T11:01:16.109444+00:00",
   "B0G545PFB3": "2026-11-23T10:15:55.012442+00:00",
   "B0G55V7L24": "2026-11-23T06:15:47.071060+00:00",
   "B0G56435HQ": "2026-11-21T12:30:52.972413+00:00",
@@ -748,7 +748,7 @@
   "needoh textured slow rebound": "2026-11-22T17:02:02.059944+00:00",
   "neovix nv-a c": "2026-12-06T08:31:23.084294+00:00",
   "netac ssd nvme m": "2026-11-16T11:01:01.700334+00:00",
-  "new balance": "2026-11-26T05:01:02.372053+00:00",
+  "new balance": "2026-12-07T11:01:16.109454+00:00",
   "new balance v sneakers": "2026-12-05T16:06:44.894687+00:00",
   "new classic smart watch": "2026-12-02T07:46:02.669568+00:00",
   "new induction laser target": "2026-12-06T12:30:58.834146+00:00",
@@ -1864,7 +1864,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-07T06:50:24.243848+00:00",
- "last_post_at": "2026-12-07T10:31:17.333214+00:00",
+ "last_post_at": "2026-12-07T11:01:16.108857+00:00",
  "manual_groups_done": [],
  "member_log": {
   "2026-12-05": {
@@ -1876,7 +1876,7 @@
    "left": 1
   },
   "2026-12-07": {
-   "joined": 5,
+   "joined": 6,
    "left": 2
   }
  },
@@ -2906,15 +2906,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B0DJV36GVL",
-   "not_before": "2026-12-07T11:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1207-B0DJV36GVL",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0DJV36GVL?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "B0D1DYJWTS",
    "not_before": "2026-12-07T14:00:00+00:00",
    "over_cap_ok": true,
@@ -2989,6 +2980,14 @@
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-07-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-07-13",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3191,6 +3190,7 @@
   "B0DFQ499XV": "2026-12-02T09:32:02.230323+00:00",
   "B0DGPSZVW3": "2026-11-21T12:30:52.946948+00:00",
   "B0DHLR2TJM": "2026-12-02T05:19:26.018307+00:00",
+  "B0DJV36GVL": "2026-12-07T11:01:15.997239+00:00",
   "B0DJWMXGLB": "2026-12-04T11:15:53.349555+00:00",
   "B0DJWNZFMN": "2026-11-21T14:04:37.205457+00:00",
   "B0DJWPP9VN": "2026-11-29T15:01:20.995733+00:00",
@@ -3816,17 +3816,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "fashion",
   "tech",
   "tech",
   "kids",
   "kids",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Women's Slip On Elastic Chelsea Ankle Boots",
   "Columbia Men's Powder Lite II Puffer Jacket",
   "EUDELE Adhesive Shower Caddy, 5 Pack Rustproof Organizer with Hooks",
   "Mighty Patch Hero Cosmetics Original Nighttime Acne Pimple Patches, 36 Ct",
@@ -3837,7 +3836,8 @@
   "Samsung T9 Portable SSD 2TB, USB 3.2 Gen 2x2 External SSD, Up to 2,000 MB/s",
   "Splash Place SWIM GOGGLES with Fabric Strap - Adult & Kids Swim Goggles - PINKS & PURPLES",
   "NeeDoh-style Fuzz Ball Smile Soft Jellyfish Squish Squeeze Toy Stress Anxiety Relief Stress Sensory Waterproof Water Play Sensory Toy",
-  "POLO RALPH LAUREN Cable-Knit Cotton Sweater"
+  "POLO RALPH LAUREN Cable-Knit Cotton Sweater",
+  "New Balance Men's 515"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4061,6 +4061,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 5,
- "tg_offset": 260136462
+ "since_ali": 6,
+ "tg_offset": 260136463
 }
