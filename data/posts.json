@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B01KWHW2CE",
-  "title": "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
-  "title_he": "טומי הילפיגר ז'קט פליסה פולארי קלאסי עם רוכסן לגברים",
-  "price": "$49.38",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "8,130",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1855,
-  "image": "https://m.media-amazon.com/images/I/81rETb9793L._AC_SL1500_.jpg",
-  "variant": 234,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1855,
-   1856
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/be56f7d5-8e7a-48fd-9de6-c16fb429c76a/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-06T10:01:18.078374+00:00"
- },
- {
   "asin": "B07YKLSMFM",
   "title": "Bedsure Comforter Duvet Insert, Quilted Bedding Blanket, Oeko-TEX",
   "title_he": "שמיכת שמיכת מיטה, שמיכת מצעים מרופדת, Oeko-TEX",
@@ -1162,5 +1132,35 @@
   "category_en": "Home Storage & Organization",
   "category_he": "אחסון וסידור לבית",
   "posted_at": "2026-12-07T06:50:30.398523+00:00"
+ },
+ {
+  "asin": "B074PVTPBW",
+  "title": "Mighty Patch Hero Cosmetics Original Nighttime Acne Pimple Patches, 36 Ct",
+  "title_he": "Mighty Patch Hero Cosmetics מדבקות פצעונים מקוריות ליליות, 36 קראט",
+  "price": "$11.97",
+  "was": "",
+  "discount": "8%",
+  "rating": "4.6",
+  "reviews": "187,764",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1919,
+  "image": "https://m.media-amazon.com/images/I/619GVXIlhjL._SL1500_.jpg",
+  "variant": 745,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1919,
+   1920
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/bcda7ea9-d1be-472d-8789-fc1285f67946/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-07T07:15:56.669769+00:00"
  }
 ]
