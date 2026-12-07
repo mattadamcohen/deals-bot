@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 30
+  "2026-12-07": 31
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -42,6 +42,7 @@
   "B0BM73QYBL": "2026-11-29T19:31:08.049458+00:00",
   "B0BPMD7HR2": "2026-11-29T16:01:30.205914+00:00",
   "B0BQ3NSJCK": "2026-12-06T16:45:54.778578+00:00",
+  "B0BQ5SQV4V": "2026-12-07T17:45:54.265946+00:00",
   "B0BTZCTZ7N": "2026-12-06T16:18:56.745761+00:00",
   "B0BVLDFF2S": "2026-11-16T11:31:03.848175+00:00",
   "B0C2FNTR64": "2026-11-29T19:16:19.220093+00:00",
@@ -414,6 +415,7 @@
   "coffee knock box anti": "2026-11-22T08:45:48.488821+00:00",
   "coffee knock box espresso": "2026-11-25T11:30:55.449423+00:00",
   "cole haan grand crosscourt": "2026-12-07T14:05:50.536002+00:00",
+  "cole haan grandpro ashland": "2026-12-07T17:45:54.265954+00:00",
   "color and shape matching": "2026-12-03T13:50:06.831997+00:00",
   "colorful liquid glass crystal": "2026-11-29T11:15:54.776178+00:00",
   "colorful telescopic tubes fidget": "2026-11-21T11:01:03.290707+00:00",
@@ -1885,7 +1887,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-07T17:08:40.712514+00:00",
- "last_post_at": "2026-12-07T17:33:15.688385+00:00",
+ "last_post_at": "2026-12-07T17:45:54.265389+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1899,7 +1901,7 @@
    "left": 1
   },
   "2026-12-07": {
-   "joined": 13,
+   "joined": 14,
    "left": 3
   }
  },
@@ -2938,15 +2940,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B09NTNXZ5V",
-   "not_before": "2026-12-07T17:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1207-B09NTNXZ5V",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B09NTNXZ5V?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "1005011990816267",
    "not_before": "2026-12-07T18:00:00+00:00",
    "over_cap_ok": true,
@@ -3101,6 +3094,7 @@
   "B09H25VF96": "2026-12-04T09:30:56.631931+00:00",
   "B09JFV7HHY": "2026-11-23T14:05:33.168530+00:00",
   "B09NKZFTXS": "2026-11-22T17:45:46.941670+00:00",
+  "B09NTNXZ5V": "2026-12-07T17:45:54.159524+00:00",
   "B09RTVD1GF": "2026-11-18T17:00:58.161748+00:00",
   "B09V7Z4TJG": "2026-11-27T14:49:08.322837+00:00",
   "B09VMRZWX6": "2026-12-07T13:16:53.687836+00:00",
@@ -3824,8 +3818,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "kitchen"
+  "kitchen",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -3836,17 +3830,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "other",
   "other",
   "other",
   "tech",
   "other",
-  "kitchen"
+  "kitchen",
+  "other"
  ],
  "recent_titles": [
-  "30cm The Binding of Isaac Plush Toys ISAAC With Black Cat Plush Soft Stuffed Animals Toys Doll Gifts for Children Kids",
   "Outdoor Christmas Light Solar LED Icicle String Lights 3.5M 96Leds/7M 162Leds/13M 216Leds IP65 Solar Fairy Lights for Halloween",
   "Where's Wally Amazing Adventures and Activities 8 Books Bag Collection Set ( Where's Wally, Now?,The Fantastic Journey, In Hollywood, In Outer Space, At Sea, Across Lands & Takes Flight)",
   "Levi's Women's Cinch Baggy",
@@ -3857,7 +3850,8 @@
   "Ultra-strong Double Sided Adhesive Monster Tape Home Appliance Waterproof Wall Stickers Home Improvement Resistant Tapes",
   "Logitech G305 Lightspeed Wireless Gaming Mouse, Hero 12K Sensor - Blue | 12,000 DPI, Lightweight, 6 programmable Buttons, 250h Battery Life, on-Board Memory, PC/Mac, Lightweight Gaming Mouse",
   "\u05de\u05d1\u05e8\u05d2\u05d4/\u05de\u05e7\u05d3\u05d7\u05d4 \u05e8\u05d5\u05d8\u05d8\u05ea BOSCH Professional 18V \u05e2\u05dd 2 \u05e1\u05d5\u05dc\u05dc\u05d5\u05ea, \u05de\u05d8\u05e2\u05df \u05d5\u05de\u05d6\u05d5\u05d5\u05d3\u05d4",
-  "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream"
+  "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream",
+  "Cole Haan Men's Grandpro Ashland Stitchlite Sneaker"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4084,6 +4078,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 8,
- "tg_offset": 260136473
+ "since_ali": 9,
+ "tg_offset": 260136474
 }
