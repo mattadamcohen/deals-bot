@@ -1,32 +1,5 @@
 [
  {
-  "asin": "ksp-481314",
-  "title": "סט LEGO Pokémon 72153 למבוגרים: ונוזאור, צ'אריזארד ובלסטויז",
-  "title_he": "סט LEGO Pokémon 72153 למבוגרים: ונוזאור, צ'אריזארד ובלסטויז",
-  "price": "₪2,399",
-  "was": "",
-  "discount": "",
-  "rating": "",
-  "reviews": "",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1908,
-  "image": "https://img.ksp.co.il/item/481314/b_1.jpg",
-  "variant": 553,
-  "store": "ksp",
-  "link": "https://ksp.co.il/appkey/22544/item/481314",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "img/ksp-481314.jpg",
-  "category_slug": "pick",
-  "category_en": "KSP deal",
-  "category_he": "דיל KSP",
-  "posted_at": "2026-12-07T05:01:02.870489+00:00"
- },
- {
   "asin": "B008CDT6E8",
   "title": "Columbia Women's Fast Trek II Jacket",
   "title_he": "מעיל נשים Fast Trek II של קולומביה",
@@ -1167,5 +1140,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-07T19:34:42.634957+00:00"
+ },
+ {
+  "asin": "B0FV296SWD",
+  "title": "Calvin Klein Microfiber 5-Pack Boxer Briefs",
+  "title_he": "תחתוני בוקסר של קלווין קליין מיקרופייבר 5-Pack",
+  "price": "$47.88",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "331",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1966,
+  "image": "https://m.media-amazon.com/images/I/71LrS1Atb+L._AC_SL1500_.jpg",
+  "variant": 950,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1966,
+   1967
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/845b430b-4923-4c15-a244-c27421b7afbf.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-07T20:01:09.667509+00:00"
  }
 ]

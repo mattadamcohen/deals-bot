@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 35
+  "2026-12-07": 36
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -222,6 +222,7 @@
   "B0H5KS154B": "2026-11-19T07:34:38.275829+00:00",
   "B0H5WRQK7Q": "2026-11-16T10:34:59.369539+00:00",
   "B0H6WFTW7G": "2026-11-23T06:00:58.848495+00:00",
+  "B0H6YCX627": "2026-12-07T20:01:09.670257+00:00",
   "B0H73CC1MD": "2026-11-25T17:01:07.519624+00:00",
   "B0H73XNBPS": "2026-11-17T12:01:22.931802+00:00",
   "B0H8FL2PV8": "2026-12-05T16:17:45.428079+00:00",
@@ -371,6 +372,7 @@
   "c gb lossless bluetooth": "2026-11-29T09:46:04.591512+00:00",
   "calvin klein floral knit": "2026-12-03T06:16:12.052030+00:00",
   "calvin klein high rise": "2026-12-01T18:01:47.174122+00:00",
+  "calvin klein microfiber pack": "2026-12-07T20:01:09.670264+00:00",
   "calvin klein monogram logo": "2026-12-02T11:16:19.358439+00:00",
   "calvin klein performance logo": "2026-12-03T20:46:04.591094+00:00",
   "calvin klein picio monogram": "2026-11-26T20:45:51.242372+00:00",
@@ -1892,7 +1894,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-07T17:08:40.712514+00:00",
- "last_post_at": "2026-12-07T19:34:42.636865+00:00",
+ "last_post_at": "2026-12-07T20:01:09.669700+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1906,7 +1908,7 @@
    "left": 1
   },
   "2026-12-07": {
-   "joined": 20,
+   "joined": 21,
    "left": 3
   }
  },
@@ -2945,28 +2947,11 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-07-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-07-20",
    "store": "amazon_focus",
    "url": "focus"
-  },
-  {
-   "alt": [],
-   "id": "B0FV296SWD",
-   "not_before": "2026-12-07T19:45:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1207f-B0FV296SWD",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0FV296SWD?tag=ilamazondeals-20"
   },
   {
    "focus": true,
@@ -2981,6 +2966,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-07-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-07-22",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3249,6 +3242,7 @@
   "B0FMPL7CBN": "2026-11-26T17:31:03.664014+00:00",
   "B0FMYXQVSQ": "2026-11-26T14:01:14.207097+00:00",
   "B0FR47VYKH": "2026-11-26T12:45:48.386973+00:00",
+  "B0FV296SWD": "2026-12-07T20:01:09.594350+00:00",
   "B0FV3TY5LH": "2026-11-19T16:34:06.856541+00:00",
   "B0FVF4FLGM": "2026-11-23T07:31:21.047741+00:00",
   "B0FVYP9C57": "2026-12-06T06:39:06.475493+00:00",
@@ -3833,17 +3827,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "kitchen",
   "other",
   "kids",
   "other",
   "tech",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "UGREEN 4K FHD 1080P Webcam 8MP for PC, PDAF Auto Focus, Dual Noise-Cancelling Mics, Web cam Camera for Zoom/Teams/Google Meet",
   "Cole Haan Men's Grand Crosscourt Winner Sneaker",
   "\u05e4\u05d9\u05dc\u05d9\u05e4\u05e1 OneBlade 360 \u05de\u05db\u05e9\u05d9\u05e8 \u05dc\u05e4\u05e0\u05d9\u05dd \u05d5\u05dc\u05d2\u05d5\u05e3, \u05e2\u05dd \u05d0\u05e4\u05dc\u05d9\u05e7\u05e6\u05d9\u05d4, 3 \u05d0\u05d1\u05d9\u05d6\u05e8\u05d9\u05dd, \u05e8\u05d0\u05e9 \u05e0\u05d5\u05e1\u05e3 \u05d5\u05e0\u05e8\u05ea\u05d9\u05e7 \u05e0\u05e1\u05d9\u05e2\u05d4 (QP4631/65)",
   "Ultra-strong Double Sided Adhesive Monster Tape Home Appliance Waterproof Wall Stickers Home Improvement Resistant Tapes",
@@ -3854,7 +3847,8 @@
   "Night Light with Twilight Sensor, 5 Brightness Levels, ON/OFF/AUTO Lighting Mode, 3000K Warm White Children's Night Light",
   "\u05d1\u05d9\u05ea \u05d4\u05d7\u05dc\u05d5\u05de\u05d5\u05ea \u05e9\u05dc \u05d1\u05e8\u05d1\u05d9 Barbie DreamHouse \u05de\u05d1\u05d9\u05ea Mattel",
   "Tuya 1080P WiFi Door Bell Camera Google Alexa Smart Life Video Peephole PIR Motion Detector Digital Door Viewer with Intercom",
-  "POLO RALPH LAUREN Men's T-Shirt, 3-Pack, Classic Men's Cotton Crewneck Shirts, Moisture-Wicking, (Long, Big & Tall)"
+  "POLO RALPH LAUREN Men's T-Shirt, 3-Pack, Classic Men's Cotton Crewneck Shirts, Moisture-Wicking, (Long, Big & Tall)",
+  "Calvin Klein Microfiber 5-Pack Boxer Briefs"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4084,6 +4078,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 11,
- "tg_offset": 260136480
+ "since_ali": 12,
+ "tg_offset": 260136481
 }
