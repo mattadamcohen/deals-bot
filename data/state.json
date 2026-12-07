@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 36
+  "2026-12-07": 37
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -953,6 +953,7 @@
   "taba squishy stress balls": "2026-11-19T13:30:59.569205+00:00",
   "taba squishy yogurt cake": "2026-11-24T17:02:18.016987+00:00",
   "tales conversation cards": "2026-11-20T08:30:53.068274+00:00",
+  "tarka detachable lantern stand": "2026-12-07T20:17:33.259234+00:00",
   "tarka foldable camping chairs": "2026-11-27T16:15:52.350057+00:00",
   "tarka ultralight lantern stand": "2026-12-01T19:15:52.798455+00:00",
   "tauri for iphone pro": "2026-11-17T09:01:31.220137+00:00",
@@ -1894,7 +1895,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-07T17:08:40.712514+00:00",
- "last_post_at": "2026-12-07T20:01:09.669700+00:00",
+ "last_post_at": "2026-12-07T20:17:33.258907+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2947,14 +2948,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-07-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-07-21",
@@ -3599,6 +3592,7 @@
   "ali-1005010332506017": "2026-11-24T10:15:56.623186+00:00",
   "ali-1005010348397664": "2026-11-20T09:30:51.498552+00:00",
   "ali-1005010376439460": "2026-11-27T05:01:01.073241+00:00",
+  "ali-1005010378850372": "2026-12-07T20:17:33.182659+00:00",
   "ali-1005010383637441": "2026-12-03T13:50:06.775890+00:00",
   "ali-1005010406777380": "2026-11-29T11:31:00.278812+00:00",
   "ali-1005010413999288": "2026-11-28T18:31:04.233507+00:00",
@@ -3816,7 +3810,7 @@
   "pick",
   "pick",
   "pick",
-  "pick"
+  "aliexpress/camping lantern"
  ],
  "recent_groups": [
   "fashion",
@@ -3827,17 +3821,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "other",
   "kitchen",
   "other",
   "kids",
   "other",
   "tech",
   "fashion",
-  "other"
+  "other",
+  "sport"
  ],
  "recent_titles": [
-  "Cole Haan Men's Grand Crosscourt Winner Sneaker",
   "\u05e4\u05d9\u05dc\u05d9\u05e4\u05e1 OneBlade 360 \u05de\u05db\u05e9\u05d9\u05e8 \u05dc\u05e4\u05e0\u05d9\u05dd \u05d5\u05dc\u05d2\u05d5\u05e3, \u05e2\u05dd \u05d0\u05e4\u05dc\u05d9\u05e7\u05e6\u05d9\u05d4, 3 \u05d0\u05d1\u05d9\u05d6\u05e8\u05d9\u05dd, \u05e8\u05d0\u05e9 \u05e0\u05d5\u05e1\u05e3 \u05d5\u05e0\u05e8\u05ea\u05d9\u05e7 \u05e0\u05e1\u05d9\u05e2\u05d4 (QP4631/65)",
   "Ultra-strong Double Sided Adhesive Monster Tape Home Appliance Waterproof Wall Stickers Home Improvement Resistant Tapes",
   "Logitech G305 Lightspeed Wireless Gaming Mouse, Hero 12K Sensor - Blue | 12,000 DPI, Lightweight, 6 programmable Buttons, 250h Battery Life, on-Board Memory, PC/Mac, Lightweight Gaming Mouse",
@@ -3848,7 +3841,8 @@
   "\u05d1\u05d9\u05ea \u05d4\u05d7\u05dc\u05d5\u05de\u05d5\u05ea \u05e9\u05dc \u05d1\u05e8\u05d1\u05d9 Barbie DreamHouse \u05de\u05d1\u05d9\u05ea Mattel",
   "Tuya 1080P WiFi Door Bell Camera Google Alexa Smart Life Video Peephole PIR Motion Detector Digital Door Viewer with Intercom",
   "POLO RALPH LAUREN Men's T-Shirt, 3-Pack, Classic Men's Cotton Crewneck Shirts, Moisture-Wicking, (Long, Big & Tall)",
-  "Calvin Klein Microfiber 5-Pack Boxer Briefs"
+  "Calvin Klein Microfiber 5-Pack Boxer Briefs",
+  "TARKA Detachable Lantern Stand Adjustable Ultralight Light Tabletop Outdoor Portable Light Holder Camping Table Lamp Rack Access"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4078,6 +4072,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 12,
+ "since_ali": 0,
  "tg_offset": 260136481
 }

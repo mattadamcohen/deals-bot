@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B008CDT6E8",
-  "title": "Columbia Women's Fast Trek II Jacket",
-  "title_he": "מעיל נשים Fast Trek II של קולומביה",
-  "price": "$65.00",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "8,766",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1909,
-  "image": "https://m.media-amazon.com/images/I/61FZHy9FPTL._AC_SL1500_.jpg",
-  "variant": 505,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1909,
-   1910
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d593d1d4-cc21-47e7-8fdd-26312afabcc9/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-07T05:16:23.121057+00:00"
- },
- {
   "asin": "B0CT984PNS",
   "title": "JBL Tune 310C - Wired Hi-Res in-Ear Headphones, Tangle-Free Flat Cable, 3-Button Remote with Microphone (White)",
   "title_he": "JBL Tune 310C - אוזניות In-Ear חוטיות Hi-Res, כבל שטוח נטול סבך, שלט 3 כפתורים עם מיקרופון (לבן)",
@@ -1170,5 +1140,32 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-07T20:01:09.667509+00:00"
+ },
+ {
+  "asin": "ali-1005010378850372",
+  "title": "TARKA Detachable Lantern Stand Adjustable Ultralight Light Tabletop Outdoor Portable Light Holder Camping Table Lamp Rack Access",
+  "title_he": "TARKA מעמד לפנסים מתכוונן מתכוונן אור אולטרה קל שולחן חיצוני מחזיק אור נייד נייד קמפינג גישה למנורת שולחן",
+  "price": "$11.39",
+  "was": "$25.52",
+  "discount": "55%",
+  "rating": "94.5%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 1968,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd20f7da2168b41c595c47ffeae5be11cp.jpg",
+  "variant": 294,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4o4T164MdXnG13rB8bxPJM9y8Ihz750AsAsJlYx7L4RZNWKL5jfGfZsn8iXfNGi7xgTuIoLoQ3kzQL5LICLCoWILUzuqpgStua0gtM2hXux62ZkhlLyaDMoTxvVICp9s3xCGovTzfTmXOivw9aH4LGKUaqltd5Xhwj9xKAxZnuNY4gUN2ktDK4bXUVDWqa47u1PTpr4NLZNvBc6cAqtmnFcX4HDd9QiKSkAS5HzHDR9xiXy1gbmehIYdymPr0pZd7S4Xv45Vurw13rDhRkZZ6m2LlAXJaYSiH6IsEh1znIZEldyJMr0JV9H51Kn8Rl7fuEGYEjtgMWg7pEKRY8ehaOD9GcSKAArVNlFbMEsnxyDhhrNQtSdPLJlkDxuO3Ps8F2juOG8TRDqhATiY5aUZlJJGzBoco7qbstz2HQQFeP4k6KtTE2j4MowiGNzku3xAWpIhy25IDo2I9aQZnIaZI5RG70CgO2soijnWCe1VhINC8FdG4M18NwNJnuSONo7IJ2uUJHNoIjbqUDyPNN3LiXbCRZv1uP0VdfmC8XgL6CzalLRBXwCYoD56EOoAWSIwQow2oCDMUwxy9YVyTpldFBq87YbuCQHmWAnx0Qgj2BHIwQ3s8vkQrGaKO3L6rPm8hMlhF43VValU7Lxd4p8wV2JCv1XKkaMsxiBtsiNw9Tis24VNbnA4OEa3CXpZfyZd9R4hPJ63OLZxL6",
+  "sold": "1,000",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/camping lantern",
+  "category_en": "Outdoor",
+  "category_he": "טיולים וקמפינג",
+  "posted_at": "2026-12-07T20:17:33.256306+00:00"
  }
 ]
