@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B099WTN2TR",
-  "title": "Govee RGBIC Floor Lamp Basic, 1000lm LED Corner Lamp",
-  "title_he": "מנורת רצפה Govee RGBIC Basic, מנורת LED פינתית 1000 lm",
-  "price": "$59.99",
-  "was": "$99.99",
-  "discount": "40%",
-  "rating": "4.4",
-  "reviews": "12,427",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1887,
-  "image": "https://m.media-amazon.com/images/I/61Scft3U3TL._AC_SL1500_.jpg",
-  "variant": 841,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1887,
-   1888
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/46d33ab4-c081-488c-9b9c-5a72cea1b08b/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-06T16:18:56.742681+00:00"
- },
- {
   "asin": "B0CCP5M5BS",
   "title": "Whiskey Barrel Coasters Set of 6 - Bar Coasters & Whiskey Gifts for Men",
   "title_he": "תחתיות חביות וויסקי סט של 6 - תחתיות בר ומתנות וויסקי לגברים",
@@ -1156,5 +1126,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-07T15:01:14.990765+00:00"
+ },
+ {
+  "asin": "B086PDW7BB",
+  "title": "Logitech G305 Lightspeed Wireless Gaming Mouse, Hero 12K Sensor - Blue | 12,000 DPI, Lightweight, 6 programmable Buttons, 250h Battery Life, on-Board Memory, PC/Mac, Lightweight Gaming Mouse",
+  "title_he": "Logitech G305 Lightspeed Wireless Gaming Mouse, Hero 12K חיישן - כחול | 12,000 DPI, קל משקל, 6 לחצנים ניתנים לתכנות, סוללה של 250 שעות...",
+  "price": "$29.99",
+  "was": "",
+  "discount": "",
+  "rating": "4.5",
+  "reviews": "29,815",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1948,
+  "image": "https://m.media-amazon.com/images/I/51lWnqodMlL._AC_SL1500_.jpg",
+  "variant": 776,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1948,
+   1949
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/aa4435e8-3554-4097-8de5-b3d73f1cbc81/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-07T15:31:27.053239+00:00"
  }
 ]

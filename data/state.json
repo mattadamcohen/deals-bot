@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 25
+  "2026-12-07": 26
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -286,6 +286,7 @@
   "B0HSJ56PGR": "2026-11-26T19:57:25.541471+00:00",
   "B0HSXN36WF": "2026-12-02T09:32:02.251365+00:00",
   "B0HTM11L5K": "2026-12-07T06:50:30.401022+00:00",
+  "B0HTMMKF37": "2026-12-07T15:31:27.096610+00:00",
   "a pair of plush": "2026-11-25T13:31:24.203850+00:00",
   "acer aspire go ai": "2026-11-23T08:31:07.196751+00:00",
   "acer iconia tab a": "2026-12-06T15:01:19.706366+00:00",
@@ -672,7 +673,7 @@
   "lithium electric drill electric": "2026-12-02T13:16:54.116880+00:00",
   "lmetjma stainless steel frying": "2026-11-27T08:45:54.584416+00:00",
   "logitech g hero master": "2026-11-28T20:45:52.012326+00:00",
-  "logitech g lightspeed wireless": "2026-11-16T10:34:59.369549+00:00",
+  "logitech g lightspeed wireless": "2026-12-07T15:31:27.096616+00:00",
   "logitech m wireless bluetooth": "2026-11-16T10:01:27.078854+00:00",
   "long steel wire pole": "2026-11-26T12:31:07.133475+00:00",
   "loratap tuya smart life": "2026-11-24T09:45:55.521379+00:00",
@@ -1874,7 +1875,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-07T11:35:50.758794+00:00",
- "last_post_at": "2026-12-07T15:01:14.992751+00:00",
+ "last_post_at": "2026-12-07T15:31:27.096058+00:00",
  "manual_groups_done": [],
  "member_log": {
   "2026-12-05": {
@@ -2938,14 +2939,6 @@
    "url": "https://s.click.aliexpress.com/e/_c4dCh2df"
   },
   {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-07-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "desc_he": "\u05e2\u05e8\u05db\u05d4 \u05de\u05dc\u05d0\u05d4: \u05de\u05d1\u05e8\u05d2\u05d4 \u05e8\u05d5\u05d8\u05d8\u05ea 18V, \u05e9\u05ea\u05d9 \u05e1\u05d5\u05dc\u05dc\u05d5\u05ea, \u05de\u05d8\u05e2\u05df \u05d5\u05de\u05d6\u05d5\u05d5\u05d3\u05ea \u05e0\u05e9\u05d9\u05d0\u05d4",
    "id": "332367",
    "image": "https://raw.githubusercontent.com/mattadamcohen/deals-bot/main/data/ksp_img/332367.jpg",
@@ -3072,6 +3065,7 @@
   "B0846L1432": "2026-12-05T20:01:22.871464+00:00",
   "B085DV8T75": "2026-12-01T16:34:17.940342+00:00",
   "B086BLQZ5L": "2026-11-14T07:29:50.441732+00:00",
+  "B086PDW7BB": "2026-12-07T15:31:27.016813+00:00",
   "B087GMJXMC": "2026-11-22T05:04:10.307317+00:00",
   "B088899NY2": "2026-11-25T14:45:47.263033+00:00",
   "B0888D24PM": "2026-11-15T07:17:56.462192+00:00",
@@ -3831,17 +3825,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "other",
   "fashion",
   "tech",
   "other",
   "other",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "NeeDoh-style Fuzz Ball Smile Soft Jellyfish Squish Squeeze Toy Stress Anxiety Relief Stress Sensory Waterproof Water Play Sensory Toy",
   "POLO RALPH LAUREN Cable-Knit Cotton Sweater",
   "New Balance Men's 515",
   "30cm The Binding of Isaac Plush Toys ISAAC With Black Cat Plush Soft Stuffed Animals Toys Doll Gifts for Children Kids",
@@ -3852,7 +3845,8 @@
   "UGREEN 4K FHD 1080P Webcam 8MP for PC, PDAF Auto Focus, Dual Noise-Cancelling Mics, Web cam Camera for Zoom/Teams/Google Meet",
   "Cole Haan Men's Grand Crosscourt Winner Sneaker",
   "\u05e4\u05d9\u05dc\u05d9\u05e4\u05e1 OneBlade 360 \u05de\u05db\u05e9\u05d9\u05e8 \u05dc\u05e4\u05e0\u05d9\u05dd \u05d5\u05dc\u05d2\u05d5\u05e3, \u05e2\u05dd \u05d0\u05e4\u05dc\u05d9\u05e7\u05e6\u05d9\u05d4, 3 \u05d0\u05d1\u05d9\u05d6\u05e8\u05d9\u05dd, \u05e8\u05d0\u05e9 \u05e0\u05d5\u05e1\u05e3 \u05d5\u05e0\u05e8\u05ea\u05d9\u05e7 \u05e0\u05e1\u05d9\u05e2\u05d4 (QP4631/65)",
-  "Ultra-strong Double Sided Adhesive Monster Tape Home Appliance Waterproof Wall Stickers Home Improvement Resistant Tapes"
+  "Ultra-strong Double Sided Adhesive Monster Tape Home Appliance Waterproof Wall Stickers Home Improvement Resistant Tapes",
+  "Logitech G305 Lightspeed Wireless Gaming Mouse, Hero 12K Sensor - Blue | 12,000 DPI, Lightweight, 6 programmable Buttons, 250h Battery Life, on-Board Memory, PC/Mac, Lightweight Gaming Mouse"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4079,6 +4073,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 5,
+ "since_ali": 6,
  "tg_offset": 260136470
 }
