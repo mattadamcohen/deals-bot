@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T18:02:17.414654+00:00",
+ "generated_at": "2026-12-07T20:04:39.045548+00:00",
  "telegram": {
-  "subscribers": 212,
+  "subscribers": 217,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -29,7 +29,7 @@
    },
    {
     "date": "2026-12-07",
-    "subs": 212
+    "subs": 217
    }
   ],
   "giveaway_entries": 99,
@@ -92,7 +92,7 @@
   "winner_chosen": true
  },
  "posts": {
-  "total": 806,
+  "total": 813,
   "by_day": [
    [
     "2026-11-14",
@@ -188,20 +188,20 @@
    ],
    [
     "2026-12-07",
-    32
+    39
    ]
   ],
   "by_store": {
-   "amazon": 311,
-   "ksp": 26,
-   "aliexpress": 469
+   "aliexpress": 471,
+   "ksp": 27,
+   "amazon": 315
   },
   "by_theme": {
-   "tech": 176,
+   "tech": 177,
    "home": 124,
-   "other": 118,
-   "fashion": 118,
-   "kids": 117,
+   "fashion": 121,
+   "other": 120,
+   "kids": 118,
    "kitchen": 55,
    "sport": 36,
    "beauty": 36,
@@ -212,7 +212,7 @@
  },
  "instagram": {
   "followers": 268,
-  "posts": 82
+  "posts": 83
  },
  "aliexpress": {
   "items": 45,
@@ -221,7 +221,8 @@
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Payment Completed": 45,
+   "Payment Completed": 44,
+   "Buyer Confirmed Receipt": 1,
    "Invalid": 2
   },
   "by_day": [
@@ -309,7 +310,7 @@
    },
    {
     "date": "2026-11-25",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 46.41,
     "commission": 3.24,
     "title": "3.2Inch Video Baby Monitor With Pan Tilt Security Camera Nig"
