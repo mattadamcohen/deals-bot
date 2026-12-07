@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 22
+  "2026-12-07": 23
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -70,6 +70,7 @@
   "B0CYGCLR96": "2026-11-21T15:00:57.312819+00:00",
   "B0CZGWS9MV": "2026-11-16T19:49:00.788634+00:00",
   "B0CZLLQN45": "2026-11-17T13:31:29.829628+00:00",
+  "B0D1KZ6TDJ": "2026-12-07T14:05:50.535995+00:00",
   "B0D2RYC8T1": "2026-11-21T05:04:19.867253+00:00",
   "B0D2YC2GGH": "2026-11-16T06:31:23.838493+00:00",
   "B0D3Z563SY": "2026-12-02T14:20:38.753395+00:00",
@@ -408,7 +409,7 @@
   "coca-cola zero sugar": "2026-11-24T07:00:57.064104+00:00",
   "coffee knock box anti": "2026-11-22T08:45:48.488821+00:00",
   "coffee knock box espresso": "2026-11-25T11:30:55.449423+00:00",
-  "cole haan grand crosscourt": "2026-11-30T16:03:32.711941+00:00",
+  "cole haan grand crosscourt": "2026-12-07T14:05:50.536002+00:00",
   "color and shape matching": "2026-12-03T13:50:06.831997+00:00",
   "colorful liquid glass crystal": "2026-11-29T11:15:54.776178+00:00",
   "colorful telescopic tubes fidget": "2026-11-21T11:01:03.290707+00:00",
@@ -1068,7 +1069,6 @@
   "742752145:2026-12-06": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-11-30-20",
   "focus-brand-tech-2026-12-01-10",
   "focus-brand-tech-2026-12-01-15",
   "focus-brand-tech-2026-12-01-20",
@@ -1107,6 +1107,7 @@
   "focus-kitchen-and-home-2026-12-06-16",
   "focus-kitchen-and-home-2026-12-06-21",
   "focus-kitchen-and-home-2026-12-07-11",
+  "focus-kitchen-and-home-2026-12-07-16",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1871,7 +1872,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-07T11:35:50.758794+00:00",
- "last_post_at": "2026-12-07T13:46:26.378581+00:00",
+ "last_post_at": "2026-12-07T14:05:50.535531+00:00",
  "manual_groups_done": [],
  "member_log": {
   "2026-12-05": {
@@ -2918,15 +2919,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B0D1DYJWTS",
-   "not_before": "2026-12-07T14:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1207-B0D1DYJWTS",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0D1DYJWTS?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "B09NTNXZ5V",
    "not_before": "2026-12-07T17:30:00+00:00",
    "over_cap_ok": true,
@@ -3006,6 +2998,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-07-14",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-07-16",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3190,6 +3190,7 @@
   "B0CYTK3DXR": "2026-12-06T12:15:56.115238+00:00",
   "B0CZ89PFG3": "2026-11-16T19:49:00.727765+00:00",
   "B0CZJMQXSY": "2026-11-25T18:19:10.654476+00:00",
+  "B0D1DYJWTS": "2026-12-07T14:05:50.408597+00:00",
   "B0D1XLNWP2": "2026-11-27T13:01:55.177613+00:00",
   "B0D2TPRBSF": "2026-11-30T07:30:54.482432+00:00",
   "B0D2ZWXRT7": "2026-11-27T16:00:59.500528+00:00",
@@ -3840,17 +3841,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "kids",
   "home",
   "fashion",
   "other",
   "fashion",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Baseus 10000mAh Power Bank 22.5W Built-In Dual USB-C Cable Thinner Fast Charging for iPhone 17 Pro Max Samsung S25 Xiaomi Poco",
   "Samsung T9 Portable SSD 2TB, USB 3.2 Gen 2x2 External SSD, Up to 2,000 MB/s",
   "Splash Place SWIM GOGGLES with Fabric Strap - Adult & Kids Swim Goggles - PINKS & PURPLES",
   "NeeDoh-style Fuzz Ball Smile Soft Jellyfish Squish Squeeze Toy Stress Anxiety Relief Stress Sensory Waterproof Water Play Sensory Toy",
@@ -3861,7 +3861,8 @@
   "Where's Wally Amazing Adventures and Activities 8 Books Bag Collection Set ( Where's Wally, Now?,The Fantastic Journey, In Hollywood, In Outer Space, At Sea, Across Lands & Takes Flight)",
   "Levi's Women's Cinch Baggy",
   "Nautica Men's Bifold Leather Wallet | RFID Blocking | ID Window | Card Slots | Organization | Durable | Stylish",
-  "UGREEN 4K FHD 1080P Webcam 8MP for PC, PDAF Auto Focus, Dual Noise-Cancelling Mics, Web cam Camera for Zoom/Teams/Google Meet"
+  "UGREEN 4K FHD 1080P Webcam 8MP for PC, PDAF Auto Focus, Dual Noise-Cancelling Mics, Web cam Camera for Zoom/Teams/Google Meet",
+  "Cole Haan Men's Grand Crosscourt Winner Sneaker"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4088,6 +4089,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 4,
  "tg_offset": 260136470
 }

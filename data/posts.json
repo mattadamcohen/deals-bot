@@ -1,32 +1,5 @@
 [
  {
-  "asin": "ksp-512873",
-  "title": "עגלה משולבת טיולון Cybex Mios 3, שחור ספיה עם שלדת כרום חום",
-  "title_he": "עגלה משולבת טיולון Cybex Mios 3, שחור ספיה עם שלדת כרום חום",
-  "price": "₪2,990",
-  "was": "₪3,990",
-  "discount": "25%",
-  "rating": "",
-  "reviews": "",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1882,
-  "image": "https://img.ksp.co.il/item/512873/b_1.jpg",
-  "variant": 447,
-  "store": "ksp",
-  "link": "https://ksp.co.il/appkey/22544/item/512873",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "img/ksp-512873.jpg",
-  "category_slug": "pick",
-  "category_en": "KSP deal",
-  "category_he": "דיל KSP",
-  "posted_at": "2026-12-06T15:30:46.732246+00:00"
- },
- {
   "asin": "ali-1005003118120456",
   "title": "Baseus 20000mAh Car Jump Starter Power Bank 2000A 20000mAh Car Battery Charger Auto Emergency Booster Starting Device Jump Start",
   "title_he": "Baseus 20000mAh מכונית Jump Starter Power Bank 2000A 20000mAh מטען סוללה לרכב אוטומטי מאיץ חירום התנעת התקן Jump Start",
@@ -1159,5 +1132,35 @@
   "category_en": "Coupon deal",
   "category_he": "דיל עם קופון",
   "posted_at": "2026-12-07T13:46:26.376470+00:00"
+ },
+ {
+  "asin": "B0D1DYJWTS",
+  "title": "Cole Haan Men's Grand Crosscourt Winner Sneaker",
+  "title_he": "Cole Haan נעלי ספורט גרנד קרוסקורט ווינר לגברים",
+  "price": "$96.90",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "644",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1944,
+  "image": "https://m.media-amazon.com/images/I/71dTCDUfidL._AC_SL1500_.jpg",
+  "variant": 541,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1944,
+   1945
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/41f3b8ad-8f51-4cb7-8078-f2445f095e17/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-07T14:05:50.533303+00:00"
  }
 ]
