@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0CLRBNCG9",
-  "title": "Columbia Men's Labyrinth Loop II Jacket",
-  "title_he": "Columbia Men's Labyrinth Loop II Jacket",
-  "price": "$165.00",
-  "was": "",
-  "discount": "",
-  "rating": "4.5",
-  "reviews": "28",
-  "rank": 0,
-  "source": "group",
-  "message_id": 1896,
-  "image": "https://m.media-amazon.com/images/I/61Fb3mytgwL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0CLRBNCG9?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   1894,
-   1895,
-   1896
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/0c8329e8-cca8-4997-ae32-7125f3d80deb/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Men's jackets",
-  "category_he": "3 ג'קטים של מותגים לגברים",
-  "posted_at": "2026-12-06T17:33:01.182516+00:00"
- },
- {
   "asin": "ali-1005013048457023",
   "title": "Shower Speaker, 2026 New Shower Phone Holder, Wireless Wireless Speaker - IPX5 Rating, 360-Degree Rotating Visible Shower Phone",
   "title_he": "רמקול למקלחת, מחזיק לטלפון מקלחת, רמקול אלחוטי אלחוטי - דירוג IPX5, טלפון מקלחת גלוי מסתובב 360 מעלות",
@@ -1162,5 +1131,35 @@
   "category_en": "KSP deal",
   "category_he": "דיל KSP",
   "posted_at": "2026-12-07T16:30:48.845888+00:00"
+ },
+ {
+  "asin": "B0CQVWW5QK",
+  "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream",
+  "title_he": "HydroJug Traveller 40oz, בקבוק מים מבודד עם ידית, קרם",
+  "price": "$23.99",
+  "was": "$39.99",
+  "discount": "40%",
+  "rating": "4.6",
+  "reviews": "22,311",
+  "rank": 1,
+  "source": "bestsellers",
+  "message_id": 1955,
+  "image": "https://m.media-amazon.com/images/I/51rnEI9emNL._AC_SL1500_.jpg",
+  "variant": 327,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1955,
+   1956
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/81a35506-b035-403b-8dc2-8084f29dd9f9/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "kitchen",
+  "category_en": "Kitchen & Dining",
+  "category_he": "מטבח ואירוח",
+  "posted_at": "2026-12-07T17:08:46.000728+00:00"
  }
 ]
