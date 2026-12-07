@@ -4550,6 +4550,24 @@
       "over_cap_ok": true,
       "sid": "pick-1207e-1005007476752514",
       "not_before": "2026-12-07T18:04:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B07GBV9RF9",
+      "url": "https://www.amazon.com/dp/B07GBV9RF9?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1207f-B07GBV9RF9",
+      "not_before": "2026-12-07T18:55:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0FV296SWD",
+      "url": "https://www.amazon.com/dp/B0FV296SWD?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1207f-B0FV296SWD",
+      "not_before": "2026-12-07T19:45:00+00:00"
     }
   ],
   "giftbox_alternate": true,
