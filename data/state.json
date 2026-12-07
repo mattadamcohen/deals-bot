@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-06": 47
+  "2026-12-07": 1
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -633,6 +633,7 @@
   "led wall lights outdoor": "2026-11-21T13:31:03.898090+00:00",
   "lee all purpose classic": "2026-12-06T13:15:54.242999+00:00",
   "lee extreme motion athletic": "2026-11-29T19:31:08.049466+00:00",
+  "lego pok mon": "2026-12-07T05:01:02.872491+00:00",
   "lego pok mon eevee": "2026-11-26T14:01:14.240166+00:00",
   "lego speed champions mclaren": "2026-12-02T16:01:08.210723+00:00",
   "lego travel suitcase": "2026-11-26T17:31:03.764209+00:00",
@@ -1844,7 +1845,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-06T14:19:29.935353+00:00",
- "last_post_at": "2026-12-06T19:45:44.853812+00:00",
+ "last_post_at": "2026-12-07T05:01:02.872215+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2872,19 +2873,6 @@
  },
  "pick_queue": [
   {
-   "desc_he": "\u05d3\u05d2\u05dd \u05ea\u05e6\u05d5\u05d2\u05d4 \u05d0\u05e4\u05d9 \u05e9\u05dc \u05e9\u05dc\u05d5\u05e9\u05ea \u05e4\u05d5\u05e7\u05d9\u05de\u05d5\u05e0\u05d9 \u05d4\u05e4\u05ea\u05d9\u05d7\u05d4 \u05d1\u05e6\u05d5\u05e8\u05ea\u05dd \u05d4\u05d0\u05d1\u05d5\u05dc\u05d5\u05e6\u05d9\u05d5\u05e0\u05d9\u05ea \u05d4\u05e1\u05d5\u05e4\u05d9\u05ea: \u05d3\u05e9\u05d0, \u05d0\u05e9 \u05d5\u05de\u05d9\u05dd. \u05e0\u05de\u05db\u05e8\u05d5 250+ \u05d1-KSP",
-   "id": "481314",
-   "image": "https://img.ksp.co.il/item/481314/b_1.jpg",
-   "not_before": "2026-12-07T05:00:00+00:00",
-   "over_cap_ok": true,
-   "price": 2399,
-   "sid": "pick-ksp-481314",
-   "store": "ksp",
-   "title": "\u05e1\u05d8 LEGO Pok\u00e9mon 72153 \u05dc\u05de\u05d1\u05d5\u05d2\u05e8\u05d9\u05dd: \u05d5\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8, \u05e6'\u05d0\u05e8\u05d9\u05d6\u05d0\u05e8\u05d3 \u05d5\u05d1\u05dc\u05e1\u05d8\u05d5\u05d9\u05d6",
-   "url": "https://ksp.co.il/web/item/481314",
-   "was": 0
-  },
-  {
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
@@ -3701,6 +3689,7 @@
   "ksp-447511": "2026-12-05T20:30:53.528114+00:00",
   "ksp-453663": "2026-12-04T09:00:56.380248+00:00",
   "ksp-478349": "2026-12-03T10:31:32.158416+00:00",
+  "ksp-481314": "2026-12-07T05:01:02.830822+00:00",
   "ksp-488401": "2026-12-02T17:30:50.812559+00:00",
   "ksp-491912": "2026-12-06T15:01:19.661999+00:00",
   "ksp-494632": "2026-12-03T16:45:46.167577+00:00",
@@ -3728,16 +3717,15 @@
  ],
  "recent_themes": [
   "tech",
-  "tech",
   "home",
   "other",
   "kids",
   "fashion",
   "other",
-  "tech"
+  "tech",
+  "kids"
  ],
  "recent_titles": [
-  "Govee RGBIC Floor Lamp Basic, 1000lm LED Corner Lamp",
   "Whiskey Barrel Coasters Set of 6 - Bar Coasters & Whiskey Gifts for Men",
   "Set of 3 Premium Scented Soy Candles Gift Set | Dusk to Dawn Collection - Canadian Cedar, Black Amber & Sandalwood | Crackling Wood Wick | Luxury Candles for Relaxation, Home D\u00e9cor, Gifts | 9.8oz Each",
   "Book Cutting Board Set, Acacia Wooden Cutting Boards for Kitchen, Cutting Boards That Look Like Books for Charcuterie Vegetables Cheese Meat, 3pcs Chopping Board for Home Cooks & Decor",
@@ -3748,7 +3736,8 @@
   "304 Stainless Steel Divided Food Plate Dish With Lid Reusable Students Kids 3-Compartment Dinning Plate Microwave Safe Tableware",
   "Super Warm Winter Non-slip Floor Socks Women Men Snow Socks Sleep Carpet Socks Slippers Socks Women Velvet Boot Unsiex Home Wear",
   "Mini Record Voice Activated Recorder Digital Recording Device Sound Professional Dictaphone Audio Micro Listen Small Player",
-  "LED Digital Kitchen Timer For Cooking Shower Magnetic Electronic Digital Timer Smart Timer Mechanical Remind Alarm Kitchen Tool"
+  "LED Digital Kitchen Timer For Cooking Shower Magnetic Electronic Digital Timer Smart Timer Mechanical Remind Alarm Kitchen Tool",
+  "\u05e1\u05d8 LEGO Pok\u00e9mon 72153 \u05dc\u05de\u05d1\u05d5\u05d2\u05e8\u05d9\u05dd: \u05d5\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8, \u05e6'\u05d0\u05e8\u05d9\u05d6\u05d0\u05e8\u05d3 \u05d5\u05d1\u05dc\u05e1\u05d8\u05d5\u05d9\u05d6"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3960,6 +3949,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 11,
+ "since_ali": 12,
  "tg_offset": 260136455
 }
