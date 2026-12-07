@@ -1776,9 +1776,13 @@ def pick_details(pick, amz_factory):
             return focus_ali(fc, st) or "no new %s items right now" % fc.get("name", "focus")
         tried = []
         log(f"  focus {fc.get('name')}: {len(seen)} search results, {len(fresh)} not posted recently")
-        for asin in fresh[:8]:  # first one that actually has a price and ships free to Israel
+        for asin in fresh[:12]:  # first one that actually has a price and ships free to Israel
             info = amz.product(asin)
             if not info.get("price") or info.get("shipping") in ("paid", "no"):
+                tried.append(asin)
+                continue
+            if over_cap(info) and not fc.get("allow_over_cap"):  # automatic slots stay under $75 (no import tax), Matt, Dec 7
+                log(f"     {asin} {info.get('price')} is over the ${CONFIG.get('max_price_usd', 75)} cap, skipping")
                 tried.append(asin)
                 continue
             if not info.get("discount") and discount_pct(info):
@@ -1902,7 +1906,7 @@ def group_post(state, test=False, force=False):
     found, brands, fams = [], set(), set()
     for asin in seen[:g.get("lookups", 10)]:
         info = amz.product(asin)
-        if not info.get("price") or info.get("shipping") in ("paid", "no") or not info.get("image") \
+        if not info.get("price") or info.get("shipping") in ("paid", "no") or not info.get("image") or over_cap(info) \
                 or float(info.get("rating") or 0) < g.get("min_rating", 4.2):
             continue
         b, fam = brand_of(info.get("title")), title_family(info.get("title"))
