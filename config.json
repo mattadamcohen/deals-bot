@@ -4500,6 +4500,47 @@
       "over_cap_ok": true,
       "sid": "pick-1207d-1005011990816267",
       "not_before": "2026-12-07T18:00:00+00:00"
+    },
+    {
+      "store": "ksp",
+      "id": "469783",
+      "url": "https://ksp.co.il/web/item/469783",
+      "title": "פיליפס OneBlade 360 מכשיר לפנים ולגוף, עם אפליקציה, 3 אביזרים, ראש נוסף ונרתיק נסיעה (QP4631/65)",
+      "price": 299,
+      "was": 0,
+      "desc_he": "מכשיר גילוח וקיצוץ אחד לזקן, לפנים ולגוף, עם חיבור Bluetooth לאפליקציה שמראה איך לעצב את הזקן",
+      "image": "https://raw.githubusercontent.com/mattadamcohen/deals-bot/main/data/ksp_img/469783.jpg",
+      "not_before": "2026-12-07T14:30:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ksp-469783"
+    },
+    {
+      "store": "ksp",
+      "id": "332367",
+      "url": "https://ksp.co.il/web/item/332367",
+      "title": "מברגה/מקדחה רוטטת BOSCH Professional 18V עם 2 סוללות, מטען ומזוודה",
+      "price": 549,
+      "was": 599,
+      "desc_he": "ערכה מלאה: מברגה רוטטת 18V, שתי סוללות, מטען ומזוודת נשיאה",
+      "image": "https://raw.githubusercontent.com/mattadamcohen/deals-bot/main/data/ksp_img/332367.jpg",
+      "not_before": "2026-12-07T16:30:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ksp-332367",
+      "note_he": "🎟️ קופון 50₪ הנחה באתר KSP"
+    },
+    {
+      "store": "ksp",
+      "id": "494409",
+      "url": "https://ksp.co.il/web/item/494409",
+      "title": "בית החלומות של ברבי Barbie DreamHouse מבית Mattel",
+      "price": 799,
+      "was": 1299,
+      "desc_he": "בית בובות ענק בשלוש קומות עם בריכה, מגלשה ומעלית",
+      "image": "https://raw.githubusercontent.com/mattadamcohen/deals-bot/main/data/ksp_img/494409.jpg",
+      "not_before": "2026-12-07T18:30:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ksp-494409",
+      "note_he": "🎁 ברבי 29 ס״מ עם שמלת פרפרים במתנה לרוכשים"
     }
   ],
   "giftbox_alternate": true,
