@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 13
+  "2026-12-07": 14
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -741,7 +741,7 @@
   "nautica lightweight sailing jacket": "2026-12-04T12:31:20.820540+00:00",
   "nautica quarter-zip sweater": "2026-12-05T20:01:22.940250+00:00",
   "needoh cloud pleaser slow": "2026-11-22T16:16:26.968771+00:00",
-  "needoh fuzz ball smile": "2026-11-23T08:47:00.308445+00:00",
+  "needoh fuzz ball smile": "2026-12-07T10:06:34.344416+00:00",
   "needoh halloween christmas squeeze": "2026-11-24T08:02:05.266202+00:00",
   "needoh holographic ribbon squeeze": "2026-11-23T05:15:43.489626+00:00",
   "needoh textured slow rebound": "2026-11-22T17:02:02.059944+00:00",
@@ -1059,7 +1059,6 @@
   "742752145:2026-12-06": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-11-30-10",
   "focus-brand-tech-2026-11-30-15",
   "focus-brand-tech-2026-11-30-20",
   "focus-brand-tech-2026-12-01-10",
@@ -1118,7 +1117,8 @@
   "focus-men-s-brand-fashion-2026-12-06-12",
   "focus-men-s-brand-fashion-2026-12-06-18",
   "focus-men-s-brand-fashion-2026-12-06-21",
-  "focus-men-s-brand-fashion-2026-12-07-11"
+  "focus-men-s-brand-fashion-2026-12-07-11",
+  "focus-men-s-brand-fashion-2026-12-07-12"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1862,7 +1862,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-07T06:50:24.243848+00:00",
- "last_post_at": "2026-12-07T09:46:32.399635+00:00",
+ "last_post_at": "2026-12-07T10:06:34.344031+00:00",
  "manual_groups_done": [],
  "member_log": {
   "2026-12-05": {
@@ -2941,14 +2941,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-07-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-07-11",
@@ -2989,6 +2981,14 @@
    "sid": "pick-1207d-1005011990816267",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c4dCh2df"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-07-12",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3656,7 +3656,7 @@
   "ali-1005012011115539": "2026-11-30T06:15:47.157911+00:00",
   "ali-1005012011151438": "2026-11-29T20:31:02.544038+00:00",
   "ali-1005012011159315": "2026-11-26T11:17:11.482043+00:00",
-  "ali-1005012013972727": "2026-11-23T08:47:00.265977+00:00",
+  "ali-1005012013972727": "2026-12-07T10:06:34.285337+00:00",
   "ali-1005012014108105": "2026-12-01T20:01:38.416260+00:00",
   "ali-1005012014144008": "2026-11-23T12:30:54.356825+00:00",
   "ali-1005012030079876": "2026-11-21T09:00:55.161403+00:00",
@@ -3813,17 +3813,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "home",
   "other",
   "kids",
   "fashion",
   "fashion",
   "tech",
   "tech",
+  "kids",
   "kids"
  ],
  "recent_titles": [
-  "Columbia Women's Fast Trek II Jacket",
   "JBL Tune 310C - Wired Hi-Res in-Ear Headphones, Tangle-Free Flat Cable, 3-Button Remote with Microphone (White)",
   "Women's Slip On Elastic Chelsea Ankle Boots",
   "Columbia Men's Powder Lite II Puffer Jacket",
@@ -3834,7 +3833,8 @@
   "Reebok Womens Club C Double Revenge Platform Tennis Shoes for Women, Fashion Womens Sneakers",
   "Baseus 10000mAh Power Bank 22.5W Built-In Dual USB-C Cable Thinner Fast Charging for iPhone 17 Pro Max Samsung S25 Xiaomi Poco",
   "Samsung T9 Portable SSD 2TB, USB 3.2 Gen 2x2 External SSD, Up to 2,000 MB/s",
-  "Splash Place SWIM GOGGLES with Fabric Strap - Adult & Kids Swim Goggles - PINKS & PURPLES"
+  "Splash Place SWIM GOGGLES with Fabric Strap - Adult & Kids Swim Goggles - PINKS & PURPLES",
+  "NeeDoh-style Fuzz Ball Smile Soft Jellyfish Squish Squeeze Toy Stress Anxiety Relief Stress Sensory Waterproof Water Play Sensory Toy"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
