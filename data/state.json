@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 9
+  "2026-12-07": 10
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -147,7 +147,7 @@
   "B0FMYXQVSQ": "2026-11-26T14:01:14.240161+00:00",
   "B0FPMN9D69": "2026-11-20T13:01:28.306048+00:00",
   "B0FR7RVK1T": "2026-11-22T15:46:33.323604+00:00",
-  "B0FY3SNNXH": "2026-11-23T07:15:54.072633+00:00",
+  "B0FY3SNNXH": "2026-12-07T08:31:11.943949+00:00",
   "B0FYFDD1WW": "2026-12-03T08:17:23.953609+00:00",
   "B0FYJ5NKQQ": "2026-12-04T14:48:58.261548+00:00",
   "B0G26TJLWV": "2026-11-29T14:31:08.774996+00:00",
@@ -838,7 +838,7 @@
   "rear view monitor ips": "2026-11-18T09:01:37.043876+00:00",
   "record voice activated recorder": "2026-12-06T19:31:02.286519+00:00",
   "reebok aniwa running shoes": "2026-11-27T14:01:09.304681+00:00",
-  "reebok club c double": "2026-11-23T07:15:54.072641+00:00",
+  "reebok club c double": "2026-12-07T08:31:11.943957+00:00",
   "reebok court advance sneakers": "2026-11-26T07:01:06.810508+00:00",
   "reebok fleece jacket": "2026-11-23T08:01:13.266313+00:00",
   "reebok hooded puffer jacket": "2026-12-06T17:33:01.026425+00:00",
@@ -1857,7 +1857,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-07T06:50:24.243848+00:00",
- "last_post_at": "2026-12-07T08:16:08.989366+00:00",
+ "last_post_at": "2026-12-07T08:31:11.943524+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -1868,7 +1868,7 @@
    "left": 1
   },
   "2026-12-07": {
-   "joined": 1,
+   "joined": 2,
    "left": 1
   }
  },
@@ -2898,15 +2898,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B08XRZJVKQ",
-   "not_before": "2026-12-07T08:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1207-B08XRZJVKQ",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B08XRZJVKQ?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "B0DJV36GVL",
    "not_before": "2026-12-07T11:00:00+00:00",
    "over_cap_ok": true,
@@ -2966,6 +2957,15 @@
    "sid": "focus-brand-tech-2026-12-07-10",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "1005010425880598",
+   "not_before": "2026-12-07T08:24:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1207c-1005010425880598",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c33f42F3"
   }
  ],
  "posted": {
@@ -3054,6 +3054,7 @@
   "B08JCD4PS6": "2026-11-16T17:01:49.041986+00:00",
   "B08M84GGYP": "2026-11-27T11:01:26.027608+00:00",
   "B08TPXXCPL": "2026-12-04T07:05:39.649078+00:00",
+  "B08XRZJVKQ": "2026-12-07T08:31:11.924910+00:00",
   "B08XTWF6DH": "2026-11-21T10:30:52.729303+00:00",
   "B08YHLVJN3": "2026-11-29T09:19:04.712498+00:00",
   "B093HBBMPT": "2026-11-25T15:30:57.638656+00:00",
@@ -3772,9 +3773,9 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "home-garden/3610841",
   "pick",
   "aliexpress/fidget toy",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -3786,17 +3787,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "fashion",
   "fashion",
   "home",
   "other",
   "kids",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "Super Warm Winter Non-slip Floor Socks Women Men Snow Socks Sleep Carpet Socks Slippers Socks Women Velvet Boot Unsiex Home Wear",
   "Mini Record Voice Activated Recorder Digital Recording Device Sound Professional Dictaphone Audio Micro Listen Small Player",
   "LED Digital Kitchen Timer For Cooking Shower Magnetic Electronic Digital Timer Smart Timer Mechanical Remind Alarm Kitchen Tool",
   "\u05e1\u05d8 LEGO Pok\u00e9mon 72153 \u05dc\u05de\u05d1\u05d5\u05d2\u05e8\u05d9\u05dd: \u05d5\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8, \u05e6'\u05d0\u05e8\u05d9\u05d6\u05d0\u05e8\u05d3 \u05d5\u05d1\u05dc\u05e1\u05d8\u05d5\u05d9\u05d6",
@@ -3807,7 +3807,8 @@
   "EUDELE Adhesive Shower Caddy, 5 Pack Rustproof Organizer with Hooks",
   "Mighty Patch Hero Cosmetics Original Nighttime Acne Pimple Patches, 36 Ct",
   "Squishy Snowflake Ice Cubes Slow Rising Sensory Fidget Toy Soft Ice Cubes Stress Relief Squeeze Toy Hand Exercise Calming Tool",
-  "Carhartt Men's Force Relaxed Fit Midweight Short-Sleeve Pocket T-Shirt"
+  "Carhartt Men's Force Relaxed Fit Midweight Short-Sleeve Pocket T-Shirt",
+  "Reebok Womens Club C Double Revenge Platform Tennis Shoes for Women, Fashion Womens Sneakers"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3958,6 +3959,7 @@
   "pick-1207b-9124131717",
   "pick-1207b-B074PVTPBW",
   "pick-1207b-B0C3BP6RJ6",
+  "pick-1207c-1005010425880598",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -4027,6 +4029,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136457
+ "since_ali": 2,
+ "tg_offset": 260136458
 }
