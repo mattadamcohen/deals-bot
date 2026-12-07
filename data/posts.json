@@ -1,32 +1,5 @@
 [
  {
-  "asin": "ksp-491912",
-  "title": "טאבלט Acer Iconia Tab A8 בגודל 8 אינץ', 4GB + 128GB, כולל כיסוי Bumper",
-  "title_he": "טאבלט Acer Iconia Tab A8 בגודל 8 אינץ', 4GB + 128GB, כולל כיסוי Bumper",
-  "price": "₪599",
-  "was": "",
-  "discount": "",
-  "rating": "",
-  "reviews": "",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1880,
-  "image": "https://img.ksp.co.il/item/491912/b_1.jpg",
-  "variant": 453,
-  "store": "ksp",
-  "link": "https://ksp.co.il/appkey/22544/item/491912",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "img/ksp-491912.jpg",
-  "category_slug": "pick",
-  "category_en": "KSP deal",
-  "category_he": "דיל KSP",
-  "posted_at": "2026-12-06T15:01:19.704203+00:00"
- },
- {
   "asin": "ksp-378011",
   "title": "קונסולת Nintendo Switch 2 בנפח 256GB, מהדורת Mario World, אדום/כחול",
   "title_he": "קונסולת Nintendo Switch 2 בנפח 256GB, מהדורת Mario World, אדום/כחול",
@@ -1151,5 +1124,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-07T13:01:16.122467+00:00"
+ },
+ {
+  "asin": "B09VMRZWX6",
+  "title": "Nautica Men's Bifold Leather Wallet | RFID Blocking | ID Window | Card Slots | Organization | Durable | Stylish",
+  "title_he": "ארנק עור Bifold לגברים Nautica | חסימת RFID | חלון זיהוי | חריצי כרטיסים | ארגון | עמיד | מְסוּגנָן",
+  "price": "$32.00",
+  "was": "",
+  "discount": "",
+  "rating": "4.8",
+  "reviews": "154",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1941,
+  "image": "https://m.media-amazon.com/images/I/81O2ze2GXIL._AC_SL1500_.jpg",
+  "variant": 51,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1941,
+   1942
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/1bdd7d28-dbe6-4e3f-abf5-eaba1ef03988.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-07T13:16:53.766062+00:00"
  }
 ]

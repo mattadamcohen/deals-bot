@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 20
+  "2026-12-07": 21
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -136,6 +136,7 @@
   "B0FC336177": "2026-11-21T14:04:37.236244+00:00",
   "B0FCGDX6VT": "2026-11-27T15:31:22.380165+00:00",
   "B0FDX9T6DF": "2026-11-26T10:45:57.114796+00:00",
+  "B0FFJZLLXF": "2026-12-07T13:16:53.768404+00:00",
   "B0FFTNDVLH": "2026-12-03T10:16:35.533754+00:00",
   "B0FG22LPQN": "2026-11-16T16:01:02.943620+00:00",
   "B0FH1MTM2X": "2026-12-06T11:31:27.480120+00:00",
@@ -740,6 +741,7 @@
   "n m gears inch": "2026-11-23T09:05:43.844086+00:00",
   "native aluminum-free deodorant for": "2026-11-20T14:01:00.195934+00:00",
   "nautica basic crew neck": "2026-11-29T07:01:33.782562+00:00",
+  "nautica bifold leather wallet": "2026-12-07T13:16:53.768410+00:00",
   "nautica lightweight sailing jacket": "2026-12-04T12:31:20.820540+00:00",
   "nautica quarter-zip sweater": "2026-12-05T20:01:22.940250+00:00",
   "needoh cloud pleaser slow": "2026-11-22T16:16:26.968771+00:00",
@@ -1868,7 +1870,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-07T11:35:50.758794+00:00",
- "last_post_at": "2026-12-07T13:01:16.124255+00:00",
+ "last_post_at": "2026-12-07T13:16:53.768058+00:00",
  "manual_groups_done": [],
  "member_log": {
   "2026-12-05": {
@@ -2951,14 +2953,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-07-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "coupon",
    "over_cap_ok": true,
    "sid": "coupon-deal-2026-12-07-14",
@@ -2972,6 +2966,47 @@
    "sid": "focus-brand-tech-2026-12-07-15",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "desc_he": "\u05de\u05db\u05e9\u05d9\u05e8 \u05d2\u05d9\u05dc\u05d5\u05d7 \u05d5\u05e7\u05d9\u05e6\u05d5\u05e5 \u05d0\u05d7\u05d3 \u05dc\u05d6\u05e7\u05df, \u05dc\u05e4\u05e0\u05d9\u05dd \u05d5\u05dc\u05d2\u05d5\u05e3, \u05e2\u05dd \u05d7\u05d9\u05d1\u05d5\u05e8 Bluetooth \u05dc\u05d0\u05e4\u05dc\u05d9\u05e7\u05e6\u05d9\u05d4 \u05e9\u05de\u05e8\u05d0\u05d4 \u05d0\u05d9\u05da \u05dc\u05e2\u05e6\u05d1 \u05d0\u05ea \u05d4\u05d6\u05e7\u05df",
+   "id": "469783",
+   "image": "https://raw.githubusercontent.com/mattadamcohen/deals-bot/main/data/ksp_img/469783.jpg",
+   "not_before": "2026-12-07T14:30:00+00:00",
+   "over_cap_ok": true,
+   "price": 299,
+   "sid": "pick-ksp-469783",
+   "store": "ksp",
+   "title": "\u05e4\u05d9\u05dc\u05d9\u05e4\u05e1 OneBlade 360 \u05de\u05db\u05e9\u05d9\u05e8 \u05dc\u05e4\u05e0\u05d9\u05dd \u05d5\u05dc\u05d2\u05d5\u05e3, \u05e2\u05dd \u05d0\u05e4\u05dc\u05d9\u05e7\u05e6\u05d9\u05d4, 3 \u05d0\u05d1\u05d9\u05d6\u05e8\u05d9\u05dd, \u05e8\u05d0\u05e9 \u05e0\u05d5\u05e1\u05e3 \u05d5\u05e0\u05e8\u05ea\u05d9\u05e7 \u05e0\u05e1\u05d9\u05e2\u05d4 (QP4631/65)",
+   "url": "https://ksp.co.il/web/item/469783",
+   "was": 0
+  },
+  {
+   "desc_he": "\u05e2\u05e8\u05db\u05d4 \u05de\u05dc\u05d0\u05d4: \u05de\u05d1\u05e8\u05d2\u05d4 \u05e8\u05d5\u05d8\u05d8\u05ea 18V, \u05e9\u05ea\u05d9 \u05e1\u05d5\u05dc\u05dc\u05d5\u05ea, \u05de\u05d8\u05e2\u05df \u05d5\u05de\u05d6\u05d5\u05d5\u05d3\u05ea \u05e0\u05e9\u05d9\u05d0\u05d4",
+   "id": "332367",
+   "image": "https://raw.githubusercontent.com/mattadamcohen/deals-bot/main/data/ksp_img/332367.jpg",
+   "not_before": "2026-12-07T16:30:00+00:00",
+   "note_he": "\ud83c\udf9f\ufe0f \u05e7\u05d5\u05e4\u05d5\u05df 50\u20aa \u05d4\u05e0\u05d7\u05d4 \u05d1\u05d0\u05ea\u05e8 KSP",
+   "over_cap_ok": true,
+   "price": 549,
+   "sid": "pick-ksp-332367",
+   "store": "ksp",
+   "title": "\u05de\u05d1\u05e8\u05d2\u05d4/\u05de\u05e7\u05d3\u05d7\u05d4 \u05e8\u05d5\u05d8\u05d8\u05ea BOSCH Professional 18V \u05e2\u05dd 2 \u05e1\u05d5\u05dc\u05dc\u05d5\u05ea, \u05de\u05d8\u05e2\u05df \u05d5\u05de\u05d6\u05d5\u05d5\u05d3\u05d4",
+   "url": "https://ksp.co.il/web/item/332367",
+   "was": 599
+  },
+  {
+   "desc_he": "\u05d1\u05d9\u05ea \u05d1\u05d5\u05d1\u05d5\u05ea \u05e2\u05e0\u05e7 \u05d1\u05e9\u05dc\u05d5\u05e9 \u05e7\u05d5\u05de\u05d5\u05ea \u05e2\u05dd \u05d1\u05e8\u05d9\u05db\u05d4, \u05de\u05d2\u05dc\u05e9\u05d4 \u05d5\u05de\u05e2\u05dc\u05d9\u05ea",
+   "id": "494409",
+   "image": "https://raw.githubusercontent.com/mattadamcohen/deals-bot/main/data/ksp_img/494409.jpg",
+   "not_before": "2026-12-07T18:30:00+00:00",
+   "note_he": "\ud83c\udf81 \u05d1\u05e8\u05d1\u05d9 29 \u05e1\u05f4\u05de \u05e2\u05dd \u05e9\u05de\u05dc\u05ea \u05e4\u05e8\u05e4\u05e8\u05d9\u05dd \u05d1\u05de\u05ea\u05e0\u05d4 \u05dc\u05e8\u05d5\u05db\u05e9\u05d9\u05dd",
+   "over_cap_ok": true,
+   "price": 799,
+   "sid": "pick-ksp-494409",
+   "store": "ksp",
+   "title": "\u05d1\u05d9\u05ea \u05d4\u05d7\u05dc\u05d5\u05de\u05d5\u05ea \u05e9\u05dc \u05d1\u05e8\u05d1\u05d9 Barbie DreamHouse \u05de\u05d1\u05d9\u05ea Mattel",
+   "url": "https://ksp.co.il/web/item/494409",
+   "was": 1299
   }
  ],
  "posted": {
@@ -3079,6 +3114,7 @@
   "B09NKZFTXS": "2026-11-22T17:45:46.941670+00:00",
   "B09RTVD1GF": "2026-11-18T17:00:58.161748+00:00",
   "B09V7Z4TJG": "2026-11-27T14:49:08.322837+00:00",
+  "B09VMRZWX6": "2026-12-07T13:16:53.687836+00:00",
   "B09X21BH3P": "2026-12-02T08:16:46.462087+00:00",
   "B09YPRWH1T": "2026-11-24T09:19:41.327488+00:00",
   "B09Z65PBXP": "2026-11-27T14:16:00.382246+00:00",
@@ -3788,7 +3824,7 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids toys",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -3803,16 +3839,15 @@
  ],
  "recent_themes": [
   "kids",
-  "kids",
   "tech",
   "other",
   "kids",
   "home",
   "fashion",
-  "other"
+  "other",
+  "fashion"
  ],
  "recent_titles": [
-  "Carhartt Men's Force Relaxed Fit Midweight Short-Sleeve Pocket T-Shirt",
   "Reebok Womens Club C Double Revenge Platform Tennis Shoes for Women, Fashion Womens Sneakers",
   "Baseus 10000mAh Power Bank 22.5W Built-In Dual USB-C Cable Thinner Fast Charging for iPhone 17 Pro Max Samsung S25 Xiaomi Poco",
   "Samsung T9 Portable SSD 2TB, USB 3.2 Gen 2x2 External SSD, Up to 2,000 MB/s",
@@ -3823,7 +3858,8 @@
   "30cm The Binding of Isaac Plush Toys ISAAC With Black Cat Plush Soft Stuffed Animals Toys Doll Gifts for Children Kids",
   "Outdoor Christmas Light Solar LED Icicle String Lights 3.5M 96Leds/7M 162Leds/13M 216Leds IP65 Solar Fairy Lights for Halloween",
   "Where's Wally Amazing Adventures and Activities 8 Books Bag Collection Set ( Where's Wally, Now?,The Fantastic Journey, In Hollywood, In Outer Space, At Sea, Across Lands & Takes Flight)",
-  "Levi's Women's Cinch Baggy"
+  "Levi's Women's Cinch Baggy",
+  "Nautica Men's Bifold Leather Wallet | RFID Blocking | ID Window | Card Slots | Organization | Durable | Stylish"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3997,6 +4033,7 @@
   "pick-ilwh-1005013522495896",
   "pick-ilwh-1005013580073078",
   "pick-ksp-283076",
+  "pick-ksp-332367",
   "pick-ksp-378011",
   "pick-ksp-386596",
   "pick-ksp-387729",
@@ -4008,10 +4045,12 @@
   "pick-ksp-441999",
   "pick-ksp-447511",
   "pick-ksp-453663",
+  "pick-ksp-469783",
   "pick-ksp-478349",
   "pick-ksp-481314",
   "pick-ksp-488401",
   "pick-ksp-491912",
+  "pick-ksp-494409",
   "pick-ksp-494632",
   "pick-ksp-494698",
   "pick-ksp-494720",
@@ -4047,6 +4086,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260136469
 }
