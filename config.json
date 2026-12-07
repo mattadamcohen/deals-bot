@@ -4435,6 +4435,35 @@
       "over_cap_ok": true,
       "sid": "pick-1207-B09NTNXZ5V",
       "not_before": "2026-12-07T17:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B074PVTPBW",
+      "url": "https://www.amazon.com/dp/B074PVTPBW?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1207b-B074PVTPBW",
+      "not_before": "2026-12-07T07:00:00+00:00",
+      "repost": true
+    },
+    {
+      "store": "amazon",
+      "id": "B0C3BP6RJ6",
+      "url": "https://www.amazon.com/dp/B0C3BP6RJ6?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1207b-B0C3BP6RJ6",
+      "not_before": "2026-12-07T09:45:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "9124131717",
+      "url": "https://www.amazon.com/dp/9124131717?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1207b-9124131717",
+      "not_before": "2026-12-07T12:30:00+00:00",
+      "note_he": "💡 בחנויות בארץ ספר כזה עולה 70 ש״ח ומעלה"
     }
   ],
   "giftbox_alternate": true,
