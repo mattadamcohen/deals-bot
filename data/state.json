@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 14
+  "2026-12-07": 15
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -99,6 +99,7 @@
   "B0DK4BMP6Y": "2026-12-02T15:46:07.882535+00:00",
   "B0DK4QPTDL": "2026-11-29T18:15:52.636644+00:00",
   "B0DKP41HGB": "2026-12-06T13:01:09.308413+00:00",
+  "B0DM6DBNBZ": "2026-12-07T10:31:17.333658+00:00",
   "B0DMNRG4X8": "2026-11-26T20:15:51.955042+00:00",
   "B0DMXB35V4": "2026-11-26T12:04:31.996568+00:00",
   "B0DNG29JFN": "2026-11-20T12:04:43.973831+00:00",
@@ -811,6 +812,7 @@
   "poedagar luxury watches waterproof": "2026-12-02T07:01:12.786524+00:00",
   "pok mon tcg mega": "2026-11-20T18:01:21.598112+00:00",
   "pokemon cards plus a": "2026-11-20T15:00:57.006964+00:00",
+  "polo ralph lauren cable-knit": "2026-12-07T10:31:17.333666+00:00",
   "polo ralph lauren classic": "2026-11-27T15:31:22.380173+00:00",
   "popdeer pd-ja a in-": "2026-11-17T08:31:50.520762+00:00",
   "portable air pump wireless": "2026-12-02T13:30:55.189357+00:00",
@@ -1862,7 +1864,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-07T06:50:24.243848+00:00",
- "last_post_at": "2026-12-07T10:06:34.344031+00:00",
+ "last_post_at": "2026-12-07T10:31:17.333214+00:00",
  "manual_groups_done": [],
  "member_log": {
   "2026-12-05": {
@@ -2941,14 +2943,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-07-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-07-11",
@@ -2987,6 +2981,14 @@
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-07-12",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-07-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3197,6 +3199,7 @@
   "B0DK4MWMFP": "2026-11-29T18:15:52.617034+00:00",
   "B0DK4Y2YP3": "2026-11-22T15:19:53.142312+00:00",
   "B0DKP41HGB": "2026-12-06T13:01:09.264152+00:00",
+  "B0DM9943TP": "2026-12-07T10:31:17.287249+00:00",
   "B0DMNRG4X8": "2026-11-26T20:15:51.903237+00:00",
   "B0DN154461": "2026-11-23T06:31:02.375398+00:00",
   "B0DP2KS5N7": "2026-11-29T14:31:08.775000+00:00",
@@ -3813,17 +3816,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "other",
   "kids",
   "fashion",
   "fashion",
   "tech",
   "tech",
   "kids",
-  "kids"
+  "kids",
+  "tech"
  ],
  "recent_titles": [
-  "JBL Tune 310C - Wired Hi-Res in-Ear Headphones, Tangle-Free Flat Cable, 3-Button Remote with Microphone (White)",
   "Women's Slip On Elastic Chelsea Ankle Boots",
   "Columbia Men's Powder Lite II Puffer Jacket",
   "EUDELE Adhesive Shower Caddy, 5 Pack Rustproof Organizer with Hooks",
@@ -3834,7 +3836,8 @@
   "Baseus 10000mAh Power Bank 22.5W Built-In Dual USB-C Cable Thinner Fast Charging for iPhone 17 Pro Max Samsung S25 Xiaomi Poco",
   "Samsung T9 Portable SSD 2TB, USB 3.2 Gen 2x2 External SSD, Up to 2,000 MB/s",
   "Splash Place SWIM GOGGLES with Fabric Strap - Adult & Kids Swim Goggles - PINKS & PURPLES",
-  "NeeDoh-style Fuzz Ball Smile Soft Jellyfish Squish Squeeze Toy Stress Anxiety Relief Stress Sensory Waterproof Water Play Sensory Toy"
+  "NeeDoh-style Fuzz Ball Smile Soft Jellyfish Squish Squeeze Toy Stress Anxiety Relief Stress Sensory Waterproof Water Play Sensory Toy",
+  "POLO RALPH LAUREN Cable-Knit Cotton Sweater"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4058,6 +4061,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 4,
+ "since_ali": 5,
  "tg_offset": 260136462
 }
