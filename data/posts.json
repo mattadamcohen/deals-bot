@@ -1,32 +1,5 @@
 [
  {
-  "asin": "ksp-494720",
-  "title": "מכונת ברד ומשקאות קפואים Neovix NV-A02C, 1.5 ליטר",
-  "title_he": "מכונת ברד ומשקאות קפואים Neovix NV-A02C, 1.5 ליטר",
-  "price": "₪599",
-  "was": "",
-  "discount": "",
-  "rating": "",
-  "reviews": "",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1850,
-  "image": "https://img.ksp.co.il/item/494720/b_1.jpg",
-  "variant": 708,
-  "store": "ksp",
-  "link": "https://ksp.co.il/appkey/22544/item/494720",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "KSP deal",
-  "category_he": "דיל KSP",
-  "posted_at": "2026-12-06T08:31:23.082576+00:00"
- },
- {
   "asin": "ali-1005007010433260",
   "title": "LEIBOO Wireless Car Air Compressor Air Pump Electric Tire Inflator Pump for Motorcycle Bicycle AUTO Tyre with Digital Display",
   "title_he": "LEIBOO אלחוטי לרכב מדחס אוויר משאבת אוויר משאבת ניפוח צמיגים חשמלית משאבת אופניים לאופנוע אוטומטי צמיג עם תצוגה דיגיטלית",
@@ -1159,5 +1132,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-07T05:31:56.113057+00:00"
+ },
+ {
+  "asin": "B0H1PPZSF3",
+  "title": "Women's Slip On Elastic Chelsea Ankle Boots",
+  "title_he": "מגפי קרסול צ'לסי אלסטיים לנשים",
+  "price": "$35.99",
+  "was": "$55.99",
+  "discount": "36%",
+  "rating": "4.6",
+  "reviews": "64",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1913,
+  "image": "https://m.media-amazon.com/images/I/61EfYhZyRuL._AC_SL1500_.jpg",
+  "variant": 554,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1913,
+   1914
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/4b01846b-9201-462d-ab68-b95348d3d272/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-07T06:01:08.219827+00:00"
  }
 ]
