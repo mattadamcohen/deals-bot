@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 34
+  "2026-12-07": 35
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -40,6 +40,7 @@
   "B0BGT8RYVC": "2026-11-24T10:01:08.455485+00:00",
   "B0BLXPNPQV": "2026-11-23T07:46:01.761914+00:00",
   "B0BM73QYBL": "2026-11-29T19:31:08.049458+00:00",
+  "B0BNKJDXV6": "2026-12-07T19:34:42.637394+00:00",
   "B0BPMD7HR2": "2026-11-29T16:01:30.205914+00:00",
   "B0BQ3NSJCK": "2026-12-06T16:45:54.778578+00:00",
   "B0BQ5SQV4V": "2026-12-07T17:45:54.265946+00:00",
@@ -831,6 +832,7 @@
   "pokemon cards plus a": "2026-11-20T15:00:57.006964+00:00",
   "polo ralph lauren cable-knit": "2026-12-07T10:31:17.333666+00:00",
   "polo ralph lauren classic": "2026-11-27T15:31:22.380173+00:00",
+  "polo ralph lauren t-shirt": "2026-12-07T19:34:42.637401+00:00",
   "popdeer pd-ja a in-": "2026-11-17T08:31:50.520762+00:00",
   "portable air pump wireless": "2026-12-02T13:30:55.189357+00:00",
   "portable monitor hdmi-compatible laptop": "2026-11-30T05:46:04.509792+00:00",
@@ -1890,7 +1892,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-07T17:08:40.712514+00:00",
- "last_post_at": "2026-12-07T19:00:59.583349+00:00",
+ "last_post_at": "2026-12-07T19:34:42.636865+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1904,7 +1906,7 @@
    "left": 1
   },
   "2026-12-07": {
-   "joined": 18,
+   "joined": 19,
    "left": 3
   }
  },
@@ -2959,15 +2961,6 @@
   },
   {
    "alt": [],
-   "id": "B07GBV9RF9",
-   "not_before": "2026-12-07T18:55:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1207f-B07GBV9RF9",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B07GBV9RF9?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "B0FV296SWD",
    "not_before": "2026-12-07T19:45:00+00:00",
    "over_cap_ok": true,
@@ -3045,6 +3038,7 @@
   "B07F6V4F8M": "2026-11-29T07:01:33.409591+00:00",
   "B07FPQZG6V": "2026-11-14T14:24:16.485982+00:00",
   "B07GB3NVN1": "2026-11-20T14:01:00.195902+00:00",
+  "B07GBV9RF9": "2026-12-07T19:34:42.597710+00:00",
   "B07GFPDQWB": "2026-11-29T16:01:30.075416+00:00",
   "B07GQ8J4QX": "2026-11-15T05:46:42.354565+00:00",
   "B07KWSNTQR": "2026-11-24T12:02:22.351155+00:00",
@@ -3839,17 +3833,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "other",
   "kitchen",
   "other",
   "kids",
   "other",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Nautica Men's Bifold Leather Wallet | RFID Blocking | ID Window | Card Slots | Organization | Durable | Stylish",
   "UGREEN 4K FHD 1080P Webcam 8MP for PC, PDAF Auto Focus, Dual Noise-Cancelling Mics, Web cam Camera for Zoom/Teams/Google Meet",
   "Cole Haan Men's Grand Crosscourt Winner Sneaker",
   "\u05e4\u05d9\u05dc\u05d9\u05e4\u05e1 OneBlade 360 \u05de\u05db\u05e9\u05d9\u05e8 \u05dc\u05e4\u05e0\u05d9\u05dd \u05d5\u05dc\u05d2\u05d5\u05e3, \u05e2\u05dd \u05d0\u05e4\u05dc\u05d9\u05e7\u05e6\u05d9\u05d4, 3 \u05d0\u05d1\u05d9\u05d6\u05e8\u05d9\u05dd, \u05e8\u05d0\u05e9 \u05e0\u05d5\u05e1\u05e3 \u05d5\u05e0\u05e8\u05ea\u05d9\u05e7 \u05e0\u05e1\u05d9\u05e2\u05d4 (QP4631/65)",
@@ -3860,7 +3853,8 @@
   "Cole Haan Men's Grandpro Ashland Stitchlite Sneaker",
   "Night Light with Twilight Sensor, 5 Brightness Levels, ON/OFF/AUTO Lighting Mode, 3000K Warm White Children's Night Light",
   "\u05d1\u05d9\u05ea \u05d4\u05d7\u05dc\u05d5\u05de\u05d5\u05ea \u05e9\u05dc \u05d1\u05e8\u05d1\u05d9 Barbie DreamHouse \u05de\u05d1\u05d9\u05ea Mattel",
-  "Tuya 1080P WiFi Door Bell Camera Google Alexa Smart Life Video Peephole PIR Motion Detector Digital Door Viewer with Intercom"
+  "Tuya 1080P WiFi Door Bell Camera Google Alexa Smart Life Video Peephole PIR Motion Detector Digital Door Viewer with Intercom",
+  "POLO RALPH LAUREN Men's T-Shirt, 3-Pack, Classic Men's Cotton Crewneck Shirts, Moisture-Wicking, (Long, Big & Tall)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4090,6 +4084,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 10,
- "tg_offset": 260136478
+ "since_ali": 11,
+ "tg_offset": 260136479
 }
