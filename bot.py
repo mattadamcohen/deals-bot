@@ -1921,6 +1921,18 @@ def group_post(state, test=False, force=False):
             state["group_tries"] = {today: state["group_tries"][today]}
             state["group_idx"] = idx + 1
         return False
+    if not send_group(state, g, found, test):
+        return False
+    if not test and not OWNER_TEST:
+        state["last_group_day"] = today
+        state["group_idx"] = idx + 1
+    return True
+
+
+def send_group(state, g, found, test=False):
+    """Post [(asin, info)...] as one album with numbered photos and one caption, then record each item on its own
+    (website, Instagram batches, repeats). Shared by the daily group post and Matt's own groups."""
+    today = israel_now().date().isoformat()
     R = RLM
     lines = [f"{R}{g.get('emoji', '🔥')} <b>{esc(g['title_he'])}</b>", f"{R}{esc(g.get('sub_he', 'בחרו את שלכם:'))}", ""]
     items = []
@@ -1978,8 +1990,6 @@ def group_post(state, test=False, force=False):
         f = title_family(it.get("title"))
         if f:
             state.setdefault("families", {})[f] = now().isoformat()
-    state["last_group_day"] = today
-    state["group_idx"] = idx + 1
     state["last_post_at"] = now().isoformat()
     state["day_counts"] = {today: state.get("day_counts", {}).get(today, 0) + 1}
     return True
@@ -2037,6 +2047,36 @@ def manual_reply(state):
        disable_web_page_preview="true")
     tg_owner(f"✅ Sent {len(out)} options to {chat}:\n" + "\n".join(report))
 
+
+
+def manual_group_post(state, test=False):
+    """Matt's own groups (config "manual_groups": {sid, title_he, emoji, asins, not_before}): one album in the channel,
+    each item still its own deal on the website. Goes out at/after not_before, once."""
+    done = state.setdefault("manual_groups_done", [])
+    for g in CONFIG.get("manual_groups", []):
+        if g["sid"] in done or (not test and g.get("not_before", "") > now().isoformat()):
+            continue
+        amz = amazon_israel(state)
+        if not amz:
+            log("Manual group: Amazon isn't reachable right now")
+            return False
+        found = []
+        for asin in g["asins"]:
+            info = amz.product(asin)
+            if not info.get("price") or info.get("shipping") in ("paid", "no") or not info.get("image"):
+                log(f"Manual group {g['sid']}: skipping {asin} (no price/free shipping right now)")
+                continue
+            if not info.get("discount") and discount_pct(info):
+                info["discount"] = f"{discount_pct(info)}%"
+            found.append((asin, info))
+        if len(found) < 2:
+            log(f"Manual group {g['sid']}: only {len(found)} items ok, will retry")
+            return False
+        ok = send_group(state, g, found[:5], test)
+        if ok and not test and not OWNER_TEST:
+            done.append(g["sid"])
+        return ok
+    return False
 
 def bundle_post(state):
     """Every few days: 3 cheap, top-rated Amazon add-ons in one post (to fill a $49 free-shipping cart)."""
@@ -2217,6 +2257,10 @@ def main():
         manual_reply(state)
         save_state(state)
         return
+    if arg("store") == "mgroup-test":
+        manual_group_post(state, test=True)
+        save_state(state)
+        return
     if arg("store") in ("group-test", "group-now"):  # grouped post on demand: to Matt only, or to the channel now
         group_post(state, test=arg("store") == "group-test", force=True)
         save_state(state)
@@ -2365,7 +2409,7 @@ def main():
             fdone.add(sid)
     state["focus_done"] = sorted(fdone)[-60:]
     # the daily group post goes out at its hour even when Matt's picks are waiting (it's only once a day)
-    if due is True and not targeted and not OWNER_TEST and group_post(state):
+    if due is True and not targeted and not OWNER_TEST and (manual_group_post(state) or group_post(state)):
         save_state(state)
         return
     # Matt's own picks (links he sent the bot) go first

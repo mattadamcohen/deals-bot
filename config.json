@@ -5233,5 +5233,21 @@
     "need": "jacket|coat|parka|puffer|anorak|windbreaker",
     "avoid": "\\b(women'?s?|womens|ladies|girls?|boys?|kids?|toddler|baby|infant|youth|vest|pants|shirt|hat|gloves?|boots?)\\b",
     "lookups": 35
-  }
+  },
+  "manual_groups": [
+    {
+      "sid": "mgroup-1207-watches",
+      "name": "Watches",
+      "emoji": "⌚",
+      "title_he": "שעונים של מותגים, לו ולה",
+      "sub_he": "בחרו את שלכם:",
+      "asins": [
+        "B07L6Y2SGL",
+        "B07PRJJ7DT",
+        "B000820YAQ",
+        "B00ENF163I"
+      ],
+      "not_before": "2026-12-07T16:00:00+00:00"
+    }
+  ]
 }
