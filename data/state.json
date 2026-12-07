@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 26
+  "2026-12-07": 27
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -307,6 +307,7 @@
   "all-clad ha nonstick": "2026-12-01T14:16:50.279105+00:00",
   "amoudo portable monitor x": "2026-11-20T11:00:57.363099+00:00",
   "ankle socks": "2026-11-30T11:01:09.657174+00:00",
+  "anne klein resin bracelet": "2026-12-07T16:05:40.638662+00:00",
   "aothia non-slip waterproof pu": "2026-11-14T07:29:50.467825+00:00",
   "asometech w gan usb": "2026-12-02T16:30:54.471360+00:00",
   "astroai windshield cleaner tool": "2026-11-25T19:30:54.777020+00:00",
@@ -531,7 +532,7 @@
   "for dji neo drone": "2026-11-30T17:30:55.420424+00:00",
   "for iphone pro max": "2026-11-15T17:09:36.727958+00:00",
   "for tineco floor one": "2026-11-29T13:30:51.966425+00:00",
-  "fossil minimalist quartz stainless": "2026-11-16T18:16:27.065909+00:00",
+  "fossil minimalist quartz stainless": "2026-12-07T16:05:40.739127+00:00",
   "fossil wallet": "2026-12-01T11:01:51.819237+00:00",
   "fossil watch": "2026-12-06T09:31:15.016780+00:00",
   "frameo wifi digital picture": "2026-12-04T08:01:52.109431+00:00",
@@ -603,6 +604,8 @@
   "in- hand-cranked rotating fruit": "2026-11-25T06:45:51.498182+00:00",
   "instant camera gift set": "2026-11-21T13:01:04.756891+00:00",
   "intelligent sensor trash can": "2026-12-06T18:45:47.830798+00:00",
+  "invicta pro diver collection": "2026-12-07T16:05:40.789834+00:00",
+  "invicta pro diver crystal": "2026-12-07T16:05:40.845772+00:00",
   "ip waterproof solar outdoor": "2026-11-19T19:01:02.117170+00:00",
   "iphone charger fast charging": "2026-11-23T14:05:33.168604+00:00",
   "j ver dress shirts": "2026-11-23T14:05:33.168577+00:00",
@@ -1072,7 +1075,6 @@
   "742752145:2026-12-06": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-12-01-10",
   "focus-brand-tech-2026-12-01-15",
   "focus-brand-tech-2026-12-01-20",
   "focus-brand-tech-2026-12-02-10",
@@ -1131,7 +1133,8 @@
   "focus-men-s-brand-fashion-2026-12-06-18",
   "focus-men-s-brand-fashion-2026-12-06-21",
   "focus-men-s-brand-fashion-2026-12-07-11",
-  "focus-men-s-brand-fashion-2026-12-07-12"
+  "focus-men-s-brand-fashion-2026-12-07-12",
+  "focus-men-s-brand-fashion-2026-12-07-18"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1875,8 +1878,10 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-07T11:35:50.758794+00:00",
- "last_post_at": "2026-12-07T15:31:27.096058+00:00",
- "manual_groups_done": [],
+ "last_post_at": "2026-12-07T16:05:40.845784+00:00",
+ "manual_groups_done": [
+  "mgroup-1207-watches"
+ ],
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -1888,7 +1893,7 @@
   },
   "2026-12-07": {
    "joined": 11,
-   "left": 2
+   "left": 3
   }
  },
  "next_category": 12,
@@ -2989,10 +2994,19 @@
    "sid": "focus-brand-fashion-2026-12-07-17",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-07-18",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
   "9124131717": "2026-12-07T12:31:06.967016+00:00",
+  "B000820YAQ": "2026-12-07T16:05:40.739137+00:00",
   "B000CBSNKQ": "2026-11-22T19:34:12.037819+00:00",
   "B000GAYQJ0": "2026-11-20T12:04:43.929256+00:00",
   "B000OR2RNM": "2026-11-15T06:33:10.959018+00:00",
@@ -3003,6 +3017,7 @@
   "B008AXURAW": "2026-12-01T10:46:14.825585+00:00",
   "B008CDT6E8": "2026-12-07T05:16:23.103732+00:00",
   "B00949CTQQ": "2026-11-22T17:16:16.059958+00:00",
+  "B00ENF163I": "2026-12-07T16:05:40.789842+00:00",
   "B00FZN1MU4": "2026-11-27T11:45:50.899921+00:00",
   "B00NX0WXQI": "2026-11-16T08:30:50.619410+00:00",
   "B00STAYV6C": "2026-11-25T05:04:43.256629+00:00",
@@ -3045,7 +3060,9 @@
   "B07GFPDQWB": "2026-11-29T16:01:30.075416+00:00",
   "B07GQ8J4QX": "2026-11-15T05:46:42.354565+00:00",
   "B07KWSNTQR": "2026-11-24T12:02:22.351155+00:00",
+  "B07L6Y2SGL": "2026-12-07T16:05:40.529942+00:00",
   "B07PBXXNCY": "2026-11-15T05:02:05.967654+00:00",
+  "B07PRJJ7DT": "2026-12-07T16:05:40.638671+00:00",
   "B07QBMKWGY": "2026-12-03T12:31:11.340886+00:00",
   "B07QSY7XK6": "2026-11-27T09:49:12.012086+00:00",
   "B07RMBH84V": "2026-12-01T20:16:07.764192+00:00",
@@ -4074,5 +4091,5 @@
   "shot-1121-8"
  ],
  "since_ali": 6,
- "tg_offset": 260136470
+ "tg_offset": 260136471
 }
