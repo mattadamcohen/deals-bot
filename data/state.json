@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 21
+  "2026-12-07": 22
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -978,6 +978,7 @@
   "u s polo assn": "2026-11-26T08:01:24.207602+00:00",
   "u-shaped neck pillow neck": "2026-11-29T19:02:13.393703+00:00",
   "ugg tasman ii slipper": "2026-12-04T05:46:10.249851+00:00",
+  "ugreen k fhd p": "2026-12-07T13:46:26.379046+00:00",
   "ugreen nexode pro w": "2026-12-03T08:17:23.953615+00:00",
   "ugreen pd w power": "2026-11-26T19:46:00.242716+00:00",
   "ugreen revodok pro usb-c": "2026-11-27T13:01:55.192582+00:00",
@@ -1870,7 +1871,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-07T11:35:50.758794+00:00",
- "last_post_at": "2026-12-07T13:16:53.768058+00:00",
+ "last_post_at": "2026-12-07T13:46:26.378581+00:00",
  "manual_groups_done": [],
  "member_log": {
   "2026-12-05": {
@@ -1882,7 +1883,7 @@
    "left": 1
   },
   "2026-12-07": {
-   "joined": 10,
+   "joined": 11,
    "left": 2
   }
  },
@@ -2953,14 +2954,6 @@
   },
   {
    "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-07-14",
-   "store": "ali_coupon",
-   "url": "coupon"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-07-15",
@@ -3007,6 +3000,14 @@
    "title": "\u05d1\u05d9\u05ea \u05d4\u05d7\u05dc\u05d5\u05de\u05d5\u05ea \u05e9\u05dc \u05d1\u05e8\u05d1\u05d9 Barbie DreamHouse \u05de\u05d1\u05d9\u05ea Mattel",
    "url": "https://ksp.co.il/web/item/494409",
    "was": 1299
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-07-14",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3540,6 +3541,7 @@
   "ali-1005009211834225": "2026-12-04T06:01:05.169412+00:00",
   "ali-1005009212557833": "2026-11-21T06:01:01.120479+00:00",
   "ali-1005009231092367": "2026-12-02T11:01:04.026165+00:00",
+  "ali-1005009234854371": "2026-12-07T13:46:26.345751+00:00",
   "ali-1005009261328158": "2026-11-25T13:31:24.017529+00:00",
   "ali-1005009314491608": "2026-11-26T05:30:54.524773+00:00",
   "ali-1005009338441815": "2026-11-27T15:45:58.665342+00:00",
@@ -3838,17 +3840,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "kids",
   "tech",
   "other",
   "kids",
   "home",
   "fashion",
   "other",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Reebok Womens Club C Double Revenge Platform Tennis Shoes for Women, Fashion Womens Sneakers",
   "Baseus 10000mAh Power Bank 22.5W Built-In Dual USB-C Cable Thinner Fast Charging for iPhone 17 Pro Max Samsung S25 Xiaomi Poco",
   "Samsung T9 Portable SSD 2TB, USB 3.2 Gen 2x2 External SSD, Up to 2,000 MB/s",
   "Splash Place SWIM GOGGLES with Fabric Strap - Adult & Kids Swim Goggles - PINKS & PURPLES",
@@ -3859,7 +3860,8 @@
   "Outdoor Christmas Light Solar LED Icicle String Lights 3.5M 96Leds/7M 162Leds/13M 216Leds IP65 Solar Fairy Lights for Halloween",
   "Where's Wally Amazing Adventures and Activities 8 Books Bag Collection Set ( Where's Wally, Now?,The Fantastic Journey, In Hollywood, In Outer Space, At Sea, Across Lands & Takes Flight)",
   "Levi's Women's Cinch Baggy",
-  "Nautica Men's Bifold Leather Wallet | RFID Blocking | ID Window | Card Slots | Organization | Durable | Stylish"
+  "Nautica Men's Bifold Leather Wallet | RFID Blocking | ID Window | Card Slots | Organization | Durable | Stylish",
+  "UGREEN 4K FHD 1080P Webcam 8MP for PC, PDAF Auto Focus, Dual Noise-Cancelling Mics, Web cam Camera for Zoom/Teams/Google Meet"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4087,5 +4089,5 @@
   "shot-1121-8"
  ],
  "since_ali": 3,
- "tg_offset": 260136469
+ "tg_offset": 260136470
 }
