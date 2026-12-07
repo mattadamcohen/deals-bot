@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 4
+  "2026-12-07": 5
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -63,7 +63,7 @@
   "B0CTCKXB2P": "2026-11-26T20:45:51.242363+00:00",
   "B0CTL2PTWK": "2026-11-25T19:01:09.425942+00:00",
   "B0CV232LPZ": "2026-11-30T18:06:26.634477+00:00",
-  "B0CV64DHSH": "2026-12-03T11:46:10.121629+00:00",
+  "B0CV64DHSH": "2026-12-07T06:31:15.752147+00:00",
   "B0CYGCLR96": "2026-11-21T15:00:57.312819+00:00",
   "B0CZGWS9MV": "2026-11-16T19:49:00.788634+00:00",
   "B0CZLLQN45": "2026-11-17T13:31:29.829628+00:00",
@@ -414,7 +414,7 @@
   "columbia labyrinth loop ii": "2026-12-06T17:33:01.184328+00:00",
   "columbia pfg bonehead lea": "2026-12-02T15:46:07.882543+00:00",
   "columbia pfg castback non": "2026-11-26T19:01:03.236953+00:00",
-  "columbia powder lite ii": "2026-12-03T11:46:10.121634+00:00",
+  "columbia powder lite ii": "2026-12-07T06:31:15.752155+00:00",
   "columbia rugged ridge high": "2026-11-29T18:15:52.636649+00:00",
   "columbia thistletown hills short": "2026-11-26T06:01:06.279011+00:00",
   "columbia voodoo falls turbodown": "2026-11-27T07:01:19.516005+00:00",
@@ -1851,7 +1851,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-06T14:19:29.935353+00:00",
- "last_post_at": "2026-12-07T06:01:08.221795+00:00",
+ "last_post_at": "2026-12-07T06:31:15.751794+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -1860,6 +1860,10 @@
   "2026-12-06": {
    "joined": 41,
    "left": 1
+  },
+  "2026-12-07": {
+   "joined": 1,
+   "left": 0
   }
  },
  "next_category": 12,
@@ -2880,14 +2884,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-06-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-06-21",
@@ -2937,6 +2933,35 @@
    "sid": "focus-brand-fashion-2026-12-07-8",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "B074PVTPBW",
+   "not_before": "2026-12-07T07:00:00+00:00",
+   "over_cap_ok": true,
+   "repost": true,
+   "sid": "pick-1207b-B074PVTPBW",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B074PVTPBW?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "B0C3BP6RJ6",
+   "not_before": "2026-12-07T09:45:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1207b-B0C3BP6RJ6",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0C3BP6RJ6?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "9124131717",
+   "not_before": "2026-12-07T12:30:00+00:00",
+   "note_he": "\ud83d\udca1 \u05d1\u05d7\u05e0\u05d5\u05d9\u05d5\u05ea \u05d1\u05d0\u05e8\u05e5 \u05e1\u05e4\u05e8 \u05db\u05d6\u05d4 \u05e2\u05d5\u05dc\u05d4 70 \u05e9\u05f4\u05d7 \u05d5\u05de\u05e2\u05dc\u05d4",
+   "over_cap_ok": true,
+   "sid": "pick-1207b-9124131717",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/9124131717?tag=ilamazondeals-20"
   }
  ],
  "posted": {
@@ -3097,6 +3122,7 @@
   "B0CL7L523F": "2026-11-24T13:34:08.616792+00:00",
   "B0CLGNYKFR": "2026-12-02T09:49:13.282820+00:00",
   "B0CLQDBRD2": "2026-11-26T06:01:06.240917+00:00",
+  "B0CLQY452C": "2026-12-07T06:31:15.661770+00:00",
   "B0CLQY615S": "2026-12-03T11:46:10.081781+00:00",
   "B0CLR7G8MK": "2026-11-27T06:31:14.399238+00:00",
   "B0CLRB4QLM": "2026-12-03T07:31:30.464134+00:00",
@@ -3753,17 +3779,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "other",
   "tech",
   "kids",
   "fashion",
   "tech",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "Shower Speaker, 2026 New Shower Phone Holder, Wireless Wireless Speaker - IPX5 Rating, 360-Degree Rotating Visible Shower Phone",
   "3-in-1 Charging Station for Apple Device, Foldable Magnetic Wireless Fast Charger Stand Compatible with MagSafe for iPhone 18/17/16/15/14/13/12/Air/Duo Series, Apple Watch & AirPods-Black",
   "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Christmas Birthday Gifts for Women Mom Her Girls, Cozy Fleece Thanksgiving Blanket, Off White, 50x60 in",
   "Intelligent sensor trash can - Home opening lid type - Bathroom electric trash can - Living room and bedroom versatile trash can",
@@ -3774,7 +3799,8 @@
   "\u05e1\u05d8 LEGO Pok\u00e9mon 72153 \u05dc\u05de\u05d1\u05d5\u05d2\u05e8\u05d9\u05dd: \u05d5\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8, \u05e6'\u05d0\u05e8\u05d9\u05d6\u05d0\u05e8\u05d3 \u05d5\u05d1\u05dc\u05e1\u05d8\u05d5\u05d9\u05d6",
   "Columbia Women's Fast Trek II Jacket",
   "JBL Tune 310C - Wired Hi-Res in-Ear Headphones, Tangle-Free Flat Cable, 3-Button Remote with Microphone (White)",
-  "Women's Slip On Elastic Chelsea Ankle Boots"
+  "Women's Slip On Elastic Chelsea Ankle Boots",
+  "Columbia Men's Powder Lite II Puffer Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -3922,6 +3948,9 @@
   "pick-1207-B0D1DYJWTS",
   "pick-1207-B0DJV36GVL",
   "pick-1207-B0H1PPZSF3",
+  "pick-1207b-9124131717",
+  "pick-1207b-B074PVTPBW",
+  "pick-1207b-B0C3BP6RJ6",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -3991,6 +4020,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 15,
- "tg_offset": 260136455
+ "since_ali": 16,
+ "tg_offset": 260136456
 }
