@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T05:18:41.272652+00:00",
+ "generated_at": "2026-12-07T09:21:59.567919+00:00",
  "telegram": {
-  "subscribers": 199,
+  "subscribers": 201,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -29,7 +29,7 @@
    },
    {
     "date": "2026-12-07",
-    "subs": 199
+    "subs": 201
    }
   ],
   "giveaway_entries": 99,
@@ -92,11 +92,11 @@
   "winner_chosen": true
  },
  "posts": {
-  "total": 773,
+  "total": 786,
   "by_day": [
    [
     "2026-11-14",
-    7
+    6
    ],
    [
     "2026-11-15",
@@ -184,23 +184,27 @@
    ],
    [
     "2026-12-06",
-    46
+    49
+   ],
+   [
+    "2026-12-07",
+    11
    ]
   ],
   "by_store": {
-   "aliexpress": 460,
-   "amazon": 290,
-   "ksp": 23
+   "aliexpress": 465,
+   "amazon": 297,
+   "ksp": 24
   },
   "by_theme": {
-   "tech": 169,
-   "home": 122,
-   "kids": 113,
-   "other": 110,
-   "fashion": 106,
+   "tech": 172,
+   "home": 123,
+   "kids": 115,
+   "fashion": 112,
+   "other": 112,
    "kitchen": 54,
-   "beauty": 37,
    "sport": 36,
+   "beauty": 36,
    "car": 26
   },
   "ships_from_israel": 23,
@@ -208,7 +212,7 @@
  },
  "instagram": {
   "followers": 268,
-  "posts": 79
+  "posts": 80
  },
  "aliexpress": {
   "items": 43,
@@ -602,17 +606,26 @@
  },
  "amazon": {
   "connected": false,
-  "note": "5th item ordered Dec 5, not shipped yet: its commission isn't in the $4.36 yet",
-  "source": "Amazon Associates: Nov 5 - Dec 4 report (clicks) + last-7-days summary to Dec 5 (orders), Matt's screenshots Dec 5/6",
-  "clicks": 185,
-  "items_ordered": 5,
+  "note": "2 items ordered but not shipped yet: their commission isn't in the $4.36",
+  "source": "Amazon Associates report, last 30 days Nov 7 - Dec 6 2026 (Matt's screenshot Dec 7)",
+  "clicks": 297,
+  "items_ordered": 6,
   "items_shipped": 4,
   "items_returned": 0,
-  "revenue": 142.3,
+  "revenue": 192.3,
   "commission_rate": 0.0372,
   "commission": 4.36,
-  "as_of": "2026-12-05",
-  "ordered_revenue": 142.3,
-  "shipped_revenue": 117.3
+  "as_of": "2026-12-06",
+  "ordered_revenue": 192.3,
+  "shipped_revenue": 117.3,
+  "direct_items": 1,
+  "indirect_items": 5,
+  "clicks_by_category": {
+   "Clothing & Accessories": 123,
+   "Other": 116,
+   "Shoes, Handbags": 31,
+   "Kitchen & Dining": 15,
+   "Home": 12
+  }
  }
 }
