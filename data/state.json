@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-07": 10
+  "2026-12-07": 11
  },
  "families": {
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
@@ -319,6 +319,7 @@
   "baseus gan w desktop": "2026-11-22T18:45:55.848099+00:00",
   "baseus magnetic car phone": "2026-11-19T16:01:27.640245+00:00",
   "baseus mah car jump": "2026-12-06T15:45:57.284279+00:00",
+  "baseus mah power bank": "2026-12-07T09:01:06.055977+00:00",
   "baseus mc pro ear": "2026-11-27T15:45:58.718298+00:00",
   "baseus picogo pro ah": "2026-12-02T18:46:20.744481+00:00",
   "baseus qi magnetic power": "2026-11-29T08:45:49.716590+00:00",
@@ -1054,8 +1055,6 @@
   "742752145:2026-12-06": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-11-29-15",
-  "focus-brand-tech-2026-11-29-20",
   "focus-brand-tech-2026-11-30-10",
   "focus-brand-tech-2026-11-30-15",
   "focus-brand-tech-2026-11-30-20",
@@ -1095,6 +1094,7 @@
   "focus-kitchen-and-home-2026-12-06-11",
   "focus-kitchen-and-home-2026-12-06-16",
   "focus-kitchen-and-home-2026-12-06-21",
+  "focus-kitchen-and-home-2026-12-07-11",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1113,7 +1113,8 @@
   "focus-men-s-brand-fashion-2026-12-06-11",
   "focus-men-s-brand-fashion-2026-12-06-12",
   "focus-men-s-brand-fashion-2026-12-06-18",
-  "focus-men-s-brand-fashion-2026-12-06-21"
+  "focus-men-s-brand-fashion-2026-12-06-21",
+  "focus-men-s-brand-fashion-2026-12-07-11"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1857,7 +1858,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-06",
  "last_harvest_at": "2026-12-07T06:50:24.243848+00:00",
- "last_post_at": "2026-12-07T08:31:11.943524+00:00",
+ "last_post_at": "2026-12-07T09:01:06.055516+00:00",
  "member_log": {
   "2026-12-05": {
    "joined": 20,
@@ -2944,14 +2945,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-07-9",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-07-10",
@@ -2959,13 +2952,28 @@
    "url": "focus"
   },
   {
-   "alt": [],
-   "id": "1005010425880598",
-   "not_before": "2026-12-07T08:24:00+00:00",
+   "focus": true,
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "pick-1207c-1005010425880598",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c33f42F3"
+   "sid": "focus-2026-12-07-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-07-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-07-11",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3569,6 +3577,7 @@
   "ali-1005010406777380": "2026-11-29T11:31:00.278812+00:00",
   "ali-1005010413999288": "2026-11-28T18:31:04.233507+00:00",
   "ali-1005010425273195": "2026-11-17T11:31:42.914902+00:00",
+  "ali-1005010425880598": "2026-12-07T09:01:06.011458+00:00",
   "ali-1005010441102921": "2026-11-29T11:45:50.037990+00:00",
   "ali-1005010462727340": "2026-11-16T14:16:40.484488+00:00",
   "ali-1005010487272796": "2026-11-22T13:45:48.478789+00:00",
@@ -3773,8 +3782,8 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/fidget toy",
+  "pick",
   "pick",
   "pick"
  ],
@@ -3787,17 +3796,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "fashion",
   "home",
   "other",
   "kids",
   "fashion",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Mini Record Voice Activated Recorder Digital Recording Device Sound Professional Dictaphone Audio Micro Listen Small Player",
   "LED Digital Kitchen Timer For Cooking Shower Magnetic Electronic Digital Timer Smart Timer Mechanical Remind Alarm Kitchen Tool",
   "\u05e1\u05d8 LEGO Pok\u00e9mon 72153 \u05dc\u05de\u05d1\u05d5\u05d2\u05e8\u05d9\u05dd: \u05d5\u05e0\u05d5\u05d6\u05d0\u05d5\u05e8, \u05e6'\u05d0\u05e8\u05d9\u05d6\u05d0\u05e8\u05d3 \u05d5\u05d1\u05dc\u05e1\u05d8\u05d5\u05d9\u05d6",
   "Columbia Women's Fast Trek II Jacket",
@@ -3808,7 +3816,8 @@
   "Mighty Patch Hero Cosmetics Original Nighttime Acne Pimple Patches, 36 Ct",
   "Squishy Snowflake Ice Cubes Slow Rising Sensory Fidget Toy Soft Ice Cubes Stress Relief Squeeze Toy Hand Exercise Calming Tool",
   "Carhartt Men's Force Relaxed Fit Midweight Short-Sleeve Pocket T-Shirt",
-  "Reebok Womens Club C Double Revenge Platform Tennis Shoes for Women, Fashion Womens Sneakers"
+  "Reebok Womens Club C Double Revenge Platform Tennis Shoes for Women, Fashion Womens Sneakers",
+  "Baseus 10000mAh Power Bank 22.5W Built-In Dual USB-C Cable Thinner Fast Charging for iPhone 17 Pro Max Samsung S25 Xiaomi Poco"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
