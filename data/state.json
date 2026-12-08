@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 39
+  "2026-12-08": 40
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -169,6 +169,7 @@
   "B0FYFDD1WW": "2026-12-03T08:17:23.953609+00:00",
   "B0FYJ5NKQQ": "2026-12-04T14:48:58.261548+00:00",
   "B0G1279DC2": "2026-12-08T06:46:13.321941+00:00",
+  "B0G1VJ1537": "2026-12-08T20:46:06.595526+00:00",
   "B0G26TJLWV": "2026-11-29T14:31:08.774996+00:00",
   "B0G2MX1GKP": "2026-11-20T14:01:00.195959+00:00",
   "B0G479TFPY": "2026-12-07T11:01:16.109444+00:00",
@@ -445,7 +446,7 @@
   "coca-cola zero sugar": "2026-11-24T07:00:57.064104+00:00",
   "coffee knock box anti": "2026-11-22T08:45:48.488821+00:00",
   "coffee knock box espresso": "2026-11-25T11:30:55.449423+00:00",
-  "cole haan grand crosscourt": "2026-12-07T14:05:50.536002+00:00",
+  "cole haan grand crosscourt": "2026-12-08T20:46:06.595531+00:00",
   "cole haan grandpro ashland": "2026-12-07T17:45:54.265954+00:00",
   "color and shape matching": "2026-12-03T13:50:06.831997+00:00",
   "colorful liquid glass crystal": "2026-11-29T11:15:54.776178+00:00",
@@ -1953,7 +1954,7 @@
  "last_group_at": "2026-12-08T19:18:42.836275+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T16:22:43.376818+00:00",
- "last_post_at": "2026-12-08T20:31:56.301109+00:00",
+ "last_post_at": "2026-12-08T20:46:06.595231+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1971,7 +1972,7 @@
    "left": 4
   },
   "2026-12-08": {
-   "joined": 50,
+   "joined": 51,
    "left": 1
   }
  },
@@ -3133,14 +3134,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-08-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-08-21",
@@ -3290,6 +3283,7 @@
   "B0B3HTQ4YT": "2026-11-27T12:31:05.205673+00:00",
   "B0B4H6K6J7": "2026-12-06T09:31:14.956245+00:00",
   "B0B6B25BKW": "2026-11-20T14:01:00.195937+00:00",
+  "B0B6B6GD4G": "2026-12-08T20:46:06.538351+00:00",
   "B0B73XM8ZB": "2026-11-24T12:31:01.844488+00:00",
   "B0B7535QC3": "2026-11-16T11:31:03.776706+00:00",
   "B0B8B64PGC": "2026-12-04T07:31:07.748811+00:00",
@@ -4035,8 +4029,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/cat toys",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -4048,17 +4042,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "home",
   "fashion",
   "tech",
   "other",
   "pets",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "CENRR 98000PA Car Vacuum Cleaner Portable Wireless Cleaner Powerful Strong Suction Handheld Cleaning Machine for Home Appliance",
   "Reebok Womens Fleece Jacket - Full Zip Hooded Coat with Pockets, Midweight",
   "Casio A158WA Series | Unisex Digital Watch | Vintage | WR | 100 SEC Stop Watch | Daily Alarm | Regular Time Keeping: Hour, Minute, Second, PM, Date, Day | Led Light | 7 Yr Battery",
   "Pok\u00e9mon TCG: First Partner Illustration Collection\u2014Series 3",
@@ -4069,7 +4062,8 @@
   "8 Pairs Replacement Ear Tips Compatible with Soundcore P31i Earbuds",
   "Columbia Men\u2019s Hart Mountain II Half Zip",
   "Little Yellow Duck Pet Treat Dispenser Interactive Food Leaking Toy for Cats Dogs Training Slow Feeder Auto Feeder Pet Supplies",
-  "Herschel Unisex City Backpack, Huckleberry Diamond, Standard - 16L"
+  "Herschel Unisex City Backpack, Huckleberry Diamond, Standard - 16L",
+  "Cole Haan Men's Grand Crosscourt Traveler Sneaker"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4318,6 +4312,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136537
+ "since_ali": 2,
+ "tg_offset": 260136538
 }
