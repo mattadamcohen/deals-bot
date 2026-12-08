@@ -1,32 +1,5 @@
 [
  {
-  "asin": "B0DJWQ6KK5",
-  "title": "Levi's Women's Cinch Baggy",
-  "title_he": "ליווי'ס סינץ' באגי לנשים",
-  "price": "$64.29",
-  "was": "$84.95",
-  "discount": "24%",
-  "rating": "4.4",
-  "reviews": "743",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1940,
-  "image": "https://m.media-amazon.com/images/I/41VkQLYRKGL._AC_SL1000_.jpg",
-  "variant": 704,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-07T13:01:16.122467+00:00"
- },
- {
   "asin": "B09VMRZWX6",
   "title": "Nautica Men's Bifold Leather Wallet | RFID Blocking | ID Window | Card Slots | Organization | Durable | Stylish",
   "title_he": "ארנק עור Bifold לגברים Nautica | חסימת RFID | חלון זיהוי | חריצי כרטיסים | ארגון | עמיד | מְסוּגנָן",
@@ -1157,5 +1130,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-08T11:30:59.983118+00:00"
+ },
+ {
+  "asin": "B0B9BLJSJR",
+  "title": "Skechers Men's Summits High Range Slip-in",
+  "title_he": "Skechers Men's Summits High Range Slip-in",
+  "price": "$59.52",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "29,897",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1994,
+  "image": "https://m.media-amazon.com/images/I/811heiIizLL._AC_SL1500_.jpg",
+  "variant": 333,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1994,
+   1995
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/7e97aac8-9856-4202-8e38-dbf3a543e282/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-08T12:02:43.724587+00:00"
  }
 ]
