@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 19
+  "2026-12-08": 20
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -190,6 +190,7 @@
   "B0GJPGGQVS": "2026-12-01T08:15:54.893494+00:00",
   "B0GK125F3B": "2026-11-21T09:34:00.657935+00:00",
   "B0GK8GWZ86": "2026-11-18T05:34:41.618296+00:00",
+  "B0GKXKL4MS": "2026-12-08T13:01:13.729827+00:00",
   "B0GN4Y9MPY": "2026-11-30T10:01:35.586844+00:00",
   "B0GN56MFGM": "2026-12-03T09:46:10.612163+00:00",
   "B0GR2L13SV": "2026-11-30T12:05:04.311093+00:00",
@@ -447,6 +448,7 @@
   "columbia fire side reignited": "2026-12-04T14:48:58.261552+00:00",
   "columbia heavenly hooded jacket": "2026-11-30T07:01:47.401980+00:00",
   "columbia labyrinth loop ii": "2026-12-06T17:33:01.184328+00:00",
+  "columbia park sherpa pullover": "2026-12-08T13:01:13.729834+00:00",
   "columbia pfg bonehead lea": "2026-12-02T15:46:07.882543+00:00",
   "columbia pfg castback non": "2026-11-26T19:01:03.236953+00:00",
   "columbia powder lite ii": "2026-12-07T06:31:15.752155+00:00",
@@ -1113,7 +1115,6 @@
   "742752145:2026-12-06": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-12-03-20",
   "focus-brand-tech-2026-12-04-10",
   "focus-brand-tech-2026-12-04-15",
   "focus-brand-tech-2026-12-05-20",
@@ -1124,6 +1125,7 @@
   "focus-brand-tech-2026-12-07-15",
   "focus-brand-tech-2026-12-07-20",
   "focus-brand-tech-2026-12-08-10",
+  "focus-brand-tech-2026-12-08-15",
   "focus-kitchen-and-home-2026-11-29-16",
   "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
@@ -1919,7 +1921,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T09:34:59.282822+00:00",
- "last_post_at": "2026-12-08T12:46:42.402636+00:00",
+ "last_post_at": "2026-12-08T13:01:13.729459+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1937,7 +1939,7 @@
    "left": 4
   },
   "2026-12-08": {
-   "joined": 23,
+   "joined": 24,
    "left": 0
   }
  },
@@ -3015,15 +3017,6 @@
   },
   {
    "alt": [],
-   "id": "B0GKQSF8R1",
-   "not_before": "2026-12-08T13:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1208c-B0GKQSF8R1",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0GKQSF8R1?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "B09K3FWMPL",
    "not_before": "2026-12-08T14:30:00+00:00",
    "over_cap_ok": true,
@@ -3113,6 +3106,14 @@
    "sid": "pick-1208c-B09NCHWVKG",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B09NCHWVKG?tag=ilamazondeals-20"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-08-15",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3415,6 +3416,7 @@
   "B0GGQQ2NQ1": "2026-11-19T18:01:09.096594+00:00",
   "B0GHMKCNGZ": "2026-11-30T11:01:09.607776+00:00",
   "B0GHMZXX8Y": "2026-11-21T16:01:21.144762+00:00",
+  "B0GKQSF8R1": "2026-12-08T13:01:13.670296+00:00",
   "B0GMWYYRQL": "2026-11-28T14:31:38.998016+00:00",
   "B0GMY567VS": "2026-12-08T12:46:42.340217+00:00",
   "B0GN93PVYX": "2026-11-29T10:15:52.620945+00:00",
@@ -3969,7 +3971,7 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "aliexpress/building blocks set",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -3983,17 +3985,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "car",
   "fashion",
   "other",
   "home",
   "kids",
   "kids",
   "other",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "Fossil Men's Wallet, Wade Leather Bifold Wallet with Flip ID, Black",
   "USB Starry Sky Projector Night Light 360\u00b0 Adjustable Galaxy Atmosphere Lamp for Car Interior Home Bedroom Romantic Nightlight",
   "adidas Originals Women's Swift Run Shoes Sneaker",
   "Electric Water Guns For Adults Powerful Squirt Automatic Water Suction Water Blasters Summer Outdoor Beach Toy For Boys Kid Gift",
@@ -4004,7 +4005,8 @@
   "DIY Retro Electrical Appliances Furniture TV Computer Tape Walkman Play Game Consoles Radio Building Blocks Model Brick Set Toys",
   "1pc Curve Swerve Soccer Ball Magic Football Toy Great Gift Perfect For Outdoor Game Match Football Training Or Game",
   "Skechers Men's Summits High Range Slip-in",
-  "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket"
+  "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
+  "Columbia Women's Rose Park Sherpa Pullover"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4247,6 +4249,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
- "tg_offset": 260136506
+ "since_ali": 3,
+ "tg_offset": 260136507
 }
