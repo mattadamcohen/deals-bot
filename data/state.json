@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 24
+  "2026-12-08": 25
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -147,6 +147,7 @@
   "B0FDQ238DX": "2026-12-08T09:35:03.707031+00:00",
   "B0FDX9T6DF": "2026-11-26T10:45:57.114796+00:00",
   "B0FFJZLLXF": "2026-12-07T13:16:53.768404+00:00",
+  "B0FFN4R7DJ": "2026-12-08T15:02:21.768572+00:00",
   "B0FFTNDVLH": "2026-12-03T10:16:35.533754+00:00",
   "B0FG22LPQN": "2026-11-16T16:01:02.943620+00:00",
   "B0FH1MTM2X": "2026-12-06T11:31:27.480120+00:00",
@@ -1048,6 +1049,7 @@
   "usb rechargeable led flashlight": "2026-11-29T12:00:55.785651+00:00",
   "usb starry sky projector": "2026-12-08T07:54:30.748767+00:00",
   "uwant y carpet spot": "2026-12-02T10:05:35.329241+00:00",
+  "v charger for soundcore": "2026-12-08T15:02:21.768584+00:00",
   "v v outdoor string": "2026-12-01T14:31:05.513051+00:00",
   "vacuum cleaner toy electric": "2026-12-02T13:46:28.574302+00:00",
   "vacuum seal bags for": "2026-12-08T13:46:01.692163+00:00",
@@ -1928,7 +1930,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T09:34:59.282822+00:00",
- "last_post_at": "2026-12-08T14:31:00.650415+00:00",
+ "last_post_at": "2026-12-08T15:02:21.768122+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1946,7 +1948,7 @@
    "left": 4
   },
   "2026-12-08": {
-   "joined": 32,
+   "joined": 34,
    "left": 0
   }
  },
@@ -3091,14 +3093,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-08-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-08-14",
@@ -3110,6 +3104,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-08-16",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-08-17",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3375,6 +3377,7 @@
   "B0FDQ3PWCX": "2026-11-26T07:20:35.027759+00:00",
   "B0FDQDCM3F": "2026-12-08T09:35:03.683432+00:00",
   "B0FDX9T6DF": "2026-11-26T10:45:57.072313+00:00",
+  "B0FFN4R7DJ": "2026-12-08T15:02:21.673898+00:00",
   "B0FFN6NRTZ": "2026-11-30T08:02:15.816662+00:00",
   "B0FFTLNC5S": "2026-11-24T05:04:23.574396+00:00",
   "B0FG25KJLY": "2026-11-16T16:01:02.864687+00:00",
@@ -3987,17 +3990,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "other",
   "fashion",
   "other",
   "other",
   "home",
   "kids",
+  "tech",
   "tech"
  ],
  "recent_titles": [
-  "PRETTYGARDEN Women's Fall Oversized Holiday Sweaters",
   "Nike mens Sportswear Club Pullover HoodieHoodie",
   "YHKEMA Noise Cancelling Headphones for Kids, SNR 27dB Safety Noise Reduction Ear Muffs for Autism Sensory &Concentration Aid",
   "DIY Retro Electrical Appliances Furniture TV Computer Tape Walkman Play Game Consoles Radio Building Blocks Model Brick Set Toys",
@@ -4008,7 +4010,8 @@
   "GUESS Sarai Status Satchel",
   "Vacuum Seal Bags for Clothing Travel, Vacuum Bags for Travel, Wireless Pump",
   "YI 2K 3MP Cameras 2/4Pack Homekit IP Security Protection System with Night Vision for Office/Baby/Nanny/Pet Monitor Wifi CCTV",
-  "InnoView Portable Monitor 15.6\" 1080P for Laptop with Storage Bag, Built-in 90\u00b0 Adjustable Stand USB C HDMI Ultra-Slim Portable Laptop Monitor for MacBook Phone PS Xbox Switch"
+  "InnoView Portable Monitor 15.6\" 1080P for Laptop with Storage Bag, Built-in 90\u00b0 Adjustable Stand USB C HDMI Ultra-Slim Portable Laptop Monitor for MacBook Phone PS Xbox Switch",
+  "15V Charger for Soundcore Portable Speaker Replacement for Soundcore Rave Mini A3390 A3390Z11 AKA3390Z11 AK-A3390Z11 A3390H12 PartyCast Waterproof Bluetooth Speaker Charger Adapter"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4252,6 +4255,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 6,
- "tg_offset": 260136515
+ "since_ali": 7,
+ "tg_offset": 260136517
 }
