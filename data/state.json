@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 26
+  "2026-12-08": 27
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -53,7 +53,7 @@
   "B0C5TZ5DYT": "2026-11-26T19:01:03.236946+00:00",
   "B0C65V5FGJ": "2026-11-22T06:08:59.423262+00:00",
   "B0C8FKKDD3": "2026-12-08T05:01:49.050528+00:00",
-  "B0C9S3ZD41": "2026-11-23T08:01:13.266307+00:00",
+  "B0C9S3ZD41": "2026-12-08T16:01:13.440763+00:00",
   "B0CF2DP48G": "2026-12-06T18:30:57.974560+00:00",
   "B0CGD5TGFX": "2026-11-22T11:46:07.988429+00:00",
   "B0CGGQQWD3": "2026-11-16T12:46:27.821697+00:00",
@@ -895,7 +895,7 @@
   "reebok aniwa running shoes": "2026-11-27T14:01:09.304681+00:00",
   "reebok club c double": "2026-12-07T08:31:11.943957+00:00",
   "reebok court advance sneakers": "2026-11-26T07:01:06.810508+00:00",
-  "reebok fleece jacket": "2026-11-23T08:01:13.266313+00:00",
+  "reebok fleece jacket": "2026-12-08T16:01:13.440770+00:00",
   "reebok hooded puffer jacket": "2026-12-06T17:33:01.026425+00:00",
   "refrigerator storage box fridge": "2026-11-26T05:46:01.710083+00:00",
   "remote control air mouse": "2026-11-23T12:30:54.387393+00:00",
@@ -1124,7 +1124,6 @@
   "742752145:2026-12-06": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-12-04-15",
   "focus-brand-tech-2026-12-05-20",
   "focus-brand-tech-2026-12-06-10",
   "focus-brand-tech-2026-12-06-15",
@@ -1183,7 +1182,8 @@
   "focus-men-s-brand-fashion-2026-12-07-18",
   "focus-men-s-brand-fashion-2026-12-07-21",
   "focus-men-s-brand-fashion-2026-12-08-11",
-  "focus-men-s-brand-fashion-2026-12-08-12"
+  "focus-men-s-brand-fashion-2026-12-08-12",
+  "focus-men-s-brand-fashion-2026-12-08-18"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1930,7 +1930,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T09:34:59.282822+00:00",
- "last_post_at": "2026-12-08T15:32:27.866522+00:00",
+ "last_post_at": "2026-12-08T16:01:13.440396+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3010,15 +3010,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B0D96Q36G5",
-   "not_before": "2026-12-08T16:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1208c-B0D96Q36G5",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0D96Q36G5?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "B0H2JVZYZZ",
    "not_before": "2026-12-08T17:30:00+00:00",
    "over_cap_ok": true,
@@ -3151,6 +3142,14 @@
    "sid": "pick-1208e-1005010354816940",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c3uYcgTL"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-08-18",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3361,6 +3360,7 @@
   "B0D8FJVTBG": "2026-11-15T16:02:05.882080+00:00",
   "B0D8HYLBFS": "2026-11-19T05:30:57.561688+00:00",
   "B0D8JDPKKS": "2026-12-04T08:01:51.996241+00:00",
+  "B0D96Q36G5": "2026-12-08T16:01:13.401856+00:00",
   "B0D9RPX853": "2026-11-17T19:46:09.833335+00:00",
   "B0DBF65JYY": "2026-11-24T10:31:25.512658+00:00",
   "B0DBHG7DBP": "2026-11-29T15:30:53.127960+00:00",
@@ -4016,8 +4016,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/car vacuum cleaner"
+  "aliexpress/car vacuum cleaner",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -4028,17 +4028,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "other",
   "home",
   "kids",
   "tech",
   "tech",
-  "car"
+  "car",
+  "fashion"
  ],
  "recent_titles": [
-  "YHKEMA Noise Cancelling Headphones for Kids, SNR 27dB Safety Noise Reduction Ear Muffs for Autism Sensory &Concentration Aid",
   "DIY Retro Electrical Appliances Furniture TV Computer Tape Walkman Play Game Consoles Radio Building Blocks Model Brick Set Toys",
   "1pc Curve Swerve Soccer Ball Magic Football Toy Great Gift Perfect For Outdoor Game Match Football Training Or Game",
   "Skechers Men's Summits High Range Slip-in",
@@ -4049,7 +4048,8 @@
   "YI 2K 3MP Cameras 2/4Pack Homekit IP Security Protection System with Night Vision for Office/Baby/Nanny/Pet Monitor Wifi CCTV",
   "InnoView Portable Monitor 15.6\" 1080P for Laptop with Storage Bag, Built-in 90\u00b0 Adjustable Stand USB C HDMI Ultra-Slim Portable Laptop Monitor for MacBook Phone PS Xbox Switch",
   "15V Charger for Soundcore Portable Speaker Replacement for Soundcore Rave Mini A3390 A3390Z11 AKA3390Z11 AK-A3390Z11 A3390H12 PartyCast Waterproof Bluetooth Speaker Charger Adapter",
-  "CENRR 98000PA Car Vacuum Cleaner Portable Wireless Cleaner Powerful Strong Suction Handheld Cleaning Machine for Home Appliance"
+  "CENRR 98000PA Car Vacuum Cleaner Portable Wireless Cleaner Powerful Strong Suction Handheld Cleaning Machine for Home Appliance",
+  "Reebok Womens Fleece Jacket - Full Zip Hooded Coat with Pockets, Midweight"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4298,6 +4298,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136519
 }
