@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 7
+  "2026-12-08": 8
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -65,6 +65,7 @@
   "B0CLGS21T3": "2026-12-02T09:49:13.367010+00:00",
   "B0CLP7HXJ2": "2026-11-29T13:01:29.062788+00:00",
   "B0CPNRVGLV": "2026-12-03T12:01:36.771665+00:00",
+  "B0CQCY1L4N": "2026-12-08T07:31:12.495201+00:00",
   "B0CQR963W4": "2026-11-30T07:49:01.229428+00:00",
   "B0CS1ZBFXR": "2026-11-25T16:45:53.588873+00:00",
   "B0CTCKXB2P": "2026-11-26T20:45:51.242363+00:00",
@@ -550,7 +551,7 @@
   "for iphone pro max": "2026-11-15T17:09:36.727958+00:00",
   "for tineco floor one": "2026-11-29T13:30:51.966425+00:00",
   "fossil minimalist quartz stainless": "2026-12-07T16:05:40.739127+00:00",
-  "fossil wallet": "2026-12-01T11:01:51.819237+00:00",
+  "fossil wallet": "2026-12-08T07:31:12.495209+00:00",
   "fossil watch": "2026-12-06T09:31:15.016780+00:00",
   "frameo wifi digital picture": "2026-12-04T08:01:52.109431+00:00",
   "friends city street view": "2026-11-28T19:15:51.336331+00:00",
@@ -1905,7 +1906,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T05:20:46.736469+00:00",
- "last_post_at": "2026-12-08T07:06:18.233443+00:00",
+ "last_post_at": "2026-12-08T07:31:12.494858+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2983,7 +2984,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-08-9",
+   "sid": "focus-brand-fashion-2026-12-08-8",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3030,6 +3031,7 @@
   "B071158G68": "2026-12-02T18:16:53.866602+00:00",
   "B071NFVVNG": "2026-11-18T14:34:05.343668+00:00",
   "B0725WFLMB": "2026-11-16T05:34:38.325606+00:00",
+  "B072J2LJ97": "2026-12-08T07:31:12.408859+00:00",
   "B074PVTPBW": "2026-12-07T07:15:56.635155+00:00",
   "B077GQYDMY": "2026-12-08T05:01:49.027670+00:00",
   "B0785VXRX2": "2026-11-30T10:01:35.523248+00:00",
@@ -3844,17 +3846,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "sport",
   "fashion",
   "tech",
   "kids",
   "other",
   "fashion",
   "fashion",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "\u05d1\u05d9\u05ea \u05d4\u05d7\u05dc\u05d5\u05de\u05d5\u05ea \u05e9\u05dc \u05d1\u05e8\u05d1\u05d9 Barbie DreamHouse \u05de\u05d1\u05d9\u05ea Mattel",
   "Tuya 1080P WiFi Door Bell Camera Google Alexa Smart Life Video Peephole PIR Motion Detector Digital Door Viewer with Intercom",
   "POLO RALPH LAUREN Men's T-Shirt, 3-Pack, Classic Men's Cotton Crewneck Shirts, Moisture-Wicking, (Long, Big & Tall)",
   "Calvin Klein Microfiber 5-Pack Boxer Briefs",
@@ -3865,7 +3866,8 @@
   "Calvin Klein Men's Cotton Classics 5-Pack Undershirts",
   "Calvin Klein Women's Icon Sport Pocket 7/8 Leggings",
   "Champion Women's Powerblend Fleece Pullover Hoodie, C Logo",
-  "Dickies Mens Loose Fit Double Knee Work Pants"
+  "Dickies Mens Loose Fit Double Knee Work Pants",
+  "Fossil Men's Wallet, Wade Leather Bifold Wallet with Flip ID, Black"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4095,6 +4097,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 4,
+ "since_ali": 5,
  "tg_offset": 260136496
 }
