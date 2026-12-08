@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 9
+  "2026-12-08": 10
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -73,6 +73,7 @@
   "B0CTMVF911": "2026-12-08T05:20:56.074258+00:00",
   "B0CV232LPZ": "2026-11-30T18:06:26.634477+00:00",
   "B0CV64DHSH": "2026-12-07T06:31:15.752147+00:00",
+  "B0CWLNRM2W": "2026-12-08T08:13:23.900733+00:00",
   "B0CYGCLR96": "2026-11-21T15:00:57.312819+00:00",
   "B0CZGWS9MV": "2026-11-16T19:49:00.788634+00:00",
   "B0CZLLQN45": "2026-11-17T13:31:29.829628+00:00",
@@ -304,6 +305,7 @@
   "adidas essentials warm-up slim": "2026-11-27T11:01:26.144017+00:00",
   "adidas fifa world cup": "2026-12-04T11:15:53.384150+00:00",
   "adidas genuine originals durable": "2026-11-16T19:17:07.482572+00:00",
+  "adidas originals swift run": "2026-12-08T08:13:23.900741+00:00",
   "adidas runfalcon": "2026-11-23T07:31:21.099373+00:00",
   "adidas unisex- samba indoor": "2026-12-06T06:16:26.744030+00:00",
   "adjustable light up inline": "2026-11-22T09:45:59.095922+00:00",
@@ -1101,7 +1103,6 @@
   "742752145:2026-12-06": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-12-02-15",
   "focus-brand-tech-2026-12-02-20",
   "focus-brand-tech-2026-12-03-10",
   "focus-brand-tech-2026-12-03-15",
@@ -1115,6 +1116,7 @@
   "focus-brand-tech-2026-12-07-10",
   "focus-brand-tech-2026-12-07-15",
   "focus-brand-tech-2026-12-07-20",
+  "focus-brand-tech-2026-12-08-10",
   "focus-kitchen-and-home-2026-11-29-16",
   "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
@@ -1907,7 +1909,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T05:20:46.736469+00:00",
- "last_post_at": "2026-12-08T07:54:30.748413+00:00",
+ "last_post_at": "2026-12-08T08:13:23.900368+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1925,7 +1927,7 @@
    "left": 4
   },
   "2026-12-08": {
-   "joined": 13,
+   "joined": 14,
    "left": 0
   }
  },
@@ -2985,15 +2987,15 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-08-8",
+   "sid": "focus-brand-fashion-2026-12-08-9",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Brand fashion",
+   "id": "Brand tech",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-08-9",
+   "sid": "focus-brand-tech-2026-12-08-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3057,6 +3059,7 @@
   "B07GBV9RF9": "2026-12-07T19:34:42.597710+00:00",
   "B07GFPDQWB": "2026-11-29T16:01:30.075416+00:00",
   "B07GQ8J4QX": "2026-11-15T05:46:42.354565+00:00",
+  "B07HRRL5CD": "2026-12-08T08:13:23.867138+00:00",
   "B07KWSNTQR": "2026-11-24T12:02:22.351155+00:00",
   "B07L6Y2SGL": "2026-12-07T16:05:40.529942+00:00",
   "B07PBXXNCY": "2026-11-15T05:02:05.967654+00:00",
@@ -3856,17 +3859,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "tech",
   "kids",
   "other",
   "fashion",
   "fashion",
   "fashion",
   "fashion",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "POLO RALPH LAUREN Men's T-Shirt, 3-Pack, Classic Men's Cotton Crewneck Shirts, Moisture-Wicking, (Long, Big & Tall)",
   "Calvin Klein Microfiber 5-Pack Boxer Briefs",
   "TARKA Detachable Lantern Stand Adjustable Ultralight Light Tabletop Outdoor Portable Light Holder Camping Table Lamp Rack Access",
   "Levi's Men's 511 Slim Fit Jeans",
@@ -3877,7 +3879,8 @@
   "Champion Women's Powerblend Fleece Pullover Hoodie, C Logo",
   "Dickies Mens Loose Fit Double Knee Work Pants",
   "Fossil Men's Wallet, Wade Leather Bifold Wallet with Flip ID, Black",
-  "USB Starry Sky Projector Night Light 360\u00b0 Adjustable Galaxy Atmosphere Lamp for Car Interior Home Bedroom Romantic Nightlight"
+  "USB Starry Sky Projector Night Light 360\u00b0 Adjustable Galaxy Atmosphere Lamp for Car Interior Home Bedroom Romantic Nightlight",
+  "adidas Originals Women's Swift Run Shoes Sneaker"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4108,6 +4111,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 5,
- "tg_offset": 260136496
+ "since_ali": 6,
+ "tg_offset": 260136497
 }

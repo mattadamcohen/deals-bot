@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0CHFS9K14",
-  "title": "Samsung T9 Portable SSD 2TB, USB 3.2 Gen 2x2 External SSD, Up to 2,000 MB/s",
-  "title_he": "Samsung T9 SSD נייד 2TB, USB 3.2 Gen 2x2 SSD חיצוני, עד 2,000 MB/s",
-  "price": "$429.00",
-  "was": "$489.99",
-  "discount": "12%",
-  "rating": "4.6",
-  "reviews": "5,384",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1927,
-  "image": "https://m.media-amazon.com/images/I/71EESd1deTL._AC_SL1500_.jpg",
-  "variant": 120,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1927,
-   1928
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/8993d60d-611a-4c7a-b190-9b773a6e7acd/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-07T09:31:20.277322+00:00"
- },
- {
   "asin": "B0C3BP6RJ6",
   "title": "Splash Place SWIM GOGGLES with Fabric Strap - Adult & Kids Swim Goggles - PINKS & PURPLES",
   "title_he": "Splash Place SWIM GOGGLES עם רצועת בד - משקפי שחייה למבוגרים ולילדים - PINKS & PURPLES",
@@ -1161,5 +1131,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-08T07:54:30.746520+00:00"
+ },
+ {
+  "asin": "B07HRRL5CD",
+  "title": "adidas Originals Women's Swift Run Shoes Sneaker",
+  "title_he": "נעלי סניקרס של adidas Originals לנשים Swift Run",
+  "price": "$59.43",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "5,617",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1983,
+  "image": "https://m.media-amazon.com/images/I/51-aHNsX5VL._AC_SL1000_.jpg",
+  "variant": 110,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1983,
+   1984
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/f58c64d6-a74c-48da-872b-602111160ca4.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-08T08:13:23.897811+00:00"
  }
 ]
