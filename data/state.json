@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 25
+  "2026-12-08": 26
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -414,7 +414,7 @@
   "ceiling fan lamps speeds": "2026-11-23T19:30:56.109634+00:00",
   "celimax the vita a": "2026-11-22T15:19:53.179672+00:00",
   "cenrr handheld wireless car": "2026-11-20T05:30:55.605532+00:00",
-  "cenrr pa car vacuum": "2026-11-24T06:05:46.293966+00:00",
+  "cenrr pa car vacuum": "2026-12-08T15:32:27.866687+00:00",
   "cerave hydrating cleanser with": "2026-11-18T05:34:41.618305+00:00",
   "champion graphic short sleeve": "2026-12-02T10:31:39.650092+00:00",
   "champion powerblend fleece pullover": "2026-12-08T06:46:13.321948+00:00",
@@ -1930,7 +1930,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T09:34:59.282822+00:00",
- "last_post_at": "2026-12-08T15:02:21.768122+00:00",
+ "last_post_at": "2026-12-08T15:32:27.866522+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1949,7 +1949,7 @@
   },
   "2026-12-08": {
    "joined": 35,
-   "left": 0
+   "left": 1
   }
  },
  "next_category": 12,
@@ -3093,14 +3093,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-08-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-08-16",
@@ -3114,6 +3106,51 @@
    "sid": "focus-brand-fashion-2026-12-08-17",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "1005013531580352",
+   "not_before": "2026-12-08T17:45:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1208e-1005013531580352",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c35jdna5"
+  },
+  {
+   "alt": [],
+   "id": "1005012558485781",
+   "not_before": "2026-12-09T08:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1208e-1005012558485781",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c2xRSc9R"
+  },
+  {
+   "alt": [],
+   "id": "1005006860965680",
+   "not_before": "2026-12-09T14:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1208e-1005006860965680",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4o1U2hP"
+  },
+  {
+   "alt": [],
+   "id": "1005006754146514",
+   "not_before": "2026-12-10T08:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1208e-1005006754146514",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c312K42t"
+  },
+  {
+   "alt": [],
+   "id": "1005010354816940",
+   "not_before": "2026-12-10T12:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1208e-1005010354816940",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3uYcgTL"
   }
  ],
  "posted": {
@@ -3817,6 +3854,7 @@
   "ali-1005011894393698": "2026-11-28T15:15:52.612856+00:00",
   "ali-1005011904255432": "2026-11-20T08:00:54.303809+00:00",
   "ali-1005011905609527": "2026-11-20T16:01:03.750781+00:00",
+  "ali-1005011939901900": "2026-12-08T15:32:27.822342+00:00",
   "ali-1005011940311028": "2026-11-20T14:30:56.228386+00:00",
   "ali-1005011971017841": "2026-11-21T06:31:24.886780+00:00",
   "ali-1005011990816267": "2026-12-07T18:01:11.003215+00:00",
@@ -3979,7 +4017,7 @@
   "pick",
   "pick",
   "pick",
-  "pick"
+  "aliexpress/car vacuum cleaner"
  ],
  "recent_groups": [
   "beauty",
@@ -3990,17 +4028,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "fashion",
   "other",
   "other",
   "home",
   "kids",
   "tech",
-  "tech"
+  "tech",
+  "car"
  ],
  "recent_titles": [
-  "Nike mens Sportswear Club Pullover HoodieHoodie",
   "YHKEMA Noise Cancelling Headphones for Kids, SNR 27dB Safety Noise Reduction Ear Muffs for Autism Sensory &Concentration Aid",
   "DIY Retro Electrical Appliances Furniture TV Computer Tape Walkman Play Game Consoles Radio Building Blocks Model Brick Set Toys",
   "1pc Curve Swerve Soccer Ball Magic Football Toy Great Gift Perfect For Outdoor Game Match Football Training Or Game",
@@ -4011,7 +4048,8 @@
   "Vacuum Seal Bags for Clothing Travel, Vacuum Bags for Travel, Wireless Pump",
   "YI 2K 3MP Cameras 2/4Pack Homekit IP Security Protection System with Night Vision for Office/Baby/Nanny/Pet Monitor Wifi CCTV",
   "InnoView Portable Monitor 15.6\" 1080P for Laptop with Storage Bag, Built-in 90\u00b0 Adjustable Stand USB C HDMI Ultra-Slim Portable Laptop Monitor for MacBook Phone PS Xbox Switch",
-  "15V Charger for Soundcore Portable Speaker Replacement for Soundcore Rave Mini A3390 A3390Z11 AKA3390Z11 AK-A3390Z11 A3390H12 PartyCast Waterproof Bluetooth Speaker Charger Adapter"
+  "15V Charger for Soundcore Portable Speaker Replacement for Soundcore Rave Mini A3390 A3390Z11 AKA3390Z11 AK-A3390Z11 A3390H12 PartyCast Waterproof Bluetooth Speaker Charger Adapter",
+  "CENRR 98000PA Car Vacuum Cleaner Portable Wireless Cleaner Powerful Strong Suction Handheld Cleaning Machine for Home Appliance"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4183,6 +4221,11 @@
   "pick-1208c-B0GKQSF8R1",
   "pick-1208c-B0H2JVZYZZ",
   "pick-1208d-B0GJS1GZB9",
+  "pick-1208e-1005006754146514",
+  "pick-1208e-1005006860965680",
+  "pick-1208e-1005010354816940",
+  "pick-1208e-1005012558485781",
+  "pick-1208e-1005013531580352",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -4255,6 +4298,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 7,
- "tg_offset": 260136518
+ "since_ali": 0,
+ "tg_offset": 260136519
 }
