@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 4
+  "2026-12-08": 5
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -212,6 +212,7 @@
   "B0GZ4X49K9": "2026-12-01T07:01:48.640790+00:00",
   "B0GZ4ZDWSC": "2026-12-01T15:01:31.462592+00:00",
   "B0GZ4ZGGS9": "2026-12-05T19:46:20.420243+00:00",
+  "B0GZWX5GNW": "2026-12-08T06:31:15.043037+00:00",
   "B0GZWZ5T1Z": "2026-12-02T07:16:41.815652+00:00",
   "B0H1PZ86FB": "2026-12-07T06:01:08.222150+00:00",
   "B0H1RDP1NS": "2026-11-20T17:31:34.862461+00:00",
@@ -376,6 +377,7 @@
   "calvin klein cotton classics": "2026-12-08T06:05:55.444419+00:00",
   "calvin klein floral knit": "2026-12-03T06:16:12.052030+00:00",
   "calvin klein high rise": "2026-12-01T18:01:47.174122+00:00",
+  "calvin klein icon sport": "2026-12-08T06:31:15.043044+00:00",
   "calvin klein microfiber pack": "2026-12-07T20:01:09.670264+00:00",
   "calvin klein monogram logo": "2026-12-02T11:16:19.358439+00:00",
   "calvin klein performance logo": "2026-12-03T20:46:04.591094+00:00",
@@ -1901,7 +1903,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T05:20:46.736469+00:00",
- "last_post_at": "2026-12-08T06:05:55.444113+00:00",
+ "last_post_at": "2026-12-08T06:31:15.042678+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3280,6 +3282,7 @@
   "B0GWRR3V9R": "2026-12-05T17:01:05.913081+00:00",
   "B0GYRPLKQ9": "2026-11-22T09:45:59.050772+00:00",
   "B0GZ4PN8BP": "2026-11-29T15:46:11.502597+00:00",
+  "B0GZWXCKHQ": "2026-12-08T06:31:14.940676+00:00",
   "B0GZWZH2L8": "2026-11-23T06:00:58.822817+00:00",
   "B0GZX9VZTZ": "2026-12-02T07:16:41.780017+00:00",
   "B0GZYMJTJH": "2026-11-20T16:34:31.134246+00:00",
@@ -3815,9 +3818,9 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "videogames/402053011",
   "aliexpress/fidget toy",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -3829,17 +3832,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "other",
   "sport",
   "fashion",
   "tech",
   "kids",
-  "other"
+  "other",
+  "fashion"
  ],
  "recent_titles": [
-  "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream",
   "Cole Haan Men's Grandpro Ashland Stitchlite Sneaker",
   "Night Light with Twilight Sensor, 5 Brightness Levels, ON/OFF/AUTO Lighting Mode, 3000K Warm White Children's Night Light",
   "\u05d1\u05d9\u05ea \u05d4\u05d7\u05dc\u05d5\u05de\u05d5\u05ea \u05e9\u05dc \u05d1\u05e8\u05d1\u05d9 Barbie DreamHouse \u05de\u05d1\u05d9\u05ea Mattel",
@@ -3850,7 +3852,8 @@
   "Levi's Men's 511 Slim Fit Jeans",
   "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series",
   "Fidget Pad Retro Classic Fidget Controller Handheld Fidget Game Controller Fun Fidget Pad Packs Classic Fidget Toys",
-  "Calvin Klein Men's Cotton Classics 5-Pack Undershirts"
+  "Calvin Klein Men's Cotton Classics 5-Pack Undershirts",
+  "Calvin Klein Women's Icon Sport Pocket 7/8 Leggings"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4080,6 +4083,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260136495
 }
