@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 6
+  "2026-12-08": 7
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -191,7 +191,7 @@
   "B0GN56MFGM": "2026-12-03T09:46:10.612163+00:00",
   "B0GR2L13SV": "2026-11-30T12:05:04.311093+00:00",
   "B0GR4GWXVW": "2026-12-02T16:46:46.805122+00:00",
-  "B0GR574X4L": "2026-11-25T19:46:12.926997+00:00",
+  "B0GR574X4L": "2026-12-08T07:06:18.233706+00:00",
   "B0GS1X69LD": "2026-12-02T14:45:51.490985+00:00",
   "B0GTY387C2": "2026-11-26T07:01:06.810501+00:00",
   "B0GVL5W1BZ": "2026-12-03T09:20:03.957792+00:00",
@@ -476,7 +476,7 @@
   "ddpai dash cam n": "2026-11-22T07:45:46.251648+00:00",
   "denokin portable espresso coffee": "2026-11-21T06:01:01.176222+00:00",
   "dewalt wireless brushless high-power": "2026-11-29T20:31:02.589218+00:00",
-  "dickies loose fit double": "2026-11-25T19:46:12.927002+00:00",
+  "dickies loose fit double": "2026-12-08T07:06:18.233712+00:00",
   "dickies original work pants": "2026-12-02T15:31:24.920121+00:00",
   "diesel double down silicone": "2026-11-30T09:01:02.054858+00:00",
   "digital camera p vedio": "2026-11-25T14:30:58.408646+00:00",
@@ -1905,7 +1905,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T05:20:46.736469+00:00",
- "last_post_at": "2026-12-08T06:46:13.321618+00:00",
+ "last_post_at": "2026-12-08T07:06:18.233443+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2978,7 +2978,16 @@
   "B0HLL8FK69": "2026-12-08T05:18:34.664177+00:00",
   "B0HMVWJF3S": "2026-11-26T12:02:28.056150+00:00"
  },
- "pick_queue": [],
+ "pick_queue": [
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-08-9",
+   "store": "amazon_focus",
+   "url": "focus"
+  }
+ ],
  "posted": {
   "9124131717": "2026-12-07T12:31:06.967016+00:00",
   "B000820YAQ": "2026-12-07T16:05:40.739137+00:00",
@@ -3174,7 +3183,7 @@
   "B0D1XLNWP2": "2026-11-27T13:01:55.177613+00:00",
   "B0D2TPRBSF": "2026-11-30T07:30:54.482432+00:00",
   "B0D2ZWXRT7": "2026-11-27T16:00:59.500528+00:00",
-  "B0D3692N4F": "2026-11-25T19:46:12.908778+00:00",
+  "B0D3692N4F": "2026-12-08T07:06:18.214723+00:00",
   "B0D36NXKTB": "2026-12-02T15:31:24.852154+00:00",
   "B0D4215HCX": "2026-11-26T11:01:02.567115+00:00",
   "B0D5ZN2YL8": "2026-11-29T14:31:08.774981+00:00",
@@ -3821,7 +3830,7 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "aliexpress/fidget toy",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -3835,17 +3844,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "other",
   "sport",
   "fashion",
   "tech",
   "kids",
   "other",
   "fashion",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "Night Light with Twilight Sensor, 5 Brightness Levels, ON/OFF/AUTO Lighting Mode, 3000K Warm White Children's Night Light",
   "\u05d1\u05d9\u05ea \u05d4\u05d7\u05dc\u05d5\u05de\u05d5\u05ea \u05e9\u05dc \u05d1\u05e8\u05d1\u05d9 Barbie DreamHouse \u05de\u05d1\u05d9\u05ea Mattel",
   "Tuya 1080P WiFi Door Bell Camera Google Alexa Smart Life Video Peephole PIR Motion Detector Digital Door Viewer with Intercom",
   "POLO RALPH LAUREN Men's T-Shirt, 3-Pack, Classic Men's Cotton Crewneck Shirts, Moisture-Wicking, (Long, Big & Tall)",
@@ -3856,7 +3864,8 @@
   "Fidget Pad Retro Classic Fidget Controller Handheld Fidget Game Controller Fun Fidget Pad Packs Classic Fidget Toys",
   "Calvin Klein Men's Cotton Classics 5-Pack Undershirts",
   "Calvin Klein Women's Icon Sport Pocket 7/8 Leggings",
-  "Champion Women's Powerblend Fleece Pullover Hoodie, C Logo"
+  "Champion Women's Powerblend Fleece Pullover Hoodie, C Logo",
+  "Dickies Mens Loose Fit Double Knee Work Pants"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4086,6 +4095,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 4,
  "tg_offset": 260136496
 }
