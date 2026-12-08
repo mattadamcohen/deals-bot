@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 37
+  "2026-12-08": 38
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -718,6 +718,7 @@
   "lillusory cardigan for women": "2026-11-17T11:00:52.057190+00:00",
   "lisen retractable car charger": "2026-11-26T11:01:02.608207+00:00",
   "lithium electric drill electric": "2026-12-02T13:16:54.116880+00:00",
+  "little duck pet treat": "2026-12-08T20:16:20.647377+00:00",
   "lmetjma stainless steel frying": "2026-11-27T08:45:54.584416+00:00",
   "logitech g hero master": "2026-11-28T20:45:52.012326+00:00",
   "logitech g lightspeed wireless": "2026-12-07T15:31:27.096616+00:00",
@@ -1950,7 +1951,7 @@
  "last_group_at": "2026-12-08T19:18:42.836275+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T16:22:43.376818+00:00",
- "last_post_at": "2026-12-08T19:18:42.835512+00:00",
+ "last_post_at": "2026-12-08T20:16:20.647140+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3130,14 +3131,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-08-19",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-08-20",
@@ -3157,6 +3150,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-08-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-08-22",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3966,6 +3967,7 @@
   "ali-1005013261781803": "2026-11-21T18:00:54.788125+00:00",
   "ali-1005013263515383": "2026-12-03T11:30:58.119948+00:00",
   "ali-1005013265794936": "2026-11-26T15:30:55.930355+00:00",
+  "ali-1005013266218211": "2026-12-08T20:16:20.579681+00:00",
   "ali-1005013266302236": "2026-11-29T08:16:12.959097+00:00",
   "ali-1005013275842131": "2026-12-03T15:15:53.517824+00:00",
   "ali-1005013277989107": "2026-11-24T14:01:02.990771+00:00",
@@ -4037,10 +4039,10 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "aliexpress/tool bag",
   "pick",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/cat toys"
  ],
  "recent_groups": [
   "beauty",
@@ -4051,17 +4053,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "tech",
   "fashion",
   "home",
   "fashion",
   "tech",
-  "other"
+  "other",
+  "pets"
  ],
  "recent_titles": [
-  "InnoView Portable Monitor 15.6\" 1080P for Laptop with Storage Bag, Built-in 90\u00b0 Adjustable Stand USB C HDMI Ultra-Slim Portable Laptop Monitor for MacBook Phone PS Xbox Switch",
   "15V Charger for Soundcore Portable Speaker Replacement for Soundcore Rave Mini A3390 A3390Z11 AKA3390Z11 AK-A3390Z11 A3390H12 PartyCast Waterproof Bluetooth Speaker Charger Adapter",
   "CENRR 98000PA Car Vacuum Cleaner Portable Wireless Cleaner Powerful Strong Suction Handheld Cleaning Machine for Home Appliance",
   "Reebok Womens Fleece Jacket - Full Zip Hooded Coat with Pockets, Midweight",
@@ -4072,7 +4073,8 @@
   "3 in 1 Router Milling Groove Bracket, Radius Router Circle Cutting Jig,Aluminum Cabinet Hardware Jig for Woodworking",
   "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
   "8 Pairs Replacement Ear Tips Compatible with Soundcore P31i Earbuds",
-  "Columbia Men\u2019s Hart Mountain II Half Zip"
+  "Columbia Men\u2019s Hart Mountain II Half Zip",
+  "Little Yellow Duck Pet Treat Dispenser Interactive Food Leaking Toy for Cats Dogs Training Slow Feeder Auto Feeder Pet Supplies"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4321,6 +4323,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 0,
  "tg_offset": 260136537
 }
