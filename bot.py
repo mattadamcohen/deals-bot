@@ -1869,17 +1869,28 @@ def numbered_photo(photo, n):
     return buf.getvalue()
 
 
+def group_due(cfg, state, local):
+    """True when a group-post slot (config group_posts.hours, Israel time) has started and hasn't been filled yet.
+    A missed slot is made up later the same day, at least min_gap_hours after the previous group post."""
+    today = local.date().isoformat()
+    slots = sum(local.hour >= h for h in cfg.get("hours") or [cfg.get("hour", 19)])
+    sent = state.get("group_sent", {}).get(today, 0)
+    if sent >= slots or state.get("group_tries", {}).get(today, 0) >= cfg.get("max_tries_per_slot", 3) * slots:
+        return False
+    last = state.get("last_group_at")
+    return not last or (local - datetime.fromisoformat(last)).total_seconds() >= cfg.get("min_gap_hours", 2) * 3600
+
+
 def group_post(state, test=False, force=False):
-    """Once a day: 3 items from one category (men's jackets, jeans, sneakers, tech...) in one album, numbered photos,
-    one caption with a link per item (Matt, Dec 6). The category rotates daily. test=True sends to Matt only."""
+    """Twice a day (config "hours", Matt, Dec 8): 3 items from one category (men's jackets, jeans, sneakers, tech...) in one album, numbered photos,
+    one caption with a link per item (Matt, Dec 6). The category rotates every post. test=True sends to Matt only."""
     cfg = CONFIG.get("group_posts") or {}
     rot = cfg.get("rotation") or []
     if not rot or (not cfg.get("enabled", True) and not test):
         return False
     today = israel_now().date().isoformat()
     tries = state.get("group_tries", {}).get(today, 0)
-    if not force and (israel_now().hour < cfg.get("hour", 19) or state.get("last_group_day") == today
-                      or tries >= cfg.get("max_tries_per_day", 3)):
+    if not force and not group_due(cfg, state, israel_now()):
         return False
     amz = amazon_israel(state)
     if not amz:
@@ -1928,7 +1939,8 @@ def group_post(state, test=False, force=False):
     if not send_group(state, g, found, test):
         return False
     if not test and not OWNER_TEST:
-        state["last_group_day"] = today
+        state["group_sent"] = {today: state.get("group_sent", {}).get(today, 0) + 1}
+        state["last_group_at"] = now().isoformat()
         state["group_idx"] = idx + 1
     return True
 
@@ -2412,7 +2424,7 @@ def main():
                                                       "over_cap_ok": True, "sid": sid, "focus": True})
             fdone.add(sid)
     state["focus_done"] = sorted(fdone)[-60:]
-    # the daily group post goes out at its hour even when Matt's picks are waiting (it's only once a day)
+    # group posts go out at their hours even when Matt's picks are waiting (only twice a day)
     if due is True and not targeted and not OWNER_TEST and (manual_group_post(state) or group_post(state)):
         save_state(state)
         return
