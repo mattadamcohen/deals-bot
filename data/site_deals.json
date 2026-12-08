@@ -1,5 +1,49 @@
 [
 {
+"id": "B08JQLTHYF",
+"store": "amazon",
+"theme": "other",
+"title_he": "סוודר קפוצ'ון סוודר לגברים של Nike Sportswear Club",
+"title_en": "Nike mens Sportswear Club Pullover HoodieHoodie",
+"price": "$39.99",
+"was": "$44.95",
+"discount": "11%",
+"rating": "4.7",
+"reviews": "1,929",
+"sold": "",
+"pop": 1929.0,
+"img": "https://m.media-amazon.com/images/I/51CKqdZG8kL._AC_SL1000_.jpg",
+"link": "https://www.amazon.com/dp/B08JQLTHYF?tag=ilamazondeals-20",
+"posted_at": "2026-12-08T10:01:30.521686+00:00",
+"il": false,
+"msg": [
+1989
+]
+},
+{
+"id": "B0FDQDCM3F",
+"store": "amazon",
+"theme": "fashion",
+"title_he": "סוודרי חג אוברסייז לנשים סתיו PRETTYGARDEN",
+"title_en": "PRETTYGARDEN Women's Fall Oversized Holiday Sweaters",
+"price": "$26.99",
+"was": "$40.99",
+"discount": "34%",
+"rating": "4.3",
+"reviews": "508",
+"sold": "",
+"pop": 508.0,
+"img": "https://m.media-amazon.com/images/I/81j3NiGMv7L._AC_SL1500_.jpg",
+"link": "https://www.amazon.com/dp/B0FDQDCM3F?tag=ilamazondeals-20",
+"posted_at": "2026-12-08T09:35:03.704878+00:00",
+"il": false,
+"msg": [
+1987,
+1987,
+1988
+]
+},
+{
 "id": "ali-1005009123004967",
 "store": "aliexpress",
 "theme": "car",
