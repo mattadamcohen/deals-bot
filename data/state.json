@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 8
+  "2026-12-08": 9
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1028,6 +1028,7 @@
   "under armour tech textured": "2026-11-30T07:30:54.520143+00:00",
   "uno pokemon board game": "2026-11-19T17:30:51.560155+00:00",
   "usb rechargeable led flashlight": "2026-11-29T12:00:55.785651+00:00",
+  "usb starry sky projector": "2026-12-08T07:54:30.748767+00:00",
   "uwant y carpet spot": "2026-12-02T10:05:35.329241+00:00",
   "v v outdoor string": "2026-12-01T14:31:05.513051+00:00",
   "vacuum cleaner toy electric": "2026-12-02T13:46:28.574302+00:00",
@@ -1906,7 +1907,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T05:20:46.736469+00:00",
- "last_post_at": "2026-12-08T07:31:12.494858+00:00",
+ "last_post_at": "2026-12-08T07:54:30.748413+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2987,6 +2988,14 @@
    "sid": "focus-brand-fashion-2026-12-08-8",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-08-9",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3730,6 +3739,7 @@
   "ali-1005012756822033": "2026-11-21T19:30:55.863912+00:00",
   "ali-1005012774641418": "2026-11-29T14:45:47.445824+00:00",
   "ali-1005012794571643": "2026-12-06T19:01:05.273762+00:00",
+  "ali-1005012862911147": "2026-12-08T07:54:30.725822+00:00",
   "ali-1005012863295710": "2026-11-21T15:30:50.640872+00:00",
   "ali-1005012873002832": "2026-11-25T12:31:06.008110+00:00",
   "ali-1005012880721722": "2026-12-04T06:30:52.305091+00:00",
@@ -3846,17 +3856,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "kids",
   "other",
   "fashion",
   "fashion",
   "fashion",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Tuya 1080P WiFi Door Bell Camera Google Alexa Smart Life Video Peephole PIR Motion Detector Digital Door Viewer with Intercom",
   "POLO RALPH LAUREN Men's T-Shirt, 3-Pack, Classic Men's Cotton Crewneck Shirts, Moisture-Wicking, (Long, Big & Tall)",
   "Calvin Klein Microfiber 5-Pack Boxer Briefs",
   "TARKA Detachable Lantern Stand Adjustable Ultralight Light Tabletop Outdoor Portable Light Holder Camping Table Lamp Rack Access",
@@ -3867,7 +3876,8 @@
   "Calvin Klein Women's Icon Sport Pocket 7/8 Leggings",
   "Champion Women's Powerblend Fleece Pullover Hoodie, C Logo",
   "Dickies Mens Loose Fit Double Knee Work Pants",
-  "Fossil Men's Wallet, Wade Leather Bifold Wallet with Flip ID, Black"
+  "Fossil Men's Wallet, Wade Leather Bifold Wallet with Flip ID, Black",
+  "USB Starry Sky Projector Night Light 360\u00b0 Adjustable Galaxy Atmosphere Lamp for Car Interior Home Bedroom Romantic Nightlight"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4025,6 +4035,7 @@
   "pick-1207e-1005007476752514",
   "pick-1207f-B07GBV9RF9",
   "pick-1207f-B0FV296SWD",
+  "pick-1208-1005012862911147",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
