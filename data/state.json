@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 32
+  "2026-12-08": 33
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -911,6 +911,7 @@
   "rice washer strainer bowl": "2026-11-26T17:45:56.827419+00:00",
   "rolling laptop tripod stand": "2026-11-16T16:31:05.157723+00:00",
   "roofpax waterless car wash": "2026-12-06T13:01:09.308418+00:00",
+  "router milling groove bracket": "2026-12-08T18:16:55.100741+00:00",
   "running hydration vest for": "2026-11-15T20:15:52.324385+00:00",
   "safer home flying insect": "2026-11-21T11:30:57.493045+00:00",
   "salon hair dryer w": "2026-11-27T06:15:45.631030+00:00",
@@ -1941,7 +1942,7 @@
  "last_group_at": "2026-12-08T17:08:36.511868+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T16:22:43.376818+00:00",
- "last_post_at": "2026-12-08T18:01:41.675001+00:00",
+ "last_post_at": "2026-12-08T18:16:55.100552+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3130,14 +3131,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-08-19",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-08-20",
@@ -3881,6 +3874,7 @@
   "ali-1005012108230715": "2026-11-27T09:01:07.069090+00:00",
   "ali-1005012126115972": "2026-11-27T10:05:43.829713+00:00",
   "ali-1005012150674127": "2026-12-02T12:16:47.617427+00:00",
+  "ali-1005012163432487": "2026-12-08T18:16:55.024386+00:00",
   "ali-1005012172793474": "2026-11-26T06:15:58.935965+00:00",
   "ali-1005012172855197": "2026-11-29T05:31:05.238341+00:00",
   "ali-1005012218229628": "2026-12-07T07:45:54.791101+00:00",
@@ -4025,7 +4019,7 @@
   "pick",
   "pick",
   "pick",
-  "pick"
+  "aliexpress/tool bag"
  ],
  "recent_groups": [
   "beauty",
@@ -4037,16 +4031,15 @@
  ],
  "recent_themes": [
   "tech",
-  "tech",
   "car",
   "fashion",
   "fashion",
   "other",
   "tech",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "Columbia Women's Rose Park Sherpa Pullover",
   "GUESS Sarai Status Satchel",
   "Vacuum Seal Bags for Clothing Travel, Vacuum Bags for Travel, Wireless Pump",
   "YI 2K 3MP Cameras 2/4Pack Homekit IP Security Protection System with Night Vision for Office/Baby/Nanny/Pet Monitor Wifi CCTV",
@@ -4057,7 +4050,8 @@
   "Casio A158WA Series | Unisex Digital Watch | Vintage | WR | 100 SEC Stop Watch | Daily Alarm | Regular Time Keeping: Hour, Minute, Second, PM, Date, Day | Led Light | 7 Yr Battery",
   "Pok\u00e9mon TCG: First Partner Illustration Collection\u2014Series 3",
   "Baseus Magnetic Power Bank Qi2 15W Wireless Charging 27W Wired with Built-In USB-C Cable Portable Lightweight Thin Power Bank",
-  "Tommy Hilfiger Men's Leather Orson RFID Bifold Wallet with Removable Passcase"
+  "Tommy Hilfiger Men's Leather Orson RFID Bifold Wallet with Removable Passcase",
+  "3 in 1 Router Milling Groove Bracket, Radius Router Circle Cutting Jig,Aluminum Cabinet Hardware Jig for Woodworking"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4306,6 +4300,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 4,
+ "since_ali": 0,
  "tg_offset": 260136531
 }
