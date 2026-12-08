@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 20
+  "2026-12-08": 21
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -138,6 +138,7 @@
   "B0F6V51BL4": "2026-11-17T16:01:58.139171+00:00",
   "B0F99PXPH6": "2026-11-26T18:33:59.350514+00:00",
   "B0F99ZZRJY": "2026-11-17T06:01:17.389965+00:00",
+  "B0F9NFNSGJ": "2026-12-08T13:16:08.368610+00:00",
   "B0F9T4SMR9": "2026-11-30T16:09:52.138419+00:00",
   "B0FBGPVQRL": "2026-11-17T11:00:52.057186+00:00",
   "B0FBLYMLPC": "2026-11-28T16:04:35.411116+00:00",
@@ -593,6 +594,7 @@
   "grace stella award winning": "2026-11-20T07:33:58.796727+00:00",
   "granny says cube storage": "2026-12-01T07:16:09.806657+00:00",
   "guess loven sneaker": "2026-11-28T16:04:35.411122+00:00",
+  "guess sarai status satchel": "2026-12-08T13:16:08.368618+00:00",
   "hair gem stamper kit": "2026-11-29T10:01:03.483728+00:00",
   "hanes beefy-t cotton crewneck": "2026-11-17T06:01:17.389969+00:00",
   "hanes undershirt crewneck pack": "2026-12-02T16:46:46.805126+00:00",
@@ -1921,7 +1923,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T09:34:59.282822+00:00",
- "last_post_at": "2026-12-08T13:01:13.729459+00:00",
+ "last_post_at": "2026-12-08T13:16:08.368160+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3001,14 +3003,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-08-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "coupon",
    "over_cap_ok": true,
    "sid": "coupon-deal-2026-12-08-14",
@@ -3365,6 +3359,7 @@
   "B0F6VKZ4FB": "2026-11-17T16:01:58.081078+00:00",
   "B0F7K6G16L": "2026-11-22T15:46:33.280623+00:00",
   "B0F7MJN497": "2026-12-06T12:01:14.741062+00:00",
+  "B0F9NFNSGJ": "2026-12-08T13:16:08.337467+00:00",
   "B0F9SW7V12": "2026-11-30T16:09:52.086965+00:00",
   "B0F9ZWSXW3": "2026-12-03T12:01:36.751903+00:00",
   "B0FBGR7Z6K": "2026-11-17T11:00:51.987332+00:00",
@@ -3985,17 +3980,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "home",
   "kids",
   "kids",
   "other",
   "fashion",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "USB Starry Sky Projector Night Light 360\u00b0 Adjustable Galaxy Atmosphere Lamp for Car Interior Home Bedroom Romantic Nightlight",
   "adidas Originals Women's Swift Run Shoes Sneaker",
   "Electric Water Guns For Adults Powerful Squirt Automatic Water Suction Water Blasters Summer Outdoor Beach Toy For Boys Kid Gift",
   "DDPAI Dash Cam N1 Dual Front & Rear Recording NightVIS 1296P Dash Cam Recorder Car DVR App Control",
@@ -4006,7 +4000,8 @@
   "1pc Curve Swerve Soccer Ball Magic Football Toy Great Gift Perfect For Outdoor Game Match Football Training Or Game",
   "Skechers Men's Summits High Range Slip-in",
   "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
-  "Columbia Women's Rose Park Sherpa Pullover"
+  "Columbia Women's Rose Park Sherpa Pullover",
+  "GUESS Sarai Status Satchel"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4249,6 +4244,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 4,
  "tg_offset": 260136507
 }
