@@ -4586,6 +4586,107 @@
       "over_cap_ok": true,
       "sid": "pick-1208b-1005013668472481",
       "not_before": "2026-12-08T11:20:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0GKQSF8R1",
+      "url": "https://www.amazon.com/dp/B0GKQSF8R1?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1208c-B0GKQSF8R1",
+      "not_before": "2026-12-08T13:00:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B09K3FWMPL",
+      "url": "https://www.amazon.com/dp/B09K3FWMPL?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1208c-B09K3FWMPL",
+      "not_before": "2026-12-08T14:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0D96Q36G5",
+      "url": "https://www.amazon.com/dp/B0D96Q36G5?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1208c-B0D96Q36G5",
+      "not_before": "2026-12-08T16:00:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0H2JVZYZZ",
+      "url": "https://www.amazon.com/dp/B0H2JVZYZZ?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1208c-B0H2JVZYZZ",
+      "not_before": "2026-12-08T17:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B07KFFVGZD",
+      "url": "https://www.amazon.com/dp/B07KFFVGZD?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1208c-B07KFFVGZD",
+      "not_before": "2026-12-08T19:00:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B08HVJQ2YP",
+      "url": "https://www.amazon.com/dp/B08HVJQ2YP?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1208c-B08HVJQ2YP",
+      "not_before": "2026-12-09T06:00:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0D3M316PC",
+      "url": "https://www.amazon.com/dp/B0D3M316PC?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1208c-B0D3M316PC",
+      "not_before": "2026-12-09T07:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0B785VC19",
+      "url": "https://www.amazon.com/dp/B0B785VC19?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1208c-B0B785VC19",
+      "not_before": "2026-12-09T09:00:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0GD6R7CFJ",
+      "url": "https://www.amazon.com/dp/B0GD6R7CFJ?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1208c-B0GD6R7CFJ",
+      "not_before": "2026-12-09T11:00:00+00:00",
+      "repost": true
+    },
+    {
+      "store": "amazon",
+      "id": "B0DK4MWMFP",
+      "url": "https://www.amazon.com/dp/B0DK4MWMFP?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1208c-B0DK4MWMFP",
+      "not_before": "2026-12-09T13:00:00+00:00",
+      "repost": true
+    },
+    {
+      "store": "amazon",
+      "id": "B09NCHWVKG",
+      "url": "https://www.amazon.com/dp/B09NCHWVKG?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1208c-B09NCHWVKG",
+      "not_before": "2026-12-09T15:00:00+00:00"
     }
   ],
   "giftbox_alternate": true,
