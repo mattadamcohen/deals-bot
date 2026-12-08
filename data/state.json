@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 5
+  "2026-12-08": 6
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -161,6 +161,7 @@
   "B0FY3SNNXH": "2026-12-07T08:31:11.943949+00:00",
   "B0FYFDD1WW": "2026-12-03T08:17:23.953609+00:00",
   "B0FYJ5NKQQ": "2026-12-04T14:48:58.261548+00:00",
+  "B0G1279DC2": "2026-12-08T06:46:13.321941+00:00",
   "B0G26TJLWV": "2026-11-29T14:31:08.774996+00:00",
   "B0G2MX1GKP": "2026-11-20T14:01:00.195959+00:00",
   "B0G479TFPY": "2026-12-07T11:01:16.109444+00:00",
@@ -405,6 +406,7 @@
   "cenrr pa car vacuum": "2026-11-24T06:05:46.293966+00:00",
   "cerave hydrating cleanser with": "2026-11-18T05:34:41.618305+00:00",
   "champion graphic short sleeve": "2026-12-02T10:31:39.650092+00:00",
+  "champion powerblend fleece pullover": "2026-12-08T06:46:13.321948+00:00",
   "champion powerblend hoodie": "2026-12-01T07:01:48.640797+00:00",
   "champion powerblend pullover hoodie": "2026-12-05T19:46:20.420248+00:00",
   "champion reverse weave arena": "2026-11-30T11:16:30.663656+00:00",
@@ -1903,7 +1905,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T05:20:46.736469+00:00",
- "last_post_at": "2026-12-08T06:31:15.042678+00:00",
+ "last_post_at": "2026-12-08T06:46:13.321618+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1921,7 +1923,7 @@
    "left": 4
   },
   "2026-12-08": {
-   "joined": 12,
+   "joined": 13,
    "left": 0
   }
  },
@@ -3295,6 +3297,7 @@
   "B0H4WF89N4": "2026-12-04T14:05:41.139578+00:00",
   "B0H4ZG39CY": "2026-11-17T09:01:31.172010+00:00",
   "B0H51TZRMM": "2026-11-30T05:04:35.665836+00:00",
+  "B0H6CK52DX": "2026-12-08T06:46:13.261422+00:00",
   "B0H6CT6NQX": "2026-12-01T07:01:48.615460+00:00",
   "B0H71RGBQ3": "2026-11-15T17:09:36.677208+00:00",
   "B0H75RQRZD": "2026-11-15T18:45:41.650155+00:00",
@@ -3818,8 +3821,8 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "videogames/402053011",
   "aliexpress/fidget toy",
+  "pick",
   "pick",
   "pick"
  ],
@@ -3832,17 +3835,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "sport",
   "fashion",
   "tech",
   "kids",
   "other",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "Cole Haan Men's Grandpro Ashland Stitchlite Sneaker",
   "Night Light with Twilight Sensor, 5 Brightness Levels, ON/OFF/AUTO Lighting Mode, 3000K Warm White Children's Night Light",
   "\u05d1\u05d9\u05ea \u05d4\u05d7\u05dc\u05d5\u05de\u05d5\u05ea \u05e9\u05dc \u05d1\u05e8\u05d1\u05d9 Barbie DreamHouse \u05de\u05d1\u05d9\u05ea Mattel",
   "Tuya 1080P WiFi Door Bell Camera Google Alexa Smart Life Video Peephole PIR Motion Detector Digital Door Viewer with Intercom",
@@ -3853,7 +3855,8 @@
   "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series",
   "Fidget Pad Retro Classic Fidget Controller Handheld Fidget Game Controller Fun Fidget Pad Packs Classic Fidget Toys",
   "Calvin Klein Men's Cotton Classics 5-Pack Undershirts",
-  "Calvin Klein Women's Icon Sport Pocket 7/8 Leggings"
+  "Calvin Klein Women's Icon Sport Pocket 7/8 Leggings",
+  "Champion Women's Powerblend Fleece Pullover Hoodie, C Logo"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4083,6 +4086,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
- "tg_offset": 260136495
+ "since_ali": 3,
+ "tg_offset": 260136496
 }
