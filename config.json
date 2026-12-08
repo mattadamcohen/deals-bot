@@ -5455,7 +5455,7 @@
   },
   "manual_reply": {
     "chat_id": "754199560",
-    "send": true,
+    "send": false,
     "count": 2,
     "intro_he": "🔎 היי הראל, מצאנו לך עוד שתי אפשרויות למגפי Rocky:",
     "items": [
