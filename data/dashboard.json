@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T11:41:30.968180+00:00",
+ "generated_at": "2026-12-08T13:33:27.492452+00:00",
  "telegram": {
-  "subscribers": 235,
+  "subscribers": 244,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -33,7 +33,7 @@
    },
    {
     "date": "2026-12-08",
-    "subs": 235
+    "subs": 244
    }
   ],
   "giveaway_entries": 99,
@@ -96,7 +96,7 @@
   "winner_chosen": true
  },
  "posts": {
-  "total": 829,
+  "total": 833,
   "by_day": [
    [
     "2026-11-14",
@@ -196,20 +196,20 @@
    ],
    [
     "2026-12-08",
-    14
+    18
    ]
   ],
   "by_store": {
-   "amazon": 326,
-   "aliexpress": 476,
+   "amazon": 327,
+   "aliexpress": 479,
    "ksp": 27
   },
   "by_theme": {
    "tech": 179,
    "fashion": 128,
-   "home": 124,
-   "other": 123,
-   "kids": 120,
+   "home": 125,
+   "other": 124,
+   "kids": 122,
    "kitchen": 55,
    "sport": 37,
    "beauty": 36,
@@ -223,13 +223,13 @@
   "posts": 85
  },
  "aliexpress": {
-  "items": 54,
-  "sales": 403.23,
-  "commission": 22.02,
+  "items": 55,
+  "sales": 409.33,
+  "commission": 22.44,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Payment Completed": 53,
+   "Payment Completed": 54,
    "Buyer Confirmed Receipt": 1,
    "Invalid": 2
   },
@@ -302,9 +302,9 @@
    ],
    [
     "2026-12-08",
-    1,
-    8.1,
-    0.56
+    2,
+    14.2,
+    0.98
    ]
   ],
   "orders": [
@@ -692,6 +692,13 @@
     "sale": 7.85,
     "commission": 0.54,
     "title": "Ourlife WiFi Mini Camera Smart Home Outdoor Security Camera "
+   },
+   {
+    "date": "2026-12-08",
+    "status": "Payment Completed",
+    "sale": 6.1,
+    "commission": 0.42,
+    "title": "Super Warm Winter Non-slip Floor Socks Women Men Snow Socks "
    },
    {
     "date": "2026-12-08",
