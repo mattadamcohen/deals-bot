@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 34
+  "2026-12-08": 35
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -249,6 +249,7 @@
   "B0H9VMB3HP": "2026-11-27T09:49:12.053517+00:00",
   "B0H9X49XZB": "2026-12-08T13:46:01.692157+00:00",
   "B0HBW3N3S9": "2026-11-22T15:19:53.179665+00:00",
+  "B0HBWQL5B4": "2026-12-08T18:46:22.060178+00:00",
   "B0HC85F8QC": "2026-11-27T14:01:09.304674+00:00",
   "B0HCPNP5BY": "2026-11-21T11:30:57.493041+00:00",
   "B0HCPY6B5V": "2026-11-17T15:04:45.301778+00:00",
@@ -846,6 +847,7 @@
   "oyifan men belt genuine": "2026-11-24T07:15:44.445286+00:00",
   "pack smart tag bluetooth": "2026-12-04T15:15:54.272248+00:00",
   "padel racket set of": "2026-12-05T17:30:56.330910+00:00",
+  "pairs replacement ear tips": "2026-12-08T18:46:22.060185+00:00",
   "paiviroku in- car jump": "2026-12-03T07:01:09.286824+00:00",
   "papers trays notebook stand": "2026-11-30T13:31:05.134081+00:00",
   "password cracking board game": "2026-11-29T12:45:53.540532+00:00",
@@ -1943,7 +1945,7 @@
  "last_group_at": "2026-12-08T17:08:36.511868+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T16:22:43.376818+00:00",
- "last_post_at": "2026-12-08T18:31:39.124221+00:00",
+ "last_post_at": "2026-12-08T18:46:22.059819+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1961,7 +1963,7 @@
    "left": 4
   },
   "2026-12-08": {
-   "joined": 45,
+   "joined": 46,
    "left": 1
   }
  },
@@ -3132,17 +3134,17 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-08-20",
+   "sid": "focus-2026-12-08-19",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "NeeDoh",
+   "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-2026-12-08-19",
+   "sid": "focus-brand-fashion-2026-12-08-20",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3492,6 +3494,7 @@
   "B0H87K51V4": "2026-11-21T18:31:42.592257+00:00",
   "B0H9XMRTKL": "2026-11-26T08:01:24.180465+00:00",
   "B0HB4ZPDF4": "2026-12-02T18:46:20.724172+00:00",
+  "B0HBWCCJDN": "2026-12-08T18:46:22.021175+00:00",
   "B0HCYX8QBJ": "2026-11-17T17:01:01.934936+00:00",
   "B0HDST6F85": "2026-11-24T17:49:35.675502+00:00",
   "B0HDYQXT81": "2026-11-23T08:15:54.267868+00:00",
@@ -4019,8 +4022,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/tool bag",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -4032,17 +4035,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "car",
   "fashion",
   "fashion",
   "other",
   "tech",
   "fashion",
   "home",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Vacuum Seal Bags for Clothing Travel, Vacuum Bags for Travel, Wireless Pump",
   "YI 2K 3MP Cameras 2/4Pack Homekit IP Security Protection System with Night Vision for Office/Baby/Nanny/Pet Monitor Wifi CCTV",
   "InnoView Portable Monitor 15.6\" 1080P for Laptop with Storage Bag, Built-in 90\u00b0 Adjustable Stand USB C HDMI Ultra-Slim Portable Laptop Monitor for MacBook Phone PS Xbox Switch",
   "15V Charger for Soundcore Portable Speaker Replacement for Soundcore Rave Mini A3390 A3390Z11 AKA3390Z11 AK-A3390Z11 A3390H12 PartyCast Waterproof Bluetooth Speaker Charger Adapter",
@@ -4053,7 +4055,8 @@
   "Baseus Magnetic Power Bank Qi2 15W Wireless Charging 27W Wired with Built-In USB-C Cable Portable Lightweight Thin Power Bank",
   "Tommy Hilfiger Men's Leather Orson RFID Bifold Wallet with Removable Passcase",
   "3 in 1 Router Milling Groove Bracket, Radius Router Circle Cutting Jig,Aluminum Cabinet Hardware Jig for Woodworking",
-  "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket"
+  "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
+  "8 Pairs Replacement Ear Tips Compatible with Soundcore P31i Earbuds"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4302,6 +4305,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136532
+ "since_ali": 2,
+ "tg_offset": 260136533
 }
