@@ -5343,7 +5343,7 @@
       19
     ],
     "min_gap_hours": 2,
-    "max_tries_per_slot": 3,
+    "max_tries_per_slot": 6,
     "rotation": [
       {
         "name": "Men's jackets",
@@ -5364,7 +5364,7 @@
         "need": "jacket|coat|parka|puffer|anorak|windbreaker",
         "avoid": "\\b(women'?s?|womens|ladies|girls?|boys?|kids?|toddler|baby|infant|youth|costume|dog|pet)\\b",
         "queries_per_run": 5,
-        "lookups": 16
+        "lookups": 24
       },
       {
         "name": "Tech",
@@ -5372,7 +5372,7 @@
         "title_he": "3 גאדג'טים של מותגים",
         "focus": "Brand tech",
         "queries_per_run": 5,
-        "lookups": 16
+        "lookups": 24
       },
       {
         "name": "Jeans",
@@ -5381,7 +5381,7 @@
         "focus": "Brand jeans",
         "need": "jean",
         "queries_per_run": 5,
-        "lookups": 16
+        "lookups": 24
       },
       {
         "name": "Kitchen and home",
@@ -5389,7 +5389,7 @@
         "title_he": "3 מוצרים מותגים למטבח ולבית",
         "focus": "Kitchen and home",
         "queries_per_run": 5,
-        "lookups": 16
+        "lookups": 24
       },
       {
         "name": "Sneakers",
@@ -5421,7 +5421,7 @@
         "need": "sneaker|shoe|trainer|runner|chuck|old skool|club c|574|530",
         "avoid": "\\b(kids?|boys?|girls?|toddler|baby|infant|little kid|big kid|youth|socks?|insoles?|laces?|slides?|sandals?)\\b",
         "queries_per_run": 5,
-        "lookups": 16
+        "lookups": 24
       },
       {
         "name": "Audio",
@@ -5449,7 +5449,7 @@
         "need": "speaker|earbud|headphone|earphone|soundbar",
         "avoid": "\\b(case|cover|replacement|ear ?tips?|cushions?|pads?|stand|mount|holder|cable)\\b",
         "queries_per_run": 5,
-        "lookups": 16
+        "lookups": 24
       }
     ]
   },
