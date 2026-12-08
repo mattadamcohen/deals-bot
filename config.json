@@ -5494,5 +5494,11 @@
       ],
       "not_before": "2026-12-07T16:00:00+00:00"
     }
-  ]
+  ],
+  "boost": {
+    "from": "2026-12-08T17:15:00+00:00",
+    "until": "2026-12-08T21:00:00+00:00",
+    "gap_minutes": 19,
+    "note": "Matt Dec 8: busier evening, ~19 min between posts (normally ~26)"
+  }
 }

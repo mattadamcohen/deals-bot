@@ -2224,6 +2224,17 @@ def post_due(state):
     if not (start <= local.hour < end):
         log(f"Outside posting hours ({start}:00-{end}:00 Israel), nothing to do")
         return False
+    boost = CONFIG.get("boost") or {}
+    if boost.get("from", "9") <= now().isoformat() < boost.get("until", "0"):
+        # Matt, Dec 8: busy evening, post every ~`gap_minutes` (an average: the trigger fires every 15 min)
+        gap = boost.get("gap_minutes", 19)
+        t0 = datetime.fromisoformat(boost["from"])
+        n = sum(1 for p in load_json(ROOT / "data" / "posts.json", []) if (p.get("posted_at") or "") >= boost["from"])
+        last = state.get("last_post_at")
+        since = (now() - datetime.fromisoformat(last)).total_seconds() / 60 if last else 1e9
+        expected = (now() - t0).total_seconds() / 60 / gap
+        log(f"  boost: {n} posts since {boost['from'][11:16]} UTC, ~{expected:.1f} due, last {since:.0f} min ago")
+        return since >= 12 and n < expected + 1
     per_day = CONFIG.get("posts_per_day", 20)
     nowi0, done0 = now().isoformat(), set(state.get("scheduled_picks_done", []))
     backlog = [x for x in state.get("pick_queue", []) if str(x.get("sid", "")).startswith("pick-") and x.get("not_before", "") <= nowi0] + \
