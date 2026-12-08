@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 15
+  "2026-12-08": 16
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -494,6 +494,7 @@
   "diy assemble mechanical marble": "2026-11-27T06:45:51.237321+00:00",
   "diy automatic doll machine": "2026-11-22T07:15:50.624225+00:00",
   "diy cartoon animal d": "2026-11-27T07:30:56.615418+00:00",
+  "diy retro electrical appliances": "2026-12-08T11:02:20.342935+00:00",
   "diy squishy making kit": "2026-12-05T17:45:50.794601+00:00",
   "dkny pants": "2026-12-04T11:31:01.987757+00:00",
   "dodot baby dry": "2026-11-28T14:43:04.654254+00:00",
@@ -1915,7 +1916,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T09:34:59.282822+00:00",
- "last_post_at": "2026-12-08T10:32:38.036543+00:00",
+ "last_post_at": "2026-12-08T11:02:20.342787+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2995,17 +2996,17 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "NeeDoh",
+   "id": "Men's brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-2026-12-08-11",
+   "sid": "focus-men-s-brand-fashion-2026-12-08-12",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
+   "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-08-12",
+   "sid": "focus-brand-fashion-2026-12-08-13",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3412,6 +3413,7 @@
   "ali-1005006965938517": "2026-12-02T14:01:11.043984+00:00",
   "ali-1005006966100985": "2026-11-27T06:01:05.385208+00:00",
   "ali-1005006966123998": "2026-11-18T08:01:06.593615+00:00",
+  "ali-1005006966176751": "2026-12-08T11:02:20.302524+00:00",
   "ali-1005006966484188": "2026-12-01T11:49:15.738785+00:00",
   "ali-1005006967218963": "2026-11-27T12:46:24.514504+00:00",
   "ali-1005006967315803": "2026-11-18T12:31:51.206916+00:00",
@@ -3860,10 +3862,10 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "aliexpress/dash cam",
   "fashion/1044456",
   "pick",
-  "aliexpress/kids headphones"
+  "aliexpress/kids headphones",
+  "aliexpress/building blocks set"
  ],
  "recent_groups": [
   "beauty",
@@ -3874,17 +3876,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "fashion",
   "kids",
   "car",
   "fashion",
   "other",
-  "home"
+  "home",
+  "kids"
  ],
  "recent_titles": [
-  "Calvin Klein Men's Cotton Classics 5-Pack Undershirts",
   "Calvin Klein Women's Icon Sport Pocket 7/8 Leggings",
   "Champion Women's Powerblend Fleece Pullover Hoodie, C Logo",
   "Dickies Mens Loose Fit Double Knee Work Pants",
@@ -3895,7 +3896,8 @@
   "DDPAI Dash Cam N1 Dual Front & Rear Recording NightVIS 1296P Dash Cam Recorder Car DVR App Control",
   "PRETTYGARDEN Women's Fall Oversized Holiday Sweaters",
   "Nike mens Sportswear Club Pullover HoodieHoodie",
-  "YHKEMA Noise Cancelling Headphones for Kids, SNR 27dB Safety Noise Reduction Ear Muffs for Autism Sensory &Concentration Aid"
+  "YHKEMA Noise Cancelling Headphones for Kids, SNR 27dB Safety Noise Reduction Ear Muffs for Autism Sensory &Concentration Aid",
+  "DIY Retro Electrical Appliances Furniture TV Computer Tape Walkman Play Game Consoles Radio Building Blocks Model Brick Set Toys"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
