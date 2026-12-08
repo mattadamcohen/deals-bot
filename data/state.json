@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 11
+  "2026-12-08": 12
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -476,7 +476,7 @@
   "d printer filament storage": "2026-12-01T13:15:49.167413+00:00",
   "d'addario ej d phosphor": "2026-11-15T06:33:10.994432+00:00",
   "dae cactus fruit in": "2026-12-02T05:19:26.047223+00:00",
-  "ddpai dash cam n": "2026-11-22T07:45:46.251648+00:00",
+  "ddpai dash cam n": "2026-12-08T09:07:13.146613+00:00",
   "denokin portable espresso coffee": "2026-11-21T06:01:01.176222+00:00",
   "dewalt wireless brushless high-power": "2026-11-29T20:31:02.589218+00:00",
   "dickies loose fit double": "2026-12-08T07:06:18.233712+00:00",
@@ -1104,8 +1104,6 @@
   "742752145:2026-12-06": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-12-02-20",
-  "focus-brand-tech-2026-12-03-10",
   "focus-brand-tech-2026-12-03-15",
   "focus-brand-tech-2026-12-03-20",
   "focus-brand-tech-2026-12-04-10",
@@ -1141,6 +1139,7 @@
   "focus-kitchen-and-home-2026-12-07-11",
   "focus-kitchen-and-home-2026-12-07-16",
   "focus-kitchen-and-home-2026-12-07-21",
+  "focus-kitchen-and-home-2026-12-08-11",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1163,7 +1162,8 @@
   "focus-men-s-brand-fashion-2026-12-07-11",
   "focus-men-s-brand-fashion-2026-12-07-12",
   "focus-men-s-brand-fashion-2026-12-07-18",
-  "focus-men-s-brand-fashion-2026-12-07-21"
+  "focus-men-s-brand-fashion-2026-12-07-21",
+  "focus-men-s-brand-fashion-2026-12-08-11"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1910,7 +1910,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T05:20:46.736469+00:00",
- "last_post_at": "2026-12-08T08:47:21.069189+00:00",
+ "last_post_at": "2026-12-08T09:07:13.146514+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2986,9 +2986,25 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-08-10",
+   "sid": "focus-2026-12-08-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-08-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-08-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3541,6 +3557,7 @@
   "ali-1005009093236884": "2026-12-02T07:01:12.727459+00:00",
   "ali-1005009114677161": "2026-12-01T14:46:22.717569+00:00",
   "ali-1005009120955798": "2026-11-17T05:31:18.582523+00:00",
+  "ali-1005009123004967": "2026-12-08T09:07:13.082452+00:00",
   "ali-1005009136525831": "2026-11-16T10:01:27.044925+00:00",
   "ali-1005009157516970": "2026-11-23T18:31:29.402197+00:00",
   "ali-1005009187146996": "2026-11-19T16:01:27.484878+00:00",
@@ -3841,8 +3858,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/kids toys"
+  "aliexpress/kids toys",
+  "aliexpress/dash cam"
  ],
  "recent_groups": [
   "home-garden",
@@ -3853,17 +3870,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "other",
   "fashion",
   "fashion",
   "fashion",
   "fashion",
   "tech",
   "fashion",
-  "kids"
+  "kids",
+  "car"
  ],
  "recent_titles": [
-  "TARKA Detachable Lantern Stand Adjustable Ultralight Light Tabletop Outdoor Portable Light Holder Camping Table Lamp Rack Access",
   "Levi's Men's 511 Slim Fit Jeans",
   "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series",
   "Fidget Pad Retro Classic Fidget Controller Handheld Fidget Game Controller Fun Fidget Pad Packs Classic Fidget Toys",
@@ -3874,7 +3890,8 @@
   "Fossil Men's Wallet, Wade Leather Bifold Wallet with Flip ID, Black",
   "USB Starry Sky Projector Night Light 360\u00b0 Adjustable Galaxy Atmosphere Lamp for Car Interior Home Bedroom Romantic Nightlight",
   "adidas Originals Women's Swift Run Shoes Sneaker",
-  "Electric Water Guns For Adults Powerful Squirt Automatic Water Suction Water Blasters Summer Outdoor Beach Toy For Boys Kid Gift"
+  "Electric Water Guns For Adults Powerful Squirt Automatic Water Suction Water Blasters Summer Outdoor Beach Toy For Boys Kid Gift",
+  "DDPAI Dash Cam N1 Dual Front & Rear Recording NightVIS 1296P Dash Cam Recorder Car DVR App Control"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
