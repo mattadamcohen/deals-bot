@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0CLQY452C",
-  "title": "Columbia Men's Powder Lite II Puffer Jacket",
-  "title_he": "מעיל פודר לייט II לגברים של קולומביה",
-  "price": "$97.95",
-  "was": "$165.00",
-  "discount": "41%",
-  "rating": "4.6",
-  "reviews": "794",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1915,
-  "image": "https://m.media-amazon.com/images/I/61oSaLAYD9L._AC_SL1500_.jpg",
-  "variant": 714,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1915,
-   1916
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/286e1768-7113-4a56-a84a-f9fb214cf4f1.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-07T06:31:15.749257+00:00"
- },
- {
   "asin": "B0BLSCY6PR",
   "title": "EUDELE Adhesive Shower Caddy, 5 Pack Rustproof Organizer with Hooks",
   "title_he": "תא מקלחת דביק של EUDELE, ארגונית 5 חבילות עמידה בפני חלודה עם ווים",
@@ -1167,5 +1137,35 @@
   "category_en": "Gaming Headsets",
   "category_he": "אוזניות גיימינג",
   "posted_at": "2026-12-08T05:20:56.071293+00:00"
+ },
+ {
+  "asin": "ali-1005006860744511",
+  "title": "Fidget Pad Retro Classic Fidget Controller Handheld Fidget Game Controller Fun Fidget Pad Packs Classic Fidget Toys",
+  "title_he": "Fidget Pad Retro Classic Fidget Controller כף יד Fidget Game Controller Fun Fidget Pad Packs Classic Fidget Toys",
+  "price": "$2.10",
+  "was": "$4.43",
+  "discount": "52%",
+  "rating": "98.0%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 1973,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1e2c4c5cda33403bb250e24e3fe66b44M.jpg",
+  "variant": 264,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kxR7LsdtXwF0XPFQQXcI94hZbIok0SNJb3RLLqgSnKDxh7o3B5BPfB21US28U889aZjfxtK4PsA1iNBAPJo81Lkntma4i985tI5vheUiJIISDIOVp8ILffPRbqjiELUlCqnlyCFfLGikPIQFZxOvszsU33xVHDOLzZdPkacE78rJUbDUN79A5MlmO8Q8cbsBCoe47jnDHIc0ldjmpjSyeZJhEgAdkgEcRVD2XePxjNSWXohqb3CbQhmKVHp72UYi5Ta09Uz0rd9q1FqWTCDzasrx73MyymvpgSna5kV7wJIB1ehEKnnVVUs6WqsasZOtnx9kAorbMgZ9PNxofU8eln7bHgMJZizUVVrPCY1ZNEvIQQVCzDPbLq7VSedzvq2gcr2rWjSKELDEXoRiRAJbuQB5SD9DPNIUk3Vrj9nlYKf3hGitUwji8Tc0eteaRWsKbbFudiLeyq4SUVn93juMeNDA79krQhuMP8e8KFnHJuBOSMJ9PzwojYJQ3PfkVuWLkGBVLzoXdftXkelbNrYscAyASua3cPOdxj7BIWdBnQikmvPsItQYuEV791YgJ8JF1Ce9o370js6YRvISR9La6oZsaiXcPoqshgq83JZrRlGDJ5PIF5MP8RL2O7MCzAe8xnkHmmTSEk5uouRzOnZgWtxEwbhz2VPwGxdmhOuStNN6dNiHUOTBTRbEsfwLIQ4pt9F89Tf3Ucl0W",
+  "sold": "3,000",
+  "album_ids": [
+   1973,
+   1974
+  ],
+  "coupon": "",
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/2676866736/p/1/e/6/t/10301/1100201663759.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/fidget toy",
+  "category_en": "Fidget toys",
+  "category_he": "צעצועי פידג'ט",
+  "posted_at": "2026-12-08T05:48:08.466177+00:00"
  }
 ]

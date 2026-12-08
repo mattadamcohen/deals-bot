@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 2
+  "2026-12-08": 3
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -531,6 +531,7 @@
   "fantech nova iid wgp": "2026-12-02T10:46:04.532387+00:00",
   "fashion mechanical watches business": "2026-11-28T17:31:02.454743+00:00",
   "fermented glass weights with": "2026-11-25T08:30:53.404446+00:00",
+  "fidget pad retro classic": "2026-12-08T05:48:08.468008+00:00",
   "fifine rgb gaming headset": "2026-11-24T06:45:46.210184+00:00",
   "fifine usb xlr dynamic": "2026-11-25T05:31:00.423879+00:00",
   "finish power all in": "2026-11-29T19:45:57.969102+00:00",
@@ -1898,7 +1899,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T05:20:46.736469+00:00",
- "last_post_at": "2026-12-08T05:20:56.073527+00:00",
+ "last_post_at": "2026-12-08T05:48:08.467892+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1916,7 +1917,7 @@
    "left": 4
   },
   "2026-12-08": {
-   "joined": 9,
+   "joined": 12,
    "left": 0
   }
  },
@@ -2971,16 +2972,7 @@
   "B0HLL8FK69": "2026-12-08T05:18:34.664177+00:00",
   "B0HMVWJF3S": "2026-11-26T12:02:28.056150+00:00"
  },
- "pick_queue": [
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-07-22",
-   "store": "amazon_focus",
-   "url": "focus"
-  }
- ],
+ "pick_queue": [],
  "posted": {
   "9124131717": "2026-12-07T12:31:06.967016+00:00",
   "B000820YAQ": "2026-12-07T16:05:40.739137+00:00",
@@ -3362,6 +3354,7 @@
   "ali-1005006832463652": "2026-11-16T11:01:01.638592+00:00",
   "ali-1005006833126281": "2026-12-05T19:15:52.292460+00:00",
   "ali-1005006860726664": "2026-11-26T15:15:54.537419+00:00",
+  "ali-1005006860744511": "2026-12-08T05:48:08.413528+00:00",
   "ali-1005006860909709": "2026-11-28T19:15:51.246670+00:00",
   "ali-1005006860956768": "2026-12-02T07:46:02.553487+00:00",
   "ali-1005006860959251": "2026-11-24T06:45:46.165980+00:00",
@@ -3819,10 +3812,10 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/camping lantern",
   "pick",
-  "videogames/402053011"
+  "videogames/402053011",
+  "aliexpress/fidget toy"
  ],
  "recent_groups": [
   "home-garden",
@@ -3833,17 +3826,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "kids",
   "other",
   "tech",
   "fashion",
   "other",
   "sport",
   "fashion",
-  "tech"
+  "tech",
+  "kids"
  ],
  "recent_titles": [
-  "Logitech G305 Lightspeed Wireless Gaming Mouse, Hero 12K Sensor - Blue | 12,000 DPI, Lightweight, 6 programmable Buttons, 250h Battery Life, on-Board Memory, PC/Mac, Lightweight Gaming Mouse",
   "\u05de\u05d1\u05e8\u05d2\u05d4/\u05de\u05e7\u05d3\u05d7\u05d4 \u05e8\u05d5\u05d8\u05d8\u05ea BOSCH Professional 18V \u05e2\u05dd 2 \u05e1\u05d5\u05dc\u05dc\u05d5\u05ea, \u05de\u05d8\u05e2\u05df \u05d5\u05de\u05d6\u05d5\u05d5\u05d3\u05d4",
   "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream",
   "Cole Haan Men's Grandpro Ashland Stitchlite Sneaker",
@@ -3854,7 +3846,8 @@
   "Calvin Klein Microfiber 5-Pack Boxer Briefs",
   "TARKA Detachable Lantern Stand Adjustable Ultralight Light Tabletop Outdoor Portable Light Holder Camping Table Lamp Rack Access",
   "Levi's Men's 511 Slim Fit Jeans",
-  "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series"
+  "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series",
+  "Fidget Pad Retro Classic Fidget Controller Handheld Fidget Game Controller Fun Fidget Pad Packs Classic Fidget Toys"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4084,6 +4077,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
- "tg_offset": 260136492
+ "since_ali": 0,
+ "tg_offset": 260136495
 }
