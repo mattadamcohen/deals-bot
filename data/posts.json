@@ -1,32 +1,5 @@
 [
  {
-  "asin": "B09NTNXZ5V",
-  "title": "Cole Haan Men's Grandpro Ashland Stitchlite Sneaker",
-  "title_he": "Cole Haan Men's Grandpro Ashland Stitchlite Sneaker",
-  "price": "$68.90",
-  "was": "",
-  "discount": "",
-  "rating": "4.7",
-  "reviews": "370",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1960,
-  "image": "https://m.media-amazon.com/images/I/81wTtrsWq9L._AC_SL1500_.jpg",
-  "variant": 459,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-07T17:45:54.263004+00:00"
- },
- {
   "asin": "ali-1005011990816267",
   "title": "Night Light with Twilight Sensor, 5 Brightness Levels, ON/OFF/AUTO Lighting Mode, 3000K Warm White Children's Night Light",
   "title_he": "Night Light with Twilight Sensor, 5 Brightness Levels, ON/OFF/AUTO Lighting Mode, 3000K Warm White Children's Night Light",
@@ -1152,5 +1125,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-08T17:46:22.764732+00:00"
+ },
+ {
+  "asin": "B00422M6FE",
+  "title": "Tommy Hilfiger Men's Leather Orson RFID Bifold Wallet with Removable Passcase",
+  "title_he": "ארנק עור גברים של טומי הילפיגר Orson RFID Bifold עם מארז נשלף",
+  "price": "$32.07",
+  "was": "",
+  "discount": "",
+  "rating": "4.7",
+  "reviews": "5,417",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2020,
+  "image": "https://m.media-amazon.com/images/I/81xDN6KbHFL._AC_SL1500_.jpg",
+  "variant": 817,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2020,
+   2021
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/428b382b-7b3b-4d13-9270-73be5add855b.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-08T18:01:41.671831+00:00"
  }
 ]

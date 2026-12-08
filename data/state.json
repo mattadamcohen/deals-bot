@@ -1,12 +1,13 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 31
+  "2026-12-08": 32
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
   "B003URSIKO": "2026-12-03T19:46:00.012976+00:00",
+  "B00X7HICQC": "2026-12-08T18:01:41.675468+00:00",
   "B01CYZHGC8": "2026-11-20T15:00:57.006955+00:00",
   "B01MS0IYBR": "2026-11-30T07:01:47.401969+00:00",
   "B01MZBTUOZ": "2026-11-22T05:04:10.388165+00:00",
@@ -1006,6 +1007,7 @@
   "tom s of maine": "2026-12-06T12:15:56.138205+00:00",
   "tommy hilfiger classic zip": "2026-12-06T16:03:20.019692+00:00",
   "tommy hilfiger down alternative": "2026-12-01T20:16:07.802317+00:00",
+  "tommy hilfiger leather orson": "2026-12-08T18:01:41.675474+00:00",
   "tommy hilfiger long sleeve": "2026-12-06T06:39:06.530272+00:00",
   "tommy hilfiger puffer jacket": "2026-12-08T12:46:42.402903+00:00",
   "tommy hilfiger slim fit": "2026-12-07T17:33:15.599508+00:00",
@@ -1130,7 +1132,6 @@
   "742752145:2026-12-06": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-12-05-20",
   "focus-brand-tech-2026-12-06-10",
   "focus-brand-tech-2026-12-06-15",
   "focus-brand-tech-2026-12-06-20",
@@ -1139,6 +1140,7 @@
   "focus-brand-tech-2026-12-07-20",
   "focus-brand-tech-2026-12-08-10",
   "focus-brand-tech-2026-12-08-15",
+  "focus-brand-tech-2026-12-08-20",
   "focus-kitchen-and-home-2026-11-29-16",
   "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
@@ -1940,7 +1942,7 @@
  "last_group_at": "2026-12-08T17:08:36.511868+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T16:22:43.376818+00:00",
- "last_post_at": "2026-12-08T17:46:22.766350+00:00",
+ "last_post_at": "2026-12-08T18:01:41.675001+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3129,17 +3131,25 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-08-17",
+   "sid": "focus-2026-12-08-19",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "NeeDoh",
+   "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-2026-12-08-19",
+   "sid": "focus-brand-fashion-2026-12-08-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-08-20",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3153,6 +3163,7 @@
   "B0035LCFNQ": "2026-11-19T14:00:59.646325+00:00",
   "B003NX8DH8": "2026-11-23T07:46:01.714845+00:00",
   "B003URSIKO": "2026-12-03T19:45:59.991757+00:00",
+  "B00422M6FE": "2026-12-08T18:01:41.596535+00:00",
   "B0051QGCIW": "2026-11-30T09:01:02.032727+00:00",
   "B005JVP2NU": "2026-12-08T16:50:22.119203+00:00",
   "B008AXURAW": "2026-12-01T10:46:14.825585+00:00",
@@ -4026,17 +4037,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "tech",
   "tech",
   "car",
   "fashion",
   "fashion",
   "other",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
   "Columbia Women's Rose Park Sherpa Pullover",
   "GUESS Sarai Status Satchel",
   "Vacuum Seal Bags for Clothing Travel, Vacuum Bags for Travel, Wireless Pump",
@@ -4047,7 +4057,8 @@
   "Reebok Womens Fleece Jacket - Full Zip Hooded Coat with Pockets, Midweight",
   "Casio A158WA Series | Unisex Digital Watch | Vintage | WR | 100 SEC Stop Watch | Daily Alarm | Regular Time Keeping: Hour, Minute, Second, PM, Date, Day | Led Light | 7 Yr Battery",
   "Pok\u00e9mon TCG: First Partner Illustration Collection\u2014Series 3",
-  "Baseus Magnetic Power Bank Qi2 15W Wireless Charging 27W Wired with Built-In USB-C Cable Portable Lightweight Thin Power Bank"
+  "Baseus Magnetic Power Bank Qi2 15W Wireless Charging 27W Wired with Built-In USB-C Cable Portable Lightweight Thin Power Bank",
+  "Tommy Hilfiger Men's Leather Orson RFID Bifold Wallet with Removable Passcase"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4296,6 +4307,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 4,
  "tg_offset": 260136529
 }
