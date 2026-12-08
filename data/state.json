@@ -1,12 +1,13 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 35
+  "2026-12-08": 36
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
   "B003URSIKO": "2026-12-03T19:46:00.012976+00:00",
+  "B00M2UKQXC": "2026-12-08T19:01:13.388717+00:00",
   "B00X7HICQC": "2026-12-08T18:01:41.675468+00:00",
   "B01CYZHGC8": "2026-11-20T15:00:57.006955+00:00",
   "B01MS0IYBR": "2026-11-30T07:01:47.401969+00:00",
@@ -457,6 +458,7 @@
   "columbia fire side reignited": "2026-12-04T14:48:58.261552+00:00",
   "columbia heavenly hooded jacket": "2026-11-30T07:01:47.401980+00:00",
   "columbia labyrinth loop ii": "2026-12-06T17:33:01.184328+00:00",
+  "columbia men s hart": "2026-12-08T19:01:13.388723+00:00",
   "columbia park sherpa pullover": "2026-12-08T13:01:13.729834+00:00",
   "columbia pfg bonehead lea": "2026-12-02T15:46:07.882543+00:00",
   "columbia pfg castback non": "2026-11-26T19:01:03.236953+00:00",
@@ -1135,8 +1137,6 @@
   "754199560:2026-12-08": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-12-06-10",
-  "focus-brand-tech-2026-12-06-15",
   "focus-brand-tech-2026-12-06-20",
   "focus-brand-tech-2026-12-07-10",
   "focus-brand-tech-2026-12-07-15",
@@ -1169,6 +1169,7 @@
   "focus-kitchen-and-home-2026-12-07-21",
   "focus-kitchen-and-home-2026-12-08-11",
   "focus-kitchen-and-home-2026-12-08-16",
+  "focus-kitchen-and-home-2026-12-08-21",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1194,7 +1195,8 @@
   "focus-men-s-brand-fashion-2026-12-07-21",
   "focus-men-s-brand-fashion-2026-12-08-11",
   "focus-men-s-brand-fashion-2026-12-08-12",
-  "focus-men-s-brand-fashion-2026-12-08-18"
+  "focus-men-s-brand-fashion-2026-12-08-18",
+  "focus-men-s-brand-fashion-2026-12-08-21"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1945,7 +1947,7 @@
  "last_group_at": "2026-12-08T17:08:36.511868+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T16:22:43.376818+00:00",
- "last_post_at": "2026-12-08T18:46:22.059819+00:00",
+ "last_post_at": "2026-12-08T19:01:13.388382+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1963,7 +1965,7 @@
    "left": 4
   },
   "2026-12-08": {
-   "joined": 46,
+   "joined": 47,
    "left": 1
   }
  },
@@ -3033,15 +3035,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B07KFFVGZD",
-   "not_before": "2026-12-08T19:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1208c-B07KFFVGZD",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B07KFFVGZD?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "B08HVJQ2YP",
    "not_before": "2026-12-09T06:00:00+00:00",
    "over_cap_ok": true,
@@ -3147,6 +3140,22 @@
    "sid": "focus-brand-fashion-2026-12-08-20",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-08-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-08-21",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3211,6 +3220,7 @@
   "B07GFPDQWB": "2026-11-29T16:01:30.075416+00:00",
   "B07GQ8J4QX": "2026-11-15T05:46:42.354565+00:00",
   "B07HRRL5CD": "2026-12-08T08:13:23.867138+00:00",
+  "B07KFFVGZD": "2026-12-08T19:01:13.352452+00:00",
   "B07KWSNTQR": "2026-11-24T12:02:22.351155+00:00",
   "B07L6Y2SGL": "2026-12-07T16:05:40.529942+00:00",
   "B07PBXXNCY": "2026-11-15T05:02:05.967654+00:00",
@@ -4021,8 +4031,8 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/tool bag",
+  "pick",
   "pick",
   "pick"
  ],
@@ -4036,16 +4046,15 @@
  ],
  "recent_themes": [
   "fashion",
-  "fashion",
   "other",
   "tech",
   "fashion",
   "home",
   "fashion",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "YI 2K 3MP Cameras 2/4Pack Homekit IP Security Protection System with Night Vision for Office/Baby/Nanny/Pet Monitor Wifi CCTV",
   "InnoView Portable Monitor 15.6\" 1080P for Laptop with Storage Bag, Built-in 90\u00b0 Adjustable Stand USB C HDMI Ultra-Slim Portable Laptop Monitor for MacBook Phone PS Xbox Switch",
   "15V Charger for Soundcore Portable Speaker Replacement for Soundcore Rave Mini A3390 A3390Z11 AKA3390Z11 AK-A3390Z11 A3390H12 PartyCast Waterproof Bluetooth Speaker Charger Adapter",
   "CENRR 98000PA Car Vacuum Cleaner Portable Wireless Cleaner Powerful Strong Suction Handheld Cleaning Machine for Home Appliance",
@@ -4056,7 +4065,8 @@
   "Tommy Hilfiger Men's Leather Orson RFID Bifold Wallet with Removable Passcase",
   "3 in 1 Router Milling Groove Bracket, Radius Router Circle Cutting Jig,Aluminum Cabinet Hardware Jig for Woodworking",
   "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
-  "8 Pairs Replacement Ear Tips Compatible with Soundcore P31i Earbuds"
+  "8 Pairs Replacement Ear Tips Compatible with Soundcore P31i Earbuds",
+  "Columbia Men\u2019s Hart Mountain II Half Zip"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4305,6 +4315,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
- "tg_offset": 260136533
+ "since_ali": 3,
+ "tg_offset": 260136534
 }

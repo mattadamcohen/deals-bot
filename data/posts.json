@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B07GBV9RF9",
-  "title": "POLO RALPH LAUREN Men's T-Shirt, 3-Pack, Classic Men's Cotton Crewneck Shirts, Moisture-Wicking, (Long, Big & Tall)",
-  "title_he": "חולצת טריקו לגברים POLO RALPH LAUREN, 3 חבילות, חולצות כותנה קלאסיות לגברים, מנדפת לחות, (ארוכה, גדולה וגבוהה)",
-  "price": "$55.00",
-  "was": "",
-  "discount": "",
-  "rating": "4.5",
-  "reviews": "14,685",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1964,
-  "image": "https://m.media-amazon.com/images/I/71l8NancxjL._AC_SL1500_.jpg",
-  "variant": 544,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1964,
-   1965
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/922ebc5a-c795-49b6-a0ed-65a9829148e8.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-07T19:34:42.634957+00:00"
- },
- {
   "asin": "B0FV296SWD",
   "title": "Calvin Klein Microfiber 5-Pack Boxer Briefs",
   "title_he": "תחתוני בוקסר של קלווין קליין מיקרופייבר 5-Pack",
@@ -1161,5 +1131,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-08T18:46:22.057712+00:00"
+ },
+ {
+  "asin": "B07KFFVGZD",
+  "title": "Columbia Men’s Hart Mountain II Half Zip",
+  "title_he": "Columbia Men's Hart Mountain II Half Zip",
+  "price": "$47.40",
+  "was": "$79.00",
+  "discount": "40%",
+  "rating": "4.6",
+  "reviews": "4,796",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2027,
+  "image": "https://m.media-amazon.com/images/I/61bC8+jUKBL._AC_SL1500_.jpg",
+  "variant": 96,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2027,
+   2028
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/1361718c-cbca-4e0d-bc50-776d531efb8d/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-08T19:01:13.386661+00:00"
  }
 ]
