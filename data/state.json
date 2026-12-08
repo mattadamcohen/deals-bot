@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 38
+  "2026-12-08": 39
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -295,6 +295,7 @@
   "B0HPGZXGHZ": "2026-11-18T18:03:46.029624+00:00",
   "B0HPTHLY7T": "2026-11-23T14:05:33.168602+00:00",
   "B0HQ6YZJJ8": "2026-11-17T17:01:01.958967+00:00",
+  "B0HQ7FPZ5Z": "2026-12-08T20:31:56.301528+00:00",
   "B0HQ7ZPHR7": "2026-11-29T10:01:03.483721+00:00",
   "B0HQJLZWFC": "2026-11-17T09:01:31.220132+00:00",
   "B0HQTY6D5J": "2026-12-01T19:45:48.371264+00:00",
@@ -615,6 +616,7 @@
   "hat storage box for": "2026-11-30T16:05:11.825286+00:00",
   "haylou watch s gps": "2026-11-26T06:15:58.985706+00:00",
   "herd mentality board game": "2026-11-25T15:30:57.727908+00:00",
+  "herschel unisex city backpack": "2026-12-08T20:31:56.301536+00:00",
   "high quality magnetic ott-box": "2026-12-04T10:01:01.351402+00:00",
   "horizon group usa slimygloop": "2026-11-29T15:46:11.526488+00:00",
   "horusdy metric spanner set": "2026-11-29T09:02:34.174866+00:00",
@@ -1951,7 +1953,7 @@
  "last_group_at": "2026-12-08T19:18:42.836275+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T16:22:43.376818+00:00",
- "last_post_at": "2026-12-08T20:16:20.647140+00:00",
+ "last_post_at": "2026-12-08T20:31:56.301109+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3131,14 +3133,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-08-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-08-21",
@@ -3485,6 +3479,7 @@
   "B0GTFH1DNL": "2026-11-23T08:31:07.168583+00:00",
   "B0GVVNJ359": "2026-12-05T16:17:45.382726+00:00",
   "B0GVVVRP4W": "2026-11-28T15:01:17.845345+00:00",
+  "B0GWH4P77C": "2026-12-08T20:31:56.205815+00:00",
   "B0GWRR3V9R": "2026-12-05T17:01:05.913081+00:00",
   "B0GYRPLKQ9": "2026-11-22T09:45:59.050772+00:00",
   "B0GZ4PN8BP": "2026-11-29T15:46:11.502597+00:00",
@@ -4041,8 +4036,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/cat toys"
+  "aliexpress/cat toys",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -4053,17 +4048,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "fashion",
   "home",
   "fashion",
   "tech",
   "other",
-  "pets"
+  "pets",
+  "fashion"
  ],
  "recent_titles": [
-  "15V Charger for Soundcore Portable Speaker Replacement for Soundcore Rave Mini A3390 A3390Z11 AKA3390Z11 AK-A3390Z11 A3390H12 PartyCast Waterproof Bluetooth Speaker Charger Adapter",
   "CENRR 98000PA Car Vacuum Cleaner Portable Wireless Cleaner Powerful Strong Suction Handheld Cleaning Machine for Home Appliance",
   "Reebok Womens Fleece Jacket - Full Zip Hooded Coat with Pockets, Midweight",
   "Casio A158WA Series | Unisex Digital Watch | Vintage | WR | 100 SEC Stop Watch | Daily Alarm | Regular Time Keeping: Hour, Minute, Second, PM, Date, Day | Led Light | 7 Yr Battery",
@@ -4074,7 +4068,8 @@
   "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
   "8 Pairs Replacement Ear Tips Compatible with Soundcore P31i Earbuds",
   "Columbia Men\u2019s Hart Mountain II Half Zip",
-  "Little Yellow Duck Pet Treat Dispenser Interactive Food Leaking Toy for Cats Dogs Training Slow Feeder Auto Feeder Pet Supplies"
+  "Little Yellow Duck Pet Treat Dispenser Interactive Food Leaking Toy for Cats Dogs Training Slow Feeder Auto Feeder Pet Supplies",
+  "Herschel Unisex City Backpack, Huckleberry Diamond, Standard - 16L"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4323,6 +4318,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136537
 }
