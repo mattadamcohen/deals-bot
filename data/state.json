@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 27
+  "2026-12-08": 28
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -111,7 +111,7 @@
   "B0DM6DBNBZ": "2026-12-07T10:31:17.333658+00:00",
   "B0DMNRG4X8": "2026-11-26T20:15:51.955042+00:00",
   "B0DMXB35V4": "2026-11-26T12:04:31.996568+00:00",
-  "B0DNG29JFN": "2026-11-20T12:04:43.973831+00:00",
+  "B0DNG29JFN": "2026-12-08T16:50:22.162498+00:00",
   "B0DNHPJMCM": "2026-12-03T12:31:11.371709+00:00",
   "B0DP4KNGWM": "2026-11-18T14:34:05.411603+00:00",
   "B0DPJKQ7NS": "2026-12-04T05:46:10.249847+00:00",
@@ -407,7 +407,7 @@
   "car vacuum cleaner wireless": "2026-11-18T17:30:57.470212+00:00",
   "carhartt force relaxed fit": "2026-12-07T08:16:08.989802+00:00",
   "carote ceramic nonstick qt": "2026-11-26T10:45:57.114803+00:00",
-  "casio a wa series": "2026-11-20T12:04:43.973839+00:00",
+  "casio a wa series": "2026-12-08T16:50:22.162507+00:00",
   "casio g-shock gd b": "2026-12-03T19:46:00.012984+00:00",
   "casio mtp-b": "2026-12-03T13:31:00.837731+00:00",
   "casual belt": "2026-11-23T16:15:54.830998+00:00",
@@ -1923,14 +1923,14 @@
   "username": "",
   "via": "join"
  },
- "group_idx": 5,
+ "group_idx": 6,
  "group_tries": {
-  "2026-12-08": 2
+  "2026-12-08": 3
  },
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T16:22:43.376818+00:00",
- "last_post_at": "2026-12-08T16:01:13.440396+00:00",
+ "last_post_at": "2026-12-08T16:50:22.162108+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1948,7 +1948,7 @@
    "left": 4
   },
   "2026-12-08": {
-   "joined": 38,
+   "joined": 39,
    "left": 1
   }
  },
@@ -3137,9 +3137,9 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
+   "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-08-18",
+   "sid": "focus-brand-fashion-2026-12-08-17",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3154,6 +3154,7 @@
   "B003NX8DH8": "2026-11-23T07:46:01.714845+00:00",
   "B003URSIKO": "2026-12-03T19:45:59.991757+00:00",
   "B0051QGCIW": "2026-11-30T09:01:02.032727+00:00",
+  "B005JVP2NU": "2026-12-08T16:50:22.119203+00:00",
   "B008AXURAW": "2026-12-01T10:46:14.825585+00:00",
   "B008CDT6E8": "2026-12-07T05:16:23.103732+00:00",
   "B00949CTQQ": "2026-11-22T17:16:16.059958+00:00",
@@ -4007,8 +4008,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/car vacuum cleaner",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -4021,16 +4022,15 @@
  ],
  "recent_themes": [
   "other",
-  "other",
   "home",
   "kids",
   "tech",
   "tech",
   "car",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "DIY Retro Electrical Appliances Furniture TV Computer Tape Walkman Play Game Consoles Radio Building Blocks Model Brick Set Toys",
   "1pc Curve Swerve Soccer Ball Magic Football Toy Great Gift Perfect For Outdoor Game Match Football Training Or Game",
   "Skechers Men's Summits High Range Slip-in",
   "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
@@ -4041,7 +4041,8 @@
   "InnoView Portable Monitor 15.6\" 1080P for Laptop with Storage Bag, Built-in 90\u00b0 Adjustable Stand USB C HDMI Ultra-Slim Portable Laptop Monitor for MacBook Phone PS Xbox Switch",
   "15V Charger for Soundcore Portable Speaker Replacement for Soundcore Rave Mini A3390 A3390Z11 AKA3390Z11 AK-A3390Z11 A3390H12 PartyCast Waterproof Bluetooth Speaker Charger Adapter",
   "CENRR 98000PA Car Vacuum Cleaner Portable Wireless Cleaner Powerful Strong Suction Handheld Cleaning Machine for Home Appliance",
-  "Reebok Womens Fleece Jacket - Full Zip Hooded Coat with Pockets, Midweight"
+  "Reebok Womens Fleece Jacket - Full Zip Hooded Coat with Pockets, Midweight",
+  "Casio A158WA Series | Unisex Digital Watch | Vintage | WR | 100 SEC Stop Watch | Daily Alarm | Regular Time Keeping: Hour, Minute, Second, PM, Date, Day | Led Light | 7 Yr Battery"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4290,6 +4291,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136522
+ "since_ali": 2,
+ "tg_offset": 260136523
 }
