@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 28
+  "2026-12-08": 29
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -390,6 +390,7 @@
   "calvin klein floral knit": "2026-12-03T06:16:12.052030+00:00",
   "calvin klein high rise": "2026-12-01T18:01:47.174122+00:00",
   "calvin klein icon sport": "2026-12-08T06:31:15.043044+00:00",
+  "calvin klein lightweight water": "2026-12-08T17:08:36.346277+00:00",
   "calvin klein microfiber pack": "2026-12-07T20:01:09.670264+00:00",
   "calvin klein monogram logo": "2026-12-02T11:16:19.358439+00:00",
   "calvin klein performance logo": "2026-12-03T20:46:04.591094+00:00",
@@ -759,6 +760,7 @@
   "medicube wrapping mask collagen": "2026-11-24T13:01:00.222795+00:00",
   "medusa z folding electric": "2026-12-03T19:30:54.418237+00:00",
   "men business watches fashion": "2026-11-19T15:31:12.228720+00:00",
+  "michael kors reinforced polyester": "2026-12-08T17:08:36.510942+00:00",
   "mighty patch hero cosmetics": "2026-12-07T07:15:56.671943+00:00",
   "mijia electric oral irrigator": "2026-11-20T09:30:51.707539+00:00",
   "mijia h se high": "2026-12-05T15:46:15.111522+00:00",
@@ -1043,6 +1045,7 @@
   "under armour armour fleece": "2026-12-04T05:01:21.334751+00:00",
   "under armour gl foundation": "2026-12-03T11:01:44.482215+00:00",
   "under armour rival fleece": "2026-12-05T18:01:24.496075+00:00",
+  "under armour rival knit": "2026-12-08T17:08:36.422230+00:00",
   "under armour tech short-sleeve": "2026-11-30T10:01:35.586851+00:00",
   "under armour tech textured": "2026-11-30T07:30:54.520143+00:00",
   "uno pokemon board game": "2026-11-19T17:30:51.560155+00:00",
@@ -1923,14 +1926,18 @@
   "username": "",
   "via": "join"
  },
- "group_idx": 6,
+ "group_idx": 1,
+ "group_sent": {
+  "2026-12-08": 1
+ },
  "group_tries": {
   "2026-12-08": 3
  },
  "last_bundle_day": "2026-11-29",
+ "last_group_at": "2026-12-08T17:08:36.511868+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T16:22:43.376818+00:00",
- "last_post_at": "2026-12-08T16:50:22.162108+00:00",
+ "last_post_at": "2026-12-08T17:08:36.510954+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1948,7 +1955,7 @@
    "left": 4
   },
   "2026-12-08": {
-   "joined": 40,
+   "joined": 41,
    "left": 1
   }
  },
@@ -3142,6 +3149,14 @@
    "sid": "focus-brand-fashion-2026-12-08-17",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-08-19",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3373,6 +3388,7 @@
   "B0DK4MWMFP": "2026-11-29T18:15:52.617034+00:00",
   "B0DK4Y2YP3": "2026-11-22T15:19:53.142312+00:00",
   "B0DKP41HGB": "2026-12-06T13:01:09.264152+00:00",
+  "B0DLH8TRGC": "2026-12-08T17:08:36.422242+00:00",
   "B0DM9943TP": "2026-12-07T10:31:17.287249+00:00",
   "B0DMNRG4X8": "2026-11-26T20:15:51.903237+00:00",
   "B0DN154461": "2026-11-23T06:31:02.375398+00:00",
@@ -3425,8 +3441,10 @@
   "B0FV3TY5LH": "2026-11-19T16:34:06.856541+00:00",
   "B0FVF4FLGM": "2026-11-23T07:31:21.047741+00:00",
   "B0FVYP9C57": "2026-12-06T06:39:06.475493+00:00",
+  "B0FW92T5V8": "2026-12-08T17:08:36.117181+00:00",
   "B0FWTH7ZTC": "2026-12-07T17:33:15.643862+00:00",
   "B0FX7MG53F": "2026-11-25T17:01:07.408939+00:00",
+  "B0FXNF9QCT": "2026-12-08T17:08:36.346291+00:00",
   "B0FXNS71HM": "2026-12-05T18:01:24.460049+00:00",
   "B0FXNV8LQT": "2026-12-04T05:01:21.167198+00:00",
   "B0FXNV9CXF": "2026-12-03T09:46:10.589691+00:00",
@@ -4292,5 +4310,5 @@
   "shot-1121-8"
  ],
  "since_ali": 2,
- "tg_offset": 260136524
+ "tg_offset": 260136526
 }
