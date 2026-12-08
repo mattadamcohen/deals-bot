@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 29
+  "2026-12-08": 30
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -226,6 +226,7 @@
   "B0H1PZ86FB": "2026-12-07T06:01:08.222150+00:00",
   "B0H1RDP1NS": "2026-11-20T17:31:34.862461+00:00",
   "B0H275Q96B": "2026-11-23T07:31:21.099369+00:00",
+  "B0H2JVZYZZ": "2026-12-08T17:31:04.679956+00:00",
   "B0H3C55T9J": "2026-11-29T15:46:11.526481+00:00",
   "B0H3KM4F3Q": "2026-11-26T11:01:02.608201+00:00",
   "B0H3M9B3JN": "2026-12-05T17:01:05.982113+00:00",
@@ -860,6 +861,7 @@
   "player light up reaction": "2026-12-06T14:01:15.067626+00:00",
   "pocket zipper card binder": "2026-11-22T12:15:46.795919+00:00",
   "poedagar luxury watches waterproof": "2026-12-02T07:01:12.786524+00:00",
+  "pok mon tcg first": "2026-12-08T17:31:04.679962+00:00",
   "pok mon tcg mega": "2026-11-20T18:01:21.598112+00:00",
   "pokemon cards plus a": "2026-11-20T15:00:57.006964+00:00",
   "polo ralph lauren cable-knit": "2026-12-07T10:31:17.333666+00:00",
@@ -1937,7 +1939,7 @@
  "last_group_at": "2026-12-08T17:08:36.511868+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T16:22:43.376818+00:00",
- "last_post_at": "2026-12-08T17:08:36.510954+00:00",
+ "last_post_at": "2026-12-08T17:31:04.679625+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1955,7 +1957,7 @@
    "left": 4
   },
   "2026-12-08": {
-   "joined": 42,
+   "joined": 43,
    "left": 1
   }
  },
@@ -3025,15 +3027,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B0H2JVZYZZ",
-   "not_before": "2026-12-08T17:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1208c-B0H2JVZYZZ",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0H2JVZYZZ?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "B07KFFVGZD",
    "not_before": "2026-12-08T19:00:00+00:00",
    "over_cap_ok": true,
@@ -3487,6 +3480,7 @@
   "B0H1PPZSF3": "2026-12-07T06:01:08.077339+00:00",
   "B0H269JK8B": "2026-12-03T07:15:54.577740+00:00",
   "B0H2FQ5FV1": "2026-11-16T13:46:30.672511+00:00",
+  "B0H2JVZYZZ": "2026-12-08T17:31:04.658159+00:00",
   "B0H2K6W7P9": "2026-11-19T07:34:38.231616+00:00",
   "B0H2NCJDDD": "2026-11-30T09:32:07.177302+00:00",
   "B0H4HMC3BN": "2026-12-06T17:15:51.365627+00:00",
@@ -4025,8 +4019,8 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/car vacuum cleaner",
+  "pick",
   "pick",
   "pick"
  ],
@@ -4039,17 +4033,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "home",
   "kids",
   "tech",
   "tech",
   "car",
   "fashion",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "1pc Curve Swerve Soccer Ball Magic Football Toy Great Gift Perfect For Outdoor Game Match Football Training Or Game",
   "Skechers Men's Summits High Range Slip-in",
   "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
   "Columbia Women's Rose Park Sherpa Pullover",
@@ -4060,7 +4053,8 @@
   "15V Charger for Soundcore Portable Speaker Replacement for Soundcore Rave Mini A3390 A3390Z11 AKA3390Z11 AK-A3390Z11 A3390H12 PartyCast Waterproof Bluetooth Speaker Charger Adapter",
   "CENRR 98000PA Car Vacuum Cleaner Portable Wireless Cleaner Powerful Strong Suction Handheld Cleaning Machine for Home Appliance",
   "Reebok Womens Fleece Jacket - Full Zip Hooded Coat with Pockets, Midweight",
-  "Casio A158WA Series | Unisex Digital Watch | Vintage | WR | 100 SEC Stop Watch | Daily Alarm | Regular Time Keeping: Hour, Minute, Second, PM, Date, Day | Led Light | 7 Yr Battery"
+  "Casio A158WA Series | Unisex Digital Watch | Vintage | WR | 100 SEC Stop Watch | Daily Alarm | Regular Time Keeping: Hour, Minute, Second, PM, Date, Day | Led Light | 7 Yr Battery",
+  "Pok\u00e9mon TCG: First Partner Illustration Collection\u2014Series 3"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4309,6 +4303,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
- "tg_offset": 260136527
+ "since_ali": 3,
+ "tg_offset": 260136528
 }
