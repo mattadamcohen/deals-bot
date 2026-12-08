@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0CT984PNS",
-  "title": "JBL Tune 310C - Wired Hi-Res in-Ear Headphones, Tangle-Free Flat Cable, 3-Button Remote with Microphone (White)",
-  "title_he": "JBL Tune 310C - אוזניות In-Ear חוטיות Hi-Res, כבל שטוח נטול סבך, שלט 3 כפתורים עם מיקרופון (לבן)",
-  "price": "$24.95",
-  "was": "",
-  "discount": "",
-  "rating": "3.9",
-  "reviews": "2,857",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1911,
-  "image": "https://m.media-amazon.com/images/I/41FaEZujM3L._AC_SL1500_.jpg",
-  "variant": 88,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1911,
-   1912
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/452950c9-42d5-4d04-a84a-6bb7110e222b/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-07T05:31:56.113057+00:00"
- },
- {
   "asin": "B0H1PPZSF3",
   "title": "Women's Slip On Elastic Chelsea Ankle Boots",
   "title_he": "מגפי קרסול צ'לסי אלסטיים לנשים",
@@ -1167,5 +1137,35 @@
   "category_en": "Outdoor",
   "category_he": "טיולים וקמפינג",
   "posted_at": "2026-12-07T20:17:33.256306+00:00"
+ },
+ {
+  "asin": "B077GQYDMY",
+  "title": "Levi's Men's 511 Slim Fit Jeans",
+  "title_he": "ג'ינס 511 Slim Fit לגברים של Levi's",
+  "price": "$59.99",
+  "was": "$74.95",
+  "discount": "20%",
+  "rating": "4.6",
+  "reviews": "4,897",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1969,
+  "image": "https://m.media-amazon.com/images/I/41tBLipODdL._AC_SL1000_.jpg",
+  "variant": 517,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1969,
+   1970
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/421ad9ad-fa5a-4467-af43-5a0a3da22295.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-08T05:01:49.048140+00:00"
  }
 ]
