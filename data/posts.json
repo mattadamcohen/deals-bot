@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0DJV36GVL",
-  "title": "New Balance Men's 515",
-  "title_he": "ניו באלאנס 515 לגברים",
-  "price": "$59.04",
-  "was": "$79.99",
-  "discount": "26%",
-  "rating": "4.5",
-  "reviews": "13,695",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1934,
-  "image": "https://m.media-amazon.com/images/I/81JEmMteQPL._AC_SL1500_.jpg",
-  "variant": 762,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1934,
-   1935
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/f0ccd75e-2931-4c9c-a051-15c117b7bf0d.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-07T11:01:16.106398+00:00"
- },
- {
   "asin": "ali-1005007540052089",
   "title": "30cm The Binding of Isaac Plush Toys ISAAC With Black Cat Plush Soft Stuffed Animals Toys Doll Gifts for Children Kids",
   "title_he": "30 ס\"מ הכריכה של צעצועי קטיפה אייזק ISAAC עם קטיפה שחורה לחתולים ממולאים רכים צעצועי בובות מתנות לילדים ילדים",
@@ -1158,5 +1128,32 @@
   "category_en": "Women's Sweaters",
   "category_he": "סוודרים לנשים",
   "posted_at": "2026-12-08T09:35:03.704878+00:00"
+ },
+ {
+  "asin": "B08JQLTHYF",
+  "title": "Nike mens Sportswear Club Pullover HoodieHoodie",
+  "title_he": "סוודר קפוצ'ון סוודר לגברים של Nike Sportswear Club",
+  "price": "$39.99",
+  "was": "$44.95",
+  "discount": "11%",
+  "rating": "4.7",
+  "reviews": "1,929",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 1989,
+  "image": "https://m.media-amazon.com/images/I/51CKqdZG8kL._AC_SL1000_.jpg",
+  "variant": 316,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-08T10:01:30.521686+00:00"
  }
 ]

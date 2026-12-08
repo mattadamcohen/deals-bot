@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 13
+  "2026-12-08": 14
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -196,6 +196,7 @@
   "B0GR4GWXVW": "2026-12-02T16:46:46.805122+00:00",
   "B0GR574X4L": "2026-12-08T07:06:18.233706+00:00",
   "B0GS1X69LD": "2026-12-02T14:45:51.490985+00:00",
+  "B0GTWFJM8M": "2026-12-08T10:01:30.523695+00:00",
   "B0GTY387C2": "2026-11-26T07:01:06.810501+00:00",
   "B0GVL5W1BZ": "2026-12-03T09:20:03.957792+00:00",
   "B0GW2XT1FF": "2026-11-29T10:15:52.669441+00:00",
@@ -799,6 +800,7 @@
   "night light with twilight": "2026-12-07T18:01:11.033331+00:00",
   "niimbot b b pro": "2026-12-01T12:30:59.649277+00:00",
   "niimbot b thermal printer": "2026-11-20T15:31:03.473352+00:00",
+  "nike sportswear club pullover": "2026-12-08T10:01:30.523701+00:00",
   "ninja blast rechargeable game": "2026-11-14T12:25:03.949514+00:00",
   "ninja k": "2026-12-06T08:00:58.498122+00:00",
   "ninja space saving pc": "2026-11-30T09:32:07.206582+00:00",
@@ -1106,7 +1108,6 @@
   "742752145:2026-12-06": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-12-03-15",
   "focus-brand-tech-2026-12-03-20",
   "focus-brand-tech-2026-12-04-10",
   "focus-brand-tech-2026-12-04-15",
@@ -1165,7 +1166,8 @@
   "focus-men-s-brand-fashion-2026-12-07-12",
   "focus-men-s-brand-fashion-2026-12-07-18",
   "focus-men-s-brand-fashion-2026-12-07-21",
-  "focus-men-s-brand-fashion-2026-12-08-11"
+  "focus-men-s-brand-fashion-2026-12-08-11",
+  "focus-men-s-brand-fashion-2026-12-08-12"
  ],
  "giveaway_entries": {
   "1017156201": {
@@ -1912,7 +1914,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T09:34:59.282822+00:00",
- "last_post_at": "2026-12-08T09:35:03.706669+00:00",
+ "last_post_at": "2026-12-08T10:01:30.523373+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2992,17 +2994,25 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Men's brand fashion",
+   "id": "Kitchen and home",
    "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-08-11",
+   "sid": "focus-kitchen-and-home-2026-12-08-11",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-08-11",
+   "sid": "focus-2026-12-08-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-08-12",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3102,6 +3112,7 @@
   "B08HDJC2JF": "2026-12-01T12:46:25.318669+00:00",
   "B08HN2V7GY": "2026-11-24T10:01:08.434484+00:00",
   "B08JCD4PS6": "2026-11-16T17:01:49.041986+00:00",
+  "B08JQLTHYF": "2026-12-08T10:01:30.501881+00:00",
   "B08M84GGYP": "2026-11-27T11:01:26.027608+00:00",
   "B08TPXXCPL": "2026-12-04T07:05:39.649078+00:00",
   "B08XRZJVKQ": "2026-12-07T08:31:11.924910+00:00",
@@ -3855,10 +3866,10 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/kids toys",
   "aliexpress/dash cam",
-  "fashion/1044456"
+  "fashion/1044456",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -3871,15 +3882,14 @@
  "recent_themes": [
   "fashion",
   "fashion",
-  "fashion",
   "tech",
   "fashion",
   "kids",
   "car",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series",
   "Fidget Pad Retro Classic Fidget Controller Handheld Fidget Game Controller Fun Fidget Pad Packs Classic Fidget Toys",
   "Calvin Klein Men's Cotton Classics 5-Pack Undershirts",
   "Calvin Klein Women's Icon Sport Pocket 7/8 Leggings",
@@ -3890,7 +3900,8 @@
   "adidas Originals Women's Swift Run Shoes Sneaker",
   "Electric Water Guns For Adults Powerful Squirt Automatic Water Suction Water Blasters Summer Outdoor Beach Toy For Boys Kid Gift",
   "DDPAI Dash Cam N1 Dual Front & Rear Recording NightVIS 1296P Dash Cam Recorder Car DVR App Control",
-  "PRETTYGARDEN Women's Fall Oversized Holiday Sweaters"
+  "PRETTYGARDEN Women's Fall Oversized Holiday Sweaters",
+  "Nike mens Sportswear Club Pullover HoodieHoodie"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4121,6 +4132,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260136497
 }
