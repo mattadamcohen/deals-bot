@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 16
+  "2026-12-08": 17
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -839,6 +839,7 @@
   "paula's choice skin perfecting": "2026-11-22T17:16:16.095593+00:00",
   "pc case shell for": "2026-11-19T12:30:55.031143+00:00",
   "pc coffee beans vacuum": "2026-11-29T06:15:46.838590+00:00",
+  "pc curve swerve soccer": "2026-12-08T11:30:59.985263+00:00",
   "pefei tweezers set": "2026-11-27T09:49:12.053524+00:00",
   "pet dance cat water": "2026-11-28T15:15:52.660324+00:00",
   "phatoil aromatherapy fragrance oil": "2026-11-26T14:31:21.010354+00:00",
@@ -1916,7 +1917,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T09:34:59.282822+00:00",
- "last_post_at": "2026-12-08T11:02:20.342787+00:00",
+ "last_post_at": "2026-12-08T11:30:59.984932+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3827,6 +3828,7 @@
   "ali-1005013562273432": "2026-12-06T07:04:06.625395+00:00",
   "ali-1005013574194572": "2026-12-05T18:45:55.587429+00:00",
   "ali-1005013580073078": "2026-12-03T18:30:58.788428+00:00",
+  "ali-1005013668472481": "2026-12-08T11:30:59.931622+00:00",
   "ali-32822174868": "2026-12-05T18:16:00.574364+00:00",
   "ali-32835019753": "2026-11-17T14:01:29.414213+00:00",
   "ali-32863704575": "2026-11-17T07:31:35.264773+00:00",
@@ -3862,10 +3864,10 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "fashion/1044456",
   "pick",
   "aliexpress/kids headphones",
-  "aliexpress/building blocks set"
+  "aliexpress/building blocks set",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -3876,17 +3878,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "kids",
   "car",
   "fashion",
   "other",
   "home",
+  "kids",
   "kids"
  ],
  "recent_titles": [
-  "Calvin Klein Women's Icon Sport Pocket 7/8 Leggings",
   "Champion Women's Powerblend Fleece Pullover Hoodie, C Logo",
   "Dickies Mens Loose Fit Double Knee Work Pants",
   "Fossil Men's Wallet, Wade Leather Bifold Wallet with Flip ID, Black",
@@ -3897,7 +3898,8 @@
   "PRETTYGARDEN Women's Fall Oversized Holiday Sweaters",
   "Nike mens Sportswear Club Pullover HoodieHoodie",
   "YHKEMA Noise Cancelling Headphones for Kids, SNR 27dB Safety Noise Reduction Ear Muffs for Autism Sensory &Concentration Aid",
-  "DIY Retro Electrical Appliances Furniture TV Computer Tape Walkman Play Game Consoles Radio Building Blocks Model Brick Set Toys"
+  "DIY Retro Electrical Appliances Furniture TV Computer Tape Walkman Play Game Consoles Radio Building Blocks Model Brick Set Toys",
+  "1pc Curve Swerve Soccer Ball Magic Football Toy Great Gift Perfect For Outdoor Game Match Football Training Or Game"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4056,6 +4058,7 @@
   "pick-1207f-B07GBV9RF9",
   "pick-1207f-B0FV296SWD",
   "pick-1208-1005012862911147",
+  "pick-1208b-1005013668472481",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
