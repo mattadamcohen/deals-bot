@@ -261,10 +261,12 @@ class Amazon:
                 return asin
         return None
 
-    def search_all(self, query, require_any=()):
-        """All organic search results whose title contains any of `require_any`: [(asin, title)]."""
+    def search_all(self, query, require_any=(), max_usd=None):
+        """All organic search results whose title contains any of `require_any`: [(asin, title)].
+        max_usd: ask Amazon for items up to that price only (keeps automatic slots under the tax cap)."""
         from urllib.parse import quote_plus
-        soup = BeautifulSoup(self.get(f"{BASE}/s?k={quote_plus(query)}").text, "html.parser")
+        price = f"&rh=p_36%3A-{int(max_usd * 100)}" if max_usd else ""
+        soup = BeautifulSoup(self.get(f"{BASE}/s?k={quote_plus(query)}{price}").text, "html.parser")
         out = []
         for card in soup.select('div[data-component-type="s-search-result"][data-asin]'):
             asin = card.get("data-asin")
@@ -750,6 +752,8 @@ def pool_fresh(state):
         fs = [f for f in (v["info"].get("parent_asin"), title_family(v["info"].get("title"))) if f]
         if any(is_recent(fams.get(f, ""), CONFIG["repost_after_days"]) for f in fs):
             continue
+        if clashes(state, v["info"].get("title"), (v.get("category") or {}).get("slug")):
+            continue  # same rule as pool_take: count only deals that can actually post now, else check Amazon
         out.append(v)
     return out
 
@@ -1767,7 +1771,8 @@ def pick_details(pick, amz_factory):
             random.shuffle(qs)
             qs = qs[:fc["queries_per_run"]]
         for q in qs:
-            for asin, title in amz.search_all(q, fc.get("require_any", [])):
+            for asin, title in amz.search_all(q, fc.get("require_any", []),
+                                              None if fc.get("allow_over_cap") else CONFIG.get("max_price_usd", 75)):
                 if asin in seen or (fc.get("avoid") and re.search(fc["avoid"], title, re.I)):
                     continue
                 seen.append(asin)
@@ -1907,7 +1912,7 @@ def group_post(state, test=False, force=False):
     need = g.get("need")
     seen = []
     for q in queries[:g.get("queries_per_run", 3)]:
-        for asin, title in amz.search_all(q, req):
+        for asin, title in amz.search_all(q, req, CONFIG.get("max_price_usd", 75)):
             if asin in seen or (avoid and re.search(avoid, title, re.I)) or (need and not re.search(need, title, re.I)) or blocked(title.lower()):
                 continue
             if state["posted"].get(asin) and is_recent(state["posted"][asin], g.get("repost_days", 14)):
