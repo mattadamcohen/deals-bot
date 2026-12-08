@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T07:41:10.531287+00:00",
+ "generated_at": "2026-12-08T11:41:30.968180+00:00",
  "telegram": {
-  "subscribers": 230,
+  "subscribers": 235,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -33,7 +33,7 @@
    },
    {
     "date": "2026-12-08",
-    "subs": 230
+    "subs": 235
    }
   ],
   "giveaway_entries": 99,
@@ -96,7 +96,7 @@
   "winner_chosen": true
  },
  "posts": {
-  "total": 822,
+  "total": 829,
   "by_day": [
    [
     "2026-11-14",
@@ -196,40 +196,40 @@
    ],
    [
     "2026-12-08",
-    7
+    14
    ]
   ],
   "by_store": {
-   "amazon": 322,
-   "aliexpress": 473,
+   "amazon": 326,
+   "aliexpress": 476,
    "ksp": 27
   },
   "by_theme": {
-   "tech": 178,
-   "fashion": 125,
+   "tech": 179,
+   "fashion": 128,
    "home": 124,
-   "other": 122,
-   "kids": 119,
+   "other": 123,
+   "kids": 120,
    "kitchen": 55,
    "sport": 37,
    "beauty": 36,
-   "car": 26
+   "car": 27
   },
   "ships_from_israel": 23,
   "first": "2026-11-14"
  },
  "instagram": {
   "followers": 268,
-  "posts": 84
+  "posts": 85
  },
  "aliexpress": {
-  "items": 53,
-  "sales": 395.13,
-  "commission": 21.46,
+  "items": 54,
+  "sales": 403.23,
+  "commission": 22.02,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Payment Completed": 52,
+   "Payment Completed": 53,
    "Buyer Confirmed Receipt": 1,
    "Invalid": 2
   },
@@ -299,6 +299,12 @@
     10,
     102.68,
     3.23
+   ],
+   [
+    "2026-12-08",
+    1,
+    8.1,
+    0.56
    ]
   ],
   "orders": [
@@ -686,6 +692,13 @@
     "sale": 7.85,
     "commission": 0.54,
     "title": "Ourlife WiFi Mini Camera Smart Home Outdoor Security Camera "
+   },
+   {
+    "date": "2026-12-08",
+    "status": "Payment Completed",
+    "sale": 8.1,
+    "commission": 0.56,
+    "title": "1pc Curve Swerve Soccer Ball Magic Football Toy Great Gift P"
    }
   ]
  },
