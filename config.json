@@ -5454,30 +5454,20 @@
     ]
   },
   "manual_reply": {
-    "chat_id": "6464359626",
+    "chat_id": "754199560",
     "send": false,
-    "count": 5,
-    "max_usd": 75,
-    "min_rating": 4.0,
-    "intro_he": "🔎 הנה 5 מעילי קולומביה לגברים עד $75, עם משלוח חינם לישראל:",
-    "queries": [
-      "Columbia Steens Mountain full zip fleece jacket men",
-      "Columbia Watertight II rain jacket men",
-      "Columbia Glennaker rain jacket men",
-      "Columbia Lake 22 down jacket men",
-      "Columbia Powder Lite jacket men",
-      "Columbia Fast Trek fleece jacket men",
-      "Columbia men's windbreaker jacket",
-      "Columbia men's jacket",
-      "Columbia men's puffer jacket",
-      "Columbia men's softshell jacket"
-    ],
-    "require_any": [
-      "columbia"
-    ],
-    "need": "jacket|coat|parka|puffer|anorak|windbreaker",
-    "avoid": "\\b(women'?s?|womens|ladies|girls?|boys?|kids?|toddler|baby|infant|youth|vest|pants|shirt|hat|gloves?|boots?)\\b",
-    "lookups": 35
+    "count": 2,
+    "intro_he": "🔎 היי הראל, מצאנו לך עוד שתי אפשרויות למגפי Rocky:",
+    "items": [
+      {
+        "asin": "B0BFVMMLJM",
+        "note_he": "👢 לא Rocky, אבל דגם דומה מאוד · 🚚 משלוח חינם לישראל"
+      },
+      {
+        "asin": "B014DWBGN0",
+        "note_he": "✅ Rocky מקורי · 🚚 משלוח חינם לישראל. שימו לב: מעל $75 אז יחול מס יבוא"
+      }
+    ]
   },
   "manual_groups": [
     {

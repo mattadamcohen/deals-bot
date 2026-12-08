@@ -2024,8 +2024,9 @@ def manual_reply(state):
     if not m or not amz:
         log("manual reply: no config or Amazon unreachable")
         return
-    seen = []
-    for q in m.get("queries", []):
+    fixed = {x["asin"]: x for x in m.get("items", [])}  # Matt's own picks for this user, with his notes
+    seen = list(fixed)
+    for q in ([] if fixed else m.get("queries", [])):
         for asin, title in amz.search_all(q, m.get("require_any", [])):
             if asin in seen or (m.get("avoid") and re.search(m["avoid"], title, re.I)) or \
                     (m.get("need") and not re.search(m["need"], title, re.I)):
@@ -2035,6 +2036,13 @@ def manual_reply(state):
     for asin in seen[:m.get("lookups", 20)]:
         info = amz.product(asin)
         usd = money(info.get("price"))
+        if asin in fixed:
+            if not usd or not info.get("image"):
+                log(f"manual reply: no price/photo for {asin} right now")
+                continue
+            info["note_he"] = fixed[asin].get("note_he", "")
+            out.append((asin, info))
+            continue
         if not usd or usd > m.get("max_usd", 9999) or info.get("shipping") in ("paid", "no") or not info.get("image") \
                 or float(info.get("rating") or 0) < m.get("min_rating", 4.0):
             continue
@@ -2060,7 +2068,8 @@ def manual_reply(state):
         if info.get("was"):
             p += f" במקום <s>{esc(shekels(info['was']).replace('~', ''))}</s>"
         cap = (f"{RLM}{n}. <b>{esc(name)}</b>\n{p}" + (f" · ⭐ {esc(info['rating'])}" if info.get("rating") else "")
-               + f"\n{RLM}🚚 משלוח חינם לישראל בהזמנה מעל $49\n{RLM}👉 <a href=\"{esc(product_link(asin))}\">לקנייה באמזון</a>")
+               + (f"\n{RLM}{esc(info['note_he'])}" if info.get("note_he") else f"\n{RLM}🚚 משלוח חינם לישראל בהזמנה מעל $49")
+               + f"\n{RLM}👉 <a href=\"{esc(product_link(asin))}\">לקנייה באמזון</a>")
         r = tg("sendPhoto", chat_id=chat, photo=info["image"], caption=cap, parse_mode="HTML")
         if not r.get("ok"):
             tg("sendMessage", chat_id=chat, text=cap, parse_mode="HTML", disable_web_page_preview="true")
