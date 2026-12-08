@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 30
+  "2026-12-08": 31
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -347,6 +347,7 @@
   "baseus ep pro anc": "2026-11-29T10:47:21.722659+00:00",
   "baseus gan w desktop": "2026-11-22T18:45:55.848099+00:00",
   "baseus magnetic car phone": "2026-11-19T16:01:27.640245+00:00",
+  "baseus magnetic power bank": "2026-12-08T17:46:22.766767+00:00",
   "baseus mah car jump": "2026-12-06T15:45:57.284279+00:00",
   "baseus mah power bank": "2026-12-07T09:01:06.055977+00:00",
   "baseus mc pro ear": "2026-11-27T15:45:58.718298+00:00",
@@ -1939,7 +1940,7 @@
  "last_group_at": "2026-12-08T17:08:36.511868+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T16:22:43.376818+00:00",
- "last_post_at": "2026-12-08T17:31:04.679625+00:00",
+ "last_post_at": "2026-12-08T17:46:22.766350+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1957,7 +1958,7 @@
    "left": 4
   },
   "2026-12-08": {
-   "joined": 43,
+   "joined": 44,
    "left": 1
   }
  },
@@ -3092,15 +3093,6 @@
   },
   {
    "alt": [],
-   "id": "1005013531580352",
-   "not_before": "2026-12-08T17:45:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1208e-1005013531580352",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c35jdna5"
-  },
-  {
-   "alt": [],
    "id": "1005012558485781",
    "not_before": "2026-12-09T08:30:00+00:00",
    "over_cap_ok": true,
@@ -3979,6 +3971,7 @@
   "ali-1005013502804674": "2026-11-30T16:30:56.307451+00:00",
   "ali-1005013522495896": "2026-12-02T10:05:35.183001+00:00",
   "ali-1005013525500084": "2026-11-19T17:30:51.321754+00:00",
+  "ali-1005013531580352": "2026-12-08T17:46:22.746697+00:00",
   "ali-1005013547461208": "2026-11-21T17:30:54.319219+00:00",
   "ali-1005013562273432": "2026-12-06T07:04:06.625395+00:00",
   "ali-1005013574194572": "2026-12-05T18:45:55.587429+00:00",
@@ -4019,7 +4012,7 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "aliexpress/car vacuum cleaner",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -4033,17 +4026,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "home",
   "kids",
   "tech",
   "tech",
   "car",
   "fashion",
   "fashion",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "Skechers Men's Summits High Range Slip-in",
   "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
   "Columbia Women's Rose Park Sherpa Pullover",
   "GUESS Sarai Status Satchel",
@@ -4054,7 +4046,8 @@
   "CENRR 98000PA Car Vacuum Cleaner Portable Wireless Cleaner Powerful Strong Suction Handheld Cleaning Machine for Home Appliance",
   "Reebok Womens Fleece Jacket - Full Zip Hooded Coat with Pockets, Midweight",
   "Casio A158WA Series | Unisex Digital Watch | Vintage | WR | 100 SEC Stop Watch | Daily Alarm | Regular Time Keeping: Hour, Minute, Second, PM, Date, Day | Led Light | 7 Yr Battery",
-  "Pok\u00e9mon TCG: First Partner Illustration Collection\u2014Series 3"
+  "Pok\u00e9mon TCG: First Partner Illustration Collection\u2014Series 3",
+  "Baseus Magnetic Power Bank Qi2 15W Wireless Charging 27W Wired with Built-In USB-C Cable Portable Lightweight Thin Power Bank"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4304,5 +4297,5 @@
   "shot-1121-8"
  ],
  "since_ali": 3,
- "tg_offset": 260136528
+ "tg_offset": 260136529
 }
