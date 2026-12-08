@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T20:04:39.045548+00:00",
+ "generated_at": "2026-12-08T04:29:47.875086+00:00",
  "telegram": {
-  "subscribers": 217,
+  "subscribers": 224,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -30,6 +30,10 @@
    {
     "date": "2026-12-07",
     "subs": 217
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 224
    }
   ],
   "giveaway_entries": 99,
@@ -215,13 +219,13 @@
   "posts": 83
  },
  "aliexpress": {
-  "items": 45,
-  "sales": 365.09,
-  "commission": 19.41,
+  "items": 53,
+  "sales": 395.13,
+  "commission": 21.46,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Payment Completed": 44,
+   "Payment Completed": 52,
    "Buyer Confirmed Receipt": 1,
    "Invalid": 2
   },
@@ -288,9 +292,9 @@
    ],
    [
     "2026-12-07",
-    2,
-    72.64,
-    1.18
+    10,
+    102.68,
+    3.23
    ]
   ],
   "orders": [
@@ -608,6 +612,62 @@
     "sale": 8.06,
     "commission": 0.56,
     "title": "Panasonic 3V Lithium Coin Cell Battery CR2032 CR2025 CR2016 "
+   },
+   {
+    "date": "2026-12-07",
+    "status": "Payment Completed",
+    "sale": 4.92,
+    "commission": 0.34,
+    "title": "8pcs Shower Rooms Cabins Pulley &Shower Room Roller /Runners"
+   },
+   {
+    "date": "2026-12-07",
+    "status": "Payment Completed",
+    "sale": 2.28,
+    "commission": 0.15,
+    "title": "Universal anti Door Sagging Track Pulley, Translation Guide "
+   },
+   {
+    "date": "2026-12-07",
+    "status": "Payment Completed",
+    "sale": 3.95,
+    "commission": 0.27,
+    "title": "Multi Functional Vegetable Peeler Stainless Steel With Woode"
+   },
+   {
+    "date": "2026-12-07",
+    "status": "Payment Completed",
+    "sale": 2.64,
+    "commission": 0.18,
+    "title": "Super Strong Waterproof Tape: Stop Leaks, Seal Repairs & Ins"
+   },
+   {
+    "date": "2026-12-07",
+    "status": "Payment Completed",
+    "sale": 3.55,
+    "commission": 0.24,
+    "title": "Adjustable 3-Mode High Pressure Shower Head Large Flow Water"
+   },
+   {
+    "date": "2026-12-07",
+    "status": "Payment Completed",
+    "sale": 7.62,
+    "commission": 0.53,
+    "title": "Super Waterproof Tape Self-adhesive Butyl Sealing Tape Roof "
+   },
+   {
+    "date": "2026-12-07",
+    "status": "Payment Completed",
+    "sale": 1.11,
+    "commission": 0.07,
+    "title": "iLMH Invisible Leg Shortening Clip, Non-Slip Pants Edge Clip"
+   },
+   {
+    "date": "2026-12-07",
+    "status": "Payment Completed",
+    "sale": 3.97,
+    "commission": 0.27,
+    "title": "4/12/16/20 Pcs Replacement Toothbrush Heads Compatible with "
    },
    {
     "date": "2026-12-07",
