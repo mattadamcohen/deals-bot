@@ -1,32 +1,5 @@
 [
  {
-  "asin": "ksp-494409",
-  "title": "בית החלומות של ברבי Barbie DreamHouse מבית Mattel",
-  "title_he": "בית החלומות של ברבי Barbie DreamHouse מבית Mattel",
-  "price": "₪799",
-  "was": "₪1,299",
-  "discount": "38%",
-  "rating": "",
-  "reviews": "",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1962,
-  "image": "https://raw.githubusercontent.com/mattadamcohen/deals-bot/main/data/ksp_img/494409.jpg",
-  "variant": 755,
-  "store": "ksp",
-  "link": "https://ksp.co.il/appkey/22544/item/494409",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "KSP deal",
-  "category_he": "דיל KSP",
-  "posted_at": "2026-12-07T18:30:55.671000+00:00"
- },
- {
   "asin": "ali-1005007476752514",
   "title": "Tuya 1080P WiFi Door Bell Camera Google Alexa Smart Life Video Peephole PIR Motion Detector Digital Door Viewer with Intercom",
   "title_he": "Tuya 1080P WiFi דלת פעמון מצלמת Google Alexa Smart Life וידאו עינית PIR גלאי תנועה מציג דלת דיגיטלי עם אינטרקום",
@@ -1155,5 +1128,35 @@
   "category_en": "Tools",
   "category_he": "כלי עבודה",
   "posted_at": "2026-12-08T18:16:55.098339+00:00"
+ },
+ {
+  "asin": "B0GMY3MKL2",
+  "title": "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
+  "title_he": "טומי הילפיגר ז'קט לנשים, ז'קט קל לאריזה",
+  "price": "$67.55",
+  "was": "",
+  "discount": "",
+  "rating": "4.7",
+  "reviews": "303",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2023,
+  "image": "https://m.media-amazon.com/images/I/81-Pb-iH64L._AC_SL1500_.jpg",
+  "variant": 136,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2023,
+   2024
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/c7b66d3f-a605-442d-842b-c0ab842751c8.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-08T18:31:39.040581+00:00"
  }
 ]

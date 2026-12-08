@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 33
+  "2026-12-08": 34
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -209,7 +209,7 @@
   "B0GWRSTNMJ": "2026-11-24T05:31:38.805664+00:00",
   "B0GWRWC9YH": "2026-12-03T11:16:24.965123+00:00",
   "B0GX2WYTJL": "2026-11-22T17:16:16.095589+00:00",
-  "B0GXN8NPQX": "2026-12-08T12:46:42.402898+00:00",
+  "B0GXN8NPQX": "2026-12-08T18:31:39.124784+00:00",
   "B0GXW2PZR8": "2026-12-06T18:15:55.406833+00:00",
   "B0GY7XWWBL": "2026-12-02T15:31:24.920115+00:00",
   "B0GYPPKBF3": "2026-12-01T05:04:33.534055+00:00",
@@ -1010,7 +1010,7 @@
   "tommy hilfiger down alternative": "2026-12-01T20:16:07.802317+00:00",
   "tommy hilfiger leather orson": "2026-12-08T18:01:41.675474+00:00",
   "tommy hilfiger long sleeve": "2026-12-06T06:39:06.530272+00:00",
-  "tommy hilfiger puffer jacket": "2026-12-08T12:46:42.402903+00:00",
+  "tommy hilfiger puffer jacket": "2026-12-08T18:31:39.124791+00:00",
   "tommy hilfiger slim fit": "2026-12-07T17:33:15.599508+00:00",
   "tommy hilfiger ultra loft": "2026-11-29T16:01:30.205919+00:00",
   "toocki in- retractable cable": "2026-11-20T05:01:02.300781+00:00",
@@ -1129,6 +1129,7 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "finder_limits": {
+  "1125221452:2026-12-08": 1,
   "754199560:2026-12-08": 1
  },
  "focus_done": [
@@ -1942,7 +1943,7 @@
  "last_group_at": "2026-12-08T17:08:36.511868+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T16:22:43.376818+00:00",
- "last_post_at": "2026-12-08T18:16:55.100552+00:00",
+ "last_post_at": "2026-12-08T18:31:39.124221+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3131,17 +3132,17 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
+   "id": "Brand tech",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-08-20",
+   "sid": "focus-brand-tech-2026-12-08-20",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-08-20",
+   "sid": "focus-2026-12-08-19",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3458,6 +3459,7 @@
   "B0GJS1GZB9": "2026-12-08T13:46:01.671262+00:00",
   "B0GKQSF8R1": "2026-12-08T13:01:13.670296+00:00",
   "B0GMWYYRQL": "2026-11-28T14:31:38.998016+00:00",
+  "B0GMY3MKL2": "2026-12-08T18:31:38.986306+00:00",
   "B0GMY567VS": "2026-12-08T12:46:42.340217+00:00",
   "B0GN93PVYX": "2026-11-29T10:15:52.620945+00:00",
   "B0GQH2QVG7": "2026-12-06T18:15:55.347405+00:00",
@@ -4018,8 +4020,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/tool bag"
+  "aliexpress/tool bag",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -4030,17 +4032,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "car",
   "fashion",
   "fashion",
   "other",
   "tech",
   "fashion",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "GUESS Sarai Status Satchel",
   "Vacuum Seal Bags for Clothing Travel, Vacuum Bags for Travel, Wireless Pump",
   "YI 2K 3MP Cameras 2/4Pack Homekit IP Security Protection System with Night Vision for Office/Baby/Nanny/Pet Monitor Wifi CCTV",
   "InnoView Portable Monitor 15.6\" 1080P for Laptop with Storage Bag, Built-in 90\u00b0 Adjustable Stand USB C HDMI Ultra-Slim Portable Laptop Monitor for MacBook Phone PS Xbox Switch",
@@ -4051,7 +4052,8 @@
   "Pok\u00e9mon TCG: First Partner Illustration Collection\u2014Series 3",
   "Baseus Magnetic Power Bank Qi2 15W Wireless Charging 27W Wired with Built-In USB-C Cable Portable Lightweight Thin Power Bank",
   "Tommy Hilfiger Men's Leather Orson RFID Bifold Wallet with Removable Passcase",
-  "3 in 1 Router Milling Groove Bracket, Radius Router Circle Cutting Jig,Aluminum Cabinet Hardware Jig for Woodworking"
+  "3 in 1 Router Milling Groove Bracket, Radius Router Circle Cutting Jig,Aluminum Cabinet Hardware Jig for Woodworking",
+  "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4300,6 +4302,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136531
+ "since_ali": 1,
+ "tg_offset": 260136532
 }
