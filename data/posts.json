@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0DM9943TP",
-  "title": "POLO RALPH LAUREN Cable-Knit Cotton Sweater",
-  "title_he": "POLO RALPH LAUREN סוודר כותנה סרוג בכבלים",
-  "price": "$179.61",
-  "was": "$189.00",
-  "discount": "5%",
-  "rating": "4.2",
-  "reviews": "207",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1932,
-  "image": "https://m.media-amazon.com/images/I/71Xn+J7PgvL._AC_SL1425_.jpg",
-  "variant": 730,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1932,
-   1933
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/03126ba1-8e64-448f-86dd-2012a52d687d.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-07T10:31:17.330771+00:00"
- },
- {
   "asin": "B0DJV36GVL",
   "title": "New Balance Men's 515",
   "title_he": "ניו באלאנס 515 לגברים",
@@ -1158,5 +1128,35 @@
   "category_en": "Car",
   "category_he": "לרכב",
   "posted_at": "2026-12-08T09:07:13.144739+00:00"
+ },
+ {
+  "asin": "B0FDQDCM3F",
+  "title": "PRETTYGARDEN Women's Fall Oversized Holiday Sweaters",
+  "title_he": "סוודרי חג אוברסייז לנשים סתיו PRETTYGARDEN",
+  "price": "$26.99",
+  "was": "$40.99",
+  "discount": "34%",
+  "rating": "4.3",
+  "reviews": "508",
+  "rank": 25,
+  "source": "bestsellers",
+  "message_id": 1987,
+  "image": "https://m.media-amazon.com/images/I/81j3NiGMv7L._AC_SL1500_.jpg",
+  "variant": 282,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   1987,
+   1988
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/56d29fe2-c13f-4a03-942e-e6a8aa4e4bc6/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "fashion/1044456",
+  "category_en": "Women's Sweaters",
+  "category_he": "סוודרים לנשים",
+  "posted_at": "2026-12-08T09:35:03.704878+00:00"
  }
 ]
