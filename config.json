@@ -4687,6 +4687,15 @@
       "over_cap_ok": true,
       "sid": "pick-1208c-B09NCHWVKG",
       "not_before": "2026-12-09T15:00:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0GJS1GZB9",
+      "url": "https://www.amazon.com/dp/B0GJS1GZB9?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1208d-B0GJS1GZB9",
+      "not_before": "2026-12-08T13:37:00+00:00"
     }
   ],
   "giftbox_alternate": true,
