@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 18
+  "2026-12-08": 19
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -205,6 +205,7 @@
   "B0GWRSTNMJ": "2026-11-24T05:31:38.805664+00:00",
   "B0GWRWC9YH": "2026-12-03T11:16:24.965123+00:00",
   "B0GX2WYTJL": "2026-11-22T17:16:16.095589+00:00",
+  "B0GXN8NPQX": "2026-12-08T12:46:42.402898+00:00",
   "B0GXW2PZR8": "2026-12-06T18:15:55.406833+00:00",
   "B0GY7XWWBL": "2026-12-02T15:31:24.920115+00:00",
   "B0GYPPKBF3": "2026-12-01T05:04:33.534055+00:00",
@@ -993,6 +994,7 @@
   "tommy hilfiger classic zip": "2026-12-06T16:03:20.019692+00:00",
   "tommy hilfiger down alternative": "2026-12-01T20:16:07.802317+00:00",
   "tommy hilfiger long sleeve": "2026-12-06T06:39:06.530272+00:00",
+  "tommy hilfiger puffer jacket": "2026-12-08T12:46:42.402903+00:00",
   "tommy hilfiger slim fit": "2026-12-07T17:33:15.599508+00:00",
   "tommy hilfiger ultra loft": "2026-11-29T16:01:30.205919+00:00",
   "toocki in- retractable cable": "2026-11-20T05:01:02.300781+00:00",
@@ -1917,7 +1919,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T09:34:59.282822+00:00",
- "last_post_at": "2026-12-08T12:02:43.726056+00:00",
+ "last_post_at": "2026-12-08T12:46:42.402636+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1935,7 +1937,7 @@
    "left": 4
   },
   "2026-12-08": {
-   "joined": 20,
+   "joined": 23,
    "left": 0
   }
  },
@@ -2999,14 +3001,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-08-13",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-08-14",
    "store": "amazon_focus",
    "url": "focus"
@@ -3018,6 +3012,107 @@
    "sid": "coupon-deal-2026-12-08-14",
    "store": "ali_coupon",
    "url": "coupon"
+  },
+  {
+   "alt": [],
+   "id": "B0GKQSF8R1",
+   "not_before": "2026-12-08T13:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1208c-B0GKQSF8R1",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0GKQSF8R1?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "B09K3FWMPL",
+   "not_before": "2026-12-08T14:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1208c-B09K3FWMPL",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B09K3FWMPL?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "B0D96Q36G5",
+   "not_before": "2026-12-08T16:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1208c-B0D96Q36G5",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0D96Q36G5?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "B0H2JVZYZZ",
+   "not_before": "2026-12-08T17:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1208c-B0H2JVZYZZ",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0H2JVZYZZ?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "B07KFFVGZD",
+   "not_before": "2026-12-08T19:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1208c-B07KFFVGZD",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B07KFFVGZD?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "B08HVJQ2YP",
+   "not_before": "2026-12-09T06:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1208c-B08HVJQ2YP",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B08HVJQ2YP?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "B0D3M316PC",
+   "not_before": "2026-12-09T07:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1208c-B0D3M316PC",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0D3M316PC?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "B0B785VC19",
+   "not_before": "2026-12-09T09:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1208c-B0B785VC19",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0B785VC19?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "B0GD6R7CFJ",
+   "not_before": "2026-12-09T11:00:00+00:00",
+   "over_cap_ok": true,
+   "repost": true,
+   "sid": "pick-1208c-B0GD6R7CFJ",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0GD6R7CFJ?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "B0DK4MWMFP",
+   "not_before": "2026-12-09T13:00:00+00:00",
+   "over_cap_ok": true,
+   "repost": true,
+   "sid": "pick-1208c-B0DK4MWMFP",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0DK4MWMFP?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "B09NCHWVKG",
+   "not_before": "2026-12-09T15:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1208c-B09NCHWVKG",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B09NCHWVKG?tag=ilamazondeals-20"
   }
  ],
  "posted": {
@@ -3321,6 +3416,7 @@
   "B0GHMKCNGZ": "2026-11-30T11:01:09.607776+00:00",
   "B0GHMZXX8Y": "2026-11-21T16:01:21.144762+00:00",
   "B0GMWYYRQL": "2026-11-28T14:31:38.998016+00:00",
+  "B0GMY567VS": "2026-12-08T12:46:42.340217+00:00",
   "B0GN93PVYX": "2026-11-29T10:15:52.620945+00:00",
   "B0GQH2QVG7": "2026-12-06T18:15:55.347405+00:00",
   "B0GQVL33CS": "2026-12-02T16:46:46.748821+00:00",
@@ -3873,8 +3969,8 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids headphones",
   "aliexpress/building blocks set",
+  "pick",
   "pick",
   "pick"
  ],
@@ -3887,17 +3983,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "car",
   "fashion",
   "other",
   "home",
   "kids",
   "kids",
-  "other"
+  "other",
+  "fashion"
  ],
  "recent_titles": [
-  "Dickies Mens Loose Fit Double Knee Work Pants",
   "Fossil Men's Wallet, Wade Leather Bifold Wallet with Flip ID, Black",
   "USB Starry Sky Projector Night Light 360\u00b0 Adjustable Galaxy Atmosphere Lamp for Car Interior Home Bedroom Romantic Nightlight",
   "adidas Originals Women's Swift Run Shoes Sneaker",
@@ -3908,7 +4003,8 @@
   "YHKEMA Noise Cancelling Headphones for Kids, SNR 27dB Safety Noise Reduction Ear Muffs for Autism Sensory &Concentration Aid",
   "DIY Retro Electrical Appliances Furniture TV Computer Tape Walkman Play Game Consoles Radio Building Blocks Model Brick Set Toys",
   "1pc Curve Swerve Soccer Ball Magic Football Toy Great Gift Perfect For Outdoor Game Match Football Training Or Game",
-  "Skechers Men's Summits High Range Slip-in"
+  "Skechers Men's Summits High Range Slip-in",
+  "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4068,6 +4164,17 @@
   "pick-1207f-B0FV296SWD",
   "pick-1208-1005012862911147",
   "pick-1208b-1005013668472481",
+  "pick-1208c-B07KFFVGZD",
+  "pick-1208c-B08HVJQ2YP",
+  "pick-1208c-B09K3FWMPL",
+  "pick-1208c-B09NCHWVKG",
+  "pick-1208c-B0B785VC19",
+  "pick-1208c-B0D3M316PC",
+  "pick-1208c-B0D96Q36G5",
+  "pick-1208c-B0DK4MWMFP",
+  "pick-1208c-B0GD6R7CFJ",
+  "pick-1208c-B0GKQSF8R1",
+  "pick-1208c-B0H2JVZYZZ",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -4140,6 +4247,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136503
+ "since_ali": 2,
+ "tg_offset": 260136506
 }
