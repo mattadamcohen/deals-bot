@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 23
+  "2026-12-08": 24
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -303,6 +303,7 @@
   "B0HSXN36WF": "2026-12-02T09:32:02.251365+00:00",
   "B0HTM11L5K": "2026-12-07T06:50:30.401022+00:00",
   "B0HTMMKF37": "2026-12-07T15:31:27.096610+00:00",
+  "B0HV2Z7WSR": "2026-12-08T14:31:00.650800+00:00",
   "a pair of plush": "2026-11-25T13:31:24.203850+00:00",
   "acer aspire go ai": "2026-11-23T08:31:07.196751+00:00",
   "acer iconia tab a": "2026-12-06T15:01:19.706366+00:00",
@@ -633,6 +634,7 @@
   "in- electric spin scrubber": "2026-11-30T06:01:09.375807+00:00",
   "in- hair straightener curler": "2026-11-23T11:15:47.931315+00:00",
   "in- hand-cranked rotating fruit": "2026-11-25T06:45:51.498182+00:00",
+  "innoview portable monitor p": "2026-12-08T14:31:00.650807+00:00",
   "instant camera gift set": "2026-11-21T13:01:04.756891+00:00",
   "intelligent sensor trash can": "2026-12-06T18:45:47.830798+00:00",
   "invicta pro diver collection": "2026-12-07T16:05:40.789834+00:00",
@@ -1926,7 +1928,7 @@
  "last_bundle_day": "2026-11-29",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T09:34:59.282822+00:00",
- "last_post_at": "2026-12-08T14:06:15.405110+00:00",
+ "last_post_at": "2026-12-08T14:31:00.650415+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1944,7 +1946,7 @@
    "left": 4
   },
   "2026-12-08": {
-   "joined": 29,
+   "joined": 30,
    "left": 0
   }
  },
@@ -3006,15 +3008,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B09K3FWMPL",
-   "not_before": "2026-12-08T14:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1208c-B09K3FWMPL",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B09K3FWMPL?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "B0D96Q36G5",
    "not_before": "2026-12-08T16:00:00+00:00",
    "over_cap_ok": true,
@@ -3234,6 +3227,7 @@
   "B09BDG5RP3": "2026-11-18T10:05:20.176356+00:00",
   "B09H25VF96": "2026-12-04T09:30:56.631931+00:00",
   "B09JFV7HHY": "2026-11-23T14:05:33.168530+00:00",
+  "B09K3FWMPL": "2026-12-08T14:31:00.623056+00:00",
   "B09NKZFTXS": "2026-11-22T17:45:46.941670+00:00",
   "B09NTNXZ5V": "2026-12-07T17:45:54.159524+00:00",
   "B09RTVD1GF": "2026-11-18T17:00:58.161748+00:00",
@@ -3994,16 +3988,15 @@
  ],
  "recent_themes": [
   "kids",
-  "kids",
   "other",
   "fashion",
   "other",
   "other",
   "home",
-  "kids"
+  "kids",
+  "tech"
  ],
  "recent_titles": [
-  "DDPAI Dash Cam N1 Dual Front & Rear Recording NightVIS 1296P Dash Cam Recorder Car DVR App Control",
   "PRETTYGARDEN Women's Fall Oversized Holiday Sweaters",
   "Nike mens Sportswear Club Pullover HoodieHoodie",
   "YHKEMA Noise Cancelling Headphones for Kids, SNR 27dB Safety Noise Reduction Ear Muffs for Autism Sensory &Concentration Aid",
@@ -4014,7 +4007,8 @@
   "Columbia Women's Rose Park Sherpa Pullover",
   "GUESS Sarai Status Satchel",
   "Vacuum Seal Bags for Clothing Travel, Vacuum Bags for Travel, Wireless Pump",
-  "YI 2K 3MP Cameras 2/4Pack Homekit IP Security Protection System with Night Vision for Office/Baby/Nanny/Pet Monitor Wifi CCTV"
+  "YI 2K 3MP Cameras 2/4Pack Homekit IP Security Protection System with Night Vision for Office/Baby/Nanny/Pet Monitor Wifi CCTV",
+  "InnoView Portable Monitor 15.6\" 1080P for Laptop with Storage Bag, Built-in 90\u00b0 Adjustable Stand USB C HDMI Ultra-Slim Portable Laptop Monitor for MacBook Phone PS Xbox Switch"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4258,6 +4252,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 5,
- "tg_offset": 260136512
+ "since_ali": 6,
+ "tg_offset": 260136513
 }
