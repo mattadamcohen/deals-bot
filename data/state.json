@@ -1963,10 +1963,16 @@
    "name": "Gad",
    "username": "enteprise8",
    "via": "bot"
+  },
+  "9132959119": {
+   "at": "2026-12-09T21:15:54.665360+00:00",
+   "name": "Of",
+   "username": "Of20022",
+   "via": "bot"
   }
  },
- "giveaway_last_count": 299,
- "giveaway_last_milestone": 250,
+ "giveaway_last_count": 300,
+ "giveaway_last_milestone": 300,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
   "https://t.me/+6AHeSsixu5syZWM8": "1125221452",
@@ -1975,6 +1981,7 @@
   "https://t.me/+IB0QTwZALxtjNDQ8": "1139221366",
   "https://t.me/+QiOA6dkwD3NjOTE8": "1763719082",
   "https://t.me/+_EZ_V5B2bII1NGI0": "7451033627",
+  "https://t.me/+_cw497ZTgQc2MmQ0": "9132959119",
   "https://t.me/+dlp8ho0hlLk0ZGNk": "8942957999",
   "https://t.me/+g5yrj3BSuhNkZTY0": "7289059091",
   "https://t.me/+sE9ljVO-fQE5NmE0": "592787776"
@@ -2015,6 +2022,10 @@
   "8942957999": {
    "joined": [],
    "link": "https://t.me/+dlp8ho0hlLk0ZGNk"
+  },
+  "9132959119": {
+   "joined": [],
+   "link": "https://t.me/+_cw497ZTgQc2MmQ0"
   }
  },
  "giveaway_seen": [
@@ -2027,7 +2038,8 @@
   "5541600011",
   "64460364",
   "5030670249",
-  "1523408731"
+  "1523408731",
+  "9132959119"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -2067,7 +2079,7 @@
    "left": 1
   },
   "2026-12-09": {
-   "joined": 34,
+   "joined": 35,
    "left": 5
   }
  },
@@ -4412,5 +4424,5 @@
   "shot-1121-8"
  ],
  "since_ali": 4,
- "tg_offset": 260136585
+ "tg_offset": 260136589
 }
