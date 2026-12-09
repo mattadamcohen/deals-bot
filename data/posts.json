@@ -1,32 +1,5 @@
 [
  {
-  "asin": "B0H2JVZYZZ",
-  "title": "Pokémon TCG: First Partner Illustration Collection—Series 3",
-  "title_he": "Pokémon TCG: אוסף איורי השותף הראשון - סדרה 3",
-  "price": "$36.99",
-  "was": "",
-  "discount": "",
-  "rating": "4.5",
-  "reviews": "821",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2018,
-  "image": "https://m.media-amazon.com/images/I/81LQc5zS0+L._AC_SL1500_.jpg",
-  "variant": 893,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-08T17:31:04.678061+00:00"
- },
- {
   "asin": "ali-1005013531580352",
   "title": "Baseus Magnetic Power Bank Qi2 15W Wireless Charging 27W Wired with Built-In USB-C Cable Portable Lightweight Thin Power Bank",
   "title_he": "Baseus Magnetic Power Bank Qi2 15W Wireless Charging 27W Wired with Built-In USB-C Cable Portable Lightweight Thin Power Bank",
@@ -1167,5 +1140,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-09T16:01:22.076366+00:00"
+ },
+ {
+  "asin": "B015NBTAOW",
+  "title": "TECKNET Wireless Mouse, 2.4G Ergonomic Computer Mouse, 2600 DPI, Purple",
+  "title_he": "עכבר אלחוטי TECKNET, עכבר מחשב ארגונומי 2.4G, 2600 DPI, סגול",
+  "price": "$9.89",
+  "was": "$15.99",
+  "discount": "38%",
+  "rating": "4.5",
+  "reviews": "80,236",
+  "rank": 3,
+  "source": "bestsellers",
+  "message_id": 2086,
+  "image": "https://m.media-amazon.com/images/I/71tqvuHgIlL._AC_SL1500_.jpg",
+  "variant": 367,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2086,
+   2087
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/7365f91c-fea3-4793-85ea-1ac02147e28d/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pc/11036491",
+  "category_en": "Computer Mice",
+  "category_he": "עכברים",
+  "posted_at": "2026-12-09T16:21:57.241542+00:00"
  }
 ]
