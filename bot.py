@@ -2097,11 +2097,12 @@ def manual_reply(state):
     """Hand-made answer to a finder user (Matt's request): config "manual_reply" = {chat_id, intro_he, queries,
     require_any, need, avoid, max_usd, count, send}. send=false only logs the picks and tells Matt."""
     m = CONFIG.get("manual_reply") or {}
-    amz = amazon_israel(state)
-    if not m or not amz:
+    fixed = {x["asin"]: x for x in m.get("items", []) if x.get("asin")}  # Matt's own picks for this user, with his notes
+    ali = [x for x in m.get("items", []) if x.get("ali")]  # Matt's AliExpress picks: {ali, title_he, usd, was_usd, rating, sold, image, link, note_he}
+    amz = amazon_israel(state) if (fixed or m.get("queries")) else None
+    if not m or (not amz and not ali):
         log("manual reply: no config or Amazon unreachable")
         return
-    fixed = {x["asin"]: x for x in m.get("items", [])}  # Matt's own picks for this user, with his notes
     seen = list(fixed)
     for q in ([] if fixed else m.get("queries", [])):
         for asin, title in amz.search_all(q, m.get("require_any", [])):
@@ -2110,7 +2111,7 @@ def manual_reply(state):
                 continue
             seen.append(asin)
     out, fams = [], set()
-    for asin in seen[:m.get("lookups", 20)]:
+    for asin in (seen[:m.get("lookups", 20)] if amz else []):
         info = amz.product(asin)
         usd = money(info.get("price"))
         if asin in fixed:
@@ -2132,14 +2133,32 @@ def manual_reply(state):
         out.append((asin, info))
         if len(out) >= m.get("count", 5):
             break
+    for x in ali:
+        out.append(("ali:" + str(x["ali"]), {"title_he": x["title_he"], "price": f"${x['usd']}",
+                    "was": f"${x['was_usd']}" if x.get("was_usd") else "", "rating": x.get("rating", ""),
+                    "sold": x.get("sold"), "image": x["image"], "note_he": x.get("note_he", ""), "link": x["link"],
+                    "title": x["title_he"], "shipping": "ali"}))
     report = [f"{a} {i.get('price')} ship={i.get('shipping')} ⭐{i.get('rating')} {i.get('title', '')[:70]}" for a, i in out]
     log("manual reply picks:\n" + "\n".join(report))
+    # draft: the exact messages go to Matt's chat; send: they go to the user
+    chat = str(m["chat_id"]) if m.get("send") else str(CONFIG.get("owner_chat_id", ""))
     if not m.get("send"):
-        tg_owner("📝 Manual reply draft (not sent):\n" + "\n".join(report))
-        return
-    chat = str(m["chat_id"])
+        tg_owner(f"📝 Manual reply DRAFT for {m.get('chat_id')} (not sent). This is exactly what they'll get:")
     tg("sendMessage", chat_id=chat, text=m.get("intro_he", "🔎 מצאתי בשבילכם עוד אפשרויות:"))
     for n, (asin, info) in enumerate(out, 1):
+        if asin.startswith("ali:"):
+            p = f"{RLM}💰 <b>{esc(shekels(info['price']).replace('~', ''))}</b>"
+            if info.get("was"):
+                p += f" במקום <s>{esc(shekels(info['was']).replace('~', ''))}</s>"
+            stats = " · ".join(t for t in [f"👍 {info['rating']} דירוג חיובי" if info.get("rating") else "",
+                                           f"{info['sold']:,} נמכרו" if info.get("sold") else ""] if t)
+            cap = (f"{RLM}{n}. <b>{esc(info['title_he'])}</b>\n{p}" + (f"\n{RLM}{esc(stats)}" if stats else "")
+                   + (f"\n{RLM}{esc(info['note_he'])}" if info.get("note_he") else "")
+                   + f"\n{RLM}👉 <a href=\"{esc(info['link'])}\">לקנייה באליאקספרס</a>")
+            r = tg("sendPhoto", chat_id=chat, photo=info["image"], caption=cap, parse_mode="HTML")
+            if not r.get("ok"):
+                tg("sendMessage", chat_id=chat, text=cap, parse_mode="HTML", disable_web_page_preview="true")
+            continue
         name = to_hebrew(short(split_title(strip_junk(info["title"]))[0], 70))
         p = f"{RLM}💰 <b>{esc(shekels(info['price']).replace('~', ''))}</b>"
         if info.get("was"):
@@ -2150,9 +2169,10 @@ def manual_reply(state):
         r = tg("sendPhoto", chat_id=chat, photo=info["image"], caption=cap, parse_mode="HTML")
         if not r.get("ok"):
             tg("sendMessage", chat_id=chat, text=cap, parse_mode="HTML", disable_web_page_preview="true")
-    tg("sendMessage", chat_id=chat, text="🛍️ רוצים עוד? פשוט כתבו חיפוש נוסף. ועוד דילים כל יום בערוץ: t.me/ilamazondeals",
+    tg("sendMessage", chat_id=chat, text=m.get("outro_he", "🛍️ רוצים עוד? פשוט כתבו חיפוש נוסף. ועוד דילים כל יום בערוץ: t.me/ilamazondeals"),
        disable_web_page_preview="true")
-    tg_owner(f"✅ Sent {len(out)} options to {chat}:\n" + "\n".join(report))
+    if m.get("send"):
+        tg_owner(f"✅ Sent {len(out)} options to {chat}:\n" + "\n".join(report))
 
 
 
