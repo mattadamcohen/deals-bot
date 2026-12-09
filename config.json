@@ -5504,5 +5504,26 @@
     "until": "2026-12-08T21:00:00+00:00",
     "gap_minutes": 19,
     "note": "Matt Dec 8: busier evening, ~19 min between posts (normally ~26)"
-  }
+  },
+  "ksp_cat_posts": [
+    {
+      "sid": "kspcat-13289-magnets",
+      "cat": "13289",
+      "not_before": "2026-12-09T09:00:00+00:00",
+      "images": [
+        "data/ksp_img/cat13289_1.jpg",
+        "data/ksp_img/cat13289_2.jpg",
+        "data/ksp_img/cat13289_3.jpg"
+      ],
+      "caption_he": [
+        "🧲 <b>מגנטים להרכבה Playmager ב-KSP</b>",
+        "",
+        "49 ערכות לבחירה: מגנטים להרכבה בתלת מימד, מסלולי מכוניות, לונה פארק ועוד",
+        "💰 <b>מ-₪28 ועד ₪229</b>",
+        "🎁 על חלק מהערכות: 2 ב-₪155 ומתנה לרוכשים",
+        "",
+        "🇮🇱 KSP: משלוח בארץ או איסוף מסניף, אחריות בישראל"
+      ]
+    }
+  ]
 }

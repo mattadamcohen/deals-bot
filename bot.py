@@ -2108,6 +2108,33 @@ def manual_group_post(state, test=False):
         return ok
     return False
 
+
+def ksp_cat_post(state, test=False):
+    """A KSP category page as one post (Matt, Dec 9): 3 product photos as an album, a caption with the price range,
+    and one affiliate link to the whole listing. Config "ksp_cat_posts": {sid, cat, caption_he, images, not_before}."""
+    done = state.setdefault("ksp_cat_done", [])
+    for g in CONFIG.get("ksp_cat_posts", []):
+        if g["sid"] in done or (not test and g.get("not_before", "") > now().isoformat()):
+            continue
+        url = f"https://ksp.co.il/appkey/{CONFIG.get('ksp_affiliate', '22544')}/cat/{g['cat']}"
+        text = "\n".join(f"{RLM}{l}" if l else "" for l in g["caption_he"]) + f'\n\n{RLM}👉 <a href="{esc(url)}">לכל האפשרויות ב-KSP</a>'
+        files, media = {}, []
+        for n, path in enumerate(g["images"], 1):
+            files[f"p{n}"] = (f"p{n}.jpg", (ROOT / path).read_bytes(), "image/jpeg")
+            media.append({"type": "photo", "media": f"attach://p{n}"})
+        media[0].update(caption=text, parse_mode="HTML")
+        chat = str(CONFIG.get("owner_chat_id")) if test else TG_CHAT
+        r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendMediaGroup",
+                          data={"chat_id": chat, "media": json.dumps(media), "disable_notification": "true"}, files=files, timeout=120)
+        log(f"KSP category post {g['sid']}{' (test to Matt)' if test else ''}: {r.status_code} {r.text[:120]}")
+        if r.ok and not test and not OWNER_TEST:
+            done.append(g["sid"])
+            today = israel_now().date().isoformat()
+            state["last_post_at"] = now().isoformat()
+            state["day_counts"] = {today: state.get("day_counts", {}).get(today, 0) + 1}
+        return r.ok
+    return False
+
 def bundle_post(state):
     """Every few days: 3 cheap, top-rated Amazon add-ons in one post (to fill a $49 free-shipping cart)."""
     today = israel_now().date()
@@ -2298,6 +2325,10 @@ def main():
         manual_reply(state)
         save_state(state)
         return
+    if arg("store") == "kspcat-test":
+        ksp_cat_post(state, test=True)
+        save_state(state)
+        return
     if arg("store") == "mgroup-test":
         manual_group_post(state, test=True)
         save_state(state)
@@ -2450,7 +2481,7 @@ def main():
             fdone.add(sid)
     state["focus_done"] = sorted(fdone)[-60:]
     # group posts go out at their hours even when Matt's picks are waiting (only twice a day)
-    if due is True and not targeted and not OWNER_TEST and (manual_group_post(state) or group_post(state)):
+    if due is True and not targeted and not OWNER_TEST and (manual_group_post(state) or ksp_cat_post(state) or group_post(state)):
         save_state(state)
         return
     # Matt's own picks (links he sent the bot) go first
