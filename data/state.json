@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 3
+  "2026-12-09": 4
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -103,6 +103,7 @@
   "B0DH6N3VQL": "2026-11-26T16:31:05.011322+00:00",
   "B0DH6YYBRV": "2026-11-30T07:30:54.520136+00:00",
   "B0DHTRP7XV": "2026-11-16T05:34:38.382997+00:00",
+  "B0DJ2QFXVV": "2026-12-09T06:01:09.465217+00:00",
   "B0DJ99G7L7": "2026-12-01T20:16:07.802312+00:00",
   "B0DJPCC7C9": "2026-12-07T08:16:08.989795+00:00",
   "B0DJWRLJMD": "2026-12-07T13:01:16.124575+00:00",
@@ -371,6 +372,7 @@
   "bedsure comforter duvet insert": "2026-12-06T10:28:28.213911+00:00",
   "bedsure fleece bed blankets": "2026-11-16T06:31:23.838497+00:00",
   "bedsure gentlesoft throw blanket": "2026-12-06T18:30:57.974567+00:00",
+  "bedsure pillows queen size": "2026-12-09T06:01:09.465225+00:00",
   "bedsure satin pillowcases queen": "2026-11-16T05:34:38.383004+00:00",
   "beqhause dirt trapper door": "2026-11-21T15:00:57.312823+00:00",
   "berox": "2026-12-02T17:30:50.897903+00:00",
@@ -1956,7 +1958,7 @@
  "last_group_at": "2026-12-08T19:18:42.836275+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T05:34:07.960551+00:00",
- "last_post_at": "2026-12-09T05:34:16.037801+00:00",
+ "last_post_at": "2026-12-09T06:01:09.464780+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3066,15 +3068,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B08HVJQ2YP",
-   "not_before": "2026-12-09T06:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1208c-B08HVJQ2YP",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B08HVJQ2YP?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "B0D3M316PC",
    "not_before": "2026-12-09T07:30:00+00:00",
    "over_cap_ok": true,
@@ -3155,6 +3148,14 @@
    "sid": "pick-1208e-1005010354816940",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c3uYcgTL"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-09-8",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3255,6 +3256,7 @@
   "B08DXRDBTF": "2026-11-28T16:04:35.333645+00:00",
   "B08HDJC2JF": "2026-12-01T12:46:25.318669+00:00",
   "B08HN2V7GY": "2026-11-24T10:01:08.434484+00:00",
+  "B08HVJQ2YP": "2026-12-09T06:01:09.441551+00:00",
   "B08JCD4PS6": "2026-11-16T17:01:49.041986+00:00",
   "B08JQLTHYF": "2026-12-08T10:01:30.501881+00:00",
   "B08KHZY581": "2026-12-08T19:18:42.762027+00:00",
@@ -4041,8 +4043,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "kitchen/510136"
+  "kitchen/510136",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -4053,17 +4055,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "pets",
   "fashion",
   "other",
   "home",
   "other",
-  "kitchen"
+  "kitchen",
+  "other"
  ],
  "recent_titles": [
-  "Baseus Magnetic Power Bank Qi2 15W Wireless Charging 27W Wired with Built-In USB-C Cable Portable Lightweight Thin Power Bank",
   "Tommy Hilfiger Men's Leather Orson RFID Bifold Wallet with Removable Passcase",
   "3 in 1 Router Milling Groove Bracket, Radius Router Circle Cutting Jig,Aluminum Cabinet Hardware Jig for Woodworking",
   "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
@@ -4074,7 +4075,8 @@
   "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
   "Calphalon Ceramic Nonstick Cookware Set, Quick Cleaning, Metal Utensil-Safe",
   "Columbia Women's Fire Side Reignited Overlay Full Zip",
-  "Owala FreeSip Stainless Steel Water Bottle 24 oz Very, Very Dark"
+  "Owala FreeSip Stainless Steel Water Bottle 24 oz Very, Very Dark",
+  "Bedsure Pillows Queen Size Set of 2, Bed Pillows for Sleeping"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4323,6 +4325,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 5,
+ "since_ali": 6,
  "tg_offset": 260136550
 }
