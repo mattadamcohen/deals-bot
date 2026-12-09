@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0H6CK52DX",
-  "title": "Champion Women's Powerblend Fleece Pullover Hoodie, C Logo",
-  "title_he": "קפוצ'ון סוודר פליס Powerblend נשים אלוף, לוגו C",
-  "price": "$37.50",
-  "was": "",
-  "discount": "",
-  "rating": "4.5",
-  "reviews": "60",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1978,
-  "image": "https://m.media-amazon.com/images/I/71i0qCq9c6L._AC_SL1500_.jpg",
-  "variant": 526,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1978,
-   1979
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/5b809239-6eb4-4033-9f53-c49c5e30c06e/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-08T06:46:13.319613+00:00"
- },
- {
   "asin": "B0D3692N4F",
   "title": "Dickies Mens Loose Fit Double Knee Work Pants",
   "title_he": "מכנסי עבודה כפולים ברכיים של Dickies Mens Loose Fit",
@@ -1167,5 +1137,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-09T05:02:49.984226+00:00"
+ },
+ {
+  "asin": "B0FYHXW4VM",
+  "title": "Columbia Women's Fire Side Reignited Overlay Full Zip",
+  "title_he": "Columbia Women's Fire Side Regnited Overlay Full Zip",
+  "price": "$74.70",
+  "was": "$100.00",
+  "discount": "25%",
+  "rating": "4.5",
+  "reviews": "8",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2039,
+  "image": "https://m.media-amazon.com/images/I/81rsb9duxtL._AC_SL1500_.jpg",
+  "variant": 363,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2039,
+   2040
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/b3d356b6-5f6e-4235-90e0-1dd6e77cf095/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-09T05:16:30.623822+00:00"
  }
 ]

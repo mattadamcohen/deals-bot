@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 1
+  "2026-12-09": 2
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -167,7 +167,7 @@
   "B0FR7RVK1T": "2026-11-22T15:46:33.323604+00:00",
   "B0FY3SNNXH": "2026-12-07T08:31:11.943949+00:00",
   "B0FYFDD1WW": "2026-12-03T08:17:23.953609+00:00",
-  "B0FYJ5NKQQ": "2026-12-04T14:48:58.261548+00:00",
+  "B0FYJ5NKQQ": "2026-12-09T05:16:30.627189+00:00",
   "B0G1279DC2": "2026-12-08T06:46:13.321941+00:00",
   "B0G1VJ1537": "2026-12-08T20:46:06.595526+00:00",
   "B0G26TJLWV": "2026-11-29T14:31:08.774996+00:00",
@@ -460,7 +460,7 @@
   "columbia ascender softshell jacket": "2026-12-03T07:31:30.484242+00:00",
   "columbia benton springs full": "2026-11-23T07:46:01.761921+00:00",
   "columbia fast trek ii": "2026-12-07T05:16:23.122983+00:00",
-  "columbia fire side reignited": "2026-12-04T14:48:58.261552+00:00",
+  "columbia fire side reignited": "2026-12-09T05:16:30.627198+00:00",
   "columbia heavenly hooded jacket": "2026-11-30T07:01:47.401980+00:00",
   "columbia labyrinth loop ii": "2026-12-06T17:33:01.184328+00:00",
   "columbia men s hart": "2026-12-08T19:01:13.388723+00:00",
@@ -1956,7 +1956,7 @@
  "last_group_at": "2026-12-08T19:18:42.836275+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T16:22:43.376818+00:00",
- "last_post_at": "2026-12-09T05:02:49.985792+00:00",
+ "last_post_at": "2026-12-09T05:16:30.626662+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3137,14 +3137,6 @@
    "sid": "pick-1208e-1005010354816940",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c3uYcgTL"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-08-22",
-   "store": "amazon_focus",
-   "url": "focus"
   }
  ],
  "posted": {
@@ -3443,6 +3435,7 @@
   "B0FXNV9CXF": "2026-12-03T09:46:10.589691+00:00",
   "B0FY4D1Q12": "2026-11-26T19:01:03.144511+00:00",
   "B0FYFDD1WW": "2026-12-03T08:17:23.915322+00:00",
+  "B0FYHXW4VM": "2026-12-09T05:16:30.515630+00:00",
   "B0FYJ1FJF6": "2026-12-04T14:48:58.179819+00:00",
   "B0FYMN9QWG": "2026-11-23T06:15:47.029993+00:00",
   "B0G1VBDXYF": "2026-11-30T12:05:04.265542+00:00",
@@ -4027,7 +4020,7 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "aliexpress/cat toys",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -4041,17 +4034,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "tech",
   "other",
   "pets",
   "fashion",
   "other",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "Casio A158WA Series | Unisex Digital Watch | Vintage | WR | 100 SEC Stop Watch | Daily Alarm | Regular Time Keeping: Hour, Minute, Second, PM, Date, Day | Led Light | 7 Yr Battery",
   "Pok\u00e9mon TCG: First Partner Illustration Collection\u2014Series 3",
   "Baseus Magnetic Power Bank Qi2 15W Wireless Charging 27W Wired with Built-In USB-C Cable Portable Lightweight Thin Power Bank",
   "Tommy Hilfiger Men's Leather Orson RFID Bifold Wallet with Removable Passcase",
@@ -4062,7 +4054,8 @@
   "Little Yellow Duck Pet Treat Dispenser Interactive Food Leaking Toy for Cats Dogs Training Slow Feeder Auto Feeder Pet Supplies",
   "Herschel Unisex City Backpack, Huckleberry Diamond, Standard - 16L",
   "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
-  "Calphalon Ceramic Nonstick Cookware Set, Quick Cleaning, Metal Utensil-Safe"
+  "Calphalon Ceramic Nonstick Cookware Set, Quick Cleaning, Metal Utensil-Safe",
+  "Columbia Women's Fire Side Reignited Overlay Full Zip"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4311,6 +4304,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 4,
  "tg_offset": 260136550
 }
