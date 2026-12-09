@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T20:03:10.589078+00:00",
+ "generated_at": "2026-12-09T04:30:35.385589+00:00",
  "telegram": {
-  "subscribers": 266,
+  "subscribers": 276,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -34,6 +34,10 @@
    {
     "date": "2026-12-08",
     "subs": 266
+   },
+   {
+    "date": "2026-12-09",
+    "subs": 276
    }
   ],
   "giveaway_entries": 99,
@@ -219,8 +223,8 @@
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 268,
-  "posts": 88
+  "followers": 270,
+  "posts": 89
  },
  "aliexpress": {
   "items": 55,
@@ -229,8 +233,8 @@
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Payment Completed": 54,
-   "Buyer Confirmed Receipt": 1,
+   "Payment Completed": 51,
+   "Buyer Confirmed Receipt": 4,
    "Invalid": 2
   },
   "by_day": [
@@ -331,21 +335,21 @@
    },
    {
     "date": "2026-11-26",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 2.77,
     "commission": 0.19,
     "title": "5Pcs Silicone Finger Protector Finger Caps High Temperature "
    },
    {
     "date": "2026-11-26",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 1.93,
     "commission": 0.13,
     "title": "12pcs Heavy-Duty Stainless Steel Food Bag Sealing Clips - Ai"
    },
    {
     "date": "2026-11-26",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 4.76,
     "commission": 0.33,
     "title": "10Pcs Silicone Gel Tube Hand Bandage Finger Protector Anti-c"
