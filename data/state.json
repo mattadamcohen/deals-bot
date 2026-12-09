@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-08": 40
+  "2026-12-09": 1
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -206,6 +206,7 @@
   "B0GTY387C2": "2026-11-26T07:01:06.810501+00:00",
   "B0GVL5W1BZ": "2026-12-08T12:02:43.726371+00:00",
   "B0GW2XT1FF": "2026-11-29T10:15:52.669441+00:00",
+  "B0GWDT7L2T": "2026-12-09T05:02:49.986132+00:00",
   "B0GWHQPFS2": "2026-11-24T12:31:01.926835+00:00",
   "B0GWMM2QRN": "2026-11-24T10:31:25.532727+00:00",
   "B0GWRSTNMJ": "2026-11-24T05:31:38.805664+00:00",
@@ -394,6 +395,7 @@
   "brushless electric drill tapping": "2026-11-20T18:30:56.548042+00:00",
   "butter stick wax cracking": "2026-11-20T20:16:04.722638+00:00",
   "c gb lossless bluetooth": "2026-11-29T09:46:04.591512+00:00",
+  "calphalon ceramic nonstick cookware": "2026-12-09T05:02:49.986137+00:00",
   "calvin klein cotton classics": "2026-12-08T06:05:55.444419+00:00",
   "calvin klein floral knit": "2026-12-03T06:16:12.052030+00:00",
   "calvin klein high rise": "2026-12-01T18:01:47.174122+00:00",
@@ -1954,7 +1956,7 @@
  "last_group_at": "2026-12-08T19:18:42.836275+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-08T16:22:43.376818+00:00",
- "last_post_at": "2026-12-08T20:46:06.595231+00:00",
+ "last_post_at": "2026-12-09T05:02:49.985792+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3138,14 +3140,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-08-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-08-22",
@@ -3474,6 +3468,7 @@
   "B0GN93PVYX": "2026-11-29T10:15:52.620945+00:00",
   "B0GQH2QVG7": "2026-12-06T18:15:55.347405+00:00",
   "B0GQVL33CS": "2026-12-02T16:46:46.748821+00:00",
+  "B0GS7RRWWJ": "2026-12-09T05:02:49.971307+00:00",
   "B0GTFH1DNL": "2026-11-23T08:31:07.168583+00:00",
   "B0GVVNJ359": "2026-12-05T16:17:45.382726+00:00",
   "B0GVVVRP4W": "2026-11-28T15:01:17.845345+00:00",
@@ -4032,8 +4027,8 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/cat toys",
+  "pick",
   "pick",
   "pick"
  ],
@@ -4046,17 +4041,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "fashion",
   "tech",
   "other",
   "pets",
   "fashion",
-  "other"
+  "other",
+  "home"
  ],
  "recent_titles": [
-  "Reebok Womens Fleece Jacket - Full Zip Hooded Coat with Pockets, Midweight",
   "Casio A158WA Series | Unisex Digital Watch | Vintage | WR | 100 SEC Stop Watch | Daily Alarm | Regular Time Keeping: Hour, Minute, Second, PM, Date, Day | Led Light | 7 Yr Battery",
   "Pok\u00e9mon TCG: First Partner Illustration Collection\u2014Series 3",
   "Baseus Magnetic Power Bank Qi2 15W Wireless Charging 27W Wired with Built-In USB-C Cable Portable Lightweight Thin Power Bank",
@@ -4067,7 +4061,8 @@
   "Columbia Men\u2019s Hart Mountain II Half Zip",
   "Little Yellow Duck Pet Treat Dispenser Interactive Food Leaking Toy for Cats Dogs Training Slow Feeder Auto Feeder Pet Supplies",
   "Herschel Unisex City Backpack, Huckleberry Diamond, Standard - 16L",
-  "Cole Haan Men's Grand Crosscourt Traveler Sneaker"
+  "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
+  "Calphalon Ceramic Nonstick Cookware Set, Quick Cleaning, Metal Utensil-Safe"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4316,6 +4311,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260136550
 }

@@ -1,32 +1,5 @@
 [
  {
-  "asin": "B0GZWXCKHQ",
-  "title": "Calvin Klein Women's Icon Sport Pocket 7/8 Leggings",
-  "title_he": "קלווין קליין נשים אייקון ספורט כיס 7/8 חותלות",
-  "price": "$58.65",
-  "was": "",
-  "discount": "",
-  "rating": "4.5",
-  "reviews": "2",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1977,
-  "image": "https://m.media-amazon.com/images/I/61BHI7vCGzL._AC_SL1500_.jpg",
-  "variant": 122,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-08T06:31:15.040299+00:00"
- },
- {
   "asin": "B0H6CK52DX",
   "title": "Champion Women's Powerblend Fleece Pullover Hoodie, C Logo",
   "title_he": "קפוצ'ון סוודר פליס Powerblend נשים אלוף, לוגו C",
@@ -1164,5 +1137,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-08T20:46:06.593457+00:00"
+ },
+ {
+  "asin": "B0GS7RRWWJ",
+  "title": "Calphalon Ceramic Nonstick Cookware Set, Quick Cleaning, Metal Utensil-Safe",
+  "title_he": "Calphalon Ceramic Nonstick Cookware Set, Quick Cleaning, Metal Utensil-Safe",
+  "price": "$54.99",
+  "was": "$69.99",
+  "discount": "21%",
+  "rating": "4.2",
+  "reviews": "621",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2037,
+  "image": "https://m.media-amazon.com/images/I/51Y8zt3tSrL._AC_SL1500_.jpg",
+  "variant": 153,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2037,
+   2038
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/6fe4b024-fbc9-43a8-aa90-02f94ccbd9ce/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-09T05:02:49.984226+00:00"
  }
 ]
