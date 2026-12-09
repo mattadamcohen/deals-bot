@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 15
+  "2026-12-09": 16
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -233,7 +233,7 @@
   "B0GZWX5GNW": "2026-12-08T06:31:15.043037+00:00",
   "B0GZWZ5T1Z": "2026-12-02T07:16:41.815652+00:00",
   "B0H1PZ86FB": "2026-12-07T06:01:08.222150+00:00",
-  "B0H1RDP1NS": "2026-11-20T17:31:34.862461+00:00",
+  "B0H1RDP1NS": "2026-12-09T11:15:58.541389+00:00",
   "B0H275Q96B": "2026-11-23T07:31:21.099369+00:00",
   "B0H2JVZYZZ": "2026-12-08T17:31:04.679956+00:00",
   "B0H3C55T9J": "2026-11-29T15:46:11.526481+00:00",
@@ -387,7 +387,7 @@
   "binnune ghz wireless gaming": "2026-12-04T06:47:11.851099+00:00",
   "biodance": "2026-12-05T20:45:44.291871+00:00",
   "biodance bio-collagen real deep": "2026-11-20T13:01:28.306052+00:00",
-  "biodance hydrogel eye patches": "2026-11-20T17:31:34.862466+00:00",
+  "biodance hydrogel eye patches": "2026-12-09T11:15:58.541397+00:00",
   "bitdo m g wireless": "2026-11-20T19:30:59.986978+00:00",
   "bitdo ultimate c wired": "2026-11-29T13:01:29.062794+00:00",
   "bitdo ultimate wireless gaming": "2026-11-23T18:31:29.504024+00:00",
@@ -1977,7 +1977,7 @@
  "last_group_at": "2026-12-09T10:04:21.558870+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T06:35:07.303348+00:00",
- "last_post_at": "2026-12-09T10:45:47.442324+00:00",
+ "last_post_at": "2026-12-09T11:15:58.541019+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1999,7 +1999,7 @@
    "left": 1
   },
   "2026-12-09": {
-   "joined": 19,
+   "joined": 20,
    "left": 3
   }
  },
@@ -3090,16 +3090,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B0GD6R7CFJ",
-   "not_before": "2026-12-09T11:00:00+00:00",
-   "over_cap_ok": true,
-   "repost": true,
-   "sid": "pick-1208c-B0GD6R7CFJ",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0GD6R7CFJ?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "B0DK4MWMFP",
    "not_before": "2026-12-09T13:00:00+00:00",
    "over_cap_ok": true,
@@ -3202,14 +3192,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-09-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-09-11",
@@ -3229,6 +3211,14 @@
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-09-12",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-09-13",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3552,7 +3542,7 @@
   "B0GBZ1LYGN": "2026-12-03T20:46:04.562492+00:00",
   "B0GCC2JV65": "2026-11-30T16:11:24.490058+00:00",
   "B0GCQT9FL6": "2026-11-27T15:31:22.267965+00:00",
-  "B0GD6R7CFJ": "2026-11-20T17:31:34.822649+00:00",
+  "B0GD6R7CFJ": "2026-12-09T11:15:58.490563+00:00",
   "B0GF83FCQH": "2026-11-26T19:57:25.502821+00:00",
   "B0GGQQ2NQ1": "2026-11-19T18:01:09.096594+00:00",
   "B0GHMKCNGZ": "2026-11-30T11:01:09.607776+00:00",
@@ -4141,17 +4131,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "fashion",
   "fashion",
   "fashion",
   "tech",
   "other",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Calphalon Ceramic Nonstick Cookware Set, Quick Cleaning, Metal Utensil-Safe",
   "Columbia Women's Fire Side Reignited Overlay Full Zip",
   "Owala FreeSip Stainless Steel Water Bottle 24 oz Very, Very Dark",
   "Bedsure Pillows Queen Size Set of 2, Bed Pillows for Sleeping",
@@ -4162,7 +4151,8 @@
   "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
   "NEW Xiaomi Classic Business Backpack 2 Fashion Laptop Bag for Men and Women Travel Large Capacity Backpack",
   "Mack\u2019s Ultra Soft Foam Earplugs, 100 Pair - 33dB Highest NRR | Made in USA",
-  "\u05e8\u05de\u05e7\u05d5\u05dc Bluetooth \u05e0\u05d9\u05d9\u05d3 JBL GO 5 (\u05e9\u05d7\u05d5\u05e8)"
+  "\u05e8\u05de\u05e7\u05d5\u05dc Bluetooth \u05e0\u05d9\u05d9\u05d3 JBL GO 5 (\u05e9\u05d7\u05d5\u05e8)",
+  "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4417,6 +4407,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 6,
- "tg_offset": 260136563
+ "since_ali": 7,
+ "tg_offset": 260136564
 }

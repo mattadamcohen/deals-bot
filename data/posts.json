@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0GKQSF8R1",
-  "title": "Columbia Women's Rose Park Sherpa Pullover",
-  "title_he": "סוודר שרפה לנשים של קולומביה ורד פארק",
-  "price": "$42.76",
-  "was": "",
-  "discount": "",
-  "rating": "4.0",
-  "reviews": "20",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1998,
-  "image": "https://m.media-amazon.com/images/I/71up02P6zAL._AC_SL1500_.jpg",
-  "variant": 514,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1998,
-   1999
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/4b285e47-a4ce-48a3-9820-51007b27be7d/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-08T13:01:13.727432+00:00"
- },
- {
   "asin": "B0F9NFNSGJ",
   "title": "GUESS Sarai Status Satchel",
   "title_he": "GUESS ילקוט סראי סטטוס",
@@ -1185,5 +1155,35 @@
   "category_en": "KSP deal",
   "category_he": "דיל KSP",
   "posted_at": "2026-12-09T10:45:47.440524+00:00"
+ },
+ {
+  "asin": "B0GD6R7CFJ",
+  "title": "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count)",
+  "title_he": "BIODANCE הידרוג'ל מדבקות לעיניים מתחת לעין, קולגן פפטיד (ספירה של 60)",
+  "price": "$23.00",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "7,335",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2067,
+  "image": "https://m.media-amazon.com/images/I/61jB74Wpd5L._SL1000_.jpg",
+  "variant": 414,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2067,
+   2068
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/b7328a12-8792-425c-b521-0c88cded2e4c.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-09T11:15:58.539095+00:00"
  }
 ]
