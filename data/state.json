@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 24
+  "2026-12-09": 25
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -49,6 +49,7 @@
   "B0BQ5SQV4V": "2026-12-07T17:45:54.265946+00:00",
   "B0BTZCTZ7N": "2026-12-06T16:18:56.745761+00:00",
   "B0BVLDFF2S": "2026-11-16T11:31:03.848175+00:00",
+  "B0BZQRMFHK": "2026-12-09T15:02:14.318397+00:00",
   "B0C2FNTR64": "2026-11-29T19:16:19.220093+00:00",
   "B0C2RHN878": "2026-12-04T11:31:01.987749+00:00",
   "B0C4VBPV6F": "2026-12-01T14:16:50.279098+00:00",
@@ -777,6 +778,7 @@
   "makita original ddf v": "2026-11-25T09:01:42.747490+00:00",
   "makita v brushless drill": "2026-11-25T06:01:00.926737+00:00",
   "manual pressing garlic grinding": "2026-11-25T10:01:28.702636+00:00",
+  "marvel legends spiderman ankle": "2026-12-09T15:02:14.318402+00:00",
   "mathematical intelligence math toys": "2026-12-01T14:46:22.793407+00:00",
   "matte cocktail shaker set": "2026-12-05T16:45:57.822748+00:00",
   "mayjam set essential oils": "2026-11-24T15:45:53.336470+00:00",
@@ -1166,8 +1168,7 @@
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00"
  },
  "finder_limits": {
-  "1125221452:2026-12-08": 1,
-  "754199560:2026-12-08": 1
+  "7451033627:2026-12-09": 1
  },
  "focus_done": [
   "focus-brand-tech-2026-12-08-20",
@@ -1937,7 +1938,15 @@
    "8942957999": []
   }
  },
- "giveaway_last_count": 293,
+ "giveaway_entries": {
+  "7451033627": {
+   "at": "2026-12-09T15:01:20.415212+00:00",
+   "name": "Gad",
+   "username": "enteprise8",
+   "via": "bot"
+  }
+ },
+ "giveaway_last_count": 294,
  "giveaway_last_milestone": 250,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -1946,6 +1955,7 @@
   "https://t.me/+AY5WLMUm-5g2ZTE0": "5513519488",
   "https://t.me/+IB0QTwZALxtjNDQ8": "1139221366",
   "https://t.me/+QiOA6dkwD3NjOTE8": "1763719082",
+  "https://t.me/+_EZ_V5B2bII1NGI0": "7451033627",
   "https://t.me/+dlp8ho0hlLk0ZGNk": "8942957999",
   "https://t.me/+g5yrj3BSuhNkZTY0": "7289059091",
   "https://t.me/+sE9ljVO-fQE5NmE0": "592787776"
@@ -1979,13 +1989,19 @@
    "joined": [],
    "link": "https://t.me/+g5yrj3BSuhNkZTY0"
   },
+  "7451033627": {
+   "joined": [],
+   "link": "https://t.me/+_EZ_V5B2bII1NGI0"
+  },
   "8942957999": {
    "joined": [],
    "link": "https://t.me/+dlp8ho0hlLk0ZGNk"
   }
  },
  "giveaway_seen": [
-  "309735648"
+  "309735648",
+  "1073213095",
+  "7451033627"
  ],
  "group_idx": 3,
  "group_sent": {
@@ -2002,7 +2018,7 @@
  "last_group_at": "2026-12-09T10:04:21.558870+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T06:35:07.303348+00:00",
- "last_post_at": "2026-12-09T14:31:04.042952+00:00",
+ "last_post_at": "2026-12-09T15:02:14.318123+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2024,7 +2040,7 @@
    "left": 1
   },
   "2026-12-09": {
-   "joined": 25,
+   "joined": 27,
    "left": 3
   }
  },
@@ -3115,15 +3131,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B09NCHWVKG",
-   "not_before": "2026-12-09T15:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1208c-B09NCHWVKG",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B09NCHWVKG?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "1005006754146514",
    "not_before": "2026-12-10T08:00:00+00:00",
    "over_cap_ok": true,
@@ -3152,14 +3159,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-09-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "coupon",
    "over_cap_ok": true,
    "sid": "coupon-deal-2026-12-09-14",
@@ -3179,6 +3178,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-09-16",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-09-17",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3306,6 +3313,7 @@
   "B09H25VF96": "2026-12-04T09:30:56.631931+00:00",
   "B09JFV7HHY": "2026-11-23T14:05:33.168530+00:00",
   "B09K3FWMPL": "2026-12-08T14:31:00.623056+00:00",
+  "B09NCHWVKG": "2026-12-09T15:02:14.277292+00:00",
   "B09NKZFTXS": "2026-11-22T17:45:46.941670+00:00",
   "B09NTNXZ5V": "2026-12-07T17:45:54.159524+00:00",
   "B09R8S6RGC": "2026-12-09T07:01:25.309297+00:00",
@@ -4098,17 +4106,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "tech",
   "other",
   "tech",
   "kids",
   "other",
-  "sport"
+  "sport",
+  "kids"
  ],
  "recent_titles": [
-  "NEW Xiaomi Classic Business Backpack 2 Fashion Laptop Bag for Men and Women Travel Large Capacity Backpack",
   "Mack\u2019s Ultra Soft Foam Earplugs, 100 Pair - 33dB Highest NRR | Made in USA",
   "\u05e8\u05de\u05e7\u05d5\u05dc Bluetooth \u05e0\u05d9\u05d9\u05d3 JBL GO 5 (\u05e9\u05d7\u05d5\u05e8)",
   "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count)",
@@ -4119,7 +4126,8 @@
   "NIIMBOT B1 Portable Thermal Printer With Tapes 2 Inch Adhesive Label Printer Mini Bluetooth Sticker Maker Support Smartphones PC",
   "Mini Alloy Car Model Set with Storage Box Diecast Cars Toys for Boys Sliding Inertia Vehicle Children Toy Kit Kids Gifts",
   "\u05ea\u05dc\u05ea \u05d0\u05d5\u05e4\u05df smarTrike Breeze S",
-  "Phoenix A2 Massage Gun Muscle Relaxation Deep Tissue Massager Dynamic Vibrator Back Portable Handheld Display Fascia Gun Massage"
+  "Phoenix A2 Massage Gun Muscle Relaxation Deep Tissue Massager Dynamic Vibrator Back Portable Handheld Display Fascia Gun Massage",
+  "Marvel Legends Spiderman Ankle Socks for Boys, Toddler Grip Socks, 10-Pack"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4376,6 +4384,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 10,
- "tg_offset": 260136569
+ "since_ali": 11,
+ "tg_offset": 260136573
 }

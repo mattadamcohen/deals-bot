@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0FW92T5V8",
-  "title": "Calvin Klein Men's Lightweight Water Resistant Windbreaker Jacket",
-  "title_he": "Calvin Klein גברים קל משקל עמיד במים",
-  "price": "$44.23",
-  "was": "$59.99",
-  "discount": "26%",
-  "rating": "4.7",
-  "reviews": "31",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2015,
-  "image": "https://m.media-amazon.com/images/I/51bpU+u+c5L._AC_SL1280_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0FW92T5V8?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2015,
-   2016,
-   2017
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/58aeea11-7686-4d38-bb27-792d1dbf1cf9.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Men's jackets",
-  "category_he": "3 ג'קטים של מותגים לגברים",
-  "posted_at": "2026-12-08T17:08:36.343664+00:00"
- },
- {
   "asin": "B0FXNF9QCT",
   "title": "Under Armour Men's Rival Knit Jacket",
   "title_he": "Under Armour מעיל סריג מתחרה לגברים",
@@ -1171,5 +1140,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-09T14:31:04.041225+00:00"
+ },
+ {
+  "asin": "B09NCHWVKG",
+  "title": "Marvel Legends Spiderman Ankle Socks for Boys, Toddler Grip Socks, 10-Pack",
+  "title_he": "גרבי קרסול של Marvel Legends Spiderman לבנים, גרבי אחיזה לפעוטות, חבילה של 10",
+  "price": "$17.08",
+  "was": "",
+  "discount": "10%",
+  "rating": "4.7",
+  "reviews": "2,350",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2082,
+  "image": "https://m.media-amazon.com/images/I/91+Jw8gKpML._AC_SL1500_.jpg",
+  "variant": 72,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2082,
+   2083
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/6ffe557b-91d2-43f5-9ae8-283bdf11340b/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-09T15:02:14.315809+00:00"
  }
 ]
