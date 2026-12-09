@@ -1606,7 +1606,7 @@ def channel_count():
 
 def giveaway_launch_text(n, g):
     return (f"🎯 <b>יעד: {g['goal']} חברים בערוץ!</b>\n"
-            f"כשנגיע ל-{g['goal']}, מגרילים <b>{esc(g['prize_short'])}</b> בין כל חברי הערוץ 🎁\n"
+            f"כשנגיע ל-{g['goal']}, מגרילים <b>{esc(g['prize_short'])}</b> לאחד מחברי הקבוצה 🎁\n"
             f"{esc(g.get('prize_note_he', ''))}\n\n"
             "רוצים סיכוי גדול יותר? הזמינו חברים!\n"
             "👥 כל חבר שמצטרף דרך הקישור האישי שלכם = עוד כרטיס (עד 11 כרטיסים)\n\n"
