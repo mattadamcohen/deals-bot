@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 36
+  "2026-12-09": 37
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -224,6 +224,7 @@
   "B0GXB6LLJQ": "2026-12-09T16:46:29.640206+00:00",
   "B0GXN8NPQX": "2026-12-08T18:31:39.124784+00:00",
   "B0GXW2PZR8": "2026-12-06T18:15:55.406833+00:00",
+  "B0GXX9VHRJ": "2026-12-09T20:16:36.889637+00:00",
   "B0GY7XWWBL": "2026-12-02T15:31:24.920115+00:00",
   "B0GYPPKBF3": "2026-12-01T05:04:33.534055+00:00",
   "B0GYPX7F13": "2026-11-29T14:31:08.774976+00:00",
@@ -410,6 +411,7 @@
   "brushless electric drill tapping": "2026-11-20T18:30:56.548042+00:00",
   "butter stick wax cracking": "2026-11-20T20:16:04.722638+00:00",
   "c gb lossless bluetooth": "2026-11-29T09:46:04.591512+00:00",
+  "calphalon brushed ply stainless": "2026-12-09T20:16:36.889642+00:00",
   "calphalon ceramic nonstick cookware": "2026-12-09T05:02:49.986137+00:00",
   "calvin klein bubble lamb": "2026-12-09T07:01:25.333638+00:00",
   "calvin klein cotton classics": "2026-12-08T06:05:55.444419+00:00",
@@ -2043,7 +2045,7 @@
  "last_group_at": "2026-12-09T17:09:32.890735+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T16:21:51.904001+00:00",
- "last_post_at": "2026-12-09T19:46:20.413807+00:00",
+ "last_post_at": "2026-12-09T20:16:36.889346+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3179,14 +3181,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-09-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-09-20",
@@ -3198,6 +3192,14 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-09-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-09-22",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3500,6 +3502,7 @@
   "B0FKWC9H3Y": "2026-11-30T11:16:30.571314+00:00",
   "B0FMPL7CBN": "2026-11-26T17:31:03.664014+00:00",
   "B0FMYXQVSQ": "2026-11-26T14:01:14.207097+00:00",
+  "B0FQD2QR4M": "2026-12-09T20:16:36.827651+00:00",
   "B0FR47VYKH": "2026-11-26T12:45:48.386973+00:00",
   "B0FTTGW9R7": "2026-12-09T17:31:28.832621+00:00",
   "B0FV296SWD": "2026-12-07T20:01:09.594350+00:00",
@@ -4116,7 +4119,7 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "aliexpress/led drawing board kids",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -4130,17 +4133,16 @@
   "pc"
  ],
  "recent_themes": [
-  "car",
   "tech",
   "kitchen",
   "other",
   "kids",
   "fashion",
   "tech",
-  "other"
+  "other",
+  "kitchen"
  ],
  "recent_titles": [
-  "\u05ea\u05dc\u05ea \u05d0\u05d5\u05e4\u05df smarTrike Breeze S",
   "Phoenix A2 Massage Gun Muscle Relaxation Deep Tissue Massager Dynamic Vibrator Back Portable Handheld Display Fascia Gun Massage",
   "Marvel Legends Spiderman Ankle Socks for Boys, Toddler Grip Socks, 10-Pack",
   "10/50pcs Self-Adhesive Hook Strong Adhesive Picture Frame Nails Hooks Transparent Seamless Wall Hangers Hanging Clock",
@@ -4151,7 +4153,8 @@
   "LED Drawing Board for Kids, 16\" Rechargeable Glow Drawing Tablet, with Color Lights, Adjustable Brightness, LED Drawing Pad",
   "Ray-Ban womens Rb3747 Round Sunglasses",
   "Edifier G1000 II Bluetooth Gaming Desktop Speakers, White",
-  "Cole Haan Men's Grand Crosscourt Traveler Sneaker"
+  "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
+  "Calphalon Brushed 3-Ply Stainless Steel Cookware Set w/Turbo Heat Tech 6Qt Stock Pot with Lid, Induction, Oven Safe 450F, Brushed Stainless Silver"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4408,6 +4411,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 4,
  "tg_offset": 260136585
 }
