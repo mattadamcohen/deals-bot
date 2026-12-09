@@ -1400,7 +1400,9 @@ def inbox(state):
         if str((m.get("chat") or {}).get("id")) == owner and re.match(r"^(?:חפש|find)\s*[:：]", (m.get("text") or "").strip(), re.I):
             finder_request(state, m, test=True)  # Matt can test the finder: "חפש: ..."
             continue
-        if (m.get("text") or "").startswith("/start") or (m.get("text") or "").strip() in ("הגרלה", "giveaway"):
+        if (m.get("text") or "").startswith("/start") or (m.get("text") or "").strip() in ("הגרלה", "giveaway") or (
+                str((m.get("chat") or {}).get("id")) != owner and giveaway_open()
+                and re.search(r"(?i)הגרל|השתתפ|להשתתף|משתתף|כרטיס|giveaway|raffle|lottery", m.get("text") or "")):
             if str((m.get("chat") or {}).get("id")) != owner or "giveaway" in (m.get("text") or ""):
                 giveaway_start(state, m)
                 continue
