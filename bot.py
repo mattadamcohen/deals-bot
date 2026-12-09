@@ -1393,6 +1393,10 @@ def inbox(state):
         if (m.get("text") or "").startswith("/start") and not giveaway_open() and "giveaway" not in (m.get("text") or ""):
             tg("sendMessage", chat_id=(m.get("chat") or {}).get("id"), text=FINDER_WELCOME)
             continue
+        if str((m.get("chat") or {}).get("id")) == owner and (m.get("text") or "").strip() in ("אשר הגרלה", "/approve_draw"):
+            state["giveaway_approved"] = now().isoformat()
+            tg_owner("👍 Approved. The draw runs on the bot's next run (within 15 minutes).")
+            continue
         if str((m.get("chat") or {}).get("id")) == owner and re.match(r"^(?:חפש|find)\s*[:：]", (m.get("text") or "").strip(), re.I):
             finder_request(state, m, test=True)  # Matt can test the finder: "חפש: ..."
             continue
@@ -1405,8 +1409,6 @@ def inbox(state):
             if win and str((m.get("from") or {}).get("id")) == str(win.get("id")):
                 tg_owner(f"📩 Message from the giveaway winner: {(m.get('text') or '')[:300]}")
                 tg("sendMessage", chat_id=m["chat"]["id"], text="תודה! קיבלנו, נשלח לך את הגיפט קארד בקרוב 🎁")
-            elif giveaway_open() and (m.get("text") or "").strip():
-                giveaway_start(state, m)
             elif (m.get("text") or "").strip() and CONFIG.get("finder_on", True):
                 finder_request(state, m)
             continue
@@ -1500,8 +1502,9 @@ def ref_link(state, uid):
 
 def share_buttons(link):
     from urllib.parse import quote
-    msg = ("🎁 מגרילים גיפט קארד של $50 לאמזון! מצטרפים לערוץ הדילים IL Deals (אמזון ואליאקספרס עם משלוח לארץ) "
-           "ונכנסים להגרלה אוטומטית 👇\n" + link)
+    g = giveaway_cfg() or {}
+    msg = (f"🎁 מגרילים {g.get('prize_short', 'גיפט קארד של $50 לאמזון')}! מצטרפים לערוץ הדילים IL Deals "
+           "(אמזון, אליאקספרס ו-KSP עם משלוח לארץ) ונכנסים להגרלה אוטומטית 👇\n" + link)
     return json.dumps({"inline_keyboard": [
         [{"text": "📲 שיתוף בוואטסאפ", "url": "https://wa.me/?text=" + quote(msg)}],
         [{"text": "✈️ שיתוף בטלגרם", "url": "https://t.me/share/url?url=" + quote(link) + "&text=" + quote(msg.rsplit("\n", 1)[0])}],
@@ -1591,8 +1594,66 @@ def giveaway_start(state, m):
         f"כל חבר שמצטרף לערוץ דרך הקישור האישי שלכם = עוד כרטיס, עד 10 חברים (11 כרטיסים).\n\n"
         f"👇 הקישור האישי שלכם (או פשוט לחצו על הכפתורים לשיתוף):\n{link}\n\n"
         f"🎁 הפרס: {g.get('prize_he', 'גיפט קארד של $50 לאמזון')}\n"
-        f"🗓️ ההגרלה ב-{draw[8:10]}/{draw[5:7]} בצהריים. רק חברים שעדיין בערוץ בזמן ההגרלה נספרים.\n"
+        + (f"🗓️ ההגרלה כשנגיע ל-{g['goal']} חברים בערוץ (ולכל המאוחר ב-{draw[8:10]}.{draw[5:7]}). רק חברים שעדיין בערוץ בזמן ההגרלה נספרים.\n"
+           if g.get("goal") else f"🗓️ ההגרלה ב-{draw[8:10]}/{draw[5:7]} בצהריים. רק חברים שעדיין בערוץ בזמן ההגרלה נספרים.\n") +
         f"📊 לבדוק כמה כרטיסים יש לכם: שלחו כאן \"סטטוס\""))
+
+
+def channel_count():
+    r = tg("getChatMemberCount", chat_id=TG_CHAT)
+    return int(r.get("result") or 0)
+
+
+def giveaway_launch_text(n, g):
+    return (f"🎯 <b>יעד: {g['goal']} חברים בערוץ!</b>\n"
+            f"כשנגיע ל-{g['goal']}, מגרילים <b>{esc(g['prize_short'])}</b> בין כל חברי הערוץ 🎁\n"
+            f"{esc(g.get('prize_note_he', ''))}\n\n"
+            "רוצים סיכוי גדול יותר? הזמינו חברים!\n"
+            "👥 כל חבר שמצטרף דרך הקישור האישי שלכם = עוד כרטיס (עד 11 כרטיסים)\n\n"
+            f"📊 כרגע: <b>{n}/{g['goal']}</b>\n"
+            f"🗓️ ההגרלה כשנגיע ל-{g['goal']}, ולכל המאוחר ב-{g['draw'][8:10]}.{g['draw'][5:7]}\n"
+            "👇 לחצו לקבלת הקישור האישי שלכם")
+
+
+def giveaway_launch(state, test=False):
+    """Post (and pin) the goal giveaway announcement; test=True sends it to Matt only."""
+    g = giveaway_cfg()
+    if not g or not g.get("goal"):
+        return
+    me = tg("getMe").get("result", {}).get("username", "")
+    kb = json.dumps({"inline_keyboard": [[{"text": "🎁 להשתתף", "url": f"https://t.me/{me}?start=giveaway"}]]})
+    chat = str(CONFIG.get("owner_chat_id")) if test else TG_CHAT
+    n = channel_count()
+    r = tg("sendMessage", chat_id=chat, parse_mode="HTML", reply_markup=kb, disable_web_page_preview="true",
+           text=giveaway_launch_text(n, g))
+    log(f"Giveaway launch{' (test to Matt)' if test else ''}: {str(r)[:120]}")
+    if r.get("ok") and not test:
+        mid = r["result"]["message_id"]
+        state["giveaway_launch_msg"] = mid
+        state["giveaway_last_count"] = n
+        state["giveaway_last_milestone"] = n // 50 * 50
+        tg("pinChatMessage", chat_id=TG_CHAT, message_id=mid, disable_notification="true")
+
+
+def giveaway_progress(state):
+    """Keep the pinned counter current, and post a short update every 50 new members."""
+    g = giveaway_cfg()
+    mid = state.get("giveaway_launch_msg")
+    if not g or not g.get("goal") or not mid or state.get("giveaway_winner") or not giveaway_open():
+        return
+    n = channel_count()
+    if n and n != state.get("giveaway_last_count"):
+        me = tg("getMe").get("result", {}).get("username", "")
+        kb = json.dumps({"inline_keyboard": [[{"text": "🎁 להשתתף", "url": f"https://t.me/{me}?start=giveaway"}]]})
+        tg("editMessageText", chat_id=TG_CHAT, message_id=mid, parse_mode="HTML", reply_markup=kb,
+           disable_web_page_preview="true", text=giveaway_launch_text(n, g))
+        state["giveaway_last_count"] = n
+    m = n // 50 * 50
+    if n < g["goal"] and m > state.get("giveaway_last_milestone", 0):
+        state["giveaway_last_milestone"] = m
+        tg("sendMessage", chat_id=TG_CHAT, parse_mode="HTML", disable_notification="true", text=(
+            f"🔥 <b>{n}/{g['goal']}!</b> עוד {g['goal'] - n} חברים ומגרילים {esc(g['prize_short'])} 🎁\n"
+            "שתפו את הקישור האישי שלכם (שלחו לבוט \"סטטוס\")"))
 
 
 def giveaway_draw(state):
@@ -1601,9 +1662,19 @@ def giveaway_draw(state):
     if not g or state.get("giveaway_winner") or DRY_RUN:
         return
     now_il = israel_now()
-    if now_il.date().isoformat() < g["draw"] or now_il.hour < g.get("draw_hour", 12):
+    subs = channel_count() if g.get("goal") else 0
+    goal_hit = bool(g.get("goal")) and subs >= g["goal"]
+    if not goal_hit and (now_il.date().isoformat() < g["draw"] or now_il.hour < g.get("draw_hour", 12)):
         return
     ent = state.get("giveaway_entries", {})
+    if g.get("needs_approval") and not state.get("giveaway_approved"):
+        # Matt confirms before anything is drawn (Dec 9)
+        if not state.get("giveaway_approval_asked"):
+            state["giveaway_approval_asked"] = now().isoformat()
+            tickets = sum(entries_of(state, u) for u in ent)
+            tg_owner(f"🎯 {'הגענו ל-' + str(subs) + ' חברים!' if goal_hit else 'הגיע מועד ההגרלה.'} "
+                     f"{len(ent)} משתתפים, {tickets} כרטיסים.\nשלח כאן \"אשר הגרלה\" כדי להגריל ולהכריז על הזוכה בערוץ.")
+        return
     # one ticket each + one per friend they brought who is still in the channel (max 10 extra)
     weights = {uid: entries_of(state, uid, check=True) for uid in ent}
     ids = []
@@ -1619,11 +1690,15 @@ def giveaway_draw(state):
             state["giveaway_winner"] = {"id": uid, **w, "at": now().isoformat()}
             save_state(state)  # save before announcing: a crash later in the run caused a second draw (Dec 1)
             shown = f"@{w['username']}" if w.get("username") else w.get("name") or "זוכה"
+            tag = esc(shown) if w.get("username") else f'<a href="tg://user?id={uid}">{esc(shown)}</a>'  # tagged (Matt, Dec 9)
+            prize = g.get("prize_short", "גיפט קארד של $50 לאמזון")
+            head = (f"🎉 <b>הגענו ל-{g['goal']}! תודה לכולכם</b> 🙏" if g.get("goal") and channel_count() >= g["goal"]
+                    else "🎉 <b>יש לנו זוכה!</b>")
             tg("sendMessage", chat_id=TG_CHAT, parse_mode="HTML", text=(
-                f"🎉 <b>יש לנו זוכה!</b>\n\nמזל טוב ל-{esc(shown)} שזכה/תה בגיפט קארד של $50 לאמזון! 🎁\n"
+                f"{head}\n\nהזוכה ב-{esc(prize)} הוא/היא… {tag}! 🏆\n"
                 f"השתתפו {len(ent)} חברי ערוץ. תודה לכולם, והגרלות נוספות בדרך 😉\n\n"
                 f"לזוכה: שלחו לבוט הודעה תוך 72 שעות כדי לקבל את הפרס."))
-            r = tg("sendMessage", chat_id=uid, text="🎉 זכית בהגרלה! שלח/י כאן את כתובת האימייל שלך ונשלח את הגיפט קארד של $50 לאמזון.")
+            r = tg("sendMessage", chat_id=uid, text=g.get("winner_dm_he", "🎉 זכית בהגרלה! שלח/י כאן הודעה ונחזור אליך עם הפרס."))
             tg_owner(f"🎉 Giveaway winner: {shown} (id {uid}, entered via {w['via']}). "
                      f"{'Messaged them.' if r.get('ok') else 'Could not message them (never opened the bot); they were asked to message the bot.'} "
                      f"{len(ent)} entries in total.")
@@ -2321,9 +2396,14 @@ def main():
 
     state = load_state()
     inbox(state)
+    giveaway_progress(state)
     giveaway_draw(state)
     if arg("store") == "manual-reply":
         manual_reply(state)
+        save_state(state)
+        return
+    if arg("store") in ("giveaway-test", "giveaway-launch"):
+        giveaway_launch(state, test=arg("store") == "giveaway-test")
         save_state(state)
         return
     if arg("store") == "kspcat-test":

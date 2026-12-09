@@ -2079,11 +2079,16 @@
   "ali_niche_block": "\\b(replacement|spare parts?|repair|module|hardwire|wiring|harness|adapter plate|mount bracket|for (tesla|bmw|toyota|honda|mercedes|audi|vw|volkswagen|ford|kia|hyundai|byd|model [3ysx])|compatible with|oem|universal fit|motorcycle|motorbike|helmet intercom|replacement remote|remote for|water filters?|filter cartridges?|replacement filters?|filters? for|refill(s)? for|for samsung|for lg|for whirlpool|for dyson|for roomba)\\b",
   "group_gap_posts": 2,
   "giveaway": {
-    "start": "2026-11-18",
-    "end": "2026-11-30",
-    "draw": "2026-12-01",
+    "start": "2026-12-09",
+    "end": "2026-12-31",
+    "draw": "2026-12-31",
     "draw_hour": 12,
-    "prize_he": "גיפט קארד של $50 לאמזון"
+    "goal": 500,
+    "needs_approval": true,
+    "prize_short": "₪150",
+    "prize_he": "₪150 בגיפט קארד או במזומן, לבחירת הזוכה",
+    "prize_note_he": "(גיפט קארד או מזומן, לבחירת הזוכה)",
+    "winner_dm_he": "🎉 זכית ב-₪150! כתוב/י כאן מה מעדיפ/ה: גיפט קארד או מזומן (ביט/פייבוקס), ונחזור אליך 🙏"
   },
   "scheduled": [
     {
@@ -5726,5 +5731,12 @@
         "🇮🇱 KSP: משלוח בארץ או איסוף מסניף, אחריות בישראל"
       ]
     }
-  ]
+  ],
+  "giveaway_dec1": {
+    "start": "2026-11-18",
+    "end": "2026-11-30",
+    "draw": "2026-12-01",
+    "draw_hour": 12,
+    "prize_he": "גיפט קארד של $50 לאמזון"
+  }
 }
