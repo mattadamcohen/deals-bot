@@ -836,7 +836,7 @@
   "harvest_target": 25,
   "harvest_extra_lists": 3,
   "max_price_usd": 75,
-  "aliexpress_every": 4,
+  "aliexpress_every": 3,
   "ali_min_sold": 1000,
   "ali_min_rating_pct": 93,
   "ali_queries": [
@@ -1821,9 +1821,93 @@
       "en": "Home storage",
       "he": "אחסון לבית",
       "weight": 2
+    },
+    {
+      "q": "waterproof sealing tape",
+      "en": "Home fixes",
+      "he": "תיקונים לבית",
+      "weight": 3,
+      "cheap": true
+    },
+    {
+      "q": "bag sealing clips",
+      "en": "Kitchen gadgets",
+      "he": "גאדג'טים למטבח",
+      "weight": 3,
+      "cheap": true
+    },
+    {
+      "q": "furniture wheels self adhesive",
+      "en": "Home fixes",
+      "he": "תיקונים לבית",
+      "weight": 3,
+      "cheap": true
+    },
+    {
+      "q": "solar garden lights",
+      "en": "Solar lights",
+      "he": "תאורה סולארית",
+      "weight": 3,
+      "cheap": true
+    },
+    {
+      "q": "motion sensor night light",
+      "en": "Night lights",
+      "he": "מנורות לילה",
+      "weight": 3,
+      "cheap": true
+    },
+    {
+      "q": "cable organizer clips",
+      "en": "Home organization",
+      "he": "סידור הבית",
+      "weight": 3,
+      "cheap": true
+    },
+    {
+      "q": "adhesive hooks",
+      "en": "Home organization",
+      "he": "סידור הבית",
+      "weight": 3,
+      "cheap": true
+    },
+    {
+      "q": "shower head high pressure",
+      "en": "Bathroom",
+      "he": "אמבטיה",
+      "weight": 3,
+      "cheap": true
+    },
+    {
+      "q": "vegetable peeler",
+      "en": "Kitchen gadgets",
+      "he": "גאדג'טים למטבח",
+      "weight": 3,
+      "cheap": true
+    },
+    {
+      "q": "car seat gap organizer",
+      "en": "Car accessories",
+      "he": "אביזרים לרכב",
+      "weight": 3,
+      "cheap": true
+    },
+    {
+      "q": "door draft stopper",
+      "en": "Home fixes",
+      "he": "תיקונים לבית",
+      "weight": 3,
+      "cheap": true
+    },
+    {
+      "q": "lint remover",
+      "en": "Home gadgets",
+      "he": "גאדג'טים לבית",
+      "weight": 3,
+      "cheap": true
     }
   ],
-  "ali_min_price_usd": 5,
+  "ali_min_price_usd": 2,
   "ali_min_price_exempt": [
     "squish",
     "fidget",
@@ -4811,6 +4895,15 @@
       "sid": "pick-1209-1005008131793304",
       "not_before": "2026-12-09T16:00:00+00:00",
       "note_he": "🔋 מגיע בלי סוללה (מתאים לסוללות של Makita)"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005009664647315",
+      "url": "https://s.click.aliexpress.com/e/_c36ueMxT",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1209b-1005009664647315",
+      "not_before": "2026-12-09T11:41:00+00:00"
     }
   ],
   "giftbox_alternate": true,
@@ -5388,7 +5481,7 @@
     "regex": "\\b(solar|string lights?|fairy lights?|garland|landscape lights?|pathway lights?|outdoor lights?|curtain lights?)\\b",
     "skip_share": 0.75
   },
-  "ali_allow": "\\b(earbuds?|headphones?|headsets?|earphones?|speakers?|soundbar|power ?banks?|chargers?|charging station|smart ?watch|smart ?band|fitness tracker|cameras?|webcam|dash ?cam|projectors?|drones?|robot vacuum|vacuum cleaner|vacuum|mop|window cleaning robot|air purifier|humidifier|fan|heater|monitor|keyboard|mouse|tablet|e-?reader|router|mesh wi-?fi|ssd|hard drive|flash drive|memory card|lamp|night light|desk light|led strip|smart (bulb|plug|light|home|lock)|door lock|doorbell|security camera|baby monitor|organizer|storage|shelf|rack|drawer|container|basket|bins?|hangers?|shoe rack|vacuum bags|knife|knives|cookware|frying pan|pan|pots?|wok|cutting board|kitchen|blender|juicer|coffee (machine|maker|grinder)|kettle|air fryer|food (storage|container)|lunch box|spice rack|utensils?|squishy|needoh|nee doh|fidget|building blocks?|bricks?|lego|magnetic (tiles|blocks|building)|plush|rc car|remote control (car|truck)|kids (camera|printer|toys?)|toys?|puzzle|marble run|screwdriver|drill|tool (set|kit)|tool ?box|laser (level|measure)|backpack|suitcase|luggage|travel bag|packing cubes|water bottle|tumbler|thermos)\\b",
+  "ali_allow": "\\b(earbuds?|headphones?|headsets?|earphones?|speakers?|soundbar|power ?banks?|chargers?|charging station|smart ?watch|smart ?band|fitness tracker|cameras?|webcam|dash ?cam|projectors?|drones?|robot vacuum|vacuum cleaner|vacuum|mop|window cleaning robot|air purifier|humidifier|fan|heater|monitor|keyboard|mouse|tablet|e-?reader|router|mesh wi-?fi|ssd|hard drive|flash drive|memory card|lamp|night light|desk light|led strip|smart (bulb|plug|light|home|lock)|door lock|doorbell|security camera|baby monitor|organizer|storage|shelf|rack|drawer|container|basket|bins?|hangers?|shoe rack|vacuum bags|knife|knives|cookware|frying pan|pan|pots?|wok|cutting board|kitchen|blender|juicer|coffee (machine|maker|grinder)|kettle|air fryer|food (storage|container)|lunch box|spice rack|utensils?|squishy|needoh|nee doh|fidget|building blocks?|bricks?|lego|magnetic (tiles|blocks|building)|plush|rc car|remote control (car|truck)|kids (camera|printer|toys?)|toys?|puzzle|marble run|screwdriver|drill|tool (set|kit)|tool ?box|laser (level|measure)|backpack|suitcase|luggage|travel bag|packing cubes|water bottle|tumbler|thermos|tape|sealing clips?|bag clips?|hooks?|furniture (pads|wheels|casters)|door (stopper|draft)|cable (organizer|clips?|ties)|socks|peeler|solar (lights?|lamp)|shower (head|caddy)|toothbrush heads?|batteries|keychain|car (organizer|phone holder|seat)|seat belt|sink|drain|lint remover|label maker|measuring tape|tape measure)\\b",
   "buckets": {
     "fashion": "\\b(shoes?|sneakers?|boots?|slippers?|sandals?|jacket|coat|hoodie|sweater|shirt|t-?shirt|polo|jeans|pants|leggings|dress|handbag|crossbody|wallet|backpack|sunglasses|watch)\\b",
     "tech": "\\b(earbuds?|headphones?|headset|speaker|soundbar|power ?bank|charger|charging|cable|smart ?watch|smart ?band|camera|webcam|projector|drone|monitor|keyboard|mouse|tablet|kindle|echo|fire tv|router|mesh|ssd|flash drive|memory card|usb|bluetooth|wireless|robot vacuum|gaming|console|laptop|phone)\\b",
