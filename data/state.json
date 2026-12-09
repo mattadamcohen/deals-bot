@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 6
+  "2026-12-09": 7
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -54,6 +54,7 @@
   "B0C4VBPV6F": "2026-12-01T14:16:50.279098+00:00",
   "B0C54VQ5R7": "2026-11-24T14:15:43.283632+00:00",
   "B0C5TZ5DYT": "2026-11-26T19:01:03.236946+00:00",
+  "B0C5Y5NC8M": "2026-12-09T07:16:10.437413+00:00",
   "B0C65V5FGJ": "2026-11-22T06:08:59.423262+00:00",
   "B0C8FKKDD3": "2026-12-08T05:01:49.050528+00:00",
   "B0C9S3ZD41": "2026-12-08T16:01:13.440763+00:00",
@@ -718,6 +719,7 @@
   "levi's cotton canvas depot": "2026-12-06T17:33:01.121140+00:00",
   "levi's original fit jeans": "2026-12-05T16:17:45.428087+00:00",
   "levi's original trucker jacket": "2026-12-02T18:16:53.947578+00:00",
+  "levi's regular fit jeans": "2026-12-09T07:16:10.437418+00:00",
   "levi's ribcage straight full": "2026-11-28T15:01:17.892787+00:00",
   "levi's shaping wide-leg jeans": "2026-11-21T14:04:37.236250+00:00",
   "levi's slim fit jeans": "2026-12-08T05:01:49.050534+00:00",
@@ -1961,7 +1963,7 @@
  "last_group_at": "2026-12-08T19:18:42.836275+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T06:35:07.303348+00:00",
- "last_post_at": "2026-12-09T07:01:25.333346+00:00",
+ "last_post_at": "2026-12-09T07:16:10.437196+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1983,8 +1985,8 @@
    "left": 1
   },
   "2026-12-09": {
-   "joined": 10,
-   "left": 1
+   "joined": 13,
+   "left": 3
   }
  },
  "next_category": 12,
@@ -3159,7 +3161,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-09-9",
+   "sid": "focus-brand-fashion-2026-12-09-8",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3170,6 +3172,7 @@
   "B000CBSNKQ": "2026-11-22T19:34:12.037819+00:00",
   "B000GAYQJ0": "2026-11-20T12:04:43.929256+00:00",
   "B000OR2RNM": "2026-11-15T06:33:10.959018+00:00",
+  "B0018QTTG6": "2026-12-09T07:16:10.381759+00:00",
   "B0035LCFNQ": "2026-11-19T14:00:59.646325+00:00",
   "B003NX8DH8": "2026-11-23T07:46:01.714845+00:00",
   "B003URSIKO": "2026-12-03T19:45:59.991757+00:00",
@@ -4049,9 +4052,9 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "kitchen/510136",
   "pick",
   "aliexpress/smart watch",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -4063,17 +4066,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "home",
   "other",
   "kitchen",
   "other",
   "tech",
-  "other"
+  "other",
+  "fashion"
  ],
  "recent_titles": [
-  "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
   "8 Pairs Replacement Ear Tips Compatible with Soundcore P31i Earbuds",
   "Columbia Men\u2019s Hart Mountain II Half Zip",
   "Little Yellow Duck Pet Treat Dispenser Interactive Food Leaking Toy for Cats Dogs Training Slow Feeder Auto Feeder Pet Supplies",
@@ -4084,7 +4086,8 @@
   "Owala FreeSip Stainless Steel Water Bottle 24 oz Very, Very Dark",
   "Bedsure Pillows Queen Size Set of 2, Bed Pillows for Sleeping",
   "New Zeblaze Btalk 3 PRO Smart Watch, 1.43\" AMOLED Display, Bluetooth Call, Health & Fitness Tracker, IP68 Waterproof Smartwatch",
-  "Calvin Klein Women's Bubble Lamb Organization Satchel Handbag"
+  "Calvin Klein Women's Bubble Lamb Organization Satchel Handbag",
+  "Levi's Men's 505 Regular Fit Jeans"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4333,6 +4336,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136552
+ "since_ali": 2,
+ "tg_offset": 260136557
 }
