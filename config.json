@@ -4769,6 +4769,20 @@
       "not_before": "2026-12-09T12:00:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-ksp-460439"
+    },
+    {
+      "store": "ksp",
+      "id": "491093",
+      "url": "https://ksp.co.il/web/item/491093",
+      "title": "תלת אופן smarTrike Breeze S",
+      "price": 199,
+      "was": 349,
+      "desc_he": "תלת אופן קלאסי לקטנטנים עם מנגנוני בטיחות בפטנט רשום ועיצוב מרשים. מבצע חנוכה",
+      "note_he": "🎨 זמין במגוון צבעים · יבואן רשמי",
+      "image": "https://img.ksp.co.il/item/491093/b_1.jpg",
+      "not_before": "2026-12-09T14:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ksp-491093"
     }
   ],
   "giftbox_alternate": true,
