@@ -1504,7 +1504,7 @@ def share_buttons(link):
     from urllib.parse import quote
     g = giveaway_cfg() or {}
     msg = (f"🎁 מגרילים {g.get('prize_short', 'גיפט קארד של $50 לאמזון')}! מצטרפים לערוץ הדילים IL Deals "
-           "(אמזון, אליאקספרס ו-KSP עם משלוח לארץ) ונכנסים להגרלה אוטומטית 👇\n" + link)
+           "(אמזון, אליאקספרס ו-KSP עם משלוח לארץ) ולוחצים \"להשתתף\" בהודעה המוצמדת 👇\n" + link)
     return json.dumps({"inline_keyboard": [
         [{"text": "📲 שיתוף בוואטסאפ", "url": "https://wa.me/?text=" + quote(msg)}],
         [{"text": "✈️ שיתוף בטלגרם", "url": "https://t.me/share/url?url=" + quote(link) + "&text=" + quote(msg.rsplit("\n", 1)[0])}],
@@ -1545,7 +1545,8 @@ def track_members(state, cm):
 
 
 def giveaway_join(state, cm):
-    """Someone joined the channel: enter them automatically while the giveaway is open."""
+    """Someone joined the channel. They are NOT entered until they press the giveaway button (Matt, Dec 9);
+    a join through a member's personal link still gives that member an extra ticket."""
     if not giveaway_open():
         return
     new, old = cm.get("new_chat_member") or {}, cm.get("old_chat_member") or {}
@@ -1556,7 +1557,6 @@ def giveaway_join(state, cm):
         first_time = uid not in seen and uid not in state.get("giveaway_entries", {})
         if uid not in seen:
             seen.append(uid)
-        add_entrant(state, user, "join")
         link = ((cm.get("invite_link") or {}).get("invite_link") or "")
         owner = state.get("giveaway_link_owner", {}).get(link)
         if owner and owner != uid and first_time and not user.get("is_bot"):
