@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 23
+  "2026-12-09": 24
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -890,6 +890,7 @@
   "pefei tweezers set": "2026-11-27T09:49:12.053524+00:00",
   "pet dance cat water": "2026-11-28T15:15:52.660324+00:00",
   "phatoil aromatherapy fragrance oil": "2026-11-26T14:31:21.010354+00:00",
+  "phoenix a massage gun": "2026-12-09T14:31:04.043274+00:00",
   "piece bicycle dynamometer wrench": "2026-11-18T16:01:31.979475+00:00",
   "piece set travel bag": "2026-11-29T13:49:06.815684+00:00",
   "player interactive memory matching": "2026-12-01T06:45:52.562979+00:00",
@@ -1936,7 +1937,7 @@
    "8942957999": []
   }
  },
- "giveaway_last_count": 291,
+ "giveaway_last_count": 292,
  "giveaway_last_milestone": 250,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -1983,6 +1984,9 @@
    "link": "https://t.me/+dlp8ho0hlLk0ZGNk"
   }
  },
+ "giveaway_seen": [
+  "309735648"
+ ],
  "group_idx": 3,
  "group_sent": {
   "2026-12-09": 1
@@ -1998,7 +2002,7 @@
  "last_group_at": "2026-12-09T10:04:21.558870+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T06:35:07.303348+00:00",
- "last_post_at": "2026-12-09T14:06:01.873973+00:00",
+ "last_post_at": "2026-12-09T14:31:04.042952+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2020,7 +2024,7 @@
    "left": 1
   },
   "2026-12-09": {
-   "joined": 24,
+   "joined": 25,
    "left": 3
   }
  },
@@ -3120,15 +3124,6 @@
   },
   {
    "alt": [],
-   "id": "1005006860965680",
-   "not_before": "2026-12-09T14:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1208e-1005006860965680",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c4o1U2hP"
-  },
-  {
-   "alt": [],
    "id": "1005006754146514",
    "not_before": "2026-12-10T08:00:00+00:00",
    "over_cap_ok": true,
@@ -3616,6 +3611,7 @@
   "ali-1005006860909709": "2026-11-28T19:15:51.246670+00:00",
   "ali-1005006860956768": "2026-12-02T07:46:02.553487+00:00",
   "ali-1005006860959251": "2026-11-24T06:45:46.165980+00:00",
+  "ali-1005006860965680": "2026-12-09T14:31:03.877265+00:00",
   "ali-1005006863722805": "2026-11-30T05:46:04.415075+00:00",
   "ali-1005006863788773": "2026-11-30T15:30:56.833506+00:00",
   "ali-1005006863903100": "2026-11-16T08:01:44.254640+00:00",
@@ -4102,17 +4098,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "other",
   "tech",
   "other",
   "tech",
   "kids",
-  "other"
+  "other",
+  "sport"
  ],
  "recent_titles": [
-  "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
   "NEW Xiaomi Classic Business Backpack 2 Fashion Laptop Bag for Men and Women Travel Large Capacity Backpack",
   "Mack\u2019s Ultra Soft Foam Earplugs, 100 Pair - 33dB Highest NRR | Made in USA",
   "\u05e8\u05de\u05e7\u05d5\u05dc Bluetooth \u05e0\u05d9\u05d9\u05d3 JBL GO 5 (\u05e9\u05d7\u05d5\u05e8)",
@@ -4123,7 +4118,8 @@
   "Columbia Men's Rugged Ridge High Pile Full Zip",
   "NIIMBOT B1 Portable Thermal Printer With Tapes 2 Inch Adhesive Label Printer Mini Bluetooth Sticker Maker Support Smartphones PC",
   "Mini Alloy Car Model Set with Storage Box Diecast Cars Toys for Boys Sliding Inertia Vehicle Children Toy Kit Kids Gifts",
-  "\u05ea\u05dc\u05ea \u05d0\u05d5\u05e4\u05df smarTrike Breeze S"
+  "\u05ea\u05dc\u05ea \u05d0\u05d5\u05e4\u05df smarTrike Breeze S",
+  "Phoenix A2 Massage Gun Muscle Relaxation Deep Tissue Massager Dynamic Vibrator Back Portable Handheld Display Fascia Gun Massage"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4381,5 +4377,5 @@
   "shot-1121-8"
  ],
  "since_ali": 10,
- "tg_offset": 260136568
+ "tg_offset": 260136569
 }
