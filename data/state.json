@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 32
+  "2026-12-09": 33
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -2029,13 +2029,14 @@
  },
  "ksp_cat_done": [
   "kspcat-13289-magnets",
-  "kspcat-8451-pharm-clearance"
+  "kspcat-8451-pharm-clearance",
+  "kspcat-lego"
  ],
  "last_bundle_day": "2026-11-29",
  "last_group_at": "2026-12-09T17:09:32.890735+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T16:21:51.904001+00:00",
- "last_post_at": "2026-12-09T18:01:10.936649+00:00",
+ "last_post_at": "2026-12-09T18:30:52.117042+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
