@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 13
+  "2026-12-09": 14
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1969,13 +1969,14 @@
   "2026-12-08": 3
  },
  "ksp_cat_done": [
-  "kspcat-13289-magnets"
+  "kspcat-13289-magnets",
+  "kspcat-8451-pharm-clearance"
  ],
  "last_bundle_day": "2026-11-29",
  "last_group_at": "2026-12-09T10:04:21.558870+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T06:35:07.303348+00:00",
- "last_post_at": "2026-12-09T10:04:21.558035+00:00",
+ "last_post_at": "2026-12-09T10:30:59.736711+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1997,7 +1998,7 @@
    "left": 1
   },
   "2026-12-09": {
-   "joined": 14,
+   "joined": 15,
    "left": 3
   }
  },
@@ -4437,5 +4438,5 @@
   "shot-1121-8"
  ],
  "since_ali": 5,
- "tg_offset": 260136558
+ "tg_offset": 260136559
 }
