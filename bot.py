@@ -2404,6 +2404,21 @@ def main():
         manual_reply(state)
         save_state(state)
         return
+    if arg("store") == "giveaway-confirm":  # KEYWORD = user id: tell an entrant they're registered
+        uid = (arg("keyword") or "").strip()
+        e = state.get("giveaway_entries", {}).get(uid)
+        if e:
+            link, n = ref_link(state, uid), entries_of(state, uid)
+            r = tg("sendMessage", chat_id=uid, disable_web_page_preview="true",
+                   reply_markup=share_buttons(link) if link else None, text=(
+                f"היי {e.get('name') or ''} 👋 רק מאשרים: אתה רשום להגרלה ✅\n"
+                f"🎟️ יש לך כרגע {n} {'כרטיס' if n == 1 else 'כרטיסים'}.\n\n"
+                f"כל חבר שמצטרף לערוץ דרך הקישור האישי שלך = עוד כרטיס (עד 11) 👇\n{link}\n\n"
+                "📊 לבדוק כמה כרטיסים יש לך: שלח כאן \"סטטוס\""))
+            log(f"giveaway-confirm {uid}: {r.get('ok')}")
+            tg_owner(f"✅ Sent giveaway confirmation to {e.get('name')} (@{e.get('username')}): {'ok' if r.get('ok') else r}")
+        save_state(state)
+        return
     if arg("store") in ("giveaway-test", "giveaway-launch"):
         giveaway_launch(state, test=arg("store") == "giveaway-test")
         save_state(state)
