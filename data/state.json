@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 28
+  "2026-12-09": 29
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -219,6 +219,7 @@
   "B0GWRSTNMJ": "2026-11-24T05:31:38.805664+00:00",
   "B0GWRWC9YH": "2026-12-03T11:16:24.965123+00:00",
   "B0GX2WYTJL": "2026-11-22T17:16:16.095589+00:00",
+  "B0GXB6LLJQ": "2026-12-09T16:46:29.640206+00:00",
   "B0GXN8NPQX": "2026-12-08T18:31:39.124784+00:00",
   "B0GXW2PZR8": "2026-12-06T18:15:55.406833+00:00",
   "B0GY7XWWBL": "2026-12-02T15:31:24.920115+00:00",
@@ -655,6 +656,7 @@
   "idegg women men no": "2026-11-22T12:45:48.707567+00:00",
   "ikape carrying bag": "2026-11-23T15:15:56.037110+00:00",
   "ikape v impact espresso": "2026-11-22T05:31:18.328577+00:00",
+  "imarku magnetic knife strip": "2026-12-09T16:46:29.640214+00:00",
   "imarku rolling knife sharpener": "2026-12-02T09:32:02.251374+00:00",
   "in precision screwdriver set": "2026-12-01T11:15:59.977549+00:00",
   "in- charging station for": "2026-12-06T18:15:55.406838+00:00",
@@ -2024,7 +2026,7 @@
  "last_group_at": "2026-12-09T10:04:21.558870+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T16:21:51.904001+00:00",
- "last_post_at": "2026-12-09T16:21:57.243384+00:00",
+ "last_post_at": "2026-12-09T16:46:29.639783+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3160,14 +3162,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-09-16",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-09-17",
@@ -3515,6 +3509,7 @@
   "B0GMY3MKL2": "2026-12-08T18:31:38.986306+00:00",
   "B0GMY567VS": "2026-12-08T12:46:42.340217+00:00",
   "B0GN93PVYX": "2026-11-29T10:15:52.620945+00:00",
+  "B0GQ4GPC6M": "2026-12-09T16:46:29.550839+00:00",
   "B0GQH2QVG7": "2026-12-06T18:15:55.347405+00:00",
   "B0GQVL33CS": "2026-12-02T16:46:46.748821+00:00",
   "B0GS7RRWWJ": "2026-12-09T05:02:49.971307+00:00",
@@ -4088,10 +4083,10 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/adhesive hooks",
   "pick",
-  "pc/11036491"
+  "pc/11036491",
+  "pick"
  ],
  "recent_groups": [
   "home-garden",
@@ -4102,17 +4097,16 @@
   "pc"
  ],
  "recent_themes": [
-  "tech",
   "kids",
   "other",
   "sport",
   "kids",
   "home",
   "car",
-  "tech"
+  "tech",
+  "kitchen"
  ],
  "recent_titles": [
-  "UGREEN MagFlow Pro Qi2.2 25W Magnetic Wireless Car Charger with Cooling Fan For iPhone 16 17 Pro Car Phone Holder Fast Charging",
   "\u05d1\u05e7\u05d1\u05d5\u05e7 \u05ea\u05e8\u05de\u05d9 \u05de\u05e0\u05d9\u05e8\u05d5\u05e1\u05d8\u05d4 Ninja Thirsti 700 \u05de\u05f4\u05dc (\u05db\u05d7\u05d5\u05dc)",
   "NILLKIN Mini Foldable Wireless Bluetooth Keyboard Rechargeable Folding Portable Keyboards With Touchpad for Windows iOS Android",
   "Columbia Men's Rugged Ridge High Pile Full Zip",
@@ -4123,7 +4117,8 @@
   "Marvel Legends Spiderman Ankle Socks for Boys, Toddler Grip Socks, 10-Pack",
   "10/50pcs Self-Adhesive Hook Strong Adhesive Picture Frame Nails Hooks Transparent Seamless Wall Hangers Hanging Clock",
   "YOFIDRA 220Bar Brushless High Pressure Car Washer Gun 3 Gear Electric Washing Water Wash Spray Gun For Makita 21V Battery Pin",
-  "TECKNET Wireless Mouse, 2.4G Ergonomic Computer Mouse, 2600 DPI, Purple"
+  "TECKNET Wireless Mouse, 2.4G Ergonomic Computer Mouse, 2600 DPI, Purple",
+  "imarku Magnetic Knife Strip 16 Inch, Acacia Wood Wall Mount Knife Holder"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4380,6 +4375,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260136578
 }
