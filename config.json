@@ -4783,6 +4783,34 @@
       "not_before": "2026-12-09T14:00:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-ksp-491093"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005012421590631",
+      "url": "https://s.click.aliexpress.com/e/_c4mYc6DR",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1209-1005012421590631",
+      "not_before": "2026-12-09T10:00:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005007448464047",
+      "url": "https://s.click.aliexpress.com/e/_c4PbrGbj",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1209-1005007448464047",
+      "not_before": "2026-12-09T13:00:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005008131793304",
+      "url": "https://s.click.aliexpress.com/e/_c4SnVWf3",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1209-1005008131793304",
+      "not_before": "2026-12-09T16:00:00+00:00",
+      "note_he": "🔋 מגיע בלי סוללה: מתאים לסוללות Makita 18V"
     }
   ],
   "giftbox_alternate": true,
