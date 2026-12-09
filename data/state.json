@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 20
+  "2026-12-09": 21
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -842,6 +842,7 @@
   "new zeblaze stratos pro": "2026-11-23T14:31:46.327848+00:00",
   "night light with twilight": "2026-12-07T18:01:11.033331+00:00",
   "niimbot b b pro": "2026-12-01T12:30:59.649277+00:00",
+  "niimbot b portable thermal": "2026-12-09T13:15:57.621356+00:00",
   "niimbot b thermal printer": "2026-11-20T15:31:03.473352+00:00",
   "nike sportswear club pullover": "2026-12-08T10:01:30.523701+00:00",
   "nillkin foldable wireless bluetooth": "2026-12-09T12:30:56.363463+00:00",
@@ -1980,7 +1981,7 @@
  "last_group_at": "2026-12-09T10:04:21.558870+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T06:35:07.303348+00:00",
- "last_post_at": "2026-12-09T13:01:07.431430+00:00",
+ "last_post_at": "2026-12-09T13:15:57.621080+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2002,7 +2003,7 @@
    "left": 1
   },
   "2026-12-09": {
-   "joined": 23,
+   "joined": 24,
    "left": 3
   }
  },
@@ -3143,15 +3144,6 @@
   },
   {
    "alt": [],
-   "id": "1005007448464047",
-   "not_before": "2026-12-09T13:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1209-1005007448464047",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c4PbrGbj"
-  },
-  {
-   "alt": [],
    "id": "1005008131793304",
    "not_before": "2026-12-09T16:00:00+00:00",
    "note_he": "\ud83d\udd0b \u05de\u05d2\u05d9\u05e2 \u05d1\u05dc\u05d9 \u05e1\u05d5\u05dc\u05dc\u05d4 (\u05de\u05ea\u05d0\u05d9\u05dd \u05dc\u05e1\u05d5\u05dc\u05dc\u05d5\u05ea \u05e9\u05dc Makita)",
@@ -3695,6 +3687,7 @@
   "ali-1005007383731576": "2026-11-27T07:45:56.821280+00:00",
   "ali-1005007385724960": "2026-11-26T15:45:59.660043+00:00",
   "ali-1005007391590551": "2026-11-20T18:30:56.482014+00:00",
+  "ali-1005007448464047": "2026-12-09T13:15:57.555787+00:00",
   "ali-1005007476723482": "2026-12-01T09:16:57.720321+00:00",
   "ali-1005007476752514": "2026-12-07T19:00:59.382729+00:00",
   "ali-1005007476830338": "2026-11-24T08:30:48.570633+00:00",
@@ -4104,17 +4097,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "tech",
   "other",
   "tech",
   "other",
   "tech",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "Calvin Klein Women's Bubble Lamb Organization Satchel Handbag",
   "Levi's Men's 505 Regular Fit Jeans",
   "Cotton King 100% Cotton Oxford Shirts for Men Button Down Dress Shirt",
   "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
@@ -4125,7 +4117,8 @@
   "UGREEN MagFlow Pro Qi2.2 25W Magnetic Wireless Car Charger with Cooling Fan For iPhone 16 17 Pro Car Phone Holder Fast Charging",
   "\u05d1\u05e7\u05d1\u05d5\u05e7 \u05ea\u05e8\u05de\u05d9 \u05de\u05e0\u05d9\u05e8\u05d5\u05e1\u05d8\u05d4 Ninja Thirsti 700 \u05de\u05f4\u05dc (\u05db\u05d7\u05d5\u05dc)",
   "NILLKIN Mini Foldable Wireless Bluetooth Keyboard Rechargeable Folding Portable Keyboards With Touchpad for Windows iOS Android",
-  "Columbia Men's Rugged Ridge High Pile Full Zip"
+  "Columbia Men's Rugged Ridge High Pile Full Zip",
+  "NIIMBOT B1 Portable Thermal Printer With Tapes 2 Inch Adhesive Label Printer Mini Bluetooth Sticker Maker Support Smartphones PC"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4382,5 +4375,5 @@
   "shot-1121-8"
  ],
  "since_ali": 9,
- "tg_offset": 260136567
+ "tg_offset": 260136568
 }
