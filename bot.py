@@ -2114,7 +2114,8 @@ def ksp_cat_post(state, test=False):
     and one affiliate link to the whole listing. Config "ksp_cat_posts": {sid, cat, caption_he, images, not_before}."""
     done = state.setdefault("ksp_cat_done", [])
     for g in CONFIG.get("ksp_cat_posts", []):
-        if g["sid"] in done or (not test and g.get("not_before", "") > now().isoformat()):
+        if (test and arg("category") and g["sid"] != arg("category")) or g["sid"] in done \
+                or (not test and g.get("not_before", "") > now().isoformat()):
             continue
         url = f"https://ksp.co.il/appkey/{CONFIG.get('ksp_affiliate', '22544')}/cat/{g['cat']}"
         text = "\n".join(f"{RLM}{l}" if l else "" for l in g["caption_he"]) + f'\n\n{RLM}👉 <a href="{esc(url)}">לכל האפשרויות ב-KSP</a>'
