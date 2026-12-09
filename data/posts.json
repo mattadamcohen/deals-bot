@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0GJS1GZB9",
-  "title": "Vacuum Seal Bags for Clothing Travel, Vacuum Bags for Travel, Wireless Pump",
-  "title_he": "שקיות איטום ואקום לנסיעות ביגוד, שקיות ואקום לנסיעות, משאבה אלחוטית",
-  "price": "$32.32",
-  "was": "",
-  "discount": "",
-  "rating": "4.3",
-  "reviews": "99",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2001,
-  "image": "https://m.media-amazon.com/images/I/71WfCb1j2NL._AC_SL1500_.jpg",
-  "variant": 130,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2001,
-   2002
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/647a2c0f-39ed-4479-a86f-e06e2ec2c38d/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-08T13:46:01.690199+00:00"
- },
- {
   "asin": "ali-1005006160172696",
   "title": "YI 2K 3MP Cameras 2/4Pack Homekit IP Security Protection System with Night Vision for Office/Baby/Nanny/Pet Monitor Wifi CCTV",
   "title_he": "YI 2K 3MP מצלמות 2/4Pack Homekit IP אבטחה מערכת הגנה עם ראיית לילה למשרד/תינוק/מטפלת/מוניטור לחיות מחמד Wifi CCTV",
@@ -1185,5 +1155,32 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-09T11:30:57.723036+00:00"
+ },
+ {
+  "asin": "ksp-460439",
+  "title": "בקבוק תרמי מנירוסטה Ninja Thirsti 700 מ״ל (כחול)",
+  "title_he": "בקבוק תרמי מנירוסטה Ninja Thirsti 700 מ״ל (כחול)",
+  "price": "₪139",
+  "was": "",
+  "discount": "",
+  "rating": "",
+  "reviews": "",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2070,
+  "image": "https://img.ksp.co.il/item/460439/b_1.jpg",
+  "variant": 160,
+  "store": "ksp",
+  "link": "https://ksp.co.il/appkey/22544/item/460439",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "img/ksp-460439.jpg",
+  "category_slug": "pick",
+  "category_en": "KSP deal",
+  "category_he": "דיל KSP",
+  "posted_at": "2026-12-09T12:01:11.089580+00:00"
  }
 ]
