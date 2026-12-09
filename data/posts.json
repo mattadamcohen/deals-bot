@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B07KFFVGZD",
-  "title": "Columbia Men’s Hart Mountain II Half Zip",
-  "title_he": "Columbia Men's Hart Mountain II Half Zip",
-  "price": "$47.40",
-  "was": "$79.00",
-  "discount": "40%",
-  "rating": "4.6",
-  "reviews": "4,796",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2027,
-  "image": "https://m.media-amazon.com/images/I/61bC8+jUKBL._AC_SL1500_.jpg",
-  "variant": 96,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2027,
-   2028
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/1361718c-cbca-4e0d-bc50-776d531efb8d/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-08T19:01:13.386661+00:00"
- },
- {
   "asin": "B0HPN5F98K",
   "title": "Baseus Picogo 140W USB C Charger, 4-Port Fast Charging Block Laptop Charger",
   "title_he": "Baseus מטען USB C של Picogo 140W",
@@ -1179,5 +1149,32 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-09T17:31:28.869880+00:00"
+ },
+ {
+  "asin": "ali-1005013410757483",
+  "title": "LED Drawing Board for Kids, 16\" Rechargeable Glow Drawing Tablet, with Color Lights, Adjustable Brightness, LED Drawing Pad",
+  "title_he": "לוח ציור LED לילדים, טאבלט ציור זוהר נטען בגודל 16 אינץ', עם אורות צבעוניים, בהירות מתכווננת, משטח ציור LED",
+  "price": "$28.49",
+  "was": "$59.68",
+  "discount": "52%",
+  "rating": "99.3%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 2095,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S3b44fc37b81544a1bf0c323f2734e93ew.jpeg",
+  "variant": 540,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4Fcf9xrL48OYXaRKr2jdBYXf45elTeL6b3B2pU5wP74gQ5JRdhqGakuh26h7XbJAkaYS9RslPa9GRJEucVqeXJJBbGedIgJJY7kmtmEgDZoBFRstmQ2RCmKDgXQCyv0nC49GtaFSvmYsBld07MfcxFMD5YboeBz25y9fcv6MWFd00QWtR08LW09QTqJ5wHwCjJafRCj5l1JLyWFhSjnwc5TwwCR48F0WfZLDnEaq56Cg1epeTm0QTkUqK4pRMGgCtfeQyVmgNE3sBqKSUbXUL6QEbbDfDbs0O23mna6ubef2MjNHqiUaVFjE4Fr2DuInCPVHasaIxVZAqGiQywULLHAoocrbqPTCVYaxG1wAQ59bhm3KMGpH4kpBzkxSsdnt3fsdayaW8VugvoOkce2WDU3pREm8vfONSC9fEKjMG4uNVrbdeKbqLkhpfyVf8Y0kYwV1AbWEhDXrp8Ff7FJt1wjzP9q38jgTTGkzkiuyIHKqlKqMIhqpNhSDkdZ5PtbnLioiWlBiQq9dkaZqHfHq5ubhBRO7OXyQnkvfh1E5xIelo81RF66LiEvr3njHwE8LqjoOds0fqbRpUsueVwtmgZbwZKO1CGXjAhgLPErzSQ5BTWxG3CokBdV9BPDROIPC3KnZpUGRUtE2UD5Pn3c6Qz5utnvl5K6ar9gRbtSOETiQQFkjb1M7EMVYVsRIWoGxpib0I7s1R5HjSR",
+  "sold": "1,000",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/led drawing board kids",
+  "category_en": "Kids activities",
+  "category_he": "פעילות לילדים",
+  "posted_at": "2026-12-09T18:01:10.934364+00:00"
  }
 ]

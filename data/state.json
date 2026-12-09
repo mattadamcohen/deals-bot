@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 31
+  "2026-12-09": 32
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -712,6 +712,7 @@
   "laura geller baked balance-n-brighten": "2026-11-24T05:31:38.805669+00:00",
   "lcd writing board doodle": "2026-12-01T09:46:16.937253+00:00",
   "led digital kitchen timer": "2026-12-06T19:45:44.854160+00:00",
+  "led drawing board for": "2026-12-09T18:01:10.936829+00:00",
   "led galaxy projector light": "2026-11-25T17:46:00.307886+00:00",
   "led light up drawing": "2026-11-19T07:00:58.627989+00:00",
   "led light up magic": "2026-12-05T18:45:55.777408+00:00",
@@ -1183,8 +1184,8 @@
   "7451033627:2026-12-09": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-12-09-10",
   "focus-brand-tech-2026-12-09-15",
+  "focus-brand-tech-2026-12-09-20",
   "focus-kitchen-and-home-2026-11-29-16",
   "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
@@ -2031,7 +2032,7 @@
  "last_group_at": "2026-12-09T17:09:32.890735+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T16:21:51.904001+00:00",
- "last_post_at": "2026-12-09T17:31:28.872497+00:00",
+ "last_post_at": "2026-12-09T18:01:10.936649+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3180,6 +3181,22 @@
    "sid": "focus-2026-12-09-19",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-09-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-09-20",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4026,6 +4043,7 @@
   "ali-1005013350295201": "2026-12-03T19:00:59.584291+00:00",
   "ali-1005013387679616": "2026-11-28T14:44:00.980159+00:00",
   "ali-1005013408734362": "2026-12-05T16:30:56.897979+00:00",
+  "ali-1005013410757483": "2026-12-09T18:01:10.903319+00:00",
   "ali-1005013410767445": "2026-11-20T05:01:02.226983+00:00",
   "ali-1005013410819294": "2026-11-19T12:30:54.859058+00:00",
   "ali-1005013422308954": "2026-12-04T12:01:00.391164+00:00",
@@ -4092,10 +4110,10 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "pc/11036491",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/led drawing board kids"
  ],
  "recent_groups": [
   "home-garden",
@@ -4106,17 +4124,16 @@
   "pc"
  ],
  "recent_themes": [
-  "other",
   "sport",
   "kids",
   "home",
   "car",
   "tech",
   "kitchen",
-  "other"
+  "other",
+  "kids"
  ],
  "recent_titles": [
-  "NILLKIN Mini Foldable Wireless Bluetooth Keyboard Rechargeable Folding Portable Keyboards With Touchpad for Windows iOS Android",
   "Columbia Men's Rugged Ridge High Pile Full Zip",
   "NIIMBOT B1 Portable Thermal Printer With Tapes 2 Inch Adhesive Label Printer Mini Bluetooth Sticker Maker Support Smartphones PC",
   "Mini Alloy Car Model Set with Storage Box Diecast Cars Toys for Boys Sliding Inertia Vehicle Children Toy Kit Kids Gifts",
@@ -4127,7 +4144,8 @@
   "YOFIDRA 220Bar Brushless High Pressure Car Washer Gun 3 Gear Electric Washing Water Wash Spray Gun For Makita 21V Battery Pin",
   "TECKNET Wireless Mouse, 2.4G Ergonomic Computer Mouse, 2600 DPI, Purple",
   "imarku Magnetic Knife Strip 16 Inch, Acacia Wood Wall Mount Knife Holder",
-  "GUESS Carrie Mini Crossbody"
+  "GUESS Carrie Mini Crossbody",
+  "LED Drawing Board for Kids, 16\" Rechargeable Glow Drawing Tablet, with Color Lights, Adjustable Brightness, LED Drawing Pad"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4384,6 +4402,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 0,
  "tg_offset": 260136579
 }
