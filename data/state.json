@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 7
+  "2026-12-09": 8
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -96,6 +96,7 @@
   "B0D9RRHH2T": "2026-11-17T19:46:09.918285+00:00",
   "B0DBM6YV9F": "2026-12-06T17:01:14.328435+00:00",
   "B0DC637Z9L": "2026-11-29T15:30:53.155275+00:00",
+  "B0DCBL7V6C": "2026-12-09T07:46:02.040265+00:00",
   "B0DD9X44HM": "2026-11-21T10:30:52.763989+00:00",
   "B0DDT92PWJ": "2026-11-23T06:46:02.457860+00:00",
   "B0DF2KNRHC": "2026-11-23T18:04:28.430496+00:00",
@@ -482,6 +483,7 @@
   "controller gaming accessories for": "2026-11-24T08:30:48.600340+00:00",
   "coofandy t shirt short": "2026-11-23T10:15:55.012446+00:00",
   "coospo hw armband heart": "2026-11-22T17:30:56.726454+00:00",
+  "cotton king cotton oxford": "2026-12-09T07:46:02.040271+00:00",
   "crayola twistables colored pencil": "2026-11-14T20:17:43.923492+00:00",
   "creative meowl omg cute": "2026-11-24T16:15:57.235868+00:00",
   "creative nos nitrous oxide": "2026-11-27T17:31:15.406177+00:00",
@@ -1963,7 +1965,7 @@
  "last_group_at": "2026-12-08T19:18:42.836275+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T06:35:07.303348+00:00",
- "last_post_at": "2026-12-09T07:16:10.437196+00:00",
+ "last_post_at": "2026-12-09T07:46:02.039990+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3076,15 +3078,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B0D3M316PC",
-   "not_before": "2026-12-09T07:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1208c-B0D3M316PC",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0D3M316PC?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "B0B785VC19",
    "not_before": "2026-12-09T09:00:00+00:00",
    "over_cap_ok": true,
@@ -3162,6 +3155,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-09-8",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-09-9",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3378,6 +3379,7 @@
   "B0D2ZWXRT7": "2026-11-27T16:00:59.500528+00:00",
   "B0D3692N4F": "2026-12-08T07:06:18.214723+00:00",
   "B0D36NXKTB": "2026-12-02T15:31:24.852154+00:00",
+  "B0D3M316PC": "2026-12-09T07:46:01.993212+00:00",
   "B0D4215HCX": "2026-11-26T11:01:02.567115+00:00",
   "B0D5ZN2YL8": "2026-11-29T14:31:08.774981+00:00",
   "B0D6BH6RXN": "2026-11-29T13:01:29.042453+00:00",
@@ -4052,8 +4054,8 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/smart watch",
+  "pick",
   "pick",
   "pick"
  ],
@@ -4066,17 +4068,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "other",
   "home",
   "other",
   "kitchen",
   "other",
   "tech",
   "other",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "8 Pairs Replacement Ear Tips Compatible with Soundcore P31i Earbuds",
   "Columbia Men\u2019s Hart Mountain II Half Zip",
   "Little Yellow Duck Pet Treat Dispenser Interactive Food Leaking Toy for Cats Dogs Training Slow Feeder Auto Feeder Pet Supplies",
   "Herschel Unisex City Backpack, Huckleberry Diamond, Standard - 16L",
@@ -4087,7 +4088,8 @@
   "Bedsure Pillows Queen Size Set of 2, Bed Pillows for Sleeping",
   "New Zeblaze Btalk 3 PRO Smart Watch, 1.43\" AMOLED Display, Bluetooth Call, Health & Fitness Tracker, IP68 Waterproof Smartwatch",
   "Calvin Klein Women's Bubble Lamb Organization Satchel Handbag",
-  "Levi's Men's 505 Regular Fit Jeans"
+  "Levi's Men's 505 Regular Fit Jeans",
+  "Cotton King 100% Cotton Oxford Shirts for Men Button Down Dress Shirt"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4336,6 +4338,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260136557
 }
