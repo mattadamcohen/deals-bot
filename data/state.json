@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 19
+  "2026-12-09": 20
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -113,7 +113,7 @@
   "B0DJWRLJMD": "2026-12-07T13:01:16.124575+00:00",
   "B0DJWTCSML": "2026-11-30T16:03:32.711934+00:00",
   "B0DK4BMP6Y": "2026-12-02T15:46:07.882535+00:00",
-  "B0DK4QPTDL": "2026-11-29T18:15:52.636644+00:00",
+  "B0DK4QPTDL": "2026-12-09T13:01:07.431766+00:00",
   "B0DKP41HGB": "2026-12-06T13:01:09.308413+00:00",
   "B0DM6DBNBZ": "2026-12-07T10:31:17.333658+00:00",
   "B0DMNRG4X8": "2026-11-26T20:15:51.955042+00:00",
@@ -478,7 +478,7 @@
   "columbia pfg bonehead lea": "2026-12-02T15:46:07.882543+00:00",
   "columbia pfg castback non": "2026-11-26T19:01:03.236953+00:00",
   "columbia powder lite ii": "2026-12-07T06:31:15.752155+00:00",
-  "columbia rugged ridge high": "2026-11-29T18:15:52.636649+00:00",
+  "columbia rugged ridge high": "2026-12-09T13:01:07.431771+00:00",
   "columbia thistletown hills short": "2026-11-26T06:01:06.279011+00:00",
   "columbia voodoo falls turbodown": "2026-11-27T07:01:19.516005+00:00",
   "comfier back massager with": "2026-11-26T13:01:07.488118+00:00",
@@ -1166,10 +1166,10 @@
   "754199560:2026-12-08": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-12-08-10",
   "focus-brand-tech-2026-12-08-15",
   "focus-brand-tech-2026-12-08-20",
   "focus-brand-tech-2026-12-09-10",
+  "focus-brand-tech-2026-12-09-15",
   "focus-kitchen-and-home-2026-11-29-16",
   "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
@@ -1980,7 +1980,7 @@
  "last_group_at": "2026-12-09T10:04:21.558870+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T06:35:07.303348+00:00",
- "last_post_at": "2026-12-09T12:30:56.363223+00:00",
+ "last_post_at": "2026-12-09T13:01:07.431430+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3093,16 +3093,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B0DK4MWMFP",
-   "not_before": "2026-12-09T13:00:00+00:00",
-   "over_cap_ok": true,
-   "repost": true,
-   "sid": "pick-1208c-B0DK4MWMFP",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0DK4MWMFP?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "B09NCHWVKG",
    "not_before": "2026-12-09T15:00:00+00:00",
    "over_cap_ok": true,
@@ -3172,14 +3162,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-09-12",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-09-13",
@@ -3201,6 +3183,14 @@
    "sid": "coupon-deal-2026-12-09-14",
    "store": "ali_coupon",
    "url": "coupon"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-09-15",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3443,7 +3433,7 @@
   "B0DJWPSST4": "2026-11-17T13:02:07.939021+00:00",
   "B0DJWQ6KK5": "2026-12-07T13:01:16.054447+00:00",
   "B0DK49XB3J": "2026-12-02T15:46:07.847198+00:00",
-  "B0DK4MWMFP": "2026-11-29T18:15:52.617034+00:00",
+  "B0DK4MWMFP": "2026-12-09T13:01:07.339850+00:00",
   "B0DK4Y2YP3": "2026-11-22T15:19:53.142312+00:00",
   "B0DKP41HGB": "2026-12-06T13:01:09.264152+00:00",
   "B0DLH8TRGC": "2026-12-08T17:08:36.422242+00:00",
@@ -4114,17 +4104,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "other",
   "tech",
   "other",
   "tech",
   "other",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "New Zeblaze Btalk 3 PRO Smart Watch, 1.43\" AMOLED Display, Bluetooth Call, Health & Fitness Tracker, IP68 Waterproof Smartwatch",
   "Calvin Klein Women's Bubble Lamb Organization Satchel Handbag",
   "Levi's Men's 505 Regular Fit Jeans",
   "Cotton King 100% Cotton Oxford Shirts for Men Button Down Dress Shirt",
@@ -4135,7 +4124,8 @@
   "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count)",
   "UGREEN MagFlow Pro Qi2.2 25W Magnetic Wireless Car Charger with Cooling Fan For iPhone 16 17 Pro Car Phone Holder Fast Charging",
   "\u05d1\u05e7\u05d1\u05d5\u05e7 \u05ea\u05e8\u05de\u05d9 \u05de\u05e0\u05d9\u05e8\u05d5\u05e1\u05d8\u05d4 Ninja Thirsti 700 \u05de\u05f4\u05dc (\u05db\u05d7\u05d5\u05dc)",
-  "NILLKIN Mini Foldable Wireless Bluetooth Keyboard Rechargeable Folding Portable Keyboards With Touchpad for Windows iOS Android"
+  "NILLKIN Mini Foldable Wireless Bluetooth Keyboard Rechargeable Folding Portable Keyboards With Touchpad for Windows iOS Android",
+  "Columbia Men's Rugged Ridge High Pile Full Zip"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4391,6 +4381,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 8,
+ "since_ali": 9,
  "tg_offset": 260136567
 }
