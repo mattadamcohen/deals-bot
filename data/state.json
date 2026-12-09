@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 5
+  "2026-12-09": 6
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -20,6 +20,7 @@
   "B07WV49Q56": "2026-11-22T12:45:48.707561+00:00",
   "B07YXLS1JR": "2026-12-04T05:01:21.334726+00:00",
   "B07YXMPW1M": "2026-12-05T18:01:24.496068+00:00",
+  "B081JXF75T": "2026-12-09T07:01:25.333631+00:00",
   "B0846KM4RB": "2026-12-05T20:01:22.940229+00:00",
   "B089FH359Q": "2026-12-02T18:16:53.947573+00:00",
   "B089GYBVSF": "2026-12-03T20:31:01.336686+00:00",
@@ -398,6 +399,7 @@
   "butter stick wax cracking": "2026-11-20T20:16:04.722638+00:00",
   "c gb lossless bluetooth": "2026-11-29T09:46:04.591512+00:00",
   "calphalon ceramic nonstick cookware": "2026-12-09T05:02:49.986137+00:00",
+  "calvin klein bubble lamb": "2026-12-09T07:01:25.333638+00:00",
   "calvin klein cotton classics": "2026-12-08T06:05:55.444419+00:00",
   "calvin klein floral knit": "2026-12-03T06:16:12.052030+00:00",
   "calvin klein high rise": "2026-12-01T18:01:47.174122+00:00",
@@ -1959,7 +1961,7 @@
  "last_group_at": "2026-12-08T19:18:42.836275+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T06:35:07.303348+00:00",
- "last_post_at": "2026-12-09T06:35:18.490157+00:00",
+ "last_post_at": "2026-12-09T07:01:25.333346+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1981,7 +1983,7 @@
    "left": 1
   },
   "2026-12-09": {
-   "joined": 9,
+   "joined": 10,
    "left": 1
   }
  },
@@ -3157,7 +3159,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-09-8",
+   "sid": "focus-brand-fashion-2026-12-09-9",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3284,6 +3286,7 @@
   "B09K3FWMPL": "2026-12-08T14:31:00.623056+00:00",
   "B09NKZFTXS": "2026-11-22T17:45:46.941670+00:00",
   "B09NTNXZ5V": "2026-12-07T17:45:54.159524+00:00",
+  "B09R8S6RGC": "2026-12-09T07:01:25.309297+00:00",
   "B09RTVD1GF": "2026-11-18T17:00:58.161748+00:00",
   "B09V7Z4TJG": "2026-11-27T14:49:08.322837+00:00",
   "B09VMRZWX6": "2026-12-07T13:16:53.687836+00:00",
@@ -4046,10 +4049,10 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "kitchen/510136",
   "pick",
-  "aliexpress/smart watch"
+  "aliexpress/smart watch",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -4060,17 +4063,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "pets",
   "fashion",
   "other",
   "home",
   "other",
   "kitchen",
   "other",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "3 in 1 Router Milling Groove Bracket, Radius Router Circle Cutting Jig,Aluminum Cabinet Hardware Jig for Woodworking",
   "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
   "8 Pairs Replacement Ear Tips Compatible with Soundcore P31i Earbuds",
   "Columbia Men\u2019s Hart Mountain II Half Zip",
@@ -4081,7 +4083,8 @@
   "Columbia Women's Fire Side Reignited Overlay Full Zip",
   "Owala FreeSip Stainless Steel Water Bottle 24 oz Very, Very Dark",
   "Bedsure Pillows Queen Size Set of 2, Bed Pillows for Sleeping",
-  "New Zeblaze Btalk 3 PRO Smart Watch, 1.43\" AMOLED Display, Bluetooth Call, Health & Fitness Tracker, IP68 Waterproof Smartwatch"
+  "New Zeblaze Btalk 3 PRO Smart Watch, 1.43\" AMOLED Display, Bluetooth Call, Health & Fitness Tracker, IP68 Waterproof Smartwatch",
+  "Calvin Klein Women's Bubble Lamb Organization Satchel Handbag"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4330,6 +4333,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136551
+ "since_ali": 1,
+ "tg_offset": 260136552
 }
