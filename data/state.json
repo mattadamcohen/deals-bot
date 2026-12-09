@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 8
+  "2026-12-09": 9
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -297,6 +297,7 @@
   "B0HN75Z96Y": "2026-11-25T18:19:10.695927+00:00",
   "B0HN83WL57": "2026-11-26T07:20:35.112610+00:00",
   "B0HNT61H5S": "2026-11-30T09:32:07.206578+00:00",
+  "B0HNTMM1FZ": "2026-12-09T08:16:17.312880+00:00",
   "B0HP7YV6F4": "2026-11-19T19:30:52.415190+00:00",
   "B0HPGZXGHZ": "2026-11-18T18:03:46.029624+00:00",
   "B0HPTHLY7T": "2026-11-23T14:05:33.168602+00:00",
@@ -434,6 +435,7 @@
   "cenrr pa car vacuum": "2026-12-08T15:32:27.866687+00:00",
   "cerave hydrating cleanser with": "2026-11-18T05:34:41.618305+00:00",
   "champion graphic short sleeve": "2026-12-02T10:31:39.650092+00:00",
+  "champion powerblend fleece hoodie": "2026-12-09T08:16:17.312888+00:00",
   "champion powerblend fleece pullover": "2026-12-08T06:46:13.321948+00:00",
   "champion powerblend hoodie": "2026-12-01T07:01:48.640797+00:00",
   "champion powerblend pullover hoodie": "2026-12-05T19:46:20.420248+00:00",
@@ -1155,13 +1157,13 @@
   "754199560:2026-12-08": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-12-06-20",
   "focus-brand-tech-2026-12-07-10",
   "focus-brand-tech-2026-12-07-15",
   "focus-brand-tech-2026-12-07-20",
   "focus-brand-tech-2026-12-08-10",
   "focus-brand-tech-2026-12-08-15",
   "focus-brand-tech-2026-12-08-20",
+  "focus-brand-tech-2026-12-09-10",
   "focus-kitchen-and-home-2026-11-29-16",
   "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
@@ -1966,7 +1968,7 @@
  "last_group_at": "2026-12-08T19:18:42.836275+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T06:35:07.303348+00:00",
- "last_post_at": "2026-12-09T07:46:02.039990+00:00",
+ "last_post_at": "2026-12-09T08:16:17.312522+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3155,15 +3157,85 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-09-8",
+   "sid": "focus-brand-fashion-2026-12-09-9",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
-   "focus": true,
-   "id": "Brand fashion",
+   "desc_he": "\u05e8\u05de\u05e7\u05d5\u05dc \u05e7\u05d5\u05de\u05e4\u05e7\u05d8\u05d9 \u05e2\u05dd \u05d1\u05d0\u05e1 \u05e2\u05d5\u05e6\u05de\u05ea\u05d9, \u05e2\u05de\u05d9\u05d3 \u05dc\u05de\u05d9\u05dd, \u05d0\u05d1\u05e7 \u05d5\u05e0\u05e4\u05d9\u05dc\u05d5\u05ea (IP68), \u05e2\u05d3 8 \u05e9\u05e2\u05d5\u05ea \u05e0\u05d9\u05d2\u05d5\u05df \u05d5-Auracast \u05dc\u05d7\u05d9\u05d1\u05d5\u05e8 \u05e8\u05de\u05e7\u05d5\u05dc\u05d9\u05dd \u05e0\u05d5\u05e1\u05e4\u05d9\u05dd",
+   "id": "495676",
+   "image": "https://img.ksp.co.il/item/495676/b_1.jpg",
+   "not_before": "2026-12-09T08:30:00+00:00",
+   "note_he": "\u2139\ufe0f \u05d9\u05d1\u05d5\u05d0\u05df \u05de\u05e7\u05d1\u05d9\u05dc, \u05e9\u05e0\u05d4 \u05d0\u05d7\u05e8\u05d9\u05d5\u05ea \u00b7 \u05db\u05d1\u05dc USB-C \u05dc\u05d0 \u05db\u05dc\u05d5\u05dc",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-09-9",
+   "price": 148,
+   "sid": "pick-ksp-495676",
+   "store": "ksp",
+   "title": "\u05e8\u05de\u05e7\u05d5\u05dc Bluetooth \u05e0\u05d9\u05d9\u05d3 JBL GO 5 (\u05e9\u05d7\u05d5\u05e8)",
+   "url": "https://ksp.co.il/web/item/495676",
+   "was": 0
+  },
+  {
+   "desc_he": "\u05d4\u05d1\u05e7\u05d1\u05d5\u05e7 \u05d4\u05e8\u05d0\u05e9\u05d5\u05df \u05e9\u05dc Ninja \u05e9\u05de\u05ea\u05d0\u05d9\u05dd \u05d2\u05dd \u05dc\u05de\u05e9\u05e7\u05d0\u05d5\u05ea \u05de\u05d5\u05d2\u05d6\u05d9\u05dd: \u05e9\u05d5\u05de\u05e8 \u05e2\u05dc \u05d4\u05de\u05e9\u05e7\u05d4 \u05e7\u05e8 \u05d5\u05ea\u05d5\u05e1\u05e1, \u05de\u05e0\u05d9\u05e8\u05d5\u05e1\u05d8\u05d4, 700 \u05de\u05f4\u05dc",
+   "id": "460439",
+   "image": "https://img.ksp.co.il/item/460439/b_1.jpg",
+   "not_before": "2026-12-09T12:00:00+00:00",
+   "note_he": "\u2139\ufe0f \u05d9\u05d1\u05d5\u05d0\u05df \u05de\u05e7\u05d1\u05d9\u05dc",
+   "over_cap_ok": true,
+   "price": 139,
+   "sid": "pick-ksp-460439",
+   "store": "ksp",
+   "title": "\u05d1\u05e7\u05d1\u05d5\u05e7 \u05ea\u05e8\u05de\u05d9 \u05de\u05e0\u05d9\u05e8\u05d5\u05e1\u05d8\u05d4 Ninja Thirsti 700 \u05de\u05f4\u05dc (\u05db\u05d7\u05d5\u05dc)",
+   "url": "https://ksp.co.il/web/item/460439",
+   "was": 0
+  },
+  {
+   "desc_he": "\u05ea\u05dc\u05ea \u05d0\u05d5\u05e4\u05df \u05e7\u05dc\u05d0\u05e1\u05d9 \u05dc\u05e7\u05d8\u05e0\u05d8\u05e0\u05d9\u05dd \u05e2\u05dd \u05de\u05e0\u05d2\u05e0\u05d5\u05e0\u05d9 \u05d1\u05d8\u05d9\u05d7\u05d5\u05ea \u05d1\u05e4\u05d8\u05e0\u05d8 \u05e8\u05e9\u05d5\u05dd \u05d5\u05e2\u05d9\u05e6\u05d5\u05d1 \u05de\u05e8\u05e9\u05d9\u05dd. \u05de\u05d1\u05e6\u05e2 \u05d7\u05e0\u05d5\u05db\u05d4",
+   "id": "491093",
+   "image": "https://img.ksp.co.il/item/491093/b_1.jpg",
+   "not_before": "2026-12-09T14:00:00+00:00",
+   "note_he": "\ud83c\udfa8 \u05d6\u05de\u05d9\u05df \u05d1\u05de\u05d2\u05d5\u05d5\u05df \u05e6\u05d1\u05e2\u05d9\u05dd \u00b7 \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9",
+   "over_cap_ok": true,
+   "price": 199,
+   "sid": "pick-ksp-491093",
+   "store": "ksp",
+   "title": "\u05ea\u05dc\u05ea \u05d0\u05d5\u05e4\u05df smarTrike Breeze S",
+   "url": "https://ksp.co.il/web/item/491093",
+   "was": 349
+  },
+  {
+   "alt": [],
+   "id": "1005012421590631",
+   "not_before": "2026-12-09T10:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1209-1005012421590631",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4mYc6DR"
+  },
+  {
+   "alt": [],
+   "id": "1005007448464047",
+   "not_before": "2026-12-09T13:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1209-1005007448464047",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4PbrGbj"
+  },
+  {
+   "alt": [],
+   "id": "1005008131793304",
+   "not_before": "2026-12-09T16:00:00+00:00",
+   "note_he": "\ud83d\udd0b \u05de\u05d2\u05d9\u05e2 \u05d1\u05dc\u05d9 \u05e1\u05d5\u05dc\u05dc\u05d4 (\u05de\u05ea\u05d0\u05d9\u05dd \u05dc\u05e1\u05d5\u05dc\u05dc\u05d5\u05ea \u05e9\u05dc Makita)",
+   "over_cap_ok": true,
+   "sid": "pick-1209-1005008131793304",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4SnVWf3"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-09-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3472,6 +3544,7 @@
   "B0FYHXW4VM": "2026-12-09T05:16:30.515630+00:00",
   "B0FYJ1FJF6": "2026-12-04T14:48:58.179819+00:00",
   "B0FYMN9QWG": "2026-11-23T06:15:47.029993+00:00",
+  "B0FZP925SD": "2026-12-09T08:16:17.267625+00:00",
   "B0G1VBDXYF": "2026-11-30T12:05:04.265542+00:00",
   "B0G2QPHF9Z": "2026-12-05T17:30:56.293269+00:00",
   "B0G545MLV3": "2026-11-23T10:15:54.971116+00:00",
@@ -4055,7 +4128,7 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "aliexpress/smart watch",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -4069,17 +4142,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "home",
   "other",
   "kitchen",
   "other",
   "tech",
   "other",
   "fashion",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "Columbia Men\u2019s Hart Mountain II Half Zip",
   "Little Yellow Duck Pet Treat Dispenser Interactive Food Leaking Toy for Cats Dogs Training Slow Feeder Auto Feeder Pet Supplies",
   "Herschel Unisex City Backpack, Huckleberry Diamond, Standard - 16L",
   "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
@@ -4090,7 +4162,8 @@
   "New Zeblaze Btalk 3 PRO Smart Watch, 1.43\" AMOLED Display, Bluetooth Call, Health & Fitness Tracker, IP68 Waterproof Smartwatch",
   "Calvin Klein Women's Bubble Lamb Organization Satchel Handbag",
   "Levi's Men's 505 Regular Fit Jeans",
-  "Cotton King 100% Cotton Oxford Shirts for Men Button Down Dress Shirt"
+  "Cotton King 100% Cotton Oxford Shirts for Men Button Down Dress Shirt",
+  "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4267,6 +4340,9 @@
   "pick-1208e-1005010354816940",
   "pick-1208e-1005012558485781",
   "pick-1208e-1005013531580352",
+  "pick-1209-1005007448464047",
+  "pick-1209-1005008131793304",
+  "pick-1209-1005012421590631",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -4298,16 +4374,19 @@
   "pick-ksp-441999",
   "pick-ksp-447511",
   "pick-ksp-453663",
+  "pick-ksp-460439",
   "pick-ksp-469783",
   "pick-ksp-478349",
   "pick-ksp-481314",
   "pick-ksp-488401",
+  "pick-ksp-491093",
   "pick-ksp-491912",
   "pick-ksp-494409",
   "pick-ksp-494632",
   "pick-ksp-494698",
   "pick-ksp-494720",
   "pick-ksp-494925-test",
+  "pick-ksp-495676",
   "pick-ksp-510801",
   "pick-ksp-512873",
   "pick-ksp-515724",
@@ -4339,6 +4418,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 4,
  "tg_offset": 260136557
 }
