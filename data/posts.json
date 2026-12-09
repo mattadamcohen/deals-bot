@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0GMY567VS",
-  "title": "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
-  "title_he": "טומי הילפיגר ז'קט לנשים, ז'קט קל לאריזה",
-  "price": "$65.85",
-  "was": "$69.99",
-  "discount": "6%",
-  "rating": "4.7",
-  "reviews": "302",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 1996,
-  "image": "https://m.media-amazon.com/images/I/81h+M854dAL._AC_SL1500_.jpg",
-  "variant": 29,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   1996,
-   1997
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/bc00f2a5-0b8f-423d-98ba-c78628b3169f.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-08T12:46:42.400751+00:00"
- },
- {
   "asin": "B0GKQSF8R1",
   "title": "Columbia Women's Rose Park Sherpa Pullover",
   "title_he": "סוודר שרפה לנשים של קולומביה ורד פארק",
@@ -1188,5 +1158,32 @@
   "category_en": "Jeans",
   "category_he": "3 ג'ינסים של מותגים",
   "posted_at": "2026-12-09T10:04:21.555993+00:00"
+ },
+ {
+  "asin": "ksp-495676",
+  "title": "רמקול Bluetooth נייד JBL GO 5 (שחור)",
+  "title_he": "רמקול Bluetooth נייד JBL GO 5 (שחור)",
+  "price": "₪148",
+  "was": "",
+  "discount": "",
+  "rating": "",
+  "reviews": "",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2066,
+  "image": "https://img.ksp.co.il/item/495676/b_1.jpg",
+  "variant": 883,
+  "store": "ksp",
+  "link": "https://ksp.co.il/appkey/22544/item/495676",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "img/ksp-495676.jpg",
+  "category_slug": "pick",
+  "category_en": "KSP deal",
+  "category_he": "דיל KSP",
+  "posted_at": "2026-12-09T10:45:47.440524+00:00"
  }
 ]

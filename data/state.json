@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 14
+  "2026-12-09": 15
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -391,6 +391,7 @@
   "bitdo m g wireless": "2026-11-20T19:30:59.986978+00:00",
   "bitdo ultimate c wired": "2026-11-29T13:01:29.062794+00:00",
   "bitdo ultimate wireless gaming": "2026-11-23T18:31:29.504024+00:00",
+  "bluetooth jbl go": "2026-12-09T10:45:47.442557+00:00",
   "bm pro dual car": "2026-12-03T07:15:54.675621+00:00",
   "body hair pubic hair": "2026-11-19T06:01:02.150321+00:00",
   "bodyguard inverted umbrella": "2026-12-03T12:31:11.371714+00:00",
@@ -1976,7 +1977,7 @@
  "last_group_at": "2026-12-09T10:04:21.558870+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T06:35:07.303348+00:00",
- "last_post_at": "2026-12-09T10:30:59.736711+00:00",
+ "last_post_at": "2026-12-09T10:45:47.442324+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -1998,7 +1999,7 @@
    "left": 1
   },
   "2026-12-09": {
-   "joined": 15,
+   "joined": 16,
    "left": 3
   }
  },
@@ -3144,20 +3145,6 @@
    "url": "https://s.click.aliexpress.com/e/_c3uYcgTL"
   },
   {
-   "desc_he": "\u05e8\u05de\u05e7\u05d5\u05dc \u05e7\u05d5\u05de\u05e4\u05e7\u05d8\u05d9 \u05e2\u05dd \u05d1\u05d0\u05e1 \u05e2\u05d5\u05e6\u05de\u05ea\u05d9, \u05e2\u05de\u05d9\u05d3 \u05dc\u05de\u05d9\u05dd, \u05d0\u05d1\u05e7 \u05d5\u05e0\u05e4\u05d9\u05dc\u05d5\u05ea (IP68), \u05e2\u05d3 8 \u05e9\u05e2\u05d5\u05ea \u05e0\u05d9\u05d2\u05d5\u05df \u05d5-Auracast \u05dc\u05d7\u05d9\u05d1\u05d5\u05e8 \u05e8\u05de\u05e7\u05d5\u05dc\u05d9\u05dd \u05e0\u05d5\u05e1\u05e4\u05d9\u05dd",
-   "id": "495676",
-   "image": "https://img.ksp.co.il/item/495676/b_1.jpg",
-   "not_before": "2026-12-09T08:30:00+00:00",
-   "note_he": "\u2139\ufe0f \u05d9\u05d1\u05d5\u05d0\u05df \u05de\u05e7\u05d1\u05d9\u05dc, \u05e9\u05e0\u05d4 \u05d0\u05d7\u05e8\u05d9\u05d5\u05ea \u00b7 \u05db\u05d1\u05dc USB-C \u05dc\u05d0 \u05db\u05dc\u05d5\u05dc",
-   "over_cap_ok": true,
-   "price": 148,
-   "sid": "pick-ksp-495676",
-   "store": "ksp",
-   "title": "\u05e8\u05de\u05e7\u05d5\u05dc Bluetooth \u05e0\u05d9\u05d9\u05d3 JBL GO 5 (\u05e9\u05d7\u05d5\u05e8)",
-   "url": "https://ksp.co.il/web/item/495676",
-   "was": 0
-  },
-  {
    "desc_he": "\u05d4\u05d1\u05e7\u05d1\u05d5\u05e7 \u05d4\u05e8\u05d0\u05e9\u05d5\u05df \u05e9\u05dc Ninja \u05e9\u05de\u05ea\u05d0\u05d9\u05dd \u05d2\u05dd \u05dc\u05de\u05e9\u05e7\u05d0\u05d5\u05ea \u05de\u05d5\u05d2\u05d6\u05d9\u05dd: \u05e9\u05d5\u05de\u05e8 \u05e2\u05dc \u05d4\u05de\u05e9\u05e7\u05d4 \u05e7\u05e8 \u05d5\u05ea\u05d5\u05e1\u05e1, \u05de\u05e0\u05d9\u05e8\u05d5\u05e1\u05d8\u05d4, 700 \u05de\u05f4\u05dc",
    "id": "460439",
    "image": "https://img.ksp.co.il/item/460439/b_1.jpg",
@@ -3212,14 +3199,6 @@
    "sid": "pick-1209-1005008131793304",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c4SnVWf3"
-  },
-  {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-09-10",
-   "store": "amazon_focus",
-   "url": "focus"
   },
   {
    "focus": true,
@@ -4141,6 +4120,7 @@
   "ksp-494698": "2026-12-03T06:31:01.581902+00:00",
   "ksp-494720": "2026-12-06T08:31:23.055151+00:00",
   "ksp-494925": "2026-12-02T15:16:05.615585+00:00",
+  "ksp-495676": "2026-12-09T10:45:47.374474+00:00",
   "ksp-510801": "2026-12-06T07:30:52.301661+00:00",
   "ksp-512873": "2026-12-06T15:30:46.680525+00:00",
   "ksp-515724": "2026-12-04T14:30:57.399581+00:00",
@@ -4161,17 +4141,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "other",
   "fashion",
   "fashion",
   "fashion",
   "tech",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
   "Calphalon Ceramic Nonstick Cookware Set, Quick Cleaning, Metal Utensil-Safe",
   "Columbia Women's Fire Side Reignited Overlay Full Zip",
   "Owala FreeSip Stainless Steel Water Bottle 24 oz Very, Very Dark",
@@ -4182,7 +4161,8 @@
   "Cotton King 100% Cotton Oxford Shirts for Men Button Down Dress Shirt",
   "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
   "NEW Xiaomi Classic Business Backpack 2 Fashion Laptop Bag for Men and Women Travel Large Capacity Backpack",
-  "Mack\u2019s Ultra Soft Foam Earplugs, 100 Pair - 33dB Highest NRR | Made in USA"
+  "Mack\u2019s Ultra Soft Foam Earplugs, 100 Pair - 33dB Highest NRR | Made in USA",
+  "\u05e8\u05de\u05e7\u05d5\u05dc Bluetooth \u05e0\u05d9\u05d9\u05d3 JBL GO 5 (\u05e9\u05d7\u05d5\u05e8)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4437,6 +4417,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 5,
- "tg_offset": 260136559
+ "since_ali": 6,
+ "tg_offset": 260136560
 }
