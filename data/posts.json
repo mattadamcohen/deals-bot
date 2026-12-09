@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0D96Q36G5",
-  "title": "Reebok Womens Fleece Jacket - Full Zip Hooded Coat with Pockets, Midweight",
-  "title_he": "מעיל פליס לנשים של ריבוק - מעיל קפוצ'ון עם רוכסן מלא עם כיסים, בינוני",
-  "price": "$39.99",
-  "was": "",
-  "discount": "",
-  "rating": "4.5",
-  "reviews": "586",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2011,
-  "image": "https://m.media-amazon.com/images/I/71GLM5NJA6L._AC_SL1500_.jpg",
-  "variant": 99,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2011,
-   2012
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/b5a94171-832e-440f-9cef-11544da0ac12.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-08T16:01:13.438432+00:00"
- },
- {
   "asin": "B005JVP2NU",
   "title": "Casio A158WA Series | Unisex Digital Watch | Vintage | WR | 100 SEC Stop Watch | Daily Alarm | Regular Time Keeping: Hour, Minute, Second, PM, Date, Day | Led Light | 7 Yr Battery",
   "title_he": "סדרת Casio A158WA | שעון דיגיטלי לשני המינים | וינטג' | WR | שעון עצר 100 שניות | אזעקה יומית | שמירת זמן רגילה: שעה, דקה,...",
@@ -1174,5 +1144,32 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-09T13:45:55.206045+00:00"
+ },
+ {
+  "asin": "ksp-491093",
+  "title": "תלת אופן smarTrike Breeze S",
+  "title_he": "תלת אופן smarTrike Breeze S",
+  "price": "₪199",
+  "was": "₪349",
+  "discount": "43%",
+  "rating": "",
+  "reviews": "",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2077,
+  "image": "https://img.ksp.co.il/item/491093/b_1.jpg",
+  "variant": 902,
+  "store": "ksp",
+  "link": "https://ksp.co.il/appkey/22544/item/491093",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "img/ksp-491093.jpg",
+  "category_slug": "pick",
+  "category_en": "KSP deal",
+  "category_he": "דיל KSP",
+  "posted_at": "2026-12-09T14:06:01.872205+00:00"
  }
 ]

@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 22
+  "2026-12-09": 23
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -979,6 +979,7 @@
   "slip on elastic chelsea": "2026-12-07T06:01:08.222156+00:00",
   "smart cat water fountain": "2026-11-27T08:02:08.073726+00:00",
   "smartai v cordless stick": "2026-11-27T18:00:57.077807+00:00",
+  "smartrike breeze s": "2026-12-09T14:06:01.874194+00:00",
   "solar bubble balls lamp": "2026-11-29T06:01:00.295680+00:00",
   "solar fence lights": "2026-11-23T06:31:02.420319+00:00",
   "solar ground lights": "2026-11-28T16:45:48.381337+00:00",
@@ -1168,7 +1169,6 @@
   "754199560:2026-12-08": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-12-08-15",
   "focus-brand-tech-2026-12-08-20",
   "focus-brand-tech-2026-12-09-10",
   "focus-brand-tech-2026-12-09-15",
@@ -1199,6 +1199,7 @@
   "focus-kitchen-and-home-2026-12-08-16",
   "focus-kitchen-and-home-2026-12-08-21",
   "focus-kitchen-and-home-2026-12-09-11",
+  "focus-kitchen-and-home-2026-12-09-16",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1994,7 +1995,7 @@
  "last_group_at": "2026-12-09T10:04:21.558870+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T06:35:07.303348+00:00",
- "last_post_at": "2026-12-09T13:45:55.208003+00:00",
+ "last_post_at": "2026-12-09T14:06:01.873973+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3142,20 +3143,6 @@
    "url": "https://s.click.aliexpress.com/e/_c3uYcgTL"
   },
   {
-   "desc_he": "\u05ea\u05dc\u05ea \u05d0\u05d5\u05e4\u05df \u05e7\u05dc\u05d0\u05e1\u05d9 \u05dc\u05e7\u05d8\u05e0\u05d8\u05e0\u05d9\u05dd \u05e2\u05dd \u05de\u05e0\u05d2\u05e0\u05d5\u05e0\u05d9 \u05d1\u05d8\u05d9\u05d7\u05d5\u05ea \u05d1\u05e4\u05d8\u05e0\u05d8 \u05e8\u05e9\u05d5\u05dd \u05d5\u05e2\u05d9\u05e6\u05d5\u05d1 \u05de\u05e8\u05e9\u05d9\u05dd. \u05de\u05d1\u05e6\u05e2 \u05d7\u05e0\u05d5\u05db\u05d4",
-   "id": "491093",
-   "image": "https://img.ksp.co.il/item/491093/b_1.jpg",
-   "not_before": "2026-12-09T14:00:00+00:00",
-   "note_he": "\ud83c\udfa8 \u05d6\u05de\u05d9\u05df \u05d1\u05de\u05d2\u05d5\u05d5\u05df \u05e6\u05d1\u05e2\u05d9\u05dd \u00b7 \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9",
-   "over_cap_ok": true,
-   "price": 199,
-   "sid": "pick-ksp-491093",
-   "store": "ksp",
-   "title": "\u05ea\u05dc\u05ea \u05d0\u05d5\u05e4\u05df smarTrike Breeze S",
-   "url": "https://ksp.co.il/web/item/491093",
-   "was": 349
-  },
-  {
    "alt": [],
    "id": "1005008131793304",
    "not_before": "2026-12-09T16:00:00+00:00",
@@ -3164,14 +3151,6 @@
    "sid": "pick-1209-1005008131793304",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c4SnVWf3"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-09-13",
-   "store": "amazon_focus",
-   "url": "focus"
   },
   {
    "focus": true,
@@ -3194,6 +3173,14 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-09-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-09-16",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4084,6 +4071,7 @@
   "ksp-478349": "2026-12-03T10:31:32.158416+00:00",
   "ksp-481314": "2026-12-07T05:01:02.830822+00:00",
   "ksp-488401": "2026-12-02T17:30:50.812559+00:00",
+  "ksp-491093": "2026-12-09T14:06:01.827004+00:00",
   "ksp-491912": "2026-12-06T15:01:19.661999+00:00",
   "ksp-494409": "2026-12-07T18:30:55.571454+00:00",
   "ksp-494632": "2026-12-03T16:45:46.167577+00:00",
@@ -4111,17 +4099,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "tech",
   "other",
   "tech",
   "other",
   "tech",
-  "kids"
+  "kids",
+  "other"
  ],
  "recent_titles": [
-  "Cotton King 100% Cotton Oxford Shirts for Men Button Down Dress Shirt",
   "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
   "NEW Xiaomi Classic Business Backpack 2 Fashion Laptop Bag for Men and Women Travel Large Capacity Backpack",
   "Mack\u2019s Ultra Soft Foam Earplugs, 100 Pair - 33dB Highest NRR | Made in USA",
@@ -4132,7 +4119,8 @@
   "NILLKIN Mini Foldable Wireless Bluetooth Keyboard Rechargeable Folding Portable Keyboards With Touchpad for Windows iOS Android",
   "Columbia Men's Rugged Ridge High Pile Full Zip",
   "NIIMBOT B1 Portable Thermal Printer With Tapes 2 Inch Adhesive Label Printer Mini Bluetooth Sticker Maker Support Smartphones PC",
-  "Mini Alloy Car Model Set with Storage Box Diecast Cars Toys for Boys Sliding Inertia Vehicle Children Toy Kit Kids Gifts"
+  "Mini Alloy Car Model Set with Storage Box Diecast Cars Toys for Boys Sliding Inertia Vehicle Children Toy Kit Kids Gifts",
+  "\u05ea\u05dc\u05ea \u05d0\u05d5\u05e4\u05df smarTrike Breeze S"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4389,6 +4377,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 9,
+ "since_ali": 10,
  "tg_offset": 260136568
 }
