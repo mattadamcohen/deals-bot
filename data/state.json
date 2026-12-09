@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 30
+  "2026-12-09": 31
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -172,6 +172,7 @@
   "B0FMYXQVSQ": "2026-11-26T14:01:14.240161+00:00",
   "B0FPMN9D69": "2026-11-20T13:01:28.306048+00:00",
   "B0FR7RVK1T": "2026-11-22T15:46:33.323604+00:00",
+  "B0FTWWW2DK": "2026-12-09T17:31:28.872939+00:00",
   "B0FY3SNNXH": "2026-12-07T08:31:11.943949+00:00",
   "B0FYFDD1WW": "2026-12-03T08:17:23.953609+00:00",
   "B0FYJ5NKQQ": "2026-12-09T05:16:30.627189+00:00",
@@ -625,6 +626,7 @@
   "gps bike computer igpsport": "2026-11-24T17:30:59.545223+00:00",
   "grace stella award winning": "2026-11-20T07:33:58.796727+00:00",
   "granny says cube storage": "2026-12-01T07:16:09.806657+00:00",
+  "guess carrie crossbody": "2026-12-09T17:31:28.872947+00:00",
   "guess loven sneaker": "2026-11-28T16:04:35.411122+00:00",
   "guess sarai status satchel": "2026-12-08T13:16:08.368618+00:00",
   "hair gem stamper kit": "2026-11-29T10:01:03.483728+00:00",
@@ -2029,7 +2031,7 @@
  "last_group_at": "2026-12-09T17:09:32.890735+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T16:21:51.904001+00:00",
- "last_post_at": "2026-12-09T17:09:32.889002+00:00",
+ "last_post_at": "2026-12-09T17:31:28.872497+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3165,14 +3167,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-09-17",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-09-18",
@@ -3485,6 +3479,7 @@
   "B0FMPL7CBN": "2026-11-26T17:31:03.664014+00:00",
   "B0FMYXQVSQ": "2026-11-26T14:01:14.207097+00:00",
   "B0FR47VYKH": "2026-11-26T12:45:48.386973+00:00",
+  "B0FTTGW9R7": "2026-12-09T17:31:28.832621+00:00",
   "B0FV296SWD": "2026-12-07T20:01:09.594350+00:00",
   "B0FV3TY5LH": "2026-11-19T16:34:06.856541+00:00",
   "B0FVF4FLGM": "2026-11-23T07:31:21.047741+00:00",
@@ -4097,9 +4092,9 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "aliexpress/adhesive hooks",
   "pick",
   "pc/11036491",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -4111,17 +4106,16 @@
   "pc"
  ],
  "recent_themes": [
-  "kids",
   "other",
   "sport",
   "kids",
   "home",
   "car",
   "tech",
-  "kitchen"
+  "kitchen",
+  "other"
  ],
  "recent_titles": [
-  "\u05d1\u05e7\u05d1\u05d5\u05e7 \u05ea\u05e8\u05de\u05d9 \u05de\u05e0\u05d9\u05e8\u05d5\u05e1\u05d8\u05d4 Ninja Thirsti 700 \u05de\u05f4\u05dc (\u05db\u05d7\u05d5\u05dc)",
   "NILLKIN Mini Foldable Wireless Bluetooth Keyboard Rechargeable Folding Portable Keyboards With Touchpad for Windows iOS Android",
   "Columbia Men's Rugged Ridge High Pile Full Zip",
   "NIIMBOT B1 Portable Thermal Printer With Tapes 2 Inch Adhesive Label Printer Mini Bluetooth Sticker Maker Support Smartphones PC",
@@ -4132,7 +4126,8 @@
   "10/50pcs Self-Adhesive Hook Strong Adhesive Picture Frame Nails Hooks Transparent Seamless Wall Hangers Hanging Clock",
   "YOFIDRA 220Bar Brushless High Pressure Car Washer Gun 3 Gear Electric Washing Water Wash Spray Gun For Makita 21V Battery Pin",
   "TECKNET Wireless Mouse, 2.4G Ergonomic Computer Mouse, 2600 DPI, Purple",
-  "imarku Magnetic Knife Strip 16 Inch, Acacia Wood Wall Mount Knife Holder"
+  "imarku Magnetic Knife Strip 16 Inch, Acacia Wood Wall Mount Knife Holder",
+  "GUESS Carrie Mini Crossbody"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4389,6 +4384,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260136579
 }
