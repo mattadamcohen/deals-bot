@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 34
+  "2026-12-09": 35
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -264,6 +264,7 @@
   "B0HBW3N3S9": "2026-11-22T15:19:53.179665+00:00",
   "B0HBWQL5B4": "2026-12-08T18:46:22.060178+00:00",
   "B0HC85F8QC": "2026-11-27T14:01:09.304674+00:00",
+  "B0HCC5RLLL": "2026-12-09T19:31:34.851928+00:00",
   "B0HCPNP5BY": "2026-11-21T11:30:57.493041+00:00",
   "B0HCPY6B5V": "2026-11-17T15:04:45.301778+00:00",
   "B0HCZYZQF5": "2026-11-29T18:35:40.496134+00:00",
@@ -540,6 +541,7 @@
   "e intelligent campsite main": "2026-11-19T10:31:04.276724+00:00",
   "ea sports college football": "2026-11-19T07:34:38.275836+00:00",
   "ear and nose hair": "2026-11-26T12:04:31.996575+00:00",
+  "edifier g ii bluetooth": "2026-12-09T19:31:34.851937+00:00",
   "ejeas v pro+ motorcycle": "2026-11-17T15:31:26.860159+00:00",
   "electric handheld milk frother": "2026-12-01T20:01:38.445390+00:00",
   "electric screwdriver": "2026-12-03T07:46:18.034940+00:00",
@@ -1961,7 +1963,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 298,
+ "giveaway_last_count": 299,
  "giveaway_last_milestone": 250,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2022,7 +2024,8 @@
   "722355519",
   "5541600011",
   "64460364",
-  "5030670249"
+  "5030670249",
+  "1523408731"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -2040,7 +2043,7 @@
  "last_group_at": "2026-12-09T17:09:32.890735+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T16:21:51.904001+00:00",
- "last_post_at": "2026-12-09T19:01:57.319618+00:00",
+ "last_post_at": "2026-12-09T19:31:34.851406+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2062,7 +2065,7 @@
    "left": 1
   },
   "2026-12-09": {
-   "joined": 33,
+   "joined": 34,
    "left": 5
   }
  },
@@ -3176,14 +3179,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-09-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-09-21",
@@ -3195,6 +3190,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-09-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-09-20",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3561,6 +3564,7 @@
   "B0H4WF89N4": "2026-12-04T14:05:41.139578+00:00",
   "B0H4ZG39CY": "2026-11-17T09:01:31.172010+00:00",
   "B0H51TZRMM": "2026-11-30T05:04:35.665836+00:00",
+  "B0H5Q6ZYF6": "2026-12-09T19:31:34.821789+00:00",
   "B0H6CK52DX": "2026-12-08T06:46:13.261422+00:00",
   "B0H6CT6NQX": "2026-12-01T07:01:48.615460+00:00",
   "B0H71RGBQ3": "2026-11-15T17:09:36.677208+00:00",
@@ -4112,8 +4116,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/led drawing board kids",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -4125,17 +4129,16 @@
   "pc"
  ],
  "recent_themes": [
-  "kids",
   "home",
   "car",
   "tech",
   "kitchen",
   "other",
   "kids",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "NIIMBOT B1 Portable Thermal Printer With Tapes 2 Inch Adhesive Label Printer Mini Bluetooth Sticker Maker Support Smartphones PC",
   "Mini Alloy Car Model Set with Storage Box Diecast Cars Toys for Boys Sliding Inertia Vehicle Children Toy Kit Kids Gifts",
   "\u05ea\u05dc\u05ea \u05d0\u05d5\u05e4\u05df smarTrike Breeze S",
   "Phoenix A2 Massage Gun Muscle Relaxation Deep Tissue Massager Dynamic Vibrator Back Portable Handheld Display Fascia Gun Massage",
@@ -4146,7 +4149,8 @@
   "imarku Magnetic Knife Strip 16 Inch, Acacia Wood Wall Mount Knife Holder",
   "GUESS Carrie Mini Crossbody",
   "LED Drawing Board for Kids, 16\" Rechargeable Glow Drawing Tablet, with Color Lights, Adjustable Brightness, LED Drawing Pad",
-  "Ray-Ban womens Rb3747 Round Sunglasses"
+  "Ray-Ban womens Rb3747 Round Sunglasses",
+  "Edifier G1000 II Bluetooth Gaming Desktop Speakers, White"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4403,6 +4407,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136584
+ "since_ali": 2,
+ "tg_offset": 260136585
 }

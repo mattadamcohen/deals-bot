@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0BW2TLQ8S",
-  "title": "UGREEN Revodok 6 in 1 USB C Hub Gigabit Ethernet Adapter with 4K HDMI",
-  "title_he": "UGREEN Revodok 6 ב-1 USB C Hub Gigabit Ethernet מתאם",
-  "price": "$18.99",
-  "was": "$25.99",
-  "discount": "27%",
-  "rating": "4.5",
-  "reviews": "4,889",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2030,
-  "image": "https://m.media-amazon.com/images/I/61p4VnOTobL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0BW2TLQ8S?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2029,
-   2030,
-   2031
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/347cd1e5-83e4-4fbe-8bdc-d9fd2d181630.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Tech",
-  "category_he": "3 גאדג'טים של מותגים",
-  "posted_at": "2026-12-08T19:18:42.760201+00:00"
- },
- {
   "asin": "B08KHZY581",
   "title": "Kingston DataTraveler Kyson 256GB High Performance USB 3.2 Metal Flash Drive | Speeds up to 200MB/s | DTKN/256GB",
   "title_he": "Kingston DataTraveler Kyson 256GB USB ביצועים גבוהים…",
@@ -1172,5 +1141,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-09T19:01:57.317747+00:00"
+ },
+ {
+  "asin": "B0H5Q6ZYF6",
+  "title": "Edifier G1000 II Bluetooth Gaming Desktop Speakers, White",
+  "title_he": "Edifier G1000 II Bluetooth Gaming רמקולים שולחניים, לבן",
+  "price": "$59.99",
+  "was": "$79.99",
+  "discount": "25%",
+  "rating": "4.5",
+  "reviews": "723",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2100,
+  "image": "https://m.media-amazon.com/images/I/61zLDIEfnzL._AC_SL1500_.jpg",
+  "variant": 394,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2100,
+   2101
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/b6f78198-548d-4c03-ac1a-6b5e9afee49e/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-09T19:31:34.848100+00:00"
  }
 ]
