@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 35
+  "2026-12-09": 36
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -178,7 +178,7 @@
   "B0FYFDD1WW": "2026-12-03T08:17:23.953609+00:00",
   "B0FYJ5NKQQ": "2026-12-09T05:16:30.627189+00:00",
   "B0G1279DC2": "2026-12-08T06:46:13.321941+00:00",
-  "B0G1VJ1537": "2026-12-08T20:46:06.595526+00:00",
+  "B0G1VJ1537": "2026-12-09T19:46:20.414249+00:00",
   "B0G26TJLWV": "2026-11-29T14:31:08.774996+00:00",
   "B0G2MX1GKP": "2026-11-20T14:01:00.195959+00:00",
   "B0G479TFPY": "2026-12-07T11:01:16.109444+00:00",
@@ -465,7 +465,7 @@
   "coca-cola zero sugar": "2026-11-24T07:00:57.064104+00:00",
   "coffee knock box anti": "2026-11-22T08:45:48.488821+00:00",
   "coffee knock box espresso": "2026-11-25T11:30:55.449423+00:00",
-  "cole haan grand crosscourt": "2026-12-08T20:46:06.595531+00:00",
+  "cole haan grand crosscourt": "2026-12-09T19:46:20.414257+00:00",
   "cole haan grandpro ashland": "2026-12-07T17:45:54.265954+00:00",
   "color and shape matching": "2026-12-03T13:50:06.831997+00:00",
   "colorful liquid glass crystal": "2026-11-29T11:15:54.776178+00:00",
@@ -2043,7 +2043,7 @@
  "last_group_at": "2026-12-09T17:09:32.890735+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T16:21:51.904001+00:00",
- "last_post_at": "2026-12-09T19:31:34.851406+00:00",
+ "last_post_at": "2026-12-09T19:46:20.413807+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3179,14 +3179,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-09-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-09-21",
@@ -3198,6 +3190,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-09-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-09-20",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3345,6 +3345,7 @@
   "B0B3HTQ4YT": "2026-11-27T12:31:05.205673+00:00",
   "B0B4H6K6J7": "2026-12-06T09:31:14.956245+00:00",
   "B0B4KSWGWX": "2026-12-09T17:09:32.718816+00:00",
+  "B0B69J7QTC": "2026-12-09T19:46:20.320697+00:00",
   "B0B6B25BKW": "2026-11-20T14:01:00.195937+00:00",
   "B0B6B6GD4G": "2026-12-08T20:46:06.538351+00:00",
   "B0B73XM8ZB": "2026-11-24T12:31:01.844488+00:00",
@@ -4115,8 +4116,8 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/led drawing board kids",
+  "pick",
   "pick",
   "pick"
  ],
@@ -4129,17 +4130,16 @@
   "pc"
  ],
  "recent_themes": [
-  "home",
   "car",
   "tech",
   "kitchen",
   "other",
   "kids",
   "fashion",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Mini Alloy Car Model Set with Storage Box Diecast Cars Toys for Boys Sliding Inertia Vehicle Children Toy Kit Kids Gifts",
   "\u05ea\u05dc\u05ea \u05d0\u05d5\u05e4\u05df smarTrike Breeze S",
   "Phoenix A2 Massage Gun Muscle Relaxation Deep Tissue Massager Dynamic Vibrator Back Portable Handheld Display Fascia Gun Massage",
   "Marvel Legends Spiderman Ankle Socks for Boys, Toddler Grip Socks, 10-Pack",
@@ -4150,7 +4150,8 @@
   "GUESS Carrie Mini Crossbody",
   "LED Drawing Board for Kids, 16\" Rechargeable Glow Drawing Tablet, with Color Lights, Adjustable Brightness, LED Drawing Pad",
   "Ray-Ban womens Rb3747 Round Sunglasses",
-  "Edifier G1000 II Bluetooth Gaming Desktop Speakers, White"
+  "Edifier G1000 II Bluetooth Gaming Desktop Speakers, White",
+  "Cole Haan Men's Grand Crosscourt Traveler Sneaker"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4407,6 +4408,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260136585
 }
