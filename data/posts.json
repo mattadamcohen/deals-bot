@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0DLH8TRGC",
-  "title": "Michael Kors Reinforced Polyester Jacket, Wind and Water Resistant",
-  "title_he": "Michael Kors מעיל פוליאסטר מחוזק",
-  "price": "$54.83",
-  "was": "$64.99",
-  "discount": "16%",
-  "rating": "4.4",
-  "reviews": "159",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2017,
-  "image": "https://m.media-amazon.com/images/I/71CsXomqMtL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0DLH8TRGC?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2015,
-   2016,
-   2017
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Men's jackets",
-  "category_he": "3 ג'קטים של מותגים לגברים",
-  "posted_at": "2026-12-08T17:08:36.508559+00:00"
- },
- {
   "asin": "B0H2JVZYZZ",
   "title": "Pokémon TCG: First Partner Illustration Collection—Series 3",
   "title_he": "Pokémon TCG: אוסף איורי השותף הראשון - סדרה 3",
@@ -1166,5 +1135,37 @@
   "category_en": "Home organization",
   "category_he": "סידור הבית",
   "posted_at": "2026-12-09T15:32:44.115367+00:00"
+ },
+ {
+  "asin": "ali-1005008131793304",
+  "title": "YOFIDRA 220Bar Brushless High Pressure Car Washer Gun 3 Gear Electric Washing Water Wash Spray Gun For Makita 21V Battery Pin",
+  "title_he": "YOFIDRA 220Bar ללא מברשות אקדח מכונת כביסה בלחץ גבוה 3 הילוכים חשמלי כביסה מים שטיפת אקדח ריסוס עבור Makita 21V פינ סוללה",
+  "price": "$73.02",
+  "was": "$202.61",
+  "discount": "63%",
+  "rating": "92.7%",
+  "reviews": "",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2085,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se02d5af0491340fa90e890b2ed5c855fc.jpg",
+  "variant": 730,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C2gondig4ts8MsepVyfi6OVm76bGdjxn3cFdraQ1TMXghmZPTHre6mjMs27bhJ22QBg0U18yFqTYQMAjyiGuCqJfXUBNu9T5H74OOGllR1Gi4Tt32XVZXIopme5Ucf85uiqgJ3EbFmROFzxiHEfKoNAe82ohjpKIYUPhF98l3lnka7bL2iNLFHRaIS14crhDaYcLZgULJRSmQpK0rmSpNw7GeEUvUN3IkfUPhzfVctd2SU1P4dNZ8V7Dp4MFYRQp6xoobA0pSgmfXw4qTJSeYLADZ9O4oahRrvbs3PmIq0hgUbSxwLxiyjEmd6m5I70jwlNvEk14SpKcQ16RLZyTea5NiPlDAJTkbW35DT9jV0UpxeLAPmdyKFQd4uNHTZJT1IUkOknCUJ5voKha4XU5aWqmez3rQaLQMmCe7cufUmZ7my6DKCs2zvpfbIaDbd2CamdyH2EUVr2ujfbn4NrPY9JITP4LLYdQTSKZMXSaoW71sl77kT50ichDjkVLwDltzbJHshp6CuKhd6b437kPhzCLhUiNVhzV2QUj0ObkDiTdxJ80oG10RtIYXifaxv3NiHxYCoo7ASsIoz2PnFLxXEzMIokQ621Zl9h0EAgyts2ByfqQWf7VPlBAH691jctrXsSPIRkXVE4NdXXdSIxRxs9YfBloyXIg9Gtru8kDuCS0o8UQ6nL141Fwp1cGxwAf3joHpfqAHjLOPN",
+  "sold": "1,000",
+  "album_ids": "",
+  "coupon": {
+   "code": "IBUYIL1108",
+   "off": 8.0,
+   "min": 8.0,
+   "until": "2026-12-30"
+  },
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-09T16:01:22.076366+00:00"
  }
 ]

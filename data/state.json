@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 26
+  "2026-12-09": 27
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1160,6 +1160,7 @@
   "yi k mp cameras": "2026-12-08T14:06:15.405432+00:00",
   "ykywbike cycling bib shorts": "2026-11-26T13:16:58.887722+00:00",
   "ymi bozcaada magnetic travel": "2026-12-05T17:15:54.916466+00:00",
+  "yofidra bar brushless high": "2026-12-09T16:01:22.077811+00:00",
   "yofidra bar high pressure": "2026-12-04T08:30:59.009873+00:00",
   "yoga building blocks cubes": "2026-12-02T11:45:54.372681+00:00",
   "yz for tesla model": "2026-11-16T14:16:40.544463+00:00",
@@ -1172,7 +1173,6 @@
   "7451033627:2026-12-09": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-12-08-20",
   "focus-brand-tech-2026-12-09-10",
   "focus-brand-tech-2026-12-09-15",
   "focus-kitchen-and-home-2026-11-29-16",
@@ -1231,7 +1231,8 @@
   "focus-men-s-brand-fashion-2026-12-08-18",
   "focus-men-s-brand-fashion-2026-12-08-21",
   "focus-men-s-brand-fashion-2026-12-09-11",
-  "focus-men-s-brand-fashion-2026-12-09-12"
+  "focus-men-s-brand-fashion-2026-12-09-12",
+  "focus-men-s-brand-fashion-2026-12-09-18"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -1947,7 +1948,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 293,
+ "giveaway_last_count": 294,
  "giveaway_last_milestone": 250,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2002,7 +2003,8 @@
  "giveaway_seen": [
   "309735648",
   "1073213095",
-  "7451033627"
+  "7451033627",
+  "1271773271"
  ],
  "group_idx": 3,
  "group_sent": {
@@ -2019,7 +2021,7 @@
  "last_group_at": "2026-12-09T10:04:21.558870+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T06:35:07.303348+00:00",
- "last_post_at": "2026-12-09T15:32:44.117100+00:00",
+ "last_post_at": "2026-12-09T16:01:22.077579+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2041,7 +2043,7 @@
    "left": 1
   },
   "2026-12-09": {
-   "joined": 27,
+   "joined": 28,
    "left": 4
   }
  },
@@ -3149,16 +3151,6 @@
    "url": "https://s.click.aliexpress.com/e/_c3uYcgTL"
   },
   {
-   "alt": [],
-   "id": "1005008131793304",
-   "not_before": "2026-12-09T16:00:00+00:00",
-   "note_he": "\ud83d\udd0b \u05de\u05d2\u05d9\u05e2 \u05d1\u05dc\u05d9 \u05e1\u05d5\u05dc\u05dc\u05d4 (\u05de\u05ea\u05d0\u05d9\u05dd \u05dc\u05e1\u05d5\u05dc\u05dc\u05d5\u05ea \u05e9\u05dc Makita)",
-   "over_cap_ok": true,
-   "sid": "pick-1209-1005008131793304",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c4SnVWf3"
-  },
-  {
    "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
@@ -3179,6 +3171,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-09-17",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-09-18",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3735,6 +3735,7 @@
   "ali-1005008077374870": "2026-11-17T17:31:56.422745+00:00",
   "ali-1005008077423934": "2026-11-27T08:31:00.908812+00:00",
   "ali-1005008129487750": "2026-11-23T05:00:55.466868+00:00",
+  "ali-1005008131793304": "2026-12-09T16:01:21.962624+00:00",
   "ali-1005008135475553": "2026-11-29T09:02:34.103579+00:00",
   "ali-1005008144823603": "2026-11-22T16:46:12.818000+00:00",
   "ali-1005008159200887": "2026-12-02T17:46:56.141065+00:00",
@@ -4088,8 +4089,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/adhesive hooks"
+  "aliexpress/adhesive hooks",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -4100,17 +4101,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "tech",
   "kids",
   "other",
   "sport",
   "kids",
-  "home"
+  "home",
+  "car"
  ],
  "recent_titles": [
-  "\u05e8\u05de\u05e7\u05d5\u05dc Bluetooth \u05e0\u05d9\u05d9\u05d3 JBL GO 5 (\u05e9\u05d7\u05d5\u05e8)",
   "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count)",
   "UGREEN MagFlow Pro Qi2.2 25W Magnetic Wireless Car Charger with Cooling Fan For iPhone 16 17 Pro Car Phone Holder Fast Charging",
   "\u05d1\u05e7\u05d1\u05d5\u05e7 \u05ea\u05e8\u05de\u05d9 \u05de\u05e0\u05d9\u05e8\u05d5\u05e1\u05d8\u05d4 Ninja Thirsti 700 \u05de\u05f4\u05dc (\u05db\u05d7\u05d5\u05dc)",
@@ -4121,7 +4121,8 @@
   "\u05ea\u05dc\u05ea \u05d0\u05d5\u05e4\u05df smarTrike Breeze S",
   "Phoenix A2 Massage Gun Muscle Relaxation Deep Tissue Massager Dynamic Vibrator Back Portable Handheld Display Fascia Gun Massage",
   "Marvel Legends Spiderman Ankle Socks for Boys, Toddler Grip Socks, 10-Pack",
-  "10/50pcs Self-Adhesive Hook Strong Adhesive Picture Frame Nails Hooks Transparent Seamless Wall Hangers Hanging Clock"
+  "10/50pcs Self-Adhesive Hook Strong Adhesive Picture Frame Nails Hooks Transparent Seamless Wall Hangers Hanging Clock",
+  "YOFIDRA 220Bar Brushless High Pressure Car Washer Gun 3 Gear Electric Washing Water Wash Spray Gun For Makita 21V Battery Pin"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4379,5 +4380,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136574
+ "tg_offset": 260136575
 }
