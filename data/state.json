@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 33
+  "2026-12-09": 34
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -57,6 +57,7 @@
   "B0C5TZ5DYT": "2026-11-26T19:01:03.236946+00:00",
   "B0C5Y5NC8M": "2026-12-09T07:16:10.437413+00:00",
   "B0C65V5FGJ": "2026-11-22T06:08:59.423262+00:00",
+  "B0C7RG2W9K": "2026-12-09T19:01:57.319986+00:00",
   "B0C8FKKDD3": "2026-12-08T05:01:49.050528+00:00",
   "B0C9S3ZD41": "2026-12-08T16:01:13.440763+00:00",
   "B0CF2DP48G": "2026-12-06T18:30:57.974560+00:00",
@@ -937,6 +938,7 @@
   "racing car building blocks": "2026-11-27T13:16:22.857072+00:00",
   "random mystery fidget toys": "2026-11-19T11:01:21.142732+00:00",
   "rapoo vt max vt": "2026-11-25T10:31:31.672195+00:00",
+  "ray-ban rb round sunglasses": "2026-12-09T19:01:57.319992+00:00",
   "raykube m tuya ble": "2026-11-26T16:01:15.845539+00:00",
   "rc robot dog with": "2026-12-04T10:15:45.445485+00:00",
   "realistic finished reborn doll": "2026-11-25T07:45:43.797000+00:00",
@@ -1184,8 +1186,6 @@
   "7451033627:2026-12-09": 1
  },
  "focus_done": [
-  "focus-brand-tech-2026-12-09-15",
-  "focus-brand-tech-2026-12-09-20",
   "focus-kitchen-and-home-2026-11-29-16",
   "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
@@ -1214,6 +1214,7 @@
   "focus-kitchen-and-home-2026-12-08-21",
   "focus-kitchen-and-home-2026-12-09-11",
   "focus-kitchen-and-home-2026-12-09-16",
+  "focus-kitchen-and-home-2026-12-09-21",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1243,7 +1244,8 @@
   "focus-men-s-brand-fashion-2026-12-08-21",
   "focus-men-s-brand-fashion-2026-12-09-11",
   "focus-men-s-brand-fashion-2026-12-09-12",
-  "focus-men-s-brand-fashion-2026-12-09-18"
+  "focus-men-s-brand-fashion-2026-12-09-18",
+  "focus-men-s-brand-fashion-2026-12-09-21"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -1959,7 +1961,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 297,
+ "giveaway_last_count": 298,
  "giveaway_last_milestone": 250,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2019,7 +2021,8 @@
   "559469021",
   "722355519",
   "5541600011",
-  "64460364"
+  "64460364",
+  "5030670249"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -2037,7 +2040,7 @@
  "last_group_at": "2026-12-09T17:09:32.890735+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T16:21:51.904001+00:00",
- "last_post_at": "2026-12-09T18:30:52.117042+00:00",
+ "last_post_at": "2026-12-09T19:01:57.319618+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2059,7 +2062,7 @@
    "left": 1
   },
   "2026-12-09": {
-   "joined": 32,
+   "joined": 33,
    "left": 5
   }
  },
@@ -3173,33 +3176,25 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-09-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-09-19",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-09-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-09-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-09-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-09-21",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3250,6 +3245,7 @@
   "B06W2JSJ4H": "2026-11-16T18:16:27.038328+00:00",
   "B071158G68": "2026-12-02T18:16:53.866602+00:00",
   "B071NFVVNG": "2026-11-18T14:34:05.343668+00:00",
+  "B0725RFCJJ": "2026-12-09T19:01:56.919072+00:00",
   "B0725WFLMB": "2026-11-16T05:34:38.325606+00:00",
   "B072J2LJ97": "2026-12-08T07:31:12.408859+00:00",
   "B074PVTPBW": "2026-12-07T07:15:56.635155+00:00",
@@ -4115,10 +4111,10 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pc/11036491",
   "pick",
   "pick",
-  "aliexpress/led drawing board kids"
+  "aliexpress/led drawing board kids",
+  "pick"
  ],
  "recent_groups": [
   "home-garden",
@@ -4129,17 +4125,16 @@
   "pc"
  ],
  "recent_themes": [
-  "sport",
   "kids",
   "home",
   "car",
   "tech",
   "kitchen",
   "other",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "Columbia Men's Rugged Ridge High Pile Full Zip",
   "NIIMBOT B1 Portable Thermal Printer With Tapes 2 Inch Adhesive Label Printer Mini Bluetooth Sticker Maker Support Smartphones PC",
   "Mini Alloy Car Model Set with Storage Box Diecast Cars Toys for Boys Sliding Inertia Vehicle Children Toy Kit Kids Gifts",
   "\u05ea\u05dc\u05ea \u05d0\u05d5\u05e4\u05df smarTrike Breeze S",
@@ -4150,7 +4145,8 @@
   "TECKNET Wireless Mouse, 2.4G Ergonomic Computer Mouse, 2600 DPI, Purple",
   "imarku Magnetic Knife Strip 16 Inch, Acacia Wood Wall Mount Knife Holder",
   "GUESS Carrie Mini Crossbody",
-  "LED Drawing Board for Kids, 16\" Rechargeable Glow Drawing Tablet, with Color Lights, Adjustable Brightness, LED Drawing Pad"
+  "LED Drawing Board for Kids, 16\" Rechargeable Glow Drawing Tablet, with Color Lights, Adjustable Brightness, LED Drawing Pad",
+  "Ray-Ban womens Rb3747 Round Sunglasses"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4407,6 +4403,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136583
+ "since_ali": 1,
+ "tg_offset": 260136584
 }
