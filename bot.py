@@ -2298,24 +2298,30 @@ def bundle_post(state):
     return r.ok
 
 
-def coupon_post(state):
-    """At most one coupon post a day, only while codes from config 'coupons' are valid. Returns True if posted."""
+def coupon_post(state, test=False):
+    """At most one coupon post a day, only while codes from config 'coupons' are valid. Returns True if posted.
+    test=True: send to Matt only, ignore the once-a-day and hour rules. Codes may be in shekels ("cur": "₪")."""
     today = israel_now().date().isoformat()
     active = [c for c in CONFIG.get("coupons", []) if c.get("from", "") <= today <= c.get("until", "")]
-    if not active or state.get("last_coupon_day") == today or israel_now().hour < CONFIG.get("coupon_hour", 11):
+    if not test and CONFIG.get("coupon_hold"):  # waiting for Matt's OK on the preview
+        return False
+    if not active or (not test and (state.get("last_coupon_day") == today or israel_now().hour < CONFIG.get("coupon_hour", 11))):
         return False
     by_store = {}
     for c in active:
         by_store.setdefault(c.get("store", "aliexpress"), []).append(c)
-    he, en = ["🎟️ <b>קופונים שווים להיום</b>", ""], ["🎟️ <b>Today's coupon codes</b>", ""]
+    head = next((c for c in active if c.get("title_he")), {})
+    he = [f"🎟️ <b>{esc(head.get('title_he', 'קופונים שווים להיום'))}</b>", ""]
+    en = [f"🎟️ <b>{esc(head.get('title_en', "Today's coupon codes"))}</b>", ""]
     names = {"aliexpress": ("אליאקספרס", "AliExpress"), "amazon": ("אמזון", "Amazon")}
     for store, cs in by_store.items():
         nh, ne = names.get(store, (store, store))
         he.append(f"<b>{nh}:</b>")
         en.append(f"<b>{ne}:</b>")
         for c in cs:
-            he.append(f"• ${c['off']:g} הנחה בקנייה מעל ${c['min']:g}: <code>{esc(c['code'])}</code>")
-            en.append(f"• ${c['off']:g} off ${c['min']:g}+: <code>{esc(c['code'])}</code>")
+            cur = c.get("cur", "$")
+            he.append(f"• {cur}{c['off']:g} הנחה בקנייה מעל {cur}{c['min']:g}: <code>{esc(c['code'])}</code>")
+            en.append(f"• {cur}{c['off']:g} off {cur}{c['min']:g}+: <code>{esc(c['code'])}</code>")
         he.append("")
         en.append("")
     until = min(c["until"] for c in active)
@@ -2323,17 +2329,17 @@ def coupon_post(state):
     en += [f"⏰ Valid until {until[8:10]}/{until[5:7]} (while codes last)", "📋 Tap a code to copy it, paste at checkout"]
     if any(c.get("link") for c in active):
         url = next(c["link"] for c in active if c.get("link"))
-        he.append(f'👉 <a href="{esc(url)}">לכל המבצעים</a>')
-        en.append(f'👉 <a href="{esc(url)}">See the sale</a>')
+        he.append(f'👉 <a href="{esc(url)}">{esc(head.get("link_he", "לכל המבצעים"))}</a>')
+        en.append(f'👉 <a href="{esc(url)}">{esc(head.get("link_en", "See the sale"))}</a>')
     text = "\n".join(he) + "\n\n〰️〰️〰️〰️〰️\n\n" + "\n".join(en)
     if DRY_RUN:
         log("---- DRY RUN coupon post ----\n" + text)
         return True
     r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendMessage", data={
-        "chat_id": TG_CHAT, "text": text, "parse_mode": "HTML", "disable_web_page_preview": "true",
-        "disable_notification": "true"}, timeout=30)
-    log(f"Coupon post: {r.status_code} {r.text[:120]}")
-    if r.ok and not OWNER_TEST:
+        "chat_id": str(CONFIG.get("owner_chat_id", "")) if test else TG_CHAT, "text": text, "parse_mode": "HTML",
+        "disable_web_page_preview": "true", "disable_notification": "true"}, timeout=30)
+    log(f"Coupon post{' (test to Matt)' if test else ''}: {r.status_code} {r.text[:120]}")
+    if r.ok and not OWNER_TEST and not test:
         state["last_coupon_day"] = today
         state["last_post_at"] = now().isoformat()
     return r.ok
@@ -2442,6 +2448,9 @@ def main():
     if arg("store") in ("giveaway-test", "giveaway-launch"):
         giveaway_launch(state, test=arg("store") == "giveaway-test")
         save_state(state)
+        return
+    if arg("store") == "coupon-test":  # preview the coupon post (config "coupons") to Matt
+        coupon_post(state, test=True)
         return
     if arg("store") == "kspcat-test":
         ksp_cat_post(state, test=True)

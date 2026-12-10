@@ -2001,7 +2001,52 @@
   "coupon_min_off_usd": 2,
   "ali_sale_share": 0,
   "coupon_hour": 11,
-  "coupons": [],
+  "coupons": [
+    {
+      "store": "aliexpress",
+      "cur": "₪",
+      "from": "2026-12-10",
+      "until": "2026-12-13",
+      "link": "https://s.click.aliexpress.com/e/_c4TOcEKd",
+      "code": "ILCS4",
+      "off": 24,
+      "min": 225,
+      "title_he": "מבצע עונת המתנות באליאקספרס",
+      "title_en": "AliExpress Gift Season sale",
+      "link_he": "לדף המבצעים",
+      "link_en": "Open the sale page"
+    },
+    {
+      "store": "aliexpress",
+      "cur": "₪",
+      "from": "2026-12-10",
+      "until": "2026-12-13",
+      "link": "https://s.click.aliexpress.com/e/_c4TOcEKd",
+      "code": "ILCS5",
+      "off": 36,
+      "min": 327
+    },
+    {
+      "store": "aliexpress",
+      "cur": "₪",
+      "from": "2026-12-10",
+      "until": "2026-12-13",
+      "link": "https://s.click.aliexpress.com/e/_c4TOcEKd",
+      "code": "ILCS6",
+      "off": 69,
+      "min": 663
+    },
+    {
+      "store": "aliexpress",
+      "cur": "₪",
+      "from": "2026-12-10",
+      "until": "2026-12-13",
+      "link": "https://s.click.aliexpress.com/e/_c4TOcEKd",
+      "code": "ILCS7",
+      "off": 99,
+      "min": 987
+    }
+  ],
   "ali_min_sold_exempt": 200,
   "brand_bonus": 35,
   "ali_niche_block": "\\b(replacement|spare parts?|repair|module|hardwire|wiring|harness|adapter plate|mount bracket|for (tesla|bmw|toyota|honda|mercedes|audi|vw|volkswagen|ford|kia|hyundai|byd|model [3ysx])|compatible with|oem|universal fit|motorcycle|motorbike|helmet intercom|replacement remote|remote for|water filters?|filter cartridges?|replacement filters?|filters? for|refill(s)? for|for samsung|for lg|for whirlpool|for dyson|for roomba)\\b",
@@ -5741,5 +5786,6 @@
   },
   "ali_searches": 8,
   "ali_scan": 40,
-  "ali_allow_disabled": "\\b(earbuds?|headphones?|headsets?|earphones?|speakers?|soundbar|power ?banks?|chargers?|charging station|smart ?watch|smart ?band|fitness tracker|cameras?|webcam|dash ?cam|projectors?|drones?|robot vacuum|vacuum cleaner|vacuum|mop|window cleaning robot|air purifier|humidifier|fan|heater|monitor|keyboard|mouse|tablet|e-?reader|router|mesh wi-?fi|ssd|hard drive|flash drive|memory card|lamp|night light|desk light|led strip|smart (bulb|plug|light|home|lock)|door lock|doorbell|security camera|baby monitor|organizer|storage|shelf|rack|drawer|container|basket|bins?|hangers?|shoe rack|vacuum bags|knife|knives|cookware|frying pan|pan|pots?|wok|cutting board|kitchen|blender|juicer|coffee (machine|maker|grinder)|kettle|air fryer|food (storage|container)|lunch box|spice rack|utensils?|squishy|needoh|nee doh|fidget|building blocks?|bricks?|lego|magnetic (tiles|blocks|building)|plush|rc car|remote control (car|truck)|kids (camera|printer|toys?)|toys?|puzzle|marble run|screwdriver|drill|tool (set|kit)|tool ?box|laser (level|measure)|backpack|suitcase|luggage|travel bag|packing cubes|water bottle|tumbler|thermos|tape|sealing clips?|bag clips?|hooks?|furniture (pads|wheels|casters)|door (stopper|draft)|cable (organizer|clips?|ties)|socks|peeler|solar (lights?|lamp)|shower (head|caddy)|toothbrush heads?|batteries|keychain|car (organizer|phone holder|seat)|seat belt|sink|drain|lint remover|label maker|measuring tape|tape measure)\\b"
+  "ali_allow_disabled": "\\b(earbuds?|headphones?|headsets?|earphones?|speakers?|soundbar|power ?banks?|chargers?|charging station|smart ?watch|smart ?band|fitness tracker|cameras?|webcam|dash ?cam|projectors?|drones?|robot vacuum|vacuum cleaner|vacuum|mop|window cleaning robot|air purifier|humidifier|fan|heater|monitor|keyboard|mouse|tablet|e-?reader|router|mesh wi-?fi|ssd|hard drive|flash drive|memory card|lamp|night light|desk light|led strip|smart (bulb|plug|light|home|lock)|door lock|doorbell|security camera|baby monitor|organizer|storage|shelf|rack|drawer|container|basket|bins?|hangers?|shoe rack|vacuum bags|knife|knives|cookware|frying pan|pan|pots?|wok|cutting board|kitchen|blender|juicer|coffee (machine|maker|grinder)|kettle|air fryer|food (storage|container)|lunch box|spice rack|utensils?|squishy|needoh|nee doh|fidget|building blocks?|bricks?|lego|magnetic (tiles|blocks|building)|plush|rc car|remote control (car|truck)|kids (camera|printer|toys?)|toys?|puzzle|marble run|screwdriver|drill|tool (set|kit)|tool ?box|laser (level|measure)|backpack|suitcase|luggage|travel bag|packing cubes|water bottle|tumbler|thermos|tape|sealing clips?|bag clips?|hooks?|furniture (pads|wheels|casters)|door (stopper|draft)|cable (organizer|clips?|ties)|socks|peeler|solar (lights?|lamp)|shower (head|caddy)|toothbrush heads?|batteries|keychain|car (organizer|phone holder|seat)|seat belt|sink|drain|lint remover|label maker|measuring tape|tape measure)\\b",
+  "coupon_hold": true
 }
