@@ -2084,10 +2084,11 @@
   "kspcat-lego"
  ],
  "last_bundle_day": "2026-11-29",
+ "last_coupon_day": "2026-12-10",
  "last_group_at": "2026-12-10T10:04:23.317694+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-10T09:04:20.446437+00:00",
- "last_post_at": "2026-12-10T12:31:21.555258+00:00",
+ "last_post_at": "2026-12-10T12:35:59.660344+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3245,14 +3246,6 @@
    "sid": "focus-brand-fashion-2026-12-10-14",
    "store": "amazon_focus",
    "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-10-14",
-   "store": "ali_coupon",
-   "url": "coupon"
   },
   {
    "alt": [],
