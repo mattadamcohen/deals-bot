@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B08HVJQ2YP",
-  "title": "Bedsure Pillows Queen Size Set of 2, Bed Pillows for Sleeping",
-  "title_he": "כריות מיטה קווין סייז סט של 2, כריות שינה",
-  "price": "$37.99",
-  "was": "",
-  "discount": "33%",
-  "rating": "4.3",
-  "reviews": "17,569",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2043,
-  "image": "https://m.media-amazon.com/images/I/71UR6SnrvoL._AC_SL1500_.jpg",
-  "variant": 945,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2043,
-   2044
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/af27e4db-d159-49a8-a715-d0dc084fc799/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-09T06:01:09.462467+00:00"
- },
- {
   "asin": "ali-1005007038070319",
   "title": "New Zeblaze Btalk 3 PRO Smart Watch, 1.43\" AMOLED Display, Bluetooth Call, Health & Fitness Tracker, IP68 Waterproof Smartwatch",
   "title_he": "שעון חכם חדש Zeblaze Btalk 3 PRO, צג AMOLED בגודל 1.43 אינץ', שיחת בלוטות', מעקב אחר בריאות וכושר, שעון חכם עמיד למים IP68",
@@ -1164,5 +1134,32 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-10T06:31:19.559258+00:00"
+ },
+ {
+  "asin": "B0HKLLLPR5",
+  "title": "Calvin Klein Women's NEP V-Neck Sweater",
+  "title_he": "סוודר עם צווארון V לנשים של קלווין קליין",
+  "price": "$74.99",
+  "was": "",
+  "discount": "",
+  "rating": "5.0",
+  "reviews": "1",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2114,
+  "image": "https://m.media-amazon.com/images/I/61wMYaAjm6L._AC_SL1413_.jpg",
+  "variant": 25,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-10T06:46:06.565623+00:00"
  }
 ]
