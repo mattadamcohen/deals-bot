@@ -1,32 +1,5 @@
 [
  {
-  "asin": "ksp-495676",
-  "title": "רמקול Bluetooth נייד JBL GO 5 (שחור)",
-  "title_he": "רמקול Bluetooth נייד JBL GO 5 (שחור)",
-  "price": "₪148",
-  "was": "",
-  "discount": "",
-  "rating": "",
-  "reviews": "",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2066,
-  "image": "https://img.ksp.co.il/item/495676/b_1.jpg",
-  "variant": 883,
-  "store": "ksp",
-  "link": "https://ksp.co.il/appkey/22544/item/495676",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "img/ksp-495676.jpg",
-  "category_slug": "pick",
-  "category_en": "KSP deal",
-  "category_he": "דיל KSP",
-  "posted_at": "2026-12-09T10:45:47.440524+00:00"
- },
- {
   "asin": "B0GD6R7CFJ",
   "title": "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count)",
   "title_he": "BIODANCE הידרוג'ל מדבקות לעיניים מתחת לעין, קולגן פפטיד (ספירה של 60)",
@@ -1161,5 +1134,35 @@
   "category_en": "KSP deal",
   "category_he": "דיל KSP",
   "posted_at": "2026-12-10T10:31:35.420580+00:00"
+ },
+ {
+  "asin": "ali-1005006312891859",
+  "title": "68 in 1 Electric Screwdriver Set 5 Torque Settings Precision Power Tool Magnetic Screw Driver Bits for iPhone Glasses Watch PC",
+  "title_he": "סט מברגים חשמליים 68 ב-1 5 הגדרות מומנט דיוק כלי חשמל דיוק מברג מגנטי ביטים למשקפי אייפון שעון מחשב",
+  "price": "$27.03",
+  "was": "$62.80",
+  "discount": "56%",
+  "rating": "96.6%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 2130,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se6dfbfb9ab0a49ccb2a872da2ec24b9ap.jpg",
+  "variant": 141,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4FmNJlg5d4lQTfkRWjUAZCQ3TMgDSi8wtBzMkAKayiZSjMus3FWKYUF8eKkFFAtCh6eksf3mwxa5r27Xn1B9V5jdm7PScag6ycSZapoZPtwxcsNS6EpjiY19uSmw8WFHEhBF0cfJrqwGNa3fGjxtAkcKumRwEjdgvbTjmYwQOG2ODVMICiuTjBAx6rxZd8bOKWy9F2iTg1S30tyzYhxv2sGwT2va6QWFvotwGgMEg6qKJ7jQITohwPjokYDwTjxgWH5NOTWwISzwxinqndwSFkKvYdaZfkbliLhZNnxJT8PUixjs4JFJZMFcmFdenV7c3CMmG2BTzoxfLRIt47s5GS6sheshU4kpWO3ijrUAAqwXLv07eapkPyF7ExfZZZy6jvRgRX9JkZ7qf9cm1S6V833IKm2ukSOr8nJ7KsXvczZzk7qE2hIptduDdB1mtMSAGGvBbtoRqkdOfWV3OlUvHquz6M4984V05kt801INVmyWwOOgmmaRLXnblDQ1TfWbwHmEktVGY1Q4djzGcDfPPelhl4MtEss4uHmiqhWob0DcRnjW4FfVD8ioYWIFm9r0JN1T8Ne4Nep6QzJ2O78aBzkuIWiDt8J7rFID1ixCwg2GcjMCbUGWgYewWZ73GzhtrqNEn5G9qGF9LzB0t1BCuVDjOSHJn4BK3DmsP6GaVratBOQOr74yPty0fRmxZX6JmjyE5pnDUJzdmn",
+  "sold": "3,000",
+  "album_ids": [
+   2130,
+   2131
+  ],
+  "coupon": "",
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/2671249766/p/1/e/6/t/10301/1100199413820.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/precision screwdriver set",
+  "category_en": "Tools",
+  "category_he": "כלי עבודה",
+  "posted_at": "2026-12-10T10:45:56.462785+00:00"
  }
 ]
