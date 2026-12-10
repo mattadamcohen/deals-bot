@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-10": 16
+  "2026-12-10": 17
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1058,6 +1058,7 @@
   "taba squishy making kit": "2026-11-23T06:00:58.848503+00:00",
   "taba squishy stress balls": "2026-11-19T13:30:59.569205+00:00",
   "taba squishy yogurt cake": "2026-11-24T17:02:18.016987+00:00",
+  "taktark wireless video baby": "2026-12-10T11:31:35.947381+00:00",
   "tales conversation cards": "2026-11-20T08:30:53.068274+00:00",
   "tarka detachable lantern stand": "2026-12-07T20:17:33.259234+00:00",
   "tarka foldable camping chairs": "2026-11-27T16:15:52.350057+00:00",
@@ -2081,7 +2082,7 @@
  "last_group_at": "2026-12-10T10:04:23.317694+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-10T09:04:20.446437+00:00",
- "last_post_at": "2026-12-10T11:16:22.318556+00:00",
+ "last_post_at": "2026-12-10T11:31:35.947030+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3680,6 +3681,7 @@
   "ali-1005006079966569": "2026-11-16T17:46:40.021592+00:00",
   "ali-1005006110203447": "2026-11-30T06:30:59.887379+00:00",
   "ali-1005006134380779": "2026-11-26T19:46:00.159654+00:00",
+  "ali-1005006140253884": "2026-12-10T11:31:35.907207+00:00",
   "ali-1005006160172696": "2026-12-08T14:06:15.312065+00:00",
   "ali-1005006178386492": "2026-11-30T14:46:04.832331+00:00",
   "ali-1005006212936185": "2026-11-25T07:30:49.469284+00:00",
@@ -4189,10 +4191,10 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "aliexpress/wifi security camera outdoor",
   "pick",
   "aliexpress/precision screwdriver set",
-  "pick"
+  "pick",
+  "aliexpress/baby monitor camera"
  ],
  "recent_groups": [
   "videogames",
@@ -4203,17 +4205,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "kids",
   "home",
   "fashion",
   "tech",
   "other",
   "home",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "Calvin Klein Women's Performance Printed Logo High Rise 7/8 Leggings",
   "U.S. Polo Assn. 3 Pack Men's Classic Polo Shirt",
   "Calvin Klein Women's NEP V-Neck Sweater",
   "Skechers Women's Go Walk Flex Grand Entry",
@@ -4224,7 +4225,8 @@
   "4K 8MP WiFi Surveillance Camera, Dual Lens, 4X Digital Zoom, AI Human Detect, ONVIF, Outdoor Security PTZ IP Cameras",
   "\u05de\u05d5\u05e9\u05d1 \u05e2\u05d9\u05e1\u05d5\u05d9 \u05e9\u05d9\u05d0\u05e6\u05d5 \u05e2\u05dd \u05db\u05e8\u05d9\u05d5\u05ea \u05d0\u05d5\u05d5\u05d9\u05e8 Medics Care MC-2309",
   "68 in 1 Electric Screwdriver Set 5 Torque Settings Precision Power Tool Magnetic Screw Driver Bits for iPhone Glasses Watch PC",
-  "Carhartt Men's Iconic K288 Logo Sweatshirt"
+  "Carhartt Men's Iconic K288 Logo Sweatshirt",
+  "TakTark 3.2 Inch Wireless Video Baby Monitor With Lullabies Auto Night Vision Two Way Intercom Temperature Monitoring Babysitter"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4483,6 +4485,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136596
 }
