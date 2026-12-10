@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T08:12:30.965348+00:00",
+ "generated_at": "2026-12-10T08:17:39.412514+00:00",
  "telegram": {
   "subscribers": 304,
   "subs_history": [
@@ -682,23 +682,23 @@
  },
  "amazon": {
   "connected": false,
-  "note": "3 items ordered but not shipped yet: their commission isn't in the $7.72",
-  "source": "Amazon Associates report, last 30 days Nov 9 - Dec 8 2026 (Matt's screenshot Dec 9)",
-  "clicks": 517,
-  "items_ordered": 9,
+  "note": "6 items ordered but not shipped yet: their commission isn't in the $7.72",
+  "source": "Amazon Associates report, last 30 days Nov 10 - Dec 9 2026 (Matt's screenshot Dec 10)",
+  "clicks": 559,
+  "items_ordered": 12,
   "items_shipped": 6,
   "items_returned": 0,
-  "revenue": 323.76,
+  "revenue": 431.36,
   "commission_rate": 0.0341,
   "commission": 7.72,
-  "as_of": "2026-12-08",
-  "ordered_revenue": 323.76,
+  "as_of": "2026-12-09",
+  "ordered_revenue": 431.36,
   "shipped_revenue": 226.29,
-  "direct_items": 2,
-  "indirect_items": 7,
+  "direct_items": 3,
+  "indirect_items": 9,
   "clicks_by_category": {
-   "Clothing & Accessories": 247,
-   "Other": 174,
+   "Clothing & Accessories": 278,
+   "Other": 185,
    "Shoes, Handbags": 69,
    "Kitchen & Dining": 15,
    "Home": 12
