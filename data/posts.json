@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0FZP925SD",
-  "title": "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
-  "title_he": "קפוצ'ון פליסה Powerblend נשים אלוף, לוגו תסריט טונאלי",
-  "price": "$37.50",
-  "was": "",
-  "discount": "",
-  "rating": "4.4",
-  "reviews": "46",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2052,
-  "image": "https://m.media-amazon.com/images/I/81bUZ+SK+mL._AC_SL1500_.jpg",
-  "variant": 628,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2052,
-   2053
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/92e5619c-3276-49c7-b23a-95d1a63462ee.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-09T08:16:17.310361+00:00"
- },
- {
   "asin": "ali-1005012558485781",
   "title": "NEW Xiaomi Classic Business Backpack 2 Fashion Laptop Bag for Men and Women Travel Large Capacity Backpack",
   "title_he": "חדש Xiaomi Classic Business תרמיל 2 תיק מחשב נייד אופנה לגברים ונשים נסיעות תיק גב בעל קיבולת גדולה",
@@ -1161,5 +1131,35 @@
   "category_en": "Home & Kitchen",
   "category_he": "בית ומטבח",
   "posted_at": "2026-12-10T08:34:35.866599+00:00"
+ },
+ {
+  "asin": "B0BYNYWKC7",
+  "title": "EverFoams Women's Fuzzy Slippers Warm Cozy Memory Foam Indoor House Shoes",
+  "title_he": "נעלי בית מטושטשות של EverFoams לנשים חמימות נעימות קצף זיכרון",
+  "price": "$13.97",
+  "was": "$35.99",
+  "discount": "61%",
+  "rating": "4.5",
+  "reviews": "11,451",
+  "rank": 9,
+  "source": "bestsellers",
+  "message_id": 2122,
+  "image": "https://m.media-amazon.com/images/I/71yhTG8TNrL._AC_SL1500_.jpg",
+  "variant": 585,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2122,
+   2123
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/bf7fc7b7-ce1e-4060-907d-28e53717bd2a/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "fashion",
+  "category_en": "Clothing, Shoes & Jewelry",
+  "category_he": "אופנה, נעליים ותכשיטים",
+  "posted_at": "2026-12-10T09:04:26.656456+00:00"
  }
 ]

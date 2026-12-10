@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-10": 10
+  "2026-12-10": 11
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -84,7 +84,7 @@
   "B0CWLNRM2W": "2026-12-08T08:13:23.900733+00:00",
   "B0CYGCLR96": "2026-11-21T15:00:57.312819+00:00",
   "B0CZGWS9MV": "2026-11-16T19:49:00.788634+00:00",
-  "B0CZLLQN45": "2026-11-17T13:31:29.829628+00:00",
+  "B0CZLLQN45": "2026-12-10T09:04:26.659150+00:00",
   "B0D1KZ6TDJ": "2026-12-07T14:05:50.535995+00:00",
   "B0D2RYC8T1": "2026-11-21T05:04:19.867253+00:00",
   "B0D2YC2GGH": "2026-11-16T06:31:23.838493+00:00",
@@ -583,7 +583,7 @@
   "eufy security indoor cam": "2026-12-02T14:01:11.104824+00:00",
   "eva storage case for": "2026-11-22T16:46:12.861675+00:00",
   "everfoams fuzzy open-toe slippers": "2026-12-02T09:49:13.367016+00:00",
-  "everfoams fuzzy slippers warm": "2026-11-17T13:31:29.829634+00:00",
+  "everfoams fuzzy slippers warm": "2026-12-10T09:04:26.659158+00:00",
   "everydrop by whirlpool ice": "2026-11-18T18:03:46.029631+00:00",
   "expandable divider punch-free retractable": "2026-11-27T11:31:02.377974+00:00",
   "extendable magnetic flashlight magnet": "2026-12-01T19:45:48.371269+00:00",
@@ -1201,8 +1201,6 @@
   "7451033627:2026-12-09": 1
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-11-29-16",
-  "focus-kitchen-and-home-2026-11-29-21",
   "focus-kitchen-and-home-2026-11-30-11",
   "focus-kitchen-and-home-2026-11-30-16",
   "focus-kitchen-and-home-2026-12-01-11",
@@ -1230,6 +1228,7 @@
   "focus-kitchen-and-home-2026-12-09-11",
   "focus-kitchen-and-home-2026-12-09-16",
   "focus-kitchen-and-home-2026-12-09-21",
+  "focus-kitchen-and-home-2026-12-10-11",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1260,7 +1259,8 @@
   "focus-men-s-brand-fashion-2026-12-09-11",
   "focus-men-s-brand-fashion-2026-12-09-12",
   "focus-men-s-brand-fashion-2026-12-09-18",
-  "focus-men-s-brand-fashion-2026-12-09-21"
+  "focus-men-s-brand-fashion-2026-12-09-21",
+  "focus-men-s-brand-fashion-2026-12-10-11"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2072,8 +2072,8 @@
  "last_bundle_day": "2026-11-29",
  "last_group_at": "2026-12-09T17:09:32.890735+00:00",
  "last_group_day": "2026-12-07",
- "last_harvest_at": "2026-12-10T08:34:30.181673+00:00",
- "last_post_at": "2026-12-10T08:34:35.868658+00:00",
+ "last_harvest_at": "2026-12-10T09:04:20.446437+00:00",
+ "last_post_at": "2026-12-10T09:04:26.658491+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2113,6 +2113,7 @@
   "B00004YO0Y": "2026-11-20T07:33:43.375692+00:00",
   "B0000532A2": "2026-12-06T05:20:59.574632+00:00",
   "B00006IFHD": "2026-11-19T06:32:34.702292+00:00",
+  "B0000ANHT7": "2026-12-10T09:02:17.892615+00:00",
   "B0000ESAUL": "2026-11-24T13:32:13.014793+00:00",
   "B0001LQGPG": "2026-11-27T09:48:19.148984+00:00",
   "B0007ZF4OA": "2026-12-08T16:20:57.034986+00:00",
@@ -2149,8 +2150,8 @@
   "B00262227E": "2026-12-09T16:20:44.900454+00:00",
   "B0028JURDQ": "2026-12-09T05:33:20.566954+00:00",
   "B002BWOS5I": "2026-11-14T06:54:48.553145+00:00",
-  "B002G9UD8C": "2026-12-01T11:48:16.259117+00:00",
-  "B002G9UDYG": "2026-12-01T11:47:31.184430+00:00",
+  "B002G9UD8C": "2026-12-10T09:02:38.922057+00:00",
+  "B002G9UDYG": "2026-12-10T09:01:30.467370+00:00",
   "B002W7JKDW": "2026-11-27T05:16:13.451269+00:00",
   "B00365DABC": "2026-11-30T12:04:20.656982+00:00",
   "B0039LMTAQ": "2026-12-06T05:20:18.730771+00:00",
@@ -2283,7 +2284,9 @@
   "B01IXFPJJU": "2026-11-23T09:33:22.576792+00:00",
   "B01J8DLGU2": "2026-11-29T18:34:05.378531+00:00",
   "B01KTUMBOI": "2026-11-21T14:03:21.214838+00:00",
+  "B01L8JJ57U": "2026-12-10T09:01:22.115048+00:00",
   "B01L8JJLLK": "2026-12-02T09:46:11.188444+00:00",
+  "B01L8JJY08": "2026-12-10T09:01:17.402361+00:00",
   "B01LNB6SA0": "2026-11-30T07:16:15.204154+00:00",
   "B01LR5RG08": "2026-12-01T11:48:57.210011+00:00",
   "B01LR5S6HK": "2026-12-08T16:20:15.992034+00:00",
@@ -2292,7 +2295,7 @@
   "B01LYHE49W": "2026-11-19T06:33:19.061416+00:00",
   "B01LYNW421": "2026-12-10T08:33:11.390261+00:00",
   "B01M0PENYV": "2026-11-18T19:02:17.014846+00:00",
-  "B01M1OKRTK": "2026-11-22T06:06:38.136278+00:00",
+  "B01M1OKRTK": "2026-12-10T09:03:49.194127+00:00",
   "B01MR34D28": "2026-12-03T09:18:11.792314+00:00",
   "B01MS6B7BV": "2026-11-14T12:24:00.413524+00:00",
   "B01MTB55WH": "2026-11-22T06:01:16.943376+00:00",
@@ -2327,6 +2330,7 @@
   "B0751TRS6Y": "2026-12-07T06:48:35.274779+00:00",
   "B07531HM8Q": "2026-12-02T19:03:02.854138+00:00",
   "B07543D21Q": "2026-11-17T10:03:56.989965+00:00",
+  "B075JNL94T": "2026-12-10T09:03:04.743515+00:00",
   "B075JTR46M": "2026-11-22T06:06:07.255111+00:00",
   "B075JV36VN": "2026-11-18T19:04:07.017435+00:00",
   "B075JV7RX2": "2026-11-18T19:02:57.376293+00:00",
@@ -2348,7 +2352,7 @@
   "B077Z1R28P": "2026-12-03T05:02:39.813923+00:00",
   "B077ZN2F83": "2026-11-21T09:33:53.503286+00:00",
   "B0787GLBMV": "2026-12-06T05:19:58.193952+00:00",
-  "B0787P86ZZ": "2026-12-02T09:46:18.315631+00:00",
+  "B0787P86ZZ": "2026-12-10T09:01:43.233038+00:00",
   "B078NN17K3": "2026-12-09T05:31:54.969836+00:00",
   "B078R3NDPH": "2026-11-16T05:32:47.485018+00:00",
   "B0798DVT68": "2026-12-01T05:02:06.501392+00:00",
@@ -2394,9 +2398,10 @@
   "B07FR5DC44": "2026-11-16T19:46:31.277926+00:00",
   "B07FX5K4D6": "2026-11-27T14:48:49.434553+00:00",
   "B07G9PSBQ7": "2026-11-30T07:17:48.775271+00:00",
+  "B07GBJWCY9": "2026-12-10T09:01:56.798325+00:00",
   "B07GKVBQDG": "2026-11-20T07:31:39.218636+00:00",
   "B07GTC4NCV": "2026-12-03T20:18:46.011070+00:00",
-  "B07GXHQLX1": "2026-12-01T11:47:36.154438+00:00",
+  "B07GXHQLX1": "2026-12-10T09:04:07.135281+00:00",
   "B07H349CVV": "2026-11-30T12:04:33.488325+00:00",
   "B07H4HHNQK": "2026-12-02T14:18:57.567029+00:00",
   "B07HHBQJGJ": "2026-12-02T14:19:51.474844+00:00",
@@ -2470,7 +2475,7 @@
   "B07Y36FWTT": "2026-12-06T14:18:23.455008+00:00",
   "B07YD3KQ5S": "2026-11-28T20:16:15.906567+00:00",
   "B07YFDF3YK": "2026-11-16T10:32:57.904104+00:00",
-  "B07ZTD3JZH": "2026-11-30T16:08:18.513742+00:00",
+  "B07ZTD3JZH": "2026-12-10T09:02:50.254049+00:00",
   "B081381JD4": "2026-12-01T16:33:31.990957+00:00",
   "B081415GCS": "2026-12-08T05:17:32.404557+00:00",
   "B081DFLV9K": "2026-11-24T17:47:51.986768+00:00",
@@ -2497,6 +2502,7 @@
   "B0869D64HL": "2026-11-24T05:03:37.712482+00:00",
   "B0869F6JYB": "2026-11-19T07:34:02.041623+00:00",
   "B086JQQHPK": "2026-12-02T09:48:56.368851+00:00",
+  "B086KSDTQ4": "2026-12-10T09:01:37.463417+00:00",
   "B086PKMZ21": "2026-11-22T06:08:50.205761+00:00",
   "B086WNKLTM": "2026-11-30T07:45:59.817877+00:00",
   "B086YJWKSN": "2026-11-14T07:26:35.708838+00:00",
@@ -2555,7 +2561,7 @@
   "B08Y6TTP55": "2026-12-06T05:20:25.608156+00:00",
   "B08YGSGZM9": "2026-11-25T05:03:46.160291+00:00",
   "B08YH711XM": "2026-11-18T19:02:10.764047+00:00",
-  "B08YHLVJN3": "2026-11-25T05:01:26.010008+00:00",
+  "B08YHLVJN3": "2026-12-10T09:03:55.298007+00:00",
   "B08Z7467XC": "2026-11-16T05:34:30.158521+00:00",
   "B08ZJQ1XD4": "2026-11-22T05:03:42.381068+00:00",
   "B08ZK2BHP2": "2026-11-15T17:03:05.768945+00:00",
@@ -2600,7 +2606,7 @@
   "B09H8CWFNK": "2026-11-27T14:47:21.733945+00:00",
   "B09JFR8HTV": "2026-11-18T19:02:32.968626+00:00",
   "B09JFV7HHY": "2026-11-14T16:08:00.951820+00:00",
-  "B09JP2TRK4": "2026-12-02T09:47:46.708517+00:00",
+  "B09JP2TRK4": "2026-12-10T09:02:45.404146+00:00",
   "B09JQ5NHLB": "2026-11-30T07:46:10.244544+00:00",
   "B09JVQQ99K": "2026-11-28T16:02:05.437184+00:00",
   "B09K8YYVWV": "2026-11-19T12:02:34.809585+00:00",
@@ -2691,7 +2697,7 @@
   "B0BVF476TZ": "2026-11-16T15:04:09.627515+00:00",
   "B0BVFNPSGN": "2026-11-30T16:09:11.030482+00:00",
   "B0BVXQQNBB": "2026-12-01T05:01:49.482958+00:00",
-  "B0BW8ZFMDJ": "2026-11-30T16:06:47.006070+00:00",
+  "B0BW8ZFMDJ": "2026-12-10T09:02:03.098076+00:00",
   "B0BWHZJHPL": "2026-11-14T12:24:51.843483+00:00",
   "B0BWJRJYS7": "2026-12-02T14:19:11.265162+00:00",
   "B0BX2TZZWG": "2026-12-09T16:19:25.673004+00:00",
@@ -2778,7 +2784,7 @@
   "B0CKMCCL66": "2026-11-28T16:02:17.809415+00:00",
   "B0CKMDQNGN": "2026-12-02T09:48:20.922119+00:00",
   "B0CKTY2QT4": "2026-11-28T20:19:11.380218+00:00",
-  "B0CKZ4ZWYG": "2026-11-30T16:08:37.099215+00:00",
+  "B0CKZ4ZWYG": "2026-12-10T09:02:22.700442+00:00",
   "B0CL7J12YK": "2026-11-26T07:17:58.608807+00:00",
   "B0CLHD89XB": "2026-11-14T19:32:11.072841+00:00",
   "B0CLZJL26W": "2026-11-20T16:33:12.707344+00:00",
@@ -2834,7 +2840,7 @@
   "B0CYJBB2JQ": "2026-12-10T08:33:05.222049+00:00",
   "B0CYJDVT31": "2026-12-09T05:33:26.483362+00:00",
   "B0CYNFWD2R": "2026-11-23T18:04:00.903120+00:00",
-  "B0CYZM5RSM": "2026-11-30T16:06:33.693451+00:00",
+  "B0CYZM5RSM": "2026-12-10T09:02:33.414123+00:00",
   "B0CZJMQXSY": "2026-11-22T15:17:50.855605+00:00",
   "B0CZPGX972": "2026-12-07T17:08:30.723466+00:00",
   "B0CZPLV566": "2026-12-02T05:01:25.102105+00:00",
@@ -3010,7 +3016,7 @@
   "B0F42MT8JX": "2026-11-14T12:24:57.281777+00:00",
   "B0F4GRQ3T7": "2026-11-27T05:16:32.944042+00:00",
   "B0F4KV88DJ": "2026-11-30T16:08:04.781896+00:00",
-  "B0F597M88C": "2026-11-30T16:07:38.355362+00:00",
+  "B0F597M88C": "2026-12-10T09:04:01.704093+00:00",
   "B0F599HNQS": "2026-11-16T15:04:24.300848+00:00",
   "B0F5W7BQ2G": "2026-11-29T09:15:52.059129+00:00",
   "B0F5X4FM3Q": "2026-12-07T17:07:33.555508+00:00",
@@ -3207,22 +3213,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-10-8",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-10-9",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-10-10",
@@ -3242,6 +3232,44 @@
    "title": "\u05de\u05d5\u05e9\u05d1 \u05e2\u05d9\u05e1\u05d5\u05d9 \u05e9\u05d9\u05d0\u05e6\u05d5 \u05e2\u05dd \u05db\u05e8\u05d9\u05d5\u05ea \u05d0\u05d5\u05d5\u05d9\u05e8 Medics Care MC-2309",
    "url": "https://ksp.co.il/web/item/355823",
    "was": 0
+  },
+  {
+   "desc_he": "\u05de\u05d0\u05e8\u05d6 50x2 \u05e9\u05dc \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea Ariel All in 1, \u05d9\u05d5\u05e6\u05d0 \u20aa0.99 \u05dc\u05e7\u05e4\u05e1\u05d5\u05dc\u05d4. \u05e0\u05de\u05db\u05e8\u05d5 1,000+",
+   "id": "446557",
+   "image": "https://img.ksp.co.il/item/446557/b_1.jpg",
+   "not_before": "2026-12-10T13:30:00+00:00",
+   "note_he": "\u2705 \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9 \u00b7 \ud83d\udce6 \u05d0\u05d9\u05e1\u05d5\u05e3 \u05d7\u05d9\u05e0\u05dd \u05de\u05d4\u05e1\u05e0\u05d9\u05e3 \u05d0\u05d5 \u05de\u05e9\u05dc\u05d5\u05d7 \u05e2\u05d3 \u05d4\u05d1\u05d9\u05ea \u05d1-\u20aa10",
+   "over_cap_ok": true,
+   "price": 99,
+   "sid": "pick-ksp-446557",
+   "store": "ksp",
+   "title": "Ariel \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea \u05d2'\u05dc \u05dc\u05db\u05d1\u05d9\u05e1\u05d4 \u05d1\u05e0\u05d9\u05d7\u05d5\u05d7 \u05d4\u05e8\u05d9\u05dd, 100 \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea",
+   "url": "https://ksp.co.il/web/item/446557",
+   "was": 0
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-10-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-10-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-10-11",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3411,7 +3439,7 @@
   "B0BW2TLQ8S": "2026-12-08T19:18:42.712492+00:00",
   "B0BXBFWW5N": "2026-12-07T17:33:15.599517+00:00",
   "B0BY2GD9VC": "2026-11-29T18:35:40.464291+00:00",
-  "B0BYNYWKC7": "2026-11-17T13:31:29.780316+00:00",
+  "B0BYNYWKC7": "2026-12-10T09:04:26.635481+00:00",
   "B0BZYCJK89": "2026-11-14T18:08:58.181961+00:00",
   "B0C12S8QKP": "2026-12-03T11:01:44.462272+00:00",
   "B0C21CW5MK": "2026-12-06T06:01:29.432699+00:00",
@@ -4170,29 +4198,28 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "home-garden"
+  "home-garden",
+  "fashion"
  ],
  "recent_groups": [
-  "kitchen",
   "videogames",
   "fashion",
   "kitchen",
   "pc",
-  "home-garden"
+  "home-garden",
+  "fashion"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "fashion",
   "fashion",
   "other",
   "other",
   "kids",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
   "Calphalon Brushed 3-Ply Stainless Steel Cookware Set w/Turbo Heat Tech 6Qt Stock Pot with Lid, Induction, Oven Safe 450F, Brushed Stainless Silver",
   "Nautica Men's Quarter-Zip Sweater",
   "Edifier MG300 Computer Sound Bar: Loud Speakers with Deep Bass - Switch RGB Built-in Microphone for Gaming Speakers Wireless Bluetooth 5.3 & USB Adapter PC Sound Bar for Desktop",
@@ -4203,7 +4230,8 @@
   "Skechers Women's Go Walk Flex Grand Entry",
   "Wrangler Men's Retro Slim Fit Bootcut Jean",
   "Kids Shoulder Pad Interior Car Seat Belt Chest Cushion Universal Safety Car Seat Shoulder Protector Pillow Pads for Kids Women",
-  "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean"
+  "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean",
+  "EverFoams Women's Fuzzy Slippers Warm Cozy Memory Foam Indoor House Shoes"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4415,6 +4443,7 @@
   "pick-ksp-431458",
   "pick-ksp-436767",
   "pick-ksp-441999",
+  "pick-ksp-446557",
   "pick-ksp-447511",
   "pick-ksp-453663",
   "pick-ksp-460439",
@@ -4461,6 +4490,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 6,
+ "since_ali": 7,
  "tg_offset": 260136596
 }
