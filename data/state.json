@@ -1,11 +1,12 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-10": 15
+  "2026-12-10": 16
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
+  "B002G9UDEQ": "2026-12-10T11:16:22.318913+00:00",
   "B003URSIKO": "2026-12-03T19:46:00.012976+00:00",
   "B00M2UKQXC": "2026-12-08T19:01:13.388717+00:00",
   "B00X7HICQC": "2026-12-08T18:01:41.675468+00:00",
@@ -443,6 +444,7 @@
   "car vacuum cleaner pa": "2026-11-26T15:15:54.674647+00:00",
   "car vacuum cleaner wireless": "2026-11-18T17:30:57.470212+00:00",
   "carhartt force relaxed fit": "2026-12-07T08:16:08.989802+00:00",
+  "carhartt iconic k logo": "2026-12-10T11:16:22.318917+00:00",
   "carote ceramic nonstick qt": "2026-11-26T10:45:57.114803+00:00",
   "casio a wa series": "2026-12-08T16:50:22.162507+00:00",
   "casio g-shock gd b": "2026-12-03T19:46:00.012984+00:00",
@@ -2079,7 +2081,7 @@
  "last_group_at": "2026-12-10T10:04:23.317694+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-10T09:04:20.446437+00:00",
- "last_post_at": "2026-12-10T10:45:56.464286+00:00",
+ "last_post_at": "2026-12-10T11:16:22.318556+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3233,22 +3235,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-10-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-10-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-10-11",
@@ -3260,6 +3246,14 @@
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-10-12",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-10-13",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3392,6 +3386,7 @@
   "B09H25VF96": "2026-12-04T09:30:56.631931+00:00",
   "B09JFV7HHY": "2026-11-23T14:05:33.168530+00:00",
   "B09K3FWMPL": "2026-12-08T14:31:00.623056+00:00",
+  "B09KSXF1GP": "2026-12-10T11:16:22.286235+00:00",
   "B09NCHWVKG": "2026-12-09T15:02:14.277292+00:00",
   "B09NKZFTXS": "2026-11-22T17:45:46.941670+00:00",
   "B09NTNXZ5V": "2026-12-07T17:45:54.159524+00:00",
@@ -4194,10 +4189,10 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "fashion",
   "aliexpress/wifi security camera outdoor",
   "pick",
-  "aliexpress/precision screwdriver set"
+  "aliexpress/precision screwdriver set",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -4209,16 +4204,15 @@
  ],
  "recent_themes": [
   "other",
-  "other",
   "kids",
   "home",
   "fashion",
   "tech",
   "other",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "TESMAYX For 2025 2026 Tesla Model Y Juniper Model 3 Model YL Door Side Storage Box Door Handle Organizer Tray Travel Accessories",
   "Calvin Klein Women's Performance Printed Logo High Rise 7/8 Leggings",
   "U.S. Polo Assn. 3 Pack Men's Classic Polo Shirt",
   "Calvin Klein Women's NEP V-Neck Sweater",
@@ -4229,7 +4223,8 @@
   "EverFoams Women's Fuzzy Slippers Warm Cozy Memory Foam Indoor House Shoes",
   "4K 8MP WiFi Surveillance Camera, Dual Lens, 4X Digital Zoom, AI Human Detect, ONVIF, Outdoor Security PTZ IP Cameras",
   "\u05de\u05d5\u05e9\u05d1 \u05e2\u05d9\u05e1\u05d5\u05d9 \u05e9\u05d9\u05d0\u05e6\u05d5 \u05e2\u05dd \u05db\u05e8\u05d9\u05d5\u05ea \u05d0\u05d5\u05d5\u05d9\u05e8 Medics Care MC-2309",
-  "68 in 1 Electric Screwdriver Set 5 Torque Settings Precision Power Tool Magnetic Screw Driver Bits for iPhone Glasses Watch PC"
+  "68 in 1 Electric Screwdriver Set 5 Torque Settings Precision Power Tool Magnetic Screw Driver Bits for iPhone Glasses Watch PC",
+  "Carhartt Men's Iconic K288 Logo Sweatshirt"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4488,6 +4483,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136596
 }
