@@ -1989,6 +1989,12 @@
    "username": "enteprise8",
    "via": "bot"
   },
+  "758494005": {
+   "at": "2026-12-10T14:00:57.236610+00:00",
+   "name": "Shaya",
+   "username": "",
+   "via": "bot"
+  },
   "9132959119": {
    "at": "2026-12-09T21:15:54.665360+00:00",
    "name": "Of",
@@ -2007,6 +2013,7 @@
   "https://t.me/+QiOA6dkwD3NjOTE8": "1763719082",
   "https://t.me/+_EZ_V5B2bII1NGI0": "7451033627",
   "https://t.me/+_cw497ZTgQc2MmQ0": "9132959119",
+  "https://t.me/+d4DBdXVxb8kxZjRk": "758494005",
   "https://t.me/+dlp8ho0hlLk0ZGNk": "8942957999",
   "https://t.me/+g5yrj3BSuhNkZTY0": "7289059091",
   "https://t.me/+sE9ljVO-fQE5NmE0": "592787776"
@@ -2043,6 +2050,10 @@
   "7451033627": {
    "joined": [],
    "link": "https://t.me/+_EZ_V5B2bII1NGI0"
+  },
+  "758494005": {
+   "joined": [],
+   "link": "https://t.me/+d4DBdXVxb8kxZjRk"
   },
   "8942957999": {
    "joined": [],
@@ -4521,5 +4532,5 @@
   "shot-1121-8"
  ],
  "since_ali": 2,
- "tg_offset": 260136599
+ "tg_offset": 260136601
 }
