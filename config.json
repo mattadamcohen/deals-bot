@@ -5820,5 +5820,21 @@
   "ali_searches": 8,
   "ali_scan": 40,
   "ali_allow_disabled": "\\b(earbuds?|headphones?|headsets?|earphones?|speakers?|soundbar|power ?banks?|chargers?|charging station|smart ?watch|smart ?band|fitness tracker|cameras?|webcam|dash ?cam|projectors?|drones?|robot vacuum|vacuum cleaner|vacuum|mop|window cleaning robot|air purifier|humidifier|fan|heater|monitor|keyboard|mouse|tablet|e-?reader|router|mesh wi-?fi|ssd|hard drive|flash drive|memory card|lamp|night light|desk light|led strip|smart (bulb|plug|light|home|lock)|door lock|doorbell|security camera|baby monitor|organizer|storage|shelf|rack|drawer|container|basket|bins?|hangers?|shoe rack|vacuum bags|knife|knives|cookware|frying pan|pan|pots?|wok|cutting board|kitchen|blender|juicer|coffee (machine|maker|grinder)|kettle|air fryer|food (storage|container)|lunch box|spice rack|utensils?|squishy|needoh|nee doh|fidget|building blocks?|bricks?|lego|magnetic (tiles|blocks|building)|plush|rc car|remote control (car|truck)|kids (camera|printer|toys?)|toys?|puzzle|marble run|screwdriver|drill|tool (set|kit)|tool ?box|laser (level|measure)|backpack|suitcase|luggage|travel bag|packing cubes|water bottle|tumbler|thermos|tape|sealing clips?|bag clips?|hooks?|furniture (pads|wheels|casters)|door (stopper|draft)|cable (organizer|clips?|ties)|socks|peeler|solar (lights?|lamp)|shower (head|caddy)|toothbrush heads?|batteries|keychain|car (organizer|phone holder|seat)|seat belt|sink|drain|lint remover|label maker|measuring tape|tape measure)\\b",
-  "coupon_hold": false
+  "coupon_hold": false,
+  "brand_pin": {
+    "image": "data/promo/brands_ad.jpg",
+    "caption_he": [
+      "🔥 <b>כל המותגים האהובים, מקוריים מאמזון</b>",
+      "Nike, UGG, Columbia ועוד. נמכר ע״י אמזון עצמה 🇺🇸",
+      "",
+      "✈️ משלוח חינם לישראל במוצרים מסומנים",
+      "💸 פטור ממע\"מ בקנייה עד $75",
+      "",
+      "👟 <a href=\"https://www.amazon.com/s?k=nike&amp;rh=p_89%3ANike%2Cp_6%3AATVPDKIKX0DER&amp;tag=ilamazondeals-20\">Nike ←</a>",
+      "🥾 <a href=\"https://www.amazon.com/s?k=ugg&amp;rh=p_89%3AUGG%2Cp_6%3AATVPDKIKX0DER&amp;tag=ilamazondeals-20\">UGG ←</a>",
+      "🧥 <a href=\"https://www.amazon.com/s?k=columbia&amp;rh=p_89%3AColumbia%2Cp_6%3AATVPDKIKX0DER&amp;tag=ilamazondeals-20\">Columbia ←</a>",
+      "",
+      "ובערוץ כל יום: עשרות דילים מאמזון, אליאקספרס ו-KSP 👇"
+    ]
+  }
 }

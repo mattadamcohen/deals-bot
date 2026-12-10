@@ -1917,6 +1917,30 @@ def pick_details(pick, amz_factory):
     return {"asin": pick["id"], "rank": 0, "source": "pick"}, info, cat
 
 
+def brand_pin(state, test=False):
+    """Pinned brands post (config "brand_pin": image path + HTML caption). test: to Matt only; else post and pin."""
+    b = CONFIG.get("brand_pin") or {}
+    if not b:
+        log("brand pin: no config")
+        return
+    chat = str(CONFIG.get("owner_chat_id", "")) if test else TG_CHAT
+    if test:
+        tg("sendMessage", chat_id=chat, text="📝 Pinned brands post PREVIEW (not posted):")
+    try:
+        with open(ROOT / b["image"], "rb") as f:
+            r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendPhoto",
+                              data={"chat_id": chat, "caption": "\n".join(b["caption_he"]), "parse_mode": "HTML"},
+                              files={"photo": f}, timeout=60).json()
+    except Exception as e:
+        log(f"brand pin failed: {e}")
+        return
+    log(f"brand pin{' (test)' if test else ''}: {str(r)[:160]}")
+    if r.get("ok") and not test:
+        mid = r["result"]["message_id"]
+        tg("pinChatMessage", chat_id=TG_CHAT, message_id=mid, disable_notification="true")
+        state["brand_pin_msg"] = mid
+
+
 # ---------------------------------------------------------------- coupon posts
 
 def amazon_israel(state):
@@ -2449,6 +2473,10 @@ def main():
         return
     if arg("store") in ("giveaway-test", "giveaway-launch"):
         giveaway_launch(state, test=arg("store") == "giveaway-test")
+        save_state(state)
+        return
+    if arg("store") in ("brandpin-test", "brandpin-post"):  # pinned brands post: preview to Matt / post and pin
+        brand_pin(state, test=arg("store") == "brandpin-test")
         save_state(state)
         return
     if arg("store") == "coupon-test":  # preview the coupon post (config "coupons") to Matt
