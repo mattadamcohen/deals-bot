@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-10": 1
+  "2026-12-10": 2
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -36,6 +36,7 @@
   "B09X1VJFF2": "2026-11-27T12:31:05.417582+00:00",
   "B09X21BH3P": "2026-12-02T08:16:46.550102+00:00",
   "B09XB4SHTB": "2026-11-26T06:01:06.279002+00:00",
+  "B09XGKJV3R": "2026-12-10T05:16:11.017536+00:00",
   "B09ZL9LQ9L": "2026-11-16T08:30:50.657512+00:00",
   "B0B9WN3PFY": "2026-11-24T09:19:41.368315+00:00",
   "B0B9XB3TQS": "2026-12-05T17:15:54.916458+00:00",
@@ -544,6 +545,7 @@
   "ea sports college football": "2026-11-19T07:34:38.275836+00:00",
   "ear and nose hair": "2026-11-26T12:04:31.996575+00:00",
   "edifier g ii bluetooth": "2026-12-09T19:31:34.851937+00:00",
+  "edifier mg computer sound": "2026-12-10T05:16:11.017541+00:00",
   "ejeas v pro+ motorcycle": "2026-11-17T15:31:26.860159+00:00",
   "electric handheld milk frother": "2026-12-01T20:01:38.445390+00:00",
   "electric screwdriver": "2026-12-03T07:46:18.034940+00:00",
@@ -2060,7 +2062,7 @@
  "last_group_at": "2026-12-09T17:09:32.890735+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T16:21:51.904001+00:00",
- "last_post_at": "2026-12-10T05:02:01.773007+00:00",
+ "last_post_at": "2026-12-10T05:16:11.017218+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3200,14 +3202,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-09-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-09-22",
@@ -3349,6 +3343,7 @@
   "B09V7Z4TJG": "2026-11-27T14:49:08.322837+00:00",
   "B09VMRZWX6": "2026-12-07T13:16:53.687836+00:00",
   "B09X21BH3P": "2026-12-02T08:16:46.462087+00:00",
+  "B09XGKJV3R": "2026-12-10T05:16:10.942634+00:00",
   "B09YPRWH1T": "2026-11-24T09:19:41.327488+00:00",
   "B09Z65PBXP": "2026-11-27T14:16:00.382246+00:00",
   "B09ZCDYPR6": "2026-12-03T11:16:24.943571+00:00",
@@ -4145,17 +4140,16 @@
   "pc"
  ],
  "recent_themes": [
-  "kitchen",
   "other",
   "kids",
   "fashion",
   "tech",
   "other",
   "kitchen",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Marvel Legends Spiderman Ankle Socks for Boys, Toddler Grip Socks, 10-Pack",
   "10/50pcs Self-Adhesive Hook Strong Adhesive Picture Frame Nails Hooks Transparent Seamless Wall Hangers Hanging Clock",
   "YOFIDRA 220Bar Brushless High Pressure Car Washer Gun 3 Gear Electric Washing Water Wash Spray Gun For Makita 21V Battery Pin",
   "TECKNET Wireless Mouse, 2.4G Ergonomic Computer Mouse, 2600 DPI, Purple",
@@ -4166,7 +4160,8 @@
   "Edifier G1000 II Bluetooth Gaming Desktop Speakers, White",
   "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
   "Calphalon Brushed 3-Ply Stainless Steel Cookware Set w/Turbo Heat Tech 6Qt Stock Pot with Lid, Induction, Oven Safe 450F, Brushed Stainless Silver",
-  "Nautica Men's Quarter-Zip Sweater"
+  "Nautica Men's Quarter-Zip Sweater",
+  "Edifier MG300 Computer Sound Bar: Loud Speakers with Deep Bass - Switch RGB Built-in Microphone for Gaming Speakers Wireless Bluetooth 5.3 & USB Adapter PC Sound Bar for Desktop"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4423,6 +4418,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 5,
+ "since_ali": 6,
  "tg_offset": 260136593
 }
