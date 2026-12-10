@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-10": 8
+  "2026-12-10": 9
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -993,6 +993,7 @@
   "sets fashion flowers heart": "2026-11-29T11:45:50.073377+00:00",
   "sharpie s-gel pens": "2026-11-19T06:34:11.261476+00:00",
   "sheets paper airplane origami": "2026-11-28T18:02:08.582640+00:00",
+  "shoulder pad interior car": "2026-12-10T08:01:29.622119+00:00",
   "shower speaker": "2026-12-06T18:01:20.723832+00:00",
   "silicone suction cup phone": "2026-11-15T18:13:55.624540+00:00",
   "size magnetic building blocks": "2026-11-22T18:30:59.072057+00:00",
@@ -2072,7 +2073,7 @@
  "last_group_at": "2026-12-09T17:09:32.890735+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T16:21:51.904001+00:00",
- "last_post_at": "2026-12-10T07:31:16.015888+00:00",
+ "last_post_at": "2026-12-10T08:01:29.621741+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3194,15 +3195,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005006754146514",
-   "not_before": "2026-12-10T08:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1208e-1005006754146514",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c312K42t"
-  },
-  {
-   "alt": [],
    "id": "1005010354816940",
    "not_before": "2026-12-10T12:00:00+00:00",
    "over_cap_ok": true,
@@ -3215,6 +3207,22 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-10-8",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-10-9",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-10-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3656,6 +3664,7 @@
   "ali-1005006703940778": "2026-11-24T09:01:02.130578+00:00",
   "ali-1005006713514328": "2026-11-23T11:30:57.598076+00:00",
   "ali-1005006738672284": "2026-11-21T11:01:03.255132+00:00",
+  "ali-1005006754146514": "2026-12-10T08:01:29.576850+00:00",
   "ali-1005006789393404": "2026-11-26T17:45:56.779833+00:00",
   "ali-1005006817161380": "2026-11-23T15:01:13.932210+00:00",
   "ali-1005006832463652": "2026-11-16T11:01:01.638592+00:00",
@@ -4156,17 +4165,16 @@
   "pc"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "home",
   "fashion",
   "fashion",
   "fashion",
   "other",
-  "other"
+  "other",
+  "kids"
  ],
  "recent_titles": [
-  "Ray-Ban womens Rb3747 Round Sunglasses",
   "Edifier G1000 II Bluetooth Gaming Desktop Speakers, White",
   "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
   "Calphalon Brushed 3-Ply Stainless Steel Cookware Set w/Turbo Heat Tech 6Qt Stock Pot with Lid, Induction, Oven Safe 450F, Brushed Stainless Silver",
@@ -4177,7 +4185,8 @@
   "U.S. Polo Assn. 3 Pack Men's Classic Polo Shirt",
   "Calvin Klein Women's NEP V-Neck Sweater",
   "Skechers Women's Go Walk Flex Grand Entry",
-  "Wrangler Men's Retro Slim Fit Bootcut Jean"
+  "Wrangler Men's Retro Slim Fit Bootcut Jean",
+  "Kids Shoulder Pad Interior Car Seat Belt Chest Cushion Universal Safety Car Seat Shoulder Protector Pillow Pads for Kids Women"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
