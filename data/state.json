@@ -2,7 +2,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-10": 35
+  "2026-12-10": 36
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -419,6 +419,7 @@
   "book cutting board set": "2026-12-06T17:15:51.514688+00:00",
   "bosch professional v": "2026-12-07T16:30:48.848914+00:00",
   "bottle bottle insulated water": "2026-11-22T11:46:07.988435+00:00",
+  "brake-operated self adhesive caster": "2026-12-10T19:46:00.829587+00:00",
   "braun skin i-expert smart": "2026-12-04T09:00:56.415438+00:00",
   "brushless electric drill tapping": "2026-11-20T18:30:56.548042+00:00",
   "butter stick wax cracking": "2026-11-20T20:16:04.722638+00:00",
@@ -2120,7 +2121,7 @@
  "last_group_at": "2026-12-10T17:48:41.881680+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-10T09:04:20.446437+00:00",
- "last_post_at": "2026-12-10T19:31:31.340770+00:00",
+ "last_post_at": "2026-12-10T19:46:00.829337+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3272,6 +3273,14 @@
    "sid": "focus-kitchen-and-home-2026-12-10-21",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-10-20",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4010,6 +4019,7 @@
   "ali-1005010552969315": "2026-11-16T18:45:48.120337+00:00",
   "ali-1005010572711731": "2026-11-16T05:01:11.714905+00:00",
   "ali-1005010572746398": "2026-11-25T07:00:58.066085+00:00",
+  "ali-1005010576061785": "2026-12-10T19:46:00.801828+00:00",
   "ali-1005010576787767": "2026-11-23T20:01:08.036088+00:00",
   "ali-1005010606760672": "2026-11-17T14:31:33.179063+00:00",
   "ali-1005010653263794": "2026-11-25T15:01:09.552286+00:00",
@@ -4225,9 +4235,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/gaming headset",
-  "pick"
+  "pick",
+  "aliexpress/furniture wheels self adhesive"
  ],
  "recent_groups": [
   "videogames",
@@ -4238,17 +4248,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "pets",
   "tech",
   "kitchen",
   "fashion",
   "fashion",
   "tech",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "12Pcs/Set Mini Multi-Function Magnetic Precision Screwdriver Set for Apple iPhone 7 Samsung HTC Phone Tablet PC Repairing Tools",
   "2/8pcs Self-Squeezing Desktop Mops Handheld Sponge Mop for Home Bathroom Kitchen Foldable Tabletop Scrubber Mini Cleaning Tools",
   "Levi's Women's Superlow Loose Jeans",
   "LED Pixel Display 64x64 RGB LED Matrix Panel Programmable Pixel Art Display with Bluetooth APP Control Creative Pixel Screen",
@@ -4259,7 +4268,8 @@
   "Tommy Hilfiger Men's Lightweight Waterproof Regatta Bomber Jacket",
   "Fabric Stain Remover Spray Dust Bleached Decontamination Treater Spray Effective Yellow Stains Removal for Laundry and Shoes",
   "Fifine Dynamic RGB Gaming Headset with Mic Over-Ear Headphones 7.1 Surround Sound PC PS4 PS5 3 EQ Options Game Movie Music",
-  "Fossil Men's Wallet, Derrick Leather RFID-Blocking Wallet, Bifold with Flip ID, Black"
+  "Fossil Men's Wallet, Derrick Leather RFID-Blocking Wallet, Bifold with Flip ID, Black",
+  "4Pcs Brake-operated Self Adhesive Caster,Heavy Duty 5 Beads Load-bearing,Universal 360\u00b0 Rotating Wheel,No Noise Furniture Pulley"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4522,6 +4532,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136604
 }
