@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-10": 19
+  "2026-12-10": 20
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -947,6 +947,7 @@
   "professional aroma diffuser electric": "2026-11-25T18:45:55.594790+00:00",
   "project cloud genuine leather": "2026-11-26T16:31:05.011328+00:00",
   "project cloud sandals genuine": "2026-11-25T17:01:07.519629+00:00",
+  "projector flashlight for cards": "2026-12-10T13:02:06.961230+00:00",
   "projector p fhd support": "2026-11-26T19:57:25.541478+00:00",
   "puma tazon cross training": "2026-12-10T10:04:23.316859+00:00",
   "puma unisex- accelerator duffel": "2026-11-27T13:46:11.165699+00:00",
@@ -1994,7 +1995,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 306,
+ "giveaway_last_count": 305,
  "giveaway_last_milestone": 300,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2088,7 +2089,7 @@
  "last_group_at": "2026-12-10T10:04:23.317694+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-10T09:04:20.446437+00:00",
- "last_post_at": "2026-12-10T12:35:59.660344+00:00",
+ "last_post_at": "2026-12-10T13:02:06.960924+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2115,7 +2116,7 @@
   },
   "2026-12-10": {
    "joined": 6,
-   "left": 1
+   "left": 2
   }
  },
  "next_category": 12,
@@ -3255,6 +3256,47 @@
    "sid": "pick-1210-1005010362220392",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c4VDMkrr"
+  },
+  {
+   "alt": [],
+   "id": "1005007669717943",
+   "not_before": "2026-12-10T15:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1210-1005007669717943",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c2wUh9dr",
+   "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/2215315753116/p/1/e/6/t/10301/5000130620831.mp4"
+  },
+  {
+   "alt": [],
+   "id": "1005011903292699",
+   "not_before": "2026-12-10T18:15:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1210-1005011903292699",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4dPyKWl"
+  },
+  {
+   "desc_he": "\u05e8\u05db\u05d1 \u05e9\u05d8\u05d7 \u05d2\u05d3\u05d5\u05dc \u05e2\u05dc \u05e9\u05dc\u05d8 \u05d1\u05e7\u05e0\u05d4 \u05de\u05d9\u05d3\u05d4 1:8 \u05e2\u05dd \u05d4\u05e0\u05e2\u05d4 4x4, \u05dc\u05de\u05e9\u05d7\u05e7 \u05de\u05d4\u05d9\u05e8 \u05d1\u05d1\u05d9\u05ea \u05d5\u05d1\u05d7\u05d5\u05e5",
+   "id": "518812",
+   "image": "https://img.ksp.co.il/item/518812/b_1.jpg",
+   "not_before": "2026-12-10T16:00:00+00:00",
+   "note_he": "\u2705 \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9",
+   "over_cap_ok": true,
+   "price": 379,
+   "sid": "pick-ksp-518812",
+   "store": "ksp",
+   "title": "\u05de\u05db\u05d5\u05e0\u05d9\u05ea \u05e9\u05d8\u05d7 4x4 \u05e2\u05dc \u05e9\u05dc\u05d8 1:8 Big Foot \u05de\u05d1\u05d9\u05ea HST, \u05d0\u05d3\u05d5\u05dd",
+   "url": "https://ksp.co.il/web/item/518812",
+   "was": 0
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-10-15",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3939,6 +3981,7 @@
   "ali-1005010089207256": "2026-11-26T12:31:07.104117+00:00",
   "ali-1005010089219254": "2026-11-16T06:01:27.209527+00:00",
   "ali-1005010105528998": "2026-11-16T19:17:07.271207+00:00",
+  "ali-1005010105919420": "2026-12-10T13:02:06.892116+00:00",
   "ali-1005010109614553": "2026-11-22T18:15:51.568598+00:00",
   "ali-1005010111453617": "2026-11-23T05:45:47.839435+00:00",
   "ali-1005010137645720": "2026-12-05T18:30:55.102776+00:00",
@@ -4191,10 +4234,10 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/baby monitor camera",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/kids gift toy"
  ],
  "recent_groups": [
   "videogames",
@@ -4205,17 +4248,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "other",
   "home",
   "other",
   "tech",
   "other",
-  "other"
+  "other",
+  "home"
  ],
  "recent_titles": [
-  "Skechers Women's Go Walk Flex Grand Entry",
   "Wrangler Men's Retro Slim Fit Bootcut Jean",
   "Kids Shoulder Pad Interior Car Seat Belt Chest Cushion Universal Safety Car Seat Shoulder Protector Pillow Pads for Kids Women",
   "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean",
@@ -4226,7 +4268,8 @@
   "Carhartt Men's Iconic K288 Logo Sweatshirt",
   "TakTark 3.2 Inch Wireless Video Baby Monitor With Lullabies Auto Night Vision Two Way Intercom Temperature Monitoring Babysitter",
   "210D Garden Egg Chair Cover, Wicker Egg-Shaped Swing Chair Cover, Waterproof, UV-Resistant, Durable Outdoor Chair Cover",
-  "Clarks Mens Tilden"
+  "Clarks Mens Tilden",
+  "Projector Flashlight for Kids 10 Cards 80 Patterns Bedtime Toys Cartoon Light Educational Toy Gift for Toddler Boys Girls"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4408,7 +4451,9 @@
   "pick-1209-1005012421590631",
   "pick-1209b-1005009664647315",
   "pick-1209c-1005006075291735",
+  "pick-1210-1005007669717943",
   "pick-1210-1005010362220392",
+  "pick-1210-1005011903292699",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -4459,6 +4504,7 @@
   "pick-ksp-512873",
   "pick-ksp-515724",
   "pick-ksp-516379",
+  "pick-ksp-518812",
   "pick-mako-1005001604803924",
   "pick-mako-1005006994460937",
   "pick-mako-1005013350295201",
@@ -4486,6 +4532,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136598
+ "since_ali": 0,
+ "tg_offset": 260136599
 }
