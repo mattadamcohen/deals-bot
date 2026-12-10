@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-10": 17
+  "2026-12-10": 18
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -524,6 +524,7 @@
   "cute kawaii cat squishy": "2026-11-22T16:01:17.525099+00:00",
   "cute little spider little": "2026-11-30T05:30:54.786929+00:00",
   "cybex mios": "2026-12-06T15:30:46.734278+00:00",
+  "d garden egg chair": "2026-12-10T12:01:16.368974+00:00",
   "d printed camera for": "2026-11-21T17:30:54.378778+00:00",
   "d printer filament storage": "2026-12-01T13:15:49.167413+00:00",
   "d'addario ej d phosphor": "2026-11-15T06:33:10.994432+00:00",
@@ -2083,7 +2084,7 @@
  "last_group_at": "2026-12-10T10:04:23.317694+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-10T09:04:20.446437+00:00",
- "last_post_at": "2026-12-10T11:31:35.947030+00:00",
+ "last_post_at": "2026-12-10T12:01:16.368476+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3213,15 +3214,6 @@
  },
  "pick_queue": [
   {
-   "alt": [],
-   "id": "1005010354816940",
-   "not_before": "2026-12-10T12:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1208e-1005010354816940",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3uYcgTL"
-  },
-  {
    "desc_he": "\u05de\u05d0\u05e8\u05d6 50x2 \u05e9\u05dc \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea Ariel All in 1, \u05d9\u05d5\u05e6\u05d0 \u20aa0.99 \u05dc\u05e7\u05e4\u05e1\u05d5\u05dc\u05d4. \u05e0\u05de\u05db\u05e8\u05d5 1,000+",
    "id": "446557",
    "image": "https://img.ksp.co.il/item/446557/b_1.jpg",
@@ -3234,14 +3226,6 @@
    "title": "Ariel \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea \u05d2'\u05dc \u05dc\u05db\u05d1\u05d9\u05e1\u05d4 \u05d1\u05e0\u05d9\u05d7\u05d5\u05d7 \u05d4\u05e8\u05d9\u05dd, 100 \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea",
    "url": "https://ksp.co.il/web/item/446557",
    "was": 0
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-10-11",
-   "store": "amazon_focus",
-   "url": "focus"
   },
   {
    "focus": true,
@@ -3258,6 +3242,22 @@
    "sid": "focus-brand-fashion-2026-12-10-13",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-10-14",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-10-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -3961,6 +3961,7 @@
   "ali-1005010332273822": "2026-12-01T06:45:52.466812+00:00",
   "ali-1005010332506017": "2026-11-24T10:15:56.623186+00:00",
   "ali-1005010348397664": "2026-11-20T09:30:51.498552+00:00",
+  "ali-1005010354816940": "2026-12-10T12:01:16.332723+00:00",
   "ali-1005010376439460": "2026-11-27T05:01:01.073241+00:00",
   "ali-1005010378850372": "2026-12-07T20:17:33.182659+00:00",
   "ali-1005010383637441": "2026-12-03T13:50:06.775890+00:00",
@@ -4192,10 +4193,10 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/precision screwdriver set",
   "pick",
-  "aliexpress/baby monitor camera"
+  "aliexpress/baby monitor camera",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -4206,17 +4207,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "home",
   "fashion",
   "tech",
   "other",
   "home",
   "other",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "U.S. Polo Assn. 3 Pack Men's Classic Polo Shirt",
   "Calvin Klein Women's NEP V-Neck Sweater",
   "Skechers Women's Go Walk Flex Grand Entry",
   "Wrangler Men's Retro Slim Fit Bootcut Jean",
@@ -4227,7 +4227,8 @@
   "\u05de\u05d5\u05e9\u05d1 \u05e2\u05d9\u05e1\u05d5\u05d9 \u05e9\u05d9\u05d0\u05e6\u05d5 \u05e2\u05dd \u05db\u05e8\u05d9\u05d5\u05ea \u05d0\u05d5\u05d5\u05d9\u05e8 Medics Care MC-2309",
   "68 in 1 Electric Screwdriver Set 5 Torque Settings Precision Power Tool Magnetic Screw Driver Bits for iPhone Glasses Watch PC",
   "Carhartt Men's Iconic K288 Logo Sweatshirt",
-  "TakTark 3.2 Inch Wireless Video Baby Monitor With Lullabies Auto Night Vision Two Way Intercom Temperature Monitoring Babysitter"
+  "TakTark 3.2 Inch Wireless Video Baby Monitor With Lullabies Auto Night Vision Two Way Intercom Temperature Monitoring Babysitter",
+  "210D Garden Egg Chair Cover, Wicker Egg-Shaped Swing Chair Cover, Waterproof, UV-Resistant, Durable Outdoor Chair Cover"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
