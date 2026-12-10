@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B09R8S6RGC",
-  "title": "Calvin Klein Women's Bubble Lamb Organization Satchel Handbag",
-  "title_he": "תיק ילקוט ילקוט ארגון בועת טלה לנשים קלווין קליין",
-  "price": "$74.56",
-  "was": "$178.00",
-  "discount": "58%",
-  "rating": "4.5",
-  "reviews": "1,743",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2046,
-  "image": "https://m.media-amazon.com/images/I/81fBfr-OQNL._AC_SL1500_.jpg",
-  "variant": 326,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2046,
-   2047
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/4f732cc3-815f-4bf5-9a31-eb3b6981040d/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-09T07:01:25.331519+00:00"
- },
- {
   "asin": "B0018QTTG6",
   "title": "Levi's Men's 505 Regular Fit Jeans",
   "title_he": "ג'ינס Regular Fit לגברים של Levi's 505",
@@ -1164,5 +1134,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-10T07:06:06.902109+00:00"
+ },
+ {
+  "asin": "B01GQBVKVO",
+  "title": "Wrangler Men's Retro Slim Fit Bootcut Jean",
+  "title_he": "רנגלר גברים רטרו Slim Fit חתיכת אתחול ג'ין",
+  "price": "$49.99",
+  "was": "",
+  "discount": "",
+  "rating": "4.4",
+  "reviews": "13,547",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2117,
+  "image": "https://m.media-amazon.com/images/I/71YxaxLl9VL._AC_SL1500_.jpg",
+  "variant": 151,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2117,
+   2118
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/2e63caea-2c98-42f1-ab8a-0581dd34b238/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-10T07:31:15.909258+00:00"
  }
 ]
