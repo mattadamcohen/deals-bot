@@ -2475,6 +2475,12 @@ def main():
         giveaway_launch(state, test=arg("store") == "giveaway-test")
         save_state(state)
         return
+    if arg("store") == "brandpin-edit":  # update the pinned brands post's caption in place (no new message, no notification)
+        mid = state.get("brand_pin_msg")
+        r = tg("editMessageCaption", chat_id=TG_CHAT, message_id=mid, caption="\n".join(CONFIG["brand_pin"]["caption_he"]),
+               parse_mode="HTML")
+        log(f"brand pin edit {mid}: {str(r)[:160]}")
+        return
     if arg("store") in ("brandpin-test", "brandpin-post"):  # pinned brands post: preview to Matt / post and pin
         brand_pin(state, test=arg("store") == "brandpin-test")
         save_state(state)
