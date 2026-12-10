@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-10": 24
+  "2026-12-10": 25
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -73,7 +73,7 @@
   "B0CL9KDMYD": "2026-11-24T12:02:22.390815+00:00",
   "B0CLGS21T3": "2026-12-02T09:49:13.367010+00:00",
   "B0CLP7HXJ2": "2026-11-29T13:01:29.062788+00:00",
-  "B0CPNRVGLV": "2026-12-03T12:01:36.771665+00:00",
+  "B0CPNRVGLV": "2026-12-10T15:01:33.476166+00:00",
   "B0CQCY1L4N": "2026-12-08T07:31:12.495201+00:00",
   "B0CQR963W4": "2026-11-30T07:49:01.229428+00:00",
   "B0CS1ZBFXR": "2026-11-25T16:45:53.588873+00:00",
@@ -763,7 +763,7 @@
   "levi's ribcage straight full": "2026-11-28T15:01:17.892787+00:00",
   "levi's shaping wide-leg jeans": "2026-11-21T14:04:37.236250+00:00",
   "levi's slim fit jeans": "2026-12-09T10:04:21.447423+00:00",
-  "levi's superlow loose jeans": "2026-12-03T12:01:36.771673+00:00",
+  "levi's superlow loose jeans": "2026-12-10T15:01:33.476172+00:00",
   "lifewit clothes storage bins": "2026-11-29T14:06:02.043638+00:00",
   "lige smart watch women": "2026-12-01T13:31:02.599524+00:00",
   "lillusory cardigan for women": "2026-11-17T11:00:52.057190+00:00",
@@ -2103,7 +2103,7 @@
  "last_group_at": "2026-12-10T10:04:23.317694+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-10T09:04:20.446437+00:00",
- "last_post_at": "2026-12-10T14:31:06.897312+00:00",
+ "last_post_at": "2026-12-10T15:01:33.475701+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3233,14 +3233,6 @@
  },
  "pick_queue": [
   {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-10-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "alt": [],
    "id": "1005007669717943",
    "not_before": "2026-12-10T15:30:00+00:00",
@@ -3286,6 +3278,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-10-16",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-10-17",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3575,7 +3575,7 @@
   "B0F7MJN497": "2026-12-06T12:01:14.741062+00:00",
   "B0F9NFNSGJ": "2026-12-08T13:16:08.337467+00:00",
   "B0F9SW7V12": "2026-11-30T16:09:52.086965+00:00",
-  "B0F9ZWSXW3": "2026-12-03T12:01:36.751903+00:00",
+  "B0F9ZWSXW3": "2026-12-10T15:01:33.404036+00:00",
   "B0FBGR7Z6K": "2026-11-17T11:00:51.987332+00:00",
   "B0FBWXH36X": "2026-12-06T11:31:27.367789+00:00",
   "B0FCHQ65TK": "2026-11-26T20:45:51.183367+00:00",
@@ -4229,8 +4229,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/precision screwdriver set",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -4242,17 +4242,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "other",
   "home",
   "fashion",
   "other",
   "home",
-  "kitchen"
+  "kitchen",
+  "fashion"
  ],
  "recent_titles": [
-  "4K 8MP WiFi Surveillance Camera, Dual Lens, 4X Digital Zoom, AI Human Detect, ONVIF, Outdoor Security PTZ IP Cameras",
   "\u05de\u05d5\u05e9\u05d1 \u05e2\u05d9\u05e1\u05d5\u05d9 \u05e9\u05d9\u05d0\u05e6\u05d5 \u05e2\u05dd \u05db\u05e8\u05d9\u05d5\u05ea \u05d0\u05d5\u05d5\u05d9\u05e8 Medics Care MC-2309",
   "68 in 1 Electric Screwdriver Set 5 Torque Settings Precision Power Tool Magnetic Screw Driver Bits for iPhone Glasses Watch PC",
   "Carhartt Men's Iconic K288 Logo Sweatshirt",
@@ -4263,7 +4262,8 @@
   "Dickies Mens Original 874\u00ae Work Pants",
   "Ariel \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea \u05d2'\u05dc \u05dc\u05db\u05d1\u05d9\u05e1\u05d4 \u05d1\u05e0\u05d9\u05d7\u05d5\u05d7 \u05d4\u05e8\u05d9\u05dd, 100 \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea",
   "12Pcs/Set Mini Multi-Function Magnetic Precision Screwdriver Set for Apple iPhone 7 Samsung HTC Phone Tablet PC Repairing Tools",
-  "2/8pcs Self-Squeezing Desktop Mops Handheld Sponge Mop for Home Bathroom Kitchen Foldable Tabletop Scrubber Mini Cleaning Tools"
+  "2/8pcs Self-Squeezing Desktop Mops Handheld Sponge Mop for Home Bathroom Kitchen Foldable Tabletop Scrubber Mini Cleaning Tools",
+  "Levi's Women's Superlow Loose Jeans"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4526,6 +4526,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136601
 }
