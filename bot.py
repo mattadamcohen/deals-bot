@@ -873,7 +873,7 @@ def ali_ok(p, official=False):
     if re.search(r"(?i)beauty|health|jewelry|hair extension|wigs|food|grocery|beverage|snack|drink", cats):
         return False
     if CONFIG.get("ali_allow") and not re.search(CONFIG["ali_allow"], p.get("product_title") or "", re.I):
-        return False  # Matt, Dec 1: only the agreed categories (tech, home & storage, kitchen, toys, tools, travel)
+        return False  # optional title allowlist; turned off Dec 10 (Matt: too harsh), kept as ali_allow_disabled in config
     if re.match(r"(?i)\s*(for|compatible with)\s", p.get("product_title") or ""):
         return False  # "For DJI/iPhone/Xiaomi ..." = accessory for something else (tech, home & storage, kitchen, toys, tools, travel)
     lo = CONFIG.get("ali_less_often")

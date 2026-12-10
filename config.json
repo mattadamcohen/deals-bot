@@ -1433,12 +1433,6 @@
       "weight": 1
     },
     {
-      "q": "jewelry set women",
-      "en": "Watches & jewelry",
-      "he": "שעונים ותכשיטים",
-      "weight": 1
-    },
-    {
       "q": "magsafe stand",
       "en": "Phone & tablet",
       "he": "טלפון וטאבלט",
@@ -1466,24 +1460,6 @@
       "q": "kids headphones",
       "en": "School & office",
       "he": "בית ספר ומשרד",
-      "weight": 1
-    },
-    {
-      "q": "hair dryer brush",
-      "en": "Beauty",
-      "he": "טיפוח",
-      "weight": 2
-    },
-    {
-      "q": "led makeup mirror",
-      "en": "Beauty",
-      "he": "טיפוח",
-      "weight": 1
-    },
-    {
-      "q": "electric scalp massager",
-      "en": "Beauty",
-      "he": "טיפוח",
       "weight": 1
     },
     {
@@ -1535,12 +1511,6 @@
       "weight": 2
     },
     {
-      "q": "electric toothbrush",
-      "en": "Beauty",
-      "he": "טיפוח",
-      "weight": 1
-    },
-    {
       "q": "kids scooter",
       "en": "Kids toys",
       "he": "צעצועים לילדים",
@@ -1571,18 +1541,6 @@
       "weight": 1
     },
     {
-      "q": "ipl hair removal",
-      "en": "Beauty",
-      "he": "טיפוח",
-      "weight": 1
-    },
-    {
-      "q": "beard trimmer men",
-      "en": "Beauty",
-      "he": "טיפוח",
-      "weight": 1
-    },
-    {
       "q": "android tablet 10 inch",
       "en": "Tech",
       "he": "גאדג'טים",
@@ -1593,30 +1551,6 @@
       "en": "Tech",
       "he": "גאדג'טים",
       "weight": 1
-    },
-    {
-      "q": "winter jacket men",
-      "en": "Fashion",
-      "he": "אופנה",
-      "weight": 1.5
-    },
-    {
-      "q": "softshell jacket",
-      "en": "Fashion",
-      "he": "אופנה",
-      "weight": 1.5
-    },
-    {
-      "q": "hiking shoes waterproof",
-      "en": "Fashion",
-      "he": "אופנה",
-      "weight": 1.5
-    },
-    {
-      "q": "women leggings with pockets",
-      "en": "Fashion",
-      "he": "אופנה",
-      "weight": 1.5
     },
     {
       "q": "gaming keyboard mechanical",
@@ -1712,12 +1646,6 @@
       "q": "insulated water bottle straw",
       "en": "Kitchen",
       "he": "מטבח",
-      "weight": 1.5
-    },
-    {
-      "q": "cordless hair straightener",
-      "en": "Beauty",
-      "he": "יופי",
       "weight": 1.5
     },
     {
@@ -1915,7 +1843,7 @@
     "stress relief"
   ],
   "preferred_min_price_usd": 25,
-  "higher_value_share": 0.6,
+  "higher_value_share": 0.25,
   "higher_value_bonus": 25,
   "product_types": [
     "fan",
@@ -5523,7 +5451,6 @@
     "regex": "\\b(solar|string lights?|fairy lights?|garland|landscape lights?|pathway lights?|outdoor lights?|curtain lights?)\\b",
     "skip_share": 0.75
   },
-  "ali_allow": "\\b(earbuds?|headphones?|headsets?|earphones?|speakers?|soundbar|power ?banks?|chargers?|charging station|smart ?watch|smart ?band|fitness tracker|cameras?|webcam|dash ?cam|projectors?|drones?|robot vacuum|vacuum cleaner|vacuum|mop|window cleaning robot|air purifier|humidifier|fan|heater|monitor|keyboard|mouse|tablet|e-?reader|router|mesh wi-?fi|ssd|hard drive|flash drive|memory card|lamp|night light|desk light|led strip|smart (bulb|plug|light|home|lock)|door lock|doorbell|security camera|baby monitor|organizer|storage|shelf|rack|drawer|container|basket|bins?|hangers?|shoe rack|vacuum bags|knife|knives|cookware|frying pan|pan|pots?|wok|cutting board|kitchen|blender|juicer|coffee (machine|maker|grinder)|kettle|air fryer|food (storage|container)|lunch box|spice rack|utensils?|squishy|needoh|nee doh|fidget|building blocks?|bricks?|lego|magnetic (tiles|blocks|building)|plush|rc car|remote control (car|truck)|kids (camera|printer|toys?)|toys?|puzzle|marble run|screwdriver|drill|tool (set|kit)|tool ?box|laser (level|measure)|backpack|suitcase|luggage|travel bag|packing cubes|water bottle|tumbler|thermos|tape|sealing clips?|bag clips?|hooks?|furniture (pads|wheels|casters)|door (stopper|draft)|cable (organizer|clips?|ties)|socks|peeler|solar (lights?|lamp)|shower (head|caddy)|toothbrush heads?|batteries|keychain|car (organizer|phone holder|seat)|seat belt|sink|drain|lint remover|label maker|measuring tape|tape measure)\\b",
   "buckets": {
     "fashion": "\\b(shoes?|sneakers?|boots?|slippers?|sandals?|jacket|coat|hoodie|sweater|shirt|t-?shirt|polo|jeans|pants|leggings|dress|handbag|crossbody|wallet|backpack|sunglasses|watch)\\b",
     "tech": "\\b(earbuds?|headphones?|headset|speaker|soundbar|power ?bank|charger|charging|cable|smart ?watch|smart ?band|camera|webcam|projector|drone|monitor|keyboard|mouse|tablet|kindle|echo|fire tv|router|mesh|ssd|flash drive|memory card|usb|bluetooth|wireless|robot vacuum|gaming|console|laptop|phone)\\b",
@@ -5535,7 +5462,7 @@
     "tech": 5,
     "other": 5
   },
-  "ali_hot_share": 0.4,
+  "ali_hot_share": 0,
   "coupon_deal_hours": [
     14
   ],
@@ -5804,5 +5731,6 @@
     "prize_he": "גיפט קארד של $50 לאמזון"
   },
   "ali_searches": 8,
-  "ali_scan": 40
+  "ali_scan": 40,
+  "ali_allow_disabled": "\\b(earbuds?|headphones?|headsets?|earphones?|speakers?|soundbar|power ?banks?|chargers?|charging station|smart ?watch|smart ?band|fitness tracker|cameras?|webcam|dash ?cam|projectors?|drones?|robot vacuum|vacuum cleaner|vacuum|mop|window cleaning robot|air purifier|humidifier|fan|heater|monitor|keyboard|mouse|tablet|e-?reader|router|mesh wi-?fi|ssd|hard drive|flash drive|memory card|lamp|night light|desk light|led strip|smart (bulb|plug|light|home|lock)|door lock|doorbell|security camera|baby monitor|organizer|storage|shelf|rack|drawer|container|basket|bins?|hangers?|shoe rack|vacuum bags|knife|knives|cookware|frying pan|pan|pots?|wok|cutting board|kitchen|blender|juicer|coffee (machine|maker|grinder)|kettle|air fryer|food (storage|container)|lunch box|spice rack|utensils?|squishy|needoh|nee doh|fidget|building blocks?|bricks?|lego|magnetic (tiles|blocks|building)|plush|rc car|remote control (car|truck)|kids (camera|printer|toys?)|toys?|puzzle|marble run|screwdriver|drill|tool (set|kit)|tool ?box|laser (level|measure)|backpack|suitcase|luggage|travel bag|packing cubes|water bottle|tumbler|thermos|tape|sealing clips?|bag clips?|hooks?|furniture (pads|wheels|casters)|door (stopper|draft)|cable (organizer|clips?|ties)|socks|peeler|solar (lights?|lamp)|shower (head|caddy)|toothbrush heads?|batteries|keychain|car (organizer|phone holder|seat)|seat belt|sink|drain|lint remover|label maker|measuring tape|tape measure)\\b"
 }
