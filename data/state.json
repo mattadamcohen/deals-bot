@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-10": 25
+  "2026-12-10": 26
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -738,6 +738,7 @@
   "led galaxy projector light": "2026-11-25T17:46:00.307886+00:00",
   "led light up drawing": "2026-11-19T07:00:58.627989+00:00",
   "led light up magic": "2026-12-05T18:45:55.777408+00:00",
+  "led pixel display x": "2026-12-10T15:30:58.913964+00:00",
   "led solar lights outdoor": "2026-11-25T08:02:23.671574+00:00",
   "led solar pathway lights": "2026-11-16T06:01:27.251900+00:00",
   "led solar spot light": "2026-11-27T07:45:56.860854+00:00",
@@ -2103,7 +2104,7 @@
  "last_group_at": "2026-12-10T10:04:23.317694+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-10T09:04:20.446437+00:00",
- "last_post_at": "2026-12-10T15:01:33.475701+00:00",
+ "last_post_at": "2026-12-10T15:30:58.913640+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3234,16 +3235,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005007669717943",
-   "not_before": "2026-12-10T15:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1210-1005007669717943",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c2wUh9dr",
-   "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/2215315753116/p/1/e/6/t/10301/5000130620831.mp4"
-  },
-  {
-   "alt": [],
    "id": "1005011903292699",
    "not_before": "2026-12-10T18:15:00+00:00",
    "over_cap_ok": true,
@@ -3842,6 +3833,7 @@
   "ali-1005007650509472": "2026-11-24T07:00:57.011408+00:00",
   "ali-1005007663609627": "2026-11-29T08:45:49.461595+00:00",
   "ali-1005007668695524": "2026-11-16T12:07:54.554430+00:00",
+  "ali-1005007669717943": "2026-12-10T15:30:58.771003+00:00",
   "ali-1005007676922245": "2026-11-23T11:45:50.743383+00:00",
   "ali-1005007700990845": "2026-12-01T19:15:52.744892+00:00",
   "ali-1005007781344048": "2026-11-28T20:19:41.780433+00:00",
@@ -4228,8 +4220,8 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/precision screwdriver set",
+  "pick",
   "pick",
   "pick"
  ],
@@ -4243,16 +4235,15 @@
  ],
  "recent_themes": [
   "other",
-  "other",
   "home",
   "fashion",
   "other",
   "home",
   "kitchen",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "\u05de\u05d5\u05e9\u05d1 \u05e2\u05d9\u05e1\u05d5\u05d9 \u05e9\u05d9\u05d0\u05e6\u05d5 \u05e2\u05dd \u05db\u05e8\u05d9\u05d5\u05ea \u05d0\u05d5\u05d5\u05d9\u05e8 Medics Care MC-2309",
   "68 in 1 Electric Screwdriver Set 5 Torque Settings Precision Power Tool Magnetic Screw Driver Bits for iPhone Glasses Watch PC",
   "Carhartt Men's Iconic K288 Logo Sweatshirt",
   "TakTark 3.2 Inch Wireless Video Baby Monitor With Lullabies Auto Night Vision Two Way Intercom Temperature Monitoring Babysitter",
@@ -4263,7 +4254,8 @@
   "Ariel \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea \u05d2'\u05dc \u05dc\u05db\u05d1\u05d9\u05e1\u05d4 \u05d1\u05e0\u05d9\u05d7\u05d5\u05d7 \u05d4\u05e8\u05d9\u05dd, 100 \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea",
   "12Pcs/Set Mini Multi-Function Magnetic Precision Screwdriver Set for Apple iPhone 7 Samsung HTC Phone Tablet PC Repairing Tools",
   "2/8pcs Self-Squeezing Desktop Mops Handheld Sponge Mop for Home Bathroom Kitchen Foldable Tabletop Scrubber Mini Cleaning Tools",
-  "Levi's Women's Superlow Loose Jeans"
+  "Levi's Women's Superlow Loose Jeans",
+  "LED Pixel Display 64x64 RGB LED Matrix Panel Programmable Pixel Art Display with Bluetooth APP Control Creative Pixel Screen"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
