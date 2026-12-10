@@ -1,32 +1,5 @@
 [
  {
-  "asin": "B0846KLSD9",
-  "title": "Nautica Men's Quarter-Zip Sweater",
-  "title_he": "סוודר עם רבע רוכסן לגברים של Nautica",
-  "price": "$35.82",
-  "was": "",
-  "discount": "",
-  "rating": "4.4",
-  "reviews": "5,286",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2107,
-  "image": "https://m.media-amazon.com/images/I/81JcMGIfcWL._AC_SL1500_.jpg",
-  "variant": 293,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-10T05:02:01.770848+00:00"
- },
- {
   "asin": "B09XGKJV3R",
   "title": "Edifier MG300 Computer Sound Bar: Loud Speakers with Deep Bass - Switch RGB Built-in Microphone for Gaming Speakers Wireless Bluetooth 5.3 & USB Adapter PC Sound Bar for Desktop",
   "title_he": "Edifier MG300 מחשב סאונד בר: רמקולים רמים עם באס עמוק - מתג מיקרופון מובנה RGB עבור רמקולים למשחקים Bluetooth אלחוטי...",
@@ -1156,5 +1129,35 @@
   "category_en": "Home fixes",
   "category_he": "תיקונים לבית",
   "posted_at": "2026-12-10T19:46:00.827320+00:00"
+ },
+ {
+  "asin": "B0D5N9K63N",
+  "title": "Tommy Hilfiger Men's Cable Knit Crewneck Sweater Lightweight Pullover",
+  "title_he": "סוודר קל משקל סוודר סריג בכבלים טומי הילפיגר לגברים",
+  "price": "$53.72",
+  "was": "$59.99",
+  "discount": "10%",
+  "rating": "4.7",
+  "reviews": "272",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2168,
+  "image": "https://m.media-amazon.com/images/I/81LSONQ1sEL._AC_SL1500_.jpg",
+  "variant": 255,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2168,
+   2169
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/10de8391-283d-49ca-b5af-f8b974b2f3b4/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-10T20:16:20.409087+00:00"
  }
 ]

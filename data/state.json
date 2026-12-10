@@ -2,7 +2,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-10": 36
+  "2026-12-10": 37
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -95,6 +95,7 @@
   "B0D3Z563SY": "2026-12-02T14:20:38.753395+00:00",
   "B0D43L83H1": "2026-11-28T15:01:17.892764+00:00",
   "B0D5J4S1MZ": "2026-11-19T08:31:27.609404+00:00",
+  "B0D5N3T9C7": "2026-12-10T20:16:20.411558+00:00",
   "B0D6V79DLZ": "2026-11-22T16:31:06.510433+00:00",
   "B0D7QD8MTR": "2026-11-18T10:05:20.234978+00:00",
   "B0D89H2ZHD": "2026-12-07T17:08:46.003787+00:00",
@@ -1097,6 +1098,7 @@
   "timemore basic mirror pour": "2026-11-23T17:46:20.002492+00:00",
   "tnce tuya wifi zigbee": "2026-11-27T07:15:48.525966+00:00",
   "tom s of maine": "2026-12-06T12:15:56.138205+00:00",
+  "tommy hilfiger cable knit": "2026-12-10T20:16:20.411566+00:00",
   "tommy hilfiger classic zip": "2026-12-06T16:03:20.019692+00:00",
   "tommy hilfiger down alternative": "2026-12-01T20:16:07.802317+00:00",
   "tommy hilfiger leather orson": "2026-12-08T18:01:41.675474+00:00",
@@ -2121,7 +2123,7 @@
  "last_group_at": "2026-12-10T17:48:41.881680+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-10T09:04:20.446437+00:00",
- "last_post_at": "2026-12-10T19:46:00.829337+00:00",
+ "last_post_at": "2026-12-10T20:16:20.411096+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3252,22 +3254,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-10-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-10-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-10-21",
@@ -3279,6 +3265,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-10-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-10-22",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3517,6 +3511,7 @@
   "B0D36NXKTB": "2026-12-10T13:16:28.288606+00:00",
   "B0D3M316PC": "2026-12-09T07:46:01.993212+00:00",
   "B0D4215HCX": "2026-11-26T11:01:02.567115+00:00",
+  "B0D5N9K63N": "2026-12-10T20:16:20.364755+00:00",
   "B0D5ZN2YL8": "2026-11-29T14:31:08.774981+00:00",
   "B0D6BH6RXN": "2026-11-29T13:01:29.042453+00:00",
   "B0D8FJVTBG": "2026-11-15T16:02:05.882080+00:00",
@@ -4234,10 +4229,10 @@
   "ksp-518812": "2026-12-10T16:01:04.275954+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/gaming headset",
   "pick",
-  "aliexpress/furniture wheels self adhesive"
+  "aliexpress/furniture wheels self adhesive",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -4248,17 +4243,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "pets",
   "tech",
   "kitchen",
   "fashion",
   "fashion",
   "tech",
   "fashion",
-  "home"
+  "home",
+  "tech"
  ],
  "recent_titles": [
-  "2/8pcs Self-Squeezing Desktop Mops Handheld Sponge Mop for Home Bathroom Kitchen Foldable Tabletop Scrubber Mini Cleaning Tools",
   "Levi's Women's Superlow Loose Jeans",
   "LED Pixel Display 64x64 RGB LED Matrix Panel Programmable Pixel Art Display with Bluetooth APP Control Creative Pixel Screen",
   "\u05de\u05db\u05d5\u05e0\u05d9\u05ea \u05e9\u05d8\u05d7 4x4 \u05e2\u05dc \u05e9\u05dc\u05d8 1:8 Big Foot \u05de\u05d1\u05d9\u05ea HST, \u05d0\u05d3\u05d5\u05dd",
@@ -4269,7 +4263,8 @@
   "Fabric Stain Remover Spray Dust Bleached Decontamination Treater Spray Effective Yellow Stains Removal for Laundry and Shoes",
   "Fifine Dynamic RGB Gaming Headset with Mic Over-Ear Headphones 7.1 Surround Sound PC PS4 PS5 3 EQ Options Game Movie Music",
   "Fossil Men's Wallet, Derrick Leather RFID-Blocking Wallet, Bifold with Flip ID, Black",
-  "4Pcs Brake-operated Self Adhesive Caster,Heavy Duty 5 Beads Load-bearing,Universal 360\u00b0 Rotating Wheel,No Noise Furniture Pulley"
+  "4Pcs Brake-operated Self Adhesive Caster,Heavy Duty 5 Beads Load-bearing,Universal 360\u00b0 Rotating Wheel,No Noise Furniture Pulley",
+  "Tommy Hilfiger Men's Cable Knit Crewneck Sweater Lightweight Pullover"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4532,6 +4527,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136605
 }
