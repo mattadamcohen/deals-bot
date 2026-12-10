@@ -2638,6 +2638,13 @@ def main():
             if not ready:
                 state["since_ali"] = CONFIG.get("aliexpress_every", 3)  # force an AliExpress turn instead
             log(f"  {streak} Amazon posts in a row: next post must be AliExpress/KSP")
+        # An AliExpress turn beats the automatic Amazon focus slots (brand fashion etc.), so the
+        # "aliexpress_every" mix actually holds; Matt's own picks still go first (Matt, Dec 10)
+        if ALI_ON and state.get("since_ali", 0) >= CONFIG.get("aliexpress_every", 3) - 1:
+            held = [x for x in ready if not mine(x) and x.get("store") == "amazon_focus"]
+            if held:
+                ready = [x for x in ready if x not in held]
+                log(f"  AliExpress turn first: holding {len(held)} Amazon focus slot(s)")
         pk = ready[0] if ready else None
     if due and not targeted and not OWNER_TEST and state.get("pick_queue") and pk:
         try:
