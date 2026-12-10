@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-10": 11
+  "2026-12-10": 12
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -695,6 +695,7 @@
   "jbl tune c": "2026-12-07T05:31:56.115492+00:00",
   "jkuoo car jump starter": "2026-11-24T10:15:56.687739+00:00",
   "k mp hd wifi": "2026-11-16T17:46:40.087151+00:00",
+  "k mp wifi surveillance": "2026-12-10T09:31:13.216569+00:00",
   "k poe ip camera": "2026-11-22T10:16:11.061535+00:00",
   "k qhd portable monitor": "2026-11-19T17:00:55.581029+00:00",
   "k solar security camera": "2026-12-02T11:01:04.050375+00:00",
@@ -2073,7 +2074,7 @@
  "last_group_at": "2026-12-09T17:09:32.890735+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-10T09:04:20.446437+00:00",
- "last_post_at": "2026-12-10T09:04:26.658491+00:00",
+ "last_post_at": "2026-12-10T09:31:13.216399+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3740,6 +3741,7 @@
   "ali-1005006994460937": "2026-12-03T18:45:59.671886+00:00",
   "ali-1005006994669841": "2026-11-18T11:31:07.167293+00:00",
   "ali-1005006994770005": "2026-11-27T16:15:52.322065+00:00",
+  "ali-1005006996206751": "2026-12-10T09:31:13.151275+00:00",
   "ali-1005006996242795": "2026-11-18T16:31:48.089006+00:00",
   "ali-1005006996286756": "2026-12-06T05:21:06.710272+00:00",
   "ali-1005006997052738": "2026-11-25T11:30:55.401582+00:00",
@@ -4197,9 +4199,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "home-garden",
-  "fashion"
+  "fashion",
+  "aliexpress/wifi security camera outdoor"
  ],
  "recent_groups": [
   "videogames",
@@ -4212,15 +4214,14 @@
  "recent_themes": [
   "fashion",
   "fashion",
-  "fashion",
   "other",
   "other",
   "kids",
   "home",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Calphalon Brushed 3-Ply Stainless Steel Cookware Set w/Turbo Heat Tech 6Qt Stock Pot with Lid, Induction, Oven Safe 450F, Brushed Stainless Silver",
   "Nautica Men's Quarter-Zip Sweater",
   "Edifier MG300 Computer Sound Bar: Loud Speakers with Deep Bass - Switch RGB Built-in Microphone for Gaming Speakers Wireless Bluetooth 5.3 & USB Adapter PC Sound Bar for Desktop",
   "TESMAYX For 2025 2026 Tesla Model Y Juniper Model 3 Model YL Door Side Storage Box Door Handle Organizer Tray Travel Accessories",
@@ -4231,7 +4232,8 @@
   "Wrangler Men's Retro Slim Fit Bootcut Jean",
   "Kids Shoulder Pad Interior Car Seat Belt Chest Cushion Universal Safety Car Seat Shoulder Protector Pillow Pads for Kids Women",
   "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean",
-  "EverFoams Women's Fuzzy Slippers Warm Cozy Memory Foam Indoor House Shoes"
+  "EverFoams Women's Fuzzy Slippers Warm Cozy Memory Foam Indoor House Shoes",
+  "4K 8MP WiFi Surveillance Camera, Dual Lens, 4X Digital Zoom, AI Human Detect, ONVIF, Outdoor Security PTZ IP Cameras"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4490,6 +4492,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 7,
+ "since_ali": 0,
  "tg_offset": 260136596
 }
