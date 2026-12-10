@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-10": 4
+  "2026-12-10": 5
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -179,6 +179,7 @@
   "B0FYFDD1WW": "2026-12-03T08:17:23.953609+00:00",
   "B0FYJ5NKQQ": "2026-12-09T05:16:30.627189+00:00",
   "B0G1279DC2": "2026-12-08T06:46:13.321941+00:00",
+  "B0G1C9R6J6": "2026-12-10T06:31:19.562125+00:00",
   "B0G1VJ1537": "2026-12-09T19:46:20.414249+00:00",
   "B0G26TJLWV": "2026-11-29T14:31:08.774996+00:00",
   "B0G2MX1GKP": "2026-11-20T14:01:00.195959+00:00",
@@ -1091,7 +1092,7 @@
   "turtle beach recon wired": "2026-11-22T08:15:43.912267+00:00",
   "tuya p wifi door": "2026-12-07T19:00:59.583886+00:00",
   "tymo automatic rotating curling": "2026-12-01T08:15:54.893500+00:00",
-  "u s polo assn": "2026-11-26T08:01:24.207602+00:00",
+  "u s polo assn": "2026-12-10T06:31:19.562132+00:00",
   "u-shaped neck pillow neck": "2026-11-29T19:02:13.393703+00:00",
   "ugg tasman ii slipper": "2026-12-04T05:46:10.249851+00:00",
   "ugreen k fhd p": "2026-12-07T13:46:26.379046+00:00",
@@ -2065,7 +2066,7 @@
  "last_group_at": "2026-12-09T17:09:32.890735+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T16:21:51.904001+00:00",
- "last_post_at": "2026-12-10T06:01:37.427216+00:00",
+ "last_post_at": "2026-12-10T06:31:19.561738+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3202,14 +3203,6 @@
    "sid": "pick-1208e-1005010354816940",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c3uYcgTL"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-10-8",
-   "store": "amazon_focus",
-   "url": "focus"
   }
  ],
  "posted": {
@@ -3471,6 +3464,7 @@
   "B0DP2KS5N7": "2026-11-29T14:31:08.775000+00:00",
   "B0DP542W7G": "2026-12-01T08:15:54.872830+00:00",
   "B0DPJJW76X": "2026-12-04T05:46:10.230735+00:00",
+  "B0DRMGTXYW": "2026-12-10T06:31:19.539036+00:00",
   "B0DSJYWF1N": "2026-12-08T06:05:55.412786+00:00",
   "B0DSVN5T4F": "2026-11-30T15:45:46.534909+00:00",
   "B0DT3P6M5Q": "2026-11-20T08:30:52.968717+00:00",
@@ -4132,8 +4126,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/toy storage organizer",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -4145,17 +4139,16 @@
   "pc"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "other",
   "kitchen",
   "fashion",
   "tech",
   "home",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "TECKNET Wireless Mouse, 2.4G Ergonomic Computer Mouse, 2600 DPI, Purple",
   "imarku Magnetic Knife Strip 16 Inch, Acacia Wood Wall Mount Knife Holder",
   "GUESS Carrie Mini Crossbody",
   "LED Drawing Board for Kids, 16\" Rechargeable Glow Drawing Tablet, with Color Lights, Adjustable Brightness, LED Drawing Pad",
@@ -4166,7 +4159,8 @@
   "Nautica Men's Quarter-Zip Sweater",
   "Edifier MG300 Computer Sound Bar: Loud Speakers with Deep Bass - Switch RGB Built-in Microphone for Gaming Speakers Wireless Bluetooth 5.3 & USB Adapter PC Sound Bar for Desktop",
   "TESMAYX For 2025 2026 Tesla Model Y Juniper Model 3 Model YL Door Side Storage Box Door Handle Organizer Tray Travel Accessories",
-  "Calvin Klein Women's Performance Printed Logo High Rise 7/8 Leggings"
+  "Calvin Klein Women's Performance Printed Logo High Rise 7/8 Leggings",
+  "U.S. Polo Assn. 3 Pack Men's Classic Polo Shirt"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4423,6 +4417,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260136594
 }

@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B085DTZQNZ",
-  "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Very, Very Dark",
-  "title_he": "Owala FreeSip בקבוק מים מפלדת אל חלד 24 אונקיות מאוד, מאוד כהה",
-  "price": "$29.97",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "150,035",
-  "rank": 1,
-  "source": "bestsellers",
-  "message_id": 2041,
-  "image": "https://m.media-amazon.com/images/I/718RbhzhVbL._AC_SL1500_.jpg",
-  "variant": 470,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2041,
-   2042
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/18cd3c20-3474-4564-8baa-15f6d8d486ce/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "kitchen/510136",
-  "category_en": "Kitchen Storage & Organization",
-  "category_he": "אחסון וסידור למטבח",
-  "posted_at": "2026-12-09T05:34:16.035886+00:00"
- },
- {
   "asin": "B08HVJQ2YP",
   "title": "Bedsure Pillows Queen Size Set of 2, Bed Pillows for Sleeping",
   "title_he": "כריות מיטה קווין סייז סט של 2, כריות שינה",
@@ -1164,5 +1134,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-10T06:01:37.425120+00:00"
+ },
+ {
+  "asin": "B0DRMGTXYW",
+  "title": "U.S. Polo Assn. 3 Pack Men's Classic Polo Shirt",
+  "title_he": "ארה\"ב Polo Assn. חולצת פולו קלאסית לגברים 3 מארז",
+  "price": "$59.99",
+  "was": "",
+  "discount": "15%",
+  "rating": "4.6",
+  "reviews": "404",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2112,
+  "image": "https://m.media-amazon.com/images/I/714I-gH3LcL._AC_SL1500_.jpg",
+  "variant": 102,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2112,
+   2113
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/896e97ad-0e15-4814-9236-4205484b6ed0.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-10T06:31:19.559258+00:00"
  }
 ]
