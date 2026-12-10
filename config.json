@@ -4947,6 +4947,20 @@
       "over_cap_ok": true,
       "sid": "pick-1210-1005011903292699",
       "not_before": "2026-12-10T18:15:00+00:00"
+    },
+    {
+      "store": "ksp",
+      "id": "518812",
+      "url": "https://ksp.co.il/web/item/518812",
+      "title": "מכונית שטח 4x4 על שלט 1:8 Big Foot מבית HST, אדום",
+      "price": 379,
+      "was": 0,
+      "desc_he": "רכב שטח גדול על שלט בקנה מידה 1:8 עם הנעה 4x4, למשחק מהיר בבית ובחוץ",
+      "note_he": "✅ יבואן רשמי",
+      "image": "https://img.ksp.co.il/item/518812/b_1.jpg",
+      "not_before": "2026-12-10T16:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ksp-518812"
     }
   ],
   "giftbox_alternate": true,
