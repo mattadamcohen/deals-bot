@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0FYHXW4VM",
-  "title": "Columbia Women's Fire Side Reignited Overlay Full Zip",
-  "title_he": "Columbia Women's Fire Side Regnited Overlay Full Zip",
-  "price": "$74.70",
-  "was": "$100.00",
-  "discount": "25%",
-  "rating": "4.5",
-  "reviews": "8",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2039,
-  "image": "https://m.media-amazon.com/images/I/81rsb9duxtL._AC_SL1500_.jpg",
-  "variant": 363,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2039,
-   2040
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/b3d356b6-5f6e-4235-90e0-1dd6e77cf095/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-09T05:16:30.623822+00:00"
- },
- {
   "asin": "B085DTZQNZ",
   "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Very, Very Dark",
   "title_he": "Owala FreeSip בקבוק מים מפלדת אל חלד 24 אונקיות מאוד, מאוד כהה",
@@ -1167,5 +1137,32 @@
   "category_en": "Home storage",
   "category_he": "אחסון לבית",
   "posted_at": "2026-12-10T05:31:05.295483+00:00"
+ },
+ {
+  "asin": "B0GBZFWYC1",
+  "title": "Calvin Klein Women's Performance Printed Logo High Rise 7/8 Leggings",
+  "title_he": "לוגו מודפס לביצועים של קלווין קליין לנשים בגובה 7/8 חותלות",
+  "price": "$19.81",
+  "was": "",
+  "discount": "",
+  "rating": "4.0",
+  "reviews": "20",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2111,
+  "image": "https://m.media-amazon.com/images/I/717WmUVwewL._AC_SL1500_.jpg",
+  "variant": 475,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-10T06:01:37.425120+00:00"
  }
 ]

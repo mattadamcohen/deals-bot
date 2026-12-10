@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-10": 3
+  "2026-12-10": 4
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -195,6 +195,7 @@
   "B0GBZ17YC9": "2026-12-03T20:46:04.591088+00:00",
   "B0GCB2B52D": "2026-11-19T06:34:11.261469+00:00",
   "B0GCC2JV65": "2026-11-30T16:11:24.514188+00:00",
+  "B0GCFWHDM9": "2026-12-10T06:01:37.427605+00:00",
   "B0GCK3VH75": "2026-11-26T06:34:57.598697+00:00",
   "B0GCMKDSJB": "2026-11-27T14:49:08.342463+00:00",
   "B0GCZR3LGK": "2026-11-24T13:01:00.222788+00:00",
@@ -423,6 +424,7 @@
   "calvin klein microfiber pack": "2026-12-07T20:01:09.670264+00:00",
   "calvin klein monogram logo": "2026-12-02T11:16:19.358439+00:00",
   "calvin klein performance logo": "2026-12-03T20:46:04.591094+00:00",
+  "calvin klein performance printed": "2026-12-10T06:01:37.427613+00:00",
   "calvin klein picio monogram": "2026-11-26T20:45:51.242372+00:00",
   "calvin klein slim high": "2026-12-07T17:33:15.643853+00:00",
   "camelbak eddy+ water bottle": "2026-12-04T07:31:07.837392+00:00",
@@ -1974,7 +1976,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 303,
+ "giveaway_last_count": 302,
  "giveaway_last_milestone": 300,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2063,7 +2065,7 @@
  "last_group_at": "2026-12-09T17:09:32.890735+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T16:21:51.904001+00:00",
- "last_post_at": "2026-12-10T05:31:05.296959+00:00",
+ "last_post_at": "2026-12-10T06:01:37.427216+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2090,7 +2092,7 @@
   },
   "2026-12-10": {
    "joined": 2,
-   "left": 0
+   "left": 1
   }
  },
  "next_category": 12,
@@ -3205,7 +3207,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-09-22",
+   "sid": "focus-brand-fashion-2026-12-10-8",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3538,6 +3540,7 @@
   "B0G6RM5G15": "2026-12-06T17:33:01.026435+00:00",
   "B0G75W32MH": "2026-12-02T11:16:19.266762+00:00",
   "B0GBZ1LYGN": "2026-12-03T20:46:04.562492+00:00",
+  "B0GBZFWYC1": "2026-12-10T06:01:37.366530+00:00",
   "B0GCC2JV65": "2026-11-30T16:11:24.490058+00:00",
   "B0GCQT9FL6": "2026-11-27T15:31:22.267965+00:00",
   "B0GD6R7CFJ": "2026-12-09T11:15:58.490563+00:00",
@@ -4130,8 +4133,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/toy storage organizer"
+  "aliexpress/toy storage organizer",
+  "pick"
  ],
  "recent_groups": [
   "home-garden",
@@ -4142,17 +4145,16 @@
   "pc"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "tech",
   "other",
   "kitchen",
   "fashion",
   "tech",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "YOFIDRA 220Bar Brushless High Pressure Car Washer Gun 3 Gear Electric Washing Water Wash Spray Gun For Makita 21V Battery Pin",
   "TECKNET Wireless Mouse, 2.4G Ergonomic Computer Mouse, 2600 DPI, Purple",
   "imarku Magnetic Knife Strip 16 Inch, Acacia Wood Wall Mount Knife Holder",
   "GUESS Carrie Mini Crossbody",
@@ -4163,7 +4165,8 @@
   "Calphalon Brushed 3-Ply Stainless Steel Cookware Set w/Turbo Heat Tech 6Qt Stock Pot with Lid, Induction, Oven Safe 450F, Brushed Stainless Silver",
   "Nautica Men's Quarter-Zip Sweater",
   "Edifier MG300 Computer Sound Bar: Loud Speakers with Deep Bass - Switch RGB Built-in Microphone for Gaming Speakers Wireless Bluetooth 5.3 & USB Adapter PC Sound Bar for Desktop",
-  "TESMAYX For 2025 2026 Tesla Model Y Juniper Model 3 Model YL Door Side Storage Box Door Handle Organizer Tray Travel Accessories"
+  "TESMAYX For 2025 2026 Tesla Model Y Juniper Model 3 Model YL Door Side Storage Box Door Handle Organizer Tray Travel Accessories",
+  "Calvin Klein Women's Performance Printed Logo High Rise 7/8 Leggings"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4420,6 +4423,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136593
+ "since_ali": 1,
+ "tg_offset": 260136594
 }
