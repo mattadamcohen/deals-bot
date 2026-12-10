@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0H5Q6ZYF6",
-  "title": "Edifier G1000 II Bluetooth Gaming Desktop Speakers, White",
-  "title_he": "Edifier G1000 II Bluetooth Gaming רמקולים שולחניים, לבן",
-  "price": "$59.99",
-  "was": "$79.99",
-  "discount": "25%",
-  "rating": "4.5",
-  "reviews": "723",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2100,
-  "image": "https://m.media-amazon.com/images/I/61zLDIEfnzL._AC_SL1500_.jpg",
-  "variant": 394,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2100,
-   2101
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/b6f78198-548d-4c03-ac1a-6b5e9afee49e/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-09T19:31:34.848100+00:00"
- },
- {
   "asin": "B0B69J7QTC",
   "title": "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
   "title_he": "נעלי ספורט גרנד קרוסקורט טרוולר לגברים של Cole Haan",
@@ -1159,5 +1129,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-10T18:31:02.062267+00:00"
+ },
+ {
+  "asin": "ali-1005006863785746",
+  "title": "Fifine Dynamic RGB Gaming Headset with Mic Over-Ear Headphones 7.1 Surround Sound PC PS4 PS5 3 EQ Options Game Movie Music",
+  "title_he": "אוזניות גיימינג Fifine Dynamic RGB עם אוזניות מיקרופון 7.1 סראונד סאונד מחשב PS4 PS5 3 EQ אפשרויות משחק סרט מוזיקה",
+  "price": "$37.49",
+  "was": "$77.30",
+  "discount": "51%",
+  "rating": "98.0%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 2163,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S70761f88647e446088d428e8504ba424U.jpg",
+  "variant": 174,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mlGdWRxncGUYvwUpBGMEaQBBfoy7oSLr7TAvcXYhIOuWyEUpTej5RW0HQOlJBbdNNgyf11skUzm0ICBeA3wabT9BzpmaoVaehBmzaO6lAXWqGvgt9K0wUqILjo6bCeMzqHHRdSTClVaUQs4Av435gbiIvF29dSTgILe16rLtLnhUfZy8KIodtA6hnEUrbrmRiKsKMeihgh165AGCSvIv43yKnIdplf2Z4XzyLnTJA2ukvKTuknMtwIRalOSsT2rKMeVyxNzHzMpe6q1mE1y8F7Y6OcS1CsPoHppDTQykfaOa3d9rDimGCaZ7w6osNy3dyAcqZD5V1dGJ22LA0KQqytXkY3LtZx6FnkLh0rPwtNHFl87awDCBCQNT2nAlvNLfix4Oisym42h9E6Dcm9gSCstbFT8LNHevFdqhmbCKVQFA8Kb8bo4jcznemaDVaTopmbCHevQh8LkqN4y15fgeicnCix9hBA0y8QYwoqvaUl5uudndwDhNHdNFdRzNDxvN0JvSCrewNNX67NfXOMMBRO6DUPkT5P1zuG0AFXNC4sSlScy5oCrsF7BBmfZetd0i2Q9MOCkZ7u2DxLUKMhSg6HifpekH9gIiuDHGc0xgaKzzM5JSX85ML5j8dQ5zEowyaIqRQloGg9RrAnVpb4LClM9gnr8w63BQ34Q2kJVOnJBRXw7FdemZLrJl9RF0G0WC3PIFgQCJkj0X5",
+  "sold": "1,000",
+  "album_ids": [
+   2163,
+   2164
+  ],
+  "coupon": "",
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/234591151/p/1/e/6/t/10301/1100054177225.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/gaming headset",
+  "category_en": "Gaming",
+  "category_he": "גיימינג",
+  "posted_at": "2026-12-10T19:01:33.343944+00:00"
  }
 ]

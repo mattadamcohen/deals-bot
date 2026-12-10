@@ -2,7 +2,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-10": 33
+  "2026-12-10": 34
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -608,6 +608,7 @@
   "fashion mechanical watches business": "2026-11-28T17:31:02.454743+00:00",
   "fermented glass weights with": "2026-11-25T08:30:53.404446+00:00",
   "fidget pad retro classic": "2026-12-08T05:48:08.468008+00:00",
+  "fifine dynamic rgb gaming": "2026-12-10T19:01:33.346494+00:00",
   "fifine rgb gaming headset": "2026-11-24T06:45:46.210184+00:00",
   "fifine usb xlr dynamic": "2026-11-25T05:31:00.423879+00:00",
   "finish power all in": "2026-11-29T19:45:57.969102+00:00",
@@ -1230,8 +1231,6 @@
   "7451033627:2026-12-09": 1
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-01-16",
-  "focus-kitchen-and-home-2026-12-01-21",
   "focus-kitchen-and-home-2026-12-02-11",
   "focus-kitchen-and-home-2026-12-02-16",
   "focus-kitchen-and-home-2026-12-02-21",
@@ -1256,6 +1255,7 @@
   "focus-kitchen-and-home-2026-12-09-21",
   "focus-kitchen-and-home-2026-12-10-11",
   "focus-kitchen-and-home-2026-12-10-16",
+  "focus-kitchen-and-home-2026-12-10-21",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1289,7 +1289,8 @@
   "focus-men-s-brand-fashion-2026-12-09-21",
   "focus-men-s-brand-fashion-2026-12-10-11",
   "focus-men-s-brand-fashion-2026-12-10-12",
-  "focus-men-s-brand-fashion-2026-12-10-18"
+  "focus-men-s-brand-fashion-2026-12-10-18",
+  "focus-men-s-brand-fashion-2026-12-10-21"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2119,7 +2120,7 @@
  "last_group_at": "2026-12-10T17:48:41.881680+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-10T09:04:20.446437+00:00",
- "last_post_at": "2026-12-10T18:31:02.064724+00:00",
+ "last_post_at": "2026-12-10T19:01:33.346213+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3250,14 +3251,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-10-19",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-10-20",
@@ -3269,6 +3262,22 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-10-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-10-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-10-21",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3735,6 +3744,7 @@
   "ali-1005006860959251": "2026-11-24T06:45:46.165980+00:00",
   "ali-1005006860965680": "2026-12-09T14:31:03.877265+00:00",
   "ali-1005006863722805": "2026-11-30T05:46:04.415075+00:00",
+  "ali-1005006863785746": "2026-12-10T19:01:33.307611+00:00",
   "ali-1005006863788773": "2026-11-30T15:30:56.833506+00:00",
   "ali-1005006863903100": "2026-11-16T08:01:44.254640+00:00",
   "ali-1005006904438915": "2026-11-18T08:31:39.200481+00:00",
@@ -4221,10 +4231,10 @@
   "ksp-518812": "2026-12-10T16:01:04.275954+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/kitchen gadgets",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/gaming headset"
  ],
  "recent_groups": [
   "videogames",
@@ -4235,17 +4245,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "other",
   "pets",
   "tech",
   "kitchen",
   "fashion",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Dickies Mens Original 874\u00ae Work Pants",
   "Ariel \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea \u05d2'\u05dc \u05dc\u05db\u05d1\u05d9\u05e1\u05d4 \u05d1\u05e0\u05d9\u05d7\u05d5\u05d7 \u05d4\u05e8\u05d9\u05dd, 100 \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea",
   "12Pcs/Set Mini Multi-Function Magnetic Precision Screwdriver Set for Apple iPhone 7 Samsung HTC Phone Tablet PC Repairing Tools",
   "2/8pcs Self-Squeezing Desktop Mops Handheld Sponge Mop for Home Bathroom Kitchen Foldable Tabletop Scrubber Mini Cleaning Tools",
@@ -4256,7 +4265,8 @@
   "Wall Mount for TP-Link Deco WiFi 7 & 6E Mesh Router, 3-Pack",
   "Handmade Rattan Bread Proofing Basket Natural Fermentation Sourdough Banneton Bread Basket Dough Rattan Wicker Baking Bowl",
   "Tommy Hilfiger Men's Lightweight Waterproof Regatta Bomber Jacket",
-  "Fabric Stain Remover Spray Dust Bleached Decontamination Treater Spray Effective Yellow Stains Removal for Laundry and Shoes"
+  "Fabric Stain Remover Spray Dust Bleached Decontamination Treater Spray Effective Yellow Stains Removal for Laundry and Shoes",
+  "Fifine Dynamic RGB Gaming Headset with Mic Over-Ear Headphones 7.1 Surround Sound PC PS4 PS5 3 EQ Options Game Movie Music"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4519,6 +4529,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136604
 }
