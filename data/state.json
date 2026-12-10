@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-10": 26
+  "2026-12-10": 27
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1179,6 +1179,7 @@
   "wrangler relaxed fit stretch": "2026-11-25T14:45:47.411234+00:00",
   "wrangler retro slim fit": "2026-12-10T07:31:16.016401+00:00",
   "wurkkos cl lumens rechargeable": "2026-11-25T08:46:11.904580+00:00",
+  "x big foot hst": "2026-12-10T16:01:04.376202+00:00",
   "x pocket binoculars compact": "2026-11-15T05:46:42.527903+00:00",
   "xiaomi air fryer essential": "2026-12-01T14:01:02.411816+00:00",
   "xiaomi mijia automatic soap": "2026-11-21T10:01:04.487802+00:00",
@@ -1218,7 +1219,6 @@
   "7451033627:2026-12-09": 1
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-01-11",
   "focus-kitchen-and-home-2026-12-01-16",
   "focus-kitchen-and-home-2026-12-01-21",
   "focus-kitchen-and-home-2026-12-02-11",
@@ -1277,7 +1277,8 @@
   "focus-men-s-brand-fashion-2026-12-09-18",
   "focus-men-s-brand-fashion-2026-12-09-21",
   "focus-men-s-brand-fashion-2026-12-10-11",
-  "focus-men-s-brand-fashion-2026-12-10-12"
+  "focus-men-s-brand-fashion-2026-12-10-12",
+  "focus-men-s-brand-fashion-2026-12-10-18"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2105,7 +2106,7 @@
  "last_group_at": "2026-12-10T10:04:23.317694+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-10T09:04:20.446437+00:00",
- "last_post_at": "2026-12-10T15:30:58.913640+00:00",
+ "last_post_at": "2026-12-10T16:01:04.375893+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3244,20 +3245,6 @@
    "url": "https://s.click.aliexpress.com/e/_c4dPyKWl"
   },
   {
-   "desc_he": "\u05e8\u05db\u05d1 \u05e9\u05d8\u05d7 \u05d2\u05d3\u05d5\u05dc \u05e2\u05dc \u05e9\u05dc\u05d8 \u05d1\u05e7\u05e0\u05d4 \u05de\u05d9\u05d3\u05d4 1:8 \u05e2\u05dd \u05d4\u05e0\u05e2\u05d4 4x4, \u05dc\u05de\u05e9\u05d7\u05e7 \u05de\u05d4\u05d9\u05e8 \u05d1\u05d1\u05d9\u05ea \u05d5\u05d1\u05d7\u05d5\u05e5",
-   "id": "518812",
-   "image": "https://img.ksp.co.il/item/518812/b_1.jpg",
-   "not_before": "2026-12-10T16:00:00+00:00",
-   "note_he": "\u2705 \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9",
-   "over_cap_ok": true,
-   "price": 379,
-   "sid": "pick-ksp-518812",
-   "store": "ksp",
-   "title": "\u05de\u05db\u05d5\u05e0\u05d9\u05ea \u05e9\u05d8\u05d7 4x4 \u05e2\u05dc \u05e9\u05dc\u05d8 1:8 Big Foot \u05de\u05d1\u05d9\u05ea HST, \u05d0\u05d3\u05d5\u05dd",
-   "url": "https://ksp.co.il/web/item/518812",
-   "was": 0
-  },
-  {
    "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
@@ -3278,6 +3265,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-10-17",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-10-18",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4218,10 +4213,11 @@
   "ksp-510801": "2026-12-06T07:30:52.301661+00:00",
   "ksp-512873": "2026-12-06T15:30:46.680525+00:00",
   "ksp-515724": "2026-12-04T14:30:57.399581+00:00",
-  "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
+  "ksp-516379": "2026-12-03T15:01:04.024593+00:00",
+  "ksp-518812": "2026-12-10T16:01:04.275954+00:00"
  },
  "recent_categories": [
-  "aliexpress/precision screwdriver set",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -4235,17 +4231,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "home",
   "fashion",
   "other",
   "home",
   "kitchen",
   "fashion",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "68 in 1 Electric Screwdriver Set 5 Torque Settings Precision Power Tool Magnetic Screw Driver Bits for iPhone Glasses Watch PC",
   "Carhartt Men's Iconic K288 Logo Sweatshirt",
   "TakTark 3.2 Inch Wireless Video Baby Monitor With Lullabies Auto Night Vision Two Way Intercom Temperature Monitoring Babysitter",
   "210D Garden Egg Chair Cover, Wicker Egg-Shaped Swing Chair Cover, Waterproof, UV-Resistant, Durable Outdoor Chair Cover",
@@ -4256,7 +4251,8 @@
   "12Pcs/Set Mini Multi-Function Magnetic Precision Screwdriver Set for Apple iPhone 7 Samsung HTC Phone Tablet PC Repairing Tools",
   "2/8pcs Self-Squeezing Desktop Mops Handheld Sponge Mop for Home Bathroom Kitchen Foldable Tabletop Scrubber Mini Cleaning Tools",
   "Levi's Women's Superlow Loose Jeans",
-  "LED Pixel Display 64x64 RGB LED Matrix Panel Programmable Pixel Art Display with Bluetooth APP Control Creative Pixel Screen"
+  "LED Pixel Display 64x64 RGB LED Matrix Panel Programmable Pixel Art Display with Bluetooth APP Control Creative Pixel Screen",
+  "\u05de\u05db\u05d5\u05e0\u05d9\u05ea \u05e9\u05d8\u05d7 4x4 \u05e2\u05dc \u05e9\u05dc\u05d8 1:8 Big Foot \u05de\u05d1\u05d9\u05ea HST, \u05d0\u05d3\u05d5\u05dd"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4519,6 +4515,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260136602
 }
