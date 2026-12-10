@@ -2,7 +2,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-10": 32
+  "2026-12-10": 33
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -601,6 +601,7 @@
   "extendable magnetic flashlight magnet": "2026-12-01T19:45:48.371269+00:00",
   "extra virgin olive oil": "2026-11-21T08:30:46.232481+00:00",
   "ezviz rs pro": "2026-12-03T16:31:01.299638+00:00",
+  "fabric stain remover spray": "2026-12-10T18:31:02.065244+00:00",
   "fantech nova ii wgp": "2026-11-25T06:30:59.286417+00:00",
   "fantech nova iid wgp": "2026-12-02T10:46:04.532387+00:00",
   "farberware bamboo cutting board": "2026-12-09T17:09:32.785842+00:00",
@@ -2016,7 +2017,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 307,
+ "giveaway_last_count": 308,
  "giveaway_last_milestone": 300,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2098,7 +2099,8 @@
   "624743180",
   "1753871679",
   "6394735022",
-  "353818875"
+  "353818875",
+  "1350252278"
  ],
  "group_idx": 1,
  "group_sent": {
@@ -2117,7 +2119,7 @@
  "last_group_at": "2026-12-10T17:48:41.881680+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-10T09:04:20.446437+00:00",
- "last_post_at": "2026-12-10T18:01:36.447542+00:00",
+ "last_post_at": "2026-12-10T18:31:02.064724+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2143,7 +2145,7 @@
    "left": 5
   },
   "2026-12-10": {
-   "joined": 8,
+   "joined": 9,
    "left": 2
   }
  },
@@ -3247,15 +3249,6 @@
  },
  "pick_queue": [
   {
-   "alt": [],
-   "id": "1005011903292699",
-   "not_before": "2026-12-10T18:15:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1210-1005011903292699",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c4dPyKWl"
-  },
-  {
    "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
@@ -4052,6 +4045,7 @@
   "ali-1005011875665074": "2026-11-27T07:15:48.451699+00:00",
   "ali-1005011891908925": "2026-11-23T16:15:54.598844+00:00",
   "ali-1005011894393698": "2026-11-28T15:15:52.612856+00:00",
+  "ali-1005011903292699": "2026-12-10T18:31:01.997655+00:00",
   "ali-1005011904255432": "2026-11-20T08:00:54.303809+00:00",
   "ali-1005011905609527": "2026-11-20T16:01:03.750781+00:00",
   "ali-1005011939901900": "2026-12-08T15:32:27.822342+00:00",
@@ -4227,9 +4221,9 @@
   "ksp-518812": "2026-12-10T16:01:04.275954+00:00"
  },
  "recent_categories": [
-  "aliexpress/dog toys",
   "pick",
   "aliexpress/kitchen gadgets",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -4241,17 +4235,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kitchen",
   "fashion",
   "tech",
   "other",
   "pets",
   "tech",
   "kitchen",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "Projector Flashlight for Kids 10 Cards 80 Patterns Bedtime Toys Cartoon Light Educational Toy Gift for Toddler Boys Girls",
   "Dickies Mens Original 874\u00ae Work Pants",
   "Ariel \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea \u05d2'\u05dc \u05dc\u05db\u05d1\u05d9\u05e1\u05d4 \u05d1\u05e0\u05d9\u05d7\u05d5\u05d7 \u05d4\u05e8\u05d9\u05dd, 100 \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea",
   "12Pcs/Set Mini Multi-Function Magnetic Precision Screwdriver Set for Apple iPhone 7 Samsung HTC Phone Tablet PC Repairing Tools",
@@ -4262,7 +4255,8 @@
   "1pc Felt Pet Toy Box, Dog Toy Box, Storage Basket Chest Organizer For Organizing Pet Toys, Blankets, Leashes And Food",
   "Wall Mount for TP-Link Deco WiFi 7 & 6E Mesh Router, 3-Pack",
   "Handmade Rattan Bread Proofing Basket Natural Fermentation Sourdough Banneton Bread Basket Dough Rattan Wicker Baking Bowl",
-  "Tommy Hilfiger Men's Lightweight Waterproof Regatta Bomber Jacket"
+  "Tommy Hilfiger Men's Lightweight Waterproof Regatta Bomber Jacket",
+  "Fabric Stain Remover Spray Dust Bleached Decontamination Treater Spray Effective Yellow Stains Removal for Laundry and Shoes"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4526,5 +4520,5 @@
   "shot-1121-8"
  ],
  "since_ali": 1,
- "tg_offset": 260136603
+ "tg_offset": 260136604
 }
