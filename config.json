@@ -836,7 +836,7 @@
   "harvest_target": 25,
   "harvest_extra_lists": 3,
   "max_price_usd": 75,
-  "aliexpress_every": 3,
+  "aliexpress_every": 2,
   "ali_min_sold": 1000,
   "ali_min_rating_pct": 93,
   "ali_queries": [
