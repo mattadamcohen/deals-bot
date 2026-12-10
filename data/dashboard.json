@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-09T19:45:12.761403+00:00",
+ "generated_at": "2026-12-10T05:33:02.127470+00:00",
  "telegram": {
-  "subscribers": 299,
+  "subscribers": 303,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -38,19 +38,23 @@
    {
     "date": "2026-12-09",
     "subs": 299
+   },
+   {
+    "date": "2026-12-10",
+    "subs": 303
    }
   ],
-  "giveaway_entries": 1,
+  "giveaway_entries": 2,
   "entries_by_day": [
    [
     "2026-12-09",
-    1
+    2
    ]
   ],
   "entries_via": {
-   "bot": 1
+   "bot": 2
   },
-  "referral_links": 9,
+  "referral_links": 10,
   "referral_joins": 0,
   "winner_chosen": false
  },
@@ -182,7 +186,7 @@
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 275,
+  "followers": 276,
   "posts": 93
  },
  "aliexpress": {
