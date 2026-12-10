@@ -926,7 +926,7 @@ def ali_pick(state):
     tried = 0
     avoid = recent_themes(state)
     fresh = [x for x in queries if theme_of(None, x.get("en"), x.get("q")) not in avoid] or queries
-    picks = random.choices(fresh, weights=[x.get("weight", 1) for x in fresh], k=min(4, len(fresh)))
+    picks = random.choices(fresh, weights=[x.get("weight", 1) for x in fresh], k=min(CONFIG.get("ali_searches", 4), len(fresh)))
     if arg("keyword"):  # targeted: e.g. --keyword "baseus security b1"
         kw = arg("keyword").lower()
         picks = [{"q": arg("keyword"), "require": arg("require", kw).lower(), "en": arg("category-en", "Top picks"), "he": arg("category-he", "בחירות שלנו")}]
@@ -968,7 +968,7 @@ def ali_pick(state):
         random.shuffle(good)
         good.sort(key=lambda p: -int(p.get("lastest_volume") or 0) * (1 + min(money(p.get("discount")), 60) / 100)
                   * (1.5 if p.get("product_video_url") else 1))
-        for p in good[:15]:
+        for p in good[:CONFIG.get("ali_scan", 15)]:
             pid = f"ali-{p['product_id']}"
             fam = title_family(p.get("product_title"))
             if state["posted"].get(pid) or (fam and is_recent(state.get("families", {}).get(fam, ""), CONFIG["repost_after_days"])):
