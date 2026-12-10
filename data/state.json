@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-10": 13
+  "2026-12-10": 14
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -806,6 +806,7 @@
   "matte cocktail shaker set": "2026-12-05T16:45:57.822748+00:00",
   "mayjam set essential oils": "2026-11-24T15:45:53.336470+00:00",
   "mchose v pro headset": "2026-11-27T16:45:50.397401+00:00",
+  "medics care mc-": "2026-12-10T10:31:35.422569+00:00",
   "medicube collagen jelly cream": "2026-11-21T12:30:52.972419+00:00",
   "medicube facial cleanser zero": "2026-11-21T09:34:00.657943+00:00",
   "medicube nad egf firming": "2026-11-30T16:11:24.514195+00:00",
@@ -2077,7 +2078,7 @@
  "last_group_at": "2026-12-10T10:04:23.317694+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-10T09:04:20.446437+00:00",
- "last_post_at": "2026-12-10T10:04:23.316868+00:00",
+ "last_post_at": "2026-12-10T10:31:35.422127+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3216,28 +3217,6 @@
    "url": "https://s.click.aliexpress.com/e/_c3uYcgTL"
   },
   {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-10-10",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "desc_he": "\u05de\u05d5\u05e9\u05d1 \u05e2\u05d9\u05e1\u05d5\u05d9 \u05dc\u05db\u05d9\u05e1\u05d0 \u05d1\u05d1\u05d9\u05ea \u05d0\u05d5 \u05d1\u05de\u05e9\u05e8\u05d3: \u05e9\u05d9\u05d0\u05e6\u05d5, \u05e8\u05d8\u05d8, \u05d7\u05d9\u05de\u05d5\u05dd \u05d0\u05d9\u05e0\u05e4\u05e8\u05d0 \u05d0\u05d3\u05d5\u05dd \u05d5\u05db\u05e8\u05d9\u05d5\u05ea \u05d0\u05d5\u05d5\u05d9\u05e8 \u05d1\u05d2\u05d1 \u05d5\u05d1\u05de\u05d5\u05e9\u05d1, \u05e2\u05dd \u05e9\u05dc\u05d8 \u05d5\u05d8\u05d9\u05d9\u05de\u05e8",
-   "id": "355823",
-   "image": "https://img.ksp.co.il/item/355823/b_17.jpg",
-   "not_before": "2026-12-10T10:30:00+00:00",
-   "note_he": "\ud83d\ude9a \u05de\u05e9\u05dc\u05d5\u05d7 \u05d7\u05d9\u05e0\u05dd \u05e2\u05d3 \u05d4\u05d1\u05d9\u05ea \u00b7 \ud83c\udf9f\ufe0f \u20aa50 \u05d4\u05e0\u05d7\u05d4 \u05d1\u05e7\u05d5\u05e4\u05d5\u05df \u05d7\u05d1\u05e8\u05d9 KSP \u05d1\u05e8\u05db\u05d9\u05e9\u05d4 \u05de\u05e2\u05dc \u20aa499",
-   "over_cap_ok": true,
-   "price": 1080,
-   "sid": "pick-ksp-355823",
-   "store": "ksp",
-   "title": "\u05de\u05d5\u05e9\u05d1 \u05e2\u05d9\u05e1\u05d5\u05d9 \u05e9\u05d9\u05d0\u05e6\u05d5 \u05e2\u05dd \u05db\u05e8\u05d9\u05d5\u05ea \u05d0\u05d5\u05d5\u05d9\u05e8 Medics Care MC-2309",
-   "url": "https://ksp.co.il/web/item/355823",
-   "was": 0
-  },
-  {
    "desc_he": "\u05de\u05d0\u05e8\u05d6 50x2 \u05e9\u05dc \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea Ariel All in 1, \u05d9\u05d5\u05e6\u05d0 \u20aa0.99 \u05dc\u05e7\u05e4\u05e1\u05d5\u05dc\u05d4. \u05e0\u05de\u05db\u05e8\u05d5 1,000+",
    "id": "446557",
    "image": "https://img.ksp.co.il/item/446557/b_1.jpg",
@@ -4182,6 +4161,7 @@
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00",
   "ksp-283076": "2026-12-06T08:00:58.437462+00:00",
   "ksp-332367": "2026-12-07T16:30:48.829579+00:00",
+  "ksp-355823": "2026-12-10T10:31:35.382990+00:00",
   "ksp-378011": "2026-12-06T15:15:46.012353+00:00",
   "ksp-386596": "2026-12-03T13:31:00.786570+00:00",
   "ksp-387729": "2026-12-06T07:01:09.156668+00:00",
@@ -4212,10 +4192,10 @@
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00"
  },
  "recent_categories": [
-  "pick",
   "home-garden",
   "fashion",
-  "aliexpress/wifi security camera outdoor"
+  "aliexpress/wifi security camera outdoor",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -4227,16 +4207,15 @@
  ],
  "recent_themes": [
   "fashion",
-  "fashion",
   "other",
   "other",
   "kids",
   "home",
   "fashion",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Nautica Men's Quarter-Zip Sweater",
   "Edifier MG300 Computer Sound Bar: Loud Speakers with Deep Bass - Switch RGB Built-in Microphone for Gaming Speakers Wireless Bluetooth 5.3 & USB Adapter PC Sound Bar for Desktop",
   "TESMAYX For 2025 2026 Tesla Model Y Juniper Model 3 Model YL Door Side Storage Box Door Handle Organizer Tray Travel Accessories",
   "Calvin Klein Women's Performance Printed Logo High Rise 7/8 Leggings",
@@ -4247,7 +4226,8 @@
   "Kids Shoulder Pad Interior Car Seat Belt Chest Cushion Universal Safety Car Seat Shoulder Protector Pillow Pads for Kids Women",
   "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean",
   "EverFoams Women's Fuzzy Slippers Warm Cozy Memory Foam Indoor House Shoes",
-  "4K 8MP WiFi Surveillance Camera, Dual Lens, 4X Digital Zoom, AI Human Detect, ONVIF, Outdoor Security PTZ IP Cameras"
+  "4K 8MP WiFi Surveillance Camera, Dual Lens, 4X Digital Zoom, AI Human Detect, ONVIF, Outdoor Security PTZ IP Cameras",
+  "\u05de\u05d5\u05e9\u05d1 \u05e2\u05d9\u05e1\u05d5\u05d9 \u05e9\u05d9\u05d0\u05e6\u05d5 \u05e2\u05dd \u05db\u05e8\u05d9\u05d5\u05ea \u05d0\u05d5\u05d5\u05d9\u05e8 Medics Care MC-2309"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4506,6 +4486,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136596
 }
