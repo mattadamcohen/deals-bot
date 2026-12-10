@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0GWH4P77C",
-  "title": "Herschel Unisex City Backpack, Huckleberry Diamond, Standard - 16L",
-  "title_he": "תיק גב עירוני לשני המינים הרשל, יהלום האקלברי, סטנדרטי - 16 ליטר",
-  "price": "$57.94",
-  "was": "$80.00",
-  "discount": "28%",
-  "rating": "4.4",
-  "reviews": "72",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2033,
-  "image": "https://m.media-amazon.com/images/I/71BbTMpfddL._AC_SL1500_.jpg",
-  "variant": 131,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2033,
-   2034
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/38a464ca-957c-48e6-a1b5-f844365b1482/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-08T20:31:56.298432+00:00"
- },
- {
   "asin": "B0B6B6GD4G",
   "title": "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
   "title_he": "נעלי ספורט גרנד קרוסקורט טרוולר לגברים של Cole Haan",
@@ -1173,5 +1143,32 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-09T20:16:36.887756+00:00"
+ },
+ {
+  "asin": "B0846KLSD9",
+  "title": "Nautica Men's Quarter-Zip Sweater",
+  "title_he": "סוודר עם רבע רוכסן לגברים של Nautica",
+  "price": "$35.82",
+  "was": "",
+  "discount": "",
+  "rating": "4.4",
+  "reviews": "5,286",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2107,
+  "image": "https://m.media-amazon.com/images/I/81JcMGIfcWL._AC_SL1500_.jpg",
+  "variant": 293,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-10T05:02:01.770848+00:00"
  }
 ]

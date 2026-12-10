@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-09": 37
+  "2026-12-10": 1
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -21,7 +21,7 @@
   "B07YXLS1JR": "2026-12-04T05:01:21.334726+00:00",
   "B07YXMPW1M": "2026-12-05T18:01:24.496068+00:00",
   "B081JXF75T": "2026-12-09T07:01:25.333631+00:00",
-  "B0846KM4RB": "2026-12-05T20:01:22.940229+00:00",
+  "B0846KM4RB": "2026-12-10T05:02:01.773412+00:00",
   "B089FH359Q": "2026-12-02T18:16:53.947573+00:00",
   "B089GYBVSF": "2026-12-03T20:31:01.336686+00:00",
   "B08HGTC7B1": "2026-12-01T12:46:25.527859+00:00",
@@ -830,7 +830,7 @@
   "nautica basic crew neck": "2026-11-29T07:01:33.782562+00:00",
   "nautica bifold leather wallet": "2026-12-07T13:16:53.768410+00:00",
   "nautica lightweight sailing jacket": "2026-12-04T12:31:20.820540+00:00",
-  "nautica quarter-zip sweater": "2026-12-05T20:01:22.940250+00:00",
+  "nautica quarter-zip sweater": "2026-12-10T05:02:01.773419+00:00",
   "needoh cloud pleaser slow": "2026-11-22T16:16:26.968771+00:00",
   "needoh fuzz ball smile": "2026-12-07T10:06:34.344416+00:00",
   "needoh halloween christmas squeeze": "2026-11-24T08:02:05.266202+00:00",
@@ -2060,7 +2060,7 @@
  "last_group_at": "2026-12-09T17:09:32.890735+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-09T16:21:51.904001+00:00",
- "last_post_at": "2026-12-09T20:16:36.889346+00:00",
+ "last_post_at": "2026-12-10T05:02:01.773007+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3200,14 +3200,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-09-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-09-20",
@@ -3310,6 +3302,7 @@
   "B082PN4X5J": "2026-11-19T06:34:11.167876+00:00",
   "B083JHCCV2": "2026-11-22T09:15:55.313274+00:00",
   "B0846KKHK2": "2026-11-18T19:04:42.905275+00:00",
+  "B0846KLSD9": "2026-12-10T05:02:01.743038+00:00",
   "B0846L1432": "2026-12-05T20:01:22.871464+00:00",
   "B085DTZQNZ": "2026-12-09T05:34:15.989354+00:00",
   "B085DV8T75": "2026-12-01T16:34:17.940342+00:00",
@@ -4152,17 +4145,16 @@
   "pc"
  ],
  "recent_themes": [
-  "tech",
   "kitchen",
   "other",
   "kids",
   "fashion",
   "tech",
   "other",
-  "kitchen"
+  "kitchen",
+  "fashion"
  ],
  "recent_titles": [
-  "Phoenix A2 Massage Gun Muscle Relaxation Deep Tissue Massager Dynamic Vibrator Back Portable Handheld Display Fascia Gun Massage",
   "Marvel Legends Spiderman Ankle Socks for Boys, Toddler Grip Socks, 10-Pack",
   "10/50pcs Self-Adhesive Hook Strong Adhesive Picture Frame Nails Hooks Transparent Seamless Wall Hangers Hanging Clock",
   "YOFIDRA 220Bar Brushless High Pressure Car Washer Gun 3 Gear Electric Washing Water Wash Spray Gun For Makita 21V Battery Pin",
@@ -4173,7 +4165,8 @@
   "Ray-Ban womens Rb3747 Round Sunglasses",
   "Edifier G1000 II Bluetooth Gaming Desktop Speakers, White",
   "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
-  "Calphalon Brushed 3-Ply Stainless Steel Cookware Set w/Turbo Heat Tech 6Qt Stock Pot with Lid, Induction, Oven Safe 450F, Brushed Stainless Silver"
+  "Calphalon Brushed 3-Ply Stainless Steel Cookware Set w/Turbo Heat Tech 6Qt Stock Pot with Lid, Induction, Oven Safe 450F, Brushed Stainless Silver",
+  "Nautica Men's Quarter-Zip Sweater"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4430,6 +4423,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 4,
+ "since_ali": 5,
  "tg_offset": 260136593
 }
