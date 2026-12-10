@@ -1,7 +1,7 @@
 {
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "day_counts": {
-  "2026-12-10": 28
+  "2026-12-10": 29
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -241,6 +241,7 @@
   "B0GZ4X49K9": "2026-12-01T07:01:48.640790+00:00",
   "B0GZ4ZDWSC": "2026-12-01T15:01:31.462592+00:00",
   "B0GZ4ZGGS9": "2026-12-05T19:46:20.420243+00:00",
+  "B0GZHH3JJ9": "2026-12-10T16:47:52.584207+00:00",
   "B0GZWX5GNW": "2026-12-08T06:31:15.043037+00:00",
   "B0GZWZ5T1Z": "2026-12-02T07:16:41.815652+00:00",
   "B0H1PZ86FB": "2026-12-07T06:01:08.222150+00:00",
@@ -1160,6 +1161,7 @@
   "w high temperature steam": "2026-11-21T09:00:55.308910+00:00",
   "w turbo fast charger": "2026-12-04T13:01:03.881155+00:00",
   "wall climbing gecko toy": "2026-11-21T18:31:42.636113+00:00",
+  "wall mount for tp-link": "2026-12-10T16:47:52.584212+00:00",
   "warm cold fskincare cervejeira": "2026-11-20T06:00:51.735589+00:00",
   "warming mat for food": "2026-11-22T10:49:03.022909+00:00",
   "watch with second hand": "2026-11-29T14:31:08.775016+00:00",
@@ -2107,7 +2109,7 @@
  "last_group_at": "2026-12-10T10:04:23.317694+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-10T09:04:20.446437+00:00",
- "last_post_at": "2026-12-10T16:16:16.743710+00:00",
+ "last_post_at": "2026-12-10T16:47:52.583830+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3247,14 +3249,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-10-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-10-16",
@@ -3638,6 +3632,7 @@
   "B0GWH4P77C": "2026-12-08T20:31:56.205815+00:00",
   "B0GWRR3V9R": "2026-12-05T17:01:05.913081+00:00",
   "B0GYRPLKQ9": "2026-11-22T09:45:59.050772+00:00",
+  "B0GYXS1BPX": "2026-12-10T16:47:52.565029+00:00",
   "B0GZ4PN8BP": "2026-11-29T15:46:11.502597+00:00",
   "B0GZWXCKHQ": "2026-12-08T06:31:14.940676+00:00",
   "B0GZWZH2L8": "2026-11-23T06:00:58.822817+00:00",
@@ -4221,8 +4216,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/dog toys"
+  "aliexpress/dog toys",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -4233,17 +4228,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "home",
   "kitchen",
   "fashion",
   "tech",
   "other",
-  "pets"
+  "pets",
+  "tech"
  ],
  "recent_titles": [
-  "TakTark 3.2 Inch Wireless Video Baby Monitor With Lullabies Auto Night Vision Two Way Intercom Temperature Monitoring Babysitter",
   "210D Garden Egg Chair Cover, Wicker Egg-Shaped Swing Chair Cover, Waterproof, UV-Resistant, Durable Outdoor Chair Cover",
   "Clarks Mens Tilden",
   "Projector Flashlight for Kids 10 Cards 80 Patterns Bedtime Toys Cartoon Light Educational Toy Gift for Toddler Boys Girls",
@@ -4254,7 +4248,8 @@
   "Levi's Women's Superlow Loose Jeans",
   "LED Pixel Display 64x64 RGB LED Matrix Panel Programmable Pixel Art Display with Bluetooth APP Control Creative Pixel Screen",
   "\u05de\u05db\u05d5\u05e0\u05d9\u05ea \u05e9\u05d8\u05d7 4x4 \u05e2\u05dc \u05e9\u05dc\u05d8 1:8 Big Foot \u05de\u05d1\u05d9\u05ea HST, \u05d0\u05d3\u05d5\u05dd",
-  "1pc Felt Pet Toy Box, Dog Toy Box, Storage Basket Chest Organizer For Organizing Pet Toys, Blankets, Leashes And Food"
+  "1pc Felt Pet Toy Box, Dog Toy Box, Storage Basket Chest Organizer For Organizing Pet Toys, Blankets, Leashes And Food",
+  "Wall Mount for TP-Link Deco WiFi 7 & 6E Mesh Router, 3-Pack"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4517,6 +4512,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136602
 }

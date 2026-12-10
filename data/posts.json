@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0GQ4GPC6M",
-  "title": "imarku Magnetic Knife Strip 16 Inch, Acacia Wood Wall Mount Knife Holder",
-  "title_he": "imarku רצועת סכינים מגנטית 16 אינץ', מחזיק סכין לקיר מעץ שיטה",
-  "price": "$39.99",
-  "was": "",
-  "discount": "5%",
-  "rating": "4.6",
-  "reviews": "102",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2088,
-  "image": "https://m.media-amazon.com/images/I/61oMXu0A6RL._AC_SL1254_.jpg",
-  "variant": 889,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2088,
-   2089
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/ae1ae986-0300-4948-8067-3114f8bff2f2.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-09T16:46:29.637204+00:00"
- },
- {
   "asin": "B0B4KSWGWX",
   "title": "Farberware Bamboo Cutting Board Set, 4-Piece, Reversible",
   "title_he": "סט קרש חיתוך במבוק Farberware",
@@ -1156,5 +1126,35 @@
   "category_en": "Pets",
   "category_he": "לחיות מחמד",
   "posted_at": "2026-12-10T16:16:16.741175+00:00"
+ },
+ {
+  "asin": "B0GYXS1BPX",
+  "title": "Wall Mount for TP-Link Deco WiFi 7 & 6E Mesh Router, 3-Pack",
+  "title_he": "מתקן קיר עבור נתב TP-Link Deco WiFi 7 & 6E Mesh, 3-Pack",
+  "price": "$30.99",
+  "was": "",
+  "discount": "",
+  "rating": "4.7",
+  "reviews": "179",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2151,
+  "image": "https://m.media-amazon.com/images/I/61Diey-775L._AC_SL1500_.jpg",
+  "variant": 96,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2151,
+   2152
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/1928b6b1-1b82-446b-aa99-3382c087a7d9/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-10T16:47:52.582116+00:00"
  }
 ]
