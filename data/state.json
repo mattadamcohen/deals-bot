@@ -2,7 +2,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-10": 31
+  "2026-12-10": 32
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -35,6 +35,7 @@
   "B09QT4DRMB": "2026-11-26T15:01:28.855389+00:00",
   "B09S19H7SP": "2026-12-04T07:05:39.881595+00:00",
   "B09SXLKFPH": "2026-12-06T16:03:20.019685+00:00",
+  "B09VNTLBCT": "2026-12-10T18:01:36.448012+00:00",
   "B09X1VJFF2": "2026-11-27T12:31:05.417582+00:00",
   "B09X21BH3P": "2026-12-02T08:16:46.550102+00:00",
   "B09XB4SHTB": "2026-11-26T06:01:06.279002+00:00",
@@ -1096,6 +1097,7 @@
   "tommy hilfiger classic zip": "2026-12-06T16:03:20.019692+00:00",
   "tommy hilfiger down alternative": "2026-12-01T20:16:07.802317+00:00",
   "tommy hilfiger leather orson": "2026-12-08T18:01:41.675474+00:00",
+  "tommy hilfiger lightweight waterproof": "2026-12-10T18:01:36.448020+00:00",
   "tommy hilfiger long sleeve": "2026-12-06T06:39:06.530272+00:00",
   "tommy hilfiger puffer jacket": "2026-12-08T18:31:39.124791+00:00",
   "tommy hilfiger slim fit": "2026-12-07T17:33:15.599508+00:00",
@@ -2014,7 +2016,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 306,
+ "giveaway_last_count": 307,
  "giveaway_last_milestone": 300,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2095,7 +2097,8 @@
   "383769352",
   "624743180",
   "1753871679",
-  "6394735022"
+  "6394735022",
+  "353818875"
  ],
  "group_idx": 1,
  "group_sent": {
@@ -2114,7 +2117,7 @@
  "last_group_at": "2026-12-10T17:48:41.881680+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-10T09:04:20.446437+00:00",
- "last_post_at": "2026-12-10T17:48:41.880895+00:00",
+ "last_post_at": "2026-12-10T18:01:36.447542+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2140,7 +2143,7 @@
    "left": 5
   },
   "2026-12-10": {
-   "joined": 7,
+   "joined": 8,
    "left": 2
   }
  },
@@ -3254,9 +3257,9 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-10-16",
+   "sid": "focus-2026-12-10-19",
    "store": "amazon_focus",
    "url": "focus"
   },
@@ -3264,23 +3267,15 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-10-17",
+   "sid": "focus-brand-fashion-2026-12-10-20",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
+   "id": "Brand tech",
    "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-10-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-10-19",
+   "sid": "focus-brand-tech-2026-12-10-20",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3617,6 +3612,7 @@
   "B0FYMN9QWG": "2026-11-23T06:15:47.029993+00:00",
   "B0FZP925SD": "2026-12-09T08:16:17.267625+00:00",
   "B0G1VBDXYF": "2026-11-30T12:05:04.265542+00:00",
+  "B0G1ZGW9PV": "2026-12-10T18:01:36.424816+00:00",
   "B0G2QPHF9Z": "2026-12-05T17:30:56.293269+00:00",
   "B0G545MLV3": "2026-11-23T10:15:54.971116+00:00",
   "B0G5S4Z7GX": "2026-11-27T14:01:09.249569+00:00",
@@ -4231,10 +4227,10 @@
   "ksp-518812": "2026-12-10T16:01:04.275954+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/dog toys",
   "pick",
-  "aliexpress/kitchen gadgets"
+  "aliexpress/kitchen gadgets",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -4245,17 +4241,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "home",
   "kitchen",
   "fashion",
   "tech",
   "other",
   "pets",
   "tech",
-  "kitchen"
+  "kitchen",
+  "fashion"
  ],
  "recent_titles": [
-  "Clarks Mens Tilden",
   "Projector Flashlight for Kids 10 Cards 80 Patterns Bedtime Toys Cartoon Light Educational Toy Gift for Toddler Boys Girls",
   "Dickies Mens Original 874\u00ae Work Pants",
   "Ariel \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea \u05d2'\u05dc \u05dc\u05db\u05d1\u05d9\u05e1\u05d4 \u05d1\u05e0\u05d9\u05d7\u05d5\u05d7 \u05d4\u05e8\u05d9\u05dd, 100 \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea",
@@ -4266,7 +4261,8 @@
   "\u05de\u05db\u05d5\u05e0\u05d9\u05ea \u05e9\u05d8\u05d7 4x4 \u05e2\u05dc \u05e9\u05dc\u05d8 1:8 Big Foot \u05de\u05d1\u05d9\u05ea HST, \u05d0\u05d3\u05d5\u05dd",
   "1pc Felt Pet Toy Box, Dog Toy Box, Storage Basket Chest Organizer For Organizing Pet Toys, Blankets, Leashes And Food",
   "Wall Mount for TP-Link Deco WiFi 7 & 6E Mesh Router, 3-Pack",
-  "Handmade Rattan Bread Proofing Basket Natural Fermentation Sourdough Banneton Bread Basket Dough Rattan Wicker Baking Bowl"
+  "Handmade Rattan Bread Proofing Basket Natural Fermentation Sourdough Banneton Bread Basket Dough Rattan Wicker Baking Bowl",
+  "Tommy Hilfiger Men's Lightweight Waterproof Regatta Bomber Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4529,6 +4525,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136602
+ "since_ali": 1,
+ "tg_offset": 260136603
 }
