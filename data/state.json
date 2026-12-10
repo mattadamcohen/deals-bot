@@ -2,7 +2,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-10": 34
+  "2026-12-10": 35
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -69,7 +69,7 @@
   "B0CGD5TGFX": "2026-11-22T11:46:07.988429+00:00",
   "B0CGGQQWD3": "2026-11-16T12:46:27.821697+00:00",
   "B0CH1CY8RK": "2026-12-08T06:05:55.444412+00:00",
-  "B0CHN6XY9C": "2026-12-01T11:01:51.819230+00:00",
+  "B0CHN6XY9C": "2026-12-10T19:31:31.341087+00:00",
   "B0CHX77XKK": "2026-11-29T09:19:04.751519+00:00",
   "B0CKDJSCCR": "2026-12-07T09:31:20.280399+00:00",
   "B0CL9KDMYD": "2026-11-24T12:02:22.390815+00:00",
@@ -621,7 +621,7 @@
   "for iphone pro max": "2026-11-15T17:09:36.727958+00:00",
   "for tineco floor one": "2026-11-29T13:30:51.966425+00:00",
   "fossil minimalist quartz stainless": "2026-12-07T16:05:40.739127+00:00",
-  "fossil wallet": "2026-12-08T07:31:12.495209+00:00",
+  "fossil wallet": "2026-12-10T19:31:31.341093+00:00",
   "fossil watch": "2026-12-06T09:31:15.016780+00:00",
   "frameo wifi digital picture": "2026-12-04T08:01:52.109431+00:00",
   "friends city street view": "2026-11-28T19:15:51.336331+00:00",
@@ -2120,7 +2120,7 @@
  "last_group_at": "2026-12-10T17:48:41.881680+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-10T09:04:20.446437+00:00",
- "last_post_at": "2026-12-10T19:01:33.346213+00:00",
+ "last_post_at": "2026-12-10T19:31:31.340770+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3251,14 +3251,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-10-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-10-20",
@@ -3442,6 +3434,7 @@
   "B0B9BLJSJR": "2026-12-08T12:02:43.613657+00:00",
   "B0B9HPYZJH": "2026-11-24T14:45:49.589259+00:00",
   "B0BFP4VZCP": "2026-11-25T09:34:09.588963+00:00",
+  "B0BG6GWWVY": "2026-12-10T19:31:31.273649+00:00",
   "B0BGWYD9KC": "2026-11-14T12:25:03.919624+00:00",
   "B0BJ291V2G": "2026-12-03T09:20:03.898654+00:00",
   "B0BLSCY6PR": "2026-12-07T06:50:30.334982+00:00",
@@ -4231,10 +4224,10 @@
   "ksp-518812": "2026-12-10T16:01:04.275954+00:00"
  },
  "recent_categories": [
-  "aliexpress/kitchen gadgets",
   "pick",
   "pick",
-  "aliexpress/gaming headset"
+  "aliexpress/gaming headset",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -4245,17 +4238,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "pets",
   "tech",
   "kitchen",
   "fashion",
   "fashion",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Ariel \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea \u05d2'\u05dc \u05dc\u05db\u05d1\u05d9\u05e1\u05d4 \u05d1\u05e0\u05d9\u05d7\u05d5\u05d7 \u05d4\u05e8\u05d9\u05dd, 100 \u05e7\u05e4\u05e1\u05d5\u05dc\u05d5\u05ea",
   "12Pcs/Set Mini Multi-Function Magnetic Precision Screwdriver Set for Apple iPhone 7 Samsung HTC Phone Tablet PC Repairing Tools",
   "2/8pcs Self-Squeezing Desktop Mops Handheld Sponge Mop for Home Bathroom Kitchen Foldable Tabletop Scrubber Mini Cleaning Tools",
   "Levi's Women's Superlow Loose Jeans",
@@ -4266,7 +4258,8 @@
   "Handmade Rattan Bread Proofing Basket Natural Fermentation Sourdough Banneton Bread Basket Dough Rattan Wicker Baking Bowl",
   "Tommy Hilfiger Men's Lightweight Waterproof Regatta Bomber Jacket",
   "Fabric Stain Remover Spray Dust Bleached Decontamination Treater Spray Effective Yellow Stains Removal for Laundry and Shoes",
-  "Fifine Dynamic RGB Gaming Headset with Mic Over-Ear Headphones 7.1 Surround Sound PC PS4 PS5 3 EQ Options Game Movie Music"
+  "Fifine Dynamic RGB Gaming Headset with Mic Over-Ear Headphones 7.1 Surround Sound PC PS4 PS5 3 EQ Options Game Movie Music",
+  "Fossil Men's Wallet, Derrick Leather RFID-Blocking Wallet, Bifold with Flip ID, Black"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4529,6 +4522,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136604
 }
