@@ -2,7 +2,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 4
+  "2026-12-11": 5
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -532,6 +532,7 @@
   "cute cartoon dinosaur baby": "2026-12-06T05:21:06.753085+00:00",
   "cute expression alarm clock": "2026-11-23T05:30:55.624052+00:00",
   "cute kawaii cat squishy": "2026-11-22T16:01:17.525099+00:00",
+  "cute little monkey pendant": "2026-12-11T06:30:56.899997+00:00",
   "cute little spider little": "2026-11-30T05:30:54.786929+00:00",
   "cybex mios": "2026-12-06T15:30:46.734278+00:00",
   "d garden egg chair": "2026-12-10T12:01:16.368974+00:00",
@@ -2148,7 +2149,7 @@
  "last_group_at": "2026-12-10T17:48:41.881680+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T05:20:58.400218+00:00",
- "last_post_at": "2026-12-11T06:01:35.841214+00:00",
+ "last_post_at": "2026-12-11T06:30:56.899800+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3879,6 +3880,7 @@
   "ali-1005007832994653": "2026-12-06T19:15:48.506467+00:00",
   "ali-1005007857255208": "2026-11-24T06:05:46.229490+00:00",
   "ali-1005007857279234": "2026-11-18T05:01:00.183846+00:00",
+  "ali-1005007857307055": "2026-12-11T06:30:56.680906+00:00",
   "ali-1005007869625249": "2026-12-01T05:30:55.638223+00:00",
   "ali-1005007901992686": "2026-11-29T12:00:55.723951+00:00",
   "ali-1005007904830534": "2026-11-24T08:45:57.104028+00:00",
@@ -4254,10 +4256,10 @@
   "ksp-518812": "2026-12-10T16:01:04.275954+00:00"
  },
  "recent_categories": [
-  "aliexpress/squishy toy",
   "kitchen",
   "aliexpress/closet organizer",
-  "pick"
+  "pick",
+  "aliexpress/plush toy"
  ],
  "recent_groups": [
   "fashion",
@@ -4268,17 +4270,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "home",
   "tech",
   "kids",
   "kitchen",
   "home",
-  "other"
+  "other",
+  "kids"
  ],
  "recent_titles": [
-  "Wall Mount for TP-Link Deco WiFi 7 & 6E Mesh Router, 3-Pack",
   "Handmade Rattan Bread Proofing Basket Natural Fermentation Sourdough Banneton Bread Basket Dough Rattan Wicker Baking Bowl",
   "Tommy Hilfiger Men's Lightweight Waterproof Regatta Bomber Jacket",
   "Fabric Stain Remover Spray Dust Bleached Decontamination Treater Spray Effective Yellow Stains Removal for Laundry and Shoes",
@@ -4289,7 +4290,8 @@
   "5-20 Pcs Funny Glitter Sticky Hands toy Palm Elastic Sticky Squishy Slap Palm Toy Novelty Gift Party Favors supplies",
   "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Black Cherry",
   "HTMCK 24 Pockets Over The Door Storage Organizer, Large Mesh Fabric Hanging Storage Bag with 4 Hooks for Bedroom Closet",
-  "New Balance Women's 515 Sneaker"
+  "New Balance Women's 515 Sneaker",
+  "20cm Cute Little Monkey Pendant Plush Doll Animal Hanging Plushies Doll Bag Pendant Soft Stuffed Backpack Keychain Plush Dolls"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4552,6 +4554,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136612
 }
