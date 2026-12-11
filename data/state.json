@@ -2,7 +2,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 10
+  "2026-12-11": 11
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -403,6 +403,7 @@
   "bedsure gentlesoft throw blanket": "2026-12-06T18:30:57.974567+00:00",
   "bedsure pillows queen size": "2026-12-09T06:01:09.465225+00:00",
   "bedsure satin pillowcases queen": "2026-11-16T05:34:38.383004+00:00",
+  "belted waist cropped trench": "2026-12-11T09:00:59.992452+00:00",
   "beqhause dirt trapper door": "2026-11-21T15:00:57.312823+00:00",
   "berox": "2026-12-02T17:30:50.897903+00:00",
   "big mouth monster cute": "2026-11-21T14:30:53.697669+00:00",
@@ -1243,8 +1244,6 @@
   "8775276959:2026-12-11": 1
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-02-11",
-  "focus-kitchen-and-home-2026-12-02-16",
   "focus-kitchen-and-home-2026-12-02-21",
   "focus-kitchen-and-home-2026-12-03-11",
   "focus-kitchen-and-home-2026-12-03-16",
@@ -1268,6 +1267,7 @@
   "focus-kitchen-and-home-2026-12-10-11",
   "focus-kitchen-and-home-2026-12-10-16",
   "focus-kitchen-and-home-2026-12-10-21",
+  "focus-kitchen-and-home-2026-12-11-11",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1302,7 +1302,8 @@
   "focus-men-s-brand-fashion-2026-12-10-11",
   "focus-men-s-brand-fashion-2026-12-10-12",
   "focus-men-s-brand-fashion-2026-12-10-18",
-  "focus-men-s-brand-fashion-2026-12-10-21"
+  "focus-men-s-brand-fashion-2026-12-10-21",
+  "focus-men-s-brand-fashion-2026-12-11-11"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2158,7 +2159,7 @@
  "last_group_at": "2026-12-10T17:48:41.881680+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T05:20:58.400218+00:00",
- "last_post_at": "2026-12-11T08:31:38.104057+00:00",
+ "last_post_at": "2026-12-11T09:00:59.991950+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3294,15 +3295,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005010228911244",
-   "not_before": "2026-12-11T08:45:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1211-1005010228911244",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3Rmc4zx"
-  },
-  {
-   "alt": [],
    "id": "B0H5CFR1RD",
    "not_before": "2026-12-11T11:00:00+00:00",
    "over_cap_ok": true,
@@ -3330,17 +3322,33 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
+   "id": "Brand tech",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-11-9",
+   "sid": "focus-brand-tech-2026-12-11-10",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-11-10",
+   "sid": "focus-2026-12-11-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-11-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-11-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4057,6 +4065,7 @@
   "ali-1005010201234119": "2026-12-01T09:46:16.891783+00:00",
   "ali-1005010206476028": "2026-12-02T08:01:30.747140+00:00",
   "ali-1005010228829507": "2026-11-30T06:01:09.265419+00:00",
+  "ali-1005010228911244": "2026-12-11T09:00:59.960056+00:00",
   "ali-1005010253550400": "2026-11-15T18:13:55.576662+00:00",
   "ali-1005010264262081": "2026-11-30T16:12:21.008946+00:00",
   "ali-1005010285585107": "2026-12-02T06:45:54.076112+00:00",
@@ -4305,9 +4314,9 @@
   "ksp-518812": "2026-12-10T16:01:04.275954+00:00"
  },
  "recent_categories": [
-  "aliexpress/switch controller",
   "pick",
   "aliexpress/yoga mat",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -4319,17 +4328,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "home",
   "other",
   "kids",
   "fashion",
   "tech",
   "other",
   "sport",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "4Pcs Brake-operated Self Adhesive Caster,Heavy Duty 5 Beads Load-bearing,Universal 360\u00b0 Rotating Wheel,No Noise Furniture Pulley",
   "Tommy Hilfiger Men's Cable Knit Crewneck Sweater Lightweight Pullover",
   "5-20 Pcs Funny Glitter Sticky Hands toy Palm Elastic Sticky Squishy Slap Palm Toy Novelty Gift Party Favors supplies",
   "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Black Cherry",
@@ -4340,7 +4348,8 @@
   "GameSir Nova Lite Wireless Gamepad, Bluetooth Gaming Controller with Hall Effect for Switch, Android, iOS, PC, Steam Games",
   "Guess Women's RENZY Sneaker",
   "Yoga Kneeling Mat Thickened Flat Support Mat Knee Pad Portable Elbow Pad Yoga Mat Sports Fitness",
-  "Columbia Women's Kruser Ridge III Softshell Jacket"
+  "Columbia Women's Kruser Ridge III Softshell Jacket",
+  "Belted Waist Cropped Trench Jackets Women Double Breasted Stand Collar Coats 2025 Autumn Chic Casual Vintage Jacket Women Cloth"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
