@@ -2489,6 +2489,16 @@ def main():
                parse_mode="HTML")
         log(f"brand pin edit {mid}: {str(r)[:160]}")
         return
+    if arg("store") == "brandpin-media":  # replace the pinned brands post's image + caption in place
+        mid, b = state.get("brand_pin_msg"), CONFIG["brand_pin"]
+        with open(ROOT / b["image"], "rb") as f:
+            r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/editMessageMedia", timeout=60,
+                              data={"chat_id": TG_CHAT, "message_id": mid, "media": json.dumps(
+                                  {"type": "photo", "media": "attach://p", "caption": "\n".join(b["caption_he"]), "parse_mode": "HTML"})},
+                              files={"p": f}).json()
+        log(f"brand pin media {mid}: {str(r)[:160]}")
+        tg_owner(f"🖼️ Pinned brands post updated: {'ok' if r.get('ok') else r}")
+        return
     if arg("store") in ("brandpin-test", "brandpin-post"):  # pinned brands post: preview to Matt / post and pin
         brand_pin(state, test=arg("store") == "brandpin-test")
         save_state(state)
