@@ -5,7 +5,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 22
+  "2026-12-11": 23
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -153,6 +153,7 @@
   "B0F2F9ZHQT": "2026-11-16T16:31:05.157716+00:00",
   "B0F2GTFX66": "2026-12-04T14:05:41.156755+00:00",
   "B0F2TTKLPW": "2026-11-27T16:00:59.582367+00:00",
+  "B0F34Z7CNP": "2026-12-11T14:05:49.184336+00:00",
   "B0F3LRSV2S": "2026-12-02T11:16:19.358433+00:00",
   "B0F495VFT8": "2026-11-23T14:05:33.168623+00:00",
   "B0F4KVRVZC": "2026-11-30T09:01:02.054850+00:00",
@@ -1174,6 +1175,7 @@
   "ultralight compact self inflating": "2026-11-22T14:16:27.503392+00:00",
   "umatoll toddler balance bike": "2026-11-23T06:15:47.071073+00:00",
   "under armour armour fleece": "2026-12-04T05:01:21.334751+00:00",
+  "under armour charged+ ascend": "2026-12-11T14:05:49.184343+00:00",
   "under armour gl foundation": "2026-12-03T11:01:44.482215+00:00",
   "under armour rival fleece": "2026-12-05T18:01:24.496075+00:00",
   "under armour rival knit": "2026-12-08T17:08:36.422230+00:00",
@@ -1263,7 +1265,6 @@
   "8775276959:2026-12-11": 1
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-03-11",
   "focus-kitchen-and-home-2026-12-03-16",
   "focus-kitchen-and-home-2026-12-03-21",
   "focus-kitchen-and-home-2026-12-04-11",
@@ -1286,6 +1287,7 @@
   "focus-kitchen-and-home-2026-12-10-16",
   "focus-kitchen-and-home-2026-12-10-21",
   "focus-kitchen-and-home-2026-12-11-11",
+  "focus-kitchen-and-home-2026-12-11-16",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -2183,7 +2185,7 @@
  "last_group_at": "2026-12-11T10:04:10.031697+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T10:34:42.122646+00:00",
- "last_post_at": "2026-12-11T13:46:47.616774+00:00",
+ "last_post_at": "2026-12-11T14:05:49.183845+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3324,15 +3326,6 @@
  },
  "pick_queue": [
   {
-   "alt": [],
-   "id": "B0F3421LBZ",
-   "not_before": "2026-12-11T14:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1211-B0F3421LBZ",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0F3421LBZ?tag=ilamazondeals-20"
-  },
-  {
    "desc_he": "\u05d6\u05d5\u05d2 \u05db\u05e8\u05d9\u05d5\u05ea \u05de\u05e7\u05e6\u05e3 \u05d6\u05d9\u05db\u05e8\u05d5\u05df (\u05d5\u05d9\u05e1\u05e7\u05d5) \u05e9\u05de\u05ea\u05d0\u05d9\u05de\u05d5\u05ea \u05d0\u05ea \u05e2\u05e6\u05de\u05df \u05dc\u05e8\u05d0\u05e9 \u05d5\u05dc\u05e6\u05d5\u05d5\u05d0\u05e8, \u05dc\u05e9\u05d9\u05e0\u05d4 \u05e0\u05d5\u05d7\u05d4 \u05d9\u05d5\u05ea\u05e8",
    "id": "519465",
    "image": "https://img.ksp.co.il/item/519465/b_1.jpg",
@@ -3409,6 +3402,14 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-11-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-11-16",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3700,6 +3701,7 @@
   "B0F1ZGHVY9": "2026-12-04T12:31:20.734323+00:00",
   "B0F2F9ZHQT": "2026-11-16T16:31:05.121319+00:00",
   "B0F3399WNC": "2026-12-10T10:04:23.171820+00:00",
+  "B0F3421LBZ": "2026-12-11T14:05:49.156600+00:00",
   "B0F3G4NXW7": "2026-12-01T18:01:47.128176+00:00",
   "B0F3ZT4ZZR": "2026-12-11T10:04:09.921658+00:00",
   "B0F4GTJJ5Y": "2026-12-07T17:33:15.553165+00:00",
@@ -4389,8 +4391,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/kids gift toy"
+  "aliexpress/kids gift toy",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -4401,17 +4403,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "fashion",
   "home",
   "tech",
   "kitchen",
   "other",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "Columbia Women's Kruser Ridge III Softshell Jacket",
   "Belted Waist Cropped Trench Jackets Women Double Breasted Stand Collar Coats 2025 Autumn Chic Casual Vintage Jacket Women Cloth",
   "Potdemiel Fun Series Marshmallow Keychain Cute Soothing Companion Plush Doll Soothing Toy Festival Gift Chrimas Birthday gift",
   "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Peony",
@@ -4422,7 +4423,8 @@
   "LED Desktop Desk Lamp USB Rechargeable Lighting Eye Protection Room Night Light Bedroom Bedside Student Reading Lamp",
   "2L Hand Pressure Foam Sprayer Adjustable Nozzle Multi Purpose Household Cleaning Spray Bottle for Home Garden Car Wash",
   "POLO RALPH LAUREN Klarence Scuff Slipper",
-  "Baby Cloth Book Toy Black White Activity Sensory Books Babies Kids Early Development Montessori Toys 0 12 Months Toddler Gifts"
+  "Baby Cloth Book Toy Black White Activity Sensory Books Babies Kids Early Development Montessori Toys 0 12 Months Toddler Gifts",
+  "Under Armour Men's Charged+ Ascend Running Shoes"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4697,6 +4699,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136622
 }
