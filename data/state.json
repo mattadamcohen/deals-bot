@@ -1,11 +1,12 @@
 {
  "ali_query_used": {
-  "kids gift toy": "2026-12-11T13:46:39.857085+00:00"
+  "kids gift toy": "2026-12-11T13:46:39.857085+00:00",
+  "power bank": "2026-12-11T14:31:04.245422+00:00"
  },
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 23
+  "2026-12-11": 24
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1210,6 +1211,7 @@
   "watch with second hand": "2026-11-29T14:31:08.775016+00:00",
   "watches sports outdoor waterproof": "2026-11-20T14:01:00.196002+00:00",
   "wavytalk blown away ionic": "2026-12-02T14:45:51.490992+00:00",
+  "weather radio emergency multifunctional": "2026-12-11T14:31:09.034275+00:00",
   "where's wally amazing adventures": "2026-12-07T12:31:07.096790+00:00",
   "whiskey barrel coasters set": "2026-12-06T16:45:54.778586+00:00",
   "wiholl fall outfits for": "2026-11-20T16:34:31.176218+00:00",
@@ -2064,7 +2066,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 314,
+ "giveaway_last_count": 315,
  "giveaway_last_milestone": 300,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2166,7 +2168,8 @@
   "1107819783",
   "657507107",
   "535117109",
-  "5862203899"
+  "5862203899",
+  "454380813"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -2185,7 +2188,7 @@
  "last_group_at": "2026-12-11T10:04:10.031697+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T10:34:42.122646+00:00",
- "last_post_at": "2026-12-11T14:05:49.183845+00:00",
+ "last_post_at": "2026-12-11T14:31:09.033816+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2215,7 +2218,7 @@
    "left": 3
   },
   "2026-12-11": {
-   "joined": 9,
+   "joined": 10,
    "left": 2
   }
  },
@@ -4025,6 +4028,7 @@
   "ali-1005008159200887": "2026-12-02T17:46:56.141065+00:00",
   "ali-1005008175176270": "2026-12-03T09:01:00.538707+00:00",
   "ali-1005008226452050": "2026-11-21T05:31:25.446745+00:00",
+  "ali-1005008248166146": "2026-12-11T14:31:08.972926+00:00",
   "ali-1005008285607100": "2026-12-05T15:30:50.165268+00:00",
   "ali-1005008299487606": "2026-12-01T12:30:59.471051+00:00",
   "ali-1005008352874066": "2026-11-27T14:31:00.338732+00:00",
@@ -4390,9 +4394,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/kids gift toy",
-  "pick"
+  "pick",
+  "aliexpress/power bank"
  ],
  "recent_groups": [
   "kitchen",
@@ -4403,17 +4407,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "home",
   "tech",
   "kitchen",
   "other",
   "home",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Belted Waist Cropped Trench Jackets Women Double Breasted Stand Collar Coats 2025 Autumn Chic Casual Vintage Jacket Women Cloth",
   "Potdemiel Fun Series Marshmallow Keychain Cute Soothing Companion Plush Doll Soothing Toy Festival Gift Chrimas Birthday gift",
   "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Peony",
   "Apexshift Men's Winter Jacket Warm Fleece Coat Parka",
@@ -4424,7 +4427,8 @@
   "2L Hand Pressure Foam Sprayer Adjustable Nozzle Multi Purpose Household Cleaning Spray Bottle for Home Garden Car Wash",
   "POLO RALPH LAUREN Klarence Scuff Slipper",
   "Baby Cloth Book Toy Black White Activity Sensory Books Babies Kids Early Development Montessori Toys 0 12 Months Toddler Gifts",
-  "Under Armour Men's Charged+ Ascend Running Shoes"
+  "Under Armour Men's Charged+ Ascend Running Shoes",
+  "Weather Radio Emergency Multifunctional Radio FM AM WB Hand Crank Solar USB Charging 2000mAh Power Bank LED Flashlight Torch"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4699,6 +4703,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136622
+ "since_ali": 0,
+ "tg_offset": 260136623
 }
