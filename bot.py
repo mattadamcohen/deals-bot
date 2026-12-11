@@ -925,7 +925,11 @@ def ali_pick(state):
     queries = CONFIG.get("ali_queries", [])
     tried = 0
     avoid = recent_themes(state)
-    fresh = [x for x in queries if theme_of(None, x.get("en"), x.get("q")) not in avoid] or queries
+    # Matt, Dec 11: two near-identical caster-wheel sets a day apart. A search that produced a post rests for a few days
+    cool = (now() - timedelta(days=CONFIG.get("ali_query_cooldown_days", 4))).isoformat()
+    used = {q for q, t in state.get("ali_query_used", {}).items() if t >= cool}
+    fresh = [x for x in queries if theme_of(None, x.get("en"), x.get("q")) not in avoid and x.get("q") not in used] or \
+        [x for x in queries if x.get("q") not in used] or queries
     picks = random.choices(fresh, weights=[x.get("weight", 1) for x in fresh], k=min(CONFIG.get("ali_searches", 4), len(fresh)))
     if arg("keyword"):  # targeted: e.g. --keyword "baseus security b1"
         kw = arg("keyword").lower()
@@ -981,6 +985,11 @@ def ali_pick(state):
                 continue
             info = ali_info(p)
             it = {"asin": pid, "rank": 0, "source": "aliexpress", "store": "aliexpress"}
+            if not q.get("sale") and not q.get("hot"):
+                used_log = state.setdefault("ali_query_used", {})
+                used_log[q["q"]] = now().isoformat()
+                for k in [k for k, t in used_log.items() if t < cool]:
+                    used_log.pop(k)
             return it, info, {"slug": f"aliexpress/{q['q']}", "en": q["en"], "he": q["he"]}
     log(f"  no new AliExpress deal found in {tried} searches")
     return None
