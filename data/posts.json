@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0BYNYWKC7",
-  "title": "EverFoams Women's Fuzzy Slippers Warm Cozy Memory Foam Indoor House Shoes",
-  "title_he": "נעלי בית מטושטשות של EverFoams לנשים חמימות נעימות קצף זיכרון",
-  "price": "$13.97",
-  "was": "$35.99",
-  "discount": "61%",
-  "rating": "4.5",
-  "reviews": "11,451",
-  "rank": 9,
-  "source": "bestsellers",
-  "message_id": 2122,
-  "image": "https://m.media-amazon.com/images/I/71yhTG8TNrL._AC_SL1500_.jpg",
-  "variant": 585,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2122,
-   2123
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/bf7fc7b7-ce1e-4060-907d-28e53717bd2a/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "fashion",
-  "category_en": "Clothing, Shoes & Jewelry",
-  "category_he": "אופנה, נעליים ותכשיטים",
-  "posted_at": "2026-12-10T09:04:26.656456+00:00"
- },
- {
   "asin": "ali-1005006996206751",
   "title": "4K 8MP WiFi Surveillance Camera, Dual Lens, 4X Digital Zoom, AI Human Detect, ONVIF, Outdoor Security PTZ IP Cameras",
   "title_he": "מצלמת מעקב 4K 8MP WiFi, עדשה כפולה, זום דיגיטלי 4X, AI Human Detect, ONVIF, מצלמות PTZ IP אבטחה חיצוניות",
@@ -1162,5 +1132,35 @@
   "category_en": "Fitness",
   "category_he": "כושר",
   "posted_at": "2026-12-11T08:01:11.251215+00:00"
+ },
+ {
+  "asin": "B0CLR7V452",
+  "title": "Columbia Women's Kruser Ridge III Softshell Jacket",
+  "title_he": "מעיל רך של קרוזר רידג' III לנשים של קולומביה",
+  "price": "$67.39",
+  "was": "$110.00",
+  "discount": "39%",
+  "rating": "4.6",
+  "reviews": "344",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2185,
+  "image": "https://m.media-amazon.com/images/I/61p6G9ZDclL._AC_SL1500_.jpg",
+  "variant": 226,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2185,
+   2186
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/f57bd29c-3c63-4fc1-bf32-81fc701ebce5/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-11T08:31:38.102099+00:00"
  }
 ]
