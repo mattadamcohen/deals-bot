@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-10T18:00:55.281733+00:00",
+ "generated_at": "2026-12-11T06:43:49.306910+00:00",
  "telegram": {
-  "subscribers": 307,
+  "subscribers": 306,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -42,9 +42,13 @@
    {
     "date": "2026-12-10",
     "subs": 307
+   },
+   {
+    "date": "2026-12-11",
+    "subs": 306
    }
   ],
-  "giveaway_entries": 3,
+  "giveaway_entries": 5,
   "entries_by_day": [
    [
     "2026-12-09",
@@ -53,17 +57,21 @@
    [
     "2026-12-10",
     1
+   ],
+   [
+    "2026-12-11",
+    2
    ]
   ],
   "entries_via": {
-   "bot": 3
+   "bot": 5
   },
-  "referral_links": 11,
+  "referral_links": 13,
   "referral_joins": 0,
   "winner_chosen": false
  },
  "posts": {
-  "total": 926,
+  "total": 936,
   "by_day": [
    [
     "2026-11-14",
@@ -75,7 +83,7 @@
    ],
    [
     "2026-11-16",
-    28
+    27
    ],
    [
     "2026-11-17",
@@ -171,20 +179,24 @@
    ],
    [
     "2026-12-10",
-    35
+    41
+   ],
+   [
+    "2026-12-11",
+    5
    ]
   ],
   "by_store": {
-   "amazon": 387,
-   "aliexpress": 506,
+   "aliexpress": 512,
+   "amazon": 391,
    "ksp": 33
   },
   "by_theme": {
-   "tech": 199,
-   "fashion": 151,
-   "other": 151,
-   "home": 137,
-   "kids": 127,
+   "tech": 201,
+   "fashion": 154,
+   "other": 152,
+   "home": 139,
+   "kids": 129,
    "kitchen": 59,
    "sport": 38,
    "beauty": 35,
@@ -194,8 +206,8 @@
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 278,
-  "posts": 97
+  "followers": 279,
+  "posts": 98
  },
  "aliexpress": {
   "items": 55,
@@ -686,16 +698,16 @@
  },
  "amazon": {
   "connected": false,
-  "note": "6 items ordered but not shipped yet: their commission isn't in the $7.72",
-  "source": "Amazon Associates report, last 30 days Nov 10 - Dec 9 2026 (Matt's screenshot Dec 10)",
-  "clicks": 559,
+  "note": "5 items ordered but not shipped yet: their commission isn't in the $9.24. Ordered revenue from the Dec 9 report ($431.36)",
+  "source": "Amazon Associates home page, 30-day chart to Dec 10 2026 (Matt's screenshot Dec 11): 569 clicks, $9.24 commission, 7 shipped of 12 ordered",
+  "clicks": 569,
   "items_ordered": 12,
-  "items_shipped": 6,
+  "items_shipped": 7,
   "items_returned": 0,
   "revenue": 431.36,
   "commission_rate": 0.0341,
-  "commission": 7.72,
-  "as_of": "2026-12-09",
+  "commission": 9.24,
+  "as_of": "2026-12-10",
   "ordered_revenue": 431.36,
   "shipped_revenue": 226.29,
   "direct_items": 3,
