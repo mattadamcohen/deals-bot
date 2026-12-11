@@ -2,7 +2,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 18
+  "2026-12-11": 19
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -757,6 +757,7 @@
   "latest wifi camera features": "2026-11-22T20:01:26.796564+00:00",
   "laura geller baked balance-n-brighten": "2026-11-24T05:31:38.805669+00:00",
   "lcd writing board doodle": "2026-12-01T09:46:16.937253+00:00",
+  "led desktop desk lamp": "2026-12-11T12:31:33.511824+00:00",
   "led digital kitchen timer": "2026-12-06T19:45:44.854160+00:00",
   "led drawing board for": "2026-12-09T18:01:10.936829+00:00",
   "led galaxy projector light": "2026-11-25T17:46:00.307886+00:00",
@@ -2172,7 +2173,7 @@
  "last_group_at": "2026-12-11T10:04:10.031697+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T10:34:42.122646+00:00",
- "last_post_at": "2026-12-11T12:02:13.800624+00:00",
+ "last_post_at": "2026-12-11T12:31:33.511373+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3314,15 +3315,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005007709215192",
-   "not_before": "2026-12-11T12:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1211-1005007709215192",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3ptrvRj"
-  },
-  {
-   "alt": [],
    "id": "B0F3421LBZ",
    "not_before": "2026-12-11T14:00:00+00:00",
    "over_cap_ok": true,
@@ -3427,6 +3419,14 @@
    "sid": "focus-brand-fashion-2026-12-11-14",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-11-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -4004,6 +4004,7 @@
   "ali-1005007669717943": "2026-12-10T15:30:58.771003+00:00",
   "ali-1005007676922245": "2026-11-23T11:45:50.743383+00:00",
   "ali-1005007700990845": "2026-12-01T19:15:52.744892+00:00",
+  "ali-1005007709215192": "2026-12-11T12:31:33.479277+00:00",
   "ali-1005007781344048": "2026-11-28T20:19:41.780433+00:00",
   "ali-1005007791605630": "2026-12-02T11:45:54.285164+00:00",
   "ali-1005007792098176": "2026-12-06T05:01:48.200210+00:00",
@@ -4399,10 +4400,10 @@
   "ksp-518812": "2026-12-10T16:01:04.275954+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/gaming mouse wireless",
   "pick",
-  "aliexpress/furniture wheels self adhesive"
+  "aliexpress/furniture wheels self adhesive",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -4414,16 +4415,15 @@
  ],
  "recent_themes": [
   "fashion",
-  "fashion",
   "kids",
   "home",
   "fashion",
   "tech",
   "fashion",
-  "home"
+  "home",
+  "tech"
  ],
  "recent_titles": [
-  "Columbia Men's Ascender Softshell Jacket",
   "GameSir Nova Lite Wireless Gamepad, Bluetooth Gaming Controller with Hall Effect for Switch, Android, iOS, PC, Steam Games",
   "Guess Women's RENZY Sneaker",
   "Yoga Kneeling Mat Thickened Flat Support Mat Knee Pad Portable Elbow Pad Yoga Mat Sports Fitness",
@@ -4434,7 +4434,8 @@
   "Apexshift Men's Winter Jacket Warm Fleece Coat Parka",
   "Inphic A9 Explorer V2 Wireless Gaming Mouse 500mA Battery Level Display Ergonomics Bluetooth Office Mouse For PC Laptop",
   "Columbia Men\u2019s Glennaker Lake II Rain Jacket",
-  "4Pcs Self Adhesive Caster Wheels Super Load-bearing 5 Beads Universal 360\u00b0 Rotating Wheels For Home Appliances Storage Boxes"
+  "4Pcs Self Adhesive Caster Wheels Super Load-bearing 5 Beads Universal 360\u00b0 Rotating Wheels For Home Appliances Storage Boxes",
+  "LED Desktop Desk Lamp USB Rechargeable Lighting Eye Protection Room Night Light Bedroom Bedside Student Reading Lamp"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
