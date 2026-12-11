@@ -2,7 +2,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 19
+  "2026-12-11": 20
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -672,6 +672,7 @@
   "guess renzy sneaker": "2026-12-11T07:30:59.126415+00:00",
   "guess sarai status satchel": "2026-12-08T13:16:08.368618+00:00",
   "hair gem stamper kit": "2026-11-29T10:01:03.483728+00:00",
+  "hand pressure foam sprayer": "2026-12-11T13:01:08.551050+00:00",
   "handmade rattan bread proofing": "2026-12-10T17:17:30.585340+00:00",
   "hanes beefy-t cotton crewneck": "2026-11-17T06:01:17.389969+00:00",
   "hanes undershirt crewneck pack": "2026-12-02T16:46:46.805126+00:00",
@@ -2174,7 +2175,7 @@
  "last_group_at": "2026-12-11T10:04:10.031697+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T10:34:42.122646+00:00",
- "last_post_at": "2026-12-11T12:31:33.511373+00:00",
+ "last_post_at": "2026-12-11T13:01:08.550448+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3352,14 +3353,6 @@
    "was": 99.9
   },
   {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-11-12",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "alt": [],
    "id": "1005013221359481",
    "not_before": "2026-12-11T18:00:00+00:00",
@@ -3375,15 +3368,6 @@
    "sid": "focus-brand-fashion-2026-12-11-13",
    "store": "amazon_focus",
    "url": "focus"
-  },
-  {
-   "alt": [],
-   "id": "1005013142211492",
-   "not_before": "2026-12-11T12:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1211-1005013142211492",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3bVJdP7"
   },
   {
    "alt": [],
@@ -3428,6 +3412,14 @@
    "sid": "coupon-deal-2026-12-11-14",
    "store": "ali_coupon",
    "url": "coupon"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-11-15",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4310,6 +4302,7 @@
   "ali-1005013125741328": "2026-11-19T17:00:55.530593+00:00",
   "ali-1005013129535972": "2026-11-24T12:45:48.790268+00:00",
   "ali-1005013138365436": "2026-12-04T05:31:19.878933+00:00",
+  "ali-1005013142211492": "2026-12-11T13:01:08.369840+00:00",
   "ali-1005013148463497": "2026-11-26T18:30:54.405645+00:00",
   "ali-1005013158482764": "2026-11-19T09:01:16.635977+00:00",
   "ali-1005013161739006": "2026-12-11T09:45:48.951500+00:00",
@@ -4401,9 +4394,9 @@
   "ksp-518812": "2026-12-10T16:01:04.275954+00:00"
  },
  "recent_categories": [
-  "aliexpress/gaming mouse wireless",
   "pick",
   "aliexpress/furniture wheels self adhesive",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -4415,17 +4408,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "fashion",
   "kids",
   "home",
   "fashion",
   "tech",
   "fashion",
   "home",
-  "tech"
+  "tech",
+  "kitchen"
  ],
  "recent_titles": [
-  "GameSir Nova Lite Wireless Gamepad, Bluetooth Gaming Controller with Hall Effect for Switch, Android, iOS, PC, Steam Games",
   "Guess Women's RENZY Sneaker",
   "Yoga Kneeling Mat Thickened Flat Support Mat Knee Pad Portable Elbow Pad Yoga Mat Sports Fitness",
   "Columbia Women's Kruser Ridge III Softshell Jacket",
@@ -4436,7 +4428,8 @@
   "Inphic A9 Explorer V2 Wireless Gaming Mouse 500mA Battery Level Display Ergonomics Bluetooth Office Mouse For PC Laptop",
   "Columbia Men\u2019s Glennaker Lake II Rain Jacket",
   "4Pcs Self Adhesive Caster Wheels Super Load-bearing 5 Beads Universal 360\u00b0 Rotating Wheels For Home Appliances Storage Boxes",
-  "LED Desktop Desk Lamp USB Rechargeable Lighting Eye Protection Room Night Light Bedroom Bedside Student Reading Lamp"
+  "LED Desktop Desk Lamp USB Rechargeable Lighting Eye Protection Room Night Light Bedroom Bedside Student Reading Lamp",
+  "2L Hand Pressure Foam Sprayer Adjustable Nozzle Multi Purpose Household Cleaning Spray Bottle for Home Garden Car Wash"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
