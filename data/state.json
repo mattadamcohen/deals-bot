@@ -2,12 +2,13 @@
  "ali_query_used": {
   "kids gift toy": "2026-12-11T13:46:39.857085+00:00",
   "lint remover": "2026-12-11T16:02:00.621457+00:00",
-  "power bank": "2026-12-11T14:31:04.245422+00:00"
+  "power bank": "2026-12-11T14:31:04.245422+00:00",
+  "tv backlight led sync": "2026-12-11T18:46:00.244358+00:00"
  },
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 32
+  "2026-12-11": 33
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1193,6 +1194,7 @@
   "under armour tech short-sleeve": "2026-11-30T10:01:35.586851+00:00",
   "under armour tech textured": "2026-11-30T07:30:54.520143+00:00",
   "uno pokemon board game": "2026-11-19T17:30:51.560155+00:00",
+  "usb pc led strip": "2026-12-11T18:46:04.009028+00:00",
   "usb rechargeable led flashlight": "2026-11-29T12:00:55.785651+00:00",
   "usb starry sky projector": "2026-12-08T07:54:30.748767+00:00",
   "uwant y carpet spot": "2026-12-02T10:05:35.329241+00:00",
@@ -2207,7 +2209,7 @@
  "last_group_at": "2026-12-11T17:09:27.562740+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T10:34:42.122646+00:00",
- "last_post_at": "2026-12-11T18:30:59.604603+00:00",
+ "last_post_at": "2026-12-11T18:46:04.008738+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3388,6 +3390,24 @@
    "sid": "focus-brand-tech-2026-12-11-20",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "1005005705804534",
+   "not_before": "2026-12-11T19:45:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1211-1005005705804534",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3MKg4ut"
+  },
+  {
+   "alt": [],
+   "id": "1005012868436560",
+   "not_before": "2026-12-11T20:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1211-1005012868436560",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c326vVap"
   }
  ],
  "posted": {
@@ -4037,6 +4057,7 @@
   "ali-1005008979722815": "2026-11-18T13:01:51.316344+00:00",
   "ali-1005008993557730": "2026-11-24T14:30:56.320963+00:00",
   "ali-1005009012821000": "2026-11-26T07:45:46.413200+00:00",
+  "ali-1005009023785106": "2026-12-11T18:46:03.973182+00:00",
   "ali-1005009070126028": "2026-11-25T10:31:31.646083+00:00",
   "ali-1005009077776416": "2026-12-06T19:31:02.240129+00:00",
   "ali-1005009093236884": "2026-12-02T07:01:12.727459+00:00",
@@ -4379,7 +4400,7 @@
   "pick",
   "pick",
   "pick",
-  "pick"
+  "aliexpress/tv backlight led sync"
  ],
  "recent_groups": [
   "kitchen",
@@ -4390,17 +4411,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "other",
   "home",
   "other",
   "other",
   "home",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "2L Hand Pressure Foam Sprayer Adjustable Nozzle Multi Purpose Household Cleaning Spray Bottle for Home Garden Car Wash",
   "POLO RALPH LAUREN Klarence Scuff Slipper",
   "Baby Cloth Book Toy Black White Activity Sensory Books Babies Kids Early Development Montessori Toys 0 12 Months Toddler Gifts",
   "Under Armour Men's Charged+ Ascend Running Shoes",
@@ -4411,7 +4431,8 @@
   "Samsung microSDXC T7 128GB, Transfer Speeds Up to 170 MB/s",
   "\u05e2\u05e8\u05db\u05ea \u05d9\u05e6\u05d9\u05e8\u05d4 \u05d1\u05d8\u05e8\u05d5\u05dc\u05d9 \u05e2\u05dd \u05d8\u05d5\u05e9\u05d9\u05dd, \u05d7\u05d5\u05ea\u05de\u05d5\u05ea \u05d5\u05d7\u05d5\u05d1\u05e8\u05ea \u05e6\u05d1\u05d9\u05e2\u05d4 Multiprint, \u05de\u05e4\u05e8\u05e5 \u05d4\u05d4\u05e8\u05e4\u05ea\u05e7\u05d0\u05d5\u05ea",
   "2-in-1 Mini Galaxy Star Projector Night Light \u2013 Starry Sky Ambient Lamp for Bedroom Sleep & Decoration",
-  "200/10pcs Long Disposable Shoe Covers Waterproof Non Slip Rain Boots Unisex Outdoor Travel Hiking Camping Rainy Days Elastic Top"
+  "200/10pcs Long Disposable Shoe Covers Waterproof Non Slip Rain Boots Unisex Outdoor Travel Hiking Camping Rainy Days Elastic Top",
+  "24-34 Inch USB PC LED Strip Lights Computer Sync Light Strip Monitor RGB Screen LED Backlight for Gaming Room Atmosphere Decor"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4596,10 +4617,12 @@
   "pick-1210-1005007669717943",
   "pick-1210-1005010362220392",
   "pick-1210-1005011903292699",
+  "pick-1211-1005005705804534",
   "pick-1211-1005007709215192",
   "pick-1211-1005010114104695",
   "pick-1211-1005010228911244",
   "pick-1211-1005011748059121",
+  "pick-1211-1005012868436560",
   "pick-1211-1005013142211492",
   "pick-1211-1005013221359481",
   "pick-1211-B0C5JR4VQ8",
@@ -4686,6 +4709,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 0,
  "tg_offset": 260136633
 }
