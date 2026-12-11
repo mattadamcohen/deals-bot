@@ -2456,6 +2456,14 @@ def main():
         manual_reply(state)
         save_state(state)
         return
+    if arg("store") == "dm":  # config "manual_dm" = {chat_id, text}: one plain message to a bot user (Matt's request)
+        d = CONFIG.get("manual_dm") or {}
+        if d.get("chat_id") and d.get("text"):
+            r = tg("sendMessage", chat_id=d["chat_id"], text=d["text"], disable_web_page_preview="true")
+            log(f"dm {d['chat_id']}: {r.get('ok')}")
+            tg_owner(f"✉️ Sent your message to {d['chat_id']}: {'ok' if r.get('ok') else r}")
+        save_state(state)
+        return
     if arg("store") == "giveaway-confirm":  # KEYWORD = user id: tell an entrant they're registered
         uid = (arg("keyword") or "").strip()
         e = state.get("giveaway_entries", {}).get(uid)
