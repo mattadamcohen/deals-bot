@@ -2155,11 +2155,11 @@
   "kspcat-lego"
  ],
  "last_bundle_day": "2026-11-29",
- "last_coupon_day": "2026-12-10",
+ "last_coupon_day": "2026-12-11",
  "last_group_at": "2026-12-10T17:48:41.881680+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T05:20:58.400218+00:00",
- "last_post_at": "2026-12-11T09:00:59.991950+00:00",
+ "last_post_at": "2026-12-11T09:30:55.525066+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3351,6 +3351,34 @@
    "sid": "focus-kitchen-and-home-2026-12-11-11",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "desc_he": "\u05d6\u05d5\u05d2 \u05db\u05e8\u05d9\u05d5\u05ea \u05de\u05e7\u05e6\u05e3 \u05d6\u05d9\u05db\u05e8\u05d5\u05df (\u05d5\u05d9\u05e1\u05e7\u05d5) \u05e9\u05de\u05ea\u05d0\u05d9\u05de\u05d5\u05ea \u05d0\u05ea \u05e2\u05e6\u05de\u05df \u05dc\u05e8\u05d0\u05e9 \u05d5\u05dc\u05e6\u05d5\u05d5\u05d0\u05e8, \u05dc\u05e9\u05d9\u05e0\u05d4 \u05e0\u05d5\u05d7\u05d4 \u05d9\u05d5\u05ea\u05e8",
+   "id": "519465",
+   "image": "https://img.ksp.co.il/item/519465/b_1.jpg",
+   "not_before": "2026-12-11T15:30:00+00:00",
+   "note_he": "\u2705 \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9",
+   "over_cap_ok": true,
+   "price": 149,
+   "sid": "pick-ksp-519465",
+   "store": "ksp",
+   "title": "\u05d6\u05d5\u05d2 \u05db\u05e8\u05d9\u05d5\u05ea \u05e9\u05d9\u05e0\u05d4 \u05d5\u05d9\u05e1\u05e7\u05d5 \u05de\u05e8\u05e1\u05dc\u05d4 \u05de\u05d1\u05d9\u05ea Viahome",
+   "url": "https://ksp.co.il/web/item/519465",
+   "was": 0
+  },
+  {
+   "desc_he": "\u05de\u05d6\u05d5\u05d5\u05d3\u05ea \u05d8\u05e8\u05d5\u05dc\u05d9 \u05e2\u05dd \u05db\u05dc \u05de\u05d4 \u05e9\u05e6\u05e8\u05d9\u05da \u05dc\u05e6\u05d1\u05d9\u05e2\u05d4, \u05d4\u05d7\u05ea\u05de\u05d4 \u05d5\u05e7\u05d9\u05e9\u05d5\u05d8, \u05dc\u05d1\u05d9\u05ea \u05d5\u05dc\u05d3\u05e8\u05db\u05d9\u05dd. \u05de\u05ea\u05d0\u05d9\u05dd \u05de\u05d2\u05d9\u05dc 3",
+   "id": "519027",
+   "image": "https://img.ksp.co.il/item/519027/b_1.jpg",
+   "not_before": "2026-12-11T16:30:00+00:00",
+   "note_he": "\u2705 \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9",
+   "over_cap_ok": true,
+   "price": 77,
+   "sid": "pick-ksp-519027",
+   "store": "ksp",
+   "title": "\u05e2\u05e8\u05db\u05ea \u05d9\u05e6\u05d9\u05e8\u05d4 \u05d1\u05d8\u05e8\u05d5\u05dc\u05d9 \u05e2\u05dd \u05d8\u05d5\u05e9\u05d9\u05dd, \u05d7\u05d5\u05ea\u05de\u05d5\u05ea \u05d5\u05d7\u05d5\u05d1\u05e8\u05ea \u05e6\u05d1\u05d9\u05e2\u05d4 Multiprint, \u05de\u05e4\u05e8\u05e5 \u05d4\u05d4\u05e8\u05e4\u05ea\u05e7\u05d0\u05d5\u05ea",
+   "url": "https://ksp.co.il/web/item/519027",
+   "was": 99.9
   }
  ],
  "posted": {
@@ -4590,6 +4618,8 @@
   "pick-ksp-515724",
   "pick-ksp-516379",
   "pick-ksp-518812",
+  "pick-ksp-519027",
+  "pick-ksp-519465",
   "pick-mako-1005001604803924",
   "pick-mako-1005006994460937",
   "pick-mako-1005013350295201",
