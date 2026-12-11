@@ -5034,6 +5034,15 @@
       "not_before": "2026-12-11T16:30:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-ksp-519027"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005013221359481",
+      "url": "https://s.click.aliexpress.com/e/_c4TUxDIv",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1211-1005013221359481",
+      "not_before": "2026-12-11T18:00:00+00:00"
     }
   ],
   "giftbox_alternate": true,
