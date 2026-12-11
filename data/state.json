@@ -2,7 +2,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 16
+  "2026-12-11": 17
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -143,6 +143,7 @@
   "B0DYDJ3T5B": "2026-12-06T09:31:15.016775+00:00",
   "B0DZ2T631C": "2026-12-04T07:31:07.837384+00:00",
   "B0DZML2RR7": "2026-11-27T06:31:14.418153+00:00",
+  "B0DZZSD339": "2026-12-11T11:31:15.897786+00:00",
   "B0F1HGL69D": "2026-12-06T13:46:17.927773+00:00",
   "B0F1Y8WH4Y": "2026-11-23T06:31:02.420314+00:00",
   "B0F29C7KHK": "2026-11-30T15:45:46.614659+00:00",
@@ -508,7 +509,7 @@
   "columbia heavenly hooded jacket": "2026-11-30T07:01:47.401980+00:00",
   "columbia kruser ridge iii": "2026-12-11T08:31:38.104407+00:00",
   "columbia labyrinth loop ii": "2026-12-06T17:33:01.184328+00:00",
-  "columbia men s glennaker": "2026-12-10T17:48:41.880887+00:00",
+  "columbia men s glennaker": "2026-12-11T11:31:15.897792+00:00",
   "columbia men s hart": "2026-12-08T19:01:13.388723+00:00",
   "columbia park sherpa pullover": "2026-12-08T13:01:13.729834+00:00",
   "columbia pfg bonehead lea": "2026-12-02T15:46:07.882543+00:00",
@@ -2052,7 +2053,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 310,
+ "giveaway_last_count": 311,
  "giveaway_last_milestone": 300,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2150,7 +2151,8 @@
   "172145185",
   "6303653091",
   "1348543440",
-  "1299012183"
+  "1299012183",
+  "1107819783"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -2169,7 +2171,7 @@
  "last_group_at": "2026-12-11T10:04:10.031697+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T10:34:42.122646+00:00",
- "last_post_at": "2026-12-11T11:16:25.996364+00:00",
+ "last_post_at": "2026-12-11T11:31:15.897269+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2199,7 +2201,7 @@
    "left": 3
   },
   "2026-12-11": {
-   "joined": 5,
+   "joined": 6,
    "left": 2
   }
  },
@@ -3329,14 +3331,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-11-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-11-11",
@@ -3395,6 +3389,43 @@
    "sid": "focus-brand-fashion-2026-12-11-13",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "1005013142211492",
+   "not_before": "2026-12-11T12:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1211-1005013142211492",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3bVJdP7"
+  },
+  {
+   "alt": [],
+   "id": "B0CTHYB7TC",
+   "not_before": "2026-12-11T13:15:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1211-B0CTHYB7TC",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0CTHYB7TC?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "1005011748059121",
+   "not_before": "2026-12-11T17:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1211-1005011748059121",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c2QieLtf"
+  },
+  {
+   "alt": [],
+   "id": "1005010114104695",
+   "not_before": "2026-12-11T19:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1211-1005010114104695",
+   "store": "aliexpress",
+   "title": "Ourlife Compact Digital Camera, 2.8 inch LCD Screen, 16X Digital Zoom, Vlog Video Recorder",
+   "url": "https://s.click.aliexpress.com/e/_c4kx8SK5"
   }
  ],
  "posted": {
@@ -3733,6 +3764,7 @@
   "B0FY4D1Q12": "2026-11-26T19:01:03.144511+00:00",
   "B0FY94MGDV": "2026-12-10T17:48:41.855889+00:00",
   "B0FYFDD1WW": "2026-12-03T08:17:23.915322+00:00",
+  "B0FYHWZCS2": "2026-12-11T11:31:15.814383+00:00",
   "B0FYHXW4VM": "2026-12-09T05:16:30.515630+00:00",
   "B0FYJ1FJF6": "2026-12-04T14:48:58.179819+00:00",
   "B0FYMN9QWG": "2026-11-23T06:15:47.029993+00:00",
@@ -4365,10 +4397,10 @@
   "ksp-518812": "2026-12-10T16:01:04.275954+00:00"
  },
  "recent_categories": [
-  "aliexpress/plush toy",
   "home-garden",
   "pick",
-  "aliexpress/gaming mouse wireless"
+  "aliexpress/gaming mouse wireless",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -4379,17 +4411,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "other",
   "sport",
   "fashion",
   "fashion",
   "kids",
   "home",
   "fashion",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "New Balance Women's 515 Sneaker",
   "20cm Cute Little Monkey Pendant Plush Doll Animal Hanging Plushies Doll Bag Pendant Soft Stuffed Backpack Keychain Plush Dolls",
   "Columbia Men's Ascender Softshell Jacket",
   "GameSir Nova Lite Wireless Gamepad, Bluetooth Gaming Controller with Hall Effect for Switch, Android, iOS, PC, Steam Games",
@@ -4400,7 +4431,8 @@
   "Potdemiel Fun Series Marshmallow Keychain Cute Soothing Companion Plush Doll Soothing Toy Festival Gift Chrimas Birthday gift",
   "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Peony",
   "Apexshift Men's Winter Jacket Warm Fleece Coat Parka",
-  "Inphic A9 Explorer V2 Wireless Gaming Mouse 500mA Battery Level Display Ergonomics Bluetooth Office Mouse For PC Laptop"
+  "Inphic A9 Explorer V2 Wireless Gaming Mouse 500mA Battery Level Display Ergonomics Bluetooth Office Mouse For PC Laptop",
+  "Columbia Men\u2019s Glennaker Lake II Rain Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4586,9 +4618,13 @@
   "pick-1210-1005010362220392",
   "pick-1210-1005011903292699",
   "pick-1211-1005007709215192",
+  "pick-1211-1005010114104695",
   "pick-1211-1005010228911244",
+  "pick-1211-1005011748059121",
+  "pick-1211-1005013142211492",
   "pick-1211-1005013221359481",
   "pick-1211-B0C5JR4VQ8",
+  "pick-1211-B0CTHYB7TC",
   "pick-1211-B0F3421LBZ",
   "pick-1211-B0H5CFR1RD",
   "pick-ilwh-1005010186009844",
@@ -4671,6 +4707,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136618
+ "since_ali": 1,
+ "tg_offset": 260136619
 }
