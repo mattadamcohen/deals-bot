@@ -1899,6 +1899,8 @@ def pick_details(pick, amz_factory):
         info = ali_info(p)
         if pick.get("video"):  # Matt wants the product video and the API doesn't return one: URL found on the page
             info["video"] = pick["video"]
+        if pick.get("title"):  # honest title when the listing's specs are implausible
+            info["title"] = pick["title"]
         if not info["link"]:
             info["link"] = aliexpress.link(f"https://www.aliexpress.com/item/{pick['id']}.html") or ""
         if not info["link"]:

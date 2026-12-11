@@ -5043,6 +5043,43 @@
       "over_cap_ok": true,
       "sid": "pick-1211-1005013221359481",
       "not_before": "2026-12-11T18:00:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005013142211492",
+      "url": "https://s.click.aliexpress.com/e/_c3bVJdP7",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1211-1005013142211492",
+      "not_before": "2026-12-11T12:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0CTHYB7TC",
+      "url": "https://www.amazon.com/dp/B0CTHYB7TC?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1211-B0CTHYB7TC",
+      "not_before": "2026-12-11T13:15:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005011748059121",
+      "url": "https://s.click.aliexpress.com/e/_c2QieLtf",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1211-1005011748059121",
+      "not_before": "2026-12-11T17:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005010114104695",
+      "url": "https://s.click.aliexpress.com/e/_c4kx8SK5",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1211-1005010114104695",
+      "not_before": "2026-12-11T19:00:00+00:00",
+      "title": "Ourlife Compact Digital Camera, 2.8 inch LCD Screen, 16X Digital Zoom, Vlog Video Recorder"
     }
   ],
   "giftbox_alternate": true,
