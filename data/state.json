@@ -2,7 +2,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 20
+  "2026-12-11": 21
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -162,6 +162,7 @@
   "B0F9T4SMR9": "2026-11-30T16:09:52.138419+00:00",
   "B0FBGPVQRL": "2026-11-17T11:00:52.057186+00:00",
   "B0FBLYMLPC": "2026-11-28T16:04:35.411116+00:00",
+  "B0FBPYT27J": "2026-12-11T13:15:57.237335+00:00",
   "B0FC336177": "2026-11-21T14:04:37.236244+00:00",
   "B0FCGDX6VT": "2026-11-27T15:31:22.380165+00:00",
   "B0FDQ238DX": "2026-12-08T09:35:03.707031+00:00",
@@ -966,6 +967,7 @@
   "pokemon cards plus a": "2026-11-20T15:00:57.006964+00:00",
   "polo ralph lauren cable-knit": "2026-12-07T10:31:17.333666+00:00",
   "polo ralph lauren classic": "2026-11-27T15:31:22.380173+00:00",
+  "polo ralph lauren klarence": "2026-12-11T13:15:57.237343+00:00",
   "polo ralph lauren t-shirt": "2026-12-07T19:34:42.637401+00:00",
   "popdeer pd-ja a in-": "2026-11-17T08:31:50.520762+00:00",
   "portable air pump wireless": "2026-12-02T13:30:55.189357+00:00",
@@ -2056,7 +2058,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 312,
+ "giveaway_last_count": 313,
  "giveaway_last_milestone": 300,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2156,7 +2158,8 @@
   "1348543440",
   "1299012183",
   "1107819783",
-  "657507107"
+  "657507107",
+  "535117109"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -2175,7 +2178,7 @@
  "last_group_at": "2026-12-11T10:04:10.031697+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T10:34:42.122646+00:00",
- "last_post_at": "2026-12-11T13:01:08.550448+00:00",
+ "last_post_at": "2026-12-11T13:15:57.236825+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2205,7 +2208,7 @@
    "left": 3
   },
   "2026-12-11": {
-   "joined": 7,
+   "joined": 8,
    "left": 2
   }
  },
@@ -3371,15 +3374,6 @@
   },
   {
    "alt": [],
-   "id": "B0CTHYB7TC",
-   "not_before": "2026-12-11T13:15:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1211-B0CTHYB7TC",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0CTHYB7TC?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "1005011748059121",
    "not_before": "2026-12-11T17:30:00+00:00",
    "over_cap_ok": true,
@@ -3650,6 +3644,7 @@
   "B0CSDF3YFB": "2026-11-21T15:00:57.223672+00:00",
   "B0CT938GLB": "2026-11-30T18:06:26.528308+00:00",
   "B0CT984PNS": "2026-12-07T05:31:56.073704+00:00",
+  "B0CTHYB7TC": "2026-12-11T13:15:57.100686+00:00",
   "B0CX4RLCXW": "2026-11-26T06:34:57.578137+00:00",
   "B0CYTK3DXR": "2026-12-06T12:15:56.115238+00:00",
   "B0CZ89PFG3": "2026-11-16T19:49:00.727765+00:00",
@@ -4394,8 +4389,8 @@
   "ksp-518812": "2026-12-10T16:01:04.275954+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/furniture wheels self adhesive",
+  "pick",
   "pick",
   "pick"
  ],
@@ -4408,17 +4403,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "kids",
   "home",
   "fashion",
   "tech",
   "fashion",
   "home",
   "tech",
-  "kitchen"
+  "kitchen",
+  "other"
  ],
  "recent_titles": [
-  "Guess Women's RENZY Sneaker",
   "Yoga Kneeling Mat Thickened Flat Support Mat Knee Pad Portable Elbow Pad Yoga Mat Sports Fitness",
   "Columbia Women's Kruser Ridge III Softshell Jacket",
   "Belted Waist Cropped Trench Jackets Women Double Breasted Stand Collar Coats 2025 Autumn Chic Casual Vintage Jacket Women Cloth",
@@ -4429,7 +4423,8 @@
   "Columbia Men\u2019s Glennaker Lake II Rain Jacket",
   "4Pcs Self Adhesive Caster Wheels Super Load-bearing 5 Beads Universal 360\u00b0 Rotating Wheels For Home Appliances Storage Boxes",
   "LED Desktop Desk Lamp USB Rechargeable Lighting Eye Protection Room Night Light Bedroom Bedside Student Reading Lamp",
-  "2L Hand Pressure Foam Sprayer Adjustable Nozzle Multi Purpose Household Cleaning Spray Bottle for Home Garden Car Wash"
+  "2L Hand Pressure Foam Sprayer Adjustable Nozzle Multi Purpose Household Cleaning Spray Bottle for Home Garden Car Wash",
+  "POLO RALPH LAUREN Klarence Scuff Slipper"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4704,6 +4699,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136620
+ "since_ali": 1,
+ "tg_offset": 260136621
 }
