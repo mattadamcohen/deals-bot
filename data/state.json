@@ -8,7 +8,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 35
+  "2026-12-11": 36
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -904,6 +904,7 @@
   "new balance unisex sneaker": "2026-12-10T10:04:23.273059+00:00",
   "new balance v sneakers": "2026-12-05T16:06:44.894687+00:00",
   "new classic smart watch": "2026-12-02T07:46:02.669568+00:00",
+  "new cotton linen shirts": "2026-12-11T19:46:00.801640+00:00",
   "new induction laser target": "2026-12-06T12:30:58.834146+00:00",
   "new led keyboard keychain": "2026-12-03T05:16:22.180732+00:00",
   "new magnetic building blocks": "2026-11-30T06:15:47.191152+00:00",
@@ -2080,7 +2081,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 323,
+ "giveaway_last_count": 325,
  "giveaway_last_milestone": 300,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2192,7 +2193,9 @@
   "5231076875",
   "22877419",
   "1635743719",
-  "423452881"
+  "423452881",
+  "899055216",
+  "826608323"
  ],
  "group_idx": 3,
  "group_sent": {
@@ -2211,7 +2214,7 @@
  "last_group_at": "2026-12-11T17:09:27.562740+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T10:34:42.122646+00:00",
- "last_post_at": "2026-12-11T19:31:22.369529+00:00",
+ "last_post_at": "2026-12-11T19:46:00.801232+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2241,7 +2244,7 @@
    "left": 3
   },
   "2026-12-11": {
-   "joined": 19,
+   "joined": 21,
    "left": 3
   }
  },
@@ -3361,15 +3364,6 @@
   },
   {
    "alt": [],
-   "id": "1005005705804534",
-   "not_before": "2026-12-11T19:45:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1211-1005005705804534",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3MKg4ut"
-  },
-  {
-   "alt": [],
    "id": "1005012868436560",
    "not_before": "2026-12-11T20:30:00+00:00",
    "over_cap_ok": true,
@@ -3390,6 +3384,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-11-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-11-20",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3829,6 +3831,7 @@
   "ali-1005005510242471": "2026-11-19T08:01:17.332531+00:00",
   "ali-1005005518762300": "2026-12-06T19:45:44.719821+00:00",
   "ali-1005005703405239": "2026-11-23T11:01:10.622447+00:00",
+  "ali-1005005705804534": "2026-12-11T19:46:00.759525+00:00",
   "ali-1005005939932887": "2026-12-10T17:17:30.502432+00:00",
   "ali-1005005968742948": "2026-11-22T15:32:29.922830+00:00",
   "ali-1005005972760920": "2026-11-19T19:01:02.038780+00:00",
@@ -4382,8 +4385,8 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/tv backlight led sync",
+  "pick",
   "pick",
   "pick"
  ],
@@ -4396,17 +4399,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "home",
   "other",
   "other",
   "home",
   "fashion",
   "tech",
   "tech",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "Under Armour Men's Charged+ Ascend Running Shoes",
   "Weather Radio Emergency Multifunctional Radio FM AM WB Hand Crank Solar USB Charging 2000mAh Power Bank LED Flashlight Torch",
   "Skechers Women\u2019s Summits Dazzling Haze Sneaker",
   "\u05d6\u05d5\u05d2 \u05db\u05e8\u05d9\u05d5\u05ea \u05e9\u05d9\u05e0\u05d4 \u05d5\u05d9\u05e1\u05e7\u05d5 \u05de\u05e8\u05e1\u05dc\u05d4 \u05de\u05d1\u05d9\u05ea Viahome",
@@ -4417,7 +4419,8 @@
   "200/10pcs Long Disposable Shoe Covers Waterproof Non Slip Rain Boots Unisex Outdoor Travel Hiking Camping Rainy Days Elastic Top",
   "24-34 Inch USB PC LED Strip Lights Computer Sync Light Strip Monitor RGB Screen LED Backlight for Gaming Room Atmosphere Decor",
   "Ourlife Compact Digital Camera, 2.8 inch LCD Screen, 16X Digital Zoom, Vlog Video Recorder",
-  "Calvin Klein Women's Monogram Logo Crewneck T-Shirt"
+  "Calvin Klein Women's Monogram Logo Crewneck T-Shirt",
+  "New Cotton Linen Shirts for Men Casual Shirts Lightweight Long Sleeve Henley Beach Shirts Hawaiian T Shirts for Men"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4695,5 +4698,5 @@
   "shot-1121-8"
  ],
  "since_ali": 1,
- "tg_offset": 260136634
+ "tg_offset": 260136636
 }
