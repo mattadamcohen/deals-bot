@@ -2,7 +2,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 5
+  "2026-12-11": 6
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -135,7 +135,7 @@
   "B0DQK5FQQY": "2026-12-04T11:15:53.384144+00:00",
   "B0DQV9PZ8S": "2026-11-17T18:01:00.469465+00:00",
   "B0DWY189WB": "2026-11-19T14:00:59.709483+00:00",
-  "B0DXC8K1S5": "2026-12-03T07:31:30.484236+00:00",
+  "B0DXC8K1S5": "2026-12-11T06:46:14.604433+00:00",
   "B0DYDC75Z6": "2026-12-01T10:46:14.872444+00:00",
   "B0DYDC96JY": "2026-11-16T18:16:27.065903+00:00",
   "B0DYDJ3T5B": "2026-12-06T09:31:15.016775+00:00",
@@ -495,7 +495,7 @@
   "colors water ripple projector": "2026-12-02T06:31:09.601803+00:00",
   "coltura shabbat wall light": "2026-12-03T19:00:59.633934+00:00",
   "columbia ascender ii hooded": "2026-11-27T06:31:14.418163+00:00",
-  "columbia ascender softshell jacket": "2026-12-03T07:31:30.484242+00:00",
+  "columbia ascender softshell jacket": "2026-12-11T06:46:14.604441+00:00",
   "columbia benton springs full": "2026-11-23T07:46:01.761921+00:00",
   "columbia fast trek ii": "2026-12-07T05:16:23.122983+00:00",
   "columbia fire side reignited": "2026-12-09T05:16:30.627198+00:00",
@@ -2149,7 +2149,7 @@
  "last_group_at": "2026-12-10T17:48:41.881680+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T05:20:58.400218+00:00",
- "last_post_at": "2026-12-11T06:30:56.899800+00:00",
+ "last_post_at": "2026-12-11T06:46:14.603891+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3287,17 +3287,54 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-10-22",
+   "sid": "focus-brand-fashion-2026-12-11-8",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
-   "focus": true,
-   "id": "Brand fashion",
+   "alt": [],
+   "id": "B0C5JR4VQ8",
+   "not_before": "2026-12-11T07:30:00+00:00",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-11-8",
-   "store": "amazon_focus",
-   "url": "focus"
+   "sid": "pick-1211-B0C5JR4VQ8",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0C5JR4VQ8?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "1005010228911244",
+   "not_before": "2026-12-11T08:45:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1211-1005010228911244",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3Rmc4zx"
+  },
+  {
+   "alt": [],
+   "id": "B0H5CFR1RD",
+   "not_before": "2026-12-11T11:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1211-B0H5CFR1RD",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0H5CFR1RD?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "1005007709215192",
+   "not_before": "2026-12-11T12:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1211-1005007709215192",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3ptrvRj"
+  },
+  {
+   "alt": [],
+   "id": "B0F3421LBZ",
+   "not_before": "2026-12-11T14:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1211-B0F3421LBZ",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0F3421LBZ?tag=ilamazondeals-20"
   }
  ],
  "posted": {
@@ -3513,7 +3550,7 @@
   "B0CLQY452C": "2026-12-07T06:31:15.661770+00:00",
   "B0CLQY615S": "2026-12-03T11:46:10.081781+00:00",
   "B0CLR7G8MK": "2026-11-27T06:31:14.399238+00:00",
-  "B0CLRB4QLM": "2026-12-03T07:31:30.464134+00:00",
+  "B0CLRB4QLM": "2026-12-11T06:46:14.576733+00:00",
   "B0CLRBNCG9": "2026-12-06T17:33:01.121150+00:00",
   "B0CM5FL5DS": "2026-11-30T07:49:01.206718+00:00",
   "B0CMS2FYQT": "2026-11-30T07:01:47.382795+00:00",
@@ -4256,10 +4293,10 @@
   "ksp-518812": "2026-12-10T16:01:04.275954+00:00"
  },
  "recent_categories": [
-  "kitchen",
   "aliexpress/closet organizer",
   "pick",
-  "aliexpress/plush toy"
+  "aliexpress/plush toy",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -4270,17 +4307,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "tech",
   "kids",
   "kitchen",
   "home",
   "other",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "Handmade Rattan Bread Proofing Basket Natural Fermentation Sourdough Banneton Bread Basket Dough Rattan Wicker Baking Bowl",
   "Tommy Hilfiger Men's Lightweight Waterproof Regatta Bomber Jacket",
   "Fabric Stain Remover Spray Dust Bleached Decontamination Treater Spray Effective Yellow Stains Removal for Laundry and Shoes",
   "Fifine Dynamic RGB Gaming Headset with Mic Over-Ear Headphones 7.1 Surround Sound PC PS4 PS5 3 EQ Options Game Movie Music",
@@ -4291,7 +4327,8 @@
   "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Black Cherry",
   "HTMCK 24 Pockets Over The Door Storage Organizer, Large Mesh Fabric Hanging Storage Bag with 4 Hooks for Bedroom Closet",
   "New Balance Women's 515 Sneaker",
-  "20cm Cute Little Monkey Pendant Plush Doll Animal Hanging Plushies Doll Bag Pendant Soft Stuffed Backpack Keychain Plush Dolls"
+  "20cm Cute Little Monkey Pendant Plush Doll Animal Hanging Plushies Doll Bag Pendant Soft Stuffed Backpack Keychain Plush Dolls",
+  "Columbia Men's Ascender Softshell Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4476,6 +4513,11 @@
   "pick-1210-1005007669717943",
   "pick-1210-1005010362220392",
   "pick-1210-1005011903292699",
+  "pick-1211-1005007709215192",
+  "pick-1211-1005010228911244",
+  "pick-1211-B0C5JR4VQ8",
+  "pick-1211-B0F3421LBZ",
+  "pick-1211-B0H5CFR1RD",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -4554,6 +4596,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136612
 }

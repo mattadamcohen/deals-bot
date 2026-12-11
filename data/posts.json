@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0C76WK38W",
-  "title": "Skechers Women's Go Walk Flex Grand Entry",
-  "title_he": "Skechers Women's Go Walk Flex Grand Entry",
-  "price": "$58.91",
-  "was": "$63.75",
-  "discount": "8%",
-  "rating": "4.4",
-  "reviews": "19,993",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2115,
-  "image": "https://m.media-amazon.com/images/I/81-UAuw7tHL._AC_SL1500_.jpg",
-  "variant": 551,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2115,
-   2116
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/c4d5bda5-b2af-4e62-80f6-22db394de707/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-10T07:06:06.902109+00:00"
- },
- {
   "asin": "B01GQBVKVO",
   "title": "Wrangler Men's Retro Slim Fit Bootcut Jean",
   "title_he": "רנגלר גברים רטרו Slim Fit חתיכת אתחול ג'ין",
@@ -1162,5 +1132,35 @@
   "category_en": "Plush toys",
   "category_he": "בובות פרווה",
   "posted_at": "2026-12-11T06:30:56.898260+00:00"
+ },
+ {
+  "asin": "B0CLRB4QLM",
+  "title": "Columbia Men's Ascender Softshell Jacket",
+  "title_he": "מעיל גברים Ascender Softshell של קולומביה",
+  "price": "$69.99",
+  "was": "$125.00",
+  "discount": "44%",
+  "rating": "4.7",
+  "reviews": "1,832",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2178,
+  "image": "https://m.media-amazon.com/images/I/61trWp7GqWL._AC_SL1500_.jpg",
+  "variant": 299,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2178,
+   2179
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/2575df7c-3125-4cf1-adc0-f1a70b070b89/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-11T06:46:14.598337+00:00"
  }
 ]
