@@ -8,7 +8,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 34
+  "2026-12-11": 35
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -158,7 +158,7 @@
   "B0F2GTFX66": "2026-12-04T14:05:41.156755+00:00",
   "B0F2TTKLPW": "2026-11-27T16:00:59.582367+00:00",
   "B0F34Z7CNP": "2026-12-11T14:05:49.184336+00:00",
-  "B0F3LRSV2S": "2026-12-02T11:16:19.358433+00:00",
+  "B0F3LRSV2S": "2026-12-11T19:31:22.369922+00:00",
   "B0F495VFT8": "2026-11-23T14:05:33.168623+00:00",
   "B0F4KVRVZC": "2026-11-30T09:01:02.054850+00:00",
   "B0F59CYVPV": "2026-11-27T07:01:19.516001+00:00",
@@ -453,7 +453,7 @@
   "calvin klein icon sport": "2026-12-08T06:31:15.043044+00:00",
   "calvin klein lightweight water": "2026-12-08T17:08:36.346277+00:00",
   "calvin klein microfiber pack": "2026-12-07T20:01:09.670264+00:00",
-  "calvin klein monogram logo": "2026-12-02T11:16:19.358439+00:00",
+  "calvin klein monogram logo": "2026-12-11T19:31:22.369928+00:00",
   "calvin klein nep v-neck": "2026-12-10T06:46:06.568426+00:00",
   "calvin klein performance logo": "2026-12-03T20:46:04.591094+00:00",
   "calvin klein performance printed": "2026-12-10T06:01:37.427613+00:00",
@@ -2211,7 +2211,7 @@
  "last_group_at": "2026-12-11T17:09:27.562740+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T10:34:42.122646+00:00",
- "last_post_at": "2026-12-11T19:01:53.266229+00:00",
+ "last_post_at": "2026-12-11T19:31:22.369529+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3353,14 +3353,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-11-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-11-20",
@@ -3756,7 +3748,7 @@
   "B0G5S4Z7GX": "2026-11-27T14:01:09.249569+00:00",
   "B0G5WBGTWK": "2026-11-27T10:30:55.311012+00:00",
   "B0G6RM5G15": "2026-12-06T17:33:01.026435+00:00",
-  "B0G75W32MH": "2026-12-02T11:16:19.266762+00:00",
+  "B0G75W32MH": "2026-12-11T19:31:22.312434+00:00",
   "B0GBZ1LYGN": "2026-12-03T20:46:04.562492+00:00",
   "B0GBZFWYC1": "2026-12-10T06:01:37.366530+00:00",
   "B0GCC2JV65": "2026-11-30T16:11:24.490058+00:00",
@@ -4391,8 +4383,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/tv backlight led sync",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -4404,17 +4396,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "other",
   "home",
   "other",
   "other",
   "home",
   "fashion",
   "tech",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Baby Cloth Book Toy Black White Activity Sensory Books Babies Kids Early Development Montessori Toys 0 12 Months Toddler Gifts",
   "Under Armour Men's Charged+ Ascend Running Shoes",
   "Weather Radio Emergency Multifunctional Radio FM AM WB Hand Crank Solar USB Charging 2000mAh Power Bank LED Flashlight Torch",
   "Skechers Women\u2019s Summits Dazzling Haze Sneaker",
@@ -4425,7 +4416,8 @@
   "2-in-1 Mini Galaxy Star Projector Night Light \u2013 Starry Sky Ambient Lamp for Bedroom Sleep & Decoration",
   "200/10pcs Long Disposable Shoe Covers Waterproof Non Slip Rain Boots Unisex Outdoor Travel Hiking Camping Rainy Days Elastic Top",
   "24-34 Inch USB PC LED Strip Lights Computer Sync Light Strip Monitor RGB Screen LED Backlight for Gaming Room Atmosphere Decor",
-  "Ourlife Compact Digital Camera, 2.8 inch LCD Screen, 16X Digital Zoom, Vlog Video Recorder"
+  "Ourlife Compact Digital Camera, 2.8 inch LCD Screen, 16X Digital Zoom, Vlog Video Recorder",
+  "Calvin Klein Women's Monogram Logo Crewneck T-Shirt"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4702,6 +4694,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136634
 }
