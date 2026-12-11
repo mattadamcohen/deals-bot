@@ -7,7 +7,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 27
+  "2026-12-11": 28
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -246,6 +246,7 @@
   "B0GXN8NPQX": "2026-12-08T18:31:39.124784+00:00",
   "B0GXW2PZR8": "2026-12-06T18:15:55.406833+00:00",
   "B0GXX9VHRJ": "2026-12-09T20:16:36.889637+00:00",
+  "B0GY5JZBFD": "2026-12-11T16:16:37.798096+00:00",
   "B0GY7XWWBL": "2026-12-10T13:16:28.373858+00:00",
   "B0GYPPKBF3": "2026-12-01T05:04:33.534055+00:00",
   "B0GYPX7F13": "2026-11-29T14:31:08.774976+00:00",
@@ -1030,6 +1031,7 @@
   "safer home flying insect": "2026-11-21T11:30:57.493045+00:00",
   "salon hair dryer w": "2026-11-27T06:15:45.631030+00:00",
   "samsung haf-qin exp genuine": "2026-11-18T14:34:05.411608+00:00",
+  "samsung microsdxc t gb": "2026-12-11T16:16:37.798103+00:00",
   "samsung t portable ssd": "2026-12-07T09:31:20.280406+00:00",
   "sandisk tb extreme portable": "2026-11-28T14:31:39.099629+00:00",
   "scentsicles winter fir scented": "2026-11-23T14:05:33.168625+00:00",
@@ -2196,7 +2198,7 @@
  "last_group_at": "2026-12-11T10:04:10.031697+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T10:34:42.122646+00:00",
- "last_post_at": "2026-12-11T16:02:08.845275+00:00",
+ "last_post_at": "2026-12-11T16:16:37.797593+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3380,14 +3382,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-11-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-11-16",
@@ -3781,6 +3775,7 @@
   "B0GQ4GPC6M": "2026-12-09T16:46:29.550839+00:00",
   "B0GQH2QVG7": "2026-12-06T18:15:55.347405+00:00",
   "B0GQVL33CS": "2026-12-02T16:46:46.748821+00:00",
+  "B0GQZFCYVY": "2026-12-11T16:16:37.762598+00:00",
   "B0GS7RRWWJ": "2026-12-09T05:02:49.971307+00:00",
   "B0GTFH1DNL": "2026-11-23T08:31:07.168583+00:00",
   "B0GVVNJ359": "2026-12-05T16:17:45.382726+00:00",
@@ -4390,10 +4385,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/power bank",
   "pick",
   "pick",
-  "aliexpress/lint remover"
+  "aliexpress/lint remover",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -4404,17 +4399,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "kitchen",
   "other",
   "home",
   "fashion",
   "tech",
   "other",
   "other",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "Inphic A9 Explorer V2 Wireless Gaming Mouse 500mA Battery Level Display Ergonomics Bluetooth Office Mouse For PC Laptop",
   "Columbia Men\u2019s Glennaker Lake II Rain Jacket",
   "4Pcs Self Adhesive Caster Wheels Super Load-bearing 5 Beads Universal 360\u00b0 Rotating Wheels For Home Appliances Storage Boxes",
   "LED Desktop Desk Lamp USB Rechargeable Lighting Eye Protection Room Night Light Bedroom Bedside Student Reading Lamp",
@@ -4425,7 +4419,8 @@
   "Weather Radio Emergency Multifunctional Radio FM AM WB Hand Crank Solar USB Charging 2000mAh Power Bank LED Flashlight Torch",
   "Skechers Women\u2019s Summits Dazzling Haze Sneaker",
   "\u05d6\u05d5\u05d2 \u05db\u05e8\u05d9\u05d5\u05ea \u05e9\u05d9\u05e0\u05d4 \u05d5\u05d9\u05e1\u05e7\u05d5 \u05de\u05e8\u05e1\u05dc\u05d4 \u05de\u05d1\u05d9\u05ea Viahome",
-  "Lint Catcher for Washing Machine Wear-resistant Reusable Washer Hair Catcher for Removing Sundries in Clothes"
+  "Lint Catcher for Washing Machine Wear-resistant Reusable Washer Hair Catcher for Removing Sundries in Clothes",
+  "Samsung microSDXC T7 128GB, Transfer Speeds Up to 170 MB/s"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4700,6 +4695,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136626
 }
