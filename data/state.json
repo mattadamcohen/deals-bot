@@ -6,7 +6,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 25
+  "2026-12-11": 26
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1200,6 +1200,7 @@
   "vention mah power bank": "2026-11-17T14:31:33.248594+00:00",
   "vention mah w pd": "2026-12-03T19:16:24.573100+00:00",
   "vgn dragonfly master plus": "2026-11-21T19:30:55.965608+00:00",
+  "viahome": "2026-12-11T15:30:56.980369+00:00",
   "video baby monitor with": "2026-11-24T11:45:51.546585+00:00",
   "video walkie talkies usb": "2026-11-25T07:00:58.089064+00:00",
   "vxe dragonfly r wireless": "2026-11-26T14:15:53.977345+00:00",
@@ -2068,7 +2069,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 317,
+ "giveaway_last_count": 318,
  "giveaway_last_milestone": 300,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2173,7 +2174,8 @@
   "5862203899",
   "454380813",
   "6047693211",
-  "8915335510"
+  "8915335510",
+  "538682752"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -2192,7 +2194,7 @@
  "last_group_at": "2026-12-11T10:04:10.031697+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T10:34:42.122646+00:00",
- "last_post_at": "2026-12-11T15:02:02.353642+00:00",
+ "last_post_at": "2026-12-11T15:30:56.979764+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2222,7 +2224,7 @@
    "left": 3
   },
   "2026-12-11": {
-   "joined": 12,
+   "joined": 13,
    "left": 2
   }
  },
@@ -3333,20 +3335,6 @@
  },
  "pick_queue": [
   {
-   "desc_he": "\u05d6\u05d5\u05d2 \u05db\u05e8\u05d9\u05d5\u05ea \u05de\u05e7\u05e6\u05e3 \u05d6\u05d9\u05db\u05e8\u05d5\u05df (\u05d5\u05d9\u05e1\u05e7\u05d5) \u05e9\u05de\u05ea\u05d0\u05d9\u05de\u05d5\u05ea \u05d0\u05ea \u05e2\u05e6\u05de\u05df \u05dc\u05e8\u05d0\u05e9 \u05d5\u05dc\u05e6\u05d5\u05d5\u05d0\u05e8, \u05dc\u05e9\u05d9\u05e0\u05d4 \u05e0\u05d5\u05d7\u05d4 \u05d9\u05d5\u05ea\u05e8",
-   "id": "519465",
-   "image": "https://img.ksp.co.il/item/519465/b_1.jpg",
-   "not_before": "2026-12-11T15:30:00+00:00",
-   "note_he": "\u2705 \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9",
-   "over_cap_ok": true,
-   "price": 149,
-   "sid": "pick-ksp-519465",
-   "store": "ksp",
-   "title": "\u05d6\u05d5\u05d2 \u05db\u05e8\u05d9\u05d5\u05ea \u05e9\u05d9\u05e0\u05d4 \u05d5\u05d9\u05e1\u05e7\u05d5 \u05de\u05e8\u05e1\u05dc\u05d4 \u05de\u05d1\u05d9\u05ea Viahome",
-   "url": "https://ksp.co.il/web/item/519465",
-   "was": 0
-  },
-  {
    "desc_he": "\u05de\u05d6\u05d5\u05d5\u05d3\u05ea \u05d8\u05e8\u05d5\u05dc\u05d9 \u05e2\u05dd \u05db\u05dc \u05de\u05d4 \u05e9\u05e6\u05e8\u05d9\u05da \u05dc\u05e6\u05d1\u05d9\u05e2\u05d4, \u05d4\u05d7\u05ea\u05de\u05d4 \u05d5\u05e7\u05d9\u05e9\u05d5\u05d8, \u05dc\u05d1\u05d9\u05ea \u05d5\u05dc\u05d3\u05e8\u05db\u05d9\u05dd. \u05de\u05ea\u05d0\u05d9\u05dd \u05de\u05d2\u05d9\u05dc 3",
    "id": "519027",
    "image": "https://img.ksp.co.il/item/519027/b_1.jpg",
@@ -4387,12 +4375,13 @@
   "ksp-512873": "2026-12-06T15:30:46.680525+00:00",
   "ksp-515724": "2026-12-04T14:30:57.399581+00:00",
   "ksp-516379": "2026-12-03T15:01:04.024593+00:00",
-  "ksp-518812": "2026-12-10T16:01:04.275954+00:00"
+  "ksp-518812": "2026-12-10T16:01:04.275954+00:00",
+  "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids gift toy",
   "pick",
   "aliexpress/power bank",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -4404,17 +4393,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "home",
   "tech",
   "kitchen",
   "other",
   "home",
   "fashion",
   "tech",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Peony",
   "Apexshift Men's Winter Jacket Warm Fleece Coat Parka",
   "Inphic A9 Explorer V2 Wireless Gaming Mouse 500mA Battery Level Display Ergonomics Bluetooth Office Mouse For PC Laptop",
   "Columbia Men\u2019s Glennaker Lake II Rain Jacket",
@@ -4425,7 +4413,8 @@
   "Baby Cloth Book Toy Black White Activity Sensory Books Babies Kids Early Development Montessori Toys 0 12 Months Toddler Gifts",
   "Under Armour Men's Charged+ Ascend Running Shoes",
   "Weather Radio Emergency Multifunctional Radio FM AM WB Hand Crank Solar USB Charging 2000mAh Power Bank LED Flashlight Torch",
-  "Skechers Women\u2019s Summits Dazzling Haze Sneaker"
+  "Skechers Women\u2019s Summits Dazzling Haze Sneaker",
+  "\u05d6\u05d5\u05d2 \u05db\u05e8\u05d9\u05d5\u05ea \u05e9\u05d9\u05e0\u05d4 \u05d5\u05d9\u05e1\u05e7\u05d5 \u05de\u05e8\u05e1\u05dc\u05d4 \u05de\u05d1\u05d9\u05ea Viahome"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4700,6 +4689,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136625
+ "since_ali": 2,
+ "tg_offset": 260136626
 }
