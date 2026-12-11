@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-11T12:26:22.161861+00:00",
+ "generated_at": "2026-12-11T18:41:33.502691+00:00",
  "telegram": {
-  "subscribers": 311,
+  "subscribers": 322,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -45,7 +45,7 @@
    },
    {
     "date": "2026-12-11",
-    "subs": 311
+    "subs": 322
    }
   ],
   "giveaway_entries": 5,
@@ -71,7 +71,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 950,
+  "total": 965,
   "by_day": [
    [
     "2026-11-14",
@@ -183,21 +183,21 @@
    ],
    [
     "2026-12-11",
-    20
+    35
    ]
   ],
   "by_store": {
-   "aliexpress": 518,
-   "amazon": 399,
-   "ksp": 33
+   "aliexpress": 524,
+   "amazon": 406,
+   "ksp": 35
   },
   "by_theme": {
-   "tech": 206,
-   "fashion": 158,
-   "other": 153,
-   "home": 141,
+   "tech": 208,
+   "other": 161,
+   "fashion": 159,
+   "home": 144,
    "kids": 130,
-   "kitchen": 59,
+   "kitchen": 60,
    "sport": 39,
    "beauty": 35,
    "car": 29
@@ -206,17 +206,17 @@
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 279,
-  "posts": 99
+  "followers": 280,
+  "posts": 101
  },
  "aliexpress": {
-  "items": 57,
-  "sales": 420.54,
-  "commission": 23.21,
+  "items": 59,
+  "sales": 428.85,
+  "commission": 23.37,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Payment Completed": 53,
+   "Payment Completed": 55,
    "Buyer Confirmed Receipt": 4,
    "Invalid": 2
   },
@@ -295,9 +295,9 @@
    ],
    [
     "2026-12-11",
-    2,
-    11.21,
-    0.77
+    4,
+    19.52,
+    0.93
    ]
   ],
   "orders": [
@@ -699,6 +699,20 @@
     "sale": 8.1,
     "commission": 0.56,
     "title": "1pc Curve Swerve Soccer Ball Magic Football Toy Great Gift P"
+   },
+   {
+    "date": "2026-12-11",
+    "status": "Payment Completed",
+    "sale": 6.77,
+    "commission": 0.06,
+    "title": "Stainless Steel Acne Removal Tool Set Acne Blackhead Removal"
+   },
+   {
+    "date": "2026-12-11",
+    "status": "Payment Completed",
+    "sale": 1.54,
+    "commission": 0.1,
+    "title": "Digital weight scale, high-precision bathroom scale, digital"
    },
    {
     "date": "2026-12-11",
