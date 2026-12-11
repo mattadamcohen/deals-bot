@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B09KSXF1GP",
-  "title": "Carhartt Men's Iconic K288 Logo Sweatshirt",
-  "title_he": "סווטשירט לוגו K288 אייקוני לגברים של Carhartt",
-  "price": "$59.97",
-  "was": "",
-  "discount": "",
-  "rating": "4.8",
-  "reviews": "52,574",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2132,
-  "image": "https://m.media-amazon.com/images/I/61Gq-JCeKfL._AC_SL1500_.jpg",
-  "variant": 22,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2132,
-   2133
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/c602e7c4-2c9b-48b8-b51c-ff3f73d49fc8.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-10T11:16:22.316354+00:00"
- },
- {
   "asin": "ali-1005006140253884",
   "title": "TakTark 3.2 Inch Wireless Video Baby Monitor With Lullabies Auto Night Vision Two Way Intercom Temperature Monitoring Babysitter",
   "title_he": "TakTark 3.2 Inch Wireless Video Baby Monitor With Lullabies Auto Night Vision Two Way Intercom Temperature Monitoring Babysitter",
@@ -1159,5 +1129,35 @@
   "category_en": "Home & Kitchen",
   "category_he": "בית ומטבח",
   "posted_at": "2026-12-11T10:34:48.305999+00:00"
+ },
+ {
+  "asin": "B0H5CFR1RD",
+  "title": "Apexshift Men's Winter Jacket Warm Fleece Coat Parka",
+  "title_he": "מעיל חורף גברים Apexshift מעיל פליסה חם",
+  "price": "$49.99",
+  "was": "$69.99",
+  "discount": "29%",
+  "rating": "4.2",
+  "reviews": "48",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2195,
+  "image": "https://m.media-amazon.com/images/I/81sYquhafBL._AC_SL1500_.jpg",
+  "variant": 585,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2195,
+   2196
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/58546337-5f5c-436c-b5b6-4aa5b990ca6a/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-11T11:01:07.563349+00:00"
  }
 ]

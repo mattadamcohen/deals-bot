@@ -2,7 +2,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 14
+  "2026-12-11": 15
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -261,6 +261,7 @@
   "B0H487S4HK": "2026-12-06T06:16:26.744024+00:00",
   "B0H4HMC3BN": "2026-12-06T17:15:51.514682+00:00",
   "B0H4JNX1SB": "2026-12-04T09:30:56.660362+00:00",
+  "B0H5CMPYMW": "2026-12-11T11:01:07.565626+00:00",
   "B0H5KS154B": "2026-11-19T07:34:38.275829+00:00",
   "B0H5WRQK7Q": "2026-11-16T10:34:59.369539+00:00",
   "B0H6WFTW7G": "2026-11-23T06:00:58.848495+00:00",
@@ -365,6 +366,7 @@
   "ankle socks": "2026-11-30T11:01:09.657174+00:00",
   "anne klein resin bracelet": "2026-12-07T16:05:40.638662+00:00",
   "aothia non-slip waterproof pu": "2026-11-14T07:29:50.467825+00:00",
+  "apexshift winter jacket warm": "2026-12-11T11:01:07.565631+00:00",
   "ariel": "2026-12-10T13:45:53.556036+00:00",
   "asometech w gan usb": "2026-12-02T16:30:54.471360+00:00",
   "astroai windshield cleaner tool": "2026-11-25T19:30:54.777020+00:00",
@@ -2166,7 +2168,7 @@
  "last_group_at": "2026-12-11T10:04:10.031697+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T10:34:42.122646+00:00",
- "last_post_at": "2026-12-11T10:34:48.307945+00:00",
+ "last_post_at": "2026-12-11T11:01:07.565172+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3308,15 +3310,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B0H5CFR1RD",
-   "not_before": "2026-12-11T11:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1211-B0H5CFR1RD",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0H5CFR1RD?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "1005007709215192",
    "not_before": "2026-12-11T12:30:00+00:00",
    "over_cap_ok": true,
@@ -3393,6 +3386,14 @@
    "sid": "pick-1211-1005013221359481",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c4TUxDIv"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-11-13",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3784,6 +3785,7 @@
   "B0H4WF89N4": "2026-12-04T14:05:41.139578+00:00",
   "B0H4ZG39CY": "2026-11-17T09:01:31.172010+00:00",
   "B0H51TZRMM": "2026-11-30T05:04:35.665836+00:00",
+  "B0H5CFR1RD": "2026-12-11T11:01:07.484047+00:00",
   "B0H5Q6ZYF6": "2026-12-09T19:31:34.821789+00:00",
   "B0H6CK52DX": "2026-12-08T06:46:13.261422+00:00",
   "B0H6CT6NQX": "2026-12-01T07:01:48.615460+00:00",
@@ -4362,9 +4364,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/plush toy",
-  "home-garden"
+  "home-garden",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -4375,17 +4377,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "other",
   "sport",
   "fashion",
   "fashion",
   "kids",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Black Cherry",
   "HTMCK 24 Pockets Over The Door Storage Organizer, Large Mesh Fabric Hanging Storage Bag with 4 Hooks for Bedroom Closet",
   "New Balance Women's 515 Sneaker",
   "20cm Cute Little Monkey Pendant Plush Doll Animal Hanging Plushies Doll Bag Pendant Soft Stuffed Backpack Keychain Plush Dolls",
@@ -4396,7 +4397,8 @@
   "Columbia Women's Kruser Ridge III Softshell Jacket",
   "Belted Waist Cropped Trench Jackets Women Double Breasted Stand Collar Coats 2025 Autumn Chic Casual Vintage Jacket Women Cloth",
   "Potdemiel Fun Series Marshmallow Keychain Cute Soothing Companion Plush Doll Soothing Toy Festival Gift Chrimas Birthday gift",
-  "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Peony"
+  "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Peony",
+  "Apexshift Men's Winter Jacket Warm Fleece Coat Parka"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4667,6 +4669,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260136618
 }
