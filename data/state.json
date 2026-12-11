@@ -7,7 +7,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 30
+  "2026-12-11": 31
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -721,6 +721,7 @@
   "in- charging station for": "2026-12-06T18:15:55.406838+00:00",
   "in- electric cleaning brush": "2026-11-20T09:01:03.673794+00:00",
   "in- electric spin scrubber": "2026-11-30T06:01:09.375807+00:00",
+  "in- galaxy star projector": "2026-12-11T17:31:02.984536+00:00",
   "in- hair straightener curler": "2026-11-23T11:15:47.931315+00:00",
   "in- hand-cranked rotating fruit": "2026-11-25T06:45:51.498182+00:00",
   "innoview portable monitor p": "2026-12-08T14:31:00.650807+00:00",
@@ -2202,7 +2203,7 @@
  "last_group_at": "2026-12-11T17:09:27.562740+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T10:34:42.122646+00:00",
- "last_post_at": "2026-12-11T17:09:27.562161+00:00",
+ "last_post_at": "2026-12-11T17:31:02.984032+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3353,15 +3354,6 @@
   },
   {
    "alt": [],
-   "id": "1005011748059121",
-   "not_before": "2026-12-11T17:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1211-1005011748059121",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c2QieLtf"
-  },
-  {
-   "alt": [],
    "id": "1005010114104695",
    "not_before": "2026-12-11T19:00:00+00:00",
    "over_cap_ok": true,
@@ -4193,6 +4185,7 @@
   "ali-1005011632977549": "2026-11-20T10:30:48.778629+00:00",
   "ali-1005011654080055": "2026-11-29T08:31:03.163084+00:00",
   "ali-1005011696952939": "2026-11-15T20:15:52.261614+00:00",
+  "ali-1005011748059121": "2026-12-11T17:31:02.940814+00:00",
   "ali-1005011752099805": "2026-11-24T07:45:43.637643+00:00",
   "ali-1005011760800389": "2026-11-29T07:30:54.088290+00:00",
   "ali-1005011806531370": "2026-12-02T13:30:55.142963+00:00",
@@ -4387,8 +4380,8 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/lint remover",
+  "pick",
   "pick",
   "pick"
  ],
@@ -4401,17 +4394,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "tech",
   "other",
   "other",
   "home",
   "other",
-  "other"
+  "other",
+  "home"
  ],
  "recent_titles": [
-  "4Pcs Self Adhesive Caster Wheels Super Load-bearing 5 Beads Universal 360\u00b0 Rotating Wheels For Home Appliances Storage Boxes",
   "LED Desktop Desk Lamp USB Rechargeable Lighting Eye Protection Room Night Light Bedroom Bedside Student Reading Lamp",
   "2L Hand Pressure Foam Sprayer Adjustable Nozzle Multi Purpose Household Cleaning Spray Bottle for Home Garden Car Wash",
   "POLO RALPH LAUREN Klarence Scuff Slipper",
@@ -4422,7 +4414,8 @@
   "\u05d6\u05d5\u05d2 \u05db\u05e8\u05d9\u05d5\u05ea \u05e9\u05d9\u05e0\u05d4 \u05d5\u05d9\u05e1\u05e7\u05d5 \u05de\u05e8\u05e1\u05dc\u05d4 \u05de\u05d1\u05d9\u05ea Viahome",
   "Lint Catcher for Washing Machine Wear-resistant Reusable Washer Hair Catcher for Removing Sundries in Clothes",
   "Samsung microSDXC T7 128GB, Transfer Speeds Up to 170 MB/s",
-  "\u05e2\u05e8\u05db\u05ea \u05d9\u05e6\u05d9\u05e8\u05d4 \u05d1\u05d8\u05e8\u05d5\u05dc\u05d9 \u05e2\u05dd \u05d8\u05d5\u05e9\u05d9\u05dd, \u05d7\u05d5\u05ea\u05de\u05d5\u05ea \u05d5\u05d7\u05d5\u05d1\u05e8\u05ea \u05e6\u05d1\u05d9\u05e2\u05d4 Multiprint, \u05de\u05e4\u05e8\u05e5 \u05d4\u05d4\u05e8\u05e4\u05ea\u05e7\u05d0\u05d5\u05ea"
+  "\u05e2\u05e8\u05db\u05ea \u05d9\u05e6\u05d9\u05e8\u05d4 \u05d1\u05d8\u05e8\u05d5\u05dc\u05d9 \u05e2\u05dd \u05d8\u05d5\u05e9\u05d9\u05dd, \u05d7\u05d5\u05ea\u05de\u05d5\u05ea \u05d5\u05d7\u05d5\u05d1\u05e8\u05ea \u05e6\u05d1\u05d9\u05e2\u05d4 Multiprint, \u05de\u05e4\u05e8\u05e5 \u05d4\u05d4\u05e8\u05e4\u05ea\u05e7\u05d0\u05d5\u05ea",
+  "2-in-1 Mini Galaxy Star Projector Night Light \u2013 Starry Sky Ambient Lamp for Bedroom Sleep & Decoration"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
