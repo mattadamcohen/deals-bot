@@ -2,7 +2,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 17
+  "2026-12-11": 18
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1025,6 +1025,7 @@
   "scodi flannel shirt jacket": "2026-11-24T09:19:41.368323+00:00",
   "screenless pocket digital camera": "2026-11-30T16:30:56.372652+00:00",
   "scrub daddy bbq steam": "2026-12-06T13:46:17.927778+00:00",
+  "self adhesive caster wheels": "2026-12-11T12:02:13.800881+00:00",
   "self-adhesive hook strong adhesive": "2026-12-09T15:32:44.117235+00:00",
   "self-squeezing desktop mops handheld": "2026-12-10T14:31:06.897748+00:00",
   "sencicimen x multi hair": "2026-11-25T12:01:57.196633+00:00",
@@ -2171,7 +2172,7 @@
  "last_group_at": "2026-12-11T10:04:10.031697+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T10:34:42.122646+00:00",
- "last_post_at": "2026-12-11T11:31:15.897269+00:00",
+ "last_post_at": "2026-12-11T12:02:13.800624+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3330,14 +3331,6 @@
    "url": "https://www.amazon.com/dp/B0F3421LBZ?tag=ilamazondeals-20"
   },
   {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-11-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "desc_he": "\u05d6\u05d5\u05d2 \u05db\u05e8\u05d9\u05d5\u05ea \u05de\u05e7\u05e6\u05e3 \u05d6\u05d9\u05db\u05e8\u05d5\u05df (\u05d5\u05d9\u05e1\u05e7\u05d5) \u05e9\u05de\u05ea\u05d0\u05d9\u05de\u05d5\u05ea \u05d0\u05ea \u05e2\u05e6\u05de\u05df \u05dc\u05e8\u05d0\u05e9 \u05d5\u05dc\u05e6\u05d5\u05d5\u05d0\u05e8, \u05dc\u05e9\u05d9\u05e0\u05d4 \u05e0\u05d5\u05d7\u05d4 \u05d9\u05d5\u05ea\u05e8",
    "id": "519465",
    "image": "https://img.ksp.co.il/item/519465/b_1.jpg",
@@ -3426,6 +3419,14 @@
    "store": "aliexpress",
    "title": "Ourlife Compact Digital Camera, 2.8 inch LCD Screen, 16X Digital Zoom, Vlog Video Recorder",
    "url": "https://s.click.aliexpress.com/e/_c4kx8SK5"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-11-14",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4100,6 +4101,7 @@
   "ali-1005009464686280": "2026-11-24T16:31:01.594663+00:00",
   "ali-1005009494354327": "2026-11-23T10:45:57.335195+00:00",
   "ali-1005009508758842": "2026-11-24T15:01:21.128021+00:00",
+  "ali-1005009508945385": "2026-12-11T12:02:13.760868+00:00",
   "ali-1005009522437194": "2026-11-17T15:31:26.822197+00:00",
   "ali-1005009523711986": "2026-11-29T13:30:51.896735+00:00",
   "ali-1005009548888829": "2026-11-25T12:46:29.668968+00:00",
@@ -4397,10 +4399,10 @@
   "ksp-518812": "2026-12-10T16:01:04.275954+00:00"
  },
  "recent_categories": [
-  "home-garden",
   "pick",
   "aliexpress/gaming mouse wireless",
-  "pick"
+  "pick",
+  "aliexpress/furniture wheels self adhesive"
  ],
  "recent_groups": [
   "kitchen",
@@ -4411,17 +4413,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "sport",
   "fashion",
   "fashion",
   "kids",
   "home",
   "fashion",
   "tech",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "20cm Cute Little Monkey Pendant Plush Doll Animal Hanging Plushies Doll Bag Pendant Soft Stuffed Backpack Keychain Plush Dolls",
   "Columbia Men's Ascender Softshell Jacket",
   "GameSir Nova Lite Wireless Gamepad, Bluetooth Gaming Controller with Hall Effect for Switch, Android, iOS, PC, Steam Games",
   "Guess Women's RENZY Sneaker",
@@ -4432,7 +4433,8 @@
   "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Peony",
   "Apexshift Men's Winter Jacket Warm Fleece Coat Parka",
   "Inphic A9 Explorer V2 Wireless Gaming Mouse 500mA Battery Level Display Ergonomics Bluetooth Office Mouse For PC Laptop",
-  "Columbia Men\u2019s Glennaker Lake II Rain Jacket"
+  "Columbia Men\u2019s Glennaker Lake II Rain Jacket",
+  "4Pcs Self Adhesive Caster Wheels Super Load-bearing 5 Beads Universal 360\u00b0 Rotating Wheels For Home Appliances Storage Boxes"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4707,6 +4709,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136619
 }
