@@ -2,7 +2,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 11
+  "2026-12-11": 12
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -962,6 +962,7 @@
   "portable air pump wireless": "2026-12-02T13:30:55.189357+00:00",
   "portable monitor hdmi-compatible laptop": "2026-11-30T05:46:04.509792+00:00",
   "portable monitor inch fhd": "2026-11-26T20:15:51.955050+00:00",
+  "potdemiel fun series marshmallow": "2026-12-11T09:45:49.012381+00:00",
   "powerful led solar outdoor": "2026-11-23T11:45:50.786347+00:00",
   "precision screwdriver set with": "2026-11-24T11:15:53.887482+00:00",
   "prettygarden fall oversized holiday": "2026-12-08T09:35:03.707036+00:00",
@@ -2159,7 +2160,7 @@
  "last_group_at": "2026-12-10T17:48:41.881680+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T05:20:58.400218+00:00",
- "last_post_at": "2026-12-11T09:30:55.525066+00:00",
+ "last_post_at": "2026-12-11T09:45:49.012190+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -4254,6 +4255,7 @@
   "ali-1005013138365436": "2026-12-04T05:31:19.878933+00:00",
   "ali-1005013148463497": "2026-11-26T18:30:54.405645+00:00",
   "ali-1005013158482764": "2026-11-19T09:01:16.635977+00:00",
+  "ali-1005013161739006": "2026-12-11T09:45:48.951500+00:00",
   "ali-1005013204118021": "2026-12-01T20:31:04.165597+00:00",
   "ali-1005013205564299": "2026-11-17T16:31:17.959626+00:00",
   "ali-1005013212982440": "2026-11-24T08:02:05.199716+00:00",
@@ -4342,10 +4344,10 @@
   "ksp-518812": "2026-12-10T16:01:04.275954+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/yoga mat",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/plush toy"
  ],
  "recent_groups": [
   "fashion",
@@ -4356,17 +4358,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "other",
   "kids",
   "fashion",
   "tech",
   "other",
   "sport",
   "fashion",
-  "fashion"
+  "fashion",
+  "kids"
  ],
  "recent_titles": [
-  "Tommy Hilfiger Men's Cable Knit Crewneck Sweater Lightweight Pullover",
   "5-20 Pcs Funny Glitter Sticky Hands toy Palm Elastic Sticky Squishy Slap Palm Toy Novelty Gift Party Favors supplies",
   "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Black Cherry",
   "HTMCK 24 Pockets Over The Door Storage Organizer, Large Mesh Fabric Hanging Storage Bag with 4 Hooks for Bedroom Closet",
@@ -4377,7 +4378,8 @@
   "Guess Women's RENZY Sneaker",
   "Yoga Kneeling Mat Thickened Flat Support Mat Knee Pad Portable Elbow Pad Yoga Mat Sports Fitness",
   "Columbia Women's Kruser Ridge III Softshell Jacket",
-  "Belted Waist Cropped Trench Jackets Women Double Breasted Stand Collar Coats 2025 Autumn Chic Casual Vintage Jacket Women Cloth"
+  "Belted Waist Cropped Trench Jackets Women Double Breasted Stand Collar Coats 2025 Autumn Chic Casual Vintage Jacket Women Cloth",
+  "Potdemiel Fun Series Marshmallow Keychain Cute Soothing Companion Plush Doll Soothing Toy Festival Gift Chrimas Birthday gift"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4647,6 +4649,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136617
 }
