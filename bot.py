@@ -1117,11 +1117,39 @@ def bucket_of(title, slug=None):
     return "other"
 
 
+_VARIANT_WORDS = set("""black white grey gray navy blue red green pink purple yellow orange brown beige tan khaki olive
+cream ivory silver gold rose peony teal charcoal camel small medium large xlarge xl xxl xs size pack pcs piece pieces
+men mens women womens unisex""".split())
+
+
+def product_key(title):
+    """Words that name the product, without colour/size/variant words (Amazon gives each colour its own ASIN)."""
+    head = re.split(r"\s[-|,(]\s?|,", (title or "").lower())[0]
+    return {w for w in re.findall(r"[a-z0-9]+", head) if len(w) > 2 and w not in _VARIANT_WORDS}
+
+
+def posted_same_product(title, days=None):
+    """Same product (any colour/size/ASIN) posted in the last `days` days? Returns its title or None."""
+    k = product_key(title)
+    if len(k) < 3:
+        return None
+    since = (now() - timedelta(days=days or CONFIG.get("same_product_days", 7))).isoformat()
+    for x in load_json(ROOT / "data" / "site_deals.json", []):
+        if x.get("posted_at", "") >= since:
+            o = product_key(x.get("title_en"))
+            if o and len(k & o) / len(k | o) >= CONFIG.get("same_product_overlap", 0.8):
+                return x.get("title_en")
+    return None
+
+
 def clashes(state, title, slug=None):
     """Variety across BOTH stores: no same product type in the last few posts, no same brand back to back."""
     if "recent_titles" not in state:  # first run with this rule: start from the posts log
         state["recent_titles"] = [x.get("title", "") for x in load_json(ROOT / "data" / "posts.json", [])][-12:]
     recent = state["recent_titles"]
+    same = posted_same_product(title)
+    if same:  # Matt, Dec 11: the Columbia Glennaker jacket went out twice under two colour ASINs
+        return f"same product posted in the last {CONFIG.get('same_product_days', 7)} days ({same[:40]})"
     typ, brand = product_type(title), brand_of(title)
     if typ and typ in [product_type(x) for x in recent[-CONFIG.get("diversity_posts", 6):]]:
         return f"another {typ} was posted recently"
