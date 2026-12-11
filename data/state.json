@@ -1,8 +1,11 @@
 {
+ "ali_query_used": {
+  "kids gift toy": "2026-12-11T13:46:39.857085+00:00"
+ },
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 21
+  "2026-12-11": 22
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -377,6 +380,7 @@
   "automatic electric fruit peeler": "2026-11-20T10:30:48.899396+00:00",
   "automatic garbage with lids": "2026-11-20T07:00:54.847423+00:00",
   "away toy story carry-on": "2026-12-05T17:01:05.982118+00:00",
+  "baby cloth book toy": "2026-12-11T13:46:47.617063+00:00",
   "baby head protector backpack": "2026-11-16T08:01:44.321795+00:00",
   "backpack school bag girl": "2026-11-24T20:31:35.812339+00:00",
   "balance stacking board games": "2026-11-23T15:01:13.989479+00:00",
@@ -2058,7 +2062,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 313,
+ "giveaway_last_count": 314,
  "giveaway_last_milestone": 300,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2159,7 +2163,8 @@
   "1299012183",
   "1107819783",
   "657507107",
-  "535117109"
+  "535117109",
+  "5862203899"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -2178,7 +2183,7 @@
  "last_group_at": "2026-12-11T10:04:10.031697+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T10:34:42.122646+00:00",
- "last_post_at": "2026-12-11T13:15:57.236825+00:00",
+ "last_post_at": "2026-12-11T13:46:47.616774+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2208,7 +2213,7 @@
    "left": 3
   },
   "2026-12-11": {
-   "joined": 8,
+   "joined": 9,
    "left": 2
   }
  },
@@ -3401,14 +3406,6 @@
   },
   {
    "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-11-14",
-   "store": "ali_coupon",
-   "url": "coupon"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-11-15",
@@ -3928,6 +3925,7 @@
   "ali-1005007011535785": "2026-11-19T11:01:21.077597+00:00",
   "ali-1005007013974125": "2026-11-28T18:45:49.719728+00:00",
   "ali-1005007016024919": "2026-11-21T07:30:51.873176+00:00",
+  "ali-1005007016064809": "2026-12-11T13:46:47.538516+00:00",
   "ali-1005007031883259": "2026-12-01T13:31:02.492738+00:00",
   "ali-1005007038070319": "2026-12-09T06:35:18.425151+00:00",
   "ali-1005007038898033": "2026-11-30T17:06:05.830501+00:00",
@@ -4389,10 +4387,10 @@
   "ksp-518812": "2026-12-10T16:01:04.275954+00:00"
  },
  "recent_categories": [
-  "aliexpress/furniture wheels self adhesive",
   "pick",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/kids gift toy"
  ],
  "recent_groups": [
   "kitchen",
@@ -4403,17 +4401,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "tech",
   "fashion",
   "home",
   "tech",
   "kitchen",
-  "other"
+  "other",
+  "home"
  ],
  "recent_titles": [
-  "Yoga Kneeling Mat Thickened Flat Support Mat Knee Pad Portable Elbow Pad Yoga Mat Sports Fitness",
   "Columbia Women's Kruser Ridge III Softshell Jacket",
   "Belted Waist Cropped Trench Jackets Women Double Breasted Stand Collar Coats 2025 Autumn Chic Casual Vintage Jacket Women Cloth",
   "Potdemiel Fun Series Marshmallow Keychain Cute Soothing Companion Plush Doll Soothing Toy Festival Gift Chrimas Birthday gift",
@@ -4424,7 +4421,8 @@
   "4Pcs Self Adhesive Caster Wheels Super Load-bearing 5 Beads Universal 360\u00b0 Rotating Wheels For Home Appliances Storage Boxes",
   "LED Desktop Desk Lamp USB Rechargeable Lighting Eye Protection Room Night Light Bedroom Bedside Student Reading Lamp",
   "2L Hand Pressure Foam Sprayer Adjustable Nozzle Multi Purpose Household Cleaning Spray Bottle for Home Garden Car Wash",
-  "POLO RALPH LAUREN Klarence Scuff Slipper"
+  "POLO RALPH LAUREN Klarence Scuff Slipper",
+  "Baby Cloth Book Toy Black White Activity Sensory Books Babies Kids Early Development Montessori Toys 0 12 Months Toddler Gifts"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4699,6 +4697,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136621
+ "since_ali": 0,
+ "tg_offset": 260136622
 }
