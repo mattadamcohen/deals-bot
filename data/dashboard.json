@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-11T09:26:00.672935+00:00",
+ "generated_at": "2026-12-11T12:26:22.161861+00:00",
  "telegram": {
-  "subscribers": 309,
+  "subscribers": 311,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -45,7 +45,7 @@
    },
    {
     "date": "2026-12-11",
-    "subs": 309
+    "subs": 311
    }
   ],
   "giveaway_entries": 5,
@@ -71,7 +71,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 941,
+  "total": 950,
   "by_day": [
    [
     "2026-11-14",
@@ -183,20 +183,20 @@
    ],
    [
     "2026-12-11",
-    11
+    20
    ]
   ],
   "by_store": {
-   "aliexpress": 515,
-   "amazon": 393,
+   "aliexpress": 518,
+   "amazon": 399,
    "ksp": 33
   },
   "by_theme": {
-   "tech": 202,
-   "fashion": 156,
+   "tech": 206,
+   "fashion": 158,
    "other": 153,
-   "home": 139,
-   "kids": 129,
+   "home": 141,
+   "kids": 130,
    "kitchen": 59,
    "sport": 39,
    "beauty": 35,
@@ -207,16 +207,16 @@
  },
  "instagram": {
   "followers": 279,
-  "posts": 98
+  "posts": 99
  },
  "aliexpress": {
-  "items": 55,
-  "sales": 409.33,
-  "commission": 22.44,
+  "items": 57,
+  "sales": 420.54,
+  "commission": 23.21,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Payment Completed": 51,
+   "Payment Completed": 53,
    "Buyer Confirmed Receipt": 4,
    "Invalid": 2
   },
@@ -292,6 +292,12 @@
     2,
     14.2,
     0.98
+   ],
+   [
+    "2026-12-11",
+    2,
+    11.21,
+    0.77
    ]
   ],
   "orders": [
@@ -693,6 +699,20 @@
     "sale": 8.1,
     "commission": 0.56,
     "title": "1pc Curve Swerve Soccer Ball Magic Football Toy Great Gift P"
+   },
+   {
+    "date": "2026-12-11",
+    "status": "Payment Completed",
+    "sale": 5.53,
+    "commission": 0.38,
+    "title": "200/10pcs Long Disposable Shoe Covers Waterproof Non Slip Ra"
+   },
+   {
+    "date": "2026-12-11",
+    "status": "Payment Completed",
+    "sale": 5.68,
+    "commission": 0.39,
+    "title": "Wear Resistant Children's Cartoon Anti Slip Shoe Cover,Water"
    }
   ]
  },
