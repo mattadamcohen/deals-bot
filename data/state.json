@@ -8,7 +8,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 33
+  "2026-12-11": 34
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -944,6 +944,7 @@
   "original broadlink rm pro": "2026-11-19T14:30:55.884073+00:00",
   "original roborock s maxv": "2026-11-17T18:30:57.115494+00:00",
   "original shimano mt mt": "2026-12-01T06:01:04.773697+00:00",
+  "ourlife compact digital camera": "2026-12-11T19:01:53.266675+00:00",
   "ourlife wifi camera smart": "2026-12-06T14:19:43.832694+00:00",
   "outdoor christmas light solar": "2026-12-07T12:00:59.889804+00:00",
   "outdoor led solar fairy": "2026-11-21T07:30:51.988022+00:00",
@@ -1280,8 +1281,6 @@
   "8775276959:2026-12-11": 1
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-03-21",
-  "focus-kitchen-and-home-2026-12-04-11",
   "focus-kitchen-and-home-2026-12-04-16",
   "focus-kitchen-and-home-2026-12-05-16",
   "focus-kitchen-and-home-2026-12-05-21",
@@ -1302,6 +1301,7 @@
   "focus-kitchen-and-home-2026-12-10-21",
   "focus-kitchen-and-home-2026-12-11-11",
   "focus-kitchen-and-home-2026-12-11-16",
+  "focus-kitchen-and-home-2026-12-11-21",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1339,7 +1339,8 @@
   "focus-men-s-brand-fashion-2026-12-10-21",
   "focus-men-s-brand-fashion-2026-12-11-11",
   "focus-men-s-brand-fashion-2026-12-11-12",
-  "focus-men-s-brand-fashion-2026-12-11-18"
+  "focus-men-s-brand-fashion-2026-12-11-18",
+  "focus-men-s-brand-fashion-2026-12-11-21"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2209,7 +2210,7 @@
  "last_group_at": "2026-12-11T17:09:27.562740+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T10:34:42.122646+00:00",
- "last_post_at": "2026-12-11T18:46:04.008738+00:00",
+ "last_post_at": "2026-12-11T19:01:53.266229+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3350,32 +3351,6 @@
  },
  "pick_queue": [
   {
-   "alt": [],
-   "id": "1005010114104695",
-   "not_before": "2026-12-11T19:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1211-1005010114104695",
-   "store": "aliexpress",
-   "title": "Ourlife Compact Digital Camera, 2.8 inch LCD Screen, 16X Digital Zoom, Vlog Video Recorder",
-   "url": "https://s.click.aliexpress.com/e/_c4kx8SK5"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-11-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-11-19",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
@@ -3408,6 +3383,22 @@
    "sid": "pick-1211-1005012868436560",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c326vVap"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-11-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-11-21",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4133,6 +4124,7 @@
   "ali-1005010105919420": "2026-12-10T13:02:06.892116+00:00",
   "ali-1005010109614553": "2026-11-22T18:15:51.568598+00:00",
   "ali-1005010111453617": "2026-11-23T05:45:47.839435+00:00",
+  "ali-1005010114104695": "2026-12-11T19:01:53.219962+00:00",
   "ali-1005010137645720": "2026-12-05T18:30:55.102776+00:00",
   "ali-1005010152716801": "2026-12-01T10:30:58.984723+00:00",
   "ali-1005010154988579": "2026-11-27T08:02:08.039142+00:00",
@@ -4399,8 +4391,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/tv backlight led sync"
+  "aliexpress/tv backlight led sync",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -4412,16 +4404,15 @@
  ],
  "recent_themes": [
   "other",
-  "other",
   "home",
   "other",
   "other",
   "home",
   "fashion",
+  "tech",
   "tech"
  ],
  "recent_titles": [
-  "POLO RALPH LAUREN Klarence Scuff Slipper",
   "Baby Cloth Book Toy Black White Activity Sensory Books Babies Kids Early Development Montessori Toys 0 12 Months Toddler Gifts",
   "Under Armour Men's Charged+ Ascend Running Shoes",
   "Weather Radio Emergency Multifunctional Radio FM AM WB Hand Crank Solar USB Charging 2000mAh Power Bank LED Flashlight Torch",
@@ -4432,7 +4423,8 @@
   "\u05e2\u05e8\u05db\u05ea \u05d9\u05e6\u05d9\u05e8\u05d4 \u05d1\u05d8\u05e8\u05d5\u05dc\u05d9 \u05e2\u05dd \u05d8\u05d5\u05e9\u05d9\u05dd, \u05d7\u05d5\u05ea\u05de\u05d5\u05ea \u05d5\u05d7\u05d5\u05d1\u05e8\u05ea \u05e6\u05d1\u05d9\u05e2\u05d4 Multiprint, \u05de\u05e4\u05e8\u05e5 \u05d4\u05d4\u05e8\u05e4\u05ea\u05e7\u05d0\u05d5\u05ea",
   "2-in-1 Mini Galaxy Star Projector Night Light \u2013 Starry Sky Ambient Lamp for Bedroom Sleep & Decoration",
   "200/10pcs Long Disposable Shoe Covers Waterproof Non Slip Rain Boots Unisex Outdoor Travel Hiking Camping Rainy Days Elastic Top",
-  "24-34 Inch USB PC LED Strip Lights Computer Sync Light Strip Monitor RGB Screen LED Backlight for Gaming Room Atmosphere Decor"
+  "24-34 Inch USB PC LED Strip Lights Computer Sync Light Strip Monitor RGB Screen LED Backlight for Gaming Room Atmosphere Decor",
+  "Ourlife Compact Digital Camera, 2.8 inch LCD Screen, 16X Digital Zoom, Vlog Video Recorder"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
