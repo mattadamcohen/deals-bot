@@ -7,7 +7,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 31
+  "2026-12-11": 32
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -815,6 +815,7 @@
   "logitech g lightspeed wireless": "2026-12-07T15:31:27.096616+00:00",
   "logitech m wireless bluetooth": "2026-11-16T10:01:27.078854+00:00",
   "logitech signature m l": "2026-12-11T10:04:09.977000+00:00",
+  "long disposable shoe covers": "2026-12-11T18:30:59.604947+00:00",
   "long steel wire pole": "2026-11-26T12:31:07.133475+00:00",
   "loratap tuya smart life": "2026-11-24T09:45:55.521379+00:00",
   "low-power wifi video doorbell": "2026-11-21T05:31:25.483514+00:00",
@@ -2206,7 +2207,7 @@
  "last_group_at": "2026-12-11T17:09:27.562740+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T10:34:42.122646+00:00",
- "last_post_at": "2026-12-11T17:31:02.984032+00:00",
+ "last_post_at": "2026-12-11T18:30:59.604603+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3348,15 +3349,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005013221359481",
-   "not_before": "2026-12-11T18:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1211-1005013221359481",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c4TUxDIv"
-  },
-  {
-   "alt": [],
    "id": "1005010114104695",
    "not_before": "2026-12-11T19:00:00+00:00",
    "over_cap_ok": true,
@@ -3364,22 +3356,6 @@
    "store": "aliexpress",
    "title": "Ourlife Compact Digital Camera, 2.8 inch LCD Screen, 16X Digital Zoom, Vlog Video Recorder",
    "url": "https://s.click.aliexpress.com/e/_c4kx8SK5"
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-11-16",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-11-17",
-   "store": "amazon_focus",
-   "url": "focus"
   },
   {
    "focus": true,
@@ -3394,6 +3370,22 @@
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-11-19",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-11-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-11-20",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4296,6 +4288,7 @@
   "ali-1005013204118021": "2026-12-01T20:31:04.165597+00:00",
   "ali-1005013205564299": "2026-11-17T16:31:17.959626+00:00",
   "ali-1005013212982440": "2026-11-24T08:02:05.199716+00:00",
+  "ali-1005013221359481": "2026-12-11T18:30:59.483317+00:00",
   "ali-1005013221749099": "2026-11-27T18:00:56.959728+00:00",
   "ali-1005013255675231": "2026-11-18T15:01:02.388792+00:00",
   "ali-1005013261781803": "2026-11-21T18:00:54.788125+00:00",
@@ -4383,7 +4376,7 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/lint remover",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -4397,17 +4390,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "other",
   "other",
   "home",
   "other",
   "other",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "LED Desktop Desk Lamp USB Rechargeable Lighting Eye Protection Room Night Light Bedroom Bedside Student Reading Lamp",
   "2L Hand Pressure Foam Sprayer Adjustable Nozzle Multi Purpose Household Cleaning Spray Bottle for Home Garden Car Wash",
   "POLO RALPH LAUREN Klarence Scuff Slipper",
   "Baby Cloth Book Toy Black White Activity Sensory Books Babies Kids Early Development Montessori Toys 0 12 Months Toddler Gifts",
@@ -4418,7 +4410,8 @@
   "Lint Catcher for Washing Machine Wear-resistant Reusable Washer Hair Catcher for Removing Sundries in Clothes",
   "Samsung microSDXC T7 128GB, Transfer Speeds Up to 170 MB/s",
   "\u05e2\u05e8\u05db\u05ea \u05d9\u05e6\u05d9\u05e8\u05d4 \u05d1\u05d8\u05e8\u05d5\u05dc\u05d9 \u05e2\u05dd \u05d8\u05d5\u05e9\u05d9\u05dd, \u05d7\u05d5\u05ea\u05de\u05d5\u05ea \u05d5\u05d7\u05d5\u05d1\u05e8\u05ea \u05e6\u05d1\u05d9\u05e2\u05d4 Multiprint, \u05de\u05e4\u05e8\u05e5 \u05d4\u05d4\u05e8\u05e4\u05ea\u05e7\u05d0\u05d5\u05ea",
-  "2-in-1 Mini Galaxy Star Projector Night Light \u2013 Starry Sky Ambient Lamp for Bedroom Sleep & Decoration"
+  "2-in-1 Mini Galaxy Star Projector Night Light \u2013 Starry Sky Ambient Lamp for Bedroom Sleep & Decoration",
+  "200/10pcs Long Disposable Shoe Covers Waterproof Non Slip Rain Boots Unisex Outdoor Travel Hiking Camping Rainy Days Elastic Top"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4694,5 +4687,5 @@
   "shot-1121-8"
  ],
  "since_ali": 2,
- "tg_offset": 260136632
+ "tg_offset": 260136633
 }
