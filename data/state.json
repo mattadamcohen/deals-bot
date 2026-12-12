@@ -19,7 +19,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-12": 27
+  "2026-12-12": 28
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -51,6 +51,7 @@
   "B096XNVFP1": "2026-11-19T16:34:06.926534+00:00",
   "B098F4RKGJ": "2026-11-16T17:01:49.105019+00:00",
   "B098L2XJGH": "2026-11-27T11:01:26.144011+00:00",
+  "B09B165ZPS": "2026-12-12T16:07:04.226285+00:00",
   "B09JFMBWJX": "2026-11-23T14:05:33.168573+00:00",
   "B09QT4DRMB": "2026-11-26T15:01:28.855389+00:00",
   "B09S19H7SP": "2026-12-04T07:05:39.881595+00:00",
@@ -703,6 +704,7 @@
   "gorilla grip bath rug": "2026-11-14T14:24:16.655661+00:00",
   "gorilla grip extra long": "2026-11-23T13:49:08.988431+00:00",
   "govee rgbic floor lamp": "2026-12-06T16:18:56.745771+00:00",
+  "govee rgbic led strip": "2026-12-12T16:07:04.226291+00:00",
   "gps bike computer igpsport": "2026-11-24T17:30:59.545223+00:00",
   "grace stella award winning": "2026-11-20T07:33:58.796727+00:00",
   "granny says cube storage": "2026-12-01T07:16:09.806657+00:00",
@@ -1332,7 +1334,6 @@
   "8775276959:2026-12-11": 1
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-06-16",
   "focus-kitchen-and-home-2026-12-06-21",
   "focus-kitchen-and-home-2026-12-07-11",
   "focus-kitchen-and-home-2026-12-07-16",
@@ -1391,7 +1392,8 @@
   "focus-men-s-brand-fashion-2026-12-11-18",
   "focus-men-s-brand-fashion-2026-12-11-21",
   "focus-men-s-brand-fashion-2026-12-12-11",
-  "focus-men-s-brand-fashion-2026-12-12-12"
+  "focus-men-s-brand-fashion-2026-12-12-12",
+  "focus-men-s-brand-fashion-2026-12-12-18"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2312,7 +2314,7 @@
  "last_group_at": "2026-12-12T10:04:11.853212+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T15:19:40.207674+00:00",
- "last_post_at": "2026-12-12T15:46:10.220159+00:00",
+ "last_post_at": "2026-12-12T16:07:04.226005+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -3510,22 +3512,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-12-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-12-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-12-16",
@@ -3537,6 +3523,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-12-17",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-12-18",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3688,6 +3682,7 @@
   "B09R8S6RGC": "2026-12-09T07:01:25.309297+00:00",
   "B09RTVD1GF": "2026-11-18T17:00:58.161748+00:00",
   "B09V7Z4TJG": "2026-11-27T14:49:08.322837+00:00",
+  "B09VBZC2CX": "2026-12-12T16:07:04.167881+00:00",
   "B09VMRZWX6": "2026-12-07T13:16:53.687836+00:00",
   "B09X21BH3P": "2026-12-02T08:16:46.462087+00:00",
   "B09XGKJV3R": "2026-12-10T05:16:10.942634+00:00",
@@ -4562,10 +4557,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "videogames/402053011",
   "fashion/1044646",
-  "aliexpress/milk frother"
+  "aliexpress/milk frother",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -4576,17 +4571,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "car",
   "tech",
   "other",
   "home",
   "other",
   "tech",
   "fashion",
-  "kitchen"
+  "kitchen",
+  "other"
  ],
  "recent_titles": [
-  "NEW DIY Camera Mirror Flower Film Retro Polaroid Rose laurel Building Blocks Kit Girls Bricks Movie Model Kids Toy Children",
   "ELECTOP 1000 Mbps Ethernet Adapter for Fire TV Stick, Micro USB to RJ45 Gigabit Ethernet Network Adapter Compatible with 4K Fire Stick, Fire TV Cube",
   "Razor Holder Bathroom Storage Hooks Toothbrush Self-adhesive Stand Punch Free Traceless Electric Shaving Brush Holder Organizer",
   "LEGO Star Wars Gingerbread AT-AT Walker 40806",
@@ -4597,7 +4591,8 @@
   "Nike Womens Nike Pegasus 41 Gore-tex Wasserdichter Stra\u00dfenlaufschuh F\u00fcr Damen",
   "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black",
   "Hagon PRO Disposable Rain Ponchos for Adults, Hooded Poncho, Family 5 Pack",
-  "Wireless Milk Foamer Coffee Whisk Mixer Electric Blender Egg Beater Mini Frother Handle Stirrer Cappuccino Maker Cooking Tools"
+  "Wireless Milk Foamer Coffee Whisk Mixer Electric Blender Egg Beater Mini Frother Handle Stirrer Cappuccino Maker Cooking Tools",
+  "Govee 100ft RGBIC LED Strip Lights, Work with Alexa and Google Assistant"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4874,6 +4869,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136681
 }
