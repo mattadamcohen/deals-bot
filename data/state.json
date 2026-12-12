@@ -15,7 +15,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-12": 13
+  "2026-12-12": 14
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -241,7 +241,7 @@
   "B0GN4Y9MPY": "2026-11-30T10:01:35.586844+00:00",
   "B0GN56MFGM": "2026-12-03T09:46:10.612163+00:00",
   "B0GR2L13SV": "2026-11-30T12:05:04.311093+00:00",
-  "B0GR4GWXVW": "2026-12-02T16:46:46.805122+00:00",
+  "B0GR4GWXVW": "2026-12-12T10:31:57.962465+00:00",
   "B0GR574X4L": "2026-12-08T07:06:18.233706+00:00",
   "B0GS1X69LD": "2026-12-02T14:45:51.490985+00:00",
   "B0GTWFJM8M": "2026-12-08T10:01:30.523695+00:00",
@@ -703,7 +703,7 @@
   "hand pressure foam sprayer": "2026-12-11T13:01:08.551050+00:00",
   "handmade rattan bread proofing": "2026-12-10T17:17:30.585340+00:00",
   "hanes beefy-t cotton crewneck": "2026-11-17T06:01:17.389969+00:00",
-  "hanes undershirt crewneck pack": "2026-12-02T16:46:46.805126+00:00",
+  "hanes undershirt crewneck pack": "2026-12-12T10:31:57.962469+00:00",
   "happy nuts comfort cream": "2026-11-25T16:45:53.588879+00:00",
   "hasbro gaming connect marvel": "2026-12-04T07:05:39.881599+00:00",
   "hasbro gaming monopoly junior": "2026-12-04T09:30:56.660369+00:00",
@@ -2276,7 +2276,7 @@
  "last_group_at": "2026-12-12T10:04:11.853212+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T08:34:32.989452+00:00",
- "last_post_at": "2026-12-12T10:04:11.852501+00:00",
+ "last_post_at": "2026-12-12T10:31:57.962221+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3454,22 +3454,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-12-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-12-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-12-11",
@@ -3873,7 +3857,7 @@
   "B0GN93PVYX": "2026-11-29T10:15:52.620945+00:00",
   "B0GQ4GPC6M": "2026-12-09T16:46:29.550839+00:00",
   "B0GQH2QVG7": "2026-12-06T18:15:55.347405+00:00",
-  "B0GQVL33CS": "2026-12-02T16:46:46.748821+00:00",
+  "B0GQVL33CS": "2026-12-12T10:31:57.914336+00:00",
   "B0GQZFCYVY": "2026-12-11T16:16:37.762598+00:00",
   "B0GR6SKQV1": "2026-12-12T10:04:11.799760+00:00",
   "B0GS7RRWWJ": "2026-12-09T05:02:49.971307+00:00",
@@ -4499,10 +4483,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/plush toy",
   "pick",
-  "aliexpress/backpack"
+  "aliexpress/backpack",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -4513,17 +4497,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "other",
   "pets",
   "fashion",
   "tech",
   "fashion",
   "kids",
   "tech",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "Carhartt Men's Iconic K288 Logo Sweatshirt",
   "HAYLOU Solar Lite 2 Smartwatch 1.43'' AMOLED Display 24h Health Monitoring 150+ Sports Modes Voice Calling Smart Watch 1ATM",
   "Zulay Kitchen 5 Piece Silicone Utensil Set",
   "AIRAJ Multifunctional Tool Bags 1680D Oxford Cloth Electrician Bags Waterproof and Wear-Resistant High Capacity Storage Bags",
@@ -4534,7 +4517,8 @@
   "Tommy Hilfiger Solid Cate Sweater",
   "Sky Dragon Pendant Marshmallow Plush Keychain Cherry Plush Keychain Golf Series Plush Toy Backpack Charm Halloween Gift",
   "Sony MDRZX110NC Noise Canceling On Ear Headphones, Black, Wired",
-  "2Pcs Inflatable Travel Pillows or Pumps Portable Ultralight Camping Blow Up Air Pillow for Airplane Car Office Hiking Backpack"
+  "2Pcs Inflatable Travel Pillows or Pumps Portable Ultralight Camping Blow Up Air Pillow for Airplane Car Office Hiking Backpack",
+  "Hanes Men's Undershirt Crewneck 5-Pack\u2014 Midweight T-Shirts"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4811,6 +4795,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136667
 }
