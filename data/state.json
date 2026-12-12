@@ -17,7 +17,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-12": 20
+  "2026-12-12": 21
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1301,6 +1301,7 @@
   "ymi bozcaada magnetic travel": "2026-12-05T17:15:54.916466+00:00",
   "yofidra bar brushless high": "2026-12-09T16:01:22.077811+00:00",
   "yofidra bar high pressure": "2026-12-04T08:30:59.009873+00:00",
+  "yofidra brushless electric hammer": "2026-12-12T13:16:50.843164+00:00",
   "yoga building blocks cubes": "2026-12-02T11:45:54.372681+00:00",
   "yoga kneeling mat thickened": "2026-12-11T08:01:11.253611+00:00",
   "yz for tesla model": "2026-11-16T14:16:40.544463+00:00",
@@ -2288,7 +2289,7 @@
  "last_group_at": "2026-12-12T10:04:11.853212+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T08:34:32.989452+00:00",
- "last_post_at": "2026-12-12T13:01:40.124268+00:00",
+ "last_post_at": "2026-12-12T13:16:50.842875+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3926,6 +3927,7 @@
   "ali-1005005058062191": "2026-11-27T11:16:14.512926+00:00",
   "ali-1005005108782490": "2026-12-01T06:15:49.201725+00:00",
   "ali-1005005124857670": "2026-11-29T07:15:47.752250+00:00",
+  "ali-1005005200574065": "2026-12-12T13:16:50.770815+00:00",
   "ali-1005005210163156": "2026-11-22T18:45:55.684321+00:00",
   "ali-1005005266133348": "2026-11-26T13:16:58.791579+00:00",
   "ali-1005005269415897": "2026-12-03T07:46:18.017599+00:00",
@@ -4500,8 +4502,8 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/adhesive hooks",
   "toys-and-games/166092011",
+  "pick",
   "pick",
   "pick"
  ],
@@ -4514,17 +4516,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "kids",
   "tech",
   "home",
   "kids",
   "car",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Motion Sensor Light Led USB NightLights Rechargeable Lamp for Bedroom Staircase Hallway Wardrobe Cupboard Lighting",
   "Tommy Hilfiger Solid Cate Sweater",
   "Sky Dragon Pendant Marshmallow Plush Keychain Cherry Plush Keychain Golf Series Plush Toy Backpack Charm Halloween Gift",
   "Sony MDRZX110NC Noise Canceling On Ear Headphones, Black, Wired",
@@ -4535,7 +4536,8 @@
   "Razor Holder Bathroom Storage Hooks Toothbrush Self-adhesive Stand Punch Free Traceless Electric Shaving Brush Holder Organizer",
   "LEGO Star Wars Gingerbread AT-AT Walker 40806",
   "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories",
-  "Essager Power Bank 20000mAh Portable PD 65W Fast Charging Mobile Phone External Battery Powerbank For IPhone18 17 16 Laptop Mac"
+  "Essager Power Bank 20000mAh Portable PD 65W Fast Charging Mobile Phone External Battery Powerbank For IPhone18 17 16 Laptop Mac",
+  "YOFIDRA 26MM Brushless Electric Hammer Drill Multifunctional Rotary Cordless Rechargeable Power Tools For Makita Battery Pin"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
