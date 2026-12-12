@@ -17,7 +17,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-12": 17
+  "2026-12-12": 18
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -215,6 +215,7 @@
   "B0G1VJ1537": "2026-12-09T19:46:20.414249+00:00",
   "B0G26TJLWV": "2026-11-29T14:31:08.774996+00:00",
   "B0G2MX1GKP": "2026-11-20T14:01:00.195959+00:00",
+  "B0G2STSGW3": "2026-12-12T12:01:56.072287+00:00",
   "B0G347G9TL": "2026-12-11T06:01:35.841616+00:00",
   "B0G479TFPY": "2026-12-07T11:01:16.109444+00:00",
   "B0G545PFB3": "2026-11-23T10:15:55.012442+00:00",
@@ -813,6 +814,7 @@
   "lego pok mon": "2026-12-07T05:01:02.872491+00:00",
   "lego pok mon eevee": "2026-11-26T14:01:14.240166+00:00",
   "lego speed champions mclaren": "2026-12-02T16:01:08.210723+00:00",
+  "lego star wars gingerbread": "2026-12-12T12:01:56.072292+00:00",
   "lego travel suitcase": "2026-11-26T17:31:03.764209+00:00",
   "leiboo wireless car air": "2026-12-06T09:01:10.132786+00:00",
   "lesown portable gaming monitor": "2026-11-21T18:00:54.879853+00:00",
@@ -2285,7 +2287,7 @@
  "last_group_at": "2026-12-12T10:04:11.853212+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T08:34:32.989452+00:00",
- "last_post_at": "2026-12-12T11:30:59.760548+00:00",
+ "last_post_at": "2026-12-12T12:01:56.072170+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3463,17 +3465,9 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Men's brand fashion",
+   "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-12-12",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-12-11",
+   "sid": "focus-brand-fashion-2026-12-12-13",
    "store": "amazon_focus",
    "url": "focus"
   },
@@ -3481,9 +3475,17 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-12-13",
+   "sid": "focus-brand-fashion-2026-12-12-14",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-12-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -3845,6 +3847,7 @@
   "B0G1VBDXYF": "2026-11-30T12:05:04.265542+00:00",
   "B0G1ZGW9PV": "2026-12-10T18:01:36.424816+00:00",
   "B0G2QPHF9Z": "2026-12-05T17:30:56.293269+00:00",
+  "B0G2STSGW3": "2026-12-12T12:01:55.945438+00:00",
   "B0G545MLV3": "2026-11-23T10:15:54.971116+00:00",
   "B0G5S4Z7GX": "2026-11-27T14:01:09.249569+00:00",
   "B0G5WBGTWK": "2026-11-27T10:30:55.311012+00:00",
@@ -4495,31 +4498,30 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/kids camera",
   "pick",
-  "aliexpress/adhesive hooks"
+  "aliexpress/adhesive hooks",
+  "toys-and-games/166092011"
  ],
  "recent_groups": [
-  "kitchen",
   "pc",
   "home-garden",
   "fashion",
   "kitchen",
-  "home-garden"
+  "home-garden",
+  "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "kids",
   "tech",
   "fashion",
   "other",
   "kids",
   "tech",
-  "home"
+  "home",
+  "kids"
  ],
  "recent_titles": [
-  "Columbia Women's Sequoia Grove II Full Zip",
   "Electric Automatic Smart Cat Toy Ball USB Rechargeable Interactive Rolling Teaser Moving Bouncing Ball for Kittens Pet Birthday",
   "Columbia Women's Benton Spring II Long Hoodie",
   "Motion Sensor Light Led USB NightLights Rechargeable Lamp for Bedroom Staircase Hallway Wardrobe Cupboard Lighting",
@@ -4530,7 +4532,8 @@
   "Hanes Men's Undershirt Crewneck 5-Pack\u2014 Midweight T-Shirts",
   "NEW DIY Camera Mirror Flower Film Retro Polaroid Rose laurel Building Blocks Kit Girls Bricks Movie Model Kids Toy Children",
   "ELECTOP 1000 Mbps Ethernet Adapter for Fire TV Stick, Micro USB to RJ45 Gigabit Ethernet Network Adapter Compatible with 4K Fire Stick, Fire TV Cube",
-  "Razor Holder Bathroom Storage Hooks Toothbrush Self-adhesive Stand Punch Free Traceless Electric Shaving Brush Holder Organizer"
+  "Razor Holder Bathroom Storage Hooks Toothbrush Self-adhesive Stand Punch Free Traceless Electric Shaving Brush Holder Organizer",
+  "LEGO Star Wars Gingerbread AT-AT Walker 40806"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4807,6 +4810,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136670
 }
