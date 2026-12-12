@@ -19,6 +19,9 @@
  },
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
+ "campaign_sent": {
+  "camp-B0DYF4ZKDH": []
+ },
  "day_counts": {
   "2026-12-12": 29
  },
@@ -2141,7 +2144,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 361,
+ "giveaway_last_count": 359,
  "giveaway_last_milestone": 350,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2355,7 +2358,7 @@
   },
   "2026-12-12": {
    "joined": 34,
-   "left": 3
+   "left": 5
   }
  },
  "next_category": 12,
@@ -4876,5 +4879,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136684
+ "tg_offset": 260136686
 }
