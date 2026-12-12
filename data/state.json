@@ -20,11 +20,14 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "campaign_last": {
+  "camp-B0DYF4ZKDH": "2026-12-12T17:31:24.865566+00:00",
   "camp-B0FXMZBGH5": "2026-12-12T16:57:17.866945+00:00"
  },
  "campaign_sent": {
   "camp-B08VR9584D": [],
-  "camp-B0DYF4ZKDH": [],
+  "camp-B0DYF4ZKDH": [
+   "2026-12-12-12"
+  ],
   "camp-B0FXMZBGH5": [
    "2026-12-12-17"
   ]
@@ -2337,7 +2340,7 @@
  "last_group_at": "2026-12-12T17:19:00.364804+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T15:19:40.207674+00:00",
- "last_post_at": "2026-12-12T17:19:00.364022+00:00",
+ "last_post_at": "2026-12-12T17:31:24.865583+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
