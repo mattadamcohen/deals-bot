@@ -7,6 +7,7 @@
   "kids camera": "2026-12-12T10:46:12.390931+00:00",
   "kids gift toy": "2026-12-11T13:46:39.857085+00:00",
   "lint remover": "2026-12-11T16:02:00.621457+00:00",
+  "milk frother": "2026-12-12T15:46:06.571521+00:00",
   "motion sensor night light": "2026-12-12T07:46:23.291515+00:00",
   "plush toy": "2026-12-12T08:45:56.784436+00:00",
   "power bank": "2026-12-11T14:31:04.245422+00:00",
@@ -18,7 +19,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-12": 26
+  "2026-12-12": 27
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1274,6 +1275,7 @@
   "whiskey barrel coasters set": "2026-12-06T16:45:54.778586+00:00",
   "wiholl fall outfits for": "2026-11-20T16:34:31.176218+00:00",
   "windproof travel umbrella": "2026-11-14T16:08:08.123121+00:00",
+  "wireless milk foamer coffee": "2026-12-12T15:46:10.220306+00:00",
   "wireless peak car jump": "2026-11-23T20:01:08.097656+00:00",
   "wireless usb rechargeable electric": "2026-12-01T15:46:11.943226+00:00",
   "women s luxury long": "2026-11-27T17:02:38.933423+00:00",
@@ -2287,7 +2289,8 @@
   "974215215",
   "276886389",
   "5013735737",
-  "232826488"
+  "232826488",
+  "496777159"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -2306,7 +2309,7 @@
  "last_group_at": "2026-12-12T10:04:11.853212+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T15:19:40.207674+00:00",
- "last_post_at": "2026-12-12T15:23:14.394489+00:00",
+ "last_post_at": "2026-12-12T15:46:10.220159+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2341,7 +2344,7 @@
    "left": 4
   },
   "2026-12-12": {
-   "joined": 27,
+   "joined": 28,
    "left": 3
   }
  },
@@ -4051,6 +4054,7 @@
   "ali-1005006967391791": "2026-11-30T17:46:41.848958+00:00",
   "ali-1005006974245321": "2026-12-12T13:01:40.067764+00:00",
   "ali-1005006980938074": "2026-11-26T16:01:15.652801+00:00",
+  "ali-1005006982664881": "2026-12-12T15:46:10.085088+00:00",
   "ali-1005006994460937": "2026-12-03T18:45:59.671886+00:00",
   "ali-1005006994669841": "2026-11-18T11:31:07.167293+00:00",
   "ali-1005006994770005": "2026-11-27T16:15:52.322065+00:00",
@@ -4555,10 +4559,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/toy storage organizer",
   "pick",
   "videogames/402053011",
-  "fashion/1044646"
+  "fashion/1044646",
+  "aliexpress/milk frother"
  ],
  "recent_groups": [
   "fashion",
@@ -4569,17 +4573,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "car",
   "tech",
   "other",
   "home",
   "other",
   "tech",
-  "fashion"
+  "fashion",
+  "kitchen"
  ],
  "recent_titles": [
-  "Hanes Men's Undershirt Crewneck 5-Pack\u2014 Midweight T-Shirts",
   "NEW DIY Camera Mirror Flower Film Retro Polaroid Rose laurel Building Blocks Kit Girls Bricks Movie Model Kids Toy Children",
   "ELECTOP 1000 Mbps Ethernet Adapter for Fire TV Stick, Micro USB to RJ45 Gigabit Ethernet Network Adapter Compatible with 4K Fire Stick, Fire TV Cube",
   "Razor Holder Bathroom Storage Hooks Toothbrush Self-adhesive Stand Punch Free Traceless Electric Shaving Brush Holder Organizer",
@@ -4590,7 +4593,8 @@
   "Large-Capacity Acrylic Organizer for Collectible Figures And Blind Box Toys Transparent Miniature Display Shelve High Definition",
   "Nike Womens Nike Pegasus 41 Gore-tex Wasserdichter Stra\u00dfenlaufschuh F\u00fcr Damen",
   "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black",
-  "Hagon PRO Disposable Rain Ponchos for Adults, Hooded Poncho, Family 5 Pack"
+  "Hagon PRO Disposable Rain Ponchos for Adults, Hooded Poncho, Family 5 Pack",
+  "Wireless Milk Foamer Coffee Whisk Mixer Electric Blender Egg Beater Mini Frother Handle Stirrer Cappuccino Maker Cooking Tools"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4867,6 +4871,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
- "tg_offset": 260136677
+ "since_ali": 0,
+ "tg_offset": 260136678
 }
