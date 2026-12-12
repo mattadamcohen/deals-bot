@@ -5972,5 +5972,20 @@
     "chat_id": "8775276959",
     "text": "היי! 👋 לגבי החיפוש של נעלי קולאן לגבר: לא הצלחנו למצוא התאמה 🙏\nכתבו לנו כאן את שם המותג של הנעל באנגלית, ונמצא לכם התאמה 👟"
   },
-  "boosts": []
+  "boosts": [],
+  "campaigns": [
+    {
+      "sid": "camp-B0DYF4ZKDH",
+      "asin": "B0DYF4ZKDH",
+      "link": "https://www.amazon.com/dp/B0DYF4ZKDH?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.3NQTMU7B0GYHO&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.3NQTMU7B0GYHO_1797093349417",
+      "hours": [
+        12,
+        20
+      ],
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-01-31",
+      "photos": 2,
+      "caption_he": []
+    }
+  ]
 }

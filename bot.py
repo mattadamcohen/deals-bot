@@ -2512,6 +2512,117 @@ def post_due(state):
     return True
 
 
+# ---------------------------------------------------------------- paid campaigns (Amazon Creator Connections)
+
+def campaign_product(state, c):
+    """Live price, photos and video for a campaign ASIN, plus the page's feature bullets."""
+    amz = amazon_israel(state)
+    if not amz:
+        return None
+    info = amz._product(c["asin"])
+    try:
+        page = amz.get(f"{BASE}/dp/{c['asin']}").text
+        soup = BeautifulSoup(page, "html.parser")
+        info["bullets"] = [clean(li.get_text(" ")) for li in soup.select("#feature-bullets li, #featurebullets_feature_div li")][:8]
+        info["videos"] = list(dict.fromkeys(re.findall(r'"(https://m\.media-amazon\.com/images/S/[^"]+?\.mp4)"', page)))[:6]
+        info["gallery"] = list(dict.fromkeys(re.findall(r'"hiRes":"(https://[^"]+?\.jpg)"', page)))[:10]
+        m = re.search(r'id="acBadge_feature_div".*?</div>', page, re.S)
+        info["badge"] = clean(BeautifulSoup(m.group(0), "html.parser").get_text(" "))[:120] if m else ""
+        m = re.search(r'([\d,.]+K?\+? bought in past month)', page)
+        info["bought"] = m.group(1) if m else ""
+    except Exception as e:
+        log(f"campaign: page details failed: {e}")
+    return info
+
+
+def campaign_caption(c, info, n):
+    """Matt's hype caption (variants rotate), with the live price filled in."""
+    vs = c.get("caption_he") or []
+    if not vs:
+        return ""
+    t = vs[n % len(vs)] if isinstance(vs[0], list) else vs
+    price = shekels(info.get("price", "")).replace("~", "") if info.get("price") else ""
+    was = shekels(info.get("was", "")).replace("~", "") if info.get("was") else ""
+    pl = f"💰 <b>{esc(price)}</b>" + (f" במקום <s>{esc(was)}</s>" if was else "") + (f" · {esc(info['discount'])} הנחה" if info.get("discount") else "")
+    out = []
+    for line in t:
+        if line == "{price}":
+            if price:
+                out.append(RLM + pl)
+            continue
+        if line == "{link}":
+            out.append(f'{RLM}👉 <a href="{esc(c["link"])}">{esc(c.get("link_he", "לקנייה באמזון"))}</a>')
+            continue
+        out.append((RLM + line) if line else "")
+    return "\n".join(out)
+
+
+def campaign_send(c, info, text, chat):
+    api = f"https://api.telegram.org/bot{TG_TOKEN}"
+    imgs = c.get("images") or info.get("images") or []
+    photos = [ph for ph in (square_photo(u) for u in imgs[:c.get("photos", 2)]) if ph]
+    vurl = c.get("video") or (info.get("videos") or [info.get("video")])[0]
+    video = fetch_video(vurl) if vurl else None
+    log(f"campaign {c['sid']}: {len(photos)} photos, video {'yes' if video else 'no'}")
+    if not photos:
+        return None
+    files = {f"p{i}": (f"p{i}.jpg", ph, "image/jpeg") for i, ph in enumerate(photos)}
+    media = [{"type": "photo", "media": f"attach://p{i}"} for i in range(len(photos))]
+    if video:
+        files["v0"] = ("v0.mp4", video, "video/mp4")
+        media.insert(1, {"type": "video", "media": "attach://v0", "supports_streaming": True})
+    media[0].update(caption=text, parse_mode="HTML")
+    r = requests.post(f"{api}/sendMediaGroup", data={"chat_id": chat, "media": json.dumps(media), "disable_notification": "false"},
+                      files=files, timeout=180)
+    log(f"campaign {c['sid']} -> {chat}: {r.status_code} {r.text[:120]}")
+    return [m["message_id"] for m in r.json()["result"]] if r.ok else None
+
+
+def campaign_post(state, mode=None):
+    """Paid campaigns (config "campaigns"): post at each of c["hours"] (Israel time) until c["until"].
+    mode "info": log product details; "test": preview to Matt."""
+    for c in CONFIG.get("campaigns", []):
+        if mode == "info":
+            info = campaign_product(state, c) or {}
+            log("CAMPAIGN INFO " + json.dumps({k: v for k, v in info.items()}, ensure_ascii=False)[:6000])
+            continue
+        sent = state.setdefault("campaign_sent", {}).setdefault(c["sid"], [])
+        local = israel_now()
+        slot = None
+        if mode != "test":
+            pause, pstart = CONFIG.get("pause_until"), CONFIG.get("pause_from")
+            if pause and datetime.fromisoformat(pause) > now() and (not pstart or datetime.fromisoformat(pstart) <= now()):
+                return False
+            if c.get("until", "9") < local.date().isoformat() or c.get("from", "") > now().isoformat():
+                continue
+            for h in c.get("hours", []):
+                key = f"{local.date().isoformat()}-{h}"
+                if h <= local.hour < 23 and key not in sent:
+                    slot = key
+            if not slot:
+                continue
+            last = state.get("campaign_last", {}).get(c["sid"])
+            if last and (now() - datetime.fromisoformat(last)).total_seconds() < 3 * 3600:
+                continue
+        info = campaign_product(state, c)
+        if not info or not info.get("price"):
+            log(f"campaign {c['sid']}: no product data (Amazon unreachable?)")
+            continue
+        text = campaign_caption(c, info, len(sent))
+        if mode == "test":
+            tg("sendMessage", chat_id=str(CONFIG.get("owner_chat_id")), text=f"📝 Campaign PREVIEW ({c['sid']}), not posted:")
+            for n in range(len(c.get("caption_he") or [[]]) if isinstance((c.get("caption_he") or [[]])[0], list) else 1):
+                campaign_send(c, info, campaign_caption(c, info, n), str(CONFIG.get("owner_chat_id")))
+            continue
+        if campaign_send(c, info, text, TG_CHAT):
+            sent.append(slot)
+            state["campaign_sent"][c["sid"]] = sent[-60:]
+            state.setdefault("campaign_last", {})[c["sid"]] = now().isoformat()
+            state["last_post_at"] = now().isoformat()
+            return True
+    return False
+
+
 def main():
     if "--test-telegram" in sys.argv:
         ok = send_telegram({"asin": "B0BSHF7WHW", "rank": 1, "title": "Test post from your deals bot",
@@ -2583,12 +2694,19 @@ def main():
         ksp_cat_post(state, test=True)
         save_state(state)
         return
+    if arg("store") in ("campaign-info", "campaign-test"):
+        campaign_post(state, mode=arg("store").split("-")[1])
+        save_state(state)
+        return
     if arg("store") == "mgroup-test":
         manual_group_post(state, test=True)
         save_state(state)
         return
     if arg("store") in ("group-test", "group-now"):  # grouped post on demand: to Matt only, or to the channel now
         group_post(state, test=arg("store") == "group-test", force=True)
+        save_state(state)
+        return
+    if not OWNER_TEST and not arg("category") and campaign_post(state):  # paid campaigns go out at their hours, before the usual pacing
         save_state(state)
         return
     due = post_due(state)
