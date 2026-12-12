@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-12T16:25:53.752301+00:00",
+ "generated_at": "2026-12-12T18:50:58.191420+00:00",
  "telegram": {
-  "subscribers": 360,
+  "subscribers": 374,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -49,7 +49,7 @@
    },
    {
     "date": "2026-12-12",
-    "subs": 360
+    "subs": 374
    }
   ],
   "giveaway_entries": 6,
@@ -75,7 +75,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1002,
+  "total": 1007,
   "by_day": [
    [
     "2026-11-14",
@@ -191,18 +191,18 @@
    ],
    [
     "2026-12-12",
-    33
+    38
    ]
   ],
   "by_store": {
-   "amazon": 421,
-   "aliexpress": 546,
+   "amazon": 425,
+   "aliexpress": 547,
    "ksp": 35
   },
   "by_theme": {
-   "tech": 215,
+   "tech": 216,
+   "fashion": 168,
    "other": 168,
-   "fashion": 164,
    "home": 150,
    "kids": 134,
    "kitchen": 66,
@@ -224,8 +224,8 @@
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Payment Completed": 56,
-   "Buyer Confirmed Receipt": 4,
+   "Buyer Confirmed Receipt": 6,
+   "Payment Completed": 54,
    "Invalid": 2
   },
   "by_day": [
@@ -317,14 +317,14 @@
   "orders": [
    {
     "date": "2026-11-18",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 5.11,
     "commission": 0.35,
     "title": "NEW Cute Mini Squishy Toy Realistic Food Stress Reliever Slo"
    },
    {
     "date": "2026-11-18",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 4.6,
     "commission": 0.32,
     "title": "Schylling Needoh Nice Cube Sensory Fidget Toy Stress Relief "
