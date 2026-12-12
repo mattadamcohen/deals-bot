@@ -16,7 +16,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-12": 15
+  "2026-12-12": 16
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -95,6 +95,7 @@
   "B0CPNRVGLV": "2026-12-10T15:01:33.476166+00:00",
   "B0CQCY1L4N": "2026-12-08T07:31:12.495201+00:00",
   "B0CQR963W4": "2026-11-30T07:49:01.229428+00:00",
+  "B0CRD19J1K": "2026-12-12T11:17:47.411183+00:00",
   "B0CS1ZBFXR": "2026-11-25T16:45:53.588873+00:00",
   "B0CS2N6XTG": "2026-12-09T09:31:07.227123+00:00",
   "B0CT2BSWZC": "2026-12-12T07:06:38.815986+00:00",
@@ -604,6 +605,7 @@
   "edifier g ii bluetooth": "2026-12-09T19:31:34.851937+00:00",
   "edifier mg computer sound": "2026-12-10T05:16:11.017541+00:00",
   "ejeas v pro+ motorcycle": "2026-11-17T15:31:26.860159+00:00",
+  "electop mbps ethernet adapter": "2026-12-12T11:17:47.411187+00:00",
   "electric automatic smart cat": "2026-12-12T06:46:05.019043+00:00",
   "electric handheld milk frother": "2026-12-01T20:01:38.445390+00:00",
   "electric screwdriver": "2026-12-03T07:46:18.034940+00:00",
@@ -2116,7 +2118,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 348,
+ "giveaway_last_count": 349,
  "giveaway_last_milestone": 300,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2261,7 +2263,8 @@
   "1979223057",
   "6495161832",
   "1077886106",
-  "5300907943"
+  "5300907943",
+  "2103966676"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -2280,7 +2283,7 @@
  "last_group_at": "2026-12-12T10:04:11.853212+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T08:34:32.989452+00:00",
- "last_post_at": "2026-12-12T10:46:17.948688+00:00",
+ "last_post_at": "2026-12-12T11:17:47.410863+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2314,7 +2317,7 @@
    "left": 4
   },
   "2026-12-12": {
-   "joined": 20,
+   "joined": 21,
    "left": 2
   }
  },
@@ -3458,22 +3461,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-12-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-12-10",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-12-12",
@@ -3485,6 +3472,14 @@
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-12-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-12-13",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3743,6 +3738,7 @@
   "B0D5N9K63N": "2026-12-10T20:16:20.364755+00:00",
   "B0D5ZN2YL8": "2026-11-29T14:31:08.774981+00:00",
   "B0D6BH6RXN": "2026-11-29T13:01:29.042453+00:00",
+  "B0D83HVR87": "2026-12-12T11:17:47.370765+00:00",
   "B0D8FJVTBG": "2026-11-15T16:02:05.882080+00:00",
   "B0D8HYLBFS": "2026-11-19T05:30:57.561688+00:00",
   "B0D8JDPKKS": "2026-12-04T08:01:51.996241+00:00",
@@ -4496,10 +4492,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/backpack",
   "pick",
-  "aliexpress/kids camera"
+  "aliexpress/kids camera",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -4510,17 +4506,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "fashion",
   "kids",
   "tech",
   "fashion",
   "other",
-  "kids"
+  "kids",
+  "tech"
  ],
  "recent_titles": [
-  "Zulay Kitchen 5 Piece Silicone Utensil Set",
   "AIRAJ Multifunctional Tool Bags 1680D Oxford Cloth Electrician Bags Waterproof and Wear-Resistant High Capacity Storage Bags",
   "Columbia Women's Sequoia Grove II Full Zip",
   "Electric Automatic Smart Cat Toy Ball USB Rechargeable Interactive Rolling Teaser Moving Bouncing Ball for Kittens Pet Birthday",
@@ -4531,7 +4526,8 @@
   "Sony MDRZX110NC Noise Canceling On Ear Headphones, Black, Wired",
   "2Pcs Inflatable Travel Pillows or Pumps Portable Ultralight Camping Blow Up Air Pillow for Airplane Car Office Hiking Backpack",
   "Hanes Men's Undershirt Crewneck 5-Pack\u2014 Midweight T-Shirts",
-  "NEW DIY Camera Mirror Flower Film Retro Polaroid Rose laurel Building Blocks Kit Girls Bricks Movie Model Kids Toy Children"
+  "NEW DIY Camera Mirror Flower Film Retro Polaroid Rose laurel Building Blocks Kit Girls Bricks Movie Model Kids Toy Children",
+  "ELECTOP 1000 Mbps Ethernet Adapter for Fire TV Stick, Micro USB to RJ45 Gigabit Ethernet Network Adapter Compatible with 4K Fire Stick, Fire TV Cube"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4808,6 +4804,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136669
+ "since_ali": 1,
+ "tg_offset": 260136670
 }
