@@ -3,6 +3,7 @@
   "backpack": "2026-12-12T09:45:52.853334+00:00",
   "cat toys": "2026-12-12T06:46:00.293626+00:00",
   "espresso accessories": "2026-12-11T20:19:39.736075+00:00",
+  "kids camera": "2026-12-12T10:46:12.390931+00:00",
   "kids gift toy": "2026-12-11T13:46:39.857085+00:00",
   "lint remover": "2026-12-11T16:02:00.621457+00:00",
   "motion sensor night light": "2026-12-12T07:46:23.291515+00:00",
@@ -15,7 +16,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-12": 14
+  "2026-12-12": 15
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -925,6 +926,7 @@
   "new balance v sneakers": "2026-12-05T16:06:44.894687+00:00",
   "new classic smart watch": "2026-12-02T07:46:02.669568+00:00",
   "new cotton linen shirts": "2026-12-11T19:46:00.801640+00:00",
+  "new diy camera mirror": "2026-12-12T10:46:17.948834+00:00",
   "new induction laser target": "2026-12-06T12:30:58.834146+00:00",
   "new led keyboard keychain": "2026-12-03T05:16:22.180732+00:00",
   "new magnetic building blocks": "2026-11-30T06:15:47.191152+00:00",
@@ -2114,7 +2116,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 346,
+ "giveaway_last_count": 348,
  "giveaway_last_milestone": 300,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2257,7 +2259,9 @@
   "820379338",
   "584175412",
   "1979223057",
-  "6495161832"
+  "6495161832",
+  "1077886106",
+  "5300907943"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -2276,7 +2280,7 @@
  "last_group_at": "2026-12-12T10:04:11.853212+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T08:34:32.989452+00:00",
- "last_post_at": "2026-12-12T10:31:57.962221+00:00",
+ "last_post_at": "2026-12-12T10:46:17.948688+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2310,7 +2314,7 @@
    "left": 4
   },
   "2026-12-12": {
-   "joined": 18,
+   "joined": 20,
    "left": 2
   }
  },
@@ -3475,6 +3479,14 @@
    "sid": "focus-men-s-brand-fashion-2026-12-12-12",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-12-11",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4183,6 +4195,7 @@
   "ali-1005009649261137": "2026-11-30T05:30:54.758963+00:00",
   "ali-1005009663596581": "2026-11-18T14:01:59.988171+00:00",
   "ali-1005009664647315": "2026-12-09T12:30:56.279234+00:00",
+  "ali-1005009695960250": "2026-12-12T10:46:17.881587+00:00",
   "ali-1005009738214436": "2026-12-06T14:19:43.721383+00:00",
   "ali-1005009738330168": "2026-11-28T15:34:18.586323+00:00",
   "ali-1005009759780480": "2026-11-25T05:45:58.722928+00:00",
@@ -4483,10 +4496,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/plush toy",
   "pick",
   "aliexpress/backpack",
-  "pick"
+  "pick",
+  "aliexpress/kids camera"
  ],
  "recent_groups": [
   "kitchen",
@@ -4497,17 +4510,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "pets",
   "fashion",
   "tech",
   "fashion",
   "kids",
   "tech",
   "fashion",
-  "other"
+  "other",
+  "kids"
  ],
  "recent_titles": [
-  "HAYLOU Solar Lite 2 Smartwatch 1.43'' AMOLED Display 24h Health Monitoring 150+ Sports Modes Voice Calling Smart Watch 1ATM",
   "Zulay Kitchen 5 Piece Silicone Utensil Set",
   "AIRAJ Multifunctional Tool Bags 1680D Oxford Cloth Electrician Bags Waterproof and Wear-Resistant High Capacity Storage Bags",
   "Columbia Women's Sequoia Grove II Full Zip",
@@ -4518,7 +4530,8 @@
   "Sky Dragon Pendant Marshmallow Plush Keychain Cherry Plush Keychain Golf Series Plush Toy Backpack Charm Halloween Gift",
   "Sony MDRZX110NC Noise Canceling On Ear Headphones, Black, Wired",
   "2Pcs Inflatable Travel Pillows or Pumps Portable Ultralight Camping Blow Up Air Pillow for Airplane Car Office Hiking Backpack",
-  "Hanes Men's Undershirt Crewneck 5-Pack\u2014 Midweight T-Shirts"
+  "Hanes Men's Undershirt Crewneck 5-Pack\u2014 Midweight T-Shirts",
+  "NEW DIY Camera Mirror Flower Film Retro Polaroid Rose laurel Building Blocks Kit Girls Bricks Movie Model Kids Toy Children"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4795,6 +4808,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136667
+ "since_ali": 0,
+ "tg_offset": 260136669
 }
