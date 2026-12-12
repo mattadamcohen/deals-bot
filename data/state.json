@@ -8,6 +8,7 @@
   "kids gift toy": "2026-12-11T13:46:39.857085+00:00",
   "lint remover": "2026-12-11T16:02:00.621457+00:00",
   "milk frother": "2026-12-12T15:46:06.571521+00:00",
+  "mini projector": "2026-12-12T16:31:00.329607+00:00",
   "motion sensor night light": "2026-12-12T07:46:23.291515+00:00",
   "plush toy": "2026-12-12T08:45:56.784436+00:00",
   "power bank": "2026-12-11T14:31:04.245422+00:00",
@@ -19,7 +20,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-12": 28
+  "2026-12-12": 29
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -637,6 +638,7 @@
   "energizer aa and aaa": "2026-11-22T05:04:10.388173+00:00",
   "energizer aa batteries alkaline": "2026-11-18T17:00:58.235302+00:00",
   "ergonomic memory foam pillow": "2026-11-26T11:17:11.529462+00:00",
+  "eshiny in r&g laser": "2026-12-12T16:31:07.267969+00:00",
   "esr classic hybrid for": "2026-11-26T13:30:56.014257+00:00",
   "essager power bank mah": "2026-12-12T13:01:40.124620+00:00",
   "essager w gan charger": "2026-12-02T12:16:47.642762+00:00",
@@ -2139,7 +2141,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 359,
+ "giveaway_last_count": 361,
  "giveaway_last_milestone": 350,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2296,7 +2298,9 @@
   "162490719",
   "1941205190",
   "483776116",
-  "715089794"
+  "715089794",
+  "961842791",
+  "6521757605"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -2315,7 +2319,7 @@
  "last_group_at": "2026-12-12T10:04:11.853212+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T15:19:40.207674+00:00",
- "last_post_at": "2026-12-12T16:07:04.226005+00:00",
+ "last_post_at": "2026-12-12T16:31:07.267761+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2350,7 +2354,7 @@
    "left": 4
   },
   "2026-12-12": {
-   "joined": 32,
+   "joined": 34,
    "left": 3
   }
  },
@@ -3986,6 +3990,7 @@
   "ali-1005005441545741": "2026-11-27T08:45:54.133503+00:00",
   "ali-1005005510242471": "2026-11-19T08:01:17.332531+00:00",
   "ali-1005005518762300": "2026-12-06T19:45:44.719821+00:00",
+  "ali-1005005667575289": "2026-12-12T16:31:07.061920+00:00",
   "ali-1005005703405239": "2026-11-23T11:01:10.622447+00:00",
   "ali-1005005705804534": "2026-12-11T19:46:00.759525+00:00",
   "ali-1005005939932887": "2026-12-10T17:17:30.502432+00:00",
@@ -4558,10 +4563,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "videogames/402053011",
   "fashion/1044646",
   "aliexpress/milk frother",
-  "pick"
+  "pick",
+  "aliexpress/mini projector"
  ],
  "recent_groups": [
   "fashion",
@@ -4572,17 +4577,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "home",
   "other",
   "tech",
   "fashion",
   "kitchen",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "ELECTOP 1000 Mbps Ethernet Adapter for Fire TV Stick, Micro USB to RJ45 Gigabit Ethernet Network Adapter Compatible with 4K Fire Stick, Fire TV Cube",
   "Razor Holder Bathroom Storage Hooks Toothbrush Self-adhesive Stand Punch Free Traceless Electric Shaving Brush Holder Organizer",
   "LEGO Star Wars Gingerbread AT-AT Walker 40806",
   "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories",
@@ -4593,7 +4597,8 @@
   "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black",
   "Hagon PRO Disposable Rain Ponchos for Adults, Hooded Poncho, Family 5 Pack",
   "Wireless Milk Foamer Coffee Whisk Mixer Electric Blender Egg Beater Mini Frother Handle Stirrer Cappuccino Maker Cooking Tools",
-  "Govee 100ft RGBIC LED Strip Lights, Work with Alexa and Google Assistant"
+  "Govee 100ft RGBIC LED Strip Lights, Work with Alexa and Google Assistant",
+  "ESHINY Mini 2in1 R&G Laser Full Star Patterns Projector DJ Dance Disco Bar Magic Ball LED Party Xmas Stage Effect Light Show Y10"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4870,6 +4875,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136682
+ "since_ali": 0,
+ "tg_offset": 260136684
 }
