@@ -11,7 +11,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-12": 4
+  "2026-12-12": 5
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -198,6 +198,7 @@
   "B0FTWWW2DK": "2026-12-09T17:31:28.872939+00:00",
   "B0FY3SNNXH": "2026-12-07T08:31:11.943949+00:00",
   "B0FYFDD1WW": "2026-12-03T08:17:23.953609+00:00",
+  "B0FYJ59XWN": "2026-12-12T06:32:13.515136+00:00",
   "B0FYJ5NKQQ": "2026-12-09T05:16:30.627189+00:00",
   "B0G1279DC2": "2026-12-08T06:46:13.321941+00:00",
   "B0G1C9R6J6": "2026-12-10T06:31:19.562125+00:00",
@@ -532,6 +533,7 @@
   "columbia pfg castback non": "2026-11-26T19:01:03.236953+00:00",
   "columbia powder lite ii": "2026-12-07T06:31:15.752155+00:00",
   "columbia rugged ridge high": "2026-12-09T13:01:07.431771+00:00",
+  "columbia sequoia grove ii": "2026-12-12T06:32:13.515146+00:00",
   "columbia thistletown hills short": "2026-11-26T06:01:06.279011+00:00",
   "columbia voodoo falls turbodown": "2026-11-27T07:01:19.516005+00:00",
   "comfier back massager with": "2026-11-26T13:01:07.488118+00:00",
@@ -2245,7 +2247,7 @@
  "last_group_at": "2026-12-11T17:09:27.562740+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T05:19:22.374666+00:00",
- "last_post_at": "2026-12-12T06:01:02.490682+00:00",
+ "last_post_at": "2026-12-12T06:32:13.514685+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3418,14 +3420,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-11-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-11-22",
    "store": "amazon_focus",
    "url": "focus"
@@ -3783,6 +3777,7 @@
   "B0FY4D1Q12": "2026-11-26T19:01:03.144511+00:00",
   "B0FY94MGDV": "2026-12-10T17:48:41.855889+00:00",
   "B0FYFDD1WW": "2026-12-03T08:17:23.915322+00:00",
+  "B0FYHVN9RY": "2026-12-12T06:32:13.459672+00:00",
   "B0FYHWZCS2": "2026-12-11T11:31:15.814383+00:00",
   "B0FYHXW4VM": "2026-12-09T05:16:30.515630+00:00",
   "B0FYJ1FJF6": "2026-12-04T14:48:58.179819+00:00",
@@ -4434,10 +4429,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/smart watch",
   "pick",
-  "aliexpress/tool bag"
+  "aliexpress/tool bag",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -4448,17 +4443,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "kitchen",
   "sport",
   "other",
   "tech",
   "kitchen",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "2-in-1 Mini Galaxy Star Projector Night Light \u2013 Starry Sky Ambient Lamp for Bedroom Sleep & Decoration",
   "200/10pcs Long Disposable Shoe Covers Waterproof Non Slip Rain Boots Unisex Outdoor Travel Hiking Camping Rainy Days Elastic Top",
   "24-34 Inch USB PC LED Strip Lights Computer Sync Light Strip Monitor RGB Screen LED Backlight for Gaming Room Atmosphere Decor",
   "Ourlife Compact Digital Camera, 2.8 inch LCD Screen, 16X Digital Zoom, Vlog Video Recorder",
@@ -4469,7 +4463,8 @@
   "Carhartt Men's Iconic K288 Logo Sweatshirt",
   "HAYLOU Solar Lite 2 Smartwatch 1.43'' AMOLED Display 24h Health Monitoring 150+ Sports Modes Voice Calling Smart Watch 1ATM",
   "Zulay Kitchen 5 Piece Silicone Utensil Set",
-  "AIRAJ Multifunctional Tool Bags 1680D Oxford Cloth Electrician Bags Waterproof and Wear-Resistant High Capacity Storage Bags"
+  "AIRAJ Multifunctional Tool Bags 1680D Oxford Cloth Electrician Bags Waterproof and Wear-Resistant High Capacity Storage Bags",
+  "Columbia Women's Sequoia Grove II Full Zip"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4746,6 +4741,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136653
 }
