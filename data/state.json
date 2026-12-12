@@ -9,12 +9,12 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-11": 38
+  "2026-12-12": 1
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
-  "B002G9UDEQ": "2026-12-10T11:16:22.318913+00:00",
+  "B002G9UDEQ": "2026-12-12T05:01:52.443647+00:00",
   "B003URSIKO": "2026-12-03T19:46:00.012976+00:00",
   "B00M2UKQXC": "2026-12-08T19:01:13.388717+00:00",
   "B00X7HICQC": "2026-12-08T18:01:41.675468+00:00",
@@ -471,7 +471,7 @@
   "car vacuum cleaner pa": "2026-11-26T15:15:54.674647+00:00",
   "car vacuum cleaner wireless": "2026-11-18T17:30:57.470212+00:00",
   "carhartt force relaxed fit": "2026-12-07T08:16:08.989802+00:00",
-  "carhartt iconic k logo": "2026-12-10T11:16:22.318917+00:00",
+  "carhartt iconic k logo": "2026-12-12T05:01:52.443652+00:00",
   "carote ceramic nonstick qt": "2026-11-26T10:45:57.114803+00:00",
   "casio a wa series": "2026-12-08T16:50:22.162507+00:00",
   "casio g-shock gd b": "2026-12-03T19:46:00.012984+00:00",
@@ -2238,7 +2238,7 @@
  "last_group_at": "2026-12-11T17:09:27.562740+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-11T20:19:33.049682+00:00",
- "last_post_at": "2026-12-11T20:31:36.600874+00:00",
+ "last_post_at": "2026-12-12T05:01:52.443321+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3396,14 +3396,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-11-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-11-21",
@@ -3435,6 +3427,7 @@
   "B000GAYQJ0": "2026-11-20T12:04:43.929256+00:00",
   "B000OR2RNM": "2026-11-15T06:33:10.959018+00:00",
   "B0018QTTG6": "2026-12-09T07:16:10.381759+00:00",
+  "B002G9UD96": "2026-12-12T05:01:52.396406+00:00",
   "B0035LCFNQ": "2026-11-19T14:00:59.646325+00:00",
   "B003NX8DH8": "2026-11-23T07:46:01.714845+00:00",
   "B003URSIKO": "2026-12-03T19:45:59.991757+00:00",
@@ -4419,8 +4412,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/espresso accessories",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -4432,17 +4425,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "tech",
   "tech",
   "fashion",
   "other",
   "kitchen",
-  "sport"
+  "sport",
+  "other"
  ],
  "recent_titles": [
-  "\u05d6\u05d5\u05d2 \u05db\u05e8\u05d9\u05d5\u05ea \u05e9\u05d9\u05e0\u05d4 \u05d5\u05d9\u05e1\u05e7\u05d5 \u05de\u05e8\u05e1\u05dc\u05d4 \u05de\u05d1\u05d9\u05ea Viahome",
   "Lint Catcher for Washing Machine Wear-resistant Reusable Washer Hair Catcher for Removing Sundries in Clothes",
   "Samsung microSDXC T7 128GB, Transfer Speeds Up to 170 MB/s",
   "\u05e2\u05e8\u05db\u05ea \u05d9\u05e6\u05d9\u05e8\u05d4 \u05d1\u05d8\u05e8\u05d5\u05dc\u05d9 \u05e2\u05dd \u05d8\u05d5\u05e9\u05d9\u05dd, \u05d7\u05d5\u05ea\u05de\u05d5\u05ea \u05d5\u05d7\u05d5\u05d1\u05e8\u05ea \u05e6\u05d1\u05d9\u05e2\u05d4 Multiprint, \u05de\u05e4\u05e8\u05e5 \u05d4\u05d4\u05e8\u05e4\u05ea\u05e7\u05d0\u05d5\u05ea",
@@ -4453,7 +4445,8 @@
   "Calvin Klein Women's Monogram Logo Crewneck T-Shirt",
   "New Cotton Linen Shirts for Men Casual Shirts Lightweight Long Sleeve Henley Beach Shirts Hawaiian T Shirts for Men",
   "Coffee Knock Box Espresso Grounds Container Dump Bin Bucket Anti Slip Powder Beveled Residue Barista Accessories Maker Tools",
-  "Portable Folding Camping Egg Roll Table Lightweight Collapsible For Outdoor Picnic Beach Travel Backyard Fishing Hiking Barbecue"
+  "Portable Folding Camping Egg Roll Table Lightweight Collapsible For Outdoor Picnic Beach Travel Backyard Fishing Hiking Barbecue",
+  "Carhartt Men's Iconic K288 Logo Sweatshirt"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4730,6 +4723,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136652
 }
