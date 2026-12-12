@@ -12,7 +12,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-12": 6
+  "2026-12-12": 7
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -91,6 +91,7 @@
   "B0CQR963W4": "2026-11-30T07:49:01.229428+00:00",
   "B0CS1ZBFXR": "2026-11-25T16:45:53.588873+00:00",
   "B0CS2N6XTG": "2026-12-09T09:31:07.227123+00:00",
+  "B0CT2BSWZC": "2026-12-12T07:06:38.815986+00:00",
   "B0CTCKXB2P": "2026-11-26T20:45:51.242363+00:00",
   "B0CTL2PTWK": "2026-11-25T19:01:09.425942+00:00",
   "B0CTMVF911": "2026-12-08T05:20:56.074258+00:00",
@@ -521,6 +522,7 @@
   "coltura shabbat wall light": "2026-12-03T19:00:59.633934+00:00",
   "columbia ascender ii hooded": "2026-11-27T06:31:14.418163+00:00",
   "columbia ascender softshell jacket": "2026-12-11T06:46:14.604441+00:00",
+  "columbia benton spring ii": "2026-12-12T07:06:38.815993+00:00",
   "columbia benton springs full": "2026-11-23T07:46:01.761921+00:00",
   "columbia fast trek ii": "2026-12-07T05:16:23.122983+00:00",
   "columbia fire side reignited": "2026-12-09T05:16:30.627198+00:00",
@@ -2249,7 +2251,7 @@
  "last_group_at": "2026-12-11T17:09:27.562740+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T05:19:22.374666+00:00",
- "last_post_at": "2026-12-12T06:46:05.018899+00:00",
+ "last_post_at": "2026-12-12T07:06:38.815635+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3422,7 +3424,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-11-22",
+   "sid": "focus-brand-fashion-2026-12-12-8",
    "store": "amazon_focus",
    "url": "focus"
   },
@@ -3430,7 +3432,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-12-8",
+   "sid": "focus-brand-fashion-2026-12-12-9",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3456,6 +3458,7 @@
   "B00ENF163I": "2026-12-07T16:05:40.789842+00:00",
   "B00FZN1MU4": "2026-11-27T11:45:50.899921+00:00",
   "B00K77XDXW": "2026-12-09T10:04:21.399383+00:00",
+  "B00LEOOIEK": "2026-12-12T07:06:38.784425+00:00",
   "B00NX0WXQI": "2026-11-16T08:30:50.619410+00:00",
   "B00SAYCXWG": "2026-12-08T05:20:56.049856+00:00",
   "B00SMJOERG": "2026-12-10T12:31:21.530696+00:00",
@@ -4432,10 +4435,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/tool bag",
   "pick",
-  "aliexpress/cat toys"
+  "aliexpress/cat toys",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -4446,17 +4449,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "kitchen",
   "sport",
   "other",
   "tech",
   "kitchen",
   "home",
   "other",
-  "pets"
+  "pets",
+  "fashion"
  ],
  "recent_titles": [
-  "24-34 Inch USB PC LED Strip Lights Computer Sync Light Strip Monitor RGB Screen LED Backlight for Gaming Room Atmosphere Decor",
   "Ourlife Compact Digital Camera, 2.8 inch LCD Screen, 16X Digital Zoom, Vlog Video Recorder",
   "Calvin Klein Women's Monogram Logo Crewneck T-Shirt",
   "New Cotton Linen Shirts for Men Casual Shirts Lightweight Long Sleeve Henley Beach Shirts Hawaiian T Shirts for Men",
@@ -4467,7 +4469,8 @@
   "Zulay Kitchen 5 Piece Silicone Utensil Set",
   "AIRAJ Multifunctional Tool Bags 1680D Oxford Cloth Electrician Bags Waterproof and Wear-Resistant High Capacity Storage Bags",
   "Columbia Women's Sequoia Grove II Full Zip",
-  "Electric Automatic Smart Cat Toy Ball USB Rechargeable Interactive Rolling Teaser Moving Bouncing Ball for Kittens Pet Birthday"
+  "Electric Automatic Smart Cat Toy Ball USB Rechargeable Interactive Rolling Teaser Moving Bouncing Ball for Kittens Pet Birthday",
+  "Columbia Women's Benton Spring II Long Hoodie"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4744,6 +4747,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136653
 }
