@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0CYH6FWVP",
-  "title": "Zulay Kitchen 5 Piece Silicone Utensil Set",
-  "title_he": "סט כלי סיליקון 5 חלקים למטבח Zulay Kitchen",
-  "price": "$16.49",
-  "was": "",
-  "discount": "45%",
-  "rating": "4.6",
-  "reviews": "2,217",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2231,
-  "image": "https://m.media-amazon.com/images/I/81B4ClkuLmL._AC_SL1500_.jpg",
-  "variant": 645,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2231,
-   2232
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/890dc2c2-db6c-4734-aace-c72cfec77a2c/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-12T05:46:20.686533+00:00"
- },
- {
   "asin": "ali-1005012977941551",
   "title": "AIRAJ Multifunctional Tool Bags 1680D Oxford Cloth Electrician Bags Waterproof and Wear-Resistant High Capacity Storage Bags",
   "title_he": "תיקי כלים רב תכליתיים AIRAJ 1680D שקיות חשמלאי מבד אוקספורד עמיד למים ועמידות בפני שחיקה שקיות אחסון בקיבולת גבוהה",
@@ -1191,5 +1161,35 @@
   "category_en": "Beauty & Personal Care",
   "category_he": "יופי וטיפוח",
   "posted_at": "2026-12-12T19:46:19.766759+00:00"
+ },
+ {
+  "asin": "ali-1005007129112933",
+  "title": "KINSCOTER Multifunctional Electric Fan Circulator Wireless Portable Home Quiet Ventilator Desktop Wall Ceiling Fan Air Cooler",
+  "title_he": "KINSCOTER רב תכליתי סירקולטור מאוורר חשמלי נייד נייד ביתי מאוורר שקט שולחן עבודה מאוורר קיר תקרה קירור אוויר",
+  "price": "$26.19",
+  "was": "$52.38",
+  "discount": "50%",
+  "rating": "98.0%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 2305,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0e852ccab4e1418aaf08047c8d734bc5Q.jpg",
+  "variant": 277,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EglbeQ507gk3xt7MpXgOHEvjAm4ruA3khCd0m0qdy7EDFsyLw38ZLRhvpBDuq3ifTPAZUeQGqumeDJfANGK4BDCTQnHm8NPKgeLXb8JHWTB0EkoX7fCNUQhyQXTc9A2empUqwpAp6xDdNCw5bv7HGCIqpFQgbPPl4KNvZJoa1fvhwaCoAWfDKq06Z7KJlHHdKU6q6VszBCTJf5mHNxJYJE0B3wLHQXOLCfKNuy8LjVNBM1MQDuDTF8piYgqHXURiloQwwhRAn6btRPANbY2QuAaJp700uX6YVKCHYnrOQRcv3Pl4MC6Cr8yEi4E5r7ftkrRMZpJhOTNVWQ8vHic41sx2y6iEEH3v1eyFTfsiKxHq5taTC8YIkE6fPEfl9DhTQDqJooIUr40hJzj7ZOnAke497T3Ck7RLnJAKa9LVMiMnodNWtkzoEQogRmdAwAOOpXvUw93XozIoPcVlDstxTsBwipp1kDrwVtiop9UWgzEimeabvVkaK9s7sNjOeHKOamd9ys4mMTjEMnKR8yvfOdGE9hLlUh18DGklIJeYo6aFADZOwWMsar6NIEDe3ZY4Je9aidsOHK5fJppmogbV6jA0kagyUeZJKeXtwojYkfqOAh4QpQEznClPDWa71YxeROhkMahfWNZlloNeGvI33UydoEE54VysNKkIqIsyvceC2CfbLgBe3a8VfjpVhCTBy73LacEZG886j",
+  "sold": "1,000",
+  "album_ids": [
+   2305,
+   2306
+  ],
+  "coupon": "",
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/231989864/p/1/e/6/t/10301/1100151659279.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/portable fan",
+  "category_en": "Home",
+  "category_he": "לבית",
+  "posted_at": "2026-12-12T20:16:01.120052+00:00"
  }
 ]
