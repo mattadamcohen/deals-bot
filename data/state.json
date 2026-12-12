@@ -5,6 +5,7 @@
   "car trunk organizer": "2026-12-12T18:20:16.595034+00:00",
   "cat toys": "2026-12-12T06:46:00.293626+00:00",
   "espresso accessories": "2026-12-11T20:19:39.736075+00:00",
+  "external ssd": "2026-12-12T19:06:12.286530+00:00",
   "kids camera": "2026-12-12T10:46:12.390931+00:00",
   "kids gift toy": "2026-12-11T13:46:39.857085+00:00",
   "lint remover": "2026-12-11T16:02:00.621457+00:00",
@@ -37,7 +38,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-12": 32
+  "2026-12-12": 33
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1267,6 +1268,7 @@
   "under armour tech short-sleeve": "2026-11-30T10:01:35.586851+00:00",
   "under armour tech textured": "2026-11-30T07:30:54.520143+00:00",
   "uno pokemon board game": "2026-11-19T17:30:51.560155+00:00",
+  "usb external hdd case": "2026-12-12T19:06:15.582591+00:00",
   "usb pc led strip": "2026-12-11T18:46:04.009028+00:00",
   "usb rechargeable led flashlight": "2026-11-29T12:00:55.785651+00:00",
   "usb starry sky projector": "2026-12-08T07:54:30.748767+00:00",
@@ -1358,8 +1360,6 @@
   "8775276959:2026-12-11": 1
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-06-21",
-  "focus-kitchen-and-home-2026-12-07-11",
   "focus-kitchen-and-home-2026-12-07-16",
   "focus-kitchen-and-home-2026-12-07-21",
   "focus-kitchen-and-home-2026-12-08-11",
@@ -1376,6 +1376,7 @@
   "focus-kitchen-and-home-2026-12-11-21",
   "focus-kitchen-and-home-2026-12-12-11",
   "focus-kitchen-and-home-2026-12-12-16",
+  "focus-kitchen-and-home-2026-12-12-21",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1417,7 +1418,8 @@
   "focus-men-s-brand-fashion-2026-12-11-21",
   "focus-men-s-brand-fashion-2026-12-12-11",
   "focus-men-s-brand-fashion-2026-12-12-12",
-  "focus-men-s-brand-fashion-2026-12-12-18"
+  "focus-men-s-brand-fashion-2026-12-12-18",
+  "focus-men-s-brand-fashion-2026-12-12-21"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2356,8 +2358,8 @@
  "last_coupon_day": "2026-12-12",
  "last_group_at": "2026-12-12T17:19:00.364804+00:00",
  "last_group_day": "2026-12-07",
- "last_harvest_at": "2026-12-12T18:50:12.147449+00:00",
- "last_post_at": "2026-12-12T18:20:20.516358+00:00",
+ "last_harvest_at": "2026-12-12T19:05:53.448728+00:00",
+ "last_post_at": "2026-12-12T19:06:15.582376+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2461,7 +2463,7 @@
   "B004QF0TFQ": "2026-11-18T19:01:47.914620+00:00",
   "B004YAVF8I": "2026-12-11T20:19:25.656292+00:00",
   "B0053HBJBE": "2026-11-25T05:04:39.694646+00:00",
-  "B0054LHI5A": "2026-12-09T16:18:58.488472+00:00",
+  "B0054LHI5A": "2026-12-12T19:03:06.586930+00:00",
   "B005OB3E30": "2026-11-18T19:04:23.891081+00:00",
   "B0060OUV5Y": "2026-11-30T12:03:05.498694+00:00",
   "B006HKA6II": "2026-11-30T07:18:31.558211+00:00",
@@ -2719,7 +2721,7 @@
   "B07KCTZP7M": "2026-12-12T15:18:18.291011+00:00",
   "B07KG2X2GZ": "2026-11-27T14:46:33.099668+00:00",
   "B07L51SFVS": "2026-11-29T05:03:52.629798+00:00",
-  "B07L5QGF38": "2026-12-09T16:19:36.859373+00:00",
+  "B07L5QGF38": "2026-12-12T19:03:42.746004+00:00",
   "B07LGT68JH": "2026-11-18T19:03:09.964033+00:00",
   "B07M989JLF": "2026-11-21T09:33:29.419554+00:00",
   "B07MKKQ8NY": "2026-11-21T09:33:58.527907+00:00",
@@ -2847,7 +2849,7 @@
   "B08G88G21Q": "2026-11-20T16:34:18.618905+00:00",
   "B08GC1G4Y9": "2026-11-22T06:03:57.952371+00:00",
   "B08GHNRG5Q": "2026-11-30T16:07:18.802004+00:00",
-  "B08H3JPH74": "2026-12-09T16:19:31.210484+00:00",
+  "B08H3JPH74": "2026-12-12T19:03:49.521984+00:00",
   "B08H8ZLKKK": "2026-11-15T17:03:16.868049+00:00",
   "B08J8GZXKZ": "2026-12-11T05:19:35.633453+00:00",
   "B08J8H7BQG": "2026-11-30T05:03:59.290767+00:00",
@@ -2897,8 +2899,8 @@
   "B093R8J7BT": "2026-12-02T19:04:34.109880+00:00",
   "B0943ZT87W": "2026-11-23T09:32:46.597606+00:00",
   "B094DMH7ZM": "2026-11-29T18:33:15.221614+00:00",
-  "B09541P9WH": "2026-12-09T16:19:19.755275+00:00",
-  "B09542G9ZN": "2026-12-09T16:20:18.229516+00:00",
+  "B09541P9WH": "2026-12-12T19:03:38.388265+00:00",
+  "B09542G9ZN": "2026-12-12T19:04:36.097955+00:00",
   "B095CN96JS": "2026-12-01T05:01:42.768585+00:00",
   "B096YM16SV": "2026-12-12T05:17:43.492257+00:00",
   "B09715G57M": "2026-12-12T14:31:24.912606+00:00",
@@ -2924,7 +2926,7 @@
   "B09FFQN924": "2026-12-08T16:21:57.934828+00:00",
   "B09FT58QQP": "2026-11-23T18:03:08.515610+00:00",
   "B09GFM15Y9": "2026-12-12T15:17:57.053274+00:00",
-  "B09GYRBHBP": "2026-12-01T07:31:46.893590+00:00",
+  "B09GYRBHBP": "2026-12-12T19:04:01.178271+00:00",
   "B09H8CWFNK": "2026-11-27T14:47:21.733945+00:00",
   "B09HK12K5M": "2026-12-12T18:47:35.681163+00:00",
   "B09JFR8HTV": "2026-11-18T19:02:32.968626+00:00",
@@ -2954,7 +2956,7 @@
   "B09TRW57WB": "2026-12-12T14:47:21.640889+00:00",
   "B09V366BDY": "2026-12-11T20:16:29.838961+00:00",
   "B09V5KXQ1J": "2026-11-26T12:03:22.030128+00:00",
-  "B09W18N3GT": "2026-12-09T16:20:02.996244+00:00",
+  "B09W18N3GT": "2026-12-12T19:04:31.174428+00:00",
   "B09WXZWSN3": "2026-11-22T10:46:31.994012+00:00",
   "B09X3HB2BR": "2026-11-30T12:02:59.695254+00:00",
   "B09XZZQK6Q": "2026-12-12T14:48:23.533339+00:00",
@@ -3000,7 +3002,7 @@
   "B0BJ2769FH": "2026-11-27T05:16:01.657112+00:00",
   "B0BJ292DJZ": "2026-12-10T08:34:24.611865+00:00",
   "B0BJMV9BXJ": "2026-11-18T14:33:01.567716+00:00",
-  "B0BJS1NVKM": "2026-12-09T16:20:51.258383+00:00",
+  "B0BJS1NVKM": "2026-12-12T19:03:01.021300+00:00",
   "B0BLG8NL23": "2026-11-21T05:03:40.506192+00:00",
   "B0BLMQ8BXB": "2026-12-01T16:32:54.698014+00:00",
   "B0BLVCDLTS": "2026-11-30T07:47:43.583227+00:00",
@@ -3030,7 +3032,7 @@
   "B0BWHZJHPL": "2026-11-14T12:24:51.843483+00:00",
   "B0BWJRJYS7": "2026-12-02T14:19:11.265162+00:00",
   "B0BWNXZWHJ": "2026-12-12T14:31:50.222278+00:00",
-  "B0BX2TZZWG": "2026-12-09T16:19:25.673004+00:00",
+  "B0BX2TZZWG": "2026-12-12T19:03:24.272926+00:00",
   "B0BX7DJWDK": "2026-11-29T13:48:47.966224+00:00",
   "B0BXMNC25J": "2026-11-29T18:34:10.912443+00:00",
   "B0BYD5XB67": "2026-11-29T18:34:28.686224+00:00",
@@ -3266,7 +3268,7 @@
   "B0DG5GKJKB": "2026-12-11T20:17:37.124015+00:00",
   "B0DGHBV6XS": "2026-11-30T05:01:18.759536+00:00",
   "B0DGPSZVW3": "2026-12-12T08:31:59.753683+00:00",
-  "B0DGTMR754": "2026-12-09T16:18:51.560977+00:00",
+  "B0DGTMR754": "2026-12-12T19:02:47.558036+00:00",
   "B0DGXHKM1Y": "2026-12-01T16:33:19.979732+00:00",
   "B0DGXYCKFW": "2026-11-23T09:32:05.650795+00:00",
   "B0DHJ4TY4L": "2026-11-21T05:03:03.195139+00:00",
@@ -3430,7 +3432,7 @@
   "B0FL29F82B": "2026-11-23T13:47:46.658110+00:00",
   "B0FLB3D1M9": "2026-12-11T10:34:08.288613+00:00",
   "B0FLB55GZY": "2026-12-12T18:47:28.727576+00:00",
-  "B0FM2CCBS1": "2026-12-09T16:21:15.984068+00:00",
+  "B0FM2CCBS1": "2026-12-12T19:04:43.050192+00:00",
   "B0FM8QQGQG": "2026-11-27T09:48:46.275824+00:00",
   "B0FMTSRKYL": "2026-12-12T14:33:02.363520+00:00",
   "B0FN4NH4K8": "2026-12-01T05:02:38.120185+00:00",
@@ -3472,7 +3474,7 @@
   "B0G2T25FMG": "2026-11-26T06:33:32.193795+00:00",
   "B0G2T3W536": "2026-12-12T08:34:15.971613+00:00",
   "B0G35JJHW2": "2026-11-28T20:17:45.993679+00:00",
-  "B0G38FGSKL": "2026-12-09T16:21:26.395900+00:00",
+  "B0G38FGSKL": "2026-12-12T19:04:24.531312+00:00",
   "B0G3GGVJD5": "2026-11-14T07:06:43.583628+00:00",
   "B0G3Y2FSKT": "2026-11-14T07:01:35.558918+00:00",
   "B0G3Y3RNZQ": "2026-11-14T20:16:12.958344+00:00",
@@ -3583,17 +3585,25 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Brand fashion",
+   "id": "Brand tech",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-12-20",
+   "sid": "focus-brand-tech-2026-12-12-20",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "Men's brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-12-20",
+   "sid": "focus-men-s-brand-fashion-2026-12-12-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-12-21",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4185,6 +4195,7 @@
   "ali-1005007448464047": "2026-12-09T13:15:57.555787+00:00",
   "ali-1005007476723482": "2026-12-01T09:16:57.720321+00:00",
   "ali-1005007476752514": "2026-12-07T19:00:59.382729+00:00",
+  "ali-1005007476764489": "2026-12-12T19:06:15.533551+00:00",
   "ali-1005007476830338": "2026-11-24T08:30:48.570633+00:00",
   "ali-1005007481796012": "2026-11-21T08:30:46.204977+00:00",
   "ali-1005007539842734": "2026-11-28T20:45:51.966766+00:00",
@@ -4626,10 +4637,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/mini projector",
   "pick",
-  "aliexpress/car trunk organizer"
+  "aliexpress/car trunk organizer",
+  "aliexpress/external ssd"
  ],
  "recent_groups": [
   "fashion",
@@ -4640,17 +4651,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "fashion",
   "kitchen",
   "other",
   "tech",
   "fashion",
-  "car"
+  "car",
+  "tech"
  ],
  "recent_titles": [
-  "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories",
   "Essager Power Bank 20000mAh Portable PD 65W Fast Charging Mobile Phone External Battery Powerbank For IPhone18 17 16 Laptop Mac",
   "YOFIDRA 26MM Brushless Electric Hammer Drill Multifunctional Rotary Cordless Rechargeable Power Tools For Makita Battery Pin",
   "Large-Capacity Acrylic Organizer for Collectible Figures And Blind Box Toys Transparent Miniature Display Shelve High Definition",
@@ -4661,7 +4671,8 @@
   "Govee 100ft RGBIC LED Strip Lights, Work with Alexa and Google Assistant",
   "ESHINY Mini 2in1 R&G Laser Full Star Patterns Projector DJ Dance Disco Bar Magic Ball LED Party Xmas Stage Effect Light Show Y10",
   "Carhartt Men's Loose Fit Heavyweight Short-Sleeve Pocket T-Shirt",
-  "1pc Car Storage Felt Box For Dark Gray Anti Slip Storage Tools Towels Car Accessories Universal Foldable High-Quality Felt Box"
+  "1pc Car Storage Felt Box For Dark Gray Anti Slip Storage Tools Towels Car Accessories Universal Foldable High-Quality Felt Box",
+  "USB 3.0 External HDD Case 5 Gbps 2.5\" Inch Transparent Hard Disk Case Hard Drive Enclosure SATA HDD SSD Storage Shell For Laptop"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
