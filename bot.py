@@ -2104,7 +2104,9 @@ def send_group(state, g, found, test=False):
         name_en = short(split_title(title)[0], 60)
         b = brand_of(title)
         m = re.search(r"(?:the\s+)?" + re.escape(b), name_en, re.I) if b else None
-        if m:  # brand stays in English, the rest in Hebrew (Matt, Dec 6): "Columbia מעיל פוך ..."
+        if info.get("name_he"):  # hand-written name (Matt's own groups)
+            name_he = info["name_he"]
+        elif m:  # brand stays in English, the rest in Hebrew (Matt, Dec 6): "Columbia מעיל פוך ..."
             rest = (name_en[:m.start()] + " " + name_en[m.end():]).strip(" ,-'’s")
             name_he = f"{name_en[m.start():m.end()]} {to_hebrew(rest)}".strip() if rest else name_en[m.start():m.end()]
         else:
@@ -2118,12 +2120,16 @@ def send_group(state, g, found, test=False):
         if info.get("rating"):
             p += f" · ⭐ {esc(info['rating'])}"
         lines.append(p)
-        url = product_link(asin)
-        lines.append(f'{R}👉 <a href="{esc(url)}">לקנייה באמזון</a>')
+        ali = info.get("store") == "aliexpress"
+        url = info["link"] if ali else product_link(asin)
+        lines.append(f'{R}👉 <a href="{esc(url)}">{"לקנייה באליאקספרס" if ali else "לקנייה באמזון"}</a>')
         lines.append("")
-        items.append({"asin": asin, "rank": 0, "source": "group", "store": "amazon", **{k: v for k, v in info.items() if v},
+        items.append({"asin": asin, "rank": 0, "source": "group", "store": "aliexpress" if ali else "amazon", **{k: v for k, v in info.items() if v},
                       "title": title, "title_he": name_he, "link": url})
-    lines.append(f"{R}🇮🇱 משלוח חינם לישראל בהזמנה מעל $49")
+    if g.get("store_link"):  # a whole AliExpress store (Matt, Dec 12)
+        lines.append(f'{R}🛍️ <a href="{esc(g["store_link"])}">{esc(g.get("store_link_he", "לכל המוצרים בחנות"))}</a>')
+        lines.append("")
+    lines.append(f"{R}{esc(g.get('footer_he') or '🇮🇱 משלוח חינם לישראל בהזמנה מעל $49')}")
     text = "\n".join(lines)
     if DRY_RUN:
         log("---- DRY RUN group post ----\n" + text)
@@ -2248,11 +2254,36 @@ def manual_group_post(state, test=False):
     for g in CONFIG.get("manual_groups", []):
         if g["sid"] in done or (not test and g.get("not_before", "") > now().isoformat()):
             continue
+        found = []
+        if g.get("ali_ids"):  # AliExpress items by product id, with optional hand-written Hebrew names
+            sys.path.insert(0, str(ROOT / "tools"))
+            import aliexpress
+            if g.get("store_url") and not g.get("store_link"):
+                g["store_link"] = aliexpress.link(g["store_url"]) or g["store_url"]
+            for pid in g["ali_ids"]:
+                res = aliexpress.call("aliexpress.affiliate.productdetail.get", product_ids=pid, target_currency="USD",
+                                      target_language="EN", country="IL", tracking_id=aliexpress.TRACKING_ID)
+                prods = aliexpress._products(res)
+                if not prods:
+                    log(f"Manual group {g['sid']}: AliExpress didn't return {pid}")
+                    continue
+                info = ali_info(prods[0])
+                info["link"] = info["link"] or aliexpress.link(f"https://www.aliexpress.com/item/{pid}.html") or ""
+                if g.get("names_he", {}).get(pid):
+                    info["name_he"] = g["names_he"][pid]
+                if info["link"] and info.get("image"):
+                    found.append((f"ali-{pid}", info))
+            if len(found) < 2:
+                log(f"Manual group {g['sid']}: only {len(found)} AliExpress items ok")
+                return False
+            ok = send_group(state, g, found[:5], test)
+            if ok and not test and not OWNER_TEST:
+                done.append(g["sid"])
+            return ok
         amz = amazon_israel(state)
         if not amz:
             log("Manual group: Amazon isn't reachable right now")
             return False
-        found = []
         for asin in g["asins"]:
             info = amz.product(asin)
             if not info.get("price") or info.get("shipping") in ("paid", "no") or not info.get("image"):

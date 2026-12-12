@@ -5846,6 +5846,29 @@
         "B00ENF163I"
       ],
       "not_before": "2026-12-07T16:00:00+00:00"
+    },
+    {
+      "sid": "mgroup-1212-disney-drinkware",
+      "name": "Disney drinkware",
+      "emoji": "🥤",
+      "title_he": "כוסות ובקבוקים של Disney",
+      "sub_he": "Stitch, Winnie the Pooh ו-Toy Story. בחרו את שלכם:",
+      "ali_ids": [
+        "1005012538540226",
+        "1005013192977958",
+        "1005013220261683",
+        "1005013059954786"
+      ],
+      "names_he": {
+        "1005012538540226": "Toy Story כוס תרמית עם ידית (350 מ״ל)",
+        "1005013192977958": "Winnie the Pooh כוס זכוכית עם מכסה וקש (470 מ״ל)",
+        "1005013220261683": "Stitch כוס תרמית עם קש (740 מ״ל)",
+        "1005013059954786": "Stitch בקבוק תרמי גדול (1.2 ליטר)"
+      },
+      "store_url": "https://www.aliexpress.com/store/1105502568",
+      "store_link_he": "לכל הכוסות בחנות Disney Drinkware House",
+      "footer_he": "🇮🇱 נשלח לישראל",
+      "not_before": "2099-01-01T00:00:00+00:00"
     }
   ],
   "boost": {
