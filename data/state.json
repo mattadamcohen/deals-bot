@@ -13,7 +13,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-12": 8
+  "2026-12-12": 9
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -40,6 +40,7 @@
   "B089GYBVSF": "2026-12-03T20:31:01.336686+00:00",
   "B08HGTC7B1": "2026-12-01T12:46:25.527859+00:00",
   "B08XMHN6YW": "2026-11-22T17:45:47.029414+00:00",
+  "B096WSYDZM": "2026-12-12T08:16:42.155106+00:00",
   "B096XNVFP1": "2026-11-19T16:34:06.926534+00:00",
   "B098F4RKGJ": "2026-11-16T17:01:49.105019+00:00",
   "B098L2XJGH": "2026-11-27T11:01:26.144011+00:00",
@@ -1163,6 +1164,7 @@
   "tommy hilfiger long sleeve": "2026-12-06T06:39:06.530272+00:00",
   "tommy hilfiger puffer jacket": "2026-12-08T18:31:39.124791+00:00",
   "tommy hilfiger slim fit": "2026-12-07T17:33:15.599508+00:00",
+  "tommy hilfiger solid cate": "2026-12-12T08:16:42.155113+00:00",
   "tommy hilfiger ultra loft": "2026-11-29T16:01:30.205919+00:00",
   "toocki in- retractable cable": "2026-11-20T05:01:02.300781+00:00",
   "toocki w type c": "2026-11-28T15:34:18.638064+00:00",
@@ -2103,7 +2105,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 342,
+ "giveaway_last_count": 341,
  "giveaway_last_milestone": 300,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2259,7 +2261,7 @@
  "last_group_at": "2026-12-11T17:09:27.562740+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T07:34:20.872532+00:00",
- "last_post_at": "2026-12-12T07:46:28.458860+00:00",
+ "last_post_at": "2026-12-12T08:16:42.154771+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2294,7 +2296,7 @@
   },
   "2026-12-12": {
    "joined": 12,
-   "left": 0
+   "left": 1
   }
  },
  "next_category": 12,
@@ -3436,15 +3438,15 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-12-8",
+   "sid": "focus-brand-fashion-2026-12-12-9",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Brand fashion",
+   "id": "Brand tech",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-12-9",
+   "sid": "focus-brand-tech-2026-12-12-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3707,6 +3709,7 @@
   "B0D9RPX853": "2026-11-17T19:46:09.833335+00:00",
   "B0DBF65JYY": "2026-11-24T10:31:25.512658+00:00",
   "B0DBHG7DBP": "2026-11-29T15:30:53.127960+00:00",
+  "B0DBJ1YX3Z": "2026-12-12T08:16:42.113488+00:00",
   "B0DD8FF6B7": "2026-11-23T06:46:02.335759+00:00",
   "B0DDZN76T9": "2026-11-17T15:04:45.276241+00:00",
   "B0DF472VMZ": "2026-12-10T08:34:35.826475+00:00",
@@ -4448,10 +4451,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/cat toys",
   "pick",
-  "aliexpress/motion sensor night light"
+  "aliexpress/motion sensor night light",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -4462,17 +4465,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "kitchen",
   "home",
   "other",
   "pets",
   "fashion",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Calvin Klein Women's Monogram Logo Crewneck T-Shirt",
   "New Cotton Linen Shirts for Men Casual Shirts Lightweight Long Sleeve Henley Beach Shirts Hawaiian T Shirts for Men",
   "Coffee Knock Box Espresso Grounds Container Dump Bin Bucket Anti Slip Powder Beveled Residue Barista Accessories Maker Tools",
   "Portable Folding Camping Egg Roll Table Lightweight Collapsible For Outdoor Picnic Beach Travel Backyard Fishing Hiking Barbecue",
@@ -4483,7 +4485,8 @@
   "Columbia Women's Sequoia Grove II Full Zip",
   "Electric Automatic Smart Cat Toy Ball USB Rechargeable Interactive Rolling Teaser Moving Bouncing Ball for Kittens Pet Birthday",
   "Columbia Women's Benton Spring II Long Hoodie",
-  "Motion Sensor Light Led USB NightLights Rechargeable Lamp for Bedroom Staircase Hallway Wardrobe Cupboard Lighting"
+  "Motion Sensor Light Led USB NightLights Rechargeable Lamp for Bedroom Staircase Hallway Wardrobe Cupboard Lighting",
+  "Tommy Hilfiger Solid Cate Sweater"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4760,6 +4763,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136659
+ "since_ali": 1,
+ "tg_offset": 260136660
 }
