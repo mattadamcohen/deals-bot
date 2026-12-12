@@ -17,7 +17,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-12": 19
+  "2026-12-12": 20
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -631,7 +631,7 @@
   "energizer aa batteries alkaline": "2026-11-18T17:00:58.235302+00:00",
   "ergonomic memory foam pillow": "2026-11-26T11:17:11.529462+00:00",
   "esr classic hybrid for": "2026-11-26T13:30:56.014257+00:00",
-  "essager power bank mah": "2026-12-02T12:31:36.740823+00:00",
+  "essager power bank mah": "2026-12-12T13:01:40.124620+00:00",
   "essager w gan charger": "2026-12-02T12:16:47.642762+00:00",
   "essager w usb c": "2026-11-18T15:01:02.608036+00:00",
   "essager w usb type": "2026-11-16T09:01:42.311904+00:00",
@@ -2288,7 +2288,7 @@
  "last_group_at": "2026-12-12T10:04:11.853212+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T08:34:32.989452+00:00",
- "last_post_at": "2026-12-12T12:31:36.336623+00:00",
+ "last_post_at": "2026-12-12T13:01:40.124268+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3479,6 +3479,14 @@
    "sid": "focus-brand-fashion-2026-12-12-14",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-12-15",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3991,7 +3999,7 @@
   "ali-1005006967218963": "2026-11-27T12:46:24.514504+00:00",
   "ali-1005006967315803": "2026-11-18T12:31:51.206916+00:00",
   "ali-1005006967391791": "2026-11-30T17:46:41.848958+00:00",
-  "ali-1005006974245321": "2026-12-02T12:31:36.625305+00:00",
+  "ali-1005006974245321": "2026-12-12T13:01:40.067764+00:00",
   "ali-1005006980938074": "2026-11-26T16:01:15.652801+00:00",
   "ali-1005006994460937": "2026-12-03T18:45:59.671886+00:00",
   "ali-1005006994669841": "2026-11-18T11:31:07.167293+00:00",
@@ -4492,9 +4500,9 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/adhesive hooks",
   "toys-and-games/166092011",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -4506,17 +4514,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "other",
   "kids",
   "tech",
   "home",
   "kids",
-  "car"
+  "car",
+  "tech"
  ],
  "recent_titles": [
-  "Columbia Women's Benton Spring II Long Hoodie",
   "Motion Sensor Light Led USB NightLights Rechargeable Lamp for Bedroom Staircase Hallway Wardrobe Cupboard Lighting",
   "Tommy Hilfiger Solid Cate Sweater",
   "Sky Dragon Pendant Marshmallow Plush Keychain Cherry Plush Keychain Golf Series Plush Toy Backpack Charm Halloween Gift",
@@ -4527,7 +4534,8 @@
   "ELECTOP 1000 Mbps Ethernet Adapter for Fire TV Stick, Micro USB to RJ45 Gigabit Ethernet Network Adapter Compatible with 4K Fire Stick, Fire TV Cube",
   "Razor Holder Bathroom Storage Hooks Toothbrush Self-adhesive Stand Punch Free Traceless Electric Shaving Brush Holder Organizer",
   "LEGO Star Wars Gingerbread AT-AT Walker 40806",
-  "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories"
+  "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories",
+  "Essager Power Bank 20000mAh Portable PD 65W Fast Charging Mobile Phone External Battery Powerbank For IPhone18 17 16 Laptop Mac"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
