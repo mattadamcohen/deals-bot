@@ -1,32 +1,5 @@
 [
  {
-  "asin": "ksp-519465",
-  "title": "זוג כריות שינה ויסקו מרסלה מבית Viahome",
-  "title_he": "זוג כריות שינה ויסקו מרסלה מבית Viahome",
-  "price": "₪149",
-  "was": "",
-  "discount": "",
-  "rating": "",
-  "reviews": "",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2210,
-  "image": "https://img.ksp.co.il/item/519465/b_1.jpg",
-  "variant": 498,
-  "store": "ksp",
-  "link": "https://ksp.co.il/appkey/22544/item/519465",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "img/ksp-519465.jpg",
-  "category_slug": "pick",
-  "category_en": "KSP deal",
-  "category_he": "דיל KSP",
-  "posted_at": "2026-12-11T15:30:56.977416+00:00"
- },
- {
   "asin": "ali-1005010376449332",
   "title": "Lint Catcher for Washing Machine Wear-resistant Reusable Washer Hair Catcher for Removing Sundries in Clothes",
   "title_he": "לוכד מוך למכונת כביסה עמיד בפני שחיקה רב פעמי לוכד שיער להסרת דברים שונים בבגדים",
@@ -1156,5 +1129,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-12T14:06:18.049700+00:00"
+ },
+ {
+  "asin": "B086PKMZ21",
+  "title": "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black",
+  "title_he": "אוזניות גיימינג קוויות של Razer BlackShark V2 X עם מיקרופון למחשב ול-PS5, שחורה",
+  "price": "$39.99",
+  "was": "",
+  "discount": "",
+  "rating": "4.4",
+  "reviews": "26,849",
+  "rank": 6,
+  "source": "bestsellers",
+  "message_id": 2266,
+  "image": "https://m.media-amazon.com/images/I/71-mnhc4Q8L._AC_SL1500_.jpg",
+  "variant": 947,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2266,
+   2267
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/2f19b2a3-9db1-4b8c-b75a-6584f5751811/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "videogames/402053011",
+  "category_en": "Gaming Headsets",
+  "category_he": "אוזניות גיימינג",
+  "posted_at": "2026-12-12T14:49:45.289966+00:00"
  }
 ]
