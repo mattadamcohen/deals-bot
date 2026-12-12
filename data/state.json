@@ -17,7 +17,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-12": 18
+  "2026-12-12": 19
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -496,7 +496,7 @@
   "ceiling fan lamps speeds": "2026-11-23T19:30:56.109634+00:00",
   "celimax the vita a": "2026-11-22T15:19:53.179672+00:00",
   "cenrr handheld wireless car": "2026-11-20T05:30:55.605532+00:00",
-  "cenrr pa car vacuum": "2026-12-08T15:32:27.866687+00:00",
+  "cenrr pa car vacuum": "2026-12-12T12:31:36.336975+00:00",
   "cerave hydrating cleanser with": "2026-11-18T05:34:41.618305+00:00",
   "champion graphic short sleeve": "2026-12-02T10:31:39.650092+00:00",
   "champion powerblend fleece hoodie": "2026-12-09T08:16:17.312888+00:00",
@@ -2122,8 +2122,8 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 349,
- "giveaway_last_milestone": 300,
+ "giveaway_last_count": 350,
+ "giveaway_last_milestone": 350,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
   "https://t.me/+6AHeSsixu5syZWM8": "1125221452",
@@ -2268,7 +2268,8 @@
   "6495161832",
   "1077886106",
   "5300907943",
-  "2103966676"
+  "2103966676",
+  "5421461806"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -2287,7 +2288,7 @@
  "last_group_at": "2026-12-12T10:04:11.853212+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T08:34:32.989452+00:00",
- "last_post_at": "2026-12-12T12:01:56.072170+00:00",
+ "last_post_at": "2026-12-12T12:31:36.336623+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2321,7 +2322,7 @@
    "left": 4
   },
   "2026-12-12": {
-   "joined": 21,
+   "joined": 22,
    "left": 2
   }
  },
@@ -3478,14 +3479,6 @@
    "sid": "focus-brand-fashion-2026-12-12-14",
    "store": "amazon_focus",
    "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-12-14",
-   "store": "ali_coupon",
-   "url": "coupon"
   }
  ],
  "posted": {
@@ -4073,6 +4066,7 @@
   "ali-1005007540124409": "2026-11-24T09:45:55.479241+00:00",
   "ali-1005007567580023": "2026-11-26T19:16:13.561262+00:00",
   "ali-1005007589172508": "2026-12-01T14:31:05.321879+00:00",
+  "ali-1005007600399738": "2026-12-12T12:31:36.304232+00:00",
   "ali-1005007604361403": "2026-11-28T19:00:56.366313+00:00",
   "ali-1005007605939585": "2026-11-22T08:45:48.430699+00:00",
   "ali-1005007628433434": "2026-11-23T19:30:56.080876+00:00",
@@ -4498,10 +4492,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids camera",
   "pick",
   "aliexpress/adhesive hooks",
-  "toys-and-games/166092011"
+  "toys-and-games/166092011",
+  "pick"
  ],
  "recent_groups": [
   "pc",
@@ -4512,17 +4506,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kids",
   "tech",
   "fashion",
   "other",
   "kids",
   "tech",
   "home",
-  "kids"
+  "kids",
+  "car"
  ],
  "recent_titles": [
-  "Electric Automatic Smart Cat Toy Ball USB Rechargeable Interactive Rolling Teaser Moving Bouncing Ball for Kittens Pet Birthday",
   "Columbia Women's Benton Spring II Long Hoodie",
   "Motion Sensor Light Led USB NightLights Rechargeable Lamp for Bedroom Staircase Hallway Wardrobe Cupboard Lighting",
   "Tommy Hilfiger Solid Cate Sweater",
@@ -4533,7 +4526,8 @@
   "NEW DIY Camera Mirror Flower Film Retro Polaroid Rose laurel Building Blocks Kit Girls Bricks Movie Model Kids Toy Children",
   "ELECTOP 1000 Mbps Ethernet Adapter for Fire TV Stick, Micro USB to RJ45 Gigabit Ethernet Network Adapter Compatible with 4K Fire Stick, Fire TV Cube",
   "Razor Holder Bathroom Storage Hooks Toothbrush Self-adhesive Stand Punch Free Traceless Electric Shaving Brush Holder Organizer",
-  "LEGO Star Wars Gingerbread AT-AT Walker 40806"
+  "LEGO Star Wars Gingerbread AT-AT Walker 40806",
+  "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4811,5 +4805,5 @@
   "shot-1121-8"
  ],
  "since_ali": 1,
- "tg_offset": 260136670
+ "tg_offset": 260136671
 }
