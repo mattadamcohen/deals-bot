@@ -2,6 +2,7 @@
  "ali_query_used": {
   "adhesive hooks": "2026-12-12T11:30:54.183759+00:00",
   "backpack": "2026-12-12T09:45:52.853334+00:00",
+  "car trunk organizer": "2026-12-12T18:20:16.595034+00:00",
   "cat toys": "2026-12-12T06:46:00.293626+00:00",
   "espresso accessories": "2026-12-11T20:19:39.736075+00:00",
   "kids camera": "2026-12-12T10:46:12.390931+00:00",
@@ -36,7 +37,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-12": 31
+  "2026-12-12": 32
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1022,6 +1023,7 @@
   "password cracking board game": "2026-11-29T12:45:53.540532+00:00",
   "pasta storage box transparent": "2026-11-30T08:31:04.467743+00:00",
   "paula's choice skin perfecting": "2026-11-22T17:16:16.095593+00:00",
+  "pc car storage felt": "2026-12-12T18:20:20.516627+00:00",
   "pc case shell for": "2026-11-19T12:30:55.031143+00:00",
   "pc coffee beans vacuum": "2026-11-29T06:15:46.838590+00:00",
   "pc curve swerve soccer": "2026-12-08T11:30:59.985263+00:00",
@@ -2161,7 +2163,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 368,
+ "giveaway_last_count": 370,
  "giveaway_last_milestone": 350,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2330,7 +2332,9 @@
   "524919344",
   "1396123568",
   "8341867251",
-  "5705182248"
+  "5705182248",
+  "952415007",
+  "833896230"
  ],
  "group_idx": 5,
  "group_sent": {
@@ -2348,8 +2352,8 @@
  "last_coupon_day": "2026-12-12",
  "last_group_at": "2026-12-12T17:19:00.364804+00:00",
  "last_group_day": "2026-12-07",
- "last_harvest_at": "2026-12-12T15:19:40.207674+00:00",
- "last_post_at": "2026-12-12T18:02:04.382793+00:00",
+ "last_harvest_at": "2026-12-12T18:19:55.562687+00:00",
+ "last_post_at": "2026-12-12T18:20:20.516358+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2384,7 +2388,7 @@
    "left": 4
   },
   "2026-12-12": {
-   "joined": 44,
+   "joined": 46,
    "left": 6
   }
  },
@@ -2650,7 +2654,7 @@
   "B0798DVT68": "2026-12-01T05:02:06.501392+00:00",
   "B079H53D2B": "2026-11-22T05:03:52.159683+00:00",
   "B079KL4C91": "2026-11-19T06:32:41.064091+00:00",
-  "B079M8FPTW": "2026-12-07T06:48:52.715793+00:00",
+  "B079M8FPTW": "2026-12-12T18:17:23.493611+00:00",
   "B079P85F4Z": "2026-11-16T15:04:43.829850+00:00",
   "B079R8JRHB": "2026-11-20T16:32:27.723889+00:00",
   "B079RDWCTP": "2026-11-20T16:32:41.420424+00:00",
@@ -2869,6 +2873,7 @@
   "B08YGSGZM9": "2026-11-25T05:03:46.160291+00:00",
   "B08YH711XM": "2026-11-18T19:02:10.764047+00:00",
   "B08YHLVJN3": "2026-12-10T09:03:55.298007+00:00",
+  "B08Z6QSWVQ": "2026-12-12T18:18:32.144114+00:00",
   "B08Z7467XC": "2026-11-16T05:34:30.158521+00:00",
   "B08ZJQ1XD4": "2026-11-22T05:03:42.381068+00:00",
   "B08ZK2BHP2": "2026-11-15T17:03:05.768945+00:00",
@@ -2962,7 +2967,7 @@
   "B0B4KJ3MWK": "2026-11-19T07:32:35.718864+00:00",
   "B0B4KK73NB": "2026-12-08T16:19:42.154895+00:00",
   "B0B4T65TYG": "2026-11-28T16:03:53.351989+00:00",
-  "B0B56CHMSC": "2026-12-05T16:01:04.944098+00:00",
+  "B0B56CHMSC": "2026-12-12T18:17:31.754898+00:00",
   "B0B5HRWH1S": "2026-11-28T20:17:02.647860+00:00",
   "B0B62HGK2H": "2026-11-24T09:18:41.496678+00:00",
   "B0B6B25BKW": "2026-12-03T05:04:26.933995+00:00",
@@ -3038,7 +3043,7 @@
   "B0C33CHG99": "2026-12-12T14:32:14.481527+00:00",
   "B0C3HCD34R": "2026-12-04T05:19:00.855443+00:00",
   "B0C3NKW6F1": "2026-12-05T16:01:30.115744+00:00",
-  "B0C3QZ7SNF": "2026-12-02T19:03:27.109150+00:00",
+  "B0C3QZ7SNF": "2026-12-12T18:18:16.230305+00:00",
   "B0C3RVX2PK": "2026-12-12T14:32:37.438628+00:00",
   "B0C3ZTKRGX": "2026-12-08T16:22:38.255920+00:00",
   "B0C49Y4YXF": "2026-11-23T09:33:53.958651+00:00",
@@ -3151,6 +3156,7 @@
   "B0CTP56C5R": "2026-11-22T06:01:22.709992+00:00",
   "B0CTWHSSM8": "2026-12-12T07:32:18.817169+00:00",
   "B0CV463XTN": "2026-11-16T19:47:26.762054+00:00",
+  "B0CV4M7BGM": "2026-12-12T18:19:00.101473+00:00",
   "B0CW34HBKZ": "2026-12-08T05:19:29.648093+00:00",
   "B0CWQ8QMKT": "2026-11-29T18:34:56.425323+00:00",
   "B0CX1FRR27": "2026-11-22T06:01:57.113284+00:00",
@@ -3222,7 +3228,7 @@
   "B0DB7ZW7J4": "2026-12-12T14:47:01.492554+00:00",
   "B0DB8YG2TW": "2026-11-19T16:33:01.996767+00:00",
   "B0DB8ZN253": "2026-12-07T17:06:46.864881+00:00",
-  "B0DBDKT4QC": "2026-12-05T16:01:16.488149+00:00",
+  "B0DBDKT4QC": "2026-12-12T18:17:39.681062+00:00",
   "B0DC2F3BS3": "2026-12-11T20:17:30.609806+00:00",
   "B0DC8ZMR1P": "2026-12-10T08:32:19.912681+00:00",
   "B0DC91H3JK": "2026-12-06T05:18:21.182651+00:00",
@@ -3503,6 +3509,7 @@
   "B0GZ63CGB5": "2026-11-24T17:47:59.745114+00:00",
   "B0H1DJM399": "2026-11-29T09:18:09.898426+00:00",
   "B0H1RLSG6W": "2026-12-11T20:18:57.171344+00:00",
+  "B0H1YJ7D42": "2026-12-12T18:17:17.368980+00:00",
   "B0H2K3RD7C": "2026-11-16T10:33:59.489353+00:00",
   "B0H2K6W7P9": "2026-11-28T15:32:56.315507+00:00",
   "B0H2YM86Z9": "2026-11-26T07:18:17.029154+00:00",
@@ -3519,7 +3526,7 @@
   "B0H7WPDG98": "2026-12-11T20:17:55.799631+00:00",
   "B0H81WQBHR": "2026-11-21T05:03:34.084024+00:00",
   "B0H829K5TD": "2026-11-23T18:03:20.571875+00:00",
-  "B0H9MDFFLG": "2026-12-07T06:49:13.279282+00:00",
+  "B0H9MDFFLG": "2026-12-12T18:17:44.970599+00:00",
   "B0H9ML1BGS": "2026-11-29T05:02:01.126654+00:00",
   "B0H9SYK5Q7": "2026-11-28T15:31:04.857580+00:00",
   "B0H9Z71PJK": "2026-11-28T15:31:17.918196+00:00",
@@ -4226,6 +4233,7 @@
   "ali-1005008586076773": "2026-12-11T05:01:26.120075+00:00",
   "ali-1005008599770638": "2026-11-23T05:30:55.579772+00:00",
   "ali-1005008603585460": "2026-11-18T12:01:19.204538+00:00",
+  "ali-1005008625418534": "2026-12-12T18:20:20.481670+00:00",
   "ali-1005008634777388": "2026-11-30T13:02:06.860148+00:00",
   "ali-1005008639317272": "2026-11-18T19:31:00.099925+00:00",
   "ali-1005008644425199": "2026-11-30T10:46:31.882947+00:00",
@@ -4597,10 +4605,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/milk frother",
   "pick",
   "aliexpress/mini projector",
-  "pick"
+  "pick",
+  "aliexpress/car trunk organizer"
  ],
  "recent_groups": [
   "fashion",
@@ -4611,17 +4619,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "home",
   "other",
   "tech",
   "fashion",
   "kitchen",
   "other",
   "tech",
-  "fashion"
+  "fashion",
+  "car"
  ],
  "recent_titles": [
-  "LEGO Star Wars Gingerbread AT-AT Walker 40806",
   "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories",
   "Essager Power Bank 20000mAh Portable PD 65W Fast Charging Mobile Phone External Battery Powerbank For IPhone18 17 16 Laptop Mac",
   "YOFIDRA 26MM Brushless Electric Hammer Drill Multifunctional Rotary Cordless Rechargeable Power Tools For Makita Battery Pin",
@@ -4632,7 +4639,8 @@
   "Wireless Milk Foamer Coffee Whisk Mixer Electric Blender Egg Beater Mini Frother Handle Stirrer Cappuccino Maker Cooking Tools",
   "Govee 100ft RGBIC LED Strip Lights, Work with Alexa and Google Assistant",
   "ESHINY Mini 2in1 R&G Laser Full Star Patterns Projector DJ Dance Disco Bar Magic Ball LED Party Xmas Stage Effect Light Show Y10",
-  "Carhartt Men's Loose Fit Heavyweight Short-Sleeve Pocket T-Shirt"
+  "Carhartt Men's Loose Fit Heavyweight Short-Sleeve Pocket T-Shirt",
+  "1pc Car Storage Felt Box For Dark Gray Anti Slip Storage Tools Towels Car Accessories Universal Foldable High-Quality Felt Box"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4909,6 +4917,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136697
+ "since_ali": 0,
+ "tg_offset": 260136699
 }
