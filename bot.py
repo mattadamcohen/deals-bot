@@ -2561,8 +2561,11 @@ def campaign_send(c, info, text, chat):
     api = f"https://api.telegram.org/bot{TG_TOKEN}"
     imgs = c.get("images") or info.get("images") or []
     photos = [ph for ph in (square_photo(u) for u in imgs[:c.get("photos", 2)]) if ph]
-    vurl = c.get("video") or (info.get("videos") or [info.get("video")])[0]
-    video = fetch_video(vurl) if vurl else None
+    video = None
+    for vurl in list(dict.fromkeys([c.get("video")] + (info.get("videos") or []) + [info.get("video")])):
+        video = fetch_video(vurl) if vurl else None  # the first one that fits Telegram's upload limit
+        if video:
+            break
     log(f"campaign {c['sid']}: {len(photos)} photos, video {'yes' if video else 'no'}")
     if not photos:
         return None
@@ -2582,6 +2585,8 @@ def campaign_post(state, mode=None):
     """Paid campaigns (config "campaigns"): post at each of c["hours"] (Israel time) until c["until"].
     mode "info": log product details; "test": preview to Matt."""
     for c in CONFIG.get("campaigns", []):
+        if mode in ("info", "test") and arg("keyword") and arg("keyword") not in c["sid"]:
+            continue
         if mode == "info":
             info = campaign_product(state, c) or {}
             log("CAMPAIGN INFO " + json.dumps({k: v for k, v in info.items()}, ensure_ascii=False)[:6000])
