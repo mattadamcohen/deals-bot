@@ -15,7 +15,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-12": 12
+  "2026-12-12": 13
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -559,6 +559,7 @@
   "crossgun jet turbo king": "2026-11-28T20:19:41.827584+00:00",
   "crucial x tb portable": "2026-12-01T08:01:22.584233+00:00",
   "crunchy skin dreamy macaron": "2026-11-18T10:31:16.036445+00:00",
+  "cuisinart acaciafusion set of": "2026-12-12T10:04:11.852490+00:00",
   "cuisinart pc ceramic coated": "2026-12-09T17:09:32.838104+00:00",
   "cupkin christmas sticker book": "2026-11-29T14:31:08.774998+00:00",
   "custom photo projection necklace": "2026-11-19T08:01:17.368084+00:00",
@@ -1298,15 +1299,16 @@
   "zevo flying insect trap": "2026-11-19T08:31:27.609409+00:00",
   "zsus inch portable monitor": "2026-11-16T20:16:54.527996+00:00",
   "zulay kitchen extra- piece": "2026-12-09T17:09:32.888991+00:00",
+  "zulay kitchen metal garlic": "2026-12-12T10:04:11.799748+00:00",
   "zulay kitchen piece teak": "2026-12-06T06:01:29.504372+00:00",
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00",
-  "zulay kitchen silicone utensil": "2026-12-12T05:46:20.688808+00:00"
+  "zulay kitchen silicone utensil": "2026-12-12T05:46:20.688808+00:00",
+  "zulay kitchen stainless steel": "2026-12-12T10:04:11.734409+00:00"
  },
  "finder_limits": {
   "8775276959:2026-12-11": 1
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-05-21",
   "focus-kitchen-and-home-2026-12-06-11",
   "focus-kitchen-and-home-2026-12-06-16",
   "focus-kitchen-and-home-2026-12-06-21",
@@ -1365,7 +1367,8 @@
   "focus-men-s-brand-fashion-2026-12-11-12",
   "focus-men-s-brand-fashion-2026-12-11-18",
   "focus-men-s-brand-fashion-2026-12-11-21",
-  "focus-men-s-brand-fashion-2026-12-12-11"
+  "focus-men-s-brand-fashion-2026-12-12-11",
+  "focus-men-s-brand-fashion-2026-12-12-12"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2255,9 +2258,9 @@
   "584175412",
   "1979223057"
  ],
- "group_idx": 3,
+ "group_idx": 4,
  "group_sent": {
-  "2026-12-11": 2
+  "2026-12-12": 1
  },
  "group_tries": {
   "2026-12-10": 1
@@ -2269,10 +2272,10 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_coupon_day": "2026-12-12",
- "last_group_at": "2026-12-11T17:09:27.562740+00:00",
+ "last_group_at": "2026-12-12T10:04:11.853212+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T08:34:32.989452+00:00",
- "last_post_at": "2026-12-12T09:45:56.799378+00:00",
+ "last_post_at": "2026-12-12T10:04:11.852501+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3479,6 +3482,14 @@
    "sid": "focus-brand-tech-2026-12-12-10",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-12-12",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3579,6 +3590,7 @@
   "B0846KKHK2": "2026-11-18T19:04:42.905275+00:00",
   "B0846KLSD9": "2026-12-10T05:02:01.743038+00:00",
   "B0846L1432": "2026-12-05T20:01:22.871464+00:00",
+  "B084JDVT64": "2026-12-12T10:04:11.656383+00:00",
   "B085DTZQNZ": "2026-12-09T05:34:15.989354+00:00",
   "B085DV8T75": "2026-12-01T16:34:17.940342+00:00",
   "B086BLQZ5L": "2026-11-14T07:29:50.441732+00:00",
@@ -3724,6 +3736,7 @@
   "B0CZJMQXSY": "2026-11-25T18:19:10.654476+00:00",
   "B0D1DYJWTS": "2026-12-07T14:05:50.408597+00:00",
   "B0D1XLNWP2": "2026-11-27T13:01:55.177613+00:00",
+  "B0D2JKWCZR": "2026-12-12T10:04:11.734421+00:00",
   "B0D2TPRBSF": "2026-11-30T07:30:54.482432+00:00",
   "B0D2ZWXRT7": "2026-11-27T16:00:59.500528+00:00",
   "B0D3692N4F": "2026-12-08T07:06:18.214723+00:00",
@@ -3861,6 +3874,7 @@
   "B0GQH2QVG7": "2026-12-06T18:15:55.347405+00:00",
   "B0GQVL33CS": "2026-12-02T16:46:46.748821+00:00",
   "B0GQZFCYVY": "2026-12-11T16:16:37.762598+00:00",
+  "B0GR6SKQV1": "2026-12-12T10:04:11.799760+00:00",
   "B0GS7RRWWJ": "2026-12-09T05:02:49.971307+00:00",
   "B0GTFH1DNL": "2026-11-23T08:31:07.168583+00:00",
   "B0GVVNJ359": "2026-12-05T16:17:45.382726+00:00",
