@@ -1,5 +1,6 @@
 {
  "ali_query_used": {
+  "adhesive hooks": "2026-12-12T11:30:54.183759+00:00",
   "backpack": "2026-12-12T09:45:52.853334+00:00",
   "cat toys": "2026-12-12T06:46:00.293626+00:00",
   "espresso accessories": "2026-12-11T20:19:39.736075+00:00",
@@ -16,7 +17,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-12": 16
+  "2026-12-12": 17
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1039,6 +1040,7 @@
   "rapoo vt max vt": "2026-11-25T10:31:31.672195+00:00",
   "ray-ban rb round sunglasses": "2026-12-09T19:01:57.319992+00:00",
   "raykube m tuya ble": "2026-11-26T16:01:15.845539+00:00",
+  "razor holder bathroom storage": "2026-12-12T11:30:59.760655+00:00",
   "rc robot dog with": "2026-12-04T10:15:45.445485+00:00",
   "realistic finished reborn doll": "2026-11-25T07:45:43.797000+00:00",
   "rear view monitor ips": "2026-11-18T09:01:37.043876+00:00",
@@ -2283,7 +2285,7 @@
  "last_group_at": "2026-12-12T10:04:11.853212+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T08:34:32.989452+00:00",
- "last_post_at": "2026-12-12T11:17:47.410863+00:00",
+ "last_post_at": "2026-12-12T11:30:59.760548+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -4110,6 +4112,7 @@
   "ali-1005008131793304": "2026-12-09T16:01:21.962624+00:00",
   "ali-1005008135475553": "2026-11-29T09:02:34.103579+00:00",
   "ali-1005008144823603": "2026-11-22T16:46:12.818000+00:00",
+  "ali-1005008158147569": "2026-12-12T11:30:59.690034+00:00",
   "ali-1005008159200887": "2026-12-02T17:46:56.141065+00:00",
   "ali-1005008175176270": "2026-12-03T09:01:00.538707+00:00",
   "ali-1005008226452050": "2026-11-21T05:31:25.446745+00:00",
@@ -4492,10 +4495,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/backpack",
   "pick",
   "aliexpress/kids camera",
-  "pick"
+  "pick",
+  "aliexpress/adhesive hooks"
  ],
  "recent_groups": [
   "kitchen",
@@ -4506,17 +4509,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "kids",
   "tech",
   "fashion",
   "other",
   "kids",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "AIRAJ Multifunctional Tool Bags 1680D Oxford Cloth Electrician Bags Waterproof and Wear-Resistant High Capacity Storage Bags",
   "Columbia Women's Sequoia Grove II Full Zip",
   "Electric Automatic Smart Cat Toy Ball USB Rechargeable Interactive Rolling Teaser Moving Bouncing Ball for Kittens Pet Birthday",
   "Columbia Women's Benton Spring II Long Hoodie",
@@ -4527,7 +4529,8 @@
   "2Pcs Inflatable Travel Pillows or Pumps Portable Ultralight Camping Blow Up Air Pillow for Airplane Car Office Hiking Backpack",
   "Hanes Men's Undershirt Crewneck 5-Pack\u2014 Midweight T-Shirts",
   "NEW DIY Camera Mirror Flower Film Retro Polaroid Rose laurel Building Blocks Kit Girls Bricks Movie Model Kids Toy Children",
-  "ELECTOP 1000 Mbps Ethernet Adapter for Fire TV Stick, Micro USB to RJ45 Gigabit Ethernet Network Adapter Compatible with 4K Fire Stick, Fire TV Cube"
+  "ELECTOP 1000 Mbps Ethernet Adapter for Fire TV Stick, Micro USB to RJ45 Gigabit Ethernet Network Adapter Compatible with 4K Fire Stick, Fire TV Cube",
+  "Razor Holder Bathroom Storage Hooks Toothbrush Self-adhesive Stand Punch Free Traceless Electric Shaving Brush Holder Organizer"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4804,6 +4807,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136670
 }
