@@ -1,5 +1,77 @@
 [
 {
+"id": "B07B4YZ7N8",
+"store": "amazon",
+"theme": "fashion",
+"title_he": "Reebok Royal BB4500 Hi2 נעליים גבוהות לגברים",
+"title_en": "Reebok Royal BB4500 Hi2 High Top Shoes for Men, Athletic Men’s Sneakers",
+"price": "$69.99",
+"was": "$75.00",
+"discount": "7%",
+"rating": "4.4",
+"reviews": "19,285",
+"sold": "",
+"pop": 19285.0,
+"img": "https://m.media-amazon.com/images/I/71MVZsPRzeL._AC_SL1500_.jpg",
+"link": "https://www.amazon.com/dp/B07B4YZ7N8?tag=ilamazondeals-20",
+"posted_at": "2026-12-12T17:19:00.361897+00:00",
+"il": false,
+"msg": [
+2286,
+2284,
+2285,
+2286
+]
+},
+{
+"id": "B0GYZ6JR5P",
+"store": "amazon",
+"theme": "fashion",
+"title_he": "ASICS נעל ריצה ג'ל-קונטנד 10 לגברים",
+"title_en": "ASICS Men's Gel-Contend 10 Running Shoes",
+"price": "$69.95",
+"was": "$80.00",
+"discount": "13%",
+"rating": "4.6",
+"reviews": "387",
+"sold": "",
+"pop": 387.0,
+"img": "https://m.media-amazon.com/images/I/51F7sHes1CL._AC_SL1200_.jpg",
+"link": "https://www.amazon.com/dp/B0GYZ6JR5P?tag=ilamazondeals-20",
+"posted_at": "2026-12-12T17:19:00.275528+00:00",
+"il": false,
+"msg": [
+2285,
+2284,
+2285,
+2286
+]
+},
+{
+"id": "B0DJHC5KJS",
+"store": "amazon",
+"theme": "fashion",
+"title_he": "New Balance נעלי ספורט 408 V1 לגברים",
+"title_en": "New Balance Men's 408 V1 Sneakers",
+"price": "$65.99",
+"was": "$89.99",
+"discount": "27%",
+"rating": "4.6",
+"reviews": "914",
+"sold": "",
+"pop": 914.0,
+"img": "https://m.media-amazon.com/images/I/71Txqq7iOzL._AC_SL1500_.jpg",
+"link": "https://www.amazon.com/dp/B0DJHC5KJS?tag=ilamazondeals-20",
+"posted_at": "2026-12-12T17:19:00.212192+00:00",
+"il": false,
+"msg": [
+2284,
+2284,
+2285,
+2286
+]
+},
+{
 "id": "ali-1005005667575289",
 "store": "aliexpress",
 "theme": "tech",
