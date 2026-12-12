@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T14:41:32.195895+00:00",
+ "generated_at": "2026-12-12T14:48:30.192824+00:00",
  "telegram": {
   "subscribers": 354,
   "subs_history": [
@@ -753,24 +753,22 @@
  },
  "amazon": {
   "connected": false,
-  "note": "5 items ordered but not shipped yet: their commission isn't in the $9.24. Ordered revenue from the Dec 9 report ($431.36)",
-  "source": "Amazon Associates home page, 30-day chart to Dec 10 2026 (Matt's screenshot Dec 11): 569 clicks, $9.24 commission, 7 shipped of 12 ordered",
-  "clicks": 569,
-  "items_ordered": 12,
-  "items_shipped": 7,
+  "note": "9 items ordered but not shipped yet: their commission isn't in the $20.44. Dec 11 alone: 128 clicks, 10 items ordered, $8.42.",
+  "source": "Amazon Associates earnings report, last 30 days Nov 12 - Dec 11 2026 (read from Matt's open tab Dec 12, last updated Dec 12 03:52 PST)",
+  "clicks": 768,
+  "items_ordered": 24,
+  "items_shipped": 15,
   "items_returned": 0,
-  "revenue": 431.36,
-  "commission_rate": 0.0341,
-  "commission": 9.24,
-  "as_of": "2026-12-10",
-  "ordered_revenue": 431.36,
-  "shipped_revenue": 226.29,
-  "direct_items": 3,
-  "indirect_items": 9,
+  "revenue": 906.84,
+  "commission_rate": 0.0376,
+  "commission": 20.44,
+  "as_of": "2026-12-11",
+  "ordered_revenue": 906.84,
+  "shipped_revenue": 544.07,
   "clicks_by_category": {
-   "Clothing & Accessories": 278,
-   "Other": 185,
-   "Shoes, Handbags": 69,
+   "Clothing & Accessories": 405,
+   "Other": 247,
+   "Shoes, Handbags": 89,
    "Kitchen & Dining": 15,
    "Home": 12
   }
