@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0C5JR4VQ8",
-  "title": "Guess Women's RENZY Sneaker",
-  "title_he": "Guess נעלי ספורט RENZY לנשים",
-  "price": "$44.26",
-  "was": "$89.00",
-  "discount": "50%",
-  "rating": "4.7",
-  "reviews": "1,233",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2182,
-  "image": "https://m.media-amazon.com/images/I/71PcNLKdeoL._AC_SL1500_.jpg",
-  "variant": 938,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2182,
-   2183
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/5ff46c5b-fb29-4990-a2da-a8ff5bb9c59b.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-11T07:30:59.124052+00:00"
- },
- {
   "asin": "ali-1005012977857852",
   "title": "Yoga Kneeling Mat Thickened Flat Support Mat Knee Pad Portable Elbow Pad Yoga Mat Sports Fitness",
   "title_he": "יוגה מחצלת ברכיים מעובה מחצלת תמיכה שטוחה משטח ברך משטח מרפק נייד יוגה מחצלת ספורט כושר",
@@ -1141,5 +1111,32 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-12T06:32:13.512090+00:00"
+ },
+ {
+  "asin": "ali-1005013380941252",
+  "title": "Electric Automatic Smart Cat Toy Ball USB Rechargeable Interactive Rolling Teaser Moving Bouncing Ball for Kittens Pet Birthday",
+  "title_he": "חשמלי אוטומטי חכם חתול צעצוע כדור USB נטען אינטראקטיבי מתגלגל טיזר נע כדור מקפץ עבור חתלתולים יום הולדת לחיות מחמד",
+  "price": "$11.69",
+  "was": "$24.37",
+  "discount": "52%",
+  "rating": "98.0%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 2237,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S67ce87c77a724b308bb3307797fb9e36f.jpg",
+  "variant": 310,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mMan7W8pOQwGieb0tTM3hskywy3A4Fu12x6xuhPOpEJ6wCoRP5YzMeJB64YGlPiAUUAeufm95paXz7X9U10N5iuMg6rZURrzyxt84fEylnzcxduvoHWrsf4DTPJCPeuKWKrW7yZ7rLvzg5vycYisq6jqnlYQTYrJ5tsRznLygttrcUD9snZagSvLWZlmmMnPbZ4BCaXtIJEqNXUUK6cbSSjYrU3fo417GzYfcFfLoQqw7WGd1TcGvhLg8eE7lFAD4pihDRtIxheAlbjhz5Y9lBpKMjN4TSrt6dAKJLtxG4Hq3EUcV2jUGLp8sVoDIbWk3CuBRcbvNTU1PoleaNIVv4kTcGDZwgv3QneWHol2i85RKHfUjd5r9NMLAr2UGLwKALEPkCHqu8bbyPSXkfejZ47GcxVRiXLRhRCpb1tS6iFJmPIShNTER21OmlL6SSaOVMmpCFqvNAGGs4ZnvqHXEDgcPukJJPWCGy2DMvFVp5Z346Td8G7juScNFzgNPaLkkFampdebLz0zHDOVmDQeOVyBm1NtrE79mC9KGOM4OwolW5MbcamhHpZzFIfoS1Rl9lzDlyJSm8VF6Ria4wvpKy0fthO3n9zzqoXkimCeTkssI2PszxPPbqHfvegtnm1qd4jpUrNG4L6IXKmrd2JBAuRKoUuowYiEZNlS6PS6eddOErPjUiv22ePo7NFkG1Tg985B82CRbV3yk",
+  "sold": "3,000",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/cat toys",
+  "category_en": "Pets",
+  "category_he": "לחיות מחמד",
+  "posted_at": "2026-12-12T06:46:05.017088+00:00"
  }
 ]
