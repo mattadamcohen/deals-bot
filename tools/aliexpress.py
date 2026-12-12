@@ -166,12 +166,13 @@ def main():
     ok = True
     for name, fn in (("hotproduct", hot_products), ("product.query", search)):
         try:
-            items = fn(keywords=kw, page_size=10)
+            items = fn(keywords=kw, page_size=50)
             print(f"== {name}: {len(items)} products")
-            for p in items[:10]:
+            for p in items[:50]:
                 print(f"  {p.get('target_sale_price')} USD (was {p.get('target_original_price')}, "
                       f"-{p.get('discount')}) sold {p.get('lastest_volume')} | "
                       f"{(p.get('product_title') or '')[:70]}")
+                print(f"     shop: {p.get('shop_name')} ({p.get('shop_id')}) | rating {p.get('evaluate_rate')} | id {p.get('product_id')}")
                 print(f"     link ok: {bool(p.get('promotion_link'))}")
         except AliError as e:
             if "InsufficientPermission" in str(e):
