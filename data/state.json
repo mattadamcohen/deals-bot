@@ -40,7 +40,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-12": 36
+  "2026-12-12": 37
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -287,7 +287,7 @@
   "B0GWRSTNMJ": "2026-11-24T05:31:38.805664+00:00",
   "B0GWRWC9YH": "2026-12-03T11:16:24.965123+00:00",
   "B0GX2WYTJL": "2026-11-22T17:16:16.095589+00:00",
-  "B0GXB6LLJQ": "2026-12-09T16:46:29.640206+00:00",
+  "B0GXB6LLJQ": "2026-12-12T20:31:23.343727+00:00",
   "B0GXN8NPQX": "2026-12-08T18:31:39.124784+00:00",
   "B0GXW2PZR8": "2026-12-06T18:15:55.406833+00:00",
   "B0GXX9VHRJ": "2026-12-09T20:16:36.889637+00:00",
@@ -776,7 +776,7 @@
   "idegg women men no": "2026-11-22T12:45:48.707567+00:00",
   "ikape carrying bag": "2026-11-23T15:15:56.037110+00:00",
   "ikape v impact espresso": "2026-11-22T05:31:18.328577+00:00",
-  "imarku magnetic knife strip": "2026-12-09T16:46:29.640214+00:00",
+  "imarku magnetic knife strip": "2026-12-12T20:31:23.343734+00:00",
   "imarku rolling knife sharpener": "2026-12-02T09:32:02.251374+00:00",
   "in precision screwdriver set": "2026-12-01T11:15:59.977549+00:00",
   "in- charging station for": "2026-12-06T18:15:55.406838+00:00",
@@ -2353,7 +2353,8 @@
   "5318604828",
   "1479048044",
   "464408102",
-  "1194397637"
+  "1194397637",
+  "7481440967"
  ],
  "group_idx": 5,
  "group_sent": {
@@ -2372,7 +2373,7 @@
  "last_group_at": "2026-12-12T17:19:00.364804+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T19:05:53.448728+00:00",
- "last_post_at": "2026-12-12T20:16:01.121974+00:00",
+ "last_post_at": "2026-12-12T20:31:23.343272+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2407,8 +2408,8 @@
    "left": 4
   },
   "2026-12-12": {
-   "joined": 56,
-   "left": 7
+   "joined": 57,
+   "left": 8
   }
  },
  "next_category": 12,
@@ -3598,14 +3599,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-12-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-12-20",
@@ -4018,6 +4011,7 @@
   "B0GMY3MKL2": "2026-12-08T18:31:38.986306+00:00",
   "B0GMY567VS": "2026-12-08T12:46:42.340217+00:00",
   "B0GN93PVYX": "2026-11-29T10:15:52.620945+00:00",
+  "B0GQ4GHF2M": "2026-12-12T20:31:23.296458+00:00",
   "B0GQ4GPC6M": "2026-12-09T16:46:29.550839+00:00",
   "B0GQH2QVG7": "2026-12-06T18:15:55.347405+00:00",
   "B0GQVL33CS": "2026-12-12T10:31:57.914336+00:00",
@@ -4661,10 +4655,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/external ssd",
   "pick",
   "beauty",
-  "aliexpress/portable fan"
+  "aliexpress/portable fan",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -4675,17 +4669,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "fashion",
   "car",
   "tech",
   "tech",
   "beauty",
-  "home"
+  "home",
+  "kitchen"
  ],
  "recent_titles": [
-  "Nike Womens Nike Pegasus 41 Gore-tex Wasserdichter Stra\u00dfenlaufschuh F\u00fcr Damen",
   "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black",
   "Hagon PRO Disposable Rain Ponchos for Adults, Hooded Poncho, Family 5 Pack",
   "Wireless Milk Foamer Coffee Whisk Mixer Electric Blender Egg Beater Mini Frother Handle Stirrer Cappuccino Maker Cooking Tools",
@@ -4696,7 +4689,8 @@
   "USB 3.0 External HDD Case 5 Gbps 2.5\" Inch Transparent Hard Disk Case Hard Drive Enclosure SATA HDD SSD Storage Shell For Laptop",
   "Crucial BX500 240GB 3D NAND SATA 2.5-Inch Internal SSD, up to 540MB/s - CT240BX500SSD1, Solid State Drive",
   "Summer Fridays Lip Butter Balm - Moisturizing Lip Gloss for Instant Shine + Sheer Color - With Nourishing Shea Butter - Everyday Makeup + Skin Care Summer Essentials - Vegan - Pink Sugar (.5 Oz)",
-  "KINSCOTER Multifunctional Electric Fan Circulator Wireless Portable Home Quiet Ventilator Desktop Wall Ceiling Fan Air Cooler"
+  "KINSCOTER Multifunctional Electric Fan Circulator Wireless Portable Home Quiet Ventilator Desktop Wall Ceiling Fan Air Cooler",
+  "imarku 16\" Magnetic Knife Strip, Dark Wood Wall Mount Knife Holder"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4973,6 +4967,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136710
+ "since_ali": 1,
+ "tg_offset": 260136712
 }
