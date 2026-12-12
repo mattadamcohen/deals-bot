@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B002G9UD96",
-  "title": "Carhartt Men's Iconic K288 Logo Sweatshirt",
-  "title_he": "סווטשירט לוגו K288 אייקוני לגברים של Carhartt",
-  "price": "$59.95",
-  "was": "",
-  "discount": "",
-  "rating": "4.8",
-  "reviews": "52,593",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2228,
-  "image": "https://m.media-amazon.com/images/I/71OG5R-tfYL._AC_SL1500_.jpg",
-  "variant": 662,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2228,
-   2229
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/bcb916ca-9838-4ff4-a09e-aa3d89e26c5b/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-12T05:01:52.441404+00:00"
- },
- {
   "asin": "ali-1005011587378082",
   "title": "HAYLOU Solar Lite 2 Smartwatch 1.43'' AMOLED Display 24h Health Monitoring 150+ Sports Modes Voice Calling Smart Watch 1ATM",
   "title_he": "HAYLOU Solar Lite 2 Smartwatch 1.43 אינץ' צג AMOLED 24 שעות ניטור בריאות 150+ מצבי ספורט שיחות קוליות שעון חכם 1ATM",
@@ -1188,5 +1158,35 @@
   "category_en": "Tech",
   "category_he": "טק",
   "posted_at": "2026-12-12T19:06:15.580178+00:00"
+ },
+ {
+  "asin": "B07G3YNLJB",
+  "title": "Crucial BX500 240GB 3D NAND SATA 2.5-Inch Internal SSD, up to 540MB/s - CT240BX500SSD1, Solid State Drive",
+  "title_he": "Crucial BX500 240GB 3D NAND SATA 2.5-Inch Internal SSD, up to 540MB/s - CT240BX500SSD1, Solid State Drive",
+  "price": "$68.90",
+  "was": "",
+  "discount": "",
+  "rating": "4.7",
+  "reviews": "52,046",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2297,
+  "image": "https://m.media-amazon.com/images/I/51zhuXxYuRL._AC_SL1080_.jpg",
+  "variant": 185,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2297,
+   2298
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/v2/46b2db9e-93e1-515f-b4e8-7ccccfcce8ab/ShortForm-Generic-480p-16-9-1409173089793-rpcbe5.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-12T19:31:14.852384+00:00"
  }
 ]
