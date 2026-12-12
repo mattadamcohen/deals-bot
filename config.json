@@ -5975,7 +5975,24 @@
       "from": "2099-01-01T00:00:00+00:00",
       "until": "2027-01-31",
       "photos": 2,
-      "caption_he": []
+      "caption_he": [
+        [
+          "🔥 <b>משקפי השמש הטייסים שכולן אוהבות</b>",
+          "🕶️ CARFIA משקפי שמש מקוטבים לנשים עם הגנת UV400, מראה קלאסי שמתאים לכל לוק",
+          "",
+          "{price}",
+          "⭐ 4.6 מתוך 5 · מעל 2,300 ביקורות",
+          "🎁 אחלה רעיון למתנה",
+          "🇮🇱 משלוח חינם בהזמנה מעל $49",
+          "",
+          "{link}"
+        ]
+      ],
+      "images": [
+        "https://m.media-amazon.com/images/I/61lw5utM4dL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81rxDvVToWL._AC_SL1500_.jpg"
+      ],
+      "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/ada21767-82e8-4095-8319-1b0c74236f66.mp4/productVideoOptimized.mp4"
     }
   ]
 }
