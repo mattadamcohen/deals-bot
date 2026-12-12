@@ -14,7 +14,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-12": 10
+  "2026-12-12": 11
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -33,6 +33,7 @@
   "B07J41KP2B": "2026-12-07T05:16:23.122977+00:00",
   "B07Q1RN4J2": "2026-12-06T12:01:14.809135+00:00",
   "B07WV49Q56": "2026-11-22T12:45:48.707561+00:00",
+  "B07X6KGF9R": "2026-12-12T09:01:58.880332+00:00",
   "B07YXLS1JR": "2026-12-04T05:01:21.334726+00:00",
   "B07YXMPW1M": "2026-12-05T18:01:24.496068+00:00",
   "B081JXF75T": "2026-12-09T07:01:25.333631+00:00",
@@ -1106,6 +1107,7 @@
   "soltam clipper": "2026-12-03T06:31:01.634296+00:00",
   "sonoff sawf- p airguard": "2026-11-16T18:45:48.228424+00:00",
   "sonoff trvzb zigbee thermostatic": "2026-11-29T07:30:54.157944+00:00",
+  "sony mdrzx nc noise": "2026-12-12T09:01:58.880338+00:00",
   "sony playstation slim tb": "2026-12-03T15:01:04.085422+00:00",
   "space saving drawer pliers": "2026-12-05T20:17:17.798313+00:00",
   "space saving tier under": "2026-11-25T05:45:58.769227+00:00",
@@ -1302,8 +1304,6 @@
   "8775276959:2026-12-11": 1
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-04-16",
-  "focus-kitchen-and-home-2026-12-05-16",
   "focus-kitchen-and-home-2026-12-05-21",
   "focus-kitchen-and-home-2026-12-06-11",
   "focus-kitchen-and-home-2026-12-06-16",
@@ -1323,6 +1323,7 @@
   "focus-kitchen-and-home-2026-12-11-11",
   "focus-kitchen-and-home-2026-12-11-16",
   "focus-kitchen-and-home-2026-12-11-21",
+  "focus-kitchen-and-home-2026-12-12-11",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1361,7 +1362,8 @@
   "focus-men-s-brand-fashion-2026-12-11-11",
   "focus-men-s-brand-fashion-2026-12-11-12",
   "focus-men-s-brand-fashion-2026-12-11-18",
-  "focus-men-s-brand-fashion-2026-12-11-21"
+  "focus-men-s-brand-fashion-2026-12-11-21",
+  "focus-men-s-brand-fashion-2026-12-12-11"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2264,7 +2266,7 @@
  "last_group_at": "2026-12-11T17:09:27.562740+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T08:34:32.989452+00:00",
- "last_post_at": "2026-12-12T08:46:00.892551+00:00",
+ "last_post_at": "2026-12-12T09:01:58.879959+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -3442,17 +3444,25 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Brand fashion",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-12-9",
+   "sid": "focus-2026-12-12-11",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "Men's brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-12-10",
+   "sid": "focus-men-s-brand-fashion-2026-12-12-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-12-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3479,6 +3489,7 @@
   "B00FZN1MU4": "2026-11-27T11:45:50.899921+00:00",
   "B00K77XDXW": "2026-12-09T10:04:21.399383+00:00",
   "B00LEOOIEK": "2026-12-12T07:06:38.784425+00:00",
+  "B00NG57H4S": "2026-12-12T09:01:58.839922+00:00",
   "B00NX0WXQI": "2026-11-16T08:30:50.619410+00:00",
   "B00SAYCXWG": "2026-12-08T05:20:56.049856+00:00",
   "B00SMJOERG": "2026-12-10T12:31:21.530696+00:00",
@@ -4458,10 +4469,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/motion sensor night light",
   "pick",
-  "aliexpress/plush toy"
+  "aliexpress/plush toy",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -4472,17 +4483,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "kitchen",
   "home",
   "other",
   "pets",
   "fashion",
   "tech",
   "fashion",
-  "kids"
+  "kids",
+  "tech"
  ],
  "recent_titles": [
-  "Coffee Knock Box Espresso Grounds Container Dump Bin Bucket Anti Slip Powder Beveled Residue Barista Accessories Maker Tools",
   "Portable Folding Camping Egg Roll Table Lightweight Collapsible For Outdoor Picnic Beach Travel Backyard Fishing Hiking Barbecue",
   "Carhartt Men's Iconic K288 Logo Sweatshirt",
   "HAYLOU Solar Lite 2 Smartwatch 1.43'' AMOLED Display 24h Health Monitoring 150+ Sports Modes Voice Calling Smart Watch 1ATM",
@@ -4493,7 +4503,8 @@
   "Columbia Women's Benton Spring II Long Hoodie",
   "Motion Sensor Light Led USB NightLights Rechargeable Lamp for Bedroom Staircase Hallway Wardrobe Cupboard Lighting",
   "Tommy Hilfiger Solid Cate Sweater",
-  "Sky Dragon Pendant Marshmallow Plush Keychain Cherry Plush Keychain Golf Series Plush Toy Backpack Charm Halloween Gift"
+  "Sky Dragon Pendant Marshmallow Plush Keychain Cherry Plush Keychain Golf Series Plush Toy Backpack Charm Halloween Gift",
+  "Sony MDRZX110NC Noise Canceling On Ear Headphones, Black, Wired"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4770,6 +4781,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136661
 }
