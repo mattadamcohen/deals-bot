@@ -5904,6 +5904,38 @@
   "boosts": [],
   "campaigns": [
     {
+      "sid": "camp-B0FXMZBGH5",
+      "asin": "B0FXMZBGH5",
+      "link": "https://www.amazon.com/dp/B0FXMZBGH5?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2981PJ27P99O4&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2981PJ27P99O4_1797093510484",
+      "hours": [
+        11,
+        17,
+        21
+      ],
+      "from": "2026-12-12T16:51:36+00:00",
+      "until": "2027-01-31",
+      "photos": 3,
+      "caption_he": [
+        [
+          "🏀 <b>Under Armour Lockdown 8 במחיר שלא תמצאו בחנות</b>",
+          "נעלי כדורסל יוניסקס של Under Armour, נוחות גם למגרש וגם ליום יום",
+          "",
+          "{price}",
+          "⭐ 4.5 מתוך 5 · 200+ נקנו בחודש האחרון",
+          "🎁 אחלה רעיון למתנה",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}"
+        ]
+      ],
+      "images": [
+        "https://m.media-amazon.com/images/I/5194kuEx88L._AC_SL1000_.jpg",
+        "https://m.media-amazon.com/images/I/51u01hO5PXL._AC_SL1000_.jpg",
+        "https://m.media-amazon.com/images/I/61AcSALZatL._AC_SL1000_.jpg"
+      ],
+      "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d7e28521-515e-44a0-bcba-8d8c7a41c930/default.jobtemplate.mp4.480.mp4"
+    },
+    {
       "sid": "camp-B0DYF4ZKDH",
       "asin": "B0DYF4ZKDH",
       "link": "https://www.amazon.com/dp/B0DYF4ZKDH?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.3NQTMU7B0GYHO&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.3NQTMU7B0GYHO_1797093349417",
@@ -5911,7 +5943,7 @@
         12,
         20
       ],
-      "from": "2099-01-01T00:00:00+00:00",
+      "from": "2026-12-12T17:21:36+00:00",
       "until": "2027-01-31",
       "photos": 2,
       "caption_he": [
@@ -5932,51 +5964,6 @@
         "https://m.media-amazon.com/images/I/71brxcNPQ1L._AC_SL1500_.jpg"
       ],
       "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/6d452128-635c-4359-aa2b-86877ac3bb21/default.vertical.jobtemplate.mp4.480.mp4"
-    },
-    {
-      "sid": "camp-B0FXMZBGH5",
-      "asin": "B0FXMZBGH5",
-      "link": "https://www.amazon.com/dp/B0FXMZBGH5?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2981PJ27P99O4&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2981PJ27P99O4_1797093510484",
-      "hours": [
-        11,
-        17,
-        21
-      ],
-      "from": "2099-01-01T00:00:00+00:00",
-      "until": "2027-01-31",
-      "photos": 3,
-      "caption_he": [
-        [
-          "🏀 <b>Under Armour Lockdown 8 במחיר שלא תמצאו בחנות</b>",
-          "נעלי כדורסל יוניסקס של Under Armour, נוחות גם למגרש וגם ליום יום",
-          "",
-          "{price}",
-          "⭐ 4.5 מתוך 5 · 200+ נקנו בחודש האחרון",
-          "🎁 מתנה שווה לילד שחי על המגרש, לנער שרוצה נעלי מותג, או לכם",
-          "📏 מידות יוניסקס (לפי מידות גברים)",
-          "🇮🇱 משלוח חינם לישראל, בלי מכס",
-          "",
-          "{link}"
-        ],
-        [
-          "👟 <b>נעלי מותג במחיר מבצע? כן, באמזון</b>",
-          "Under Armour Lockdown 8: למגרש, לרחוב ולכל היום",
-          "",
-          "{price}",
-          "⭐ דירוג 4.5 · 200+ נקנו בחודש האחרון",
-          "🎁 רעיון למתנת בר מצווה, יום הולדת או סתם פינוק",
-          "📏 מידות יוניסקס (לפי מידות גברים)",
-          "🇮🇱 משלוח חינם לישראל עד הבית",
-          "",
-          "{link}"
-        ]
-      ],
-      "images": [
-        "https://m.media-amazon.com/images/I/5194kuEx88L._AC_SL1000_.jpg",
-        "https://m.media-amazon.com/images/I/51u01hO5PXL._AC_SL1000_.jpg",
-        "https://m.media-amazon.com/images/I/61AcSALZatL._AC_SL1000_.jpg"
-      ],
-      "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d7e28521-515e-44a0-bcba-8d8c7a41c930/default.jobtemplate.mp4.480.mp4"
     }
   ]
 }
