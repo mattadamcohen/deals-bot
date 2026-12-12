@@ -5,6 +5,7 @@
   "kids gift toy": "2026-12-11T13:46:39.857085+00:00",
   "lint remover": "2026-12-11T16:02:00.621457+00:00",
   "motion sensor night light": "2026-12-12T07:46:23.291515+00:00",
+  "plush toy": "2026-12-12T08:45:56.784436+00:00",
   "power bank": "2026-12-11T14:31:04.245422+00:00",
   "smart watch": "2026-12-12T05:30:59.125446+00:00",
   "tool bag": "2026-12-12T06:00:55.936382+00:00",
@@ -13,7 +14,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-12": 9
+  "2026-12-12": 10
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1088,6 +1089,7 @@
   "skechers summits high range": "2026-12-08T12:02:43.726377+00:00",
   "skechers women s summits": "2026-12-11T15:02:02.354135+00:00",
   "skin spf": "2026-12-03T16:45:46.204336+00:00",
+  "sky dragon pendant marshmallow": "2026-12-12T08:46:00.892664+00:00",
   "slip on elastic chelsea": "2026-12-07T06:01:08.222156+00:00",
   "smart cat water fountain": "2026-11-27T08:02:08.073726+00:00",
   "smartai v cordless stick": "2026-11-27T18:00:57.077807+00:00",
@@ -2262,7 +2264,7 @@
  "last_group_at": "2026-12-11T17:09:27.562740+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T08:34:32.989452+00:00",
- "last_post_at": "2026-12-12T08:16:42.154771+00:00",
+ "last_post_at": "2026-12-12T08:46:00.892551+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -4275,6 +4277,7 @@
   "ali-1005011905609527": "2026-11-20T16:01:03.750781+00:00",
   "ali-1005011939901900": "2026-12-08T15:32:27.822342+00:00",
   "ali-1005011940311028": "2026-11-20T14:30:56.228386+00:00",
+  "ali-1005011958459111": "2026-12-12T08:46:00.720132+00:00",
   "ali-1005011971017841": "2026-11-21T06:31:24.886780+00:00",
   "ali-1005011990816267": "2026-12-07T18:01:11.003215+00:00",
   "ali-1005011991969247": "2026-11-21T12:00:55.872707+00:00",
@@ -4455,10 +4458,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/cat toys",
   "pick",
   "aliexpress/motion sensor night light",
-  "pick"
+  "pick",
+  "aliexpress/plush toy"
  ],
  "recent_groups": [
   "kitchen",
@@ -4469,17 +4472,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "tech",
   "kitchen",
   "home",
   "other",
   "pets",
   "fashion",
   "tech",
-  "fashion"
+  "fashion",
+  "kids"
  ],
  "recent_titles": [
-  "New Cotton Linen Shirts for Men Casual Shirts Lightweight Long Sleeve Henley Beach Shirts Hawaiian T Shirts for Men",
   "Coffee Knock Box Espresso Grounds Container Dump Bin Bucket Anti Slip Powder Beveled Residue Barista Accessories Maker Tools",
   "Portable Folding Camping Egg Roll Table Lightweight Collapsible For Outdoor Picnic Beach Travel Backyard Fishing Hiking Barbecue",
   "Carhartt Men's Iconic K288 Logo Sweatshirt",
@@ -4490,7 +4492,8 @@
   "Electric Automatic Smart Cat Toy Ball USB Rechargeable Interactive Rolling Teaser Moving Bouncing Ball for Kittens Pet Birthday",
   "Columbia Women's Benton Spring II Long Hoodie",
   "Motion Sensor Light Led USB NightLights Rechargeable Lamp for Bedroom Staircase Hallway Wardrobe Cupboard Lighting",
-  "Tommy Hilfiger Solid Cate Sweater"
+  "Tommy Hilfiger Solid Cate Sweater",
+  "Sky Dragon Pendant Marshmallow Plush Keychain Cherry Plush Keychain Golf Series Plush Toy Backpack Charm Halloween Gift"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4767,6 +4770,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136661
 }
