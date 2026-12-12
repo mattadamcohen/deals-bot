@@ -4,6 +4,7 @@
   "espresso accessories": "2026-12-11T20:19:39.736075+00:00",
   "kids gift toy": "2026-12-11T13:46:39.857085+00:00",
   "lint remover": "2026-12-11T16:02:00.621457+00:00",
+  "motion sensor night light": "2026-12-12T07:46:23.291515+00:00",
   "power bank": "2026-12-11T14:31:04.245422+00:00",
   "smart watch": "2026-12-12T05:30:59.125446+00:00",
   "tool bag": "2026-12-12T06:00:55.936382+00:00",
@@ -12,7 +13,7 @@
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
  "day_counts": {
-  "2026-12-12": 7
+  "2026-12-12": 8
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -891,6 +892,7 @@
   "monopoly junior unicorn edition": "2026-12-03T20:31:01.336693+00:00",
   "monster ultra sugar-free energy": "2026-11-30T13:02:07.029642+00:00",
   "morf worm d sensory": "2026-11-27T16:00:59.582372+00:00",
+  "motion sensor light led": "2026-12-12T07:46:28.459028+00:00",
   "mount cleverest original edition": "2026-11-20T14:01:00.195962+00:00",
   "mr multifunctional nail clippers": "2026-12-04T13:45:46.618747+00:00",
   "multi purpose convenient foldable": "2026-12-03T20:02:10.813362+00:00",
@@ -2101,7 +2103,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 339,
+ "giveaway_last_count": 341,
  "giveaway_last_milestone": 300,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2235,7 +2237,9 @@
   "9003169105",
   "6570040131",
   "599557912",
-  "531966340"
+  "531966340",
+  "873282917",
+  "8659075236"
  ],
  "group_idx": 3,
  "group_sent": {
@@ -2254,7 +2258,7 @@
  "last_group_at": "2026-12-11T17:09:27.562740+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T07:34:20.872532+00:00",
- "last_post_at": "2026-12-12T07:06:38.815635+00:00",
+ "last_post_at": "2026-12-12T07:46:28.458860+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches"
  ],
@@ -2288,7 +2292,7 @@
    "left": 4
   },
   "2026-12-12": {
-   "joined": 9,
+   "joined": 11,
    "left": 0
   }
  },
@@ -3887,6 +3891,7 @@
   "ali-1005005939932887": "2026-12-10T17:17:30.502432+00:00",
   "ali-1005005968742948": "2026-11-22T15:32:29.922830+00:00",
   "ali-1005005972760920": "2026-11-19T19:01:02.038780+00:00",
+  "ali-1005005973394439": "2026-12-12T07:46:28.366586+00:00",
   "ali-1005005974388911": "2026-12-02T19:04:56.359681+00:00",
   "ali-1005005979337870": "2026-11-18T09:01:36.975500+00:00",
   "ali-1005005986685228": "2026-11-30T14:05:41.131609+00:00",
@@ -4442,10 +4447,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/tool bag",
   "pick",
   "aliexpress/cat toys",
-  "pick"
+  "pick",
+  "aliexpress/motion sensor night light"
  ],
  "recent_groups": [
   "kitchen",
@@ -4456,17 +4461,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "sport",
   "other",
   "tech",
   "kitchen",
   "home",
   "other",
   "pets",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Ourlife Compact Digital Camera, 2.8 inch LCD Screen, 16X Digital Zoom, Vlog Video Recorder",
   "Calvin Klein Women's Monogram Logo Crewneck T-Shirt",
   "New Cotton Linen Shirts for Men Casual Shirts Lightweight Long Sleeve Henley Beach Shirts Hawaiian T Shirts for Men",
   "Coffee Knock Box Espresso Grounds Container Dump Bin Bucket Anti Slip Powder Beveled Residue Barista Accessories Maker Tools",
@@ -4477,7 +4481,8 @@
   "AIRAJ Multifunctional Tool Bags 1680D Oxford Cloth Electrician Bags Waterproof and Wear-Resistant High Capacity Storage Bags",
   "Columbia Women's Sequoia Grove II Full Zip",
   "Electric Automatic Smart Cat Toy Ball USB Rechargeable Interactive Rolling Teaser Moving Bouncing Ball for Kittens Pet Birthday",
-  "Columbia Women's Benton Spring II Long Hoodie"
+  "Columbia Women's Benton Spring II Long Hoodie",
+  "Motion Sensor Light Led USB NightLights Rechargeable Lamp for Bedroom Staircase Hallway Wardrobe Cupboard Lighting"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4754,6 +4759,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136656
+ "since_ali": 0,
+ "tg_offset": 260136658
 }

@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0CLR7V452",
-  "title": "Columbia Women's Kruser Ridge III Softshell Jacket",
-  "title_he": "מעיל רך של קרוזר רידג' III לנשים של קולומביה",
-  "price": "$67.39",
-  "was": "$110.00",
-  "discount": "39%",
-  "rating": "4.6",
-  "reviews": "344",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2185,
-  "image": "https://m.media-amazon.com/images/I/61p6G9ZDclL._AC_SL1500_.jpg",
-  "variant": 226,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2185,
-   2186
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/f57bd29c-3c63-4fc1-bf32-81fc701ebce5/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-11T08:31:38.102099+00:00"
- },
- {
   "asin": "ali-1005010228911244",
   "title": "Belted Waist Cropped Trench Jackets Women Double Breasted Stand Collar Coats 2025 Autumn Chic Casual Vintage Jacket Women Cloth",
   "title_he": "חגורת מותן קצוץ מעילי תעלה נשים כפול חזה סטנד מעילי צווארון 2025 סתיו שיק מזדמנים וינטג 'מעיל נשים בד",
@@ -1141,5 +1111,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-12T07:06:38.813447+00:00"
+ },
+ {
+  "asin": "ali-1005005973394439",
+  "title": "Motion Sensor Light Led USB NightLights Rechargeable Lamp for Bedroom Staircase Hallway Wardrobe Cupboard Lighting",
+  "title_he": "חיישן תנועה אור Led USB נורות לילה מנורה נטענת לחדר מדרגות מסדרון תאורת ארון בגדים",
+  "price": "$2.69",
+  "was": "$3.00",
+  "discount": "10%",
+  "rating": "94.4%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 2240,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6f0c9d024bde420d9ab2a87e1e445e5e7.jpg",
+  "variant": 581,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4FdQVkLYTYQiLBUPjaPijqEVIIxE1ixeDI4bmDe0EInoAuOP6myJu5Zh6LGFXsmyUAlB5ADwIC0lfgYr1aZizBx52PqhTXh6uGFgqn0PKwGUSN8SxngyYMqpOiagYrnFLHh6OZbkHxnQ5uAhh1o689qvJ7vQu5VUDi14OVkgteVH6wErevufKP6LWXqscEiQard1ixwAUZ5cBsm7a28wJwOvv0rT5GLWqvK5v7TvCWxybD10WYnhqRdvS4VHNYQXd84bGvplXy2NSd454sSe47XsYx4KEp5xXEGhQiHGdiBhavLaiWg6dVzjCRhpSSopKoTwoCAodPLbNp7cLhj7ci0EW8y7gom7HA1t7Qt3GXyX8vfsIDPKpXlqGgzbZZe4H8u1Ey6Axs7c6SS9LXbCHlbT4iiKU6vjlTJYPlXdtIukpQ3gWSPl5GT0CDRjsHhfRf7biBDKwia1jMpJr0DktD92xHYWxe87hBSyxT4m6msfIU6Z6xxsbyXvlCKjEcE1waSW65RJ9LftwAi9f6YAQRuJLWW0q1v7A3SXJIhDhNFtOBKGdNTKvp7FO79WzDskTwHmtEmewOfErVU0vhLBD6G0HIQdSHvEuTxK7V78MhncX65tXjAygYiwHh0MswyKgfsN1ZMeAa2SP04fe5jziSRhQ61UG1bIHtRU9gVvWi1mkSdmmOvfn8EdYck8Bm3OR0d237uHoAcd1C",
+  "sold": "1,000",
+  "album_ids": [
+   2240,
+   2241
+  ],
+  "coupon": "",
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/2677539284/p/1/e/6/t/10301/1100175324630.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/motion sensor night light",
+  "category_en": "Night lights",
+  "category_he": "מנורות לילה",
+  "posted_at": "2026-12-12T07:46:28.457153+00:00"
  }
 ]
