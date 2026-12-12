@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-12T05:41:49.792309+00:00",
+ "generated_at": "2026-12-12T14:41:32.195895+00:00",
  "telegram": {
-  "subscribers": 335,
+  "subscribers": 354,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -49,7 +49,7 @@
    },
    {
     "date": "2026-12-12",
-    "subs": 335
+    "subs": 354
    }
   ],
   "giveaway_entries": 6,
@@ -75,7 +75,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 968,
+  "total": 994,
   "by_day": [
    [
     "2026-11-14",
@@ -151,7 +151,7 @@
    ],
    [
     "2026-12-02",
-    42
+    39
    ],
    [
     "2026-12-03",
@@ -187,40 +187,44 @@
    ],
    [
     "2026-12-11",
-    38
+    42
+   ],
+   [
+    "2026-12-12",
+    25
    ]
   ],
   "by_store": {
-   "aliexpress": 527,
-   "amazon": 406,
+   "amazon": 418,
+   "aliexpress": 541,
    "ksp": 35
   },
   "by_theme": {
-   "tech": 210,
-   "other": 161,
-   "fashion": 160,
-   "home": 144,
-   "kids": 130,
-   "kitchen": 60,
-   "sport": 39,
+   "tech": 214,
+   "other": 167,
+   "fashion": 163,
+   "home": 150,
+   "kids": 133,
+   "kitchen": 62,
+   "sport": 40,
    "beauty": 35,
-   "car": 29
+   "car": 30
   },
   "ships_from_israel": 23,
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 281,
-  "posts": 102
+  "followers": 282,
+  "posts": 105
  },
  "aliexpress": {
-  "items": 59,
-  "sales": 428.85,
-  "commission": 23.37,
+  "items": 60,
+  "sales": 440.58,
+  "commission": 24.19,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Payment Completed": 55,
+   "Payment Completed": 56,
    "Buyer Confirmed Receipt": 4,
    "Invalid": 2
   },
@@ -302,6 +306,12 @@
     4,
     19.52,
     0.93
+   ],
+   [
+    "2026-12-12",
+    1,
+    11.73,
+    0.82
    ]
   ],
   "orders": [
@@ -731,6 +741,13 @@
     "sale": 5.68,
     "commission": 0.39,
     "title": "Wear Resistant Children's Cartoon Anti Slip Shoe Cover,Water"
+   },
+   {
+    "date": "2026-12-12",
+    "status": "Payment Completed",
+    "sale": 11.73,
+    "commission": 0.82,
+    "title": "Electric Automatic Smart Cat Toy Ball USB Rechargeable Inter"
    }
   ]
  },
