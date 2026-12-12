@@ -38,7 +38,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-12": 34
+  "2026-12-12": 35
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -75,6 +75,7 @@
   "B09QT4DRMB": "2026-11-26T15:01:28.855389+00:00",
   "B09S19H7SP": "2026-12-04T07:05:39.881595+00:00",
   "B09SXLKFPH": "2026-12-06T16:03:20.019685+00:00",
+  "B09V1V63NH": "2026-12-12T19:46:19.769031+00:00",
   "B09VNTLBCT": "2026-12-10T18:01:36.448012+00:00",
   "B09X1VJFF2": "2026-11-27T12:31:05.417582+00:00",
   "B09X21BH3P": "2026-12-02T08:16:46.550102+00:00",
@@ -1182,6 +1183,7 @@
   "stylus pen for apple": "2026-11-16T11:31:03.848182+00:00",
   "succebuy in- wi-fi weather": "2026-11-21T07:01:01.406269+00:00",
   "suction cup toy": "2026-11-29T07:15:47.813905+00:00",
+  "summer fridays lip butter": "2026-12-12T19:46:19.769038+00:00",
   "super warm winter non-slip": "2026-12-06T19:15:48.621577+00:00",
   "supfine magnetic for iphone": "2026-11-23T09:34:52.107223+00:00",
   "svbony sv plus spotting": "2026-12-05T18:16:00.659868+00:00",
@@ -2167,7 +2169,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 375,
+ "giveaway_last_count": 377,
  "giveaway_last_milestone": 350,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2343,7 +2345,9 @@
   "342688812",
   "1694982602",
   "6425911558",
-  "1170026773"
+  "1170026773",
+  "498554804",
+  "5318604828"
  ],
  "group_idx": 5,
  "group_sent": {
@@ -2362,7 +2366,7 @@
  "last_group_at": "2026-12-12T17:19:00.364804+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T19:05:53.448728+00:00",
- "last_post_at": "2026-12-12T19:31:14.857996+00:00",
+ "last_post_at": "2026-12-12T19:46:19.768817+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2397,7 +2401,7 @@
    "left": 4
   },
   "2026-12-12": {
-   "joined": 51,
+   "joined": 53,
    "left": 6
   }
  },
@@ -3609,6 +3613,14 @@
    "sid": "focus-brand-fashion-2026-12-12-20",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-12-20",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3807,6 +3819,7 @@
   "B0C3BP6RJ6": "2026-12-07T09:46:32.355144+00:00",
   "B0C3FTCYZL": "2026-11-19T08:31:27.582391+00:00",
   "B0C3V7VTT7": "2026-11-22T11:46:07.952193+00:00",
+  "B0C42HJRBF": "2026-12-12T19:46:19.746482+00:00",
   "B0C54ZH8WW": "2026-11-24T14:15:43.224739+00:00",
   "B0C5JR4VQ8": "2026-12-11T07:30:59.095490+00:00",
   "B0C5R836QJ": "2026-12-02T14:45:51.468184+00:00",
@@ -4641,31 +4654,30 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/car trunk organizer",
   "aliexpress/external ssd",
-  "pick"
+  "pick",
+  "beauty"
  ],
  "recent_groups": [
-  "fashion",
   "kitchen",
   "home-garden",
   "toys-and-games",
   "videogames",
-  "fashion"
+  "fashion",
+  "beauty"
  ],
  "recent_themes": [
-  "fashion",
   "kitchen",
   "other",
   "tech",
   "fashion",
   "car",
   "tech",
-  "tech"
+  "tech",
+  "beauty"
  ],
  "recent_titles": [
-  "YOFIDRA 26MM Brushless Electric Hammer Drill Multifunctional Rotary Cordless Rechargeable Power Tools For Makita Battery Pin",
   "Large-Capacity Acrylic Organizer for Collectible Figures And Blind Box Toys Transparent Miniature Display Shelve High Definition",
   "Nike Womens Nike Pegasus 41 Gore-tex Wasserdichter Stra\u00dfenlaufschuh F\u00fcr Damen",
   "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black",
@@ -4676,7 +4688,8 @@
   "Carhartt Men's Loose Fit Heavyweight Short-Sleeve Pocket T-Shirt",
   "1pc Car Storage Felt Box For Dark Gray Anti Slip Storage Tools Towels Car Accessories Universal Foldable High-Quality Felt Box",
   "USB 3.0 External HDD Case 5 Gbps 2.5\" Inch Transparent Hard Disk Case Hard Drive Enclosure SATA HDD SSD Storage Shell For Laptop",
-  "Crucial BX500 240GB 3D NAND SATA 2.5-Inch Internal SSD, up to 540MB/s - CT240BX500SSD1, Solid State Drive"
+  "Crucial BX500 240GB 3D NAND SATA 2.5-Inch Internal SSD, up to 540MB/s - CT240BX500SSD1, Solid State Drive",
+  "Summer Fridays Lip Butter Balm - Moisturizing Lip Gloss for Instant Shine + Sheer Color - With Nourishing Shea Butter - Everyday Makeup + Skin Care Summer Essentials - Vegan - Pink Sugar (.5 Oz)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4953,6 +4966,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136704
+ "since_ali": 2,
+ "tg_offset": 260136706
 }
