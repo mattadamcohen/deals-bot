@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B09XRJBX1Q",
-  "title": "New Balance Women's 515 Sneaker",
-  "title_he": "נעלי ספורט ניו באלאנס 515 לנשים",
-  "price": "$66.00",
-  "was": "$79.99",
-  "discount": "17%",
-  "rating": "4.5",
-  "reviews": "5,112",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2174,
-  "image": "https://m.media-amazon.com/images/I/511eFnafwfL._AC_SL1000_.jpg",
-  "variant": 56,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2174,
-   2175
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/4e758acc-4b0b-458d-9fc9-e4fc9b547ee6/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-11T06:01:35.839109+00:00"
- },
- {
   "asin": "ali-1005007857307055",
   "title": "20cm Cute Little Monkey Pendant Plush Doll Animal Hanging Plushies Doll Bag Pendant Soft Stuffed Backpack Keychain Plush Dolls",
   "title_he": "20 ס\"מ תליון קוף קטן וחמוד בובת קטיפה תליית בעלי חיים קטיפה תיק בובת תליון תיק גב ממולא רך בובות קטיפה מחזיק מפתחות",
@@ -1144,5 +1114,32 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-12T05:01:52.441404+00:00"
+ },
+ {
+  "asin": "ali-1005011587378082",
+  "title": "HAYLOU Solar Lite 2 Smartwatch 1.43'' AMOLED Display 24h Health Monitoring 150+ Sports Modes Voice Calling Smart Watch 1ATM",
+  "title_he": "HAYLOU Solar Lite 2 Smartwatch 1.43 אינץ' צג AMOLED 24 שעות ניטור בריאות 150+ מצבי ספורט שיחות קוליות שעון חכם 1ATM",
+  "price": "$28.99",
+  "was": "$59.16",
+  "discount": "50%",
+  "rating": "98.2%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 2230,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5b32563f66cf4b9ebf9db09d01f69eaf2.jpg",
+  "variant": 615,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mXIfhOgGaVz7kYou4HnfcdDqlFbyeXLn1hTGsK2LwkCikHyvgqzgVMPeaUsQO3taR7o1xmqvB90uXCcuhi9NQYfnUx4rTK8vSAFlghLsWMcgFpJjnhoDNhQHvKKWkX2nrHnUp3rtHiEjk2hXIdf4C7l1pdNJGlKZRoKHwU2qD8EZ4i6G0NdIYilSQDpkKO5WepM7hUsxM4jgdiReMUQ1KVPV69Zwu7fOdk4D6a6SrxaxM6Acfd8hdsvsQHBXsLMuDCvZYODCBSDHXk7WoPxuv6RtLvP3xwwkSfHhfyt3OpORSWgxdRTZEPiu13i5c3W99UnEMwl51igyNqU1YKKVJd24bc5W0ePio7MFnZhFsjWr6QKs8eUKgqWcNht71w24Bfzfp2miSARoYti3JBTm8DE6u0rnpYbTIcihA57UOaJIGwn6jbuWDIipXD1DYcbdo7aeMqgvK9MX5EkCRdooBZVazF8IEf3Xarvq59oCMWownFkyv6ZteVPNB4SGWaRrHGhJlUFvA5kK6yT9vqNq9uDDY1nV7CWZ4d1tOmYiz6UjBHY8ZBf54ml2TVmriniwzPNPkkww0QkXa2RNnk93gHKSmRFaSl7rZO81cL7qzEmS6clTBYwVqIQfVWrj7Nb0UFyHd927leDelLa6UTCxxhx9wwv3tWHous3oLuaVqaMznYPSPoiQRm6GgrcCcd2d4JqoDXTcDZ13Z",
+  "sold": "3,000",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/smart watch",
+  "category_en": "Tech",
+  "category_he": "גאדג'טים",
+  "posted_at": "2026-12-12T05:31:03.102304+00:00"
  }
 ]
