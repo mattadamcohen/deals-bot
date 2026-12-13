@@ -5,6 +5,7 @@
   "backpack": "2026-12-12T09:45:52.853334+00:00",
   "car trunk organizer": "2026-12-12T18:20:16.595034+00:00",
   "cat toys": "2026-12-12T06:46:00.293626+00:00",
+  "dog toys": "2026-12-13T13:16:22.793604+00:00",
   "espresso accessories": "2026-12-11T20:19:39.736075+00:00",
   "external ssd": "2026-12-12T19:06:12.286530+00:00",
   "kids camera": "2026-12-12T10:46:12.390931+00:00",
@@ -63,7 +64,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 20
+  "2026-12-13": 21
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1080,6 +1081,7 @@
   "pc disney winnie the": "2026-12-12T15:23:14.109525+00:00",
   "pc felt pet toy": "2026-12-10T16:16:16.743949+00:00",
   "pefei tweezers set": "2026-11-27T09:49:12.053524+00:00",
+  "pet ball for dogs": "2026-12-13T13:16:26.181583+00:00",
   "pet dance cat water": "2026-11-28T15:15:52.660324+00:00",
   "phatoil aromatherapy fragrance oil": "2026-11-26T14:31:21.010354+00:00",
   "phoenix a massage gun": "2026-12-09T14:31:04.043274+00:00",
@@ -2469,7 +2471,7 @@
  "last_group_at": "2026-12-13T10:48:34.947242+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T09:49:17.487616+00:00",
- "last_post_at": "2026-12-13T13:01:25.322747+00:00",
+ "last_post_at": "2026-12-13T13:16:26.181391+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -3774,11 +3776,11 @@
   },
   {
    "focus": true,
-   "id": "coupon",
+   "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-13-14",
-   "store": "ali_coupon",
-   "url": "coupon"
+   "sid": "focus-brand-fashion-2026-12-13-14",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4756,6 +4758,7 @@
   "ali-1005013266302236": "2026-11-29T08:16:12.959097+00:00",
   "ali-1005013275842131": "2026-12-03T15:15:53.517824+00:00",
   "ali-1005013277989107": "2026-11-24T14:01:02.990771+00:00",
+  "ali-1005013278003048": "2026-12-13T13:16:26.153865+00:00",
   "ali-1005013336234331": "2026-11-21T16:31:10.164992+00:00",
   "ali-1005013336246252": "2026-11-22T06:45:56.685489+00:00",
   "ali-1005013350295201": "2026-12-03T19:00:59.584291+00:00",
@@ -4835,10 +4838,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/packing cubes travel",
   "pick",
   "aliexpress/solar string lights outdoor",
-  "pick"
+  "pick",
+  "aliexpress/dog toys"
  ],
  "recent_groups": [
   "home-garden",
@@ -4849,17 +4852,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "kitchen",
   "home",
   "fashion",
   "fashion",
   "home",
-  "fashion"
+  "fashion",
+  "pets"
  ],
  "recent_titles": [
-  "New Balance Women's Fresh Foam 520 V9 Running Shoes",
   "Rattan Bread Proofing Basket Bread Basket Oval Rattan Wicker Dough Fermentation Sourdough Banneton",
   "New Balance Women's 574 Core Sneaker",
   "\u05e8\u05d5\u05d1\u05d4 \u05d7\u05d9\u05e6\u05d9\u05dd Nerf Elite 2.0 Shockwave \u05e2\u05dd 30 \u05d7\u05d9\u05e6\u05d9\u05dd, Hasbro",
@@ -4870,7 +4872,8 @@
   "Multifunctional Digital Travel Packing Cube Space Saving Mobile Hard Drive Data Cable Storage Bags Small Objects Organize Pouch",
   "Reebok Mens Hooded Puffer Jacket - Lightweight Quilted Winter Coat",
   "LED Solar String Lights 300LED 8 Modes Solar Powered Xmas Outdoor Lights Waterproof Starry Christmas Fairy Lights",
-  "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket"
+  "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
+  "Pet Ball for Dogs Interactive Toys Motion Activate Rolling Ball for Puppy/Small Dogs Automatic Moving Toy USB Rechargeable Toy"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5151,6 +5154,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136765
 }
