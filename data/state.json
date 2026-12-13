@@ -19,7 +19,8 @@
   "smart watch": "2026-12-12T05:30:59.125446+00:00",
   "tool bag": "2026-12-12T06:00:55.936382+00:00",
   "toy storage organizer": "2026-12-12T13:46:55.038479+00:00",
-  "tv backlight led sync": "2026-12-11T18:46:00.244358+00:00"
+  "tv backlight led sync": "2026-12-11T18:46:00.244358+00:00",
+  "vegetable peeler": "2026-12-13T05:31:05.133648+00:00"
  },
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
@@ -42,7 +43,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 2
+  "2026-12-13": 3
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1181,6 +1182,7 @@
   "squishy simulated chocolate squeeze": "2026-11-29T14:45:47.493039+00:00",
   "squishy snowflake ice cubes": "2026-12-07T07:45:54.817153+00:00",
   "stackable tool box organizer": "2026-11-22T19:00:55.566215+00:00",
+  "stainless steel": "2026-12-13T05:31:09.376053+00:00",
   "stainless steel can opener": "2026-11-16T07:01:27.354021+00:00",
   "stainless steel divided food": "2026-12-06T19:01:05.345085+00:00",
   "stainless steel oil pot": "2026-11-19T09:30:56.971727+00:00",
@@ -2399,7 +2401,7 @@
  "last_group_at": "2026-12-12T17:19:00.364804+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T19:05:53.448728+00:00",
- "last_post_at": "2026-12-13T05:16:13.734164+00:00",
+ "last_post_at": "2026-12-13T05:31:09.375839+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -4245,6 +4247,7 @@
   "ali-1005007540007398": "2026-11-21T08:00:57.442517+00:00",
   "ali-1005007540052089": "2026-12-07T11:35:58.150465+00:00",
   "ali-1005007540124409": "2026-11-24T09:45:55.479241+00:00",
+  "ali-1005007542126006": "2026-12-13T05:31:09.330786+00:00",
   "ali-1005007567580023": "2026-11-26T19:16:13.561262+00:00",
   "ali-1005007589172508": "2026-12-01T14:31:05.321879+00:00",
   "ali-1005007600399738": "2026-12-12T12:31:36.304232+00:00",
@@ -4679,10 +4682,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/portable fan",
   "pick",
   "aliexpress/robot vacuum cleaner",
-  "pick"
+  "pick",
+  "aliexpress/vegetable peeler"
  ],
  "recent_groups": [
   "kitchen",
@@ -4693,17 +4696,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "car",
   "tech",
   "tech",
   "beauty",
   "home",
   "kitchen",
   "tech",
-  "fashion"
+  "fashion",
+  "kitchen"
  ],
  "recent_titles": [
-  "Wireless Milk Foamer Coffee Whisk Mixer Electric Blender Egg Beater Mini Frother Handle Stirrer Cappuccino Maker Cooking Tools",
   "Govee 100ft RGBIC LED Strip Lights, Work with Alexa and Google Assistant",
   "ESHINY Mini 2in1 R&G Laser Full Star Patterns Projector DJ Dance Disco Bar Magic Ball LED Party Xmas Stage Effect Light Show Y10",
   "Carhartt Men's Loose Fit Heavyweight Short-Sleeve Pocket T-Shirt",
@@ -4714,7 +4716,8 @@
   "KINSCOTER Multifunctional Electric Fan Circulator Wireless Portable Home Quiet Ventilator Desktop Wall Ceiling Fan Air Cooler",
   "imarku 16\" Magnetic Knife Strip, Dark Wood Wall Mount Knife Holder",
   "Main Side Brush Mop Hepa Filter Dust Bag Cleaning Rolling Brush Roborock S7 Maxv Ultra S7 Pro Ultra Robot Vacuum Accessories",
-  "Nike Women's Trail Running Shoes"
+  "Nike Women's Trail Running Shoes",
+  "Stainless Steel Orange,Citru Peeler,Simple Lemon Peeler,Creative Cutter,Orange Peeler Tool With Handle,Restaurant Kitchen Gadget"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4991,6 +4994,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136734
 }
