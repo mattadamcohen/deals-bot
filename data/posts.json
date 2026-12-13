@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0D2JKWCZR",
-  "title": "Zulay Kitchen Metal Garlic Press Stainless Steel Garlic Mincer Tool, Rose",
-  "title_he": "Zulay Kitchen מתכת שום עיתונות פלדת אל חלד שום…",
-  "price": "$18.99",
-  "was": "$25.99",
-  "discount": "27%",
-  "rating": "4.4",
-  "reviews": "29,954",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2249,
-  "image": "https://m.media-amazon.com/images/I/813Y59DvcjL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0D2JKWCZR?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2248,
-   2249,
-   2250
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/33781104-a4f2-4ff0-b258-2842cb002190/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Kitchen and home",
-  "category_he": "3 מוצרים מותגים למטבח ולבית",
-  "posted_at": "2026-12-12T10:04:11.797794+00:00"
- },
- {
   "asin": "B0GR6SKQV1",
   "title": "Cuisinart AcaciaFusion Set of 5 Tool Set - Mint",
   "title_he": "Cuisinart AcaciaFusion סט של 5 כלים",
@@ -1187,5 +1156,35 @@
   "category_en": "Kitchen",
   "category_he": "מטבח",
   "posted_at": "2026-12-13T08:05:07.770410+00:00"
+ },
+ {
+  "asin": "B093QHHV2C",
+  "title": "New Balance Women's 574 Core Sneaker",
+  "title_he": "נעלי ספורט 574 Core לנשים של ניו באלאנס",
+  "price": "$74.95",
+  "was": "$99.99",
+  "discount": "25%",
+  "rating": "4.6",
+  "reviews": "13,658",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2334,
+  "image": "https://m.media-amazon.com/images/I/61XsXKmBdEL._AC_SL1500_.jpg",
+  "variant": 243,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2334,
+   2335
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/2bd59a76-6c6c-4948-9b52-d46bcee8c6ea/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-13T08:46:21.620262+00:00"
  }
 ]
