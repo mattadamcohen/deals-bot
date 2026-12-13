@@ -9,6 +9,7 @@
   "kids camera": "2026-12-12T10:46:12.390931+00:00",
   "kids gift toy": "2026-12-11T13:46:39.857085+00:00",
   "kids science experiment kit": "2026-12-13T06:31:11.280405+00:00",
+  "kitchen gadgets": "2026-12-13T08:05:02.051203+00:00",
   "lint remover": "2026-12-11T16:02:00.621457+00:00",
   "milk frother": "2026-12-12T15:46:06.571521+00:00",
   "mini projector": "2026-12-12T16:31:00.329607+00:00",
@@ -35,6 +36,7 @@
   "camp-B08VR9584D": [
    "2026-12-12-14"
   ],
+  "camp-B09TG8QP2Z": [],
   "camp-B0DBRF43QB": [],
   "camp-B0DYF4ZKDH": [
    "2026-12-12-12",
@@ -44,10 +46,11 @@
    "2026-12-12-17",
    "2026-12-12-21"
   ],
-  "camp-ototo": []
+  "camp-ototo": [],
+  "camp-qrooper": []
  },
  "day_counts": {
-  "2026-12-13": 8
+  "2026-12-13": 9
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1100,6 +1103,7 @@
   "racing car building blocks": "2026-11-27T13:16:22.857072+00:00",
   "random mystery fidget toys": "2026-11-19T11:01:21.142732+00:00",
   "rapoo vt max vt": "2026-11-25T10:31:31.672195+00:00",
+  "rattan bread proofing basket": "2026-12-13T08:05:07.772552+00:00",
   "ray-ban rb round sunglasses": "2026-12-09T19:01:57.319992+00:00",
   "raykube m tuya ble": "2026-11-26T16:01:15.845539+00:00",
   "razer blackshark v x": "2026-12-12T14:49:45.291797+00:00",
@@ -2421,7 +2425,7 @@
  "last_group_at": "2026-12-12T17:19:00.364804+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T19:05:53.448728+00:00",
- "last_post_at": "2026-12-13T07:31:19.583436+00:00",
+ "last_post_at": "2026-12-13T08:05:07.772314+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -3656,6 +3660,14 @@
    "sid": "focus-brand-fashion-2026-12-13-9",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-13-10",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4156,6 +4168,7 @@
   "ali-1005006674062256": "2026-11-21T07:01:01.342436+00:00",
   "ali-1005006678192161": "2026-11-18T09:30:54.342358+00:00",
   "ali-1005006685436528": "2026-11-23T10:31:23.525512+00:00",
+  "ali-1005006691583009": "2026-12-13T08:05:07.729586+00:00",
   "ali-1005006703940778": "2026-11-24T09:01:02.130578+00:00",
   "ali-1005006713514328": "2026-11-23T11:30:57.598076+00:00",
   "ali-1005006738672284": "2026-11-21T11:01:03.255132+00:00",
@@ -4699,10 +4712,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids science experiment kit",
   "pick",
   "aliexpress/shower head high pressure",
-  "pick"
+  "pick",
+  "aliexpress/kitchen gadgets"
  ],
  "recent_groups": [
   "kitchen",
@@ -4713,17 +4726,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "kitchen",
   "tech",
   "kids",
   "fashion",
   "other",
-  "fashion"
+  "fashion",
+  "kitchen"
  ],
  "recent_titles": [
-  "Crucial BX500 240GB 3D NAND SATA 2.5-Inch Internal SSD, up to 540MB/s - CT240BX500SSD1, Solid State Drive",
   "Summer Fridays Lip Butter Balm - Moisturizing Lip Gloss for Instant Shine + Sheer Color - With Nourishing Shea Butter - Everyday Makeup + Skin Care Summer Essentials - Vegan - Pink Sugar (.5 Oz)",
   "KINSCOTER Multifunctional Electric Fan Circulator Wireless Portable Home Quiet Ventilator Desktop Wall Ceiling Fan Air Cooler",
   "imarku 16\" Magnetic Knife Strip, Dark Wood Wall Mount Knife Holder",
@@ -4734,7 +4746,8 @@
   "DIY RC Car Model Assemble Kit Mini Teaching Learning STEM Project Science Education Aid Experiment Toys for Kids Children Gifts",
   "Columbia Men's Northern Utilizer II Jacket",
   "5 Spray ABS Portable Shower Head High Pressure Large Flow Spa Filtered Shower Heads with Stop Button Universal Bathroom Nozzle",
-  "New Balance Women's Fresh Foam 520 V9 Running Shoes"
+  "New Balance Women's Fresh Foam 520 V9 Running Shoes",
+  "Rattan Bread Proofing Basket Bread Basket Oval Rattan Wicker Dough Fermentation Sourdough Banneton"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5011,6 +5024,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136743
 }
