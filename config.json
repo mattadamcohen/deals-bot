@@ -5127,6 +5127,25 @@
       "not_before": "2026-12-13T09:15:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-ksp-447484"
+    },
+    {
+      "store": "ksp",
+      "id": "472903",
+      "url": "https://ksp.co.il/web/item/472903",
+      "title": "אוזניות JBL Wave Beam 2 True Wireless, שחור",
+      "price": 169,
+      "was": 0,
+      "desc_he": "אוזניות אלחוטיות של JBL עם סינון רעשים חכם, עמידות למים, סוללה חזקה ונרתיק טעינה קטן",
+      "note_he": "✅ יבואן רשמי",
+      "image": "https://img.ksp.co.il/item/472903/l_1.jpg",
+      "images": [
+        "https://img.ksp.co.il/item/472903/l_1.jpg",
+        "https://img.ksp.co.il/item/472903/l_8.jpg",
+        "https://img.ksp.co.il/item/472903/l_2.jpg"
+      ],
+      "not_before": "2026-12-13T17:45:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ksp-472903"
     }
   ],
   "giftbox_alternate": true,
