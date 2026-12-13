@@ -165,16 +165,105 @@ def seo_blocks(deals, rate, built):
                 '<p>IL Deals מוצאים כל יום את רבי המכר והמבצעים הכי משתלמים מאמזון, אליאקספרס ו-KSP, '
                 'רק מוצרים שנשלחים לישראל, עם מחירים בשקלים. בדף יש ' + str(len(deals)) + ' דילים פעילים מ-14 הימים האחרונים בקטגוריות: '
                 + ", ".join(CATS_HE[t] for t in themes if t in CATS_HE) + '. '
-                'הדילים החדשים מתפרסמים קודם בערוץ הטלגרם שלנו: <a href="https://t.me/ilamazondeals">t.me/ilamazondeals</a>.</p></section>')
+                'הדילים החדשים מתפרסמים קודם בערוץ הטלגרם שלנו: <a href="https://t.me/ilamazondeals">t.me/ilamazondeals</a>.</p>'
+                + cat_nav() + '</section>')
     return head, cards, seo_text
 
 
-def write_extras(built):
+CAT_PAGES = {  # SEO step 2 (Dec 13): one page per category, Hebrew title and intro written for the search
+    "tech": ("גאדג׳טים וטק", "דילים על גאדג׳טים, טק וגיימינג מאמזון ואליאקספרס עם משלוח לישראל",
+             "אוזניות, מטענים, אביזרים לטלפון, גיימינג ובית חכם: רבי המכר של אמזון, אליאקספרס ו-KSP במחירים הכי טובים שמצאנו."),
+    "home": ("לבית", "דילים לבית מאמזון ואליאקספרס עם משלוח לישראל",
+             "פתרונות אחסון, תאורה, ניקיון ושדרוגים קטנים לבית, רבי מכר במחירים משתלמים עם משלוח לישראל."),
+    "kitchen": ("מטבח", "דילים למטבח: גאדג׳טים וכלי מטבח מאמזון ואליאקספרס",
+                "כלי בישול, גאדג׳טים חכמים ומכשירי מטבח קטנים, מוצרים עם דירוג גבוה שנשלחים לישראל."),
+    "kids": ("ילדים וצעצועים", "צעצועים ומשחקים לילדים במבצע מאמזון, אליאקספרס ו-KSP",
+             "לגו, משחקי הרכבה, צעצועי STEM ומתנות לילדים בכל הגילאים, במחירים בשקלים ועם משלוח לישראל."),
+    "fashion": ("אופנה", "אופנה במבצע: ג׳ינסים, מעילים ונעליים של מותגים מאמזון",
+                "ביגוד ונעליים של מותגים מובילים כמו Levi's, Columbia, Nike, Under Armour ו-Tommy Hilfiger, לגברים ולנשים, עם משלוח לישראל."),
+    "beauty": ("יופי וטיפוח", "דילים ליופי וטיפוח מאמזון ואליאקספרס עם משלוח לישראל",
+               "טיפוח עור ושיער, מכשירי טיפוח ומוצרי יופי פופולריים במחירים משתלמים."),
+    "sport": ("ספורט וטבע", "דילים לספורט, כושר וטיולים מאמזון ואליאקספרס",
+              "ציוד כושר, ביגוד ספורט, קמפינג וטיולים: רבי מכר שנשלחים לישראל."),
+    "car": ("לרכב", "אביזרים לרכב במבצע מאמזון ואליאקספרס עם משלוח לישראל",
+            "מחזיקי טלפון, מטענים, ניקוי ואחסון לרכב, מוצרים קטנים ושימושיים במחירים נמוכים."),
+}
+CAT_MAX = 120
+TG_SVG = ('<svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6 13.6l-5-1.6c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.7.2 1.4 1.3z"/></svg>')
+
+
+def cat_nav(current=None, prefix="/"):
+    return ('<nav class="catnav">' + "".join(
+        f'<a href="{prefix}c/{k}/"{" class=on" if k == current else ""}>{v[0]}</a>' for k, v in CAT_PAGES.items()) + "</nav>")
+
+
+def category_pages(deals, rate, built, css):
+    """Static /c/<theme>/ pages. Returns the slugs written (for the sitemap)."""
+    done = []
+    for slug, (name, title, intro) in CAT_PAGES.items():
+        ds = [d for d in deals if d["theme"] == slug and (slug != "fashion" or d["store"] == "amazon")][:CAT_MAX]  # fashion: branded Amazon only
+        if len(ds) < 6:  # no thin pages
+            continue
+        url = f"https://{DOMAIN}/c/{slug}/"
+        prices = sorted(shekel(d["price"], rate) for d in ds)
+        desc = f"{len(ds)} דילים פעילים ב{name}, החל מ-₪{prices[0]:,}. {intro}"[:300]
+        items = [{"@type": "ListItem", "position": n, "item": {
+            "@type": "Product", "name": (d.get("title_he") or d.get("title_en") or "")[:150], "image": d["img"],
+            "offers": {"@type": "Offer", "price": str(shekel(d["price"], rate)), "priceCurrency": "ILS",
+                       "availability": "https://schema.org/InStock", "url": d["link"]}}} for n, d in enumerate(ds[:60], 1)]
+        ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": title, "url": url, "itemListElement": items},
+              {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                  {"@type": "ListItem", "position": 1, "name": "IL Deals", "item": f"https://{DOMAIN}/"},
+                  {"@type": "ListItem", "position": 2, "name": name, "item": url}]}]
+        page = f"""<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{h(title)} | IL Deals</title>
+<meta name="description" content="{h(desc)}">
+<link rel="canonical" href="{url}"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}">
+<meta property="og:url" content="{url}"><meta property="og:image" content="{h(ds[0]['img'])}"><meta property="og:locale" content="he_IL">
+<link rel="icon" href="/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&display=swap" rel="stylesheet">
+{"".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)}
+<style>{css}
+.catnav{{display:flex;gap:8px;overflow-x:auto;padding:12px 16px}}.catnav a{{white-space:nowrap;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.08);color:#e8edf7;text-decoration:none;font-size:14px}}.catnav a.on{{background:#ffd23f;color:#111}}
+.crumbs{{padding:10px 16px 0;font-size:13px;color:#aeb8d0}}.crumbs a{{color:#ffd23f}}
+.cat-hero{{padding:6px 16px 4px}}.cat-hero h1{{font-size:24px;line-height:1.25;margin:6px 0}}.cat-hero p{{color:#aeb8d0;font-size:14px;line-height:1.6;margin:0 0 6px}}
+.tgband{{margin:14px 16px;padding:14px;border-radius:16px;background:#1d4ed8;color:#fff;display:flex;gap:10px;align-items:center;justify-content:space-between}}.tgband a{{background:#ffd23f;color:#111;font-weight:700;padding:8px 14px;border-radius:999px;text-decoration:none;white-space:nowrap}}
+</style></head><body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="/"><img src="/logo.png" alt="IL Deals"><div>IL Deals<small>דילים עם משלוח לישראל</small></div></a>
+  <a class="tg-btn" href="https://t.me/ilamazondeals" target="_blank" rel="noopener">{TG_SVG}<span>הצטרפו לערוץ</span></a>
+</div></header>
+<div class="crumbs"><a href="/">IL Deals</a> › {h(name)}</div>
+<section class="cat-hero"><h1>{h(title)}</h1><p>{h(intro)} {len(ds)} דילים פעילים מ-14 הימים האחרונים, מעודכן כל יום.</p></section>
+{cat_nav(slug)}
+<div class="tgband"><span>🎁 הדילים החדשים עולים קודם בערוץ הטלגרם</span><a href="https://t.me/ilamazondeals" target="_blank" rel="noopener">להצטרפות</a></div>
+<main class="wrap"><div class="grid">{"".join(static_card(d, rate) for d in ds)}</div>
+<p style="text-align:center;margin:20px 0"><a class="buy" style="display:inline-block;padding:12px 22px" href="/">לכל הדילים באתר ←</a></p></main>
+<section class="seo-about wrap"><h2>שאלות נפוצות</h2>
+<p><b>המחירים בשקלים מדויקים?</b> המחיר בשקלים הוא הערכה לפי שער הדולר היום. המחיר הסופי, המשלוח והמיסים מוצגים באתר החנות לפני התשלום.</p>
+<p><b>המוצרים נשלחים לישראל?</b> אנחנו מפרסמים רק מוצרים שנשלחים לישראל. באמזון, משלוח חינם לישראל ניתן בדרך כלל בהזמנה מעל $49 ממוצרים משתתפים.</p>
+<p><b>איפה רואים דילים חדשים קודם?</b> בערוץ הטלגרם שלנו, <a href="https://t.me/ilamazondeals">t.me/ilamazondeals</a>, שמתעדכן לאורך כל היום.</p></section>
+<footer><div class="wrap"><b>IL Deals</b> · דילים מאמזון ואליאקספרס עם משלוח לישראל.<br>
+גילוי נאות: הקישורים באתר הם קישורי שותפים. כשקונים דרכם אנחנו עשויים לקבל עמלה, בלי עלות נוספת לכם.<br>
+As an Amazon Associate I earn from qualifying purchases. AliExpress links are affiliate links.<br>
+📲 <a href="https://t.me/ilamazondeals" target="_blank" rel="noopener"><b>t.me/ilamazondeals</b></a></div></footer>
+</body></html>"""
+        (DIST / "c" / slug).mkdir(parents=True, exist_ok=True)
+        (DIST / "c" / slug / "index.html").write_text(page)
+        done.append(slug)
+    return done
+
+
+def write_extras(built, cats=()):
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: https://{DOMAIN}/sitemap.xml\n")
     (DIST / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         f'<url><loc>https://{DOMAIN}/</loc><lastmod>{built[:10]}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>\n'
-        '</urlset>\n')
+        + "".join(f'<url><loc>https://{DOMAIN}/c/{c}/</loc><lastmod>{built[:10]}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>\n' for c in cats)
+        + '</urlset>\n')
 
 
 def main():
@@ -229,7 +318,9 @@ def main():
     (DIST / "index.html").write_text(html)
     (DIST / "CNAME").write_text(DOMAIN + "\n")
     shutil.copy(ROOT / "assets" / "ilamazondeals-logo.png", DIST / "logo.png")
-    write_extras(built)
+    css = re.search(r"<style>(.*?)</style>", (SITE / "template.html").read_text(), re.S).group(1)
+    cats = category_pages(deals, rate, built, css)
+    write_extras(built, cats)
     for f in (SITE / "static").glob("*"):  # files served as-is at the site root (e.g. Google Search Console verification)
         shutil.copy(f, DIST / f.name)
     if (ROOT / "data" / "site_img").exists():  # photos kept from Telegram (KSP), served from our own domain
