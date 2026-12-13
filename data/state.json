@@ -17,6 +17,7 @@
   "portable fan": "2026-12-12T20:15:54.171038+00:00",
   "power bank": "2026-12-11T14:31:04.245422+00:00",
   "robot vacuum cleaner": "2026-12-13T05:01:30.962867+00:00",
+  "shower head high pressure": "2026-12-13T07:05:37.366814+00:00",
   "smart watch": "2026-12-12T05:30:59.125446+00:00",
   "tool bag": "2026-12-12T06:00:55.936382+00:00",
   "toy storage organizer": "2026-12-12T13:46:55.038479+00:00",
@@ -44,7 +45,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 6
+  "2026-12-13": 7
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1182,6 +1183,7 @@
   "space saving tier under": "2026-11-25T05:45:58.769227+00:00",
   "speed professional muscle massage": "2026-12-03T09:01:00.728956+00:00",
   "splash place swim goggles": "2026-12-07T09:46:32.400010+00:00",
+  "spray abs portable shower": "2026-12-13T07:05:41.278194+00:00",
   "springrain wool blend pea": "2026-11-24T12:02:22.390821+00:00",
   "squeeze stress relief dumplings": "2026-11-23T19:00:57.069250+00:00",
   "squishy antistress duck fidgets": "2026-11-17T11:31:42.970864+00:00",
@@ -2412,7 +2414,7 @@
  "last_group_at": "2026-12-12T17:19:00.364804+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T19:05:53.448728+00:00",
- "last_post_at": "2026-12-13T06:46:19.905579+00:00",
+ "last_post_at": "2026-12-13T07:05:41.277955+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -3647,6 +3649,14 @@
    "sid": "focus-brand-fashion-2026-12-13-8",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-13-9",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4328,6 +4338,7 @@
   "ali-1005008743381509": "2026-12-02T09:01:01.958346+00:00",
   "ali-1005008779230421": "2026-11-25T12:01:57.069555+00:00",
   "ali-1005008821131809": "2026-11-25T13:15:48.773340+00:00",
+  "ali-1005008830778035": "2026-12-13T07:05:41.184203+00:00",
   "ali-1005008870372901": "2026-11-29T10:47:21.686468+00:00",
   "ali-1005008892761342": "2026-11-27T13:16:22.689394+00:00",
   "ali-1005008893241017": "2026-11-25T06:45:51.385556+00:00",
@@ -4688,10 +4699,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/vegetable peeler",
   "pick",
   "aliexpress/kids science experiment kit",
-  "pick"
+  "pick",
+  "aliexpress/shower head high pressure"
  ],
  "recent_groups": [
   "kitchen",
@@ -4702,17 +4713,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "home",
   "kitchen",
   "tech",
   "fashion",
   "kitchen",
   "tech",
   "kids",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "1pc Car Storage Felt Box For Dark Gray Anti Slip Storage Tools Towels Car Accessories Universal Foldable High-Quality Felt Box",
   "USB 3.0 External HDD Case 5 Gbps 2.5\" Inch Transparent Hard Disk Case Hard Drive Enclosure SATA HDD SSD Storage Shell For Laptop",
   "Crucial BX500 240GB 3D NAND SATA 2.5-Inch Internal SSD, up to 540MB/s - CT240BX500SSD1, Solid State Drive",
   "Summer Fridays Lip Butter Balm - Moisturizing Lip Gloss for Instant Shine + Sheer Color - With Nourishing Shea Butter - Everyday Makeup + Skin Care Summer Essentials - Vegan - Pink Sugar (.5 Oz)",
@@ -4723,7 +4733,8 @@
   "Stainless Steel Orange,Citru Peeler,Simple Lemon Peeler,Creative Cutter,Orange Peeler Tool With Handle,Restaurant Kitchen Gadget",
   "SANDISK 128GB Phone Drive for iPhone, USB-C & Lightning Dual Connectors",
   "DIY RC Car Model Assemble Kit Mini Teaching Learning STEM Project Science Education Aid Experiment Toys for Kids Children Gifts",
-  "Columbia Men's Northern Utilizer II Jacket"
+  "Columbia Men's Northern Utilizer II Jacket",
+  "5 Spray ABS Portable Shower Head High Pressure Large Flow Spa Filtered Shower Heads with Stop Button Universal Bathroom Nozzle"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5000,6 +5011,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136740
 }
