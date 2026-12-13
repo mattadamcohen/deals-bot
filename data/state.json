@@ -42,7 +42,8 @@
   "camp-B0FXMZBGH5": [
    "2026-12-12-17",
    "2026-12-12-21"
-  ]
+  ],
+  "camp-ototo": []
  },
  "day_counts": {
   "2026-12-13": 8
@@ -2189,7 +2190,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 405,
+ "giveaway_last_count": 406,
  "giveaway_last_milestone": 400,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2399,7 +2400,8 @@
   "605551564",
   "504048573",
   "1119229580",
-  "1463383553"
+  "1463383553",
+  "449930848"
  ],
  "group_idx": 5,
  "group_sent": {
@@ -2457,7 +2459,7 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 22,
+   "joined": 23,
    "left": 2
   }
  },
@@ -5009,5 +5011,5 @@
   "shot-1121-8"
  ],
  "since_ali": 1,
- "tg_offset": 260136742
+ "tg_offset": 260136743
 }
