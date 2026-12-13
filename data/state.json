@@ -2437,11 +2437,11 @@
   "kspcat-lego"
  ],
  "last_bundle_day": "2026-11-29",
- "last_coupon_day": "2026-12-12",
+ "last_coupon_day": "2026-12-13",
  "last_group_at": "2026-12-12T17:19:00.364804+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T19:05:53.448728+00:00",
- "last_post_at": "2026-12-13T09:15:54.385972+00:00",
+ "last_post_at": "2026-12-13T09:31:17.044715+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -3671,14 +3671,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-13-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-13-11",
@@ -3698,6 +3690,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-13-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-13-10",
    "store": "amazon_focus",
    "url": "focus"
   }
