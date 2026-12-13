@@ -77,7 +77,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 36
+  "2026-12-13": 37
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -87,6 +87,7 @@
   "B00M2UKQXC": "2026-12-08T19:01:13.388717+00:00",
   "B00X7HICQC": "2026-12-08T18:01:41.675468+00:00",
   "B01CYZHGC8": "2026-11-20T15:00:57.006955+00:00",
+  "B01J0AT2EK": "2026-12-13T20:16:21.100990+00:00",
   "B01MS0IYBR": "2026-11-30T07:01:47.401969+00:00",
   "B01MZBTUOZ": "2026-11-22T05:04:10.388165+00:00",
   "B0719WYQQ7": "2026-12-11T15:02:02.354126+00:00",
@@ -1142,7 +1143,7 @@
   "project cloud sandals genuine": "2026-11-25T17:01:07.519629+00:00",
   "projector flashlight for cards": "2026-12-10T13:02:06.961230+00:00",
   "projector p fhd support": "2026-11-26T19:57:25.541478+00:00",
-  "puma tazon cross training": "2026-12-10T10:04:23.316859+00:00",
+  "puma tazon cross training": "2026-12-13T20:16:21.100997+00:00",
   "puma unisex- accelerator duffel": "2026-11-27T13:46:11.165699+00:00",
   "puma voltaic evo cross": "2026-12-13T19:30:52.406774+00:00",
   "pure champ sweatpants for": "2026-12-03T11:16:24.965128+00:00",
@@ -2254,7 +2255,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 469,
+ "giveaway_last_count": 471,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2534,7 +2535,10 @@
   "1851160247",
   "8442142463",
   "824755188",
-  "305319765"
+  "305319765",
+  "5480190565",
+  "981807020",
+  "6906591005"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -2553,7 +2557,7 @@
  "last_group_at": "2026-12-13T17:18:41.573293+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T16:49:34.011775+00:00",
- "last_post_at": "2026-12-13T19:46:00.730954+00:00",
+ "last_post_at": "2026-12-13T20:16:21.100615+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2594,8 +2598,8 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 92,
-   "left": 8
+   "joined": 95,
+   "left": 9
   }
  },
  "next_category": 12,
@@ -3800,22 +3804,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-13-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-13-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-13-21",
@@ -3827,6 +3815,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-13-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-13-22",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3868,6 +3864,7 @@
   "B015NBTAOW": "2026-12-09T16:21:57.208880+00:00",
   "B0160HYB8S": "2026-11-14T16:08:08.009745+00:00",
   "B0170TFNXM": "2026-12-01T14:16:50.220322+00:00",
+  "B01C3LK3VE": "2026-12-13T20:16:21.040965+00:00",
   "B01C3LKC4W": "2026-12-10T10:04:23.273068+00:00",
   "B01CYZHGC8": "2026-11-20T15:00:56.986352+00:00",
   "B01GQBVKVO": "2026-12-10T07:31:15.867642+00:00",
@@ -4910,10 +4907,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/magnetic building tiles",
   "pick",
-  "aliexpress/gaming mouse wireless"
+  "aliexpress/gaming mouse wireless",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -4924,17 +4921,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "pets",
   "other",
   "fashion",
   "other",
   "kids",
   "fashion",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "\u05e2\u05e8\u05db\u05ea 6 \u05e1\u05db\u05d9\u05e0\u05d9\u05dd Ninja K32006 \u05e2\u05dd \u05de\u05ea\u05e7\u05df \u05d0\u05d7\u05e1\u05d5\u05df \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d5\u05d1\u05e0\u05d4",
   "Powerful LED Sensor Headlamp USB Rechargeable Headlight Led Head Torch Camping Search Light Head Flashlight for Fishing Lantern",
   "Garmin Quick Release Bracelet 22 mm Suitable for Forerunner 255/265, Venu 2/3, Vivoactive 4, Legacy Hero - Darth Vader/First Avenger",
   "Dust Proof Cover for PlayStation 5 PS5 Slim/Pro Game Console Protector Case Anti-scratch Sleeve for PS5 Game Accessories",
@@ -4945,7 +4941,8 @@
   "\u05d0\u05d5\u05d6\u05e0\u05d9\u05d5\u05ea JBL Wave Beam 2 True Wireless, \u05e9\u05d7\u05d5\u05e8",
   "Mini Magnetic Tile Toys, with a Metal Box for Easy Portability, Magnetic Building Blocks That Can Be Played with Anywhere, Conve",
   "Tommy Hilfiger Women\u2019s Windbreaker Jacket, Lightweight Hooded",
-  "ATK F1 V2/V3 Tri Mode Wireless Mouse PAW3395 PAW3950 8000Hz Lightweight Gaming Mouse for PC CS Valorant Esports ATK F1V2 F1V3"
+  "ATK F1 V2/V3 Tri Mode Wireless Mouse PAW3395 PAW3950 8000Hz Lightweight Gaming Mouse for PC CS Valorant Esports ATK F1V2 F1V3",
+  "PUMA Men's Tazon 6 Cross Training Shoes"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5226,6 +5223,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136818
+ "since_ali": 1,
+ "tg_offset": 260136822
 }
