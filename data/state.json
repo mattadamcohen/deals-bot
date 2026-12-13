@@ -63,7 +63,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 19
+  "2026-12-13": 20
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -100,7 +100,7 @@
   "B09JFMBWJX": "2026-11-23T14:05:33.168573+00:00",
   "B09QT4DRMB": "2026-11-26T15:01:28.855389+00:00",
   "B09S19H7SP": "2026-12-04T07:05:39.881595+00:00",
-  "B09SXLKFPH": "2026-12-06T16:03:20.019685+00:00",
+  "B09SXLKFPH": "2026-12-13T13:01:25.323071+00:00",
   "B09V1V63NH": "2026-12-12T19:46:19.769031+00:00",
   "B09VNTLBCT": "2026-12-10T18:01:36.448012+00:00",
   "B09X1VJFF2": "2026-11-27T12:31:05.417582+00:00",
@@ -1263,7 +1263,7 @@
   "tnce tuya wifi zigbee": "2026-11-27T07:15:48.525966+00:00",
   "tom s of maine": "2026-12-06T12:15:56.138205+00:00",
   "tommy hilfiger cable knit": "2026-12-10T20:16:20.411566+00:00",
-  "tommy hilfiger classic zip": "2026-12-06T16:03:20.019692+00:00",
+  "tommy hilfiger classic zip": "2026-12-13T13:01:25.323076+00:00",
   "tommy hilfiger down alternative": "2026-12-01T20:16:07.802317+00:00",
   "tommy hilfiger leather orson": "2026-12-08T18:01:41.675474+00:00",
   "tommy hilfiger lightweight waterproof": "2026-12-10T18:01:36.448020+00:00",
@@ -2219,7 +2219,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 422,
+ "giveaway_last_count": 424,
  "giveaway_last_milestone": 400,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2448,7 +2448,9 @@
   "290046879",
   "982810950",
   "7424491629",
-  "7112807896"
+  "7112807896",
+  "5107843483",
+  "1693852659"
  ],
  "group_idx": 1,
  "group_sent": {
@@ -2467,7 +2469,7 @@
  "last_group_at": "2026-12-13T10:48:34.947242+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T09:49:17.487616+00:00",
- "last_post_at": "2026-12-13T12:31:37.050336+00:00",
+ "last_post_at": "2026-12-13T13:01:25.322747+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2506,7 +2508,7 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 41,
+   "joined": 43,
    "left": 4
   }
  },
@@ -3758,17 +3760,25 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-13-13",
+   "sid": "focus-brand-fashion-2026-12-13-15",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Brand fashion",
+   "id": "Brand tech",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-13-14",
+   "sid": "focus-brand-tech-2026-12-13-15",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-13-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -3816,7 +3826,7 @@
   "B01HHRDXWK": "2026-12-01T19:45:48.328317+00:00",
   "B01HIUTCW6": "2026-12-01T15:01:31.405434+00:00",
   "B01KNM3AFQ": "2026-11-17T06:01:17.335441+00:00",
-  "B01KWHW2CE": "2026-12-06T10:01:18.017082+00:00",
+  "B01KWHW2CE": "2026-12-13T13:01:25.263688+00:00",
   "B01KWHXTOE": "2026-12-06T16:03:19.981820+00:00",
   "B01M0AGUPO": "2026-11-16T12:46:27.773496+00:00",
   "B01M16WBW1": "2026-11-26T17:05:06.625425+00:00",
@@ -4825,10 +4835,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "home-garden/3610841",
   "aliexpress/packing cubes travel",
   "pick",
-  "aliexpress/solar string lights outdoor"
+  "aliexpress/solar string lights outdoor",
+  "pick"
  ],
  "recent_groups": [
   "home-garden",
@@ -4839,17 +4849,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "other",
   "kitchen",
   "home",
   "fashion",
   "fashion",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "5 Spray ABS Portable Shower Head High Pressure Large Flow Spa Filtered Shower Heads with Stop Button Universal Bathroom Nozzle",
   "New Balance Women's Fresh Foam 520 V9 Running Shoes",
   "Rattan Bread Proofing Basket Bread Basket Oval Rattan Wicker Dough Fermentation Sourdough Banneton",
   "New Balance Women's 574 Core Sneaker",
@@ -4860,7 +4869,8 @@
   "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz",
   "Multifunctional Digital Travel Packing Cube Space Saving Mobile Hard Drive Data Cable Storage Bags Small Objects Organize Pouch",
   "Reebok Mens Hooded Puffer Jacket - Lightweight Quilted Winter Coat",
-  "LED Solar String Lights 300LED 8 Modes Solar Powered Xmas Outdoor Lights Waterproof Starry Christmas Fairy Lights"
+  "LED Solar String Lights 300LED 8 Modes Solar Powered Xmas Outdoor Lights Waterproof Starry Christmas Fairy Lights",
+  "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5141,6 +5151,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136763
+ "since_ali": 1,
+ "tg_offset": 260136765
 }
