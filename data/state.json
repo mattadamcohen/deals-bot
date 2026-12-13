@@ -23,6 +23,7 @@
   "robot vacuum cleaner": "2026-12-13T05:01:30.962867+00:00",
   "shower head high pressure": "2026-12-13T07:05:37.366814+00:00",
   "smart watch": "2026-12-12T05:30:59.125446+00:00",
+  "solar string lights outdoor": "2026-12-13T12:31:32.003699+00:00",
   "tool bag": "2026-12-12T06:00:55.936382+00:00",
   "toy storage organizer": "2026-12-12T13:46:55.038479+00:00",
   "tv backlight led sync": "2026-12-11T18:46:00.244358+00:00",
@@ -62,7 +63,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 18
+  "2026-12-13": 19
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -874,7 +875,7 @@
   "led solar lights outdoor": "2026-11-25T08:02:23.671574+00:00",
   "led solar pathway lights": "2026-11-16T06:01:27.251900+00:00",
   "led solar spot light": "2026-11-27T07:45:56.860854+00:00",
-  "led solar string lights": "2026-11-26T19:16:13.598289+00:00",
+  "led solar string lights": "2026-12-13T12:31:37.050529+00:00",
   "led wall lights outdoor": "2026-11-21T13:31:03.898090+00:00",
   "lee all purpose classic": "2026-12-06T13:15:54.242999+00:00",
   "lee extreme motion athletic": "2026-11-29T19:31:08.049466+00:00",
@@ -2464,7 +2465,7 @@
  "last_group_at": "2026-12-13T10:48:34.947242+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T09:49:17.487616+00:00",
- "last_post_at": "2026-12-13T12:16:16.212908+00:00",
+ "last_post_at": "2026-12-13T12:31:37.050336+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -3766,14 +3767,6 @@
    "sid": "focus-brand-fashion-2026-12-13-14",
    "store": "amazon_focus",
    "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-13-14",
-   "store": "ali_coupon",
-   "url": "coupon"
   }
  ],
  "posted": {
@@ -4432,6 +4425,7 @@
   "ali-1005008073030576": "2026-11-27T09:17:26.904562+00:00",
   "ali-1005008077374870": "2026-11-17T17:31:56.422745+00:00",
   "ali-1005008077423934": "2026-11-27T08:31:00.908812+00:00",
+  "ali-1005008098004077": "2026-12-13T12:31:36.981872+00:00",
   "ali-1005008129487750": "2026-11-23T05:00:55.466868+00:00",
   "ali-1005008131793304": "2026-12-09T16:01:21.962624+00:00",
   "ali-1005008135475553": "2026-11-29T09:02:34.103579+00:00",
@@ -4829,10 +4823,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/air fryer accessories",
   "home-garden/3610841",
   "aliexpress/packing cubes travel",
-  "pick"
+  "pick",
+  "aliexpress/solar string lights outdoor"
  ],
  "recent_groups": [
   "home-garden",
@@ -4844,16 +4838,15 @@
  ],
  "recent_themes": [
   "other",
-  "other",
   "tech",
   "other",
   "kitchen",
   "home",
   "fashion",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "Columbia Men's Northern Utilizer II Jacket",
   "5 Spray ABS Portable Shower Head High Pressure Large Flow Spa Filtered Shower Heads with Stop Button Universal Bathroom Nozzle",
   "New Balance Women's Fresh Foam 520 V9 Running Shoes",
   "Rattan Bread Proofing Basket Bread Basket Oval Rattan Wicker Dough Fermentation Sourdough Banneton",
@@ -4864,7 +4857,8 @@
   "50/100pcs Disposable Air Fryer Paper Rectangle Kitchen Baking Airfryer Mat Oilproof Micro-wave Barbecue Baking Paper Accessories",
   "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz",
   "Multifunctional Digital Travel Packing Cube Space Saving Mobile Hard Drive Data Cable Storage Bags Small Objects Organize Pouch",
-  "Reebok Mens Hooded Puffer Jacket - Lightweight Quilted Winter Coat"
+  "Reebok Mens Hooded Puffer Jacket - Lightweight Quilted Winter Coat",
+  "LED Solar String Lights 300LED 8 Modes Solar Powered Xmas Outdoor Lights Waterproof Starry Christmas Fairy Lights"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5145,6 +5139,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136760
 }

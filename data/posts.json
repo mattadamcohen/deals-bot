@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0FQ4NG133",
-  "title": "Nike Womens Nike Pegasus 41 Gore-tex Wasserdichter Straßenlaufschuh Für Damen",
-  "title_he": "Nike Womens Nike Pegasus 41 Gore-tex Wasserdichter Straßenlaufschuh Für Damen",
-  "price": "$72.75",
-  "was": "$139.90",
-  "discount": "48%",
-  "rating": "4.4",
-  "reviews": "248",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2264,
-  "image": "https://m.media-amazon.com/images/I/51W60-sASpL._AC_SL1100_.jpg",
-  "variant": 407,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2264,
-   2265
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/6afe8906-85ec-4d66-82ea-a930227e91fe.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-12T14:06:18.049700+00:00"
- },
- {
   "asin": "B086PKMZ21",
   "title": "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black",
   "title_he": "אוזניות גיימינג קוויות של Razer BlackShark V2 X עם מיקרופון למחשב ול-PS5, שחורה",
@@ -1182,5 +1152,32 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-13T12:16:16.210558+00:00"
+ },
+ {
+  "asin": "ali-1005008098004077",
+  "title": "LED Solar String Lights 300LED 8 Modes Solar Powered Xmas Outdoor Lights Waterproof Starry Christmas Fairy Lights",
+  "title_he": "LED סולרי מחרוזת אורות 300LED 8 מצבים אורות חיצוניים מופעלי שמש עמיד למים אורות פיות כוכבים",
+  "price": "$5.09",
+  "was": "$10.60",
+  "discount": "51%",
+  "rating": "98.0%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 2361,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8545a330d284484c92f2a75560e35e6c8.jpg",
+  "variant": 534,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kigGlulbxTlUWg2A0X6sV0YidO2ZdBqvKMfPGANJJZofxOflcktF5weEH59YpFowARJJDkPgiK9b6ctTNCmLlAHPF1pb8POZoF9BfFDrSaGhqU1kl2IidSo3uqYbqjWm03taxLOImyuOnfrMDQl2Nw6ZRyAjqwg4kjewbq5z2A1YE4EzgRNSaR6x5EXKIhvv6SahSSg6LrGrFyuIg8rrWFQ3Ef7b288gMwlH0v6AITxJgyBrhcylr3eWlFS73kNsrojgTeE4eO92Qxnzgph9zYCydtJbgM3TGmUPNQreOUDvrD3KMWM9oDcpOKMvkf6SUlX39q4mQnWgjUNfGRSxajwgQJwoS6xBhDf7l8IqoSC8tcVScHMsX3pXyP53ZIXE5Qs3TsFavwaWDcTIq5HrKDF1BOGTUFOuZrF9CdOB2CeKNNa3qHXm9Rjk61s5VXI4rudutBPjsg5p7ZH5bEclsTbIh4EOaGUcqsE7FL0lqdyMXgsAQt9045v4TradqZevGRg2ZMOrkrzDfMjRBzoPY1rQ6u3jGcsYc08ScGSMTEzPjRDvMatQ1loeymEw1EjGJJ4vlgNC9QD8jxPzBI1SjwmolnXDAQC4FKXjJcU94hg0XlrxgAzaI8PIOofbkU9DbjaaFrTLz1GLkFtauPRiPN2QF6BpZ9a1UEe8k7ruT7gN0bOwq3Evx1D6KeTvEl1xIG2EMeT3hXm0E",
+  "sold": "1,000",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/solar string lights outdoor",
+  "category_en": "Outdoor lighting",
+  "category_he": "תאורת חוץ",
+  "posted_at": "2026-12-13T12:31:37.048091+00:00"
  }
 ]
