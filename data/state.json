@@ -57,7 +57,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 10
+  "2026-12-13": 11
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -987,6 +987,7 @@
   "needoh holographic ribbon squeeze": "2026-11-23T05:15:43.489626+00:00",
   "needoh textured slow rebound": "2026-11-22T17:02:02.059944+00:00",
   "neovix nv-a c": "2026-12-06T08:31:23.084294+00:00",
+  "nerf elite shockwave": "2026-12-13T09:15:54.386286+00:00",
   "netac ssd nvme m": "2026-11-16T11:01:01.700334+00:00",
   "new balance": "2026-12-07T11:01:16.109454+00:00",
   "new balance core sneaker": "2026-12-13T08:46:21.623217+00:00",
@@ -1399,8 +1400,6 @@
   "8775276959:2026-12-11": 1
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-07-16",
-  "focus-kitchen-and-home-2026-12-07-21",
   "focus-kitchen-and-home-2026-12-08-11",
   "focus-kitchen-and-home-2026-12-08-16",
   "focus-kitchen-and-home-2026-12-08-21",
@@ -1416,6 +1415,7 @@
   "focus-kitchen-and-home-2026-12-12-11",
   "focus-kitchen-and-home-2026-12-12-16",
   "focus-kitchen-and-home-2026-12-12-21",
+  "focus-kitchen-and-home-2026-12-13-11",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1458,7 +1458,8 @@
   "focus-men-s-brand-fashion-2026-12-12-11",
   "focus-men-s-brand-fashion-2026-12-12-12",
   "focus-men-s-brand-fashion-2026-12-12-18",
-  "focus-men-s-brand-fashion-2026-12-12-21"
+  "focus-men-s-brand-fashion-2026-12-12-21",
+  "focus-men-s-brand-fashion-2026-12-13-11"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2204,7 +2205,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 410,
+ "giveaway_last_count": 411,
  "giveaway_last_milestone": 400,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2419,7 +2420,9 @@
   "853615503",
   "501865901",
   "8577755104",
-  "641329612"
+  "641329612",
+  "6807746991",
+  "881485316"
  ],
  "group_idx": 5,
  "group_sent": {
@@ -2438,7 +2441,7 @@
  "last_group_at": "2026-12-12T17:19:00.364804+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T19:05:53.448728+00:00",
- "last_post_at": "2026-12-13T09:01:17.230279+00:00",
+ "last_post_at": "2026-12-13T09:15:54.385972+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2477,8 +2480,8 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 27,
-   "left": 2
+   "joined": 29,
+   "left": 3
   }
  },
  "next_category": 12,
@@ -3668,30 +3671,35 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-13-10",
+   "sid": "focus-2026-12-13-11",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
-   "desc_he": "\u05ea\u05d5\u05e3 \u05de\u05e1\u05ea\u05d5\u05d1\u05d1 \u05e2\u05dd 15 \u05d7\u05d9\u05e6\u05d9\u05dd \u05dc\u05d9\u05e8\u05d9 \u05d1\u05e8\u05e6\u05e3, \u05d5\u05de\u05d2\u05d9\u05e2 \u05e2\u05dd 30 \u05d7\u05d9\u05e6\u05d9 \u05e1\u05e4\u05d5\u05d2. \u05de\u05d5\u05e9\u05dc\u05dd \u05dc\u05de\u05e9\u05d7\u05e7\u05d9\u05dd \u05d1\u05d1\u05d9\u05ea \u05d5\u05d1\u05d7\u05d5\u05e5",
-   "id": "447484",
-   "image": "https://img.ksp.co.il/item/447484/l_5.jpg",
-   "images": [
-    "https://img.ksp.co.il/item/447484/l_5.jpg",
-    "https://img.ksp.co.il/item/447484/l_6.jpg",
-    "https://img.ksp.co.il/item/447484/l_7.jpg"
-   ],
-   "not_before": "2026-12-13T09:15:00+00:00",
-   "note_he": "\ud83d\udd25 \u05e0\u05de\u05db\u05e8\u05d5 100+",
+   "focus": true,
+   "id": "Brand fashion",
    "over_cap_ok": true,
-   "price": 149,
-   "sid": "pick-ksp-447484",
-   "store": "ksp",
-   "title": "\u05e8\u05d5\u05d1\u05d4 \u05d7\u05d9\u05e6\u05d9\u05dd Nerf Elite 2.0 Shockwave \u05e2\u05dd 30 \u05d7\u05d9\u05e6\u05d9\u05dd, Hasbro",
-   "url": "https://ksp.co.il/web/item/447484",
-   "was": 0
+   "sid": "focus-brand-fashion-2026-12-13-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-13-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-13-11",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4713,6 +4721,7 @@
   "ksp-436767": "2026-12-05T20:45:44.235825+00:00",
   "ksp-441999": "2026-12-03T16:31:01.221258+00:00",
   "ksp-446557": "2026-12-10T13:45:53.501271+00:00",
+  "ksp-447484": "2026-12-13T09:15:54.350779+00:00",
   "ksp-447511": "2026-12-05T20:30:53.528114+00:00",
   "ksp-453663": "2026-12-04T09:00:56.380248+00:00",
   "ksp-460439": "2026-12-09T12:01:11.054069+00:00",
@@ -4737,9 +4746,9 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/shower head high pressure",
   "pick",
   "aliexpress/kitchen gadgets",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -4751,17 +4760,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "kitchen",
   "tech",
   "kids",
   "fashion",
   "other",
   "fashion",
   "kitchen",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "KINSCOTER Multifunctional Electric Fan Circulator Wireless Portable Home Quiet Ventilator Desktop Wall Ceiling Fan Air Cooler",
   "imarku 16\" Magnetic Knife Strip, Dark Wood Wall Mount Knife Holder",
   "Main Side Brush Mop Hepa Filter Dust Bag Cleaning Rolling Brush Roborock S7 Maxv Ultra S7 Pro Ultra Robot Vacuum Accessories",
   "Nike Women's Trail Running Shoes",
@@ -4772,7 +4780,8 @@
   "5 Spray ABS Portable Shower Head High Pressure Large Flow Spa Filtered Shower Heads with Stop Button Universal Bathroom Nozzle",
   "New Balance Women's Fresh Foam 520 V9 Running Shoes",
   "Rattan Bread Proofing Basket Bread Basket Oval Rattan Wicker Dough Fermentation Sourdough Banneton",
-  "New Balance Women's 574 Core Sneaker"
+  "New Balance Women's 574 Core Sneaker",
+  "\u05e8\u05d5\u05d1\u05d4 \u05d7\u05d9\u05e6\u05d9\u05dd Nerf Elite 2.0 Shockwave \u05e2\u05dd 30 \u05d7\u05d9\u05e6\u05d9\u05dd, Hasbro"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5050,6 +5059,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136747
+ "since_ali": 2,
+ "tg_offset": 260136750
 }
