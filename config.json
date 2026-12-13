@@ -5145,6 +5145,24 @@
       "not_before": "2026-12-13T17:45:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-ksp-472903"
+    },
+    {
+      "store": "ksp",
+      "id": "286991",
+      "url": "https://ksp.co.il/web/item/286991",
+      "title": "ערכת 6 סכינים Ninja K32006 עם מתקן אחסון ומשחיז מובנה",
+      "price": 445,
+      "was": 499,
+      "desc_he": "סכין שף, סכין לחם, 3 סכיני פריסה ומספריים מפלדת אל חלד גרמנית, עם מעמד שמשחיז את הסכינים (StaySharp)",
+      "image": "https://img.ksp.co.il/item/286991/l_1.jpg",
+      "images": [
+        "https://img.ksp.co.il/item/286991/l_1.jpg",
+        "https://img.ksp.co.il/item/286991/l_2.jpg",
+        "https://img.ksp.co.il/item/286991/l_3.jpg"
+      ],
+      "not_before": "2026-12-13T13:30:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ksp-286991"
     }
   ],
   "giftbox_alternate": true,
