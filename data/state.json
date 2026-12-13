@@ -43,7 +43,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 3
+  "2026-12-13": 4
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -193,6 +193,7 @@
   "B0DYDC75Z6": "2026-12-01T10:46:14.872444+00:00",
   "B0DYDC96JY": "2026-11-16T18:16:27.065903+00:00",
   "B0DYDJ3T5B": "2026-12-06T09:31:15.016775+00:00",
+  "B0DYP8XXB9": "2026-12-13T06:01:23.602473+00:00",
   "B0DZ2T631C": "2026-12-04T07:31:07.837384+00:00",
   "B0DZML2RR7": "2026-11-27T06:31:14.418153+00:00",
   "B0DZZSD339": "2026-12-11T11:31:15.897786+00:00",
@@ -1120,6 +1121,7 @@
   "samsung haf-qin exp genuine": "2026-11-18T14:34:05.411608+00:00",
   "samsung microsdxc t gb": "2026-12-11T16:16:37.798103+00:00",
   "samsung t portable ssd": "2026-12-07T09:31:20.280406+00:00",
+  "sandisk gb phone drive": "2026-12-13T06:01:23.602479+00:00",
   "sandisk tb extreme portable": "2026-11-28T14:31:39.099629+00:00",
   "scentsicles winter fir scented": "2026-11-23T14:05:33.168625+00:00",
   "schylling nee doh soft": "2026-11-28T16:31:08.179290+00:00",
@@ -2401,7 +2403,7 @@
  "last_group_at": "2026-12-12T17:19:00.364804+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T19:05:53.448728+00:00",
- "last_post_at": "2026-12-13T05:31:09.375839+00:00",
+ "last_post_at": "2026-12-13T06:01:23.602163+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -3631,9 +3633,9 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-12-20",
+   "sid": "focus-brand-fashion-2026-12-12-22",
    "store": "amazon_focus",
    "url": "focus"
   },
@@ -3641,7 +3643,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-12-22",
+   "sid": "focus-brand-fashion-2026-12-13-8",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3918,6 +3920,7 @@
   "B0DBHG7DBP": "2026-11-29T15:30:53.127960+00:00",
   "B0DBJ1YX3Z": "2026-12-12T08:16:42.113488+00:00",
   "B0DD8FF6B7": "2026-11-23T06:46:02.335759+00:00",
+  "B0DDQJZVHW": "2026-12-13T06:01:23.536523+00:00",
   "B0DDZN76T9": "2026-11-17T15:04:45.276241+00:00",
   "B0DF472VMZ": "2026-12-10T08:34:35.826475+00:00",
   "B0DFQ499XV": "2026-12-02T09:32:02.230323+00:00",
@@ -4682,10 +4685,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/robot vacuum cleaner",
   "pick",
-  "aliexpress/vegetable peeler"
+  "aliexpress/vegetable peeler",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -4697,16 +4700,15 @@
  ],
  "recent_themes": [
   "tech",
-  "tech",
   "beauty",
   "home",
   "kitchen",
   "tech",
   "fashion",
-  "kitchen"
+  "kitchen",
+  "tech"
  ],
  "recent_titles": [
-  "Govee 100ft RGBIC LED Strip Lights, Work with Alexa and Google Assistant",
   "ESHINY Mini 2in1 R&G Laser Full Star Patterns Projector DJ Dance Disco Bar Magic Ball LED Party Xmas Stage Effect Light Show Y10",
   "Carhartt Men's Loose Fit Heavyweight Short-Sleeve Pocket T-Shirt",
   "1pc Car Storage Felt Box For Dark Gray Anti Slip Storage Tools Towels Car Accessories Universal Foldable High-Quality Felt Box",
@@ -4717,7 +4719,8 @@
   "imarku 16\" Magnetic Knife Strip, Dark Wood Wall Mount Knife Holder",
   "Main Side Brush Mop Hepa Filter Dust Bag Cleaning Rolling Brush Roborock S7 Maxv Ultra S7 Pro Ultra Robot Vacuum Accessories",
   "Nike Women's Trail Running Shoes",
-  "Stainless Steel Orange,Citru Peeler,Simple Lemon Peeler,Creative Cutter,Orange Peeler Tool With Handle,Restaurant Kitchen Gadget"
+  "Stainless Steel Orange,Citru Peeler,Simple Lemon Peeler,Creative Cutter,Orange Peeler Tool With Handle,Restaurant Kitchen Gadget",
+  "SANDISK 128GB Phone Drive for iPhone, USB-C & Lightning Dual Connectors"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4994,6 +4997,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136734
 }
