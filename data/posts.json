@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0DJHC5KJS",
-  "title": "New Balance Men's 408 V1 Sneakers",
-  "title_he": "New Balance נעלי ספורט 408 V1 לגברים",
-  "price": "$65.99",
-  "was": "$89.99",
-  "discount": "27%",
-  "rating": "4.6",
-  "reviews": "914",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2284,
-  "image": "https://m.media-amazon.com/images/I/71Txqq7iOzL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0DJHC5KJS?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2284,
-   2285,
-   2286
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/a690deaf-f40f-41b7-aa95-5d8465368154.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Sneakers",
-  "category_he": "3 זוגות סניקרס של מותגים",
-  "posted_at": "2026-12-12T17:19:00.212192+00:00"
- },
- {
   "asin": "B0GYZ6JR5P",
   "title": "ASICS Men's Gel-Contend 10 Running Shoes",
   "title_he": "ASICS נעל ריצה ג'ל-קונטנד 10 לגברים",
@@ -1156,5 +1125,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-13T16:31:20.418498+00:00"
+ },
+ {
+  "asin": "B07BJKKD2T",
+  "title": "Amazon Essentials Men's 100% Cotton Flannel Pajama Pants, Relaxed Fit Lounge and Sleep Pant with Elastic Waist, Drawstring",
+  "title_he": "מכנסי פיג'מה של Amazon Essentials 100% כותנה פלנל לגברים, טרקלין Relaxed Fit ומכנס שינה עם מותניים אלסטיות, שרוך",
+  "price": "$20.52",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "10,348",
+  "rank": 8,
+  "source": "bestsellers",
+  "message_id": 2386,
+  "image": "https://m.media-amazon.com/images/I/71plWyheXrL._AC_SL1500_.jpg",
+  "variant": 833,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2386,
+   2387
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/09762831-cc9f-4eee-a595-1d4f55dd6077/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "fashion/1040658",
+  "category_en": "Men's Clothing",
+  "category_he": "ביגוד גברים",
+  "posted_at": "2026-12-13T16:49:41.074288+00:00"
  }
 ]
