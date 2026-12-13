@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-12T18:50:58.191420+00:00",
+ "generated_at": "2026-12-13T05:39:39.891561+00:00",
  "telegram": {
-  "subscribers": 374,
+  "subscribers": 399,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -50,6 +50,10 @@
    {
     "date": "2026-12-12",
     "subs": 374
+   },
+   {
+    "date": "2026-12-13",
+    "subs": 399
    }
   ],
   "giveaway_entries": 6,
@@ -75,7 +79,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1007,
+  "total": 1009,
   "by_day": [
    [
     "2026-11-14",
@@ -191,16 +195,16 @@
    ],
    [
     "2026-12-12",
-    38
+    40
    ]
   ],
   "by_store": {
+   "aliexpress": 549,
    "amazon": 425,
-   "aliexpress": 547,
    "ksp": 35
   },
   "by_theme": {
-   "tech": 216,
+   "tech": 217,
    "fashion": 168,
    "other": 168,
    "home": 150,
@@ -208,24 +212,24 @@
    "kitchen": 66,
    "sport": 40,
    "beauty": 35,
-   "car": 30
+   "car": 31
   },
   "ships_from_israel": 23,
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 282,
-  "posts": 106
+  "followers": 284,
+  "posts": 107
  },
  "aliexpress": {
-  "items": 60,
-  "sales": 440.58,
-  "commission": 24.19,
+  "items": 61,
+  "sales": 477.06,
+  "commission": 26.74,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 6,
-   "Payment Completed": 54,
+   "Payment Completed": 55,
    "Invalid": 2
   },
   "by_day": [
@@ -309,9 +313,9 @@
    ],
    [
     "2026-12-12",
-    1,
-    11.73,
-    0.82
+    2,
+    48.21,
+    3.37
    ]
   ],
   "orders": [
@@ -741,6 +745,13 @@
     "sale": 5.68,
     "commission": 0.39,
     "title": "Wear Resistant Children's Cartoon Anti Slip Shoe Cover,Water"
+   },
+   {
+    "date": "2026-12-12",
+    "status": "Payment Completed",
+    "sale": 36.48,
+    "commission": 2.55,
+    "title": "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld"
    },
    {
     "date": "2026-12-12",
