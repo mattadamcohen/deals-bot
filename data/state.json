@@ -72,7 +72,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 27
+  "2026-12-13": 28
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -91,6 +91,7 @@
   "B07GK94R17": "2026-12-01T18:01:47.174114+00:00",
   "B07J41KP2B": "2026-12-07T05:16:23.122977+00:00",
   "B07Q1RN4J2": "2026-12-06T12:01:14.809135+00:00",
+  "B07TBJKQ87": "2026-12-13T16:31:20.514291+00:00",
   "B07WV49Q56": "2026-11-22T12:45:48.707561+00:00",
   "B07X6KGF9R": "2026-12-12T09:01:58.880332+00:00",
   "B07YXLS1JR": "2026-12-04T05:01:21.334726+00:00",
@@ -535,7 +536,7 @@
   "calphalon brushed ply stainless": "2026-12-09T20:16:36.889642+00:00",
   "calphalon ceramic nonstick cookware": "2026-12-09T05:02:49.986137+00:00",
   "calvin klein bubble lamb": "2026-12-09T07:01:25.333638+00:00",
-  "calvin klein cotton classics": "2026-12-08T06:05:55.444419+00:00",
+  "calvin klein cotton classics": "2026-12-13T16:31:20.514297+00:00",
   "calvin klein floral knit": "2026-12-03T06:16:12.052030+00:00",
   "calvin klein high rise": "2026-12-01T18:01:47.174122+00:00",
   "calvin klein icon sport": "2026-12-08T06:31:15.043044+00:00",
@@ -2486,7 +2487,8 @@
   "6665800181",
   "5261531166",
   "8607460675",
-  "845349031"
+  "845349031",
+  "6126938444"
  ],
  "group_idx": 1,
  "group_sent": {
@@ -2505,7 +2507,7 @@
  "last_group_at": "2026-12-13T10:48:34.947242+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T09:49:17.487616+00:00",
- "last_post_at": "2026-12-13T16:16:21.254188+00:00",
+ "last_post_at": "2026-12-13T16:31:20.513768+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2544,8 +2546,8 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 63,
-   "left": 6
+   "joined": 64,
+   "left": 7
   }
  },
  "next_category": 12,
@@ -3759,14 +3761,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-13-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-13-17",
    "store": "amazon_focus",
    "url": "focus"
@@ -3892,6 +3886,7 @@
   "B0846KKHK2": "2026-11-18T19:04:42.905275+00:00",
   "B0846KLSD9": "2026-12-10T05:02:01.743038+00:00",
   "B0846L1432": "2026-12-05T20:01:22.871464+00:00",
+  "B084HLD1XX": "2026-12-13T16:31:20.305545+00:00",
   "B084JDVT64": "2026-12-12T10:04:11.656383+00:00",
   "B085DTZQNZ": "2026-12-09T05:34:15.989354+00:00",
   "B085DV8T75": "2026-12-01T16:34:17.940342+00:00",
@@ -4849,10 +4844,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/ps5 accessories",
   "pick",
-  "aliexpress/pet water fountain"
+  "aliexpress/pet water fountain",
+  "pick"
  ],
  "recent_groups": [
   "home-garden",
@@ -4863,17 +4858,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "fashion",
   "pets",
   "other",
   "sport",
   "fashion",
   "tech",
   "kids",
-  "pets"
+  "pets",
+  "other"
  ],
  "recent_titles": [
-  "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz",
   "Multifunctional Digital Travel Packing Cube Space Saving Mobile Hard Drive Data Cable Storage Bags Small Objects Organize Pouch",
   "Reebok Mens Hooded Puffer Jacket - Lightweight Quilted Winter Coat",
   "LED Solar String Lights 300LED 8 Modes Solar Powered Xmas Outdoor Lights Waterproof Starry Christmas Fairy Lights",
@@ -4884,7 +4878,8 @@
   "Garmin Quick Release Bracelet 22 mm Suitable for Forerunner 255/265, Venu 2/3, Vivoactive 4, Legacy Hero - Darth Vader/First Avenger",
   "Dust Proof Cover for PlayStation 5 PS5 Slim/Pro Game Console Protector Case Anti-scratch Sleeve for PS5 Game Accessories",
   "LEGO Icons 72306 \u05e4\u05dc\u05d9\u05d9\u05e1\u05d8\u05d9\u05d9\u05e9\u05df",
-  "3L Stainless Steel Wireless Recharging Sensor Cat Water Fountain Auto Drinking Fountain For Cats Dog Drinker Pet Dispenser Bowl"
+  "3L Stainless Steel Wireless Recharging Sensor Cat Water Fountain Auto Drinking Fountain For Cats Dog Drinker Pet Dispenser Bowl",
+  "Calvin Klein Men's Cotton Classics 3-Pack Undershirts"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5165,6 +5160,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136787
+ "since_ali": 1,
+ "tg_offset": 260136789
 }
