@@ -2699,6 +2699,14 @@ def main():
         ksp_cat_post(state, test=True)
         save_state(state)
         return
+    if arg("store") == "asin-check":  # ship-to-Israel check for a list of ASINs (keyword = comma list)
+        for a in [x.strip() for x in arg("keyword").split(",") if x.strip()]:
+            info = campaign_product(state, {"asin": a}) or {}
+            keep = {k: info.get(k) for k in ("title", "price", "was", "discount", "rating", "reviews", "shipping", "delivery_text", "bought")}
+            keep["n_img"], keep["n_vid"] = len(info.get("gallery") or []), len(info.get("videos") or [])
+            log(f"ASIN {a} " + json.dumps(keep, ensure_ascii=False)[:900])
+        save_state(state)
+        return
     if arg("store") in ("campaign-info", "campaign-test"):
         campaign_post(state, mode=arg("store").split("-")[1])
         save_state(state)
