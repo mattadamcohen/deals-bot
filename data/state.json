@@ -14,6 +14,7 @@
   "kids science experiment kit": "2026-12-13T06:31:11.280405+00:00",
   "kitchen gadgets": "2026-12-13T08:05:02.051203+00:00",
   "lint remover": "2026-12-11T16:02:00.621457+00:00",
+  "magnetic building tiles": "2026-12-13T18:15:53.578220+00:00",
   "milk frother": "2026-12-12T15:46:06.571521+00:00",
   "mini projector": "2026-12-12T16:31:00.329607+00:00",
   "motion sensor night light": "2026-12-12T07:46:23.291515+00:00",
@@ -74,7 +75,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 31
+  "2026-12-13": 32
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -956,6 +957,7 @@
   "magnetic car phone holder": "2026-11-18T09:30:54.394163+00:00",
   "magnetic screwdriver set phillips": "2026-11-24T12:45:48.939672+00:00",
   "magnetic suction phone mount": "2026-11-27T09:01:07.112190+00:00",
+  "magnetic tile toys": "2026-12-13T18:15:58.187610+00:00",
   "magnetic track children's toy": "2026-11-22T11:15:44.386295+00:00",
   "magnetic train set diy": "2026-11-20T10:01:05.815649+00:00",
   "magnetic train toy for": "2026-11-19T15:01:01.313672+00:00",
@@ -2244,7 +2246,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 454,
+ "giveaway_last_count": 455,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2509,7 +2511,8 @@
   "6106955003",
   "657305547",
   "1327304703",
-  "1019046363"
+  "1019046363",
+  "395266827"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -2528,7 +2531,7 @@
  "last_group_at": "2026-12-13T17:18:41.573293+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T16:49:34.011775+00:00",
- "last_post_at": "2026-12-13T18:01:42.210320+00:00",
+ "last_post_at": "2026-12-13T18:15:58.187453+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2567,7 +2570,7 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 77,
+   "joined": 78,
    "left": 8
   }
  },
@@ -3773,22 +3776,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-13-17",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-13-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-13-18",
@@ -3800,6 +3787,22 @@
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-13-19",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-13-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-13-20",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4639,6 +4642,7 @@
   "ali-1005010653263794": "2026-11-25T15:01:09.552286+00:00",
   "ali-1005010653275845": "2026-12-02T07:31:07.463990+00:00",
   "ali-1005010670131898": "2026-12-05T19:30:55.044030+00:00",
+  "ali-1005010682275851": "2026-12-13T18:15:58.124701+00:00",
   "ali-1005010698999267": "2026-11-26T13:46:26.018108+00:00",
   "ali-1005010706581894": "2026-11-25T09:01:42.669224+00:00",
   "ali-1005010706584898": "2026-11-25T08:46:11.841160+00:00",
@@ -4871,10 +4875,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/pet water fountain",
   "pick",
   "fashion/1040658",
-  "pick"
+  "pick",
+  "aliexpress/magnetic building tiles"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -4885,17 +4889,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "sport",
   "fashion",
   "tech",
   "kids",
   "pets",
   "other",
   "fashion",
-  "other"
+  "other",
+  "kids"
  ],
  "recent_titles": [
-  "LED Solar String Lights 300LED 8 Modes Solar Powered Xmas Outdoor Lights Waterproof Starry Christmas Fairy Lights",
   "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
   "Pet Ball for Dogs Interactive Toys Motion Activate Rolling Ball for Puppy/Small Dogs Automatic Moving Toy USB Rechargeable Toy",
   "\u05e2\u05e8\u05db\u05ea 6 \u05e1\u05db\u05d9\u05e0\u05d9\u05dd Ninja K32006 \u05e2\u05dd \u05de\u05ea\u05e7\u05df \u05d0\u05d7\u05e1\u05d5\u05df \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d5\u05d1\u05e0\u05d4",
@@ -4906,7 +4909,8 @@
   "3L Stainless Steel Wireless Recharging Sensor Cat Water Fountain Auto Drinking Fountain For Cats Dog Drinker Pet Dispenser Bowl",
   "Calvin Klein Men's Cotton Classics 3-Pack Undershirts",
   "Amazon Essentials Men's 100% Cotton Flannel Pajama Pants, Relaxed Fit Lounge and Sleep Pant with Elastic Waist, Drawstring",
-  "\u05d0\u05d5\u05d6\u05e0\u05d9\u05d5\u05ea JBL Wave Beam 2 True Wireless, \u05e9\u05d7\u05d5\u05e8"
+  "\u05d0\u05d5\u05d6\u05e0\u05d9\u05d5\u05ea JBL Wave Beam 2 True Wireless, \u05e9\u05d7\u05d5\u05e8",
+  "Mini Magnetic Tile Toys, with a Metal Box for Easy Portability, Magnetic Building Blocks That Can Be Played with Anywhere, Conve"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5187,6 +5191,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
- "tg_offset": 260136803
+ "since_ali": 0,
+ "tg_offset": 260136804
 }
