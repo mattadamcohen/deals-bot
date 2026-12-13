@@ -227,6 +227,8 @@ def list_page(path, name, title, intro, ds, rate, css, nav):
 .cat-hero{{padding:6px 16px 4px}}.cat-hero h1{{font-size:24px;line-height:1.25;margin:6px 0}}.cat-hero p{{color:#aeb8d0;font-size:14px;line-height:1.6;margin:0 0 6px}}
 .tgband{{margin:14px 16px;padding:14px;border-radius:16px;background:#1d4ed8;color:#fff;display:flex;gap:10px;align-items:center;justify-content:space-between}}.tgband a{{background:#ffd23f;color:#111;font-weight:700;padding:8px 14px;border-radius:999px;text-decoration:none;white-space:nowrap}}
 .seo-about .catnav{{padding:10px 0 0;flex-wrap:wrap}}
+.quick{{padding:0 16px}}.quick .row{{display:flex;gap:8px;overflow-x:auto;align-items:center;padding:4px 0}}.quick .lbl{{color:#aeb8d0;font-size:13px;white-space:nowrap}}
+.quick a{{white-space:nowrap;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.08);color:#e8edf7;text-decoration:none;font-size:13px}}.quick a.gift{{background:rgba(255,210,63,.16);color:#ffd23f}}
 </style></head><body>
 <header class="top"><div class="top-in">
   <a class="brand" href="/"><img src="/logo.png" alt="IL Deals"><div>IL Deals<small>דילים עם משלוח לישראל</small></div></a>
@@ -235,6 +237,7 @@ def list_page(path, name, title, intro, ds, rate, css, nav):
 <div class="crumbs"><a href="/">IL Deals</a> › {h(name)}</div>
 <section class="cat-hero"><h1>{h(title)}</h1><p>{h(intro)} {len(ds)} דילים פעילים מ-14 הימים האחרונים, מעודכן כל יום.</p></section>
 {nav}
+<!--QUICKNAV-->
 <div class="tgband"><span>🎁 הדילים החדשים עולים קודם בערוץ הטלגרם</span><a href="https://t.me/ilamazondeals" target="_blank" rel="noopener">להצטרפות</a></div>
 <main class="wrap"><div class="grid">{"".join(static_card(d, rate) for d in ds)}</div>
 <p style="text-align:center;margin:20px 0"><a class="buy" style="display:inline-block;padding:12px 22px" href="/">לכל הדילים באתר ←</a></p></main>
@@ -310,9 +313,15 @@ def category_pages(deals, rate, built, css):
         gnav = '<h2 style="margin-top:18px">מתנות לפי תקציב</h2><nav class="catnav">' + "".join(
             f'<a href="/{p}/">מתנות עד ₪{p.split("-")[-1]}</a>' for p in done if p.startswith("g/")) + "</nav>"
         bnav = bnav + gnav
-        for p in done:  # brand links on every listing page
+        quick = ('<div class="quick"><div class="row"><span class="lbl">🎁 מתנות:</span>' + "".join(
+            f'<a class="gift" href="/{p}/">עד ₪{p.split("-")[-1]}</a>' for p in done if p.startswith("g/"))
+            + '</div><div class="row"><span class="lbl">🏷️ מותגים:</span>' + "".join(
+            f'<a href="/b/{brand_slug(b)}/">{h(b)}</a>' for b in brands) + '</div></div>')
+        # home already has category chips (in-page filters), so only gifts and brands here
+        globals()["HOME_QUICK"] = '<nav class="quick wrap" aria-label="מותגים ומתנות">' + quick[len('<div class="quick">'):-len("</div>")] + "</nav>"
+        for p in done:  # brand links on every listing page, top and bottom
             f = DIST / p / "index.html"
-            f.write_text(f.read_text().replace(BRAND_NAV_HOLDER, bnav))
+            f.write_text(f.read_text().replace(BRAND_NAV_HOLDER, bnav).replace("<!--QUICKNAV-->", quick))
         globals()["HOME_BRAND_NAV"] = bnav
     except Exception as e:
         print("brand pages failed:", e)
@@ -388,7 +397,10 @@ def main():
     write_extras(built, cats)
     if HOME_BRAND_NAV or globals().get("HOME_BRAND_NAV"):
         idx = DIST / "index.html"
-        idx.write_text(idx.read_text().replace("</nav></section>", "</nav>" + globals()["HOME_BRAND_NAV"] + "</section>", 1))
+        t = idx.read_text().replace("</nav></section>", "</nav>" + globals()["HOME_BRAND_NAV"] + "</section>", 1)
+        if globals().get("HOME_QUICK"):  # categories, brands and gift guides right under the hero (Matt, Dec 13)
+            t = t.replace('<main class="wrap">', globals()["HOME_QUICK"] + '<main class="wrap">', 1)
+        idx.write_text(t)
     for f in (SITE / "static").glob("*"):  # files served as-is at the site root (e.g. Google Search Console verification)
         shutil.copy(f, DIST / f.name)
     if (ROOT / "data" / "site_img").exists():  # photos kept from Telegram (KSP), served from our own domain
