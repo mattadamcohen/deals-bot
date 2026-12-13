@@ -60,7 +60,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 15
+  "2026-12-13": 16
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -164,7 +164,7 @@
   "B0D5J4S1MZ": "2026-11-19T08:31:27.609404+00:00",
   "B0D5N3T9C7": "2026-12-10T20:16:20.411558+00:00",
   "B0D6V79DLZ": "2026-11-22T16:31:06.510433+00:00",
-  "B0D7QD8MTR": "2026-11-18T10:05:20.234978+00:00",
+  "B0D7QD8MTR": "2026-12-13T11:16:54.974710+00:00",
   "B0D84FBHBX": "2026-12-12T19:31:14.858515+00:00",
   "B0D89H2ZHD": "2026-12-07T17:08:46.003787+00:00",
   "B0D89WGS3J": "2026-11-26T08:01:24.207597+00:00",
@@ -618,7 +618,7 @@
   "crayola twistables colored pencil": "2026-11-14T20:17:43.923492+00:00",
   "creative meowl omg cute": "2026-11-24T16:15:57.235868+00:00",
   "creative nos nitrous oxide": "2026-11-27T17:31:15.406177+00:00",
-  "crock-pot electric lunch box": "2026-11-18T10:05:20.234985+00:00",
+  "crock-pot electric lunch box": "2026-12-13T11:16:54.974715+00:00",
   "cross border stand up": "2026-11-28T18:31:04.289100+00:00",
   "crossgun jet turbo king": "2026-11-28T20:19:41.827584+00:00",
   "crucial bx gb d": "2026-12-13T10:19:57.818727+00:00",
@@ -2214,7 +2214,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 415,
+ "giveaway_last_count": 416,
  "giveaway_last_milestone": 400,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2435,7 +2435,8 @@
   "828500251",
   "296638142",
   "8705160906",
-  "682802174"
+  "682802174",
+  "8711565954"
  ],
  "group_idx": 1,
  "group_sent": {
@@ -2454,7 +2455,7 @@
  "last_group_at": "2026-12-13T10:48:34.947242+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T09:49:17.487616+00:00",
- "last_post_at": "2026-12-13T11:01:02.326504+00:00",
+ "last_post_at": "2026-12-13T11:16:54.974578+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2493,7 +2494,7 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 33,
+   "joined": 34,
    "left": 3
   }
  },
@@ -3723,14 +3724,6 @@
    "was": 499
   },
   {
-   "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-13-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "desc_he": "\u05d3\u05d2\u05dd \u05d4\u05e2\u05ea\u05e7 \u05de\u05e4\u05d5\u05e8\u05d8 \u05e9\u05dc \u05e7\u05d5\u05e0\u05e1\u05d5\u05dc\u05ea \u05d4\u05e4\u05dc\u05d9\u05d9\u05e1\u05d8\u05d9\u05d9\u05e9\u05df \u05d4\u05de\u05e7\u05d5\u05e8\u05d9\u05ea \u05e2\u05dd \u05e9\u05dc\u05d8, 1,911 \u05d7\u05dc\u05e7\u05d9\u05dd. \u05e0\u05d5\u05e1\u05d8\u05dc\u05d2\u05d9\u05d4 \u05d8\u05d4\u05d5\u05e8\u05d4 \u05dc\u05d2\u05d9\u05dc\u05d0\u05d9 18+",
    "id": "516018",
    "image": "https://img.ksp.co.il/item/516018/l_1.jpg",
@@ -3917,6 +3910,7 @@
   "B098NSHBQK": "2026-11-26T12:04:31.905234+00:00",
   "B099WTN2TR": "2026-12-06T16:18:56.697783+00:00",
   "B09BDG5RP3": "2026-11-18T10:05:20.176356+00:00",
+  "B09BDGQYW5": "2026-12-13T11:16:54.917320+00:00",
   "B09H25VF96": "2026-12-04T09:30:56.631931+00:00",
   "B09JFV7HHY": "2026-11-23T14:05:33.168530+00:00",
   "B09K3FWMPL": "2026-12-08T14:31:00.623056+00:00",
@@ -4824,31 +4818,30 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/phone holder car",
   "pick",
-  "aliexpress/air fryer accessories"
+  "aliexpress/air fryer accessories",
+  "home-garden/3610841"
  ],
  "recent_groups": [
-  "kitchen",
   "home-garden",
   "toys-and-games",
   "videogames",
   "fashion",
-  "beauty"
+  "beauty",
+  "home-garden"
  ],
  "recent_themes": [
-  "other",
   "fashion",
   "kitchen",
   "other",
   "other",
   "tech",
   "other",
-  "kitchen"
+  "kitchen",
+  "home"
  ],
  "recent_titles": [
-  "Stainless Steel Orange,Citru Peeler,Simple Lemon Peeler,Creative Cutter,Orange Peeler Tool With Handle,Restaurant Kitchen Gadget",
   "SANDISK 128GB Phone Drive for iPhone, USB-C & Lightning Dual Connectors",
   "DIY RC Car Model Assemble Kit Mini Teaching Learning STEM Project Science Education Aid Experiment Toys for Kids Children Gifts",
   "Columbia Men's Northern Utilizer II Jacket",
@@ -4859,7 +4852,8 @@
   "\u05e8\u05d5\u05d1\u05d4 \u05d7\u05d9\u05e6\u05d9\u05dd Nerf Elite 2.0 Shockwave \u05e2\u05dd 30 \u05d7\u05d9\u05e6\u05d9\u05dd, Hasbro",
   "UGREEN Magnetic Car Phone Holder Air Vent Car Phone Stand For Magsafe iPhone 15 14 13 ProMax Xiaomi Samsung Strong Magnet Holder",
   "Crucial BX500 240GB 3D NAND SATA 2.5In Solid State Drive",
-  "50/100pcs Disposable Air Fryer Paper Rectangle Kitchen Baking Airfryer Mat Oilproof Micro-wave Barbecue Baking Paper Accessories"
+  "50/100pcs Disposable Air Fryer Paper Rectangle Kitchen Baking Airfryer Mat Oilproof Micro-wave Barbecue Baking Paper Accessories",
+  "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5140,6 +5134,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136754
+ "since_ali": 1,
+ "tg_offset": 260136755
 }
