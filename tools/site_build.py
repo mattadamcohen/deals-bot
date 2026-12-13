@@ -53,6 +53,59 @@ def slim(p):
     }
 
 
+ALIVE = ROOT / "data" / "tg_alive.json"  # Telegram post checks: {message_id: "gone" | last-checked ISO time}
+
+
+def gone_posts(deals):
+    """Message ids deleted from the channel (Matt, Dec 13), from Telegram's public post page.
+    Rechecks each live post every few hours (newer posts more often), at most ~250 lookups a run."""
+    import requests
+    from concurrent.futures import ThreadPoolExecutor
+    chan = (bot.CONFIG.get("channel_username") or "ilamazondeals").lstrip("@")
+    seen = load(ALIVE, {})
+    now = datetime.now(timezone.utc)
+    todo = []
+    for d in deals:
+        m = next((str(x) for x in d["msg"] if x), None)
+        if not m or seen.get(m) == "gone":
+            continue
+        age_h = (now - datetime.fromisoformat(d["posted_at"])).total_seconds() / 3600 if d["posted_at"] else 999
+        every = 1 if age_h < 48 else 6
+        last = seen.get(m)
+        if not last or (now - datetime.fromisoformat(last)).total_seconds() / 3600 >= every:
+            todo.append((last or "", m))
+    todo = [m for _, m in sorted(todo)[:250]]
+
+    def check(m):
+        try:
+            r = requests.get(f"https://t.me/{chan}/{m}?embed=1&mode=tme", timeout=15,
+                             headers={"User-Agent": "Mozilla/5.0"})
+            if r.status_code != 200:
+                return m, None
+            t = r.text
+            if "tgme_widget_message_error" in t or "Post not found" in t:
+                return m, "gone"
+            return m, ("alive" if "tgme_widget_message_text" in t or "tgme_widget_message_photo" in t
+                       or "tgme_widget_message_grouped" in t or "tgme_widget_message_video" in t else None)
+        except Exception:
+            return m, None
+
+    with ThreadPoolExecutor(8) as ex:
+        res = list(ex.map(check, todo))
+    stamp = now.isoformat(timespec="minutes")
+    gone = 0
+    for m, st in res:
+        if st == "gone":
+            seen[m] = "gone"
+            gone += 1
+        elif st == "alive":
+            seen[m] = stamp
+    ALIVE.write_text(json.dumps(seen))
+    print(f"telegram check: {len(todo)} posts looked up, {gone} newly deleted, "
+          f"{sum(1 for v in seen.values() if v == 'gone')} deleted in all")
+    return {m for m, v in seen.items() if v == "gone"}
+
+
 def main():
     posts = load(ROOT / "data" / "posts.json", [])
     store = {d["id"]: d for d in load(STORE, [])}
@@ -65,6 +118,11 @@ def main():
     removed = set(str(x) for x in load(REMOVED, []))
     deals = [d for d in store.values()
              if d["posted_at"] >= cutoff and not removed & {str(m) for m in d["msg"] if m} and d["id"] not in removed]
+    try:
+        gone = gone_posts(deals)
+        deals = [d for d in deals if not gone & {str(m) for m in d["msg"] if m}]
+    except Exception as e:
+        print("telegram check failed:", e)
     deals.sort(key=lambda d: d["posted_at"], reverse=True)
     STORE.write_text(json.dumps(deals, ensure_ascii=False, indent=0))
 
