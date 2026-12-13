@@ -1,6 +1,7 @@
 {
  "ali_query_used": {
   "adhesive hooks": "2026-12-12T11:30:54.183759+00:00",
+  "air fryer accessories": "2026-12-13T11:00:58.277452+00:00",
   "backpack": "2026-12-12T09:45:52.853334+00:00",
   "car trunk organizer": "2026-12-12T18:20:16.595034+00:00",
   "cat toys": "2026-12-12T06:46:00.293626+00:00",
@@ -59,7 +60,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 14
+  "2026-12-13": 15
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -649,6 +650,7 @@
   "digital camera photography instant": "2026-11-18T07:30:53.023442+00:00",
   "digital children camera for": "2026-11-29T12:15:54.950728+00:00",
   "disney toddler little big": "2026-11-19T16:34:06.926542+00:00",
+  "disposable air fryer paper": "2026-12-13T11:01:02.326747+00:00",
   "ditong x plus hd": "2026-11-26T07:45:46.479194+00:00",
   "divedeer water spray window": "2026-12-03T18:45:59.728028+00:00",
   "diy assemble magnetic track": "2026-11-25T11:45:51.698061+00:00",
@@ -2212,7 +2214,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 413,
+ "giveaway_last_count": 415,
  "giveaway_last_milestone": 400,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2431,7 +2433,9 @@
   "6807746991",
   "881485316",
   "828500251",
-  "296638142"
+  "296638142",
+  "8705160906",
+  "682802174"
  ],
  "group_idx": 1,
  "group_sent": {
@@ -2450,7 +2454,7 @@
  "last_group_at": "2026-12-13T10:48:34.947242+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T09:49:17.487616+00:00",
- "last_post_at": "2026-12-13T10:48:34.946434+00:00",
+ "last_post_at": "2026-12-13T11:01:02.326504+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2489,7 +2493,7 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 31,
+   "joined": 33,
    "left": 3
   }
  },
@@ -3760,6 +3764,14 @@
    "sid": "focus-men-s-brand-fashion-2026-12-13-12",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-13-13",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4302,6 +4314,7 @@
   "ali-1005006994460937": "2026-12-03T18:45:59.671886+00:00",
   "ali-1005006994669841": "2026-11-18T11:31:07.167293+00:00",
   "ali-1005006994770005": "2026-11-27T16:15:52.322065+00:00",
+  "ali-1005006995411009": "2026-12-13T11:01:02.239533+00:00",
   "ali-1005006996206751": "2026-12-10T09:31:13.151275+00:00",
   "ali-1005006996242795": "2026-11-18T16:31:48.089006+00:00",
   "ali-1005006996286756": "2026-12-06T05:21:06.710272+00:00",
@@ -4812,9 +4825,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/phone holder car",
-  "pick"
+  "pick",
+  "aliexpress/air fryer accessories"
  ],
  "recent_groups": [
   "kitchen",
@@ -4825,17 +4838,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "fashion",
   "kitchen",
   "other",
   "other",
   "tech",
-  "other"
+  "other",
+  "kitchen"
  ],
  "recent_titles": [
-  "Nike Women's Trail Running Shoes",
   "Stainless Steel Orange,Citru Peeler,Simple Lemon Peeler,Creative Cutter,Orange Peeler Tool With Handle,Restaurant Kitchen Gadget",
   "SANDISK 128GB Phone Drive for iPhone, USB-C & Lightning Dual Connectors",
   "DIY RC Car Model Assemble Kit Mini Teaching Learning STEM Project Science Education Aid Experiment Toys for Kids Children Gifts",
@@ -4846,7 +4858,8 @@
   "New Balance Women's 574 Core Sneaker",
   "\u05e8\u05d5\u05d1\u05d4 \u05d7\u05d9\u05e6\u05d9\u05dd Nerf Elite 2.0 Shockwave \u05e2\u05dd 30 \u05d7\u05d9\u05e6\u05d9\u05dd, Hasbro",
   "UGREEN Magnetic Car Phone Holder Air Vent Car Phone Stand For Magsafe iPhone 15 14 13 ProMax Xiaomi Samsung Strong Magnet Holder",
-  "Crucial BX500 240GB 3D NAND SATA 2.5In Solid State Drive"
+  "Crucial BX500 240GB 3D NAND SATA 2.5In Solid State Drive",
+  "50/100pcs Disposable Air Fryer Paper Rectangle Kitchen Baking Airfryer Mat Oilproof Micro-wave Barbecue Baking Paper Accessories"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5127,6 +5140,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136752
+ "since_ali": 0,
+ "tg_offset": 260136754
 }
