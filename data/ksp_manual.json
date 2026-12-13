@@ -1,11 +1,11 @@
 {
- "source": "KSP affiliate panel order emails (Matt, Dec 6). Sale value from the product's KSP price.",
- "orders": 1,
- "sales_ils": 99.0,
- "commission_ils": 1.59,
- "sales": 30.13,
- "commission": 0.48,
- "as_of": "2026-12-06",
+ "source": "KSP affiliate panel (Matt's Chrome, Dec 13). Sale value from each product's KSP price; shekels to dollars at the order day's rate.",
+ "orders": 2,
+ "sales_ils": 581.0,
+ "commission_ils": 14.01,
+ "sales": 175.26,
+ "commission": 4.22,
+ "as_of": "2026-12-13",
  "items": [
   {
    "date": "2026-12-06",
@@ -14,6 +14,69 @@
    "product": "אלספה MAX אומגה 3 אלטמן, 100 כמוסות",
    "sale_ils": 99.0,
    "commission_ils": 1.59
+  },
+  {
+   "date": "2026-12-12",
+   "order": "961378031",
+   "sku": "314516",
+   "product": "מספריים לציפורניים Titania Solingen 9.5 ס״מ",
+   "qty": 1,
+   "sale_ils": 40,
+   "commission_ils": 2.46
+  },
+  {
+   "date": "2026-12-12",
+   "order": "961378031",
+   "sku": "397861",
+   "product": "זוג מוצצי סיליקון MAM Original 0-6",
+   "qty": 1,
+   "sale_ils": 49,
+   "commission_ils": 0.3
+  },
+  {
+   "date": "2026-12-12",
+   "order": "961378031",
+   "sku": "317697",
+   "product": "מסיר שיער Braun Silk Epil 5 SE 5-505P",
+   "qty": 1,
+   "sale_ils": 218,
+   "commission_ils": 4.95
+  },
+  {
+   "date": "2026-12-12",
+   "order": "961378031",
+   "sku": "287234",
+   "product": "ויסוצקי תה קמומיל 50 שקיקים",
+   "qty": 1,
+   "sale_ils": 31,
+   "commission_ils": 1.31
+  },
+  {
+   "date": "2026-12-12",
+   "order": "961378031",
+   "sku": "380229",
+   "product": "ויסוצקי חליטת צמחים Calm 25 שקיקים",
+   "qty": 3,
+   "sale_ils": 54,
+   "commission_ils": 1.2
+  },
+  {
+   "date": "2026-12-12",
+   "order": "961378031",
+   "sku": "273015",
+   "product": "ויסוצקי לאטה שקדים 25 שקיקים",
+   "qty": 2,
+   "sale_ils": 36,
+   "commission_ils": 1.0
+  },
+  {
+   "date": "2026-12-12",
+   "order": "961378031",
+   "sku": "262049",
+   "product": "ויסוצקי קמומיל ולבנדר 25 שקיקים",
+   "qty": 3,
+   "sale_ils": 54,
+   "commission_ils": 1.2
   }
  ]
 }
