@@ -197,25 +197,20 @@ def cat_nav(current=None, prefix="/"):
         f'<a href="{prefix}c/{k}/"{" class=on" if k == current else ""}>{v[0]}</a>' for k, v in CAT_PAGES.items()) + "</nav>")
 
 
-def category_pages(deals, rate, built, css):
-    """Static /c/<theme>/ pages. Returns the slugs written (for the sitemap)."""
-    done = []
-    for slug, (name, title, intro) in CAT_PAGES.items():
-        ds = [d for d in deals if d["theme"] == slug and (slug != "fashion" or d["store"] == "amazon")][:CAT_MAX]  # fashion: branded Amazon only
-        if len(ds) < 6:  # no thin pages
-            continue
-        url = f"https://{DOMAIN}/c/{slug}/"
-        prices = sorted(shekel(d["price"], rate) for d in ds)
-        desc = f"{len(ds)} דילים פעילים ב{name}, החל מ-₪{prices[0]:,}. {intro}"[:300]
-        items = [{"@type": "ListItem", "position": n, "item": {
-            "@type": "Product", "name": (d.get("title_he") or d.get("title_en") or "")[:150], "image": d["img"],
-            "offers": {"@type": "Offer", "price": str(shekel(d["price"], rate)), "priceCurrency": "ILS",
-                       "availability": "https://schema.org/InStock", "url": d["link"]}}} for n, d in enumerate(ds[:60], 1)]
-        ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": title, "url": url, "itemListElement": items},
-              {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-                  {"@type": "ListItem", "position": 1, "name": "IL Deals", "item": f"https://{DOMAIN}/"},
-                  {"@type": "ListItem", "position": 2, "name": name, "item": url}]}]
-        page = f"""<!DOCTYPE html>
+def list_page(path, name, title, intro, ds, rate, css, nav):
+    """One static listing page (category / brand / guide) at /<path>/."""
+    url = f"https://{DOMAIN}/{path}/"
+    prices = sorted(shekel(d["price"], rate) for d in ds)
+    desc = f"{len(ds)} דילים פעילים: {name}, החל מ-₪{prices[0]:,}. {intro}"[:300]
+    items = [{"@type": "ListItem", "position": n, "item": {
+        "@type": "Product", "name": (d.get("title_he") or d.get("title_en") or "")[:150], "image": d["img"],
+        "offers": {"@type": "Offer", "price": str(shekel(d["price"], rate)), "priceCurrency": "ILS",
+                   "availability": "https://schema.org/InStock", "url": d["link"]}}} for n, d in enumerate(ds[:60], 1)]
+    ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": title, "url": url, "itemListElement": items},
+          {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+              {"@type": "ListItem", "position": 1, "name": "IL Deals", "item": f"https://{DOMAIN}/"},
+              {"@type": "ListItem", "position": 2, "name": name, "item": url}]}]
+    page = f"""<!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{h(title)} | IL Deals</title>
 <meta name="description" content="{h(desc)}">
@@ -231,6 +226,7 @@ def category_pages(deals, rate, built, css):
 .crumbs{{padding:10px 16px 0;font-size:13px;color:#aeb8d0}}.crumbs a{{color:#ffd23f}}
 .cat-hero{{padding:6px 16px 4px}}.cat-hero h1{{font-size:24px;line-height:1.25;margin:6px 0}}.cat-hero p{{color:#aeb8d0;font-size:14px;line-height:1.6;margin:0 0 6px}}
 .tgband{{margin:14px 16px;padding:14px;border-radius:16px;background:#1d4ed8;color:#fff;display:flex;gap:10px;align-items:center;justify-content:space-between}}.tgband a{{background:#ffd23f;color:#111;font-weight:700;padding:8px 14px;border-radius:999px;text-decoration:none;white-space:nowrap}}
+.seo-about .catnav{{padding:10px 0 0;flex-wrap:wrap}}
 </style></head><body>
 <header class="top"><div class="top-in">
   <a class="brand" href="/"><img src="/logo.png" alt="IL Deals"><div>IL Deals<small>דילים עם משלוח לישראל</small></div></a>
@@ -238,23 +234,92 @@ def category_pages(deals, rate, built, css):
 </div></header>
 <div class="crumbs"><a href="/">IL Deals</a> › {h(name)}</div>
 <section class="cat-hero"><h1>{h(title)}</h1><p>{h(intro)} {len(ds)} דילים פעילים מ-14 הימים האחרונים, מעודכן כל יום.</p></section>
-{cat_nav(slug)}
+{nav}
 <div class="tgband"><span>🎁 הדילים החדשים עולים קודם בערוץ הטלגרם</span><a href="https://t.me/ilamazondeals" target="_blank" rel="noopener">להצטרפות</a></div>
 <main class="wrap"><div class="grid">{"".join(static_card(d, rate) for d in ds)}</div>
 <p style="text-align:center;margin:20px 0"><a class="buy" style="display:inline-block;padding:12px 22px" href="/">לכל הדילים באתר ←</a></p></main>
 <section class="seo-about wrap"><h2>שאלות נפוצות</h2>
 <p><b>המחירים בשקלים מדויקים?</b> המחיר בשקלים הוא הערכה לפי שער הדולר היום. המחיר הסופי, המשלוח והמיסים מוצגים באתר החנות לפני התשלום.</p>
 <p><b>המוצרים נשלחים לישראל?</b> אנחנו מפרסמים רק מוצרים שנשלחים לישראל. באמזון, משלוח חינם לישראל ניתן בדרך כלל בהזמנה מעל $49 ממוצרים משתתפים.</p>
-<p><b>איפה רואים דילים חדשים קודם?</b> בערוץ הטלגרם שלנו, <a href="https://t.me/ilamazondeals">t.me/ilamazondeals</a>, שמתעדכן לאורך כל היום.</p></section>
+<p><b>איפה רואים דילים חדשים קודם?</b> בערוץ הטלגרם שלנו, <a href="https://t.me/ilamazondeals">t.me/ilamazondeals</a>, שמתעדכן לאורך כל היום.</p>
+{BRAND_NAV_HOLDER}</section>
 <footer><div class="wrap"><b>IL Deals</b> · דילים מאמזון ואליאקספרס עם משלוח לישראל.<br>
 גילוי נאות: הקישורים באתר הם קישורי שותפים. כשקונים דרכם אנחנו עשויים לקבל עמלה, בלי עלות נוספת לכם.<br>
 As an Amazon Associate I earn from qualifying purchases. AliExpress links are affiliate links.<br>
 📲 <a href="https://t.me/ilamazondeals" target="_blank" rel="noopener"><b>t.me/ilamazondeals</b></a></div></footer>
 </body></html>"""
-        (DIST / "c" / slug).mkdir(parents=True, exist_ok=True)
-        (DIST / "c" / slug / "index.html").write_text(page)
-        done.append(slug)
+    (DIST / path).mkdir(parents=True, exist_ok=True)
+    (DIST / path / "index.html").write_text(page)
+
+
+BRAND_NAV_HOLDER = "<!--BRANDNAV-->"
+NOT_GIFT = re.compile(r"\b(sheets?|pillow ?cases?|screen protector|protector|case for|phone case|replacement|refills?|filters?|"
+                      r"tape|hooks?|clips?|organizer|storage|cable|adapter|socks|underwear|briefs|boxer|shower|mop|vacuum bags?|cases?|cover|rugs?|mats?|bath|"
+                      r"dust bags?|brush heads?|wipes|detergent|cleaner)\b", re.I)
+BRAND_MIN = 6
+BRAND_SKIP = {"NeeDoh", "Schylling"}  # knockoff-prone on AliExpress: no brand page
+
+
+def brand_slug(b):
+    return re.sub(r"[^a-z0-9]+", "-", b.lower().replace("'", "")).strip("-")
+
+
+def category_pages(deals, rate, built, css):
+    """Static /c/<theme>/ and /b/<brand>/ pages (SEO steps 2-3, Dec 13). Returns the paths written."""
+    done = []
+    for slug, (name, title, intro) in CAT_PAGES.items():
+        ds = [d for d in deals if d["theme"] == slug and (slug != "fashion" or d["store"] == "amazon")][:CAT_MAX]  # fashion: branded Amazon only
+        if len(ds) < 6:  # no thin pages
+            continue
+        list_page(f"c/{slug}", name, title, intro, ds, rate, css, cat_nav(slug))
+        done.append(f"c/{slug}")
+    try:
+        sys.path.insert(0, str(ROOT / "tools"))
+        import ig_promo as facets
+        by = {}
+        for d in deals:
+            b = facets.brand_of(d)
+            if b and b not in BRAND_SKIP:
+                by.setdefault(b, []).append(d)
+        brands = sorted([b for b, ds in by.items() if len(ds) >= BRAND_MIN], key=lambda b: -len(by[b]))
+        bnav = ('<h2 style="margin-top:18px">מותגים במבצע</h2><nav class="catnav">' + "".join(
+            f'<a href="/b/{brand_slug(b)}/">{h(b)}</a>' for b in brands) + "</nav>") if brands else ""
+        for b in brands:
+            ds = by[b][:CAT_MAX]
+            list_page(f"b/{brand_slug(b)}", b, f"{b} במבצע: דילים על מוצרי {b} עם משלוח לישראל",
+                      f"כל הדילים הפעילים על מוצרי {b} מאמזון, אליאקספרס ו-KSP, במחירים בשקלים ועם משלוח לישראל.",
+                      ds, rate, css, cat_nav())
+            done.append(f"b/{brand_slug(b)}")
+        # gift guides by price (SEO step 4, Dec 13): best-rated / most popular deals under each budget
+        for low, cap, gslug in ((0, 50, "gifts-under-50"), (50, 100, "gifts-under-100"), (100, 200, "gifts-under-200")):
+            seen_t, ds = set(), []
+            for d in sorted([d for d in deals if 0 < shekel(d["price"], rate) <= cap and d["theme"] != "other"
+                             and not NOT_GIFT.search(d.get("title_en") or "")],
+                            key=lambda d: (shekel(d["price"], rate) <= low, -(d.get("pop") or 0))):  # this budget's band first
+                fam = re.sub(r"[^a-z]", "", (d.get("title_en") or "").lower())[:22]
+                if fam not in seen_t:
+                    seen_t.add(fam)
+                    ds.append(d)
+            ds = ds[:CAT_MAX]
+            if len(ds) >= 12:
+                list_page(f"g/{gslug}", f"מתנות עד ₪{cap}",
+                          f"מתנות עד ₪{cap} מאמזון ואליאקספרס עם משלוח לישראל",
+                          f"רעיונות למתנות עד {cap} ש״ח: רבי המכר הכי פופולריים מאמזון, אליאקספרס ו-KSP, לילדים, לבית, לגאדג׳טים ולאופנה, עם משלוח לישראל.",
+                          ds, rate, css, cat_nav())
+                done.append(f"g/{gslug}")
+        gnav = '<h2 style="margin-top:18px">מתנות לפי תקציב</h2><nav class="catnav">' + "".join(
+            f'<a href="/{p}/">מתנות עד ₪{p.split("-")[-1]}</a>' for p in done if p.startswith("g/")) + "</nav>"
+        bnav = bnav + gnav
+        for p in done:  # brand links on every listing page
+            f = DIST / p / "index.html"
+            f.write_text(f.read_text().replace(BRAND_NAV_HOLDER, bnav))
+        globals()["HOME_BRAND_NAV"] = bnav
+    except Exception as e:
+        print("brand pages failed:", e)
     return done
+
+
+HOME_BRAND_NAV = ""
 
 
 def write_extras(built, cats=()):
@@ -262,7 +327,7 @@ def write_extras(built, cats=()):
     (DIST / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         f'<url><loc>https://{DOMAIN}/</loc><lastmod>{built[:10]}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>\n'
-        + "".join(f'<url><loc>https://{DOMAIN}/c/{c}/</loc><lastmod>{built[:10]}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>\n' for c in cats)
+        + "".join(f'<url><loc>https://{DOMAIN}/{c}/</loc><lastmod>{built[:10]}</lastmod><changefreq>daily</changefreq><priority>{"0.8" if c.startswith(("c/", "g/")) else "0.7"}</priority></url>\n' for c in cats)
         + '</urlset>\n')
 
 
@@ -321,6 +386,9 @@ def main():
     css = re.search(r"<style>(.*?)</style>", (SITE / "template.html").read_text(), re.S).group(1)
     cats = category_pages(deals, rate, built, css)
     write_extras(built, cats)
+    if HOME_BRAND_NAV or globals().get("HOME_BRAND_NAV"):
+        idx = DIST / "index.html"
+        idx.write_text(idx.read_text().replace("</nav></section>", "</nav>" + globals()["HOME_BRAND_NAV"] + "</section>", 1))
     for f in (SITE / "static").glob("*"):  # files served as-is at the site root (e.g. Google Search Console verification)
         shutil.copy(f, DIST / f.name)
     if (ROOT / "data" / "site_img").exists():  # photos kept from Telegram (KSP), served from our own domain
