@@ -30,7 +30,7 @@
  "brand_pin_msg": 2155,
  "campaign_last": {
   "camp-B08VR9584D": "2026-12-12T17:35:10.774325+00:00",
-  "camp-B0DYF4ZKDH": "2026-12-12T20:46:02.004124+00:00",
+  "camp-B0DYF4ZKDH": "2026-12-13T10:01:14.776025+00:00",
   "camp-B0FXMZBGH5": "2026-12-13T09:01:17.230260+00:00",
   "camp-ototo": "2026-12-13T08:12:16.060447+00:00",
   "camp-qrooper": "2026-12-13T08:31:24.342960+00:00"
@@ -43,7 +43,8 @@
   "camp-B0DBRF43QB": [],
   "camp-B0DYF4ZKDH": [
    "2026-12-12-12",
-   "2026-12-12-20"
+   "2026-12-12-20",
+   "2026-12-13-12"
   ],
   "camp-B0FXMZBGH5": [
    "2026-12-12-17",
@@ -2207,7 +2208,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 411,
+ "giveaway_last_count": 412,
  "giveaway_last_milestone": 400,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2424,7 +2425,8 @@
   "8577755104",
   "641329612",
   "6807746991",
-  "881485316"
+  "881485316",
+  "828500251"
  ],
  "group_idx": 5,
  "group_sent": {
@@ -2443,7 +2445,7 @@
  "last_group_at": "2026-12-12T17:19:00.364804+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T09:49:17.487616+00:00",
- "last_post_at": "2026-12-13T09:49:34.006575+00:00",
+ "last_post_at": "2026-12-13T10:01:14.776043+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2482,7 +2484,7 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 29,
+   "joined": 30,
    "left": 3
   }
  },
@@ -5105,5 +5107,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136750
+ "tg_offset": 260136751
 }
