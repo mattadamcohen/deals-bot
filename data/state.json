@@ -76,7 +76,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 33
+  "2026-12-13": 34
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -296,6 +296,7 @@
   "B0G56435HQ": "2026-11-21T12:30:52.972413+00:00",
   "B0G5V3BKR8": "2026-11-29T14:06:02.043630+00:00",
   "B0G6DGFB49": "2026-11-30T11:30:50.569973+00:00",
+  "B0G6PLYHT5": "2026-12-13T19:16:10.905149+00:00",
   "B0G7367QK9": "2026-11-25T09:34:09.659222+00:00",
   "B0G7Z963QL": "2026-11-20T14:01:00.195931+00:00",
   "B0G9171N1M": "2026-11-26T13:01:07.488111+00:00",
@@ -1300,6 +1301,7 @@
   "tommy hilfiger slim fit": "2026-12-07T17:33:15.599508+00:00",
   "tommy hilfiger solid cate": "2026-12-12T08:16:42.155113+00:00",
   "tommy hilfiger ultra loft": "2026-11-29T16:01:30.205919+00:00",
+  "tommy hilfiger women s": "2026-12-13T19:16:10.905156+00:00",
   "toocki in- retractable cable": "2026-11-20T05:01:02.300781+00:00",
   "toocki w type c": "2026-11-28T15:34:18.638064+00:00",
   "toothbrush storage rack capacity": "2026-11-20T08:00:54.335447+00:00",
@@ -1443,8 +1445,6 @@
   "8775276959:2026-12-11": 1
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-09-11",
-  "focus-kitchen-and-home-2026-12-09-16",
   "focus-kitchen-and-home-2026-12-09-21",
   "focus-kitchen-and-home-2026-12-10-11",
   "focus-kitchen-and-home-2026-12-10-16",
@@ -1457,6 +1457,7 @@
   "focus-kitchen-and-home-2026-12-12-21",
   "focus-kitchen-and-home-2026-12-13-11",
   "focus-kitchen-and-home-2026-12-13-16",
+  "focus-kitchen-and-home-2026-12-13-21",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1502,7 +1503,8 @@
   "focus-men-s-brand-fashion-2026-12-12-21",
   "focus-men-s-brand-fashion-2026-12-13-11",
   "focus-men-s-brand-fashion-2026-12-13-12",
-  "focus-men-s-brand-fashion-2026-12-13-18"
+  "focus-men-s-brand-fashion-2026-12-13-18",
+  "focus-men-s-brand-fashion-2026-12-13-21"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2248,7 +2250,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 460,
+ "giveaway_last_count": 463,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2519,7 +2521,10 @@
   "5223196483",
   "582346624",
   "6046437011",
-  "8764767513"
+  "8764767513",
+  "407493172",
+  "6417152251",
+  "646216773"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -2538,7 +2543,7 @@
  "last_group_at": "2026-12-13T17:18:41.573293+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T16:49:34.011775+00:00",
- "last_post_at": "2026-12-13T19:01:27.514198+00:00",
+ "last_post_at": "2026-12-13T19:16:10.904755+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2578,7 +2583,7 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 83,
+   "joined": 86,
    "left": 8
   }
  },
@@ -3784,33 +3789,25 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-13-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-13-19",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-13-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-13-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-13-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-13-21",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4204,6 +4201,7 @@
   "B0G545MLV3": "2026-11-23T10:15:54.971116+00:00",
   "B0G5S4Z7GX": "2026-11-27T14:01:09.249569+00:00",
   "B0G5WBGTWK": "2026-11-27T10:30:55.311012+00:00",
+  "B0G6PLRCSK": "2026-12-13T19:16:10.830526+00:00",
   "B0G6RM5G15": "2026-12-06T17:33:01.026435+00:00",
   "B0G75W32MH": "2026-12-11T19:31:22.312434+00:00",
   "B0GBZ1LYGN": "2026-12-03T20:46:04.562492+00:00",
@@ -4887,10 +4885,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "fashion/1040658",
   "pick",
-  "aliexpress/magnetic building tiles"
+  "aliexpress/magnetic building tiles",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -4901,17 +4899,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "kids",
   "pets",
   "other",
   "fashion",
   "other",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
   "Pet Ball for Dogs Interactive Toys Motion Activate Rolling Ball for Puppy/Small Dogs Automatic Moving Toy USB Rechargeable Toy",
   "\u05e2\u05e8\u05db\u05ea 6 \u05e1\u05db\u05d9\u05e0\u05d9\u05dd Ninja K32006 \u05e2\u05dd \u05de\u05ea\u05e7\u05df \u05d0\u05d7\u05e1\u05d5\u05df \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d5\u05d1\u05e0\u05d4",
   "Powerful LED Sensor Headlamp USB Rechargeable Headlight Led Head Torch Camping Search Light Head Flashlight for Fishing Lantern",
@@ -4922,7 +4919,8 @@
   "Calvin Klein Men's Cotton Classics 3-Pack Undershirts",
   "Amazon Essentials Men's 100% Cotton Flannel Pajama Pants, Relaxed Fit Lounge and Sleep Pant with Elastic Waist, Drawstring",
   "\u05d0\u05d5\u05d6\u05e0\u05d9\u05d5\u05ea JBL Wave Beam 2 True Wireless, \u05e9\u05d7\u05d5\u05e8",
-  "Mini Magnetic Tile Toys, with a Metal Box for Easy Portability, Magnetic Building Blocks That Can Be Played with Anywhere, Conve"
+  "Mini Magnetic Tile Toys, with a Metal Box for Easy Portability, Magnetic Building Blocks That Can Be Played with Anywhere, Conve",
+  "Tommy Hilfiger Women\u2019s Windbreaker Jacket, Lightweight Hooded"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5203,6 +5201,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136809
+ "since_ali": 1,
+ "tg_offset": 260136812
 }
