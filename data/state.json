@@ -8,6 +8,7 @@
   "external ssd": "2026-12-12T19:06:12.286530+00:00",
   "kids camera": "2026-12-12T10:46:12.390931+00:00",
   "kids gift toy": "2026-12-11T13:46:39.857085+00:00",
+  "kids science experiment kit": "2026-12-13T06:31:11.280405+00:00",
   "lint remover": "2026-12-11T16:02:00.621457+00:00",
   "milk frother": "2026-12-12T15:46:06.571521+00:00",
   "mini projector": "2026-12-12T16:31:00.329607+00:00",
@@ -43,7 +44,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 4
+  "2026-12-13": 5
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -634,6 +635,7 @@
   "diy assemble mechanical marble": "2026-11-27T06:45:51.237321+00:00",
   "diy automatic doll machine": "2026-11-22T07:15:50.624225+00:00",
   "diy cartoon animal d": "2026-11-27T07:30:56.615418+00:00",
+  "diy rc car model": "2026-12-13T06:31:15.792193+00:00",
   "diy retro electrical appliances": "2026-12-08T11:02:20.342935+00:00",
   "diy squishy making kit": "2026-12-05T17:45:50.794601+00:00",
   "dkny pants": "2026-12-04T11:31:01.987757+00:00",
@@ -2386,7 +2388,8 @@
   "445396083",
   "6763858684",
   "517179793",
-  "738403098"
+  "738403098",
+  "5596923053"
  ],
  "group_idx": 5,
  "group_sent": {
@@ -2405,7 +2408,7 @@
  "last_group_at": "2026-12-12T17:19:00.364804+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T19:05:53.448728+00:00",
- "last_post_at": "2026-12-13T06:01:23.602163+00:00",
+ "last_post_at": "2026-12-13T06:31:15.791956+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2444,8 +2447,8 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 17,
-   "left": 1
+   "joined": 18,
+   "left": 2
   }
  },
  "next_category": 12,
@@ -4452,6 +4455,7 @@
   "ali-1005010537477228": "2026-11-27T16:45:50.325430+00:00",
   "ali-1005010545227322": "2026-11-29T11:15:54.749912+00:00",
   "ali-1005010552969315": "2026-11-16T18:45:48.120337+00:00",
+  "ali-1005010572691726": "2026-12-13T06:31:15.766878+00:00",
   "ali-1005010572711731": "2026-11-16T05:01:11.714905+00:00",
   "ali-1005010572746398": "2026-11-25T07:00:58.066085+00:00",
   "ali-1005010576061785": "2026-12-10T19:46:00.801828+00:00",
@@ -4687,10 +4691,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/robot vacuum cleaner",
   "pick",
   "aliexpress/vegetable peeler",
-  "pick"
+  "pick",
+  "aliexpress/kids science experiment kit"
  ],
  "recent_groups": [
   "kitchen",
@@ -4701,17 +4705,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "tech",
   "beauty",
   "home",
   "kitchen",
   "tech",
   "fashion",
   "kitchen",
-  "tech"
+  "tech",
+  "kids"
  ],
  "recent_titles": [
-  "ESHINY Mini 2in1 R&G Laser Full Star Patterns Projector DJ Dance Disco Bar Magic Ball LED Party Xmas Stage Effect Light Show Y10",
   "Carhartt Men's Loose Fit Heavyweight Short-Sleeve Pocket T-Shirt",
   "1pc Car Storage Felt Box For Dark Gray Anti Slip Storage Tools Towels Car Accessories Universal Foldable High-Quality Felt Box",
   "USB 3.0 External HDD Case 5 Gbps 2.5\" Inch Transparent Hard Disk Case Hard Drive Enclosure SATA HDD SSD Storage Shell For Laptop",
@@ -4722,7 +4725,8 @@
   "Main Side Brush Mop Hepa Filter Dust Bag Cleaning Rolling Brush Roborock S7 Maxv Ultra S7 Pro Ultra Robot Vacuum Accessories",
   "Nike Women's Trail Running Shoes",
   "Stainless Steel Orange,Citru Peeler,Simple Lemon Peeler,Creative Cutter,Orange Peeler Tool With Handle,Restaurant Kitchen Gadget",
-  "SANDISK 128GB Phone Drive for iPhone, USB-C & Lightning Dual Connectors"
+  "SANDISK 128GB Phone Drive for iPhone, USB-C & Lightning Dual Connectors",
+  "DIY RC Car Model Assemble Kit Mini Teaching Learning STEM Project Science Education Aid Experiment Toys for Kids Children Gifts"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4999,6 +5003,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136736
+ "since_ali": 0,
+ "tg_offset": 260136738
 }
