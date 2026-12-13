@@ -5926,6 +5926,65 @@
         "B0GX7SGSRG": "Calvin Klein גרבי ספורט לגברים, 5 זוגות"
       },
       "not_before": "2026-12-13T20:30:00+00:00"
+    },
+    {
+      "sid": "mgroup-1213-winter-women",
+      "name": "Women's winter",
+      "emoji": "🧣",
+      "title_he": "חם ונוח לחורף: קפוצ׳ונים וג׳ינס של מותגים",
+      "asins": [
+        "B0FXNVKGHM",
+        "B0H6CYP13B",
+        "B0GZY7P1HC",
+        "B0DJWPGL3M"
+      ],
+      "names_he": {
+        "B0FXNVKGHM": "Under Armour קפוצ׳ון פליז Rival לנשים",
+        "B0H6CYP13B": "Champion קפוצ׳ון Powerblend לנשים",
+        "B0GZY7P1HC": "Calvin Klein סווטשירט פליז רבע רוכסן לנשים",
+        "B0DJWPGL3M": "Levi's ג׳ינס Cinch Baggy לנשים"
+      },
+      "not_before": "2099-01-01T00:00:00+00:00"
+    },
+    {
+      "sid": "mgroup-1213-sneakers-women",
+      "name": "Women's sneakers",
+      "emoji": "👟",
+      "title_he": "סניקרס לנשים של מותגים במחירי מבצע",
+      "asins": [
+        "B093QJJLQ4",
+        "B09VCKWRBZ",
+        "B0F1XFSL64",
+        "B0DQ8K2XH5",
+        "B0CZ8M87JF"
+      ],
+      "names_he": {
+        "B093QJJLQ4": "New Balance 574 סניקרס לנשים",
+        "B09VCKWRBZ": "adidas Grand Court 2.0 לנשים",
+        "B0F1XFSL64": "adidas Galaxy 7 נעלי ריצה לנשים",
+        "B0DQ8K2XH5": "PUMA Carina 3.0 סניקרס לנשים",
+        "B0CZ8M87JF": "Skechers Max Cushioning Endeavour לנשים"
+      },
+      "not_before": "2099-01-01T00:00:00+00:00"
+    },
+    {
+      "sid": "mgroup-1213-bags-women",
+      "name": "Women's bags and watches",
+      "emoji": "👜",
+      "title_he": "תיקים ושעונים של מותגים עד 60% הנחה",
+      "asins": [
+        "B097YTKJG5",
+        "B0FTTGZTL7",
+        "B0C4G1S7H3",
+        "B00J0AE0I4"
+      ],
+      "names_he": {
+        "B097YTKJG5": "Calvin Klein תיק צד Lucy עם 3 תאים",
+        "B0FTTGZTL7": "GUESS תיק צד Carrie Mini",
+        "B0C4G1S7H3": "Calvin Klein תיק צד Bella",
+        "B00J0AE0I4": "Relic by Fossil שעון Everly לנשים"
+      },
+      "not_before": "2099-01-01T00:00:00+00:00"
     }
   ],
   "boost": {
