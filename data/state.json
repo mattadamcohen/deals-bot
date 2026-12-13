@@ -42,7 +42,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 1
+  "2026-12-13": 2
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -56,6 +56,7 @@
   "B01MZBTUOZ": "2026-11-22T05:04:10.388165+00:00",
   "B0719WYQQ7": "2026-12-11T15:02:02.354126+00:00",
   "B0796B148H": "2026-12-03T11:01:44.482208+00:00",
+  "B07CD4W3YD": "2026-12-13T05:16:13.734523+00:00",
   "B07F6SYJCJ": "2026-11-29T07:01:33.782557+00:00",
   "B07GK94R17": "2026-12-01T18:01:47.174114+00:00",
   "B07J41KP2B": "2026-12-07T05:16:23.122977+00:00",
@@ -994,6 +995,7 @@
   "niimbot b thermal printer": "2026-11-20T15:31:03.473352+00:00",
   "nike nike pegasus gore-tex": "2026-12-12T14:06:18.052086+00:00",
   "nike sportswear club pullover": "2026-12-08T10:01:30.523701+00:00",
+  "nike trail running shoes": "2026-12-13T05:16:13.734529+00:00",
   "nillkin foldable wireless bluetooth": "2026-12-09T12:30:56.363463+00:00",
   "ninja blast rechargeable game": "2026-11-14T12:25:03.949514+00:00",
   "ninja k": "2026-12-06T08:00:58.498122+00:00",
@@ -2175,7 +2177,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 398,
+ "giveaway_last_count": 399,
  "giveaway_last_milestone": 350,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2377,7 +2379,8 @@
   "1736759734",
   "6665803001",
   "6940156770",
-  "445396083"
+  "445396083",
+  "6763858684"
  ],
  "group_idx": 5,
  "group_sent": {
@@ -2396,7 +2399,7 @@
  "last_group_at": "2026-12-12T17:19:00.364804+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T19:05:53.448728+00:00",
- "last_post_at": "2026-12-13T05:01:38.196272+00:00",
+ "last_post_at": "2026-12-13T05:16:13.734164+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2435,7 +2438,7 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 14,
+   "joined": 15,
    "left": 1
   }
  },
@@ -3626,14 +3629,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-12-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-12-20",
@@ -3703,6 +3698,7 @@
   "B071158G68": "2026-12-02T18:16:53.866602+00:00",
   "B071GGC6PM": "2026-12-11T17:09:27.517935+00:00",
   "B071NFVVNG": "2026-11-18T14:34:05.343668+00:00",
+  "B071X5CN5J": "2026-12-13T05:16:13.677783+00:00",
   "B0725RFCJJ": "2026-12-09T19:01:56.919072+00:00",
   "B0725WFLMB": "2026-11-16T05:34:38.325606+00:00",
   "B072J2LJ97": "2026-12-08T07:31:12.408859+00:00",
@@ -4683,10 +4679,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "beauty",
   "aliexpress/portable fan",
   "pick",
-  "aliexpress/robot vacuum cleaner"
+  "aliexpress/robot vacuum cleaner",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -4697,17 +4693,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "fashion",
   "car",
   "tech",
   "tech",
   "beauty",
   "home",
   "kitchen",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Hagon PRO Disposable Rain Ponchos for Adults, Hooded Poncho, Family 5 Pack",
   "Wireless Milk Foamer Coffee Whisk Mixer Electric Blender Egg Beater Mini Frother Handle Stirrer Cappuccino Maker Cooking Tools",
   "Govee 100ft RGBIC LED Strip Lights, Work with Alexa and Google Assistant",
   "ESHINY Mini 2in1 R&G Laser Full Star Patterns Projector DJ Dance Disco Bar Magic Ball LED Party Xmas Stage Effect Light Show Y10",
@@ -4718,7 +4713,8 @@
   "Summer Fridays Lip Butter Balm - Moisturizing Lip Gloss for Instant Shine + Sheer Color - With Nourishing Shea Butter - Everyday Makeup + Skin Care Summer Essentials - Vegan - Pink Sugar (.5 Oz)",
   "KINSCOTER Multifunctional Electric Fan Circulator Wireless Portable Home Quiet Ventilator Desktop Wall Ceiling Fan Air Cooler",
   "imarku 16\" Magnetic Knife Strip, Dark Wood Wall Mount Knife Holder",
-  "Main Side Brush Mop Hepa Filter Dust Bag Cleaning Rolling Brush Roborock S7 Maxv Ultra S7 Pro Ultra Robot Vacuum Accessories"
+  "Main Side Brush Mop Hepa Filter Dust Bag Cleaning Rolling Brush Roborock S7 Maxv Ultra S7 Pro Ultra Robot Vacuum Accessories",
+  "Nike Women's Trail Running Shoes"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4995,6 +4991,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136733
+ "since_ali": 1,
+ "tg_offset": 260136734
 }
