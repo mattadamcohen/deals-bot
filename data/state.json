@@ -22,6 +22,7 @@
   "plush toy": "2026-12-12T08:45:56.784436+00:00",
   "portable fan": "2026-12-12T20:15:54.171038+00:00",
   "power bank": "2026-12-11T14:31:04.245422+00:00",
+  "ps5 accessories": "2026-12-13T15:15:47.416378+00:00",
   "robot vacuum cleaner": "2026-12-13T05:01:30.962867+00:00",
   "shower head high pressure": "2026-12-13T07:05:37.366814+00:00",
   "smart watch": "2026-12-12T05:30:59.125446+00:00",
@@ -67,7 +68,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 24
+  "2026-12-13": 25
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -673,6 +674,7 @@
   "dodot baby dry": "2026-11-28T14:43:04.654254+00:00",
   "dotwise psi portable outdoor": "2026-11-24T15:01:21.189409+00:00",
   "duracell coppertop aa batteries": "2026-11-19T14:00:59.709488+00:00",
+  "dust proof cover for": "2026-12-13T15:15:51.325011+00:00",
   "e intelligent campsite main": "2026-11-19T10:31:04.276724+00:00",
   "ea sports college football": "2026-11-19T07:34:38.275836+00:00",
   "ear and nose hair": "2026-11-26T12:04:31.996575+00:00",
@@ -2227,7 +2229,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 433,
+ "giveaway_last_count": 434,
  "giveaway_last_milestone": 400,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2468,7 +2470,8 @@
   "616682204",
   "835511863",
   "7595541514",
-  "6454709516"
+  "6454709516",
+  "262246389"
  ],
  "group_idx": 1,
  "group_sent": {
@@ -2487,7 +2490,7 @@
  "last_group_at": "2026-12-13T10:48:34.947242+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T09:49:17.487616+00:00",
- "last_post_at": "2026-12-13T15:01:09.938820+00:00",
+ "last_post_at": "2026-12-13T15:15:51.324909+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2526,7 +2529,7 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 53,
+   "joined": 54,
    "left": 5
   }
  },
@@ -3779,6 +3782,14 @@
    "sid": "focus-brand-fashion-2026-12-13-15",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-13-17",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4497,6 +4508,7 @@
   "ali-1005009231092367": "2026-12-02T11:01:04.026165+00:00",
   "ali-1005009234854371": "2026-12-07T13:46:26.345751+00:00",
   "ali-1005009261328158": "2026-11-25T13:31:24.017529+00:00",
+  "ali-1005009277866526": "2026-12-13T15:15:51.284827+00:00",
   "ali-1005009278114794": "2026-12-11T11:16:25.976784+00:00",
   "ali-1005009314491608": "2026-11-26T05:30:54.524773+00:00",
   "ali-1005009338441815": "2026-11-27T15:45:58.665342+00:00",
@@ -4839,10 +4851,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/dog toys",
   "pick",
   "aliexpress/camping lantern",
-  "pick"
+  "pick",
+  "aliexpress/ps5 accessories"
  ],
  "recent_groups": [
   "home-garden",
@@ -4854,16 +4866,15 @@
  ],
  "recent_themes": [
   "fashion",
-  "fashion",
   "home",
   "fashion",
   "pets",
   "other",
   "sport",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "UGREEN Magnetic Car Phone Holder Air Vent Car Phone Stand For Magsafe iPhone 15 14 13 ProMax Xiaomi Samsung Strong Magnet Holder",
   "Crucial BX500 240GB 3D NAND SATA 2.5In Solid State Drive",
   "50/100pcs Disposable Air Fryer Paper Rectangle Kitchen Baking Airfryer Mat Oilproof Micro-wave Barbecue Baking Paper Accessories",
   "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz",
@@ -4874,7 +4885,8 @@
   "Pet Ball for Dogs Interactive Toys Motion Activate Rolling Ball for Puppy/Small Dogs Automatic Moving Toy USB Rechargeable Toy",
   "\u05e2\u05e8\u05db\u05ea 6 \u05e1\u05db\u05d9\u05e0\u05d9\u05dd Ninja K32006 \u05e2\u05dd \u05de\u05ea\u05e7\u05df \u05d0\u05d7\u05e1\u05d5\u05df \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d5\u05d1\u05e0\u05d4",
   "Powerful LED Sensor Headlamp USB Rechargeable Headlight Led Head Torch Camping Search Light Head Flashlight for Fishing Lantern",
-  "Garmin Quick Release Bracelet 22 mm Suitable for Forerunner 255/265, Venu 2/3, Vivoactive 4, Legacy Hero - Darth Vader/First Avenger"
+  "Garmin Quick Release Bracelet 22 mm Suitable for Forerunner 255/265, Venu 2/3, Vivoactive 4, Legacy Hero - Darth Vader/First Avenger",
+  "Dust Proof Cover for PlayStation 5 PS5 Slim/Pro Game Console Protector Case Anti-scratch Sleeve for PS5 Game Accessories"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5155,6 +5167,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136776
+ "since_ali": 0,
+ "tg_offset": 260136777
 }
