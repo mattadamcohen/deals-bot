@@ -5108,6 +5108,25 @@
       "over_cap_ok": true,
       "sid": "pick-1211-1005012868436560",
       "not_before": "2026-12-11T20:30:00+00:00"
+    },
+    {
+      "store": "ksp",
+      "id": "447484",
+      "url": "https://ksp.co.il/web/item/447484",
+      "title": "רובה חיצים Nerf Elite 2.0 Shockwave עם 30 חיצים, Hasbro",
+      "price": 149,
+      "was": 0,
+      "desc_he": "תוף מסתובב עם 15 חיצים לירי ברצף, ומגיע עם 30 חיצי ספוג. מושלם למשחקים בבית ובחוץ",
+      "note_he": "🔥 נמכרו 100+",
+      "image": "https://img.ksp.co.il/item/447484/l_5.jpg",
+      "images": [
+        "https://img.ksp.co.il/item/447484/l_5.jpg",
+        "https://img.ksp.co.il/item/447484/l_6.jpg",
+        "https://img.ksp.co.il/item/447484/l_7.jpg"
+      ],
+      "not_before": "2026-12-13T09:15:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ksp-447484"
     }
   ],
   "giftbox_alternate": true,
@@ -5160,15 +5179,7 @@
   "focus_extra": [
     {
       "name": "Brand fashion",
-      "hours": [
-        8,
-        9,
-        13,
-        14,
-        17,
-        20,
-        22
-      ],
+      "hours": [8, 9, 11, 13, 14, 15, 17, 18, 20, 22],
       "repost_days": 7,
       "queries_per_run": 3,
       "queries": [

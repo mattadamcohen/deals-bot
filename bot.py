@@ -1844,7 +1844,7 @@ def pick_details(pick, amz_factory):
         ils = lambda v: f"₪{v:,.0f}" if float(v).is_integer() else f"₪{v:,.1f}"
         info = {"title": pick.get("title") or "", "price": ils(price), "was": ils(was) if was > price else "",
                 "discount": f"{round(100 * (1 - price / was))}%" if was > price else "", "rating": "", "store": "ksp",
-                "image": pick.get("image") or "", "images": [u for u in [pick.get("image")] if u], "desc_he": pick.get("desc_he") or "",
+                "image": pick.get("image") or "", "images": pick.get("images") or [u for u in [pick.get("image")] if u], "desc_he": pick.get("desc_he") or "",
                 "link": f"https://ksp.co.il/appkey/{CONFIG.get('ksp_aff', '22544')}/item/{pick['id']}", "sold": ""}
         for k in ("note_he", "note_en"):
             if pick.get(k):
