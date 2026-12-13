@@ -62,7 +62,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 17
+  "2026-12-13": 18
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -130,6 +130,7 @@
   "B0C65V5FGJ": "2026-11-22T06:08:59.423262+00:00",
   "B0C7RG2W9K": "2026-12-09T19:01:57.319986+00:00",
   "B0C8FKKDD3": "2026-12-08T05:01:49.050528+00:00",
+  "B0C9RWN5DH": "2026-12-13T12:16:16.213264+00:00",
   "B0C9S3ZD41": "2026-12-08T16:01:13.440763+00:00",
   "B0CF2DP48G": "2026-12-06T18:30:57.974560+00:00",
   "B0CGD5TGFX": "2026-11-22T11:46:07.988429+00:00",
@@ -1135,7 +1136,7 @@
   "reebok club c double": "2026-12-07T08:31:11.943957+00:00",
   "reebok court advance sneakers": "2026-11-26T07:01:06.810508+00:00",
   "reebok fleece jacket": "2026-12-08T16:01:13.440770+00:00",
-  "reebok hooded puffer jacket": "2026-12-06T17:33:01.026425+00:00",
+  "reebok hooded puffer jacket": "2026-12-13T12:16:16.213271+00:00",
   "reebok royal bb hi": "2026-12-12T17:19:00.364010+00:00",
   "reebok stretch puffer jacket": "2026-12-10T17:48:41.824993+00:00",
   "refrigerator storage box fridge": "2026-11-26T05:46:01.710083+00:00",
@@ -2463,7 +2464,7 @@
  "last_group_at": "2026-12-13T10:48:34.947242+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T09:49:17.487616+00:00",
- "last_post_at": "2026-12-13T12:01:16.501161+00:00",
+ "last_post_at": "2026-12-13T12:16:16.212908+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -3754,15 +3755,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-13-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-13-12",
+   "sid": "focus-brand-fashion-2026-12-13-13",
    "store": "amazon_focus",
    "url": "focus"
   },
@@ -3770,9 +3763,17 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-13-13",
+   "sid": "focus-brand-fashion-2026-12-13-14",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-13-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -3988,6 +3989,7 @@
   "B0C7LK7N4G": "2026-12-06T13:15:54.219666+00:00",
   "B0C7ZBNWL5": "2026-11-22T16:31:06.474029+00:00",
   "B0C9K4FZPF": "2026-12-06T17:33:00.947867+00:00",
+  "B0C9KFZTMS": "2026-12-13T12:16:16.141952+00:00",
   "B0C9SS3W9K": "2026-11-23T07:01:06.786453+00:00",
   "B0C9SXK921": "2026-11-30T16:03:32.557146+00:00",
   "B0CBP8CL71": "2026-12-02T14:20:38.685746+00:00",
@@ -4827,10 +4829,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/air fryer accessories",
   "home-garden/3610841",
-  "aliexpress/packing cubes travel"
+  "aliexpress/packing cubes travel",
+  "pick"
  ],
  "recent_groups": [
   "home-garden",
@@ -4841,17 +4843,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "kitchen",
   "other",
   "other",
   "tech",
   "other",
   "kitchen",
   "home",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "DIY RC Car Model Assemble Kit Mini Teaching Learning STEM Project Science Education Aid Experiment Toys for Kids Children Gifts",
   "Columbia Men's Northern Utilizer II Jacket",
   "5 Spray ABS Portable Shower Head High Pressure Large Flow Spa Filtered Shower Heads with Stop Button Universal Bathroom Nozzle",
   "New Balance Women's Fresh Foam 520 V9 Running Shoes",
@@ -4862,7 +4863,8 @@
   "Crucial BX500 240GB 3D NAND SATA 2.5In Solid State Drive",
   "50/100pcs Disposable Air Fryer Paper Rectangle Kitchen Baking Airfryer Mat Oilproof Micro-wave Barbecue Baking Paper Accessories",
   "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz",
-  "Multifunctional Digital Travel Packing Cube Space Saving Mobile Hard Drive Data Cable Storage Bags Small Objects Organize Pouch"
+  "Multifunctional Digital Travel Packing Cube Space Saving Mobile Hard Drive Data Cable Storage Bags Small Objects Organize Pouch",
+  "Reebok Mens Hooded Puffer Jacket - Lightweight Quilted Winter Coat"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5143,6 +5145,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136760
 }
