@@ -66,7 +66,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 23
+  "2026-12-13": 24
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -214,6 +214,7 @@
   "B0DPLDG17T": "2026-12-06T12:15:56.138200+00:00",
   "B0DQK5FQQY": "2026-12-04T11:15:53.384144+00:00",
   "B0DQV9PZ8S": "2026-11-17T18:01:00.469465+00:00",
+  "B0DSHR829B": "2026-12-13T14:46:33.771492+00:00",
   "B0DWY189WB": "2026-11-19T14:00:59.709483+00:00",
   "B0DXC8K1S5": "2026-12-11T06:46:14.604433+00:00",
   "B0DYDC75Z6": "2026-12-01T10:46:14.872444+00:00",
@@ -755,6 +756,7 @@
   "gamepad wireless gaming controller": "2026-11-30T17:46:41.948301+00:00",
   "gamesir nova lite wireless": "2026-12-11T07:05:45.752137+00:00",
   "gamesir x s mobile": "2026-11-17T12:30:56.593447+00:00",
+  "garmin quick release bracelet": "2026-12-13T14:46:33.771497+00:00",
   "garmin quickfit watch band": "2026-12-11T10:04:10.030524+00:00",
   "geedel rotary cheese grater": "2026-11-22T17:45:47.029419+00:00",
   "geeetech kg in one": "2026-11-27T14:31:00.418093+00:00",
@@ -2224,7 +2226,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 429,
+ "giveaway_last_count": 431,
  "giveaway_last_milestone": 400,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2461,7 +2463,9 @@
   "873481102",
   "5637235696",
   "6240662287",
-  "773502143"
+  "773502143",
+  "616682204",
+  "835511863"
  ],
  "group_idx": 1,
  "group_sent": {
@@ -2480,7 +2484,7 @@
  "last_group_at": "2026-12-13T10:48:34.947242+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T09:49:17.487616+00:00",
- "last_post_at": "2026-12-13T14:17:08.374804+00:00",
+ "last_post_at": "2026-12-13T14:46:33.771099+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2519,7 +2523,7 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 49,
+   "joined": 51,
    "left": 5
   }
  },
@@ -3751,14 +3755,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-13-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-13-14",
@@ -3770,6 +3766,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-13-16",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-13-15",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3942,6 +3946,7 @@
   "B0B1RWJ4QJ": "2026-11-23T18:04:28.402742+00:00",
   "B0B2RM68G2": "2026-11-20T13:01:28.290700+00:00",
   "B0B3HTQ4YT": "2026-11-27T12:31:05.205673+00:00",
+  "B0B3NDRYW8": "2026-12-13T14:46:33.728453+00:00",
   "B0B4H6K6J7": "2026-12-06T09:31:14.956245+00:00",
   "B0B4KSWGWX": "2026-12-09T17:09:32.718816+00:00",
   "B0B69J7QTC": "2026-12-09T19:46:20.320697+00:00",
@@ -4831,10 +4836,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/dog toys",
   "pick",
-  "aliexpress/camping lantern"
+  "aliexpress/camping lantern",
+  "pick"
  ],
  "recent_groups": [
   "home-garden",
@@ -4845,17 +4850,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "fashion",
   "home",
   "fashion",
   "pets",
   "other",
-  "sport"
+  "sport",
+  "fashion"
  ],
  "recent_titles": [
-  "\u05e8\u05d5\u05d1\u05d4 \u05d7\u05d9\u05e6\u05d9\u05dd Nerf Elite 2.0 Shockwave \u05e2\u05dd 30 \u05d7\u05d9\u05e6\u05d9\u05dd, Hasbro",
   "UGREEN Magnetic Car Phone Holder Air Vent Car Phone Stand For Magsafe iPhone 15 14 13 ProMax Xiaomi Samsung Strong Magnet Holder",
   "Crucial BX500 240GB 3D NAND SATA 2.5In Solid State Drive",
   "50/100pcs Disposable Air Fryer Paper Rectangle Kitchen Baking Airfryer Mat Oilproof Micro-wave Barbecue Baking Paper Accessories",
@@ -4866,7 +4870,8 @@
   "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
   "Pet Ball for Dogs Interactive Toys Motion Activate Rolling Ball for Puppy/Small Dogs Automatic Moving Toy USB Rechargeable Toy",
   "\u05e2\u05e8\u05db\u05ea 6 \u05e1\u05db\u05d9\u05e0\u05d9\u05dd Ninja K32006 \u05e2\u05dd \u05de\u05ea\u05e7\u05df \u05d0\u05d7\u05e1\u05d5\u05df \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d5\u05d1\u05e0\u05d4",
-  "Powerful LED Sensor Headlamp USB Rechargeable Headlight Led Head Torch Camping Search Light Head Flashlight for Fishing Lantern"
+  "Powerful LED Sensor Headlamp USB Rechargeable Headlight Led Head Torch Camping Search Light Head Flashlight for Fishing Lantern",
+  "Garmin Quick Release Bracelet 22 mm Suitable for Forerunner 255/265, Venu 2/3, Vivoactive 4, Legacy Hero - Darth Vader/First Avenger"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5147,6 +5152,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136772
+ "since_ali": 1,
+ "tg_offset": 260136774
 }
