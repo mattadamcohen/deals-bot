@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-13T08:33:14.793739+00:00",
+ "generated_at": "2026-12-13T13:25:30.354425+00:00",
  "telegram": {
-  "subscribers": 407,
+  "subscribers": 425,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -53,7 +53,7 @@
    },
    {
     "date": "2026-12-13",
-    "subs": 407
+    "subs": 425
    }
   ],
   "giveaway_entries": 6,
@@ -79,7 +79,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1022,
+  "total": 1001,
   "by_day": [
    [
     "2026-11-14",
@@ -87,7 +87,7 @@
    ],
    [
     "2026-11-15",
-    12
+    10
    ],
    [
     "2026-11-16",
@@ -95,15 +95,15 @@
    ],
    [
     "2026-11-17",
-    26
+    24
    ],
    [
     "2026-11-18",
-    29
+    26
    ],
    [
     "2026-11-19",
-    29
+    28
    ],
    [
     "2026-11-20",
@@ -123,7 +123,7 @@
    ],
    [
     "2026-11-24",
-    42
+    41
    ],
    [
     "2026-11-25",
@@ -131,31 +131,31 @@
    ],
    [
     "2026-11-26",
-    45
+    44
    ],
    [
     "2026-11-27",
-    43
+    42
    ],
    [
     "2026-11-28",
-    21
+    20
    ],
    [
     "2026-11-29",
-    37
+    35
    ],
    [
     "2026-11-30",
-    40
+    37
    ],
    [
     "2026-12-01",
-    41
+    37
    ],
    [
     "2026-12-02",
-    39
+    38
    ],
    [
     "2026-12-03",
@@ -163,15 +163,15 @@
    ],
    [
     "2026-12-04",
-    27
+    26
    ],
    [
     "2026-12-05",
-    23
+    22
    ],
    [
     "2026-12-06",
-    49
+    47
    ],
    [
     "2026-12-07",
@@ -179,7 +179,7 @@
    ],
    [
     "2026-12-08",
-    44
+    43
    ],
    [
     "2026-12-09",
@@ -191,31 +191,31 @@
    ],
    [
     "2026-12-11",
-    42
+    41
    ],
    [
     "2026-12-12",
-    44
+    41
    ],
    [
     "2026-12-13",
-    9
+    19
    ]
   ],
   "by_store": {
-   "aliexpress": 555,
-   "amazon": 432,
+   "aliexpress": 536,
+   "amazon": 430,
    "ksp": 35
   },
   "by_theme": {
-   "tech": 220,
-   "fashion": 171,
-   "other": 169,
-   "home": 151,
-   "kids": 135,
-   "kitchen": 69,
-   "sport": 40,
-   "beauty": 36,
+   "tech": 216,
+   "fashion": 176,
+   "other": 167,
+   "home": 146,
+   "kids": 127,
+   "kitchen": 66,
+   "sport": 37,
+   "beauty": 35,
    "car": 31
   },
   "ships_from_israel": 23,
@@ -223,17 +223,17 @@
  },
  "instagram": {
   "followers": 284,
-  "posts": 108
+  "posts": 109
  },
  "aliexpress": {
-  "items": 61,
-  "sales": 477.06,
-  "commission": 26.74,
+  "items": 62,
+  "sales": 497.89,
+  "commission": 28.19,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 6,
-   "Payment Completed": 55,
+   "Payment Completed": 56,
    "Invalid": 2
   },
   "by_day": [
@@ -320,6 +320,12 @@
     2,
     48.21,
     3.37
+   ],
+   [
+    "2026-12-13",
+    1,
+    20.83,
+    1.45
    ]
   ],
   "orders": [
@@ -763,6 +769,13 @@
     "sale": 11.73,
     "commission": 0.82,
     "title": "Electric Automatic Smart Cat Toy Ball USB Rechargeable Inter"
+   },
+   {
+    "date": "2026-12-13",
+    "status": "Payment Completed",
+    "sale": 20.83,
+    "commission": 1.45,
+    "title": "Soft TPU Bumper Hard Shell For MacBook Pro 14 inch M6/16 inc"
    }
   ]
  },
