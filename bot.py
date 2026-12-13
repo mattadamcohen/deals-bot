@@ -531,11 +531,11 @@ def caption_short(item, title, title_he_name, desc_he):
             r += f" · {esc(str(item['reviews']))} ביקורות"
         lines.append(r)
     if ksp:
-        lines.append(f"{RLM}🇮🇱 KSP: משלוח בארץ או איסוף מסניף, אחריות בישראל")
+        lines.append(f"{RLM}🇮🇱 KSP: משלוח בארץ או איסוף מסניף, כולל אחריות")
     elif il:
-        lines.append(f"{RLM}🇮🇱 <b>נשלח ממחסן בישראל</b>: משלוח מקומי, פטור ממס ובלי עמלות יבוא")
+        lines.append(f"{RLM}🇮🇱 <b>נשלח ממחסן בארץ</b>: משלוח מקומי, פטור ממס ובלי עמלות יבוא")
     else:
-        lines.append(f"{RLM}🇮🇱 " + ("משלוח לארץ, עלות לפי האתר" if ali else "משלוח חינם לישראל בהזמנה מעל $49"))
+        lines.append(f"{RLM}🇮🇱 " + ("משלוח לארץ, עלות לפי האתר" if ali else "משלוח חינם"))
     for k in ("note_he",):
         if item.get(k) and not (il and ("מכס" in item[k] or "ממס" in item[k] or "מחסן" in item[k])):
             lines.append(f"{RLM}{esc(item[k])}")
@@ -1382,7 +1382,7 @@ def finder_request(state, m, test=False):
         if store == "amazon":
             asin, info = p
             url, shop = product_link(asin), "לקנייה באמזון"
-            extra = f"\n{RLM}🚚 משלוח חינם לישראל בהזמנה מעל $49"
+            extra = f"\n{RLM}🚚 משלוח חינם"
         else:
             info = ali_info(p)
             try:
@@ -2129,7 +2129,7 @@ def send_group(state, g, found, test=False):
     if g.get("store_link"):  # a whole AliExpress store (Matt, Dec 12)
         lines.append(f'{R}🛍️ <a href="{esc(g["store_link"])}">{esc(g.get("store_link_he", "לכל המוצרים בחנות"))}</a>')
         lines.append("")
-    lines.append(f"{R}{esc(g.get('footer_he') or '🇮🇱 משלוח חינם לישראל בהזמנה מעל $49')}")
+    lines.append(f"{R}{esc(g.get('footer_he') or '🇮🇱 משלוח חינם')}")
     text = "\n".join(lines)
     if DRY_RUN:
         log("---- DRY RUN group post ----\n" + text)
@@ -2235,7 +2235,7 @@ def manual_reply(state):
         if info.get("was"):
             p += f" במקום <s>{esc(shekels(info['was']).replace('~', ''))}</s>"
         cap = (f"{RLM}{n}. <b>{esc(name)}</b>\n{p}" + (f" · ⭐ {esc(info['rating'])}" if info.get("rating") else "")
-               + (f"\n{RLM}{esc(info['note_he'])}" if info.get("note_he") else f"\n{RLM}🚚 משלוח חינם לישראל בהזמנה מעל $49")
+               + (f"\n{RLM}{esc(info['note_he'])}" if info.get("note_he") else f"\n{RLM}🚚 משלוח חינם")
                + f"\n{RLM}👉 <a href=\"{esc(product_link(asin))}\">לקנייה באמזון</a>")
         r = tg("sendPhoto", chat_id=chat, photo=info["image"], caption=cap, parse_mode="HTML")
         if not r.get("ok"):
