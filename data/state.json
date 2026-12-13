@@ -73,7 +73,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 30
+  "2026-12-13": 31
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -849,6 +849,7 @@
   "jakah professional electricians tool": "2026-11-25T15:01:09.626908+00:00",
   "japan yell gashapon toys": "2026-11-30T17:06:05.857395+00:00",
   "jbl tune c": "2026-12-07T05:31:56.115492+00:00",
+  "jbl wave beam true": "2026-12-13T17:45:50.067668+00:00",
   "jkuoo car jump starter": "2026-11-24T10:15:56.687739+00:00",
   "k mp hd wifi": "2026-11-16T17:46:40.087151+00:00",
   "k mp wifi surveillance": "2026-12-10T09:31:13.216569+00:00",
@@ -2242,7 +2243,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 452,
+ "giveaway_last_count": 453,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2504,7 +2505,9 @@
   "486106187",
   "9179892981",
   "6544488847",
-  "6106955003"
+  "6106955003",
+  "657305547",
+  "1327304703"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -2523,7 +2526,7 @@
  "last_group_at": "2026-12-13T17:18:41.573293+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T16:49:34.011775+00:00",
- "last_post_at": "2026-12-13T17:18:41.572590+00:00",
+ "last_post_at": "2026-12-13T17:45:50.067224+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2562,8 +2565,8 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 74,
-   "left": 7
+   "joined": 76,
+   "left": 8
   }
  },
  "next_category": 12,
@@ -3767,24 +3770,6 @@
  },
  "pick_queue": [
   {
-   "desc_he": "\u05d0\u05d5\u05d6\u05e0\u05d9\u05d5\u05ea \u05d0\u05dc\u05d7\u05d5\u05d8\u05d9\u05d5\u05ea \u05e9\u05dc JBL \u05e2\u05dd \u05e1\u05d9\u05e0\u05d5\u05df \u05e8\u05e2\u05e9\u05d9\u05dd \u05d7\u05db\u05dd, \u05e2\u05de\u05d9\u05d3\u05d5\u05ea \u05dc\u05de\u05d9\u05dd, \u05e1\u05d5\u05dc\u05dc\u05d4 \u05d7\u05d6\u05e7\u05d4 \u05d5\u05e0\u05e8\u05ea\u05d9\u05e7 \u05d8\u05e2\u05d9\u05e0\u05d4 \u05e7\u05d8\u05df",
-   "id": "472903",
-   "image": "https://img.ksp.co.il/item/472903/l_1.jpg",
-   "images": [
-    "https://img.ksp.co.il/item/472903/l_1.jpg",
-    "https://img.ksp.co.il/item/472903/l_8.jpg",
-    "https://img.ksp.co.il/item/472903/l_2.jpg"
-   ],
-   "not_before": "2026-12-13T17:45:00+00:00",
-   "over_cap_ok": true,
-   "price": 169,
-   "sid": "pick-ksp-472903",
-   "store": "ksp",
-   "title": "\u05d0\u05d5\u05d6\u05e0\u05d9\u05d5\u05ea JBL Wave Beam 2 True Wireless, \u05e9\u05d7\u05d5\u05e8",
-   "url": "https://ksp.co.il/web/item/472903",
-   "was": 0
-  },
-  {
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
@@ -4862,6 +4847,7 @@
   "ksp-453663": "2026-12-04T09:00:56.380248+00:00",
   "ksp-460439": "2026-12-09T12:01:11.054069+00:00",
   "ksp-469783": "2026-12-07T14:31:16.705410+00:00",
+  "ksp-472903": "2026-12-13T17:45:49.991522+00:00",
   "ksp-478349": "2026-12-03T10:31:32.158416+00:00",
   "ksp-481314": "2026-12-07T05:01:02.830822+00:00",
   "ksp-488401": "2026-12-02T17:30:50.812559+00:00",
@@ -4883,10 +4869,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/pet water fountain",
   "pick",
-  "fashion/1040658"
+  "fashion/1040658",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -4897,17 +4883,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "sport",
   "fashion",
   "tech",
   "kids",
   "pets",
   "other",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "Reebok Mens Hooded Puffer Jacket - Lightweight Quilted Winter Coat",
   "LED Solar String Lights 300LED 8 Modes Solar Powered Xmas Outdoor Lights Waterproof Starry Christmas Fairy Lights",
   "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
   "Pet Ball for Dogs Interactive Toys Motion Activate Rolling Ball for Puppy/Small Dogs Automatic Moving Toy USB Rechargeable Toy",
@@ -4918,7 +4903,8 @@
   "LEGO Icons 72306 \u05e4\u05dc\u05d9\u05d9\u05e1\u05d8\u05d9\u05d9\u05e9\u05df",
   "3L Stainless Steel Wireless Recharging Sensor Cat Water Fountain Auto Drinking Fountain For Cats Dog Drinker Pet Dispenser Bowl",
   "Calvin Klein Men's Cotton Classics 3-Pack Undershirts",
-  "Amazon Essentials Men's 100% Cotton Flannel Pajama Pants, Relaxed Fit Lounge and Sleep Pant with Elastic Waist, Drawstring"
+  "Amazon Essentials Men's 100% Cotton Flannel Pajama Pants, Relaxed Fit Lounge and Sleep Pant with Elastic Waist, Drawstring",
+  "\u05d0\u05d5\u05d6\u05e0\u05d9\u05d5\u05ea JBL Wave Beam 2 True Wireless, \u05e9\u05d7\u05d5\u05e8"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5199,6 +5185,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
- "tg_offset": 260136799
+ "since_ali": 3,
+ "tg_offset": 260136802
 }
