@@ -59,7 +59,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 12
+  "2026-12-13": 13
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -159,6 +159,7 @@
   "B0D2YC2GGH": "2026-11-16T06:31:23.838493+00:00",
   "B0D3Z563SY": "2026-12-02T14:20:38.753395+00:00",
   "B0D43L83H1": "2026-11-28T15:01:17.892764+00:00",
+  "B0D49LBNGW": "2026-12-13T10:19:57.818723+00:00",
   "B0D5J4S1MZ": "2026-11-19T08:31:27.609404+00:00",
   "B0D5N3T9C7": "2026-12-10T20:16:20.411558+00:00",
   "B0D6V79DLZ": "2026-11-22T16:31:06.510433+00:00",
@@ -619,7 +620,7 @@
   "crock-pot electric lunch box": "2026-11-18T10:05:20.234985+00:00",
   "cross border stand up": "2026-11-28T18:31:04.289100+00:00",
   "crossgun jet turbo king": "2026-11-28T20:19:41.827584+00:00",
-  "crucial bx gb d": "2026-12-12T19:31:14.858521+00:00",
+  "crucial bx gb d": "2026-12-13T10:19:57.818727+00:00",
   "crucial x tb portable": "2026-12-01T08:01:22.584233+00:00",
   "crunchy skin dreamy macaron": "2026-11-18T10:31:16.036445+00:00",
   "cuisinart acaciafusion set of": "2026-12-12T10:04:11.852490+00:00",
@@ -1403,7 +1404,6 @@
   "8775276959:2026-12-11": 1
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-08-11",
   "focus-kitchen-and-home-2026-12-08-16",
   "focus-kitchen-and-home-2026-12-08-21",
   "focus-kitchen-and-home-2026-12-09-11",
@@ -1462,7 +1462,8 @@
   "focus-men-s-brand-fashion-2026-12-12-12",
   "focus-men-s-brand-fashion-2026-12-12-18",
   "focus-men-s-brand-fashion-2026-12-12-21",
-  "focus-men-s-brand-fashion-2026-12-13-11"
+  "focus-men-s-brand-fashion-2026-12-13-11",
+  "focus-men-s-brand-fashion-2026-12-13-12"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2208,7 +2209,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 412,
+ "giveaway_last_count": 413,
  "giveaway_last_milestone": 400,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2426,14 +2427,15 @@
   "641329612",
   "6807746991",
   "881485316",
-  "828500251"
+  "828500251",
+  "296638142"
  ],
- "group_idx": 5,
+ "group_idx": 6,
  "group_sent": {
   "2026-12-12": 2
  },
  "group_tries": {
-  "2026-12-10": 1
+  "2026-12-13": 1
  },
  "ksp_cat_done": [
   "kspcat-13289-magnets",
@@ -2445,7 +2447,7 @@
  "last_group_at": "2026-12-12T17:19:00.364804+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T09:49:17.487616+00:00",
- "last_post_at": "2026-12-13T10:01:14.776043+00:00",
+ "last_post_at": "2026-12-13T10:19:57.818559+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2484,7 +2486,7 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 30,
+   "joined": 31,
    "left": 3
   }
  },
@@ -3678,30 +3680,6 @@
  },
  "pick_queue": [
   {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-13-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-13-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-13-10",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "desc_he": "\u05d0\u05d5\u05d6\u05e0\u05d9\u05d5\u05ea \u05d0\u05dc\u05d7\u05d5\u05d8\u05d9\u05d5\u05ea \u05e9\u05dc JBL \u05e2\u05dd \u05e1\u05d9\u05e0\u05d5\u05df \u05e8\u05e2\u05e9\u05d9\u05dd \u05d7\u05db\u05dd, \u05e2\u05de\u05d9\u05d3\u05d5\u05ea \u05dc\u05de\u05d9\u05dd, \u05e1\u05d5\u05dc\u05dc\u05d4 \u05d7\u05d6\u05e7\u05d4 \u05d5\u05e0\u05e8\u05ea\u05d9\u05e7 \u05d8\u05e2\u05d9\u05e0\u05d4 \u05e7\u05d8\u05df",
    "id": "472903",
    "image": "https://img.ksp.co.il/item/472903/l_1.jpg",
@@ -3742,6 +3720,41 @@
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-13-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "desc_he": "\u05d3\u05d2\u05dd \u05d4\u05e2\u05ea\u05e7 \u05de\u05e4\u05d5\u05e8\u05d8 \u05e9\u05dc \u05e7\u05d5\u05e0\u05e1\u05d5\u05dc\u05ea \u05d4\u05e4\u05dc\u05d9\u05d9\u05e1\u05d8\u05d9\u05d9\u05e9\u05df \u05d4\u05de\u05e7\u05d5\u05e8\u05d9\u05ea \u05e2\u05dd \u05e9\u05dc\u05d8, 1,911 \u05d7\u05dc\u05e7\u05d9\u05dd. \u05e0\u05d5\u05e1\u05d8\u05dc\u05d2\u05d9\u05d4 \u05d8\u05d4\u05d5\u05e8\u05d4 \u05dc\u05d2\u05d9\u05dc\u05d0\u05d9 18+",
+   "id": "516018",
+   "image": "https://img.ksp.co.il/item/516018/l_1.jpg",
+   "images": [
+    "https://img.ksp.co.il/item/516018/l_1.jpg",
+    "https://img.ksp.co.il/item/516018/l_2.jpg",
+    "https://img.ksp.co.il/item/516018/l_3.jpg"
+   ],
+   "not_before": "2026-12-13T15:30:00+00:00",
+   "note_he": "\u2705 \u05d9\u05d1\u05d5\u05d0\u05df \u05e8\u05e9\u05de\u05d9",
+   "over_cap_ok": true,
+   "price": 549,
+   "sid": "pick-ksp-516018",
+   "store": "ksp",
+   "title": "LEGO Icons 72306 \u05e4\u05dc\u05d9\u05d9\u05e1\u05d8\u05d9\u05d9\u05e9\u05df",
+   "url": "https://ksp.co.il/web/item/516018",
+   "was": 629
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-13-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-13-12",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3826,6 +3839,7 @@
   "B07HRRL5CD": "2026-12-08T08:13:23.867138+00:00",
   "B07KFFVGZD": "2026-12-08T19:01:13.352452+00:00",
   "B07KWSNTQR": "2026-11-24T12:02:22.351155+00:00",
+  "B07L3NWHL6": "2026-12-13T10:19:57.777433+00:00",
   "B07L6Y2SGL": "2026-12-07T16:05:40.529942+00:00",
   "B07PBXXNCY": "2026-11-15T05:02:05.967654+00:00",
   "B07PRJJ7DT": "2026-12-07T16:05:40.638671+00:00",
@@ -4791,10 +4805,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kitchen gadgets",
   "pick",
   "pick",
-  "aliexpress/phone holder car"
+  "aliexpress/phone holder car",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -4805,17 +4819,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "other",
   "fashion",
   "kitchen",
   "other",
   "other",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Main Side Brush Mop Hepa Filter Dust Bag Cleaning Rolling Brush Roborock S7 Maxv Ultra S7 Pro Ultra Robot Vacuum Accessories",
   "Nike Women's Trail Running Shoes",
   "Stainless Steel Orange,Citru Peeler,Simple Lemon Peeler,Creative Cutter,Orange Peeler Tool With Handle,Restaurant Kitchen Gadget",
   "SANDISK 128GB Phone Drive for iPhone, USB-C & Lightning Dual Connectors",
@@ -4826,7 +4839,8 @@
   "Rattan Bread Proofing Basket Bread Basket Oval Rattan Wicker Dough Fermentation Sourdough Banneton",
   "New Balance Women's 574 Core Sneaker",
   "\u05e8\u05d5\u05d1\u05d4 \u05d7\u05d9\u05e6\u05d9\u05dd Nerf Elite 2.0 Shockwave \u05e2\u05dd 30 \u05d7\u05d9\u05e6\u05d9\u05dd, Hasbro",
-  "UGREEN Magnetic Car Phone Holder Air Vent Car Phone Stand For Magsafe iPhone 15 14 13 ProMax Xiaomi Samsung Strong Magnet Holder"
+  "UGREEN Magnetic Car Phone Holder Air Vent Car Phone Stand For Magsafe iPhone 15 14 13 ProMax Xiaomi Samsung Strong Magnet Holder",
+  "Crucial BX500 240GB 3D NAND SATA 2.5In Solid State Drive"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5075,6 +5089,7 @@
   "pick-ksp-510801",
   "pick-ksp-512873",
   "pick-ksp-515724",
+  "pick-ksp-516018",
   "pick-ksp-516379",
   "pick-ksp-518812",
   "pick-ksp-519027",
@@ -5106,6 +5121,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136751
+ "since_ali": 1,
+ "tg_offset": 260136752
 }
