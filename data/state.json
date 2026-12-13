@@ -9,6 +9,7 @@
   "dog toys": "2026-12-13T13:16:22.793604+00:00",
   "espresso accessories": "2026-12-11T20:19:39.736075+00:00",
   "external ssd": "2026-12-12T19:06:12.286530+00:00",
+  "gaming mouse wireless": "2026-12-13T19:45:57.780261+00:00",
   "kids camera": "2026-12-12T10:46:12.390931+00:00",
   "kids gift toy": "2026-12-11T13:46:39.857085+00:00",
   "kids science experiment kit": "2026-12-13T06:31:11.280405+00:00",
@@ -76,7 +77,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 35
+  "2026-12-13": 36
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -478,6 +479,7 @@
   "asics gel-contend running shoes": "2026-12-12T17:19:00.277648+00:00",
   "asometech w gan usb": "2026-12-02T16:30:54.471360+00:00",
   "astroai windshield cleaner tool": "2026-11-25T19:30:54.777020+00:00",
+  "atk f v v": "2026-12-13T19:46:00.731203+00:00",
   "attack shark x pro": "2026-11-22T14:46:21.775462+00:00",
   "automatic cat fountain stainless": "2026-11-22T13:15:44.563158+00:00",
   "automatic electric fruit peeler": "2026-11-20T10:30:48.899396+00:00",
@@ -2252,7 +2254,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 465,
+ "giveaway_last_count": 467,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2528,7 +2530,9 @@
   "6417152251",
   "646216773",
   "446985351",
-  "761154770"
+  "761154770",
+  "1851160247",
+  "8442142463"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -2547,7 +2551,7 @@
  "last_group_at": "2026-12-13T17:18:41.573293+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T16:49:34.011775+00:00",
- "last_post_at": "2026-12-13T19:30:52.491289+00:00",
+ "last_post_at": "2026-12-13T19:46:00.730954+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2588,7 +2592,7 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 88,
+   "joined": 90,
    "left": 8
   }
  },
@@ -4682,6 +4686,7 @@
   "ali-1005010759403816": "2026-12-01T11:15:59.896175+00:00",
   "ali-1005010759513552": "2026-12-12T13:46:58.985512+00:00",
   "ali-1005010759523552": "2026-11-25T19:15:50.022043+00:00",
+  "ali-1005010759671024": "2026-12-13T19:46:00.622015+00:00",
   "ali-1005011574489164": "2026-11-23T17:46:19.947172+00:00",
   "ali-1005011587245434": "2026-11-25T11:01:03.546583+00:00",
   "ali-1005011587378082": "2026-12-12T05:31:02.911891+00:00",
@@ -4903,10 +4908,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "fashion/1040658",
   "pick",
   "aliexpress/magnetic building tiles",
-  "pick"
+  "pick",
+  "aliexpress/gaming mouse wireless"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -4917,17 +4922,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "kids",
   "pets",
   "other",
   "fashion",
   "other",
   "kids",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Pet Ball for Dogs Interactive Toys Motion Activate Rolling Ball for Puppy/Small Dogs Automatic Moving Toy USB Rechargeable Toy",
   "\u05e2\u05e8\u05db\u05ea 6 \u05e1\u05db\u05d9\u05e0\u05d9\u05dd Ninja K32006 \u05e2\u05dd \u05de\u05ea\u05e7\u05df \u05d0\u05d7\u05e1\u05d5\u05df \u05d5\u05de\u05e9\u05d7\u05d9\u05d6 \u05de\u05d5\u05d1\u05e0\u05d4",
   "Powerful LED Sensor Headlamp USB Rechargeable Headlight Led Head Torch Camping Search Light Head Flashlight for Fishing Lantern",
   "Garmin Quick Release Bracelet 22 mm Suitable for Forerunner 255/265, Venu 2/3, Vivoactive 4, Legacy Hero - Darth Vader/First Avenger",
@@ -4938,7 +4942,8 @@
   "Amazon Essentials Men's 100% Cotton Flannel Pajama Pants, Relaxed Fit Lounge and Sleep Pant with Elastic Waist, Drawstring",
   "\u05d0\u05d5\u05d6\u05e0\u05d9\u05d5\u05ea JBL Wave Beam 2 True Wireless, \u05e9\u05d7\u05d5\u05e8",
   "Mini Magnetic Tile Toys, with a Metal Box for Easy Portability, Magnetic Building Blocks That Can Be Played with Anywhere, Conve",
-  "Tommy Hilfiger Women\u2019s Windbreaker Jacket, Lightweight Hooded"
+  "Tommy Hilfiger Women\u2019s Windbreaker Jacket, Lightweight Hooded",
+  "ATK F1 V2/V3 Tri Mode Wireless Mouse PAW3395 PAW3950 8000Hz Lightweight Gaming Mouse for PC CS Valorant Esports ATK F1V2 F1V3"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5219,6 +5224,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136814
+ "since_ali": 0,
+ "tg_offset": 260136816
 }
