@@ -5864,6 +5864,68 @@
       "store_link_he": "לכל הכוסות בחנות Disney Drinkware House",
       "footer_he": "🇮🇱 משלוח חינם",
       "not_before": "2026-12-12T15:00:00+00:00"
+    },
+    {
+      "sid": "mgroup-1213-winter-men",
+      "name": "Men's winter layers",
+      "emoji": "🧥",
+      "title_he": "חם ומעוצב לחורף: פליזים וקפוצ׳ונים של מותגים",
+      "sub_he": "Under Armour, Columbia, Reebok ו-Tommy Hilfiger לגברים",
+      "asins": [
+        "B0FXNWQYCR",
+        "B07KCDP5PN",
+        "B0GD2LL7DR",
+        "B0H9VKQLBT"
+      ],
+      "names_he": {
+        "B0FXNWQYCR": "Under Armour פליז רבע רוכסן לגברים",
+        "B07KCDP5PN": "Columbia Hart Mountain II פליז חצי רוכסן לגברים",
+        "B0GD2LL7DR": "Reebok קפוצ׳ון רוכסן עם בטנת שרפה לגברים",
+        "B0H9VKQLBT": "Tommy Hilfiger חולצת אוקספורד מכופתרת לגברים"
+      },
+      "not_before": "2099-01-01T00:00:00+00:00"
+    },
+    {
+      "sid": "mgroup-1213-sneakers-men",
+      "name": "Men's sneakers",
+      "emoji": "👟",
+      "title_he": "סניקרס של מותגים במחירי מבצע",
+      "sub_he": "New Balance, adidas, PUMA ו-Cole Haan לגברים",
+      "asins": [
+        "B0F4GT1J6W",
+        "B0FWBDLL6K",
+        "B0FT393H2J",
+        "B0D32K3FKS",
+        "B0CDZ88Z4B"
+      ],
+      "names_he": {
+        "B0F4GT1J6W": "New Balance 515 סניקרס לגברים",
+        "B0FWBDLL6K": "adidas Lite Racer Adapt 8.0 לגברים",
+        "B0FT393H2J": "adidas Runfalcon 6 נעלי ריצה לגברים",
+        "B0D32K3FKS": "PUMA Voltaic Evo נעלי אימון לגברים",
+        "B0CDZ88Z4B": "Cole Haan Grand Atlantic סניקרס לגברים"
+      },
+      "not_before": "2099-01-01T00:00:00+00:00"
+    },
+    {
+      "sid": "mgroup-1213-casual-men",
+      "name": "Men's casual and basics",
+      "emoji": "🛍️",
+      "title_he": "משלימים את הארון: סניקרס, תחתונים וגרביים",
+      "sub_he": "Cole Haan, Nike ו-Calvin Klein לגברים",
+      "asins": [
+        "B0D1DYBRLN",
+        "B097J3YNRB",
+        "B0F84JF8V8",
+        "B0GX7SGSRG"
+      ],
+      "names_he": {
+        "B0D1DYBRLN": "Cole Haan Grand Crosscourt סניקרס לגברים",
+        "B097J3YNRB": "Nike SB Heritage Vulc סניקרס לגברים",
+        "B0F84JF8V8": "Nike תחתוני בוקסר לגברים, 3 יחידות",
+        "B0GX7SGSRG": "Calvin Klein גרבי ספורט לגברים, 5 זוגות"
+      },
+      "not_before": "2099-01-01T00:00:00+00:00"
     }
   ],
   "boost": {

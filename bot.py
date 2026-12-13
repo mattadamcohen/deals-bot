@@ -2254,6 +2254,8 @@ def manual_group_post(state, test=False):
     for g in CONFIG.get("manual_groups", []):
         if g["sid"] in done or (not test and g.get("not_before", "") > now().isoformat()):
             continue
+        if test and arg("keyword") and arg("keyword") not in g["sid"]:  # preview one group by sid
+            continue
         found = []
         if g.get("ali_ids"):  # AliExpress items by product id, with optional hand-written Hebrew names
             sys.path.insert(0, str(ROOT / "tools"))
@@ -2291,6 +2293,8 @@ def manual_group_post(state, test=False):
                 continue
             if not info.get("discount") and discount_pct(info):
                 info["discount"] = f"{discount_pct(info)}%"
+            if g.get("names_he", {}).get(asin):
+                info["name_he"] = g["names_he"][asin]
             found.append((asin, info))
         if len(found) < 2:
             log(f"Manual group {g['sid']}: only {len(found)} items ok, will retry")
