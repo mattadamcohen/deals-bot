@@ -2677,7 +2677,7 @@ def campaign_post(state, mode=None):
                         tg("sendMessage", chat_id=str(CONFIG.get("owner_chat_id")), text=f"📝 Campaign PREVIEW ({c['sid']}), not posted:")
                     campaign_set_send(c, items, text, str(CONFIG.get("owner_chat_id")))
                 elif campaign_set_send(c, items, text, TG_CHAT):
-                    sent.append(slot)
+                    sent.extend(k for k in [f"{slot[:10]}-{h}" for h in c.get("hours", []) if h <= int(slot[11:])] + [slot] if k not in sent)  # earlier missed slots that day count as done
                     state["campaign_sent"][c["sid"]] = sent[-60:]
                     state.setdefault("campaign_last", {})[c["sid"]] = now().isoformat()
                     state["last_post_at"] = now().isoformat()
@@ -2697,7 +2697,7 @@ def campaign_post(state, mode=None):
                 campaign_send(c, info, campaign_caption(c, info, n), str(CONFIG.get("owner_chat_id")))
             continue
         if campaign_send(c, info, text, TG_CHAT):
-            sent.append(slot)
+            sent.extend(k for k in [f"{slot[:10]}-{h}" for h in c.get("hours", []) if h <= int(slot[11:])] + [slot] if k not in sent)  # earlier missed slots that day count as done
             state["campaign_sent"][c["sid"]] = sent[-60:]
             state.setdefault("campaign_last", {})[c["sid"]] = now().isoformat()
             state["last_post_at"] = now().isoformat()
