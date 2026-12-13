@@ -2559,7 +2559,7 @@ def campaign_caption(c, info, n):
 
 def campaign_send(c, info, text, chat):
     api = f"https://api.telegram.org/bot{TG_TOKEN}"
-    imgs = c.get("images") or info.get("images") or []
+    imgs = c.get("images") or info.get("gallery") or info.get("images") or []
     photos = [ph for ph in (square_photo(u) for u in imgs[:c.get("photos", 2)]) if ph]
     video = None
     for vurl in list(dict.fromkeys([c.get("video")] + (info.get("videos") or []) + [info.get("video")])):
@@ -2577,6 +2577,61 @@ def campaign_send(c, info, text, chat):
     media[0].update(caption=text, parse_mode="HTML")
     r = requests.post(f"{api}/sendMediaGroup", data={"chat_id": chat, "media": json.dumps(media), "disable_notification": "false"},
                       files=files, timeout=180)
+    log(f"campaign {c['sid']} -> {chat}: {r.status_code} {r.text[:120]}")
+    return [m["message_id"] for m in r.json()["result"]] if r.ok else None
+
+
+def campaign_set(state, c, n):
+    """Multi-item campaign (c["items"], c["sets"]): live data for set n, or None if any item can't ship / has no price."""
+    sets = c.get("sets") or [list(range(len(c["items"])))]
+    out = []
+    for i in sets[n % len(sets)]:
+        it = c["items"][i]
+        info = campaign_product(state, {"asin": it["asin"]}) or {}
+        if not info.get("price") or info.get("shipping") == "no":
+            log(f"campaign {c['sid']}: skipping {it['asin']} (no price or doesn't ship)")
+            continue
+        out.append((it, info))
+    return out
+
+
+def campaign_set_caption(c, items):
+    lines = []
+    for line in c.get("caption_he") or []:
+        if line == "{items}":
+            for it, info in items:
+                price = shekels(info["price"]).replace("~", "")
+                was = shekels(info["was"]).replace("~", "") if info.get("was") else ""
+                lines.append(f"{RLM}{it['name_he']}")
+                lines.append(f"{RLM}💰 <b>{esc(price)}</b>" + (f" במקום <s>{esc(was)}</s>" if was else "")
+                             + f' · <a href="{esc(it["link"])}">לקנייה</a>')
+                lines.append("")
+            continue
+        lines.append((RLM + line) if line else "")
+    return "\n".join(lines).strip()
+
+
+def campaign_set_send(c, items, text, chat):
+    api = f"https://api.telegram.org/bot{TG_TOKEN}"
+    photos = [ph for ph in (square_photo((info.get("gallery") or info.get("images") or [None])[0]) for _, info in items) if ph]
+    video = None
+    for _, info in items[:2]:
+        for v in info.get("videos") or []:
+            video = fetch_video(v)
+            if video:
+                break
+        if video:
+            break
+    log(f"campaign {c['sid']}: {len(items)} items, {len(photos)} photos, video {'yes' if video else 'no'}, {len(text)} chars")
+    if not photos:
+        return None
+    files = {f"p{i}": (f"p{i}.jpg", ph, "image/jpeg") for i, ph in enumerate(photos)}
+    media = [{"type": "photo", "media": f"attach://p{i}"} for i in range(len(photos))]
+    if video and c.get("video", True):
+        files["v0"] = ("v0.mp4", video, "video/mp4")
+        media.insert(1, {"type": "video", "media": "attach://v0", "supports_streaming": True})
+    media[0].update(caption=text[:1024], parse_mode="HTML")
+    r = requests.post(f"{api}/sendMediaGroup", data={"chat_id": chat, "media": json.dumps(media)}, files=files, timeout=240)
     log(f"campaign {c['sid']} -> {chat}: {r.status_code} {r.text[:120]}")
     return [m["message_id"] for m in r.json()["result"]] if r.ok else None
 
@@ -2609,9 +2664,31 @@ def campaign_post(state, mode=None):
             last = state.get("campaign_last", {}).get(c["sid"])
             if last and (now() - datetime.fromisoformat(last)).total_seconds() < 3 * 3600:
                 continue
+        if c.get("items"):
+            nsets = len(c.get("sets") or [0])
+            for n in (range(nsets) if mode == "test" else [len(sent)]):
+                items = campaign_set(state, c, n)
+                if len(items) < 2:
+                    log(f"campaign {c['sid']}: set {n} has fewer than 2 shippable items, skipping")
+                    continue
+                text = campaign_set_caption(c, items)
+                if mode == "test":
+                    if n == 0:
+                        tg("sendMessage", chat_id=str(CONFIG.get("owner_chat_id")), text=f"📝 Campaign PREVIEW ({c['sid']}), not posted:")
+                    campaign_set_send(c, items, text, str(CONFIG.get("owner_chat_id")))
+                elif campaign_set_send(c, items, text, TG_CHAT):
+                    sent.append(slot)
+                    state["campaign_sent"][c["sid"]] = sent[-60:]
+                    state.setdefault("campaign_last", {})[c["sid"]] = now().isoformat()
+                    state["last_post_at"] = now().isoformat()
+                    return True
+            continue
         info = campaign_product(state, c)
         if not info or not info.get("price"):
             log(f"campaign {c['sid']}: no product data (Amazon unreachable?)")
+            continue
+        if info.get("shipping") == "no":
+            log(f"campaign {c['sid']}: no longer ships to Israel, skipping")
             continue
         text = campaign_caption(c, info, len(sent))
         if mode == "test":
