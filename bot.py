@@ -2780,6 +2780,30 @@ def main():
         ksp_cat_post(state, test=True)
         save_state(state)
         return
+    if arg("store") == "fashion-find":  # candidates for Matt's group posts: branded, <= $75, free shipping to Israel, 4.3+
+        amz = amazon_israel(state)
+        qs = [q.strip() for q in (arg("keyword") or "").split("|") if q.strip()]
+        seen = set()
+        for q in qs:
+            brand = q.split(" women")[0].split(" men")[0]
+            try:
+                res = amz.search_all(q, require_any=[brand.split()[0]], max_usd=75)[:4]
+            except Exception as e:
+                log(f"FIND {q}: search failed {e}")
+                continue
+            for asin, _ in res:
+                if asin in seen:
+                    continue
+                seen.add(asin)
+                info = amz.product(asin)
+                ok = info.get("price") and info.get("shipping") == "free" and money(info["price"]) <= 75 \
+                    and float(info.get("rating") or 0) >= 4.3
+                if ok:
+                    posted = "posted" if asin in state.get("posted", {}) else ""
+                    log(f"FIND {asin} | {info['price']} | was {info.get('was')} | {info.get('discount')} | {info.get('rating')} ({info.get('reviews')}) | {posted} | {info['title'][:90]}")
+                time.sleep(1)
+        save_state(state)
+        return
     if arg("store") == "asin-check":  # ship-to-Israel check for a list of ASINs (keyword = comma list)
         for a in [x.strip() for x in arg("keyword").split(",") if x.strip()]:
             info = campaign_product(state, {"asin": a}) or {}
