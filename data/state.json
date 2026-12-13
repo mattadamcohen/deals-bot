@@ -44,7 +44,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 5
+  "2026-12-13": 6
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -175,6 +175,7 @@
   "B0DJWTCSML": "2026-11-30T16:03:32.711934+00:00",
   "B0DK4BMP6Y": "2026-12-02T15:46:07.882535+00:00",
   "B0DK4QPTDL": "2026-12-09T13:01:07.431766+00:00",
+  "B0DK69LY2D": "2026-12-13T06:46:19.905869+00:00",
   "B0DKNZTJGF": "2026-12-12T15:19:45.950129+00:00",
   "B0DKP41HGB": "2026-12-06T13:01:09.308413+00:00",
   "B0DM6DBNBZ": "2026-12-07T10:31:17.333658+00:00",
@@ -579,6 +580,7 @@
   "columbia labyrinth loop ii": "2026-12-06T17:33:01.184328+00:00",
   "columbia men s glennaker": "2026-12-11T11:31:15.897792+00:00",
   "columbia men s hart": "2026-12-08T19:01:13.388723+00:00",
+  "columbia northern utilizer ii": "2026-12-13T06:46:19.905873+00:00",
   "columbia park sherpa pullover": "2026-12-08T13:01:13.729834+00:00",
   "columbia pfg bonehead lea": "2026-12-02T15:46:07.882543+00:00",
   "columbia pfg castback non": "2026-11-26T19:01:03.236953+00:00",
@@ -2408,7 +2410,7 @@
  "last_group_at": "2026-12-12T17:19:00.364804+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T19:05:53.448728+00:00",
- "last_post_at": "2026-12-13T06:31:15.791956+00:00",
+ "last_post_at": "2026-12-13T06:46:19.905579+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -3640,14 +3642,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-12-22",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-13-8",
    "store": "amazon_focus",
    "url": "focus"
@@ -3882,6 +3876,7 @@
   "B0CL7L523F": "2026-11-24T13:34:08.616792+00:00",
   "B0CLGNYKFR": "2026-12-02T09:49:13.282820+00:00",
   "B0CLQDBRD2": "2026-11-26T06:01:06.240917+00:00",
+  "B0CLQT1SFZ": "2026-12-13T06:46:19.853382+00:00",
   "B0CLQY452C": "2026-12-07T06:31:15.661770+00:00",
   "B0CLQY615S": "2026-12-03T11:46:10.081781+00:00",
   "B0CLR7G8MK": "2026-11-27T06:31:14.399238+00:00",
@@ -4691,10 +4686,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/vegetable peeler",
   "pick",
-  "aliexpress/kids science experiment kit"
+  "aliexpress/kids science experiment kit",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -4705,17 +4700,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "beauty",
   "home",
   "kitchen",
   "tech",
   "fashion",
   "kitchen",
   "tech",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "Carhartt Men's Loose Fit Heavyweight Short-Sleeve Pocket T-Shirt",
   "1pc Car Storage Felt Box For Dark Gray Anti Slip Storage Tools Towels Car Accessories Universal Foldable High-Quality Felt Box",
   "USB 3.0 External HDD Case 5 Gbps 2.5\" Inch Transparent Hard Disk Case Hard Drive Enclosure SATA HDD SSD Storage Shell For Laptop",
   "Crucial BX500 240GB 3D NAND SATA 2.5-Inch Internal SSD, up to 540MB/s - CT240BX500SSD1, Solid State Drive",
@@ -4726,7 +4720,8 @@
   "Nike Women's Trail Running Shoes",
   "Stainless Steel Orange,Citru Peeler,Simple Lemon Peeler,Creative Cutter,Orange Peeler Tool With Handle,Restaurant Kitchen Gadget",
   "SANDISK 128GB Phone Drive for iPhone, USB-C & Lightning Dual Connectors",
-  "DIY RC Car Model Assemble Kit Mini Teaching Learning STEM Project Science Education Aid Experiment Toys for Kids Children Gifts"
+  "DIY RC Car Model Assemble Kit Mini Teaching Learning STEM Project Science Education Aid Experiment Toys for Kids Children Gifts",
+  "Columbia Men's Northern Utilizer II Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5003,6 +4998,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136738
 }
