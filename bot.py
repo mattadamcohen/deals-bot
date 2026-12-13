@@ -2630,7 +2630,7 @@ def campaign_set_send(c, items, text, chat):
     if video and c.get("video", True):
         files["v0"] = ("v0.mp4", video, "video/mp4")
         media.insert(1, {"type": "video", "media": "attach://v0", "supports_streaming": True})
-    media[0].update(caption=text[:1024], parse_mode="HTML")
+    media[0].update(caption=text, parse_mode="HTML")  # Telegram counts the visible text (1024), not tags or link targets
     r = requests.post(f"{api}/sendMediaGroup", data={"chat_id": chat, "media": json.dumps(media)}, files=files, timeout=240)
     log(f"campaign {c['sid']} -> {chat}: {r.status_code} {r.text[:120]}")
     return [m["message_id"] for m in r.json()["result"]] if r.ok else None
