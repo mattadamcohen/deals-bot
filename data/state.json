@@ -15,6 +15,7 @@
   "milk frother": "2026-12-12T15:46:06.571521+00:00",
   "mini projector": "2026-12-12T16:31:00.329607+00:00",
   "motion sensor night light": "2026-12-12T07:46:23.291515+00:00",
+  "packing cubes travel": "2026-12-13T11:30:53.344481+00:00",
   "phone holder car": "2026-12-13T09:49:27.411912+00:00",
   "plush toy": "2026-12-12T08:45:56.784436+00:00",
   "portable fan": "2026-12-12T20:15:54.171038+00:00",
@@ -60,7 +61,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-13": 16
+  "2026-12-13": 17
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -977,6 +978,7 @@
   "mr multifunctional nail clippers": "2026-12-04T13:45:46.618747+00:00",
   "multi purpose convenient foldable": "2026-12-03T20:02:10.813362+00:00",
   "multifunction wireless charger stand": "2026-12-04T05:31:19.940766+00:00",
+  "multifunctional digital travel packing": "2026-12-13T11:30:57.100642+00:00",
   "multifunctional foldable camping cooler": "2026-11-21T15:30:50.781999+00:00",
   "multifunctional vegetable cutter slicer": "2026-11-17T10:31:40.721471+00:00",
   "music boxing machine for": "2026-11-19T05:30:57.619746+00:00",
@@ -2214,7 +2216,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 416,
+ "giveaway_last_count": 418,
  "giveaway_last_milestone": 400,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2436,7 +2438,9 @@
   "296638142",
   "8705160906",
   "682802174",
-  "8711565954"
+  "8711565954",
+  "446311445",
+  "499195606"
  ],
  "group_idx": 1,
  "group_sent": {
@@ -2455,7 +2459,7 @@
  "last_group_at": "2026-12-13T10:48:34.947242+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T09:49:17.487616+00:00",
- "last_post_at": "2026-12-13T11:16:54.974578+00:00",
+ "last_post_at": "2026-12-13T11:30:57.100500+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -2494,7 +2498,7 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 34,
+   "joined": 36,
    "left": 3
   }
  },
@@ -4451,6 +4455,7 @@
   "ali-1005008660075975": "2026-11-26T14:31:20.731662+00:00",
   "ali-1005008660089924": "2026-12-05T20:17:17.754168+00:00",
   "ali-1005008660141760": "2026-11-22T17:02:02.015534+00:00",
+  "ali-1005008660353405": "2026-12-13T11:30:57.028725+00:00",
   "ali-1005008678152252": "2026-11-22T20:45:46.294994+00:00",
   "ali-1005008704761553": "2026-11-17T09:30:53.351970+00:00",
   "ali-1005008743381509": "2026-12-02T09:01:01.958346+00:00",
@@ -4818,10 +4823,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/phone holder car",
   "pick",
   "aliexpress/air fryer accessories",
-  "home-garden/3610841"
+  "home-garden/3610841",
+  "aliexpress/packing cubes travel"
  ],
  "recent_groups": [
   "home-garden",
@@ -4832,17 +4837,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "fashion",
   "kitchen",
   "other",
   "other",
   "tech",
   "other",
   "kitchen",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "SANDISK 128GB Phone Drive for iPhone, USB-C & Lightning Dual Connectors",
   "DIY RC Car Model Assemble Kit Mini Teaching Learning STEM Project Science Education Aid Experiment Toys for Kids Children Gifts",
   "Columbia Men's Northern Utilizer II Jacket",
   "5 Spray ABS Portable Shower Head High Pressure Large Flow Spa Filtered Shower Heads with Stop Button Universal Bathroom Nozzle",
@@ -4853,7 +4857,8 @@
   "UGREEN Magnetic Car Phone Holder Air Vent Car Phone Stand For Magsafe iPhone 15 14 13 ProMax Xiaomi Samsung Strong Magnet Holder",
   "Crucial BX500 240GB 3D NAND SATA 2.5In Solid State Drive",
   "50/100pcs Disposable Air Fryer Paper Rectangle Kitchen Baking Airfryer Mat Oilproof Micro-wave Barbecue Baking Paper Accessories",
-  "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz"
+  "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz",
+  "Multifunctional Digital Travel Packing Cube Space Saving Mobile Hard Drive Data Cable Storage Bags Small Objects Organize Pouch"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5134,6 +5139,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136755
+ "since_ali": 0,
+ "tg_offset": 260136757
 }
