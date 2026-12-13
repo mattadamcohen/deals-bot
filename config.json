@@ -5163,6 +5163,25 @@
       "not_before": "2026-12-13T13:30:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-ksp-286991"
+    },
+    {
+      "store": "ksp",
+      "id": "516018",
+      "url": "https://ksp.co.il/web/item/516018",
+      "title": "LEGO Icons 72306 פלייסטיישן",
+      "price": 549,
+      "was": 629,
+      "desc_he": "דגם העתק מפורט של קונסולת הפלייסטיישן המקורית עם שלט, 1,911 חלקים. נוסטלגיה טהורה לגילאי 18+",
+      "note_he": "✅ יבואן רשמי",
+      "image": "https://img.ksp.co.il/item/516018/l_1.jpg",
+      "images": [
+        "https://img.ksp.co.il/item/516018/l_1.jpg",
+        "https://img.ksp.co.il/item/516018/l_2.jpg",
+        "https://img.ksp.co.il/item/516018/l_3.jpg"
+      ],
+      "not_before": "2026-12-13T15:30:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ksp-516018"
     }
   ],
   "giftbox_alternate": true,
