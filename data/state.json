@@ -2255,7 +2255,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 480,
+ "giveaway_last_count": 484,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2547,7 +2547,12 @@
   "8038699830",
   "1894230637",
   "6017384621",
-  "1153837649"
+  "1153837649",
+  "1021590705",
+  "5235818742",
+  "1108548851",
+  "679260654",
+  "961155210"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -2607,8 +2612,8 @@
    "left": 8
   },
   "2026-12-13": {
-   "joined": 104,
-   "left": 9
+   "joined": 109,
+   "left": 10
   }
  },
  "next_category": 12,
@@ -5233,5 +5238,5 @@
   "shot-1121-8"
  ],
  "since_ali": 1,
- "tg_offset": 260136831
+ "tg_offset": 260136837
 }
