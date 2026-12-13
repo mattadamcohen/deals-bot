@@ -230,6 +230,8 @@ def main():
     (DIST / "CNAME").write_text(DOMAIN + "\n")
     shutil.copy(ROOT / "assets" / "ilamazondeals-logo.png", DIST / "logo.png")
     write_extras(built)
+    for f in (SITE / "static").glob("*"):  # files served as-is at the site root (e.g. Google Search Console verification)
+        shutil.copy(f, DIST / f.name)
     if (ROOT / "data" / "site_img").exists():  # photos kept from Telegram (KSP), served from our own domain
         shutil.copytree(ROOT / "data" / "site_img", DIST / "img")
     print(f"site: {len(pub)} deals, rate {rate}, -> {DIST}")
