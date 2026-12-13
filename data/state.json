@@ -15,6 +15,7 @@
   "plush toy": "2026-12-12T08:45:56.784436+00:00",
   "portable fan": "2026-12-12T20:15:54.171038+00:00",
   "power bank": "2026-12-11T14:31:04.245422+00:00",
+  "robot vacuum cleaner": "2026-12-13T05:01:30.962867+00:00",
   "smart watch": "2026-12-12T05:30:59.125446+00:00",
   "tool bag": "2026-12-12T06:00:55.936382+00:00",
   "toy storage organizer": "2026-12-12T13:46:55.038479+00:00",
@@ -41,7 +42,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-12": 37
+  "2026-12-13": 1
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -908,6 +909,7 @@
   "magnetic train toy for": "2026-11-19T15:01:01.313672+00:00",
   "mah mah camping fan": "2026-12-01T06:15:49.399149+00:00",
   "mai g hardwire kit": "2026-11-16T15:31:30.641719+00:00",
+  "main side brush mop": "2026-12-13T05:01:38.196488+00:00",
   "makita ddf v lithium": "2026-11-28T20:01:23.739167+00:00",
   "makita dtd v brushless": "2026-11-25T12:31:06.296884+00:00",
   "makita dtw v brushless": "2026-11-25T11:01:03.594817+00:00",
@@ -2394,7 +2396,7 @@
  "last_group_at": "2026-12-12T17:19:00.364804+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-12T19:05:53.448728+00:00",
- "last_post_at": "2026-12-12T20:46:02.004140+00:00",
+ "last_post_at": "2026-12-13T05:01:38.196272+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware"
@@ -4121,6 +4123,7 @@
   "ali-1005006110203447": "2026-11-30T06:30:59.887379+00:00",
   "ali-1005006134380779": "2026-11-26T19:46:00.159654+00:00",
   "ali-1005006140253884": "2026-12-10T11:31:35.907207+00:00",
+  "ali-1005006153924382": "2026-12-13T05:01:38.084582+00:00",
   "ali-1005006160172696": "2026-12-08T14:06:15.312065+00:00",
   "ali-1005006178386492": "2026-11-30T14:46:04.832331+00:00",
   "ali-1005006212936185": "2026-11-25T07:30:49.469284+00:00",
@@ -4680,10 +4683,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "beauty",
   "aliexpress/portable fan",
-  "pick"
+  "pick",
+  "aliexpress/robot vacuum cleaner"
  ],
  "recent_groups": [
   "kitchen",
@@ -4694,17 +4697,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "car",
   "tech",
   "tech",
   "beauty",
   "home",
-  "kitchen"
+  "kitchen",
+  "tech"
  ],
  "recent_titles": [
-  "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black",
   "Hagon PRO Disposable Rain Ponchos for Adults, Hooded Poncho, Family 5 Pack",
   "Wireless Milk Foamer Coffee Whisk Mixer Electric Blender Egg Beater Mini Frother Handle Stirrer Cappuccino Maker Cooking Tools",
   "Govee 100ft RGBIC LED Strip Lights, Work with Alexa and Google Assistant",
@@ -4715,7 +4717,8 @@
   "Crucial BX500 240GB 3D NAND SATA 2.5-Inch Internal SSD, up to 540MB/s - CT240BX500SSD1, Solid State Drive",
   "Summer Fridays Lip Butter Balm - Moisturizing Lip Gloss for Instant Shine + Sheer Color - With Nourishing Shea Butter - Everyday Makeup + Skin Care Summer Essentials - Vegan - Pink Sugar (.5 Oz)",
   "KINSCOTER Multifunctional Electric Fan Circulator Wireless Portable Home Quiet Ventilator Desktop Wall Ceiling Fan Air Cooler",
-  "imarku 16\" Magnetic Knife Strip, Dark Wood Wall Mount Knife Holder"
+  "imarku 16\" Magnetic Knife Strip, Dark Wood Wall Mount Knife Holder",
+  "Main Side Brush Mop Hepa Filter Dust Bag Cleaning Rolling Brush Roborock S7 Maxv Ultra S7 Pro Ultra Robot Vacuum Accessories"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -4992,6 +4995,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136733
 }
