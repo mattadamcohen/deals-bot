@@ -1708,7 +1708,9 @@ def giveaway_reminder(state, test=False):
         me = tg("getMe").get("result", {}).get("username", "")
         kb = json.dumps({"inline_keyboard": [[{"text": "🎁 להשתתף", "url": f"https://t.me/{me}?start=giveaway"}]]})
         n = channel_count()
-        text = "\n".join(l.replace("{n}", str(n)).replace("{left}", str(max(0, g["goal"] - n))) for l in r["text_he"])
+        reg = f"https://t.me/{me}?start=giveaway"
+        text = "\n".join(l.replace("{n}", str(n)).replace("{left}", str(max(0, g["goal"] - n))).replace("{reg}", reg)
+                         for l in r["text_he"])
         chat = str(CONFIG.get("owner_chat_id")) if test else TG_CHAT
         res = tg("sendMessage", chat_id=chat, parse_mode="HTML", reply_markup=kb, disable_web_page_preview="true", text=text)
         log(f"Giveaway reminder {r['sid']}{' (test to Matt)' if test else ''}: {str(res)[:120]}")
