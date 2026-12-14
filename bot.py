@@ -2531,6 +2531,12 @@ def post_due(state):
         if ready and since >= 10:
             log(f"Daily post limit reached, but {len(ready)} of Matt's picks are waiting: posting one")
             return True
+        # Matt, Dec 14: going over the daily number is fine, about +5-7, so scheduled focus slots
+        # (brand fashion, kitchen, tech...) still go out instead of waiting for tomorrow
+        focus = [x for x in state.get("pick_queue", []) if x.get("focus") and x.get("not_before", "") <= nowi]
+        if focus and since >= 12 and state["day_counts"].get(today, 0) < per_day + CONFIG.get("post_overflow", 7):
+            log(f"Daily post limit reached, {len(focus)} focus slots waiting: posting one (overflow)")
+            return True
         log("Daily post limit reached")
         return False
     # Pace by schedule, not by a fixed gap: the trigger only fires every ~15 minutes, so a fixed gap
