@@ -30,6 +30,7 @@
   "portable fan": "2026-12-12T20:15:54.171038+00:00",
   "power bank": "2026-12-11T14:31:04.245422+00:00",
   "ps5 accessories": "2026-12-13T15:15:47.416378+00:00",
+  "reusable zip lock bags": "2026-12-14T09:46:07.751752+00:00",
   "robot vacuum cleaner": "2026-12-13T05:01:30.962867+00:00",
   "shower head high pressure": "2026-12-13T07:05:37.366814+00:00",
   "smart watch": "2026-12-12T05:30:59.125446+00:00",
@@ -90,7 +91,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 11
+  "2026-12-14": 12
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1199,6 +1200,7 @@
   "remote control air mouse": "2026-11-23T12:30:54.387393+00:00",
   "replacement for samsung tv": "2026-11-17T15:04:45.301786+00:00",
   "retevis walkie talkie pmr": "2026-12-04T10:46:27.288118+00:00",
+  "reusable food storage bags": "2026-12-14T09:46:17.978709+00:00",
   "revasri golf laser rangefinder": "2026-12-05T19:15:52.319513+00:00",
   "rice washer strainer bowl": "2026-11-26T17:45:56.827419+00:00",
   "rolling laptop tripod stand": "2026-11-16T16:31:05.157723+00:00",
@@ -2276,7 +2278,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 507,
+ "giveaway_last_count": 508,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2601,7 +2603,8 @@
   "6560401482",
   "1541842499",
   "480263806",
-  "5742283318"
+  "5742283318",
+  "9154835678"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -2620,7 +2623,7 @@
  "last_group_at": "2026-12-13T17:18:41.573293+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T09:20:37.918559+00:00",
+ "last_post_at": "2026-12-14T09:46:17.978429+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2666,7 +2669,7 @@
    "left": 10
   },
   "2026-12-14": {
-   "joined": 23,
+   "joined": 24,
    "left": 4
   }
  },
@@ -3846,14 +3849,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-14-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-14-11",
@@ -3865,6 +3860,22 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-14-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-14-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-14-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4569,6 +4580,7 @@
   "ali-1005008406502228": "2026-11-21T13:01:04.710827+00:00",
   "ali-1005008468364631": "2026-11-28T18:15:52.608058+00:00",
   "ali-1005008557135956": "2026-11-19T09:30:56.820289+00:00",
+  "ali-1005008569232127": "2026-12-14T09:46:17.891314+00:00",
   "ali-1005008570592245": "2026-11-30T12:45:59.677719+00:00",
   "ali-1005008586076773": "2026-12-11T05:01:26.120075+00:00",
   "ali-1005008599770638": "2026-11-23T05:30:55.579772+00:00",
@@ -4961,10 +4973,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/squishy set",
   "pick",
   "aliexpress/QOOVI",
-  "toys-and-games/166092011"
+  "toys-and-games/166092011",
+  "aliexpress/reusable zip lock bags"
  ],
  "recent_groups": [
   "videogames",
@@ -4975,17 +4987,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "home",
   "fashion",
   "kids",
   "other",
   "tech",
-  "kids"
+  "kids",
+  "kitchen"
  ],
  "recent_titles": [
-  "ATK F1 V2/V3 Tri Mode Wireless Mouse PAW3395 PAW3950 8000Hz Lightweight Gaming Mouse for PC CS Valorant Esports ATK F1V2 F1V3",
   "PUMA Men's Tazon 6 Cross Training Shoes",
   "Dancing Cactus 120 Song Speaker Talking Usb Battery Voice Repeat Plush Cactu Dancer Toy Talk Plushie Stuffed Toys For Kids Gift",
   "imarku Magnetic Knife Holder for Wall - 16 Inch Acacia Wood Magnetic Knife Strip with Powerful Magnet, Knife Magnetic Strip for Kitchen Utensil Organizer with 4 Hooks, Dark Gray",
@@ -4996,7 +5007,8 @@
   "Cute Bubble Blowing Bun Squishy Set Soft Stress Relief Squeeze Ball With Steamer Case Kawaii Steamed Bun Shape Decompression Bun",
   "Skechers Women's Go Walk Flex Grand Entry",
   "QOOVI Magnetic Car Phone Holder Dashboard Cellphone Stand Air Vent Magnet 360\u00b0Rotating GPS Mount for iPhone 16 15 Xiaomi Samsung",
-  "MAGNA-TILES microMAGS 26-Piece Travel Magnetic Construction Set \u2013 Bold Colors, The Original Magnetic Building Brand"
+  "MAGNA-TILES microMAGS 26-Piece Travel Magnetic Construction Set \u2013 Bold Colors, The Original Magnetic Building Brand",
+  "Reusable Food Storage Bags Silicone Stand Up Zip Shut Bag Leakproof Containers Cup Fresh Bag Fresh Wrap Ziplock Multifunction"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5277,6 +5289,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136868
+ "since_ali": 0,
+ "tg_offset": 260136869
 }
