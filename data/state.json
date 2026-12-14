@@ -5,6 +5,7 @@
   "air fryer accessories": "2026-12-13T11:00:58.277452+00:00",
   "backpack": "2026-12-12T09:45:52.853334+00:00",
   "camping lantern": "2026-12-13T14:17:00.309113+00:00",
+  "car seat gap organizer": "2026-12-14T10:45:45.898007+00:00",
   "car trunk organizer": "2026-12-12T18:20:16.595034+00:00",
   "cat toys": "2026-12-12T06:46:00.293626+00:00",
   "dog toys": "2026-12-13T13:16:22.793604+00:00",
@@ -92,7 +93,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 14
+  "2026-12-14": 15
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -586,6 +587,7 @@
   "car dvr dash cam": "2026-11-18T08:31:39.245349+00:00",
   "car mirror radio multimedia": "2026-11-20T19:00:59.482341+00:00",
   "car scratch remover and": "2026-12-06T05:01:48.235410+00:00",
+  "car seat gap filler": "2026-12-14T10:45:49.956278+00:00",
   "car seat headrest adjustable": "2026-11-28T14:44:01.005776+00:00",
   "car trunk storage bag": "2026-12-01T19:30:57.642329+00:00",
   "car vacuum cleaner pa": "2026-11-26T15:15:54.674647+00:00",
@@ -2631,7 +2633,7 @@
  "last_group_at": "2026-12-14T10:18:54.119427+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T10:31:22.163628+00:00",
+ "last_post_at": "2026-12-14T10:45:49.956041+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3858,22 +3860,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-14-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-14-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-14-11",
@@ -4638,6 +4624,7 @@
   "ali-1005008993557730": "2026-11-24T14:30:56.320963+00:00",
   "ali-1005009012821000": "2026-11-26T07:45:46.413200+00:00",
   "ali-1005009023785106": "2026-12-11T18:46:03.973182+00:00",
+  "ali-1005009045143799": "2026-12-14T10:45:49.929348+00:00",
   "ali-1005009070126028": "2026-11-25T10:31:31.646083+00:00",
   "ali-1005009077776416": "2026-12-06T19:31:02.240129+00:00",
   "ali-1005009093236884": "2026-12-02T07:01:12.727459+00:00",
@@ -5004,10 +4991,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/QOOVI",
   "toys-and-games/166092011",
-  "aliexpress/reusable zip lock bags"
+  "aliexpress/reusable zip lock bags",
+  "aliexpress/car seat gap organizer"
  ],
  "recent_groups": [
   "videogames",
@@ -5018,17 +5005,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "fashion",
   "kids",
   "other",
   "tech",
   "kids",
-  "kitchen"
+  "kitchen",
+  "fashion"
  ],
  "recent_titles": [
-  "PUMA Men's Tazon 6 Cross Training Shoes",
   "Dancing Cactus 120 Song Speaker Talking Usb Battery Voice Repeat Plush Cactu Dancer Toy Talk Plushie Stuffed Toys For Kids Gift",
   "imarku Magnetic Knife Holder for Wall - 16 Inch Acacia Wood Magnetic Knife Strip with Powerful Magnet, Knife Magnetic Strip for Kitchen Utensil Organizer with 4 Hooks, Dark Gray",
   "ATTACK SHARK L80PRO Wireless Gaming Headset 2.4G/BT/Wired Ultra-Light 40mm Drivers Low Latency Headphone for PC PS5 Switch Xbox",
@@ -5039,7 +5025,8 @@
   "Skechers Women's Go Walk Flex Grand Entry",
   "QOOVI Magnetic Car Phone Holder Dashboard Cellphone Stand Air Vent Magnet 360\u00b0Rotating GPS Mount for iPhone 16 15 Xiaomi Samsung",
   "MAGNA-TILES microMAGS 26-Piece Travel Magnetic Construction Set \u2013 Bold Colors, The Original Magnetic Building Brand",
-  "Reusable Food Storage Bags Silicone Stand Up Zip Shut Bag Leakproof Containers Cup Fresh Bag Fresh Wrap Ziplock Multifunction"
+  "Reusable Food Storage Bags Silicone Stand Up Zip Shut Bag Leakproof Containers Cup Fresh Bag Fresh Wrap Ziplock Multifunction",
+  "2Pcs Car Seat Gap Filler Seat Crevice Storage Box Bag Between Seats Console Organizer Decoration Interior Auto Accessories"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
