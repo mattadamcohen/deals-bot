@@ -98,7 +98,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 17
+  "2026-12-14": 18
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -125,6 +125,7 @@
   "B07YXMPW1M": "2026-12-14T07:16:20.918965+00:00",
   "B081JXF75T": "2026-12-09T07:01:25.333631+00:00",
   "B0846KM4RB": "2026-12-14T06:31:41.619780+00:00",
+  "B084TM98QR": "2026-12-14T12:16:44.297634+00:00",
   "B089FH359Q": "2026-12-02T18:16:53.947573+00:00",
   "B089GYBVSF": "2026-12-03T20:31:01.336686+00:00",
   "B08HGTC7B1": "2026-12-01T12:46:25.527859+00:00",
@@ -702,6 +703,7 @@
   "dewalt wireless brushless high-power": "2026-11-29T20:31:02.589218+00:00",
   "dickies loose fit double": "2026-12-08T07:06:18.233712+00:00",
   "dickies original work pants": "2026-12-10T13:16:28.373863+00:00",
+  "dickies relaxed fit straight-leg": "2026-12-14T12:16:44.297640+00:00",
   "diesel double down silicone": "2026-11-30T09:01:02.054858+00:00",
   "digital camera p vedio": "2026-11-25T14:30:58.408646+00:00",
   "digital camera photography instant": "2026-11-18T07:30:53.023442+00:00",
@@ -2643,7 +2645,7 @@
  "last_group_at": "2026-12-14T10:18:54.119427+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T12:01:12.687326+00:00",
+ "last_post_at": "2026-12-14T12:16:44.297255+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3872,15 +3874,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-14-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-14-12",
+   "sid": "focus-brand-fashion-2026-12-14-13",
    "store": "amazon_focus",
    "url": "focus"
   },
@@ -3888,9 +3882,17 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-14-13",
+   "sid": "focus-brand-fashion-2026-12-14-14",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-14-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -3899,6 +3901,7 @@
   "B000820YAQ": "2026-12-07T16:05:40.739137+00:00",
   "B000CBSNKQ": "2026-11-22T19:34:12.037819+00:00",
   "B000GAYQJ0": "2026-11-20T12:04:43.929256+00:00",
+  "B000N8TJNS": "2026-12-14T12:16:44.260341+00:00",
   "B000OR2RNM": "2026-11-15T06:33:10.959018+00:00",
   "B0018QTTG6": "2026-12-09T07:16:10.381759+00:00",
   "B002G9UD96": "2026-12-12T05:01:52.396406+00:00",
@@ -4995,10 +4998,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/reusable zip lock bags",
   "aliexpress/car seat gap organizer",
   "pick",
-  "aliexpress/solar garden lights"
+  "aliexpress/solar garden lights",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -5009,17 +5012,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kids",
   "other",
   "tech",
   "kids",
   "kitchen",
   "fashion",
   "tech",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "ATTACK SHARK L80PRO Wireless Gaming Headset 2.4G/BT/Wired Ultra-Light 40mm Drivers Low Latency Headphone for PC PS5 Switch Xbox",
   "Nautica Men's Quarter-Zip Sweater",
   "Bedroom Galaxy Projector Night Light HD Image Star Projector 13 Film Discs Kids Planetarium Projector 360\u00b0 Rotation Galaxy Light",
   "Under Armour Women's Rival Fleece Hoodie",
@@ -5030,7 +5032,8 @@
   "Reusable Food Storage Bags Silicone Stand Up Zip Shut Bag Leakproof Containers Cup Fresh Bag Fresh Wrap Ziplock Multifunction",
   "2Pcs Car Seat Gap Filler Seat Crevice Storage Box Bag Between Seats Console Organizer Decoration Interior Auto Accessories",
   "Samsung 860 EVO 500GB 2.5 Inch SATA III Internal SSD (MZ-76E500B/AM)",
-  "Powerful Outdoor Solar LED Street Light Waterproof Solar Lamp Garden Yard Pathway Wall Decoration External Lighting Fixture"
+  "Powerful Outdoor Solar LED Street Light Waterproof Solar Lamp Garden Yard Pathway Wall Decoration External Lighting Fixture",
+  "Dickies Men's Relaxed Fit Straight-leg Duck Carpenter Jean"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5311,6 +5314,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136874
 }
