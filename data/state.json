@@ -119,7 +119,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 34
+  "2026-12-14": 35
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -2353,7 +2353,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 543,
+ "giveaway_last_count": 548,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2727,7 +2727,12 @@
   "586180202",
   "1398619054",
   "5504538555",
-  "379984178"
+  "379984178",
+  "7703778619",
+  "429859301",
+  "171178238",
+  "5954269352",
+  "603531635"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -2739,14 +2744,15 @@
  "ksp_cat_done": [
   "kspcat-13289-magnets",
   "kspcat-8451-pharm-clearance",
-  "kspcat-lego"
+  "kspcat-lego",
+  "kspcat-philips-1214"
  ],
  "last_bundle_day": "2026-11-29",
  "last_coupon_day": "2026-12-13",
  "last_group_at": "2026-12-14T17:18:58.584080+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T19:16:27.421535+00:00",
+ "last_post_at": "2026-12-14T19:30:53.211233+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2796,7 +2802,7 @@
    "left": 10
   },
   "2026-12-14": {
-   "joined": 60,
+   "joined": 65,
    "left": 5
   }
  },
@@ -4031,6 +4037,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-14-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-14-20",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5486,5 +5500,5 @@
   "shot-1121-8"
  ],
  "since_ali": 1,
- "tg_offset": 260136914
+ "tg_offset": 260136919
 }
