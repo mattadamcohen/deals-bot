@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B01KWHW2CE",
-  "title": "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
-  "title_he": "טומי הילפיגר ז'קט פליסה פולארי קלאסי רוכסן לגברים",
-  "price": "$47.99",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "8,159",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2362,
-  "image": "https://m.media-amazon.com/images/I/81rETb9793L._AC_SL1500_.jpg",
-  "variant": 268,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2362,
-   2363
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/be56f7d5-8e7a-48fd-9de6-c16fb429c76a/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-13T13:01:25.320109+00:00"
- },
- {
   "asin": "ali-1005013278003048",
   "title": "Pet Ball for Dogs Interactive Toys Motion Activate Rolling Ball for Puppy/Small Dogs Automatic Moving Toy USB Rechargeable Toy",
   "title_he": "כדור חיות מחמד לכלבים צעצועים אינטראקטיביים תנועה הפעלת כדור גלגול לגורים/כלבים קטנים צעצוע נע אוטומטי צעצוע USB נטען",
@@ -1193,5 +1163,35 @@
   "category_en": "Top brands",
   "category_he": "מותגים מובילים",
   "posted_at": "2026-12-14T08:30:54.970095+00:00"
+ },
+ {
+  "asin": "B0CX4RLCXW",
+  "title": "MAGNA-TILES microMAGS 26-Piece Travel Magnetic Construction Set – Bold Colors, The Original Magnetic Building Brand",
+  "title_he": "MAGNA-TILES microMAGS 26 חלקים סט בנייה מגנטי לנסיעות - צבעים נועזים, מותג הבנייה המגנטי המקורי",
+  "price": "$19.50",
+  "was": "",
+  "discount": "",
+  "rating": "4.8",
+  "reviews": "3,859",
+  "rank": 14,
+  "source": "bestsellers",
+  "message_id": 2449,
+  "image": "https://m.media-amazon.com/images/I/71FIJWtTIbL._AC_SL1500_.jpg",
+  "variant": 430,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2449,
+   2450
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/1f5ee2d0-f7bd-4b38-8f45-992aca474ac3/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "toys-and-games/166092011",
+  "category_en": "Building Toys",
+  "category_he": "צעצועי הרכבה",
+  "posted_at": "2026-12-14T09:20:37.916625+00:00"
  }
 ]
