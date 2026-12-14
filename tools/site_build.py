@@ -120,6 +120,21 @@ def shekel(price, rate):
     return v if "₪" in str(price) else round(v * rate)
 
 
+def product_extra(d):
+    """True extra fields for Google (Dec 14): a description and the brand when we know it.
+    No shipping, returns or ratings: we're not the seller and the ratings belong to the store."""
+    out = {"description": (d.get("title_en") or d.get("title_he") or "")[:300]}
+    try:
+        sys.path.insert(0, str(ROOT / "tools"))
+        import ig_promo
+        b = ig_promo.brand_of(d)
+        if b:
+            out["brand"] = {"@type": "Brand", "name": b}
+    except Exception:
+        pass
+    return out
+
+
 def static_card(d, rate):
     store = {"amazon": "<i>a</i> Amazon", "ksp": "KSP"}.get(d["store"], "AliExpress")
     now, was = shekel(d["price"], rate), shekel(d.get("was"), rate) if d.get("was") else 0
@@ -150,7 +165,7 @@ def seo_blocks(deals, rate, built):
     items = []
     for n, d in enumerate(top, 1):
         items.append({"@type": "ListItem", "position": n, "item": {
-            "@type": "Product", "name": (d.get("title_he") or d.get("title_en") or "")[:150], "image": d["img"],
+            "@type": "Product", **product_extra(d), "name": (d.get("title_he") or d.get("title_en") or "")[:150], "image": d["img"],
             "offers": {"@type": "Offer", "price": str(shekel(d["price"], rate)), "priceCurrency": "ILS",
                        "availability": "https://schema.org/InStock", "url": d["link"],
                        "seller": {"@type": "Organization", "name": {"amazon": "Amazon", "ksp": "KSP"}.get(d["store"], "AliExpress")}}}})
@@ -203,7 +218,7 @@ def list_page(path, name, title, intro, ds, rate, css, nav):
     prices = sorted(shekel(d["price"], rate) for d in ds)
     desc = f"{len(ds)} דילים פעילים: {name}, החל מ-₪{prices[0]:,}. {intro}"[:300]
     items = [{"@type": "ListItem", "position": n, "item": {
-        "@type": "Product", "name": (d.get("title_he") or d.get("title_en") or "")[:150], "image": d["img"],
+        "@type": "Product", **product_extra(d), "name": (d.get("title_he") or d.get("title_en") or "")[:150], "image": d["img"],
         "offers": {"@type": "Offer", "price": str(shekel(d["price"], rate)), "priceCurrency": "ILS",
                    "availability": "https://schema.org/InStock", "url": d["link"]}}} for n, d in enumerate(ds[:60], 1)]
     ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": title, "url": url, "itemListElement": items},
