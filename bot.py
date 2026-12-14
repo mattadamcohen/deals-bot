@@ -1650,8 +1650,9 @@ def giveaway_launch_text(n, g):
             "רוצים סיכוי גדול יותר? הזמינו חברים!\n"
             "👥 כל חבר שמצטרף דרך הקישור האישי שלכם = עוד כרטיס (עד 11 כרטיסים)\n\n"
             f"📊 כרגע: <b>{n}/{g['goal']}</b>\n"
-            f"🗓️ ההגרלה כשנגיע ל-{g['goal']}, ולכל המאוחר ב-{g['draw'][8:10]}.{g['draw'][5:7]}\n"
-            "👇 לחצו לקבלת הקישור האישי שלכם")
+            + (f"🗓️ ההגרלה ב-{g['draw'][8:10]}.{g['draw'][5:7]} ב-{g.get('draw_hour', 12)}:00, רק בין מי שלחץ \"להשתתף\"\n"
+               if g.get("date_only") else f"🗓️ ההגרלה כשנגיע ל-{g['goal']}, ולכל המאוחר ב-{g['draw'][8:10]}.{g['draw'][5:7]}\n")
+            + "👇 לחצו לקבלת הקישור האישי שלכם")
 
 
 def giveaway_launch(state, test=False):
@@ -1695,6 +1696,27 @@ def giveaway_progress(state):
             "שתפו את הקישור האישי שלכם (שלחו לבוט \"סטטוס\")"))
 
 
+def giveaway_reminder(state, test=False):
+    """Config giveaway["reminders"]: [{sid, at (UTC ISO), text_he: [lines]}] posted once with the "להשתתף" button (Matt, Dec 14)."""
+    g = giveaway_cfg()
+    if not g:
+        return
+    done = state.setdefault("giveaway_reminders_done", [])
+    for r in g.get("reminders", []):
+        if r["sid"] in done or (not test and r.get("at", "9") > now().isoformat()):
+            continue
+        me = tg("getMe").get("result", {}).get("username", "")
+        kb = json.dumps({"inline_keyboard": [[{"text": "🎁 להשתתף", "url": f"https://t.me/{me}?start=giveaway"}]]})
+        n = channel_count()
+        text = "\n".join(l.replace("{n}", str(n)).replace("{left}", str(max(0, g["goal"] - n))) for l in r["text_he"])
+        chat = str(CONFIG.get("owner_chat_id")) if test else TG_CHAT
+        res = tg("sendMessage", chat_id=chat, parse_mode="HTML", reply_markup=kb, disable_web_page_preview="true", text=text)
+        log(f"Giveaway reminder {r['sid']}{' (test to Matt)' if test else ''}: {str(res)[:120]}")
+        if res.get("ok") and not test:
+            done.append(r["sid"])
+        return
+
+
 def giveaway_draw(state):
     """On draw day (from 12:00), pick a random entrant who is still in the channel and announce."""
     g = giveaway_cfg()
@@ -1702,7 +1724,7 @@ def giveaway_draw(state):
         return
     now_il = israel_now()
     subs = channel_count() if g.get("goal") else 0
-    goal_hit = bool(g.get("goal")) and subs >= g["goal"]
+    goal_hit = bool(g.get("goal")) and subs >= g["goal"] and not g.get("date_only")  # Matt, Dec 14: draw on the date only
     if not goal_hit and (now_il.date().isoformat() < g["draw"] or now_il.hour < g.get("draw_hour", 12)):
         return
     ent = state.get("giveaway_entries", {})
@@ -2723,6 +2745,10 @@ def main():
     state = load_state()
     inbox(state)
     giveaway_progress(state)
+    if arg("store") == "gwreminder-test":
+        giveaway_reminder(state, test=True)
+        return
+    giveaway_reminder(state)
     giveaway_draw(state)
     if arg("store") == "manual-reply":
         manual_reply(state)
