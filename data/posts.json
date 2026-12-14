@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B09BDGQYW5",
-  "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz",
-  "title_he": "קופסת אוכל חשמלית Crock-Pot, מחמם אוכל נייד, סומק ורוד, 20 אונקיות",
-  "price": "$32.92",
-  "was": "$39.99",
-  "discount": "18%",
-  "rating": "4.6",
-  "reviews": "14,179",
-  "rank": 7,
-  "source": "bestsellers",
-  "message_id": 2353,
-  "image": "https://m.media-amazon.com/images/I/71JqPgwUuIL._AC_SL1500_.jpg",
-  "variant": 28,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2353,
-   2354
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d50c38be-a984-4bb6-a18a-66607e78624e/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "home-garden/3610841",
-  "category_en": "Home Storage & Organization",
-  "category_he": "אחסון וסידור לבית",
-  "posted_at": "2026-12-13T11:16:54.972169+00:00"
- },
- {
   "asin": "ali-1005008660353405",
   "title": "Multifunctional Digital Travel Packing Cube Space Saving Mobile Hard Drive Data Cable Storage Bags Small Objects Organize Pouch",
   "title_he": "אריזת נסיעות דיגיטלית רב תכליתית קוביית חיסכון בחלל כונן קשיח נייד שקיות אחסון כבל נתונים חפצים קטנים ארגן פאוץ",
@@ -1193,5 +1163,35 @@
   "category_en": "Home decor",
   "category_he": "עיצוב הבית",
   "posted_at": "2026-12-14T06:45:48.243564+00:00"
+ },
+ {
+  "asin": "B0FXNS71HM",
+  "title": "Under Armour Women's Rival Fleece Hoodie",
+  "title_he": "קפוצ'ון יריבת פליסה אנדר ארמור לנשים",
+  "price": "$36.00",
+  "was": "$60.00",
+  "discount": "40%",
+  "rating": "4.7",
+  "reviews": "991",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2434,
+  "image": "https://m.media-amazon.com/images/I/41UoCCoNYML._AC_SL1000_.jpg",
+  "variant": 43,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2434,
+   2435
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/59509e6c-0848-412c-a15b-1386b4441ba5/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-14T07:16:20.916656+00:00"
  }
 ]
