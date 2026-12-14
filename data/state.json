@@ -98,7 +98,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 18
+  "2026-12-14": 19
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -893,6 +893,7 @@
   "jbl wave beam true": "2026-12-13T17:45:50.067668+00:00",
   "jkuoo car jump starter": "2026-11-24T10:15:56.687739+00:00",
   "k mp hd wifi": "2026-11-16T17:46:40.087151+00:00",
+  "k mp wifi home": "2026-12-14T12:31:42.740107+00:00",
   "k mp wifi surveillance": "2026-12-10T09:31:13.216569+00:00",
   "k poe ip camera": "2026-11-22T10:16:11.061535+00:00",
   "k qhd portable monitor": "2026-11-19T17:00:55.581029+00:00",
@@ -2295,7 +2296,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 513,
+ "giveaway_last_count": 515,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2626,7 +2627,9 @@
   "570277696",
   "431850691",
   "6053604049",
-  "551566243"
+  "551566243",
+  "117980417",
+  "6169814534"
  ],
  "group_idx": 3,
  "group_sent": {
@@ -2645,7 +2648,7 @@
  "last_group_at": "2026-12-14T10:18:54.119427+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T12:16:44.297255+00:00",
+ "last_post_at": "2026-12-14T12:31:42.739614+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2692,7 +2695,7 @@
    "left": 10
   },
   "2026-12-14": {
-   "joined": 29,
+   "joined": 31,
    "left": 4
   }
  },
@@ -3885,14 +3888,6 @@
    "sid": "focus-brand-fashion-2026-12-14-14",
    "store": "amazon_focus",
    "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-14-14",
-   "store": "ali_coupon",
-   "url": "coupon"
   }
  ],
  "posted": {
@@ -4691,6 +4686,7 @@
   "ali-1005009812219099": "2026-12-01T07:34:05.182504+00:00",
   "ali-1005009870602905": "2026-11-25T06:30:59.209764+00:00",
   "ali-1005009874248401": "2026-12-14T11:31:06.196822+00:00",
+  "ali-1005009888110787": "2026-12-14T12:31:42.664125+00:00",
   "ali-1005009888234857": "2026-12-03T12:46:39.624944+00:00",
   "ali-1005009926440797": "2026-12-09T15:32:44.090831+00:00",
   "ali-1005009937260935": "2026-11-20T11:31:01.224284+00:00",
@@ -4998,9 +4994,9 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/car seat gap organizer",
   "pick",
   "aliexpress/solar garden lights",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -5012,17 +5008,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "kids",
   "kitchen",
   "fashion",
   "tech",
   "home",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "Nautica Men's Quarter-Zip Sweater",
   "Bedroom Galaxy Projector Night Light HD Image Star Projector 13 Film Discs Kids Planetarium Projector 360\u00b0 Rotation Galaxy Light",
   "Under Armour Women's Rival Fleece Hoodie",
   "Cute Bubble Blowing Bun Squishy Set Soft Stress Relief Squeeze Ball With Steamer Case Kawaii Steamed Bun Shape Decompression Bun",
@@ -5033,7 +5028,8 @@
   "2Pcs Car Seat Gap Filler Seat Crevice Storage Box Bag Between Seats Console Organizer Decoration Interior Auto Accessories",
   "Samsung 860 EVO 500GB 2.5 Inch SATA III Internal SSD (MZ-76E500B/AM)",
   "Powerful Outdoor Solar LED Street Light Waterproof Solar Lamp Garden Yard Pathway Wall Decoration External Lighting Fixture",
-  "Dickies Men's Relaxed Fit Straight-leg Duck Carpenter Jean"
+  "Dickies Men's Relaxed Fit Straight-leg Duck Carpenter Jean",
+  "2K 5MP Wifi Home Security Camera Wireless Outdoor Magnetic Battery Powered Camera Surveillance AI Motion Detection Indoor HD Cam"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5315,5 +5311,5 @@
   "shot-1121-8"
  ],
  "since_ali": 1,
- "tg_offset": 260136874
+ "tg_offset": 260136876
 }
