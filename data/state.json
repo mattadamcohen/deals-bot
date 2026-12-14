@@ -1,5 +1,6 @@
 {
  "ali_query_used": {
+  "QOOVI": "2026-12-14T08:30:51.185021+00:00",
   "adhesive hooks": "2026-12-12T11:30:54.183759+00:00",
   "air fryer accessories": "2026-12-13T11:00:58.277452+00:00",
   "backpack": "2026-12-12T09:45:52.853334+00:00",
@@ -87,7 +88,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 9
+  "2026-12-14": 10
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1169,6 +1170,7 @@
   "pure sine wave inverter": "2026-11-30T14:05:41.188405+00:00",
   "push up board": "2026-11-24T12:31:01.926840+00:00",
   "qcy melobuds a wireless": "2026-12-03T20:20:18.341919+00:00",
+  "qoovi magnetic car phone": "2026-12-14T08:30:54.972746+00:00",
   "quartz watch luxury women": "2026-11-23T13:01:33.084305+00:00",
   "queen sheets set": "2026-11-16T08:30:50.657519+00:00",
   "queen size sheet set": "2026-11-26T17:05:06.681739+00:00",
@@ -2615,7 +2617,7 @@
  "last_group_at": "2026-12-13T17:18:41.573293+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T16:49:34.011775+00:00",
- "last_post_at": "2026-12-14T08:16:31.633690+00:00",
+ "last_post_at": "2026-12-14T08:30:54.972494+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4663,6 +4665,7 @@
   "ali-1005009802745608": "2026-12-03T17:05:38.184136+00:00",
   "ali-1005009804837536": "2026-12-04T10:01:01.307843+00:00",
   "ali-1005009806808435": "2026-11-30T16:01:09.226882+00:00",
+  "ali-1005009807009009": "2026-12-14T08:30:54.914828+00:00",
   "ali-1005009812128178": "2026-11-22T12:15:46.736054+00:00",
   "ali-1005009812219099": "2026-12-01T07:34:05.182504+00:00",
   "ali-1005009870602905": "2026-11-25T06:30:59.209764+00:00",
@@ -4973,10 +4976,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids night light",
   "pick",
   "aliexpress/squishy set",
-  "pick"
+  "pick",
+  "aliexpress/QOOVI"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -4987,17 +4990,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "kitchen",
   "tech",
   "fashion",
   "home",
   "fashion",
   "kids",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "Mini Magnetic Tile Toys, with a Metal Box for Easy Portability, Magnetic Building Blocks That Can Be Played with Anywhere, Conve",
   "Tommy Hilfiger Women\u2019s Windbreaker Jacket, Lightweight Hooded",
   "ATK F1 V2/V3 Tri Mode Wireless Mouse PAW3395 PAW3950 8000Hz Lightweight Gaming Mouse for PC CS Valorant Esports ATK F1V2 F1V3",
   "PUMA Men's Tazon 6 Cross Training Shoes",
@@ -5008,7 +5010,8 @@
   "Bedroom Galaxy Projector Night Light HD Image Star Projector 13 Film Discs Kids Planetarium Projector 360\u00b0 Rotation Galaxy Light",
   "Under Armour Women's Rival Fleece Hoodie",
   "Cute Bubble Blowing Bun Squishy Set Soft Stress Relief Squeeze Ball With Steamer Case Kawaii Steamed Bun Shape Decompression Bun",
-  "Skechers Women's Go Walk Flex Grand Entry"
+  "Skechers Women's Go Walk Flex Grand Entry",
+  "QOOVI Magnetic Car Phone Holder Dashboard Cellphone Stand Air Vent Magnet 360\u00b0Rotating GPS Mount for iPhone 16 15 Xiaomi Samsung"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5289,6 +5292,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136865
 }
