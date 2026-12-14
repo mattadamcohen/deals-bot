@@ -35,6 +35,7 @@
   "robot vacuum cleaner": "2026-12-13T05:01:30.962867+00:00",
   "shower head high pressure": "2026-12-13T07:05:37.366814+00:00",
   "smart watch": "2026-12-12T05:30:59.125446+00:00",
+  "solar garden lights": "2026-12-14T11:31:02.129957+00:00",
   "solar string lights outdoor": "2026-12-13T12:31:32.003699+00:00",
   "squishy set": "2026-12-14T07:45:57.509811+00:00",
   "tool bag": "2026-12-12T06:00:55.936382+00:00",
@@ -96,7 +97,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 16
+  "2026-12-14": 17
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1168,6 +1169,7 @@
   "potdemiel fun series marshmallow": "2026-12-11T09:45:49.012381+00:00",
   "powerful led sensor headlamp": "2026-12-13T14:17:08.374937+00:00",
   "powerful led solar outdoor": "2026-11-23T11:45:50.786347+00:00",
+  "powerful outdoor solar led": "2026-12-14T11:31:06.270122+00:00",
   "precision screwdriver set with": "2026-11-24T11:15:53.887482+00:00",
   "prettygarden fall oversized holiday": "2026-12-08T09:35:03.707036+00:00",
   "pritom tablet pc with": "2026-11-21T08:00:57.702280+00:00",
@@ -2290,7 +2292,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 511,
+ "giveaway_last_count": 512,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2619,7 +2621,8 @@
   "9154835678",
   "895104090",
   "570277696",
-  "431850691"
+  "431850691",
+  "6053604049"
  ],
  "group_idx": 3,
  "group_sent": {
@@ -2638,7 +2641,7 @@
  "last_group_at": "2026-12-14T10:18:54.119427+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T11:16:24.499380+00:00",
+ "last_post_at": "2026-12-14T11:31:06.269856+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2685,7 +2688,7 @@
    "left": 10
   },
   "2026-12-14": {
-   "joined": 27,
+   "joined": 28,
    "left": 4
   }
  },
@@ -4682,6 +4685,7 @@
   "ali-1005009812128178": "2026-11-22T12:15:46.736054+00:00",
   "ali-1005009812219099": "2026-12-01T07:34:05.182504+00:00",
   "ali-1005009870602905": "2026-11-25T06:30:59.209764+00:00",
+  "ali-1005009874248401": "2026-12-14T11:31:06.196822+00:00",
   "ali-1005009888234857": "2026-12-03T12:46:39.624944+00:00",
   "ali-1005009926440797": "2026-12-09T15:32:44.090831+00:00",
   "ali-1005009937260935": "2026-11-20T11:31:01.224284+00:00",
@@ -4989,10 +4993,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "toys-and-games/166092011",
   "aliexpress/reusable zip lock bags",
   "aliexpress/car seat gap organizer",
-  "pick"
+  "pick",
+  "aliexpress/solar garden lights"
  ],
  "recent_groups": [
   "videogames",
@@ -5003,17 +5007,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "kids",
   "other",
   "tech",
   "kids",
   "kitchen",
   "fashion",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "imarku Magnetic Knife Holder for Wall - 16 Inch Acacia Wood Magnetic Knife Strip with Powerful Magnet, Knife Magnetic Strip for Kitchen Utensil Organizer with 4 Hooks, Dark Gray",
   "ATTACK SHARK L80PRO Wireless Gaming Headset 2.4G/BT/Wired Ultra-Light 40mm Drivers Low Latency Headphone for PC PS5 Switch Xbox",
   "Nautica Men's Quarter-Zip Sweater",
   "Bedroom Galaxy Projector Night Light HD Image Star Projector 13 Film Discs Kids Planetarium Projector 360\u00b0 Rotation Galaxy Light",
@@ -5024,7 +5027,8 @@
   "MAGNA-TILES microMAGS 26-Piece Travel Magnetic Construction Set \u2013 Bold Colors, The Original Magnetic Building Brand",
   "Reusable Food Storage Bags Silicone Stand Up Zip Shut Bag Leakproof Containers Cup Fresh Bag Fresh Wrap Ziplock Multifunction",
   "2Pcs Car Seat Gap Filler Seat Crevice Storage Box Bag Between Seats Console Organizer Decoration Interior Auto Accessories",
-  "Samsung 860 EVO 500GB 2.5 Inch SATA III Internal SSD (MZ-76E500B/AM)"
+  "Samsung 860 EVO 500GB 2.5 Inch SATA III Internal SSD (MZ-76E500B/AM)",
+  "Powerful Outdoor Solar LED Street Light Waterproof Solar Lamp Garden Yard Pathway Wall Decoration External Lighting Fixture"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5305,6 +5309,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136872
+ "since_ali": 0,
+ "tg_offset": 260136873
 }
