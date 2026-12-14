@@ -92,7 +92,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 13
+  "2026-12-14": 14
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -566,6 +566,7 @@
   "calphalon ceramic nonstick cookware": "2026-12-09T05:02:49.986137+00:00",
   "calvin klein bubble lamb": "2026-12-09T07:01:25.333638+00:00",
   "calvin klein cotton classics": "2026-12-13T16:31:20.514297+00:00",
+  "calvin klein fleece monogram": "2026-12-14T10:31:22.163621+00:00",
   "calvin klein floral knit": "2026-12-03T06:16:12.052030+00:00",
   "calvin klein high rise": "2026-12-01T18:01:47.174122+00:00",
   "calvin klein icon sport": "2026-12-08T06:31:15.043044+00:00",
@@ -603,7 +604,7 @@
   "cenrr pa car vacuum": "2026-12-12T12:31:36.336975+00:00",
   "cerave hydrating cleanser with": "2026-11-18T05:34:41.618305+00:00",
   "champion graphic short sleeve": "2026-12-02T10:31:39.650092+00:00",
-  "champion powerblend fleece hoodie": "2026-12-09T08:16:17.312888+00:00",
+  "champion powerblend fleece hoodie": "2026-12-14T10:31:22.145385+00:00",
   "champion powerblend fleece pullover": "2026-12-08T06:46:13.321948+00:00",
   "champion powerblend hoodie": "2026-12-01T07:01:48.640797+00:00",
   "champion powerblend pullover hoodie": "2026-12-05T19:46:20.420248+00:00",
@@ -1378,7 +1379,7 @@
   "under armour charged+ ascend": "2026-12-11T14:05:49.184343+00:00",
   "under armour cloudstrike jacket": "2026-12-13T10:48:34.887185+00:00",
   "under armour gl foundation": "2026-12-03T11:01:44.482215+00:00",
-  "under armour rival fleece": "2026-12-14T07:16:20.918971+00:00",
+  "under armour rival fleece": "2026-12-14T10:31:22.126261+00:00",
   "under armour rival knit": "2026-12-08T17:08:36.422230+00:00",
   "under armour sportstyle tricot": "2026-12-10T17:48:41.855881+00:00",
   "under armour tech short-sleeve": "2026-11-30T10:01:35.586851+00:00",
@@ -2282,7 +2283,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 508,
+ "giveaway_last_count": 511,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2608,7 +2609,10 @@
   "1541842499",
   "480263806",
   "5742283318",
-  "9154835678"
+  "9154835678",
+  "895104090",
+  "570277696",
+  "431850691"
  ],
  "group_idx": 3,
  "group_sent": {
@@ -2627,13 +2631,14 @@
  "last_group_at": "2026-12-14T10:18:54.119427+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T10:18:54.118541+00:00",
+ "last_post_at": "2026-12-14T10:31:22.163628+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
   "mgroup-1213-winter-men",
   "mgroup-1213-sneakers-men",
-  "mgroup-1213-casual-men"
+  "mgroup-1213-casual-men",
+  "mgroup-1213-winter-women"
  ],
  "member_log": {
   "2026-12-05": {
@@ -2673,7 +2678,7 @@
    "left": 10
   },
   "2026-12-14": {
-   "joined": 24,
+   "joined": 27,
    "left": 4
   }
  },
@@ -4286,6 +4291,7 @@
   "B0FXNS71HM": "2026-12-14T07:16:20.859813+00:00",
   "B0FXNV8LQT": "2026-12-04T05:01:21.167198+00:00",
   "B0FXNV9CXF": "2026-12-03T09:46:10.589691+00:00",
+  "B0FXNVKGHM": "2026-12-14T10:31:22.106503+00:00",
   "B0FXNWQYCR": "2026-12-13T18:31:02.838614+00:00",
   "B0FY4D1Q12": "2026-11-26T19:01:03.144511+00:00",
   "B0FY94MGDV": "2026-12-10T17:48:41.855889+00:00",
@@ -4345,6 +4351,7 @@
   "B0GZWXCKHQ": "2026-12-08T06:31:14.940676+00:00",
   "B0GZWZH2L8": "2026-11-23T06:00:58.822817+00:00",
   "B0GZX9VZTZ": "2026-12-02T07:16:41.780017+00:00",
+  "B0GZY7P1HC": "2026-12-14T10:31:22.145392+00:00",
   "B0GZYMJTJH": "2026-11-20T16:34:31.134246+00:00",
   "B0H1PPZSF3": "2026-12-07T06:01:08.077339+00:00",
   "B0H269JK8B": "2026-12-03T07:15:54.577740+00:00",
@@ -4360,6 +4367,7 @@
   "B0H5Q6ZYF6": "2026-12-09T19:31:34.821789+00:00",
   "B0H6CK52DX": "2026-12-08T06:46:13.261422+00:00",
   "B0H6CT6NQX": "2026-12-01T07:01:48.615460+00:00",
+  "B0H6CYP13B": "2026-12-14T10:31:22.126269+00:00",
   "B0H71RGBQ3": "2026-11-15T17:09:36.677208+00:00",
   "B0H75RQRZD": "2026-11-15T18:45:41.650155+00:00",
   "B0H85JSPWJ": "2026-11-23T08:01:13.160982+00:00",
@@ -5313,5 +5321,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136869
+ "tg_offset": 260136872
 }
