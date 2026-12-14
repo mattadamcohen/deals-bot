@@ -1644,6 +1644,14 @@ def channel_count():
 
 
 def giveaway_launch_text(n, g):
+    if g.get("date_only"):  # Matt, Dec 14: fixed draw date, registration needed
+        return (f"🎁 <b>מגרילים {esc(g['prize_short'])} בין חברי הערוץ!</b>\n"
+                f"{esc(g.get('prize_note_he', ''))}\n\n"
+                f"🗓️ ההגרלה ב-{g['draw'][8:10]}.{g['draw'][5:7]}, אוטומטית 🎲\n\n"
+                "<b>איך משתתפים?</b>\n1️⃣ נשארים חברים בערוץ\n2️⃣ לוחצים \"להשתתף\" למטה ונרשמים\n\n"
+                "👥 על כל חבר שמצטרף לערוץ דרך הקישור האישי שלכם, מקבלים עוד כרטיס (עד 11 כרטיסים)\n\n"
+                f"📊 כבר {n} חברים בערוץ\n"
+                "👇 לחצו להרשמה ולקבלת הקישור האישי שלכם")
     return (f"🎯 <b>יעד: {g['goal']} חברים בערוץ!</b>\n"
             f"כשנגיע ל-{g['goal']}, מגרילים <b>{esc(g['prize_short'])}</b> לאחד מחברי הקבוצה 🎁\n"
             f"{esc(g.get('prize_note_he', ''))}\n\n"
@@ -1689,7 +1697,7 @@ def giveaway_progress(state):
            disable_web_page_preview="true", text=giveaway_launch_text(n, g))
         state["giveaway_last_count"] = n
     m = n // 50 * 50
-    if n < g["goal"] and m > state.get("giveaway_last_milestone", 0):
+    if n < g["goal"] and m > state.get("giveaway_last_milestone", 0) and not g.get("date_only"):
         state["giveaway_last_milestone"] = m
         tg("sendMessage", chat_id=TG_CHAT, parse_mode="HTML", disable_notification="true", text=(
             f"🔥 <b>{n}/{g['goal']}!</b> עוד {g['goal'] - n} חברים ומגרילים {esc(g['prize_short'])} 🎁\n"
