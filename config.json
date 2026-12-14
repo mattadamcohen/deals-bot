@@ -6126,10 +6126,10 @@
       "cat": "110826",
       "not_before": "2099-01-01T00:00:00+00:00",
       "images": [
-        "https://img.ksp.co.il/item/455318/l_1.jpg",
-        "https://img.ksp.co.il/item/467960/l_1.jpg",
-        "https://img.ksp.co.il/item/467727/l_1.jpg",
-        "https://img.ksp.co.il/item/467071/l_6.jpg"
+        "data/ksp_img/philips_shaver.jpg",
+        "data/ksp_img/philips_brush.jpg",
+        "data/ksp_img/philips_trimmer.jpg",
+        "data/ksp_img/philips_lumea.jpg"
       ],
       "caption_he": [
         "🪒 <b>מבצע על מוצרי הטיפוח של Philips!</b>",
