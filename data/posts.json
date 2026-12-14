@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B06XKM26TC",
-  "title": "Nautica Men's Golf Windbreaker Jacket",
-  "title_he": "מעיל מעיל רוח לגברים של Nautica גולף",
-  "price": "$37.50",
-  "was": "$60.00",
-  "discount": "38%",
-  "rating": "4.6",
-  "reviews": "1,301",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2349,
-  "image": "https://m.media-amazon.com/images/I/71uh50iiuWL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B06XKM26TC?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2349,
-   2350,
-   2351
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/e22a1f41-b626-413a-8c51-6bf1dda72f4d.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Men's jackets",
-  "category_he": "3 ג'קטים של מותגים לגברים",
-  "posted_at": "2026-12-13T10:48:34.834588+00:00"
- },
- {
   "asin": "B0F34WYG88",
   "title": "Under Armour Men's Cloudstrike Jacket",
   "title_he": "Under Armour מעיל Cloudstrike לגברים",
@@ -1202,5 +1171,35 @@
   "category_en": "Kids toys",
   "category_he": "צעצועים לילדים",
   "posted_at": "2026-12-14T05:16:07.259707+00:00"
+ },
+ {
+  "asin": "B0FG1Q2W52",
+  "title": "imarku Magnetic Knife Holder for Wall - 16 Inch Acacia Wood Magnetic Knife Strip with Powerful Magnet, Knife Magnetic Strip for Kitchen Utensil Organizer with 4 Hooks, Dark Gray",
+  "title_he": "מחזיק סכינים מגנטי לקיר imarku - רצועת סכינים מגנטית מעץ שיטה בגודל 16 אינץ' עם מגנט רב עוצמה, רצועה מגנטית לסכין למטבח...",
+  "price": "$37.99",
+  "was": "",
+  "discount": "",
+  "rating": "3.0",
+  "reviews": "10",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2426,
+  "image": "https://m.media-amazon.com/images/I/71D0WDBou4L._AC_SL1500_.jpg",
+  "variant": 987,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2426,
+   2427
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/93db4fd5-eb7b-4836-8c2e-9ae0f645638d/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-14T05:31:21.220645+00:00"
  }
 ]

@@ -78,7 +78,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 2
+  "2026-12-14": 3
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -266,6 +266,7 @@
   "B0FFJZLLXF": "2026-12-07T13:16:53.768404+00:00",
   "B0FFN4R7DJ": "2026-12-08T15:02:21.768572+00:00",
   "B0FFTNDVLH": "2026-12-03T10:16:35.533754+00:00",
+  "B0FG1Q2W52": "2026-12-14T05:31:21.222343+00:00",
   "B0FG22LPQN": "2026-11-16T16:01:02.943620+00:00",
   "B0FH1MTM2X": "2026-12-06T11:31:27.480120+00:00",
   "B0FH21JLRJ": "2026-11-29T14:31:08.775014+00:00",
@@ -838,6 +839,7 @@
   "idegg women men no": "2026-11-22T12:45:48.707567+00:00",
   "ikape carrying bag": "2026-11-23T15:15:56.037110+00:00",
   "ikape v impact espresso": "2026-11-22T05:31:18.328577+00:00",
+  "imarku magnetic knife holder": "2026-12-14T05:31:21.222348+00:00",
   "imarku magnetic knife strip": "2026-12-12T20:31:23.343734+00:00",
   "imarku rolling knife sharpener": "2026-12-02T09:32:02.251374+00:00",
   "in precision screwdriver set": "2026-12-01T11:15:59.977549+00:00",
@@ -2260,7 +2262,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 494,
+ "giveaway_last_count": 496,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2569,7 +2571,9 @@
   "664382276",
   "507820150",
   "1016794484",
-  "1736730822"
+  "1736730822",
+  "1781132468",
+  "5112756326"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -2588,7 +2592,7 @@
  "last_group_at": "2026-12-13T17:18:41.573293+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T16:49:34.011775+00:00",
- "last_post_at": "2026-12-14T05:16:07.261958+00:00",
+ "last_post_at": "2026-12-14T05:31:21.222084+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2634,7 +2638,7 @@
    "left": 10
   },
   "2026-12-14": {
-   "joined": 8,
+   "joined": 10,
    "left": 2
   }
  },
@@ -3840,14 +3844,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-13-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-13-20",
@@ -4216,6 +4212,7 @@
   "B0FFN4R7DJ": "2026-12-08T15:02:21.673898+00:00",
   "B0FFN6NRTZ": "2026-11-30T08:02:15.816662+00:00",
   "B0FFTLNC5S": "2026-11-24T05:04:23.574396+00:00",
+  "B0FG1Q2W52": "2026-12-14T05:31:21.104075+00:00",
   "B0FG25KJLY": "2026-11-16T16:01:02.864687+00:00",
   "B0FG7RQXJ9": "2026-11-22T10:49:02.968469+00:00",
   "B0FH655984": "2026-11-23T09:34:52.064238+00:00",
@@ -4948,10 +4945,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/gaming mouse wireless",
   "pick",
-  "aliexpress/kids toys"
+  "aliexpress/kids toys",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -4962,17 +4959,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "fashion",
   "other",
   "kids",
   "fashion",
   "tech",
   "fashion",
-  "kids"
+  "kids",
+  "kitchen"
  ],
  "recent_titles": [
-  "Garmin Quick Release Bracelet 22 mm Suitable for Forerunner 255/265, Venu 2/3, Vivoactive 4, Legacy Hero - Darth Vader/First Avenger",
   "Dust Proof Cover for PlayStation 5 PS5 Slim/Pro Game Console Protector Case Anti-scratch Sleeve for PS5 Game Accessories",
   "LEGO Icons 72306 \u05e4\u05dc\u05d9\u05d9\u05e1\u05d8\u05d9\u05d9\u05e9\u05df",
   "3L Stainless Steel Wireless Recharging Sensor Cat Water Fountain Auto Drinking Fountain For Cats Dog Drinker Pet Dispenser Bowl",
@@ -4983,7 +4979,8 @@
   "Tommy Hilfiger Women\u2019s Windbreaker Jacket, Lightweight Hooded",
   "ATK F1 V2/V3 Tri Mode Wireless Mouse PAW3395 PAW3950 8000Hz Lightweight Gaming Mouse for PC CS Valorant Esports ATK F1V2 F1V3",
   "PUMA Men's Tazon 6 Cross Training Shoes",
-  "Dancing Cactus 120 Song Speaker Talking Usb Battery Voice Repeat Plush Cactu Dancer Toy Talk Plushie Stuffed Toys For Kids Gift"
+  "Dancing Cactus 120 Song Speaker Talking Usb Battery Voice Repeat Plush Cactu Dancer Toy Talk Plushie Stuffed Toys For Kids Gift",
+  "imarku Magnetic Knife Holder for Wall - 16 Inch Acacia Wood Magnetic Knife Strip with Powerful Magnet, Knife Magnetic Strip for Kitchen Utensil Organizer with 4 Hooks, Dark Gray"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5264,6 +5261,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136851
+ "since_ali": 1,
+ "tg_offset": 260136853
 }
