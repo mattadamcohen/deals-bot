@@ -109,7 +109,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 28
+  "2026-12-14": 29
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -702,6 +702,7 @@
   "crucial x tb portable": "2026-12-01T08:01:22.584233+00:00",
   "crunchy skin dreamy macaron": "2026-11-18T10:31:16.036445+00:00",
   "cuisinart acaciafusion set of": "2026-12-12T10:04:11.852490+00:00",
+  "cuisinart cfe- psn sienna": "2026-12-14T17:18:58.325400+00:00",
   "cuisinart pc ceramic coated": "2026-12-09T17:09:32.838104+00:00",
   "cupkin christmas sticker book": "2026-11-29T14:31:08.774998+00:00",
   "custom photo projection necklace": "2026-11-19T08:01:17.368084+00:00",
@@ -1340,6 +1341,7 @@
   "swiss voyager berlin": "2026-12-06T07:01:09.203919+00:00",
   "szuk cordless handheld car": "2026-11-23T05:00:55.556931+00:00",
   "t shirts soft cotton": "2026-11-21T10:30:52.763992+00:00",
+  "t-fal inspire ceramic nonstick": "2026-12-14T17:18:58.583291+00:00",
   "taba squishy cheese cube": "2026-11-25T18:01:06.925470+00:00",
   "taba squishy making kit": "2026-11-23T06:00:58.848503+00:00",
   "taba squishy stress balls": "2026-11-19T13:30:59.569205+00:00",
@@ -1512,7 +1514,8 @@
   "zulay kitchen piece teak": "2026-12-06T06:01:29.504372+00:00",
   "zulay kitchen rechargeable milk": "2026-11-17T12:01:22.931806+00:00",
   "zulay kitchen silicone utensil": "2026-12-12T05:46:20.688808+00:00",
-  "zulay kitchen stainless steel": "2026-12-12T10:04:11.734409+00:00"
+  "zulay kitchen stainless steel": "2026-12-12T10:04:11.734409+00:00",
+  "zwilling slot in drawer": "2026-12-14T17:18:58.469189+00:00"
  },
  "finder_limits": {
   "8775276959:2026-12-14": 2
@@ -2671,9 +2674,9 @@
   "1701350428",
   "18146376"
  ],
- "group_idx": 3,
+ "group_idx": 4,
  "group_sent": {
-  "2026-12-14": 1
+  "2026-12-14": 2
  },
  "group_tries": {
   "2026-12-13": 1
@@ -2685,10 +2688,10 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_coupon_day": "2026-12-13",
- "last_group_at": "2026-12-14T10:18:54.119427+00:00",
+ "last_group_at": "2026-12-14T17:18:58.584080+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T17:01:59.134151+00:00",
+ "last_post_at": "2026-12-14T17:18:58.583299+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3991,6 +3994,14 @@
    "sid": "focus-brand-fashion-2026-12-14-17",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-14-19",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4056,6 +4067,8 @@
   "B0725WFLMB": "2026-11-16T05:34:38.325606+00:00",
   "B072J2LJ97": "2026-12-08T07:31:12.408859+00:00",
   "B074PVTPBW": "2026-12-07T07:15:56.635155+00:00",
+  "B075ZNT138": "2026-12-14T17:18:58.214406+00:00",
+  "B076CQWY41": "2026-12-14T17:18:58.325408+00:00",
   "B076ZHMR3S": "2026-12-12T15:19:45.926567+00:00",
   "B077GQYDMY": "2026-12-08T05:01:49.027670+00:00",
   "B0781Z7Y3S": "2026-12-14T11:16:24.441753+00:00",
@@ -4427,6 +4440,7 @@
   "B0GJS1GZB9": "2026-12-08T13:46:01.671262+00:00",
   "B0GK93SXHV": "2026-12-13T17:18:41.534390+00:00",
   "B0GKQSF8R1": "2026-12-08T13:01:13.670296+00:00",
+  "B0GL9RB7KF": "2026-12-14T17:18:58.469197+00:00",
   "B0GMWYYRQL": "2026-11-28T14:31:38.998016+00:00",
   "B0GMY3MKL2": "2026-12-08T18:31:38.986306+00:00",
   "B0GMY567VS": "2026-12-08T12:46:42.340217+00:00",
