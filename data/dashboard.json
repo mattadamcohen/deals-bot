@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-14T04:51:54.218744+00:00",
+ "generated_at": "2026-12-14T08:14:01.971334+00:00",
  "telegram": {
-  "subscribers": 493,
+  "subscribers": 504,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -57,7 +57,7 @@
    },
    {
     "date": "2026-12-14",
-    "subs": 493
+    "subs": 504
    }
   ],
   "giveaway_entries": 6,
@@ -83,7 +83,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1014,
+  "total": 1032,
   "by_day": [
    [
     "2026-11-14",
@@ -171,7 +171,7 @@
    ],
    [
     "2026-12-05",
-    22
+    21
    ],
    [
     "2026-12-06",
@@ -203,21 +203,25 @@
    ],
    [
     "2026-12-13",
-    32
+    40
+   ],
+   [
+    "2026-12-14",
+    11
    ]
   ],
   "by_store": {
-   "amazon": 439,
-   "aliexpress": 537,
+   "aliexpress": 542,
+   "amazon": 452,
    "ksp": 38
   },
   "by_theme": {
-   "tech": 219,
-   "fashion": 178,
-   "other": 172,
-   "home": 146,
-   "kids": 129,
-   "kitchen": 66,
+   "tech": 221,
+   "fashion": 184,
+   "other": 178,
+   "home": 147,
+   "kids": 131,
+   "kitchen": 67,
    "sport": 38,
    "beauty": 35,
    "car": 31
@@ -226,8 +230,8 @@
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 284,
-  "posts": 112
+  "followers": 285,
+  "posts": 114
  },
  "aliexpress": {
   "items": 71,
@@ -848,22 +852,22 @@
  },
  "amazon": {
   "connected": false,
-  "note": "7 items ordered but not shipped yet: their commission isn't in the $26.77. Clothing & Accessories: 14 ordered, $582.88; Other: 12 ordered, $444.24.",
-  "source": "Amazon Associates earnings report, last 30 days Nov 13 - Dec 12 2026 (read from Matt's open tab Dec 13, last updated Dec 13 03:58 PST)",
-  "clicks": 900,
-  "items_ordered": 26,
+  "note": "20 items ordered but not shipped yet ($811 ordered): their commission isn't in the $26.77. Dec 13: 13 new items ordered. Clothing & Accessories: 14 ordered, $582.88; Other: 25 ordered, $930.34.",
+  "source": "Amazon Associates earnings report, last 30 days Nov 14 - Dec 13 2026 (read from Matt's open tab Dec 14, last updated Dec 13 17:40 PST)",
+  "clicks": 1157,
+  "items_ordered": 39,
   "items_shipped": 19,
   "items_returned": 0,
-  "revenue": 1027.12,
+  "revenue": 1513.22,
   "commission_rate": 0.0381,
   "commission": 26.77,
-  "as_of": "2026-12-12",
-  "ordered_revenue": 1027.12,
+  "as_of": "2026-12-13",
+  "ordered_revenue": 1513.22,
   "shipped_revenue": 702.22,
   "clicks_by_category": {
-   "Clothing & Accessories": 482,
-   "Other": 159,
-   "Shoes, Handbags": 128,
+   "Clothing & Accessories": 650,
+   "Other": 201,
+   "Shoes, Handbags": 175,
    "None": 44,
    "Kitchen & Dining": 40,
    "Home": 25,
