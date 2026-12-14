@@ -2717,6 +2717,9 @@ def campaign_post(state, mode=None):
                 return False
             if c.get("until", "9") < local.date().isoformat() or c.get("from", "") > now().isoformat():
                 continue
+            every = c.get("every_days", 1)  # Matt, Dec 14: some campaigns only every 2 days
+            if every > 1 and (local.date() - date.fromisoformat(c.get("from", "2026-01-01")[:10])).days % every:
+                continue
             for h in c.get("hours", []):
                 key = f"{local.date().isoformat()}-{h}"
                 if h <= local.hour < 23 and key not in sent:
