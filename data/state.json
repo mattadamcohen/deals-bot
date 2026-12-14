@@ -1495,7 +1495,7 @@
   "zulay kitchen stainless steel": "2026-12-12T10:04:11.734409+00:00"
  },
  "finder_limits": {
-  "8775276959:2026-12-11": 1
+  "8775276959:2026-12-14": 1
  },
  "focus_done": [
   "focus-kitchen-and-home-2026-12-10-21",
@@ -2303,7 +2303,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 517,
+ "giveaway_last_count": 519,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2638,7 +2638,9 @@
   "117980417",
   "6169814534",
   "502621093",
-  "5722585330"
+  "5722585330",
+  "5174521959",
+  "826276777"
  ],
  "group_idx": 3,
  "group_sent": {
@@ -2705,7 +2707,7 @@
    "left": 10
   },
   "2026-12-14": {
-   "joined": 33,
+   "joined": 35,
    "left": 4
   }
  },
@@ -5344,5 +5346,5 @@
   "shot-1121-8"
  ],
  "since_ali": 1,
- "tg_offset": 260136878
+ "tg_offset": 260136881
 }
