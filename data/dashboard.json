@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-14T13:51:47.243978+00:00",
+ "generated_at": "2026-12-14T14:48:44.973490+00:00",
  "telegram": {
-  "subscribers": 518,
+  "subscribers": 521,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -57,7 +57,7 @@
    },
    {
     "date": "2026-12-14",
-    "subs": 518
+    "subs": 521
    }
   ],
   "giveaway_entries": 6,
@@ -852,26 +852,26 @@
  },
  "amazon": {
   "connected": false,
-  "note": "20 items ordered but not shipped yet ($811 ordered): their commission isn't in the $26.77. Dec 13: 13 new items ordered. Clothing & Accessories: 14 ordered, $582.88; Other: 25 ordered, $930.34.",
-  "source": "Amazon Associates earnings report, last 30 days Nov 14 - Dec 13 2026 (read from Matt's open tab Dec 14, last updated Dec 13 17:40 PST)",
-  "clicks": 1157,
+  "note": "14 items ordered but not shipped yet ($571 ordered): their commission isn't in the $35.33. Clothing & Accessories: 14 ordered, 10 shipped, $14.23; Other: 25 ordered, 15 shipped, $21.10.",
+  "source": "Amazon Associates earnings report, last 30 days Nov 14 - Dec 13 2026 (read from Matt's open tab Dec 14, last updated Dec 14 04:05 PST)",
+  "clicks": 1177,
   "items_ordered": 39,
-  "items_shipped": 19,
+  "items_shipped": 25,
   "items_returned": 0,
   "revenue": 1513.22,
-  "commission_rate": 0.0381,
-  "commission": 26.77,
+  "commission_rate": 0.0375,
+  "commission": 35.33,
   "as_of": "2026-12-13",
   "ordered_revenue": 1513.22,
-  "shipped_revenue": 702.22,
+  "shipped_revenue": 942.19,
   "clicks_by_category": {
-   "Clothing & Accessories": 650,
-   "Other": 201,
-   "Shoes, Handbags": 175,
+   "Clothing & Accessories": 663,
+   "Other": 191,
+   "Shoes, Handbags": 180,
    "None": 44,
    "Kitchen & Dining": 40,
-   "Home": 25,
-   "Computers": 22
+   "Computers": 34,
+   "Home": 25
   }
  }
 }
