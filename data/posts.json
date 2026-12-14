@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0C9KFZTMS",
-  "title": "Reebok Mens Hooded Puffer Jacket - Lightweight Quilted Winter Coat",
-  "title_he": "Reebok Mens hooded Jacket Puffer - מעיל חורף מרופד קל משקל",
-  "price": "$46.99",
-  "was": "$49.99",
-  "discount": "6%",
-  "rating": "4.4",
-  "reviews": "1,461",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2359,
-  "image": "https://m.media-amazon.com/images/I/61wM-KZqZAL._AC_SL1254_.jpg",
-  "variant": 741,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2359,
-   2360
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/641bae88-532f-43f7-a633-d24e28afff0a.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-13T12:16:16.210558+00:00"
- },
- {
   "asin": "ali-1005008098004077",
   "title": "LED Solar String Lights 300LED 8 Modes Solar Powered Xmas Outdoor Lights Waterproof Starry Christmas Fairy Lights",
   "title_he": "LED סולרי מחרוזת אורות 300LED 8 מצבים אורות חיצוניים מופעלי שמש עמיד למים אורות פיות כוכבים",
@@ -1193,5 +1163,35 @@
   "category_en": "Squishies",
   "category_he": "סקווישים",
   "posted_at": "2026-12-14T07:46:02.267140+00:00"
+ },
+ {
+  "asin": "B0CK3G71X1",
+  "title": "Skechers Women's Go Walk Flex Grand Entry",
+  "title_he": "Skechers Women's Go Walk Flex Grand Entry",
+  "price": "$58.91",
+  "was": "",
+  "discount": "",
+  "rating": "4.4",
+  "reviews": "20,220",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2442,
+  "image": "https://m.media-amazon.com/images/I/811Q5Z+IHUL._AC_SL1500_.jpg",
+  "variant": 444,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2442,
+   2443
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/f85ffcfb-ab44-43ff-b9f5-998c5d3fc9dd.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-14T08:16:31.630856+00:00"
  }
 ]
