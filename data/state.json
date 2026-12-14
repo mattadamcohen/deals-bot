@@ -122,7 +122,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 38
+  "2026-12-14": 39
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -466,6 +466,7 @@
   "B0HLN1KCQY": "2026-11-18T17:00:58.235297+00:00",
   "B0HM7T99TV": "2026-11-28T14:31:39.099621+00:00",
   "B0HM994BJJ": "2026-11-25T19:30:54.777015+00:00",
+  "B0HMCQKSNP": "2026-12-14T20:47:21.034617+00:00",
   "B0HMCVCJ54": "2026-11-27T13:01:55.192577+00:00",
   "B0HMDJZN7D": "2026-11-25T15:30:57.727903+00:00",
   "B0HMH3XK9V": "2026-11-20T07:33:58.796720+00:00",
@@ -1361,6 +1362,7 @@
   "szuk cordless handheld car": "2026-11-23T05:00:55.556931+00:00",
   "t shirts soft cotton": "2026-11-21T10:30:52.763992+00:00",
   "t-fal inspire ceramic nonstick": "2026-12-14T17:18:58.583291+00:00",
+  "t-fal ultimate hard anodized": "2026-12-14T20:47:21.034622+00:00",
   "taba squishy cheese cube": "2026-11-25T18:01:06.925470+00:00",
   "taba squishy making kit": "2026-11-23T06:00:58.848503+00:00",
   "taba squishy stress balls": "2026-11-19T13:30:59.569205+00:00",
@@ -2309,6 +2311,12 @@
   }
  },
  "giveaway_entries": {
+  "1214398747": {
+   "at": "2026-12-14T20:46:15.376676+00:00",
+   "name": "Bz",
+   "username": "zBz_zBz",
+   "via": "bot"
+  },
   "1323592922": {
    "at": "2026-12-11T20:45:41.879542+00:00",
    "name": "Ariel",
@@ -2358,7 +2366,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 555,
+ "giveaway_last_count": 554,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2375,6 +2383,7 @@
   "https://t.me/+d4DBdXVxb8kxZjRk": "758494005",
   "https://t.me/+dlp8ho0hlLk0ZGNk": "8942957999",
   "https://t.me/+g5yrj3BSuhNkZTY0": "7289059091",
+  "https://t.me/+mBR32AN2k6NkNmM0": "1214398747",
   "https://t.me/+sE9ljVO-fQE5NmE0": "592787776",
   "https://t.me/+v0ew-5vAyAQwNzZk": "7218924583",
   "https://t.me/+vs6HNv5Ibi5iZjU0": "379984178"
@@ -2391,6 +2400,10 @@
   "1139221366": {
    "joined": [],
    "link": "https://t.me/+IB0QTwZALxtjNDQ8"
+  },
+  "1214398747": {
+   "joined": [],
+   "link": "https://t.me/+mBR32AN2k6NkNmM0"
   },
   "1323592922": {
    "joined": [],
@@ -2744,7 +2757,9 @@
   "1845272766",
   "1082419467",
   "560537547",
-  "711931134"
+  "711931134",
+  "1214398747",
+  "1163987006"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -2764,7 +2779,7 @@
  "last_group_at": "2026-12-14T17:18:58.584080+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T20:31:13.943807+00:00",
+ "last_post_at": "2026-12-14T20:47:21.034280+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2814,8 +2829,8 @@
    "left": 10
   },
   "2026-12-14": {
-   "joined": 72,
-   "left": 5
+   "joined": 74,
+   "left": 8
   }
  },
  "next_category": 12,
@@ -4030,14 +4045,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-14-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-14-20",
@@ -4140,6 +4147,7 @@
   "B07GFPDQWB": "2026-11-29T16:01:30.075416+00:00",
   "B07GQ8J4QX": "2026-11-15T05:46:42.354565+00:00",
   "B07GZX7GJ1": "2026-12-14T10:18:54.020666+00:00",
+  "B07H18G2P4": "2026-12-14T20:47:20.971124+00:00",
   "B07HRRL5CD": "2026-12-08T08:13:23.867138+00:00",
   "B07KCDP5PN": "2026-12-13T18:31:02.881882+00:00",
   "B07KFFVGZD": "2026-12-08T19:01:13.352452+00:00",
@@ -5184,10 +5192,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/bag sealing clips",
   "pick",
-  "aliexpress/gift for women"
+  "aliexpress/gift for women",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -5198,17 +5206,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kids",
   "tech",
   "fashion",
   "home",
   "tech",
   "kitchen",
   "other",
-  "home"
+  "home",
+  "kitchen"
  ],
  "recent_titles": [
-  "RC Stunt Car Children Double Sided Flip 2.4G Remote Control 360 Deree Rotation Off Road Drift RC Car Gifts For Kids Adults Boys",
   "Reebok Mens Heavyweight Puffer Jacket with Hood, Fleece Lined Winter Coat",
   "Electronics Organizer Bag Waterproof Carrying Pouch Travel Bag Universal Cable Organizer Electronics Storage Bag Accessories",
   "Columbia womens Fire Side II Sherpa Full Zip",
@@ -5219,7 +5226,8 @@
   "U.S. POLO ASSN. Women's Crew Neck Sweaters \u2013 Raglan, Cable Knit & Striped",
   "3D Printer Filament Vacuum Storage Bags Kit with Pump Desiccants Clips Moisture Proof Sealed Bag for PLA ABS PETG Filament",
   "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
-  "1 Custom Acrylic Plaque \u2013 Customizable with Photos; Birthday Gift for Friends, Women, Mothers, and Grandmothers; Tabletop Orname"
+  "1 Custom Acrylic Plaque \u2013 Customizable with Photos; Birthday Gift for Friends, Women, Mothers, and Grandmothers; Tabletop Orname",
+  "T-fal Ultimate Hard Anodized Nonstick Fry Pan Set, 2-Pack, 10,12 in, Onyx"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5506,6 +5514,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136926
+ "since_ali": 1,
+ "tg_offset": 260136932
 }

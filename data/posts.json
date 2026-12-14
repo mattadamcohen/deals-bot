@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B08WKDTWZ5",
-  "title": "Lee Men's Relaxed Fit Straight Leg Jean",
-  "title_he": "Lee Men's Relaxed Fit Straight Leg Jean",
-  "price": "$33.94",
-  "was": "$37.90",
-  "discount": "10%",
-  "rating": "4.4",
-  "reviews": "15,852",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2457,
-  "image": "https://m.media-amazon.com/images/I/81jBxmtyv0L._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B08WKDTWZ5?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2456,
-   2457,
-   2458
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/d9ff0470-8cc7-4357-87ac-e1b06381f5b6.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Jeans",
-  "category_he": "3 ג'ינסים של מותגים",
-  "posted_at": "2026-12-14T10:18:54.018369+00:00"
- },
- {
   "asin": "B07GZX7GJ1",
   "title": "Lee Men's Extreme Motion Regular Boot Jean",
   "title_he": "Lee Men's Extreme Motion Regular Boot Jean",
@@ -1212,5 +1181,35 @@
   "category_en": "Hanukkah gifts",
   "category_he": "מתנות לחנוכה",
   "posted_at": "2026-12-14T20:31:13.941780+00:00"
+ },
+ {
+  "asin": "B07H18G2P4",
+  "title": "T-fal Ultimate Hard Anodized Nonstick Fry Pan Set, 2-Pack, 10,12 in, Onyx",
+  "title_he": "סט מחבת טיגון ללא סטיק, 2-Pack, 10,12 אינץ', אוניקס, T-fal Ultimate Hard Anodized Nonstick",
+  "price": "$74.00",
+  "was": "",
+  "discount": "",
+  "rating": "4.7",
+  "reviews": "34,391",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2545,
+  "image": "https://m.media-amazon.com/images/I/71vS+-yh76L._AC_SL1500_.jpg",
+  "variant": 363,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2545,
+   2546
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/ae82afb9-513f-41f7-a032-4b221b65d3c6/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-14T20:47:21.032074+00:00"
  }
 ]
