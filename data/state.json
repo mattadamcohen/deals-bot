@@ -96,7 +96,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 15
+  "2026-12-14": 16
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -126,6 +126,7 @@
   "B089FH359Q": "2026-12-02T18:16:53.947573+00:00",
   "B089GYBVSF": "2026-12-03T20:31:01.336686+00:00",
   "B08HGTC7B1": "2026-12-01T12:46:25.527859+00:00",
+  "B08KG14KCT": "2026-12-14T11:16:24.499712+00:00",
   "B08XMHN6YW": "2026-11-22T17:45:47.029414+00:00",
   "B096WSYDZM": "2026-12-12T08:16:42.155106+00:00",
   "B096XNVFP1": "2026-11-19T16:34:06.926534+00:00",
@@ -1219,6 +1220,7 @@
   "running hydration vest for": "2026-11-15T20:15:52.324385+00:00",
   "safer home flying insect": "2026-11-21T11:30:57.493045+00:00",
   "salon hair dryer w": "2026-11-27T06:15:45.631030+00:00",
+  "samsung evo gb sata": "2026-12-14T11:16:24.499717+00:00",
   "samsung haf-qin exp genuine": "2026-11-18T14:34:05.411608+00:00",
   "samsung microsdxc t gb": "2026-12-11T16:16:37.798103+00:00",
   "samsung t portable ssd": "2026-12-07T09:31:20.280406+00:00",
@@ -2636,7 +2638,7 @@
  "last_group_at": "2026-12-14T10:18:54.119427+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T11:01:35.677333+00:00",
+ "last_post_at": "2026-12-14T11:16:24.499380+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3863,22 +3865,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-14-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-14-10",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-14-11",
@@ -3890,6 +3876,14 @@
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-14-12",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-14-13",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -3957,6 +3951,7 @@
   "B074PVTPBW": "2026-12-07T07:15:56.635155+00:00",
   "B076ZHMR3S": "2026-12-12T15:19:45.926567+00:00",
   "B077GQYDMY": "2026-12-08T05:01:49.027670+00:00",
+  "B0781Z7Y3S": "2026-12-14T11:16:24.441753+00:00",
   "B0785VXRX2": "2026-11-30T10:01:35.523248+00:00",
   "B078GL8MD6": "2026-12-05T19:46:20.398575+00:00",
   "B07B4YZ7N8": "2026-12-12T17:19:00.277660+00:00",
@@ -4994,10 +4989,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/QOOVI",
   "toys-and-games/166092011",
   "aliexpress/reusable zip lock bags",
-  "aliexpress/car seat gap organizer"
+  "aliexpress/car seat gap organizer",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -5008,17 +5003,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "kids",
   "other",
   "tech",
   "kids",
   "kitchen",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Dancing Cactus 120 Song Speaker Talking Usb Battery Voice Repeat Plush Cactu Dancer Toy Talk Plushie Stuffed Toys For Kids Gift",
   "imarku Magnetic Knife Holder for Wall - 16 Inch Acacia Wood Magnetic Knife Strip with Powerful Magnet, Knife Magnetic Strip for Kitchen Utensil Organizer with 4 Hooks, Dark Gray",
   "ATTACK SHARK L80PRO Wireless Gaming Headset 2.4G/BT/Wired Ultra-Light 40mm Drivers Low Latency Headphone for PC PS5 Switch Xbox",
   "Nautica Men's Quarter-Zip Sweater",
@@ -5029,7 +5023,8 @@
   "QOOVI Magnetic Car Phone Holder Dashboard Cellphone Stand Air Vent Magnet 360\u00b0Rotating GPS Mount for iPhone 16 15 Xiaomi Samsung",
   "MAGNA-TILES microMAGS 26-Piece Travel Magnetic Construction Set \u2013 Bold Colors, The Original Magnetic Building Brand",
   "Reusable Food Storage Bags Silicone Stand Up Zip Shut Bag Leakproof Containers Cup Fresh Bag Fresh Wrap Ziplock Multifunction",
-  "2Pcs Car Seat Gap Filler Seat Crevice Storage Box Bag Between Seats Console Organizer Decoration Interior Auto Accessories"
+  "2Pcs Car Seat Gap Filler Seat Crevice Storage Box Bag Between Seats Console Organizer Decoration Interior Auto Accessories",
+  "Samsung 860 EVO 500GB 2.5 Inch SATA III Internal SSD (MZ-76E500B/AM)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5310,6 +5305,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136872
 }
