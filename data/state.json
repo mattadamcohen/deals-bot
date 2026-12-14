@@ -4,6 +4,7 @@
   "adhesive hooks": "2026-12-12T11:30:54.183759+00:00",
   "air fryer accessories": "2026-12-13T11:00:58.277452+00:00",
   "backpack": "2026-12-12T09:45:52.853334+00:00",
+  "bag sealing clips": "2026-12-14T19:45:52.306774+00:00",
   "board game family": "2026-12-14T16:46:30.585429+00:00",
   "camping lantern": "2026-12-13T14:17:00.309113+00:00",
   "car seat gap organizer": "2026-12-14T10:45:45.898007+00:00",
@@ -119,7 +120,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 35
+  "2026-12-14": 36
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -729,6 +730,7 @@
   "d garden egg chair": "2026-12-10T12:01:16.368974+00:00",
   "d printed camera for": "2026-11-21T17:30:54.378778+00:00",
   "d printer filament storage": "2026-12-01T13:15:49.167413+00:00",
+  "d printer filament vacuum": "2026-12-14T19:45:55.274626+00:00",
   "d rolling ball maze": "2026-12-14T16:46:35.250612+00:00",
   "d'addario ej d phosphor": "2026-11-15T06:33:10.994432+00:00",
   "dae cactus fruit in": "2026-12-02T05:19:26.047223+00:00",
@@ -2353,7 +2355,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 548,
+ "giveaway_last_count": 552,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2732,7 +2734,11 @@
   "429859301",
   "171178238",
   "5954269352",
-  "603531635"
+  "603531635",
+  "256102192",
+  "1648050821",
+  "5784849543",
+  "1845272766"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -2752,7 +2758,7 @@
  "last_group_at": "2026-12-14T17:18:58.584080+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T19:30:53.211233+00:00",
+ "last_post_at": "2026-12-14T19:45:55.274419+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2802,7 +2808,7 @@
    "left": 10
   },
   "2026-12-14": {
-   "joined": 65,
+   "joined": 69,
    "left": 5
   }
  },
@@ -4920,6 +4926,7 @@
   "ali-1005010441102921": "2026-11-29T11:45:50.037990+00:00",
   "ali-1005010462727340": "2026-11-16T14:16:40.484488+00:00",
   "ali-1005010487272796": "2026-11-22T13:45:48.478789+00:00",
+  "ali-1005010487433203": "2026-12-14T19:45:55.150555+00:00",
   "ali-1005010493813951": "2026-11-24T17:02:17.962882+00:00",
   "ali-1005010494917050": "2026-11-23T15:15:55.981299+00:00",
   "ali-1005010530053881": "2026-11-25T11:45:51.654477+00:00",
@@ -5178,9 +5185,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/kids school backpack",
-  "pick"
+  "pick",
+  "aliexpress/bag sealing clips"
  ],
  "recent_groups": [
   "videogames",
@@ -5191,17 +5198,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "other",
   "kids",
   "tech",
   "fashion",
   "home",
-  "tech"
+  "tech",
+  "kitchen"
  ],
  "recent_titles": [
-  "2K 5MP Wifi Home Security Camera Wireless Outdoor Magnetic Battery Powered Camera Surveillance AI Motion Detection Indoor HD Cam",
   "Acer HK03 Kids Wired Headphones for School 85/94dB Volume Limiter 3.5mm Jack Foldable Stereo Sound Headset for Girls Boy Gifts",
   "Columbia mens Phg Ascender Ii Softshell Jacket",
   "RC Stunt Car Children Double Sided Flip 2.4G Remote Control 360 Deree Rotation Off Road Drift RC Car Gifts For Kids Adults Boys",
@@ -5212,7 +5218,8 @@
   "Baseus 100W 20000mAh Power Bank Retractable USB-C Cable for iPhone 18 Duo 17 Pro Max Samsung S26 Portable Charger for Laptop",
   "Tommy Hilfiger Men's Active Soft Shell Jacket",
   "Kids LED Touch Pocket Watch for Women Men Backpack Pendant Silent Clock Portable Lanyard Fob Watches for Boys Girls School Gift",
-  "U.S. POLO ASSN. Women's Crew Neck Sweaters \u2013 Raglan, Cable Knit & Striped"
+  "U.S. POLO ASSN. Women's Crew Neck Sweaters \u2013 Raglan, Cable Knit & Striped",
+  "3D Printer Filament Vacuum Storage Bags Kit with Pump Desiccants Clips Moisture Proof Sealed Bag for PLA ABS PETG Filament"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5499,6 +5506,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136919
+ "since_ali": 0,
+ "tg_offset": 260136923
 }
