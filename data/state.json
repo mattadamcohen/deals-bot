@@ -18,6 +18,7 @@
   "kids gift toy": "2026-12-11T13:46:39.857085+00:00",
   "kids headphones": "2026-12-14T13:01:42.693992+00:00",
   "kids night light": "2026-12-14T06:45:45.031341+00:00",
+  "kids school backpack": "2026-12-14T18:46:01.192948+00:00",
   "kids science experiment kit": "2026-12-13T06:31:11.280405+00:00",
   "kids toys": "2026-12-14T05:16:00.411866+00:00",
   "kitchen gadgets": "2026-12-13T08:05:02.051203+00:00",
@@ -111,7 +112,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 32
+  "2026-12-14": 33
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -966,6 +967,7 @@
   "led solar pathway lights": "2026-11-16T06:01:27.251900+00:00",
   "led solar spot light": "2026-11-27T07:45:56.860854+00:00",
   "led solar string lights": "2026-12-13T12:31:37.050529+00:00",
+  "led touch pocket watch": "2026-12-14T18:46:06.193641+00:00",
   "led wall lights outdoor": "2026-11-21T13:31:03.898090+00:00",
   "lee all purpose classic": "2026-12-06T13:15:54.242999+00:00",
   "lee extreme motion athletic": "2026-11-29T19:31:08.049466+00:00",
@@ -2338,7 +2340,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 539,
+ "giveaway_last_count": 541,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2702,7 +2704,9 @@
   "7218924583",
   "633145850",
   "638450938",
-  "5559091281"
+  "5559091281",
+  "6865247426",
+  "586180202"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -2721,7 +2725,7 @@
  "last_group_at": "2026-12-14T17:18:58.584080+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T18:31:14.904588+00:00",
+ "last_post_at": "2026-12-14T18:46:06.193428+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2771,7 +2775,7 @@
    "left": 10
   },
   "2026-12-14": {
-   "joined": 55,
+   "joined": 57,
    "left": 4
   }
  },
@@ -5058,6 +5062,7 @@
   "ali-1005013350295201": "2026-12-03T19:00:59.584291+00:00",
   "ali-1005013380941252": "2026-12-12T06:46:04.929260+00:00",
   "ali-1005013387679616": "2026-11-28T14:44:00.980159+00:00",
+  "ali-1005013393366431": "2026-12-14T18:46:06.170213+00:00",
   "ali-1005013408734362": "2026-12-05T16:30:56.897979+00:00",
   "ali-1005013410757483": "2026-12-09T18:01:10.903319+00:00",
   "ali-1005013410767445": "2026-11-20T05:01:02.226983+00:00",
@@ -5136,10 +5141,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/board game family",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/kids school backpack"
  ],
  "recent_groups": [
   "videogames",
@@ -5150,17 +5155,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "kids",
   "fashion",
   "home",
   "other",
   "kids",
   "tech",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "Powerful Outdoor Solar LED Street Light Waterproof Solar Lamp Garden Yard Pathway Wall Decoration External Lighting Fixture",
   "Dickies Men's Relaxed Fit Straight-leg Duck Carpenter Jean",
   "2K 5MP Wifi Home Security Camera Wireless Outdoor Magnetic Battery Powered Camera Surveillance AI Motion Detection Indoor HD Cam",
   "Acer HK03 Kids Wired Headphones for School 85/94dB Volume Limiter 3.5mm Jack Foldable Stereo Sound Headset for Girls Boy Gifts",
@@ -5171,7 +5175,8 @@
   "Columbia womens Fire Side II Sherpa Full Zip",
   "3D Rolling Ball Maze Cube Brain Teaser Game for Kids Educational Sensory Fidget Toy Logical Thinking Family Board Games Gift",
   "Baseus 100W 20000mAh Power Bank Retractable USB-C Cable for iPhone 18 Duo 17 Pro Max Samsung S26 Portable Charger for Laptop",
-  "Tommy Hilfiger Men's Active Soft Shell Jacket"
+  "Tommy Hilfiger Men's Active Soft Shell Jacket",
+  "Kids LED Touch Pocket Watch for Women Men Backpack Pendant Silent Clock Portable Lanyard Fob Watches for Boys Girls School Gift"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5458,6 +5463,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136906
+ "since_ali": 0,
+ "tg_offset": 260136908
 }
