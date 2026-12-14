@@ -1,38 +1,5 @@
 [
  {
-  "asin": "B0D32K3FKS",
-  "title": "PUMA Men's Voltaic Evo Cross Training Shoes",
-  "title_he": "PUMA Voltaic Evo נעלי אימון לגברים",
-  "price": "$57.96",
-  "was": "",
-  "discount": "",
-  "rating": "4.5",
-  "reviews": "3,761",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2415,
-  "image": "https://m.media-amazon.com/images/I/71etQBvnqRL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0D32K3FKS?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2412,
-   2413,
-   2414,
-   2415,
-   2416
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/f4e16907-43d2-4426-8647-b5e7f1499512.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Men's sneakers",
-  "category_he": "סניקרס של מותגים במחירי מבצע",
-  "posted_at": "2026-12-13T19:30:52.405055+00:00"
- },
- {
   "asin": "B0CDZ88Z4B",
   "title": "Cole Haan Men's Grand Atlantic Sneaker",
   "title_he": "Cole Haan Grand Atlantic סניקרס לגברים",
@@ -1208,5 +1175,35 @@
   "category_en": "Home storage",
   "category_he": "אחסון לבית",
   "posted_at": "2026-12-14T15:46:02.707763+00:00"
+ },
+ {
+  "asin": "B0FYK3JQ9G",
+  "title": "Columbia womens Fire Side II Sherpa Full Zip",
+  "title_he": "Columbia Womens Fire Side II Sherpa Full Zip",
+  "price": "$57.00",
+  "was": "$95.00",
+  "discount": "40%",
+  "rating": "4.7",
+  "reviews": "4,743",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2502,
+  "image": "https://m.media-amazon.com/images/I/81dNWUwaSPL._AC_SL1500_.jpg",
+  "variant": 258,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2502,
+   2503
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/47a4ca10-d692-4e82-baf1-c0408467f5f0.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-14T16:16:42.574685+00:00"
  }
 ]
