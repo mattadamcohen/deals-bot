@@ -1450,6 +1450,11 @@ def inbox(state):
                 tg("sendMessage", chat_id=m["chat"]["id"], text="תודה! קיבלנו, נשלח לך את הגיפט קארד בקרוב 🎁")
             elif (m.get("text") or "").strip() and CONFIG.get("finder_on", True):
                 finder_request(state, m)
+            elif (m.get("text") or "").strip():  # finder off (Matt, Dec 14): Matt answers by hand
+                u = m.get("from") or {}
+                tg_owner(f"📩 Search request from {u.get('first_name', '')} {u.get('last_name', '')} "
+                         f"(@{u.get('username', '-')}, chat {m['chat']['id']}):\n{(m.get('text') or '')[:400]}")
+                tg("sendMessage", chat_id=m["chat"]["id"], text="תודה! 🙏 קיבלנו את הבקשה, נחזור אליך כאן עם אפשרויות בהקדם.")
             continue
         text = (m.get("text") or m.get("caption") or "")
         if m.get("forward_origin") or m.get("forward_from") or m.get("forward_from_chat") or m.get("forward_date"):
