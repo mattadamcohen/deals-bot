@@ -99,7 +99,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 20
+  "2026-12-14": 21
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -235,6 +235,7 @@
   "B0DJPCC7C9": "2026-12-07T08:16:08.989795+00:00",
   "B0DJWRLJMD": "2026-12-07T13:01:16.124575+00:00",
   "B0DJWTCSML": "2026-11-30T16:03:32.711934+00:00",
+  "B0DJYW3SHQ": "2026-12-14T13:16:48.250812+00:00",
   "B0DK4BMP6Y": "2026-12-02T15:46:07.882535+00:00",
   "B0DK4QPTDL": "2026-12-09T13:01:07.431766+00:00",
   "B0DK69LY2D": "2026-12-13T06:46:19.905869+00:00",
@@ -661,6 +662,7 @@
   "columbia park sherpa pullover": "2026-12-08T13:01:13.729834+00:00",
   "columbia pfg bonehead lea": "2026-12-02T15:46:07.882543+00:00",
   "columbia pfg castback non": "2026-11-26T19:01:03.236953+00:00",
+  "columbia phg ascender ii": "2026-12-14T13:16:48.250817+00:00",
   "columbia powder lite ii": "2026-12-07T06:31:15.752155+00:00",
   "columbia rugged ridge high": "2026-12-09T13:01:07.431771+00:00",
   "columbia sequoia grove ii": "2026-12-12T06:32:13.515146+00:00",
@@ -2298,7 +2300,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 515,
+ "giveaway_last_count": 516,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2631,7 +2633,8 @@
   "6053604049",
   "551566243",
   "117980417",
-  "6169814534"
+  "6169814534",
+  "502621093"
  ],
  "group_idx": 3,
  "group_sent": {
@@ -2650,7 +2653,7 @@
  "last_group_at": "2026-12-14T10:18:54.119427+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T13:01:46.174342+00:00",
+ "last_post_at": "2026-12-14T13:16:48.250505+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2697,7 +2700,7 @@
    "left": 10
   },
   "2026-12-14": {
-   "joined": 31,
+   "joined": 32,
    "left": 4
   }
  },
@@ -3879,14 +3882,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-14-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-14-15",
    "store": "amazon_focus",
    "url": "focus"
@@ -3898,6 +3893,14 @@
    "sid": "focus-brand-tech-2026-12-14-15",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-14-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -4155,6 +4158,7 @@
   "B0CLR7V452": "2026-12-11T08:31:38.019386+00:00",
   "B0CLRB4QLM": "2026-12-11T06:46:14.576733+00:00",
   "B0CLRBNCG9": "2026-12-06T17:33:01.121150+00:00",
+  "B0CLRBZYZQ": "2026-12-14T13:16:48.194088+00:00",
   "B0CM5FL5DS": "2026-11-30T07:49:01.206718+00:00",
   "B0CMS2FYQT": "2026-11-30T07:01:47.382795+00:00",
   "B0CN7Z563F": "2026-12-07T08:16:08.963497+00:00",
@@ -5005,10 +5009,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/solar garden lights",
   "pick",
   "pick",
-  "aliexpress/kids headphones"
+  "aliexpress/kids headphones",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -5019,17 +5023,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kids",
   "kitchen",
   "fashion",
   "tech",
   "home",
   "other",
   "tech",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "Under Armour Women's Rival Fleece Hoodie",
   "Cute Bubble Blowing Bun Squishy Set Soft Stress Relief Squeeze Ball With Steamer Case Kawaii Steamed Bun Shape Decompression Bun",
   "Skechers Women's Go Walk Flex Grand Entry",
   "QOOVI Magnetic Car Phone Holder Dashboard Cellphone Stand Air Vent Magnet 360\u00b0Rotating GPS Mount for iPhone 16 15 Xiaomi Samsung",
@@ -5040,7 +5043,8 @@
   "Powerful Outdoor Solar LED Street Light Waterproof Solar Lamp Garden Yard Pathway Wall Decoration External Lighting Fixture",
   "Dickies Men's Relaxed Fit Straight-leg Duck Carpenter Jean",
   "2K 5MP Wifi Home Security Camera Wireless Outdoor Magnetic Battery Powered Camera Surveillance AI Motion Detection Indoor HD Cam",
-  "Acer HK03 Kids Wired Headphones for School 85/94dB Volume Limiter 3.5mm Jack Foldable Stereo Sound Headset for Girls Boy Gifts"
+  "Acer HK03 Kids Wired Headphones for School 85/94dB Volume Limiter 3.5mm Jack Foldable Stereo Sound Headset for Girls Boy Gifts",
+  "Columbia mens Phg Ascender Ii Softshell Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5321,6 +5325,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136876
+ "since_ali": 1,
+ "tg_offset": 260136877
 }
