@@ -2837,6 +2837,24 @@ def main():
         ksp_cat_post(state, test=True)
         save_state(state)
         return
+    if arg("store") == "plp-find":  # list a results page Matt filtered (keyword = the /s?... part of the URL), Dec 14
+        amz = amazon_israel(state)
+        path = arg("keyword").split("amazon.com")[-1]
+        seen = []
+        for pg in (1, 2):
+            soup = BeautifulSoup(amz.get(f"{BASE}{path}&page={pg}").text, "html.parser")
+            for card in soup.select('div[data-component-type="s-search-result"][data-asin]'):
+                a = card.get("data-asin")
+                if re.fullmatch(r"[A-Z0-9]{10}", a or "") and a not in seen and \
+                        not card.select_one(".puis-sponsored-label-text, .s-sponsored-label-info-icon"):
+                    seen.append(a)
+        log(f"PLP {len(seen)} items")
+        for a in seen[:40]:
+            info = amz.product(a)
+            log(f"PLP {a} | {info.get('price')} | was {info.get('was')} | {info.get('rating')} ({info.get('reviews')}) | ship={info.get('shipping')} | {(info.get('title') or '')[:100]}")
+            time.sleep(1)
+        save_state(state)
+        return
     if arg("store") == "fashion-find":  # candidates for Matt's group posts: branded, <= $75, free shipping to Israel, 4.3+
         amz = amazon_israel(state)
         qs = [q.strip() for q in (arg("keyword") or "").split("|") if q.strip()]
