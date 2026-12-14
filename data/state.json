@@ -13,6 +13,7 @@
   "gaming mouse wireless": "2026-12-13T19:45:57.780261+00:00",
   "kids camera": "2026-12-12T10:46:12.390931+00:00",
   "kids gift toy": "2026-12-11T13:46:39.857085+00:00",
+  "kids night light": "2026-12-14T06:45:45.031341+00:00",
   "kids science experiment kit": "2026-12-13T06:31:11.280405+00:00",
   "kids toys": "2026-12-14T05:16:00.411866+00:00",
   "kitchen gadgets": "2026-12-13T08:05:02.051203+00:00",
@@ -79,7 +80,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 5
+  "2026-12-14": 6
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -518,6 +519,7 @@
   "beach sand play water": "2026-12-01T11:49:15.830287+00:00",
   "beard trimmer for men": "2026-11-19T18:01:09.178097+00:00",
   "bed sheet organizers and": "2026-11-30T15:45:46.614663+00:00",
+  "bedroom galaxy projector night": "2026-12-14T06:45:48.244793+00:00",
   "bedsure comforter duvet insert": "2026-12-06T10:28:28.213911+00:00",
   "bedsure fleece bed blankets": "2026-11-16T06:31:23.838497+00:00",
   "bedsure gentlesoft throw blanket": "2026-12-06T18:30:57.974567+00:00",
@@ -1520,6 +1522,7 @@
   "focus-men-s-brand-fashion-2026-12-13-18",
   "focus-men-s-brand-fashion-2026-12-13-21"
  ],
+ "giveaway_approval_asked": "2026-12-14T06:45:41.777415+00:00",
  "giveaway_dec1_archive": {
   "giveaway_entries": {
    "1017156201": {
@@ -2264,7 +2267,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 499,
+ "giveaway_last_count": 500,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2341,6 +2344,7 @@
    "link": "https://t.me/+_cw497ZTgQc2MmQ0"
   }
  },
+ "giveaway_reminders_done": [],
  "giveaway_seen": [
   "309735648",
   "1073213095",
@@ -2578,7 +2582,8 @@
   "5112756326",
   "7168811522",
   "471565568",
-  "1707312738"
+  "1707312738",
+  "6762808855"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -2597,7 +2602,7 @@
  "last_group_at": "2026-12-13T17:18:41.573293+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T16:49:34.011775+00:00",
- "last_post_at": "2026-12-14T06:31:41.619360+00:00",
+ "last_post_at": "2026-12-14T06:45:48.244654+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2643,7 +2648,7 @@
    "left": 10
   },
   "2026-12-14": {
-   "joined": 13,
+   "joined": 14,
    "left": 2
   }
  },
@@ -4600,6 +4605,7 @@
   "ali-1005009187146996": "2026-11-19T16:01:27.484878+00:00",
   "ali-1005009211834225": "2026-12-04T06:01:05.169412+00:00",
   "ali-1005009212557833": "2026-11-21T06:01:01.120479+00:00",
+  "ali-1005009221947522": "2026-12-14T06:45:48.176931+00:00",
   "ali-1005009231092367": "2026-12-02T11:01:04.026165+00:00",
   "ali-1005009234854371": "2026-12-07T13:46:26.345751+00:00",
   "ali-1005009261328158": "2026-11-25T13:31:24.017529+00:00",
@@ -4952,10 +4958,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids toys",
   "pick",
   "aliexpress/gaming headset",
-  "pick"
+  "pick",
+  "aliexpress/kids night light"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -4966,17 +4972,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "tech",
   "fashion",
   "kids",
   "kitchen",
   "tech",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "3L Stainless Steel Wireless Recharging Sensor Cat Water Fountain Auto Drinking Fountain For Cats Dog Drinker Pet Dispenser Bowl",
   "Calvin Klein Men's Cotton Classics 3-Pack Undershirts",
   "Amazon Essentials Men's 100% Cotton Flannel Pajama Pants, Relaxed Fit Lounge and Sleep Pant with Elastic Waist, Drawstring",
   "\u05d0\u05d5\u05d6\u05e0\u05d9\u05d5\u05ea JBL Wave Beam 2 True Wireless, \u05e9\u05d7\u05d5\u05e8",
@@ -4987,7 +4992,8 @@
   "Dancing Cactus 120 Song Speaker Talking Usb Battery Voice Repeat Plush Cactu Dancer Toy Talk Plushie Stuffed Toys For Kids Gift",
   "imarku Magnetic Knife Holder for Wall - 16 Inch Acacia Wood Magnetic Knife Strip with Powerful Magnet, Knife Magnetic Strip for Kitchen Utensil Organizer with 4 Hooks, Dark Gray",
   "ATTACK SHARK L80PRO Wireless Gaming Headset 2.4G/BT/Wired Ultra-Light 40mm Drivers Low Latency Headphone for PC PS5 Switch Xbox",
-  "Nautica Men's Quarter-Zip Sweater"
+  "Nautica Men's Quarter-Zip Sweater",
+  "Bedroom Galaxy Projector Night Light HD Image Star Projector 13 Film Discs Kids Planetarium Projector 360\u00b0 Rotation Galaxy Light"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5268,6 +5274,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136856
+ "since_ali": 0,
+ "tg_offset": 260136857
 }
