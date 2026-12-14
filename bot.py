@@ -2200,6 +2200,13 @@ def manual_reply(state):
     """Hand-made answer to a finder user (Matt's request): config "manual_reply" = {chat_id, intro_he, queries,
     require_any, need, avoid, max_usd, count, send}. send=false only logs the picks and tells Matt."""
     m = CONFIG.get("manual_reply") or {}
+    for x in m.get("items", []):  # short links from Matt (link.amazon/...) -> ASIN (Dec 14)
+        if x.get("url") and not x.get("asin"):
+            p = parse_pick(x["url"])
+            if p and p[0] == "amazon":
+                x["asin"] = p[1]
+            else:
+                log(f"manual reply: couldn't read an ASIN from {x['url']}")
     fixed = {x["asin"]: x for x in m.get("items", []) if x.get("asin")}  # Matt's own picks for this user, with his notes
     ali = [x for x in m.get("items", []) if x.get("ali")]  # Matt's AliExpress picks: {ali, title_he, usd, was_usd, rating, sold, image, link, note_he}
     amz = amazon_israel(state) if (fixed or m.get("queries")) else None

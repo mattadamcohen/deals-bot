@@ -5831,29 +5831,7 @@
       }
     ]
   },
-  "manual_reply": {
-    "chat_id": "8775276959",
-    "send": true,
-    "intro_he": "👟 אם חיפשתם נעלי Cole Haan לגבר, הנה כמה אפשרויות שמצאנו בשבילכם:",
-    "items": [
-      {
-        "asin": "B0B69HQCSR",
-        "note_he": ""
-      },
-      {
-        "asin": "B07BB2691K",
-        "note_he": ""
-      },
-      {
-        "asin": "B08KNT6CDT",
-        "note_he": ""
-      },
-      {
-        "asin": "B0FFM7V56C",
-        "note_he": ""
-      }
-    ]
-  },
+  "manual_reply": {"chat_id": "8775276959", "send": true, "intro_he": "👟 היי! מצאנו בשבילך עוד נעלי Cole Haan לגבר, כולן עד $75:", "items": [{"url": "https://link.amazon/B010EGlz6", "note_he": ""}, {"url": "https://link.amazon/B08jvVmUz", "note_he": ""}, {"url": "https://link.amazon/B09J82lA4", "note_he": ""}, {"url": "https://link.amazon/B061DeWoF", "note_he": ""}, {"url": "https://link.amazon/B02ny7OAn", "note_he": ""}, {"url": "https://link.amazon/B04TiOITR", "note_he": ""}], "outro_he": "🙏 מחפש צבע או מידה מסוימים? כתוב לנו כאן ונמצא לך בדיוק את מה שמתאים.\n\nועוד דילים כל יום בערוץ: t.me/ilamazondeals"},
   "manual_groups": [
     {
       "sid": "mgroup-1207-watches",
