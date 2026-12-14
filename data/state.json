@@ -110,7 +110,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 30
+  "2026-12-14": 31
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -233,6 +233,7 @@
   "B0DBSJ1ZMT": "2026-12-09T16:21:57.243759+00:00",
   "B0DC637Z9L": "2026-11-29T15:30:53.155275+00:00",
   "B0DCBL7V6C": "2026-12-09T07:46:02.040265+00:00",
+  "B0DD97P1TX": "2026-12-14T18:16:51.668427+00:00",
   "B0DD9X44HM": "2026-11-21T10:30:52.763989+00:00",
   "B0DDT92PWJ": "2026-11-23T06:46:02.457860+00:00",
   "B0DF2KNRHC": "2026-11-23T18:04:28.430496+00:00",
@@ -1368,6 +1369,7 @@
   "timemore basic mirror pour": "2026-11-23T17:46:20.002492+00:00",
   "tnce tuya wifi zigbee": "2026-11-27T07:15:48.525966+00:00",
   "tom s of maine": "2026-12-06T12:15:56.138205+00:00",
+  "tommy hilfiger active soft": "2026-12-14T18:16:51.668434+00:00",
   "tommy hilfiger cable knit": "2026-12-10T20:16:20.411566+00:00",
   "tommy hilfiger classic zip": "2026-12-13T13:01:25.323076+00:00",
   "tommy hilfiger down alternative": "2026-12-01T20:16:07.802317+00:00",
@@ -2303,6 +2305,12 @@
    "username": "",
    "via": "bot"
   },
+  "7218924583": {
+   "at": "2026-12-14T18:15:45.361592+00:00",
+   "name": "aa",
+   "username": "poikny",
+   "via": "bot"
+  },
   "7451033627": {
    "at": "2026-12-09T15:01:20.415212+00:00",
    "name": "Gad",
@@ -2328,7 +2336,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 534,
+ "giveaway_last_count": 536,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2345,7 +2353,8 @@
   "https://t.me/+d4DBdXVxb8kxZjRk": "758494005",
   "https://t.me/+dlp8ho0hlLk0ZGNk": "8942957999",
   "https://t.me/+g5yrj3BSuhNkZTY0": "7289059091",
-  "https://t.me/+sE9ljVO-fQE5NmE0": "592787776"
+  "https://t.me/+sE9ljVO-fQE5NmE0": "592787776",
+  "https://t.me/+v0ew-5vAyAQwNzZk": "7218924583"
  },
  "giveaway_refs": {
   "1125221452": {
@@ -2379,6 +2388,10 @@
   "6673586863": {
    "joined": [],
    "link": "https://t.me/+9tcqTdd518llMDY0"
+  },
+  "7218924583": {
+   "joined": [],
+   "link": "https://t.me/+v0ew-5vAyAQwNzZk"
   },
   "7289059091": {
    "joined": [],
@@ -2682,7 +2695,9 @@
   "8729297130",
   "198379180",
   "536862131",
-  "9298466895"
+  "9298466895",
+  "1536139623",
+  "7218924583"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -2701,7 +2716,7 @@
  "last_group_at": "2026-12-14T17:18:58.584080+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T18:01:33.876173+00:00",
+ "last_post_at": "2026-12-14T18:16:51.668028+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2750,7 +2765,7 @@
    "left": 10
   },
   "2026-12-14": {
-   "joined": 50,
+   "joined": 52,
    "left": 4
   }
  },
@@ -3966,33 +3981,25 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-14-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-14-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-14-17",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-14-19",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-14-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-14-20",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4036,6 +4043,7 @@
   "B015NBTAOW": "2026-12-09T16:21:57.208880+00:00",
   "B0160HYB8S": "2026-11-14T16:08:08.009745+00:00",
   "B0170TFNXM": "2026-12-01T14:16:50.220322+00:00",
+  "B01AWU2HS0": "2026-12-14T18:16:51.625252+00:00",
   "B01C3LK3VE": "2026-12-13T20:16:21.040965+00:00",
   "B01C3LKC4W": "2026-12-10T10:04:23.273068+00:00",
   "B01CYZHGC8": "2026-11-20T15:00:56.986352+00:00",
@@ -5121,9 +5129,9 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/travel packing cubes",
   "pick",
   "aliexpress/board game family",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -5135,17 +5143,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "kids",
   "fashion",
   "home",
   "other",
   "kids",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Samsung 860 EVO 500GB 2.5 Inch SATA III Internal SSD (MZ-76E500B/AM)",
   "Powerful Outdoor Solar LED Street Light Waterproof Solar Lamp Garden Yard Pathway Wall Decoration External Lighting Fixture",
   "Dickies Men's Relaxed Fit Straight-leg Duck Carpenter Jean",
   "2K 5MP Wifi Home Security Camera Wireless Outdoor Magnetic Battery Powered Camera Surveillance AI Motion Detection Indoor HD Cam",
@@ -5156,7 +5163,8 @@
   "Electronics Organizer Bag Waterproof Carrying Pouch Travel Bag Universal Cable Organizer Electronics Storage Bag Accessories",
   "Columbia womens Fire Side II Sherpa Full Zip",
   "3D Rolling Ball Maze Cube Brain Teaser Game for Kids Educational Sensory Fidget Toy Logical Thinking Family Board Games Gift",
-  "Baseus 100W 20000mAh Power Bank Retractable USB-C Cable for iPhone 18 Duo 17 Pro Max Samsung S26 Portable Charger for Laptop"
+  "Baseus 100W 20000mAh Power Bank Retractable USB-C Cable for iPhone 18 Duo 17 Pro Max Samsung S26 Portable Charger for Laptop",
+  "Tommy Hilfiger Men's Active Soft Shell Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5443,6 +5451,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136897
+ "since_ali": 1,
+ "tg_offset": 260136903
 }
