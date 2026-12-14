@@ -2491,7 +2491,9 @@ def post_due(state):
         nowi = now().isoformat()
         done = set(state.get("scheduled_picks_done", []))
         ready = [x for x in state.get("pick_queue", []) if not x.get("focus") and x.get("not_before", "") <= nowi] + \
-                [x for x in CONFIG.get("scheduled_picks", []) if x["sid"] not in done and x.get("not_before", "") <= nowi]
+                [x for x in CONFIG.get("scheduled_picks", []) if x["sid"] not in done and x.get("not_before", "") <= nowi] + \
+                [g for g in CONFIG.get("manual_groups", []) if g["sid"] not in state.get("manual_groups_done", [])
+                 and g.get("not_before", "") <= nowi]  # Matt's approved group posts don't wait for tomorrow (Dec 14)
         last = state.get("last_post_at")
         since = (now() - datetime.fromisoformat(last)).total_seconds() / 60 if last else 1e9
         if ready and since >= 10:
