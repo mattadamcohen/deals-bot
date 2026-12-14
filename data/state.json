@@ -32,6 +32,7 @@
   "portable fan": "2026-12-12T20:15:54.171038+00:00",
   "power bank": "2026-12-11T14:31:04.245422+00:00",
   "ps5 accessories": "2026-12-13T15:15:47.416378+00:00",
+  "rc wall climbing car": "2026-12-14T15:16:34.825544+00:00",
   "reusable zip lock bags": "2026-12-14T09:46:07.751752+00:00",
   "robot vacuum cleaner": "2026-12-13T05:01:30.962867+00:00",
   "shower head high pressure": "2026-12-13T07:05:37.366814+00:00",
@@ -104,7 +105,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 22
+  "2026-12-14": 23
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1214,6 +1215,7 @@
   "razer blackshark v x": "2026-12-12T14:49:45.291797+00:00",
   "razor holder bathroom storage": "2026-12-12T11:30:59.760655+00:00",
   "rc robot dog with": "2026-12-04T10:15:45.445485+00:00",
+  "rc stunt car children": "2026-12-14T15:16:42.842085+00:00",
   "realistic finished reborn doll": "2026-11-25T07:45:43.797000+00:00",
   "rear view monitor ips": "2026-11-18T09:01:37.043876+00:00",
   "record voice activated recorder": "2026-12-06T19:31:02.286519+00:00",
@@ -1503,7 +1505,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-10-21",
   "focus-kitchen-and-home-2026-12-11-11",
   "focus-kitchen-and-home-2026-12-11-16",
   "focus-kitchen-and-home-2026-12-11-21",
@@ -1514,6 +1515,7 @@
   "focus-kitchen-and-home-2026-12-13-16",
   "focus-kitchen-and-home-2026-12-13-21",
   "focus-kitchen-and-home-2026-12-14-11",
+  "focus-kitchen-and-home-2026-12-14-16",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -2308,7 +2310,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 521,
+ "giveaway_last_count": 522,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2647,7 +2649,8 @@
   "5174521959",
   "826276777",
   "579257423",
-  "512602635"
+  "512602635",
+  "681092041"
  ],
  "group_idx": 3,
  "group_sent": {
@@ -2666,7 +2669,7 @@
  "last_group_at": "2026-12-14T10:18:54.119427+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T15:01:29.455141+00:00",
+ "last_post_at": "2026-12-14T15:16:42.841859+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2714,7 +2717,7 @@
    "left": 10
   },
   "2026-12-14": {
-   "joined": 37,
+   "joined": 38,
    "left": 4
   }
  },
@@ -3896,31 +3899,77 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-14-15",
+   "sid": "focus-brand-fashion-2026-12-14-14",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
-   "focus": true,
-   "id": "Brand tech",
+   "alt": [],
+   "id": "B0C9MWPKSG",
+   "not_before": "2026-12-14T15:30:00+00:00",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-14-15",
-   "store": "amazon_focus",
-   "url": "focus"
+   "sid": "pick-1214-B0C9MWPKSG",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0C9MWPKSG?tag=ilamazondeals-20"
   },
   {
-   "focus": true,
-   "id": "coupon",
+   "alt": [],
+   "id": "1005013003731239",
+   "not_before": "2026-12-14T17:30:00+00:00",
    "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-14-14",
-   "store": "ali_coupon",
-   "url": "coupon"
+   "sid": "pick-1214-1005013003731239",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3xGuy8v"
+  },
+  {
+   "alt": [],
+   "id": "B0BYNYWKC7",
+   "not_before": "2026-12-15T08:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1214-B0BYNYWKC7",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0BYNYWKC7?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "B0G26JBFNH",
+   "not_before": "2026-12-15T10:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1214-B0G26JBFNH",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0G26JBFNH?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "B0FR1G7446",
+   "not_before": "2026-12-15T12:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1214-B0FR1G7446",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0FR1G7446?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "1005013146710368",
+   "not_before": "2026-12-15T14:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1214-1005013146710368",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3dkc6qV"
   },
   {
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-14-14",
+   "sid": "focus-brand-fashion-2026-12-14-17",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-14-16",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4469,6 +4518,7 @@
   "ali-1005006678192161": "2026-11-18T09:30:54.342358+00:00",
   "ali-1005006685436528": "2026-11-23T10:31:23.525512+00:00",
   "ali-1005006691583009": "2026-12-13T08:05:07.729586+00:00",
+  "ali-1005006699028732": "2026-12-14T15:16:42.801720+00:00",
   "ali-1005006703940778": "2026-11-24T09:01:02.130578+00:00",
   "ali-1005006713514328": "2026-11-23T11:30:57.598076+00:00",
   "ali-1005006738672284": "2026-11-21T11:01:03.255132+00:00",
@@ -5037,9 +5087,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/kids headphones",
-  "pick"
+  "pick",
+  "aliexpress/rc wall climbing car"
  ],
  "recent_groups": [
   "videogames",
@@ -5050,17 +5100,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kitchen",
   "fashion",
   "tech",
   "home",
   "other",
   "tech",
   "home",
-  "fashion"
+  "fashion",
+  "kids"
  ],
  "recent_titles": [
-  "Cute Bubble Blowing Bun Squishy Set Soft Stress Relief Squeeze Ball With Steamer Case Kawaii Steamed Bun Shape Decompression Bun",
   "Skechers Women's Go Walk Flex Grand Entry",
   "QOOVI Magnetic Car Phone Holder Dashboard Cellphone Stand Air Vent Magnet 360\u00b0Rotating GPS Mount for iPhone 16 15 Xiaomi Samsung",
   "MAGNA-TILES microMAGS 26-Piece Travel Magnetic Construction Set \u2013 Bold Colors, The Original Magnetic Building Brand",
@@ -5071,7 +5120,8 @@
   "Dickies Men's Relaxed Fit Straight-leg Duck Carpenter Jean",
   "2K 5MP Wifi Home Security Camera Wireless Outdoor Magnetic Battery Powered Camera Surveillance AI Motion Detection Indoor HD Cam",
   "Acer HK03 Kids Wired Headphones for School 85/94dB Volume Limiter 3.5mm Jack Foldable Stereo Sound Headset for Girls Boy Gifts",
-  "Columbia mens Phg Ascender Ii Softshell Jacket"
+  "Columbia mens Phg Ascender Ii Softshell Jacket",
+  "RC Stunt Car Children Double Sided Flip 2.4G Remote Control 360 Deree Rotation Off Road Drift RC Car Gifts For Kids Adults Boys"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5268,6 +5318,12 @@
   "pick-1211-B0CTHYB7TC",
   "pick-1211-B0F3421LBZ",
   "pick-1211-B0H5CFR1RD",
+  "pick-1214-1005013003731239",
+  "pick-1214-1005013146710368",
+  "pick-1214-B0BYNYWKC7",
+  "pick-1214-B0C9MWPKSG",
+  "pick-1214-B0FR1G7446",
+  "pick-1214-B0G26JBFNH",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -5352,6 +5408,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136884
+ "since_ali": 0,
+ "tg_offset": 260136885
 }
