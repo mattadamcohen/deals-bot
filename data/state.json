@@ -15,6 +15,7 @@
   "external ssd": "2026-12-12T19:06:12.286530+00:00",
   "gaming headset": "2026-12-14T06:01:01.333797+00:00",
   "gaming mouse wireless": "2026-12-13T19:45:57.780261+00:00",
+  "gift for women": "2026-12-14T20:31:08.316964+00:00",
   "kids camera": "2026-12-12T10:46:12.390931+00:00",
   "kids gift toy": "2026-12-11T13:46:39.857085+00:00",
   "kids headphones": "2026-12-14T13:01:42.693992+00:00",
@@ -121,7 +122,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 37
+  "2026-12-14": 38
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -719,6 +720,7 @@
   "cuisinart cfe- psn sienna": "2026-12-14T17:18:58.325400+00:00",
   "cuisinart pc ceramic coated": "2026-12-09T17:09:32.838104+00:00",
   "cupkin christmas sticker book": "2026-11-29T14:31:08.774998+00:00",
+  "custom acrylic plaque customizable": "2026-12-14T20:31:13.944011+00:00",
   "custom photo projection necklace": "2026-11-19T08:01:17.368084+00:00",
   "cusu memoria ram ddr": "2026-12-01T05:30:55.708826+00:00",
   "cute bubble blowing bun": "2026-12-14T07:46:02.366154+00:00",
@@ -2356,7 +2358,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 554,
+ "giveaway_last_count": 555,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2741,7 +2743,8 @@
   "5784849543",
   "1845272766",
   "1082419467",
-  "560537547"
+  "560537547",
+  "711931134"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -2761,7 +2764,7 @@
  "last_group_at": "2026-12-14T17:18:58.584080+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T20:16:08.889742+00:00",
+ "last_post_at": "2026-12-14T20:31:13.943807+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2811,7 +2814,7 @@
    "left": 10
   },
   "2026-12-14": {
-   "joined": 71,
+   "joined": 72,
    "left": 5
   }
  },
@@ -5016,6 +5019,7 @@
   "ali-1005012304405104": "2026-11-30T17:30:55.351727+00:00",
   "ali-1005012306488894": "2026-11-18T13:31:21.375142+00:00",
   "ali-1005012326833838": "2026-12-12T09:45:56.736327+00:00",
+  "ali-1005012328446845": "2026-12-14T20:31:13.751549+00:00",
   "ali-1005012356700292": "2026-11-17T12:30:56.536813+00:00",
   "ali-1005012370649612": "2026-11-22T16:01:17.473481+00:00",
   "ali-1005012388919363": "2026-11-29T19:45:57.908472+00:00",
@@ -5180,10 +5184,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids school backpack",
   "pick",
   "aliexpress/bag sealing clips",
-  "pick"
+  "pick",
+  "aliexpress/gift for women"
  ],
  "recent_groups": [
   "videogames",
@@ -5194,17 +5198,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "other",
   "kids",
   "tech",
   "fashion",
   "home",
   "tech",
   "kitchen",
-  "other"
+  "other",
+  "home"
  ],
  "recent_titles": [
-  "Columbia mens Phg Ascender Ii Softshell Jacket",
   "RC Stunt Car Children Double Sided Flip 2.4G Remote Control 360 Deree Rotation Off Road Drift RC Car Gifts For Kids Adults Boys",
   "Reebok Mens Heavyweight Puffer Jacket with Hood, Fleece Lined Winter Coat",
   "Electronics Organizer Bag Waterproof Carrying Pouch Travel Bag Universal Cable Organizer Electronics Storage Bag Accessories",
@@ -5215,7 +5218,8 @@
   "Kids LED Touch Pocket Watch for Women Men Backpack Pendant Silent Clock Portable Lanyard Fob Watches for Boys Girls School Gift",
   "U.S. POLO ASSN. Women's Crew Neck Sweaters \u2013 Raglan, Cable Knit & Striped",
   "3D Printer Filament Vacuum Storage Bags Kit with Pump Desiccants Clips Moisture Proof Sealed Bag for PLA ABS PETG Filament",
-  "Cole Haan Men's Grand Crosscourt Traveler Sneaker"
+  "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
+  "1 Custom Acrylic Plaque \u2013 Customizable with Photos; Birthday Gift for Friends, Women, Mothers, and Grandmothers; Tabletop Orname"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5502,6 +5506,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136925
+ "since_ali": 0,
+ "tg_offset": 260136926
 }
