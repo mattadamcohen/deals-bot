@@ -2350,8 +2350,14 @@ def ksp_cat_post(state, test=False):
         text = "\n".join(f"{RLM}{l}" if l else "" for l in g["caption_he"]) + f'\n\n{RLM}👉 <a href="{esc(url)}">לכל האפשרויות ב-KSP</a>'
         files, media = {}, []
         for n, path in enumerate(g["images"], 1):
-            files[f"p{n}"] = (f"p{n}.jpg", (ROOT / path).read_bytes(), "image/jpeg")
+            data = square_photo(path) if str(path).startswith("http") else (ROOT / path).read_bytes()  # URLs too (Dec 14)
+            if not data:
+                log(f"KSP category post {g['sid']}: photo {path} didn't load, skipping it")
+                continue
+            files[f"p{n}"] = (f"p{n}.jpg", data, "image/jpeg")
             media.append({"type": "photo", "media": f"attach://p{n}"})
+        if not media:
+            return False
         media[0].update(caption=text, parse_mode="HTML")
         chat = str(CONFIG.get("owner_chat_id")) if test else TG_CHAT
         r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendMediaGroup",
