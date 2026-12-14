@@ -79,7 +79,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 4
+  "2026-12-14": 5
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -105,7 +105,7 @@
   "B07YXLS1JR": "2026-12-04T05:01:21.334726+00:00",
   "B07YXMPW1M": "2026-12-05T18:01:24.496068+00:00",
   "B081JXF75T": "2026-12-09T07:01:25.333631+00:00",
-  "B0846KM4RB": "2026-12-10T05:02:01.773412+00:00",
+  "B0846KM4RB": "2026-12-14T06:31:41.619780+00:00",
   "B089FH359Q": "2026-12-02T18:16:53.947573+00:00",
   "B089GYBVSF": "2026-12-03T20:31:01.336686+00:00",
   "B08HGTC7B1": "2026-12-01T12:46:25.527859+00:00",
@@ -1028,7 +1028,7 @@
   "nautica bifold leather wallet": "2026-12-07T13:16:53.768410+00:00",
   "nautica golf windbreaker jacket": "2026-12-13T10:48:34.837111+00:00",
   "nautica lightweight sailing jacket": "2026-12-04T12:31:20.820540+00:00",
-  "nautica quarter-zip sweater": "2026-12-10T05:02:01.773419+00:00",
+  "nautica quarter-zip sweater": "2026-12-14T06:31:41.619788+00:00",
   "needoh cloud pleaser slow": "2026-11-22T16:16:26.968771+00:00",
   "needoh fuzz ball smile": "2026-12-07T10:06:34.344416+00:00",
   "needoh halloween christmas squeeze": "2026-11-24T08:02:05.266202+00:00",
@@ -2597,7 +2597,7 @@
  "last_group_at": "2026-12-13T17:18:41.573293+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-13T16:49:34.011775+00:00",
- "last_post_at": "2026-12-14T06:01:04.795476+00:00",
+ "last_post_at": "2026-12-14T06:31:41.619360+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3851,14 +3851,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-13-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-13-22",
    "store": "amazon_focus",
    "url": "focus"
@@ -3979,6 +3971,7 @@
   "B0846KKHK2": "2026-11-18T19:04:42.905275+00:00",
   "B0846KLSD9": "2026-12-10T05:02:01.743038+00:00",
   "B0846L1432": "2026-12-05T20:01:22.871464+00:00",
+  "B0846L1FFY": "2026-12-14T06:31:41.544312+00:00",
   "B084HLD1XX": "2026-12-13T16:31:20.305545+00:00",
   "B084JDVT64": "2026-12-12T10:04:11.656383+00:00",
   "B085DTZQNZ": "2026-12-09T05:34:15.989354+00:00",
@@ -4959,10 +4952,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/kids toys",
   "pick",
-  "aliexpress/gaming headset"
+  "aliexpress/gaming headset",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -4973,17 +4966,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "kids",
   "fashion",
   "tech",
   "fashion",
   "kids",
   "kitchen",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "LEGO Icons 72306 \u05e4\u05dc\u05d9\u05d9\u05e1\u05d8\u05d9\u05d9\u05e9\u05df",
   "3L Stainless Steel Wireless Recharging Sensor Cat Water Fountain Auto Drinking Fountain For Cats Dog Drinker Pet Dispenser Bowl",
   "Calvin Klein Men's Cotton Classics 3-Pack Undershirts",
   "Amazon Essentials Men's 100% Cotton Flannel Pajama Pants, Relaxed Fit Lounge and Sleep Pant with Elastic Waist, Drawstring",
@@ -4994,7 +4986,8 @@
   "PUMA Men's Tazon 6 Cross Training Shoes",
   "Dancing Cactus 120 Song Speaker Talking Usb Battery Voice Repeat Plush Cactu Dancer Toy Talk Plushie Stuffed Toys For Kids Gift",
   "imarku Magnetic Knife Holder for Wall - 16 Inch Acacia Wood Magnetic Knife Strip with Powerful Magnet, Knife Magnetic Strip for Kitchen Utensil Organizer with 4 Hooks, Dark Gray",
-  "ATTACK SHARK L80PRO Wireless Gaming Headset 2.4G/BT/Wired Ultra-Light 40mm Drivers Low Latency Headphone for PC PS5 Switch Xbox"
+  "ATTACK SHARK L80PRO Wireless Gaming Headset 2.4G/BT/Wired Ultra-Light 40mm Drivers Low Latency Headphone for PC PS5 Switch Xbox",
+  "Nautica Men's Quarter-Zip Sweater"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5275,6 +5268,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136856
 }
