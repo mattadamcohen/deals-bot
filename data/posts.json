@@ -1,38 +1,5 @@
 [
  {
-  "asin": "B0FWBDLL6K",
-  "title": "adidas Men's Lite Racer Adapt 8.0",
-  "title_he": "adidas Lite Racer Adapt 8.0 לגברים",
-  "price": "$55.90",
-  "was": "$70.00",
-  "discount": "20%",
-  "rating": "4.6",
-  "reviews": "642",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2413,
-  "image": "https://m.media-amazon.com/images/I/61lZVxgT+CL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0FWBDLL6K?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2412,
-   2413,
-   2414,
-   2415,
-   2416
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Men's sneakers",
-  "category_he": "סניקרס של מותגים במחירי מבצע",
-  "posted_at": "2026-12-13T19:30:52.237092+00:00"
- },
- {
   "asin": "B0FT393H2J",
   "title": "adidas Men's Runfalcon 6",
   "title_he": "adidas Runfalcon 6 נעלי ריצה לגברים",
@@ -1217,5 +1184,35 @@
   "category_en": "Kids toys",
   "category_he": "צעצועים לילדים",
   "posted_at": "2026-12-14T15:16:42.839288+00:00"
+ },
+ {
+  "asin": "B0C9MWPKSG",
+  "title": "Reebok Mens Heavyweight Puffer Jacket with Hood, Fleece Lined Winter Coat",
+  "title_he": "Reebok Mens Heavyweight Puffer Jacket with Hood, Fleece Lined Winter Coat",
+  "price": "$38.39",
+  "was": "$59.99",
+  "discount": "36%",
+  "rating": "4.6",
+  "reviews": "587",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2496,
+  "image": "https://m.media-amazon.com/images/I/71j2HXo9vtL._AC_SL1500_.jpg",
+  "variant": 324,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2496,
+   2497
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/97fbb641-4f5e-49e0-ba60-4e3288b7c51b.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-14T15:31:22.937645+00:00"
  }
 ]
