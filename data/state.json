@@ -121,7 +121,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 36
+  "2026-12-14": 37
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -338,7 +338,7 @@
   "B0FYJ5NKQQ": "2026-12-09T05:16:30.627189+00:00",
   "B0G1279DC2": "2026-12-08T06:46:13.321941+00:00",
   "B0G1C9R6J6": "2026-12-10T06:31:19.562125+00:00",
-  "B0G1VJ1537": "2026-12-09T19:46:20.414249+00:00",
+  "B0G1VJ1537": "2026-12-14T20:16:08.890071+00:00",
   "B0G26TJLWV": "2026-11-29T14:31:08.774996+00:00",
   "B0G2MX1GKP": "2026-11-20T14:01:00.195959+00:00",
   "B0G2STSGW3": "2026-12-12T12:01:56.072287+00:00",
@@ -669,7 +669,7 @@
   "coffee knock box anti": "2026-11-22T08:45:48.488821+00:00",
   "coffee knock box espresso": "2026-12-11T20:19:42.597798+00:00",
   "cole haan grand atlantic": "2026-12-13T19:30:52.491281+00:00",
-  "cole haan grand crosscourt": "2026-12-14T05:01:44.224594+00:00",
+  "cole haan grand crosscourt": "2026-12-14T20:16:08.890077+00:00",
   "cole haan grandpro ashland": "2026-12-07T17:45:54.265954+00:00",
   "color and shape matching": "2026-12-03T13:50:06.831997+00:00",
   "colorful liquid glass crystal": "2026-11-29T11:15:54.776178+00:00",
@@ -2761,7 +2761,7 @@
  "last_group_at": "2026-12-14T17:18:58.584080+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T20:01:14.641871+00:00",
+ "last_post_at": "2026-12-14T20:16:08.889742+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4027,22 +4027,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-14-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-14-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-14-21",
@@ -4054,6 +4038,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-14-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-14-22",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4247,6 +4239,7 @@
   "B0B3NDRYW8": "2026-12-13T14:46:33.728453+00:00",
   "B0B4H6K6J7": "2026-12-06T09:31:14.956245+00:00",
   "B0B4KSWGWX": "2026-12-09T17:09:32.718816+00:00",
+  "B0B69H6656": "2026-12-14T20:16:08.826808+00:00",
   "B0B69J7QTC": "2026-12-09T19:46:20.320697+00:00",
   "B0B6B25BKW": "2026-11-20T14:01:00.195937+00:00",
   "B0B6B6GD4G": "2026-12-08T20:46:06.538351+00:00",
@@ -5187,10 +5180,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/kids school backpack",
   "pick",
-  "aliexpress/bag sealing clips"
+  "aliexpress/bag sealing clips",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -5201,17 +5194,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "other",
   "kids",
   "tech",
   "fashion",
   "home",
   "tech",
-  "kitchen"
+  "kitchen",
+  "other"
  ],
  "recent_titles": [
-  "Acer HK03 Kids Wired Headphones for School 85/94dB Volume Limiter 3.5mm Jack Foldable Stereo Sound Headset for Girls Boy Gifts",
   "Columbia mens Phg Ascender Ii Softshell Jacket",
   "RC Stunt Car Children Double Sided Flip 2.4G Remote Control 360 Deree Rotation Off Road Drift RC Car Gifts For Kids Adults Boys",
   "Reebok Mens Heavyweight Puffer Jacket with Hood, Fleece Lined Winter Coat",
@@ -5222,7 +5214,8 @@
   "Tommy Hilfiger Men's Active Soft Shell Jacket",
   "Kids LED Touch Pocket Watch for Women Men Backpack Pendant Silent Clock Portable Lanyard Fob Watches for Boys Girls School Gift",
   "U.S. POLO ASSN. Women's Crew Neck Sweaters \u2013 Raglan, Cable Knit & Striped",
-  "3D Printer Filament Vacuum Storage Bags Kit with Pump Desiccants Clips Moisture Proof Sealed Bag for PLA ABS PETG Filament"
+  "3D Printer Filament Vacuum Storage Bags Kit with Pump Desiccants Clips Moisture Proof Sealed Bag for PLA ABS PETG Filament",
+  "Cole Haan Men's Grand Crosscourt Traveler Sneaker"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5509,6 +5502,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136925
 }
