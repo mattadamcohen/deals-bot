@@ -241,7 +241,7 @@ def list_page(path, name, title, intro, ds, rate, css, nav):
 .crumbs{{padding:10px 16px 0;font-size:13px;color:#aeb8d0}}.crumbs a{{color:#ffd23f}}
 .cat-hero{{padding:6px 16px 4px}}.cat-hero h1{{font-size:24px;line-height:1.25;margin:6px 0}}.cat-hero p{{color:#aeb8d0;font-size:14px;line-height:1.6;margin:0 0 6px}}
 .tgband{{margin:14px 16px;padding:14px;border-radius:16px;background:#1d4ed8;color:#fff;display:flex;gap:10px;align-items:center;justify-content:space-between}}.tgband a{{background:#ffd23f;color:#111;font-weight:700;padding:8px 14px;border-radius:999px;text-decoration:none;white-space:nowrap}}
-.seo-about .catnav{{padding:10px 0 0;flex-wrap:wrap}}
+.seo-about .catnav{{padding:10px 0 0;flex-wrap:wrap}}.catnav a{{display:inline-block;line-height:1.3}}
 .quick{{padding:0 16px}}.quick .row{{display:flex;gap:8px;overflow-x:auto;align-items:center;padding:4px 0}}.quick .lbl{{color:#aeb8d0;font-size:13px;white-space:nowrap}}
 .quick a{{white-space:nowrap;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.08);color:#e8edf7;text-decoration:none;font-size:13px}}.quick a.gift{{background:rgba(255,210,63,.16);color:#ffd23f}}
 </style></head><body>
