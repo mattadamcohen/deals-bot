@@ -42,6 +42,7 @@
   "squishy set": "2026-12-14T07:45:57.509811+00:00",
   "tool bag": "2026-12-12T06:00:55.936382+00:00",
   "toy storage organizer": "2026-12-12T13:46:55.038479+00:00",
+  "travel packing cubes": "2026-12-14T15:45:59.566168+00:00",
   "tv backlight led sync": "2026-12-11T18:46:00.244358+00:00",
   "vegetable peeler": "2026-12-13T05:31:05.133648+00:00"
  },
@@ -105,7 +106,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 24
+  "2026-12-14": 25
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -762,6 +763,7 @@
   "electro max w single": "2026-12-03T08:01:01.024695+00:00",
   "electro max w smart": "2026-12-03T16:01:57.261744+00:00",
   "electro max w wall": "2026-12-02T18:01:25.535823+00:00",
+  "electronics organizer bag waterproof": "2026-12-14T15:46:02.709512+00:00",
   "elegoo matte pla filament": "2026-11-30T09:16:42.890394+00:00",
   "energizer aa and aaa": "2026-11-22T05:04:10.388173+00:00",
   "energizer aa batteries alkaline": "2026-11-18T17:00:58.235302+00:00",
@@ -2312,7 +2314,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 522,
+ "giveaway_last_count": 523,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2652,7 +2654,8 @@
   "826276777",
   "579257423",
   "512602635",
-  "681092041"
+  "681092041",
+  "2011167493"
  ],
  "group_idx": 3,
  "group_sent": {
@@ -2671,7 +2674,7 @@
  "last_group_at": "2026-12-14T10:18:54.119427+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T15:31:22.939291+00:00",
+ "last_post_at": "2026-12-14T15:46:02.709355+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2719,7 +2722,7 @@
    "left": 10
   },
   "2026-12-14": {
-   "joined": 38,
+   "joined": 39,
    "left": 4
   }
  },
@@ -4611,6 +4614,7 @@
   "ali-1005007383731576": "2026-11-27T07:45:56.821280+00:00",
   "ali-1005007385724960": "2026-11-26T15:45:59.660043+00:00",
   "ali-1005007391590551": "2026-11-20T18:30:56.482014+00:00",
+  "ali-1005007411823302": "2026-12-14T15:46:02.625292+00:00",
   "ali-1005007448464047": "2026-12-09T13:15:57.555787+00:00",
   "ali-1005007476723482": "2026-12-01T09:16:57.720321+00:00",
   "ali-1005007476752514": "2026-12-07T19:00:59.382729+00:00",
@@ -5080,10 +5084,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids headphones",
   "pick",
   "aliexpress/rc wall climbing car",
-  "pick"
+  "pick",
+  "aliexpress/travel packing cubes"
  ],
  "recent_groups": [
   "videogames",
@@ -5094,17 +5098,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "other",
   "tech",
   "home",
   "fashion",
   "kids",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "QOOVI Magnetic Car Phone Holder Dashboard Cellphone Stand Air Vent Magnet 360\u00b0Rotating GPS Mount for iPhone 16 15 Xiaomi Samsung",
   "MAGNA-TILES microMAGS 26-Piece Travel Magnetic Construction Set \u2013 Bold Colors, The Original Magnetic Building Brand",
   "Reusable Food Storage Bags Silicone Stand Up Zip Shut Bag Leakproof Containers Cup Fresh Bag Fresh Wrap Ziplock Multifunction",
   "2Pcs Car Seat Gap Filler Seat Crevice Storage Box Bag Between Seats Console Organizer Decoration Interior Auto Accessories",
@@ -5115,7 +5118,8 @@
   "Acer HK03 Kids Wired Headphones for School 85/94dB Volume Limiter 3.5mm Jack Foldable Stereo Sound Headset for Girls Boy Gifts",
   "Columbia mens Phg Ascender Ii Softshell Jacket",
   "RC Stunt Car Children Double Sided Flip 2.4G Remote Control 360 Deree Rotation Off Road Drift RC Car Gifts For Kids Adults Boys",
-  "Reebok Mens Heavyweight Puffer Jacket with Hood, Fleece Lined Winter Coat"
+  "Reebok Mens Heavyweight Puffer Jacket with Hood, Fleece Lined Winter Coat",
+  "Electronics Organizer Bag Waterproof Carrying Pouch Travel Bag Universal Cable Organizer Electronics Storage Bag Accessories"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5402,6 +5406,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136885
+ "since_ali": 0,
+ "tg_offset": 260136886
 }
