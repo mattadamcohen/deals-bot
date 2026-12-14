@@ -4,6 +4,7 @@
   "adhesive hooks": "2026-12-12T11:30:54.183759+00:00",
   "air fryer accessories": "2026-12-13T11:00:58.277452+00:00",
   "backpack": "2026-12-12T09:45:52.853334+00:00",
+  "board game family": "2026-12-14T16:46:30.585429+00:00",
   "camping lantern": "2026-12-13T14:17:00.309113+00:00",
   "car seat gap organizer": "2026-12-14T10:45:45.898007+00:00",
   "car trunk organizer": "2026-12-12T18:20:16.595034+00:00",
@@ -107,7 +108,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 27
+  "2026-12-14": 28
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -714,6 +715,7 @@
   "d garden egg chair": "2026-12-10T12:01:16.368974+00:00",
   "d printed camera for": "2026-11-21T17:30:54.378778+00:00",
   "d printer filament storage": "2026-12-01T13:15:49.167413+00:00",
+  "d rolling ball maze": "2026-12-14T16:46:35.250612+00:00",
   "d'addario ej d phosphor": "2026-11-15T06:33:10.994432+00:00",
   "dae cactus fruit in": "2026-12-02T05:19:26.047223+00:00",
   "dancing cactus song speaker": "2026-12-14T05:16:07.262212+00:00",
@@ -2683,7 +2685,7 @@
  "last_group_at": "2026-12-14T10:18:54.119427+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T16:31:29.259653+00:00",
+ "last_post_at": "2026-12-14T16:46:35.250436+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4927,6 +4929,7 @@
   "ali-1005012013972727": "2026-12-07T10:06:34.285337+00:00",
   "ali-1005012014108105": "2026-12-01T20:01:38.416260+00:00",
   "ali-1005012014144008": "2026-11-23T12:30:54.356825+00:00",
+  "ali-1005012014473802": "2026-12-14T16:46:35.214455+00:00",
   "ali-1005012030079876": "2026-11-21T09:00:55.161403+00:00",
   "ali-1005012062436481": "2026-11-25T18:01:06.868045+00:00",
   "ali-1005012071661126": "2026-12-03T20:20:18.304411+00:00",
@@ -5107,10 +5110,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/rc wall climbing car",
   "pick",
   "aliexpress/travel packing cubes",
-  "pick"
+  "pick",
+  "aliexpress/board game family"
  ],
  "recent_groups": [
   "videogames",
@@ -5121,17 +5124,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "home",
   "fashion",
   "kids",
   "fashion",
   "home",
-  "other"
+  "other",
+  "kids"
  ],
  "recent_titles": [
-  "Reusable Food Storage Bags Silicone Stand Up Zip Shut Bag Leakproof Containers Cup Fresh Bag Fresh Wrap Ziplock Multifunction",
   "2Pcs Car Seat Gap Filler Seat Crevice Storage Box Bag Between Seats Console Organizer Decoration Interior Auto Accessories",
   "Samsung 860 EVO 500GB 2.5 Inch SATA III Internal SSD (MZ-76E500B/AM)",
   "Powerful Outdoor Solar LED Street Light Waterproof Solar Lamp Garden Yard Pathway Wall Decoration External Lighting Fixture",
@@ -5142,7 +5144,8 @@
   "RC Stunt Car Children Double Sided Flip 2.4G Remote Control 360 Deree Rotation Off Road Drift RC Car Gifts For Kids Adults Boys",
   "Reebok Mens Heavyweight Puffer Jacket with Hood, Fleece Lined Winter Coat",
   "Electronics Organizer Bag Waterproof Carrying Pouch Travel Bag Universal Cable Organizer Electronics Storage Bag Accessories",
-  "Columbia womens Fire Side II Sherpa Full Zip"
+  "Columbia womens Fire Side II Sherpa Full Zip",
+  "3D Rolling Ball Maze Cube Brain Teaser Game for Kids Educational Sensory Fidget Toy Logical Thinking Family Board Games Gift"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5429,6 +5432,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136889
 }
