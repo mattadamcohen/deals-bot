@@ -107,7 +107,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 26
+  "2026-12-14": 27
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -587,6 +587,7 @@
   "c gb lossless bluetooth": "2026-11-29T09:46:04.591512+00:00",
   "calphalon brushed ply stainless": "2026-12-09T20:16:36.889642+00:00",
   "calphalon ceramic nonstick cookware": "2026-12-09T05:02:49.986137+00:00",
+  "calvin klein bella novelty": "2026-12-14T16:31:29.241945+00:00",
   "calvin klein bubble lamb": "2026-12-09T07:01:25.333638+00:00",
   "calvin klein cotton classics": "2026-12-13T16:31:20.514297+00:00",
   "calvin klein fleece monogram": "2026-12-14T10:31:22.163621+00:00",
@@ -594,6 +595,7 @@
   "calvin klein high rise": "2026-12-01T18:01:47.174122+00:00",
   "calvin klein icon sport": "2026-12-08T06:31:15.043044+00:00",
   "calvin klein lightweight water": "2026-12-08T17:08:36.346277+00:00",
+  "calvin klein lucy triple": "2026-12-14T16:31:29.196494+00:00",
   "calvin klein microfiber pack": "2026-12-07T20:01:09.670264+00:00",
   "calvin klein moisture wicking": "2026-12-14T05:01:44.358990+00:00",
   "calvin klein monogram logo": "2026-12-11T19:31:22.369928+00:00",
@@ -844,7 +846,7 @@
   "gps bike computer igpsport": "2026-11-24T17:30:59.545223+00:00",
   "grace stella award winning": "2026-11-20T07:33:58.796727+00:00",
   "granny says cube storage": "2026-12-01T07:16:09.806657+00:00",
-  "guess carrie crossbody": "2026-12-09T17:31:28.872947+00:00",
+  "guess carrie crossbody": "2026-12-14T16:31:29.219969+00:00",
   "guess loven sneaker": "2026-11-28T16:04:35.411122+00:00",
   "guess renzy sneaker": "2026-12-11T07:30:59.126415+00:00",
   "guess sarai status satchel": "2026-12-08T13:16:08.368618+00:00",
@@ -1235,6 +1237,7 @@
   "reebok sherpa lined zip": "2026-12-13T18:31:03.009131+00:00",
   "reebok stretch puffer jacket": "2026-12-10T17:48:41.824993+00:00",
   "refrigerator storage box fridge": "2026-11-26T05:46:01.710083+00:00",
+  "relic by fossil everly": "2026-12-14T16:31:29.259644+00:00",
   "remote control air mouse": "2026-11-23T12:30:54.387393+00:00",
   "replacement for samsung tv": "2026-11-17T15:04:45.301786+00:00",
   "retevis walkie talkie pmr": "2026-12-04T10:46:27.288118+00:00",
@@ -2317,7 +2320,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 523,
+ "giveaway_last_count": 526,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2659,7 +2662,9 @@
   "512602635",
   "681092041",
   "2011167493",
-  "347247784"
+  "347247784",
+  "8950465434",
+  "8601390541"
  ],
  "group_idx": 3,
  "group_sent": {
@@ -2678,7 +2683,7 @@
  "last_group_at": "2026-12-14T10:18:54.119427+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T16:16:42.576344+00:00",
+ "last_post_at": "2026-12-14T16:31:29.259653+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2686,7 +2691,8 @@
   "mgroup-1213-sneakers-men",
   "mgroup-1213-casual-men",
   "mgroup-1213-winter-women",
-  "mgroup-1213-sneakers-women"
+  "mgroup-1213-sneakers-women",
+  "mgroup-1213-bags-women"
  ],
  "member_log": {
   "2026-12-05": {
@@ -2726,7 +2732,7 @@
    "left": 10
   },
   "2026-12-14": {
-   "joined": 40,
+   "joined": 42,
    "left": 4
   }
  },
@@ -3972,6 +3978,14 @@
    "sid": "focus-men-s-brand-fashion-2026-12-14-18",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-14-17",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -3995,6 +4009,7 @@
   "B00949CTQQ": "2026-11-22T17:16:16.059958+00:00",
   "B00ENF163I": "2026-12-07T16:05:40.789842+00:00",
   "B00FZN1MU4": "2026-11-27T11:45:50.899921+00:00",
+  "B00J0AE0I4": "2026-12-14T16:31:29.241955+00:00",
   "B00K77XDXW": "2026-12-09T10:04:21.399383+00:00",
   "B00LEOOIEK": "2026-12-12T07:06:38.784425+00:00",
   "B00NG57H4S": "2026-12-12T09:01:58.839922+00:00",
@@ -4124,6 +4139,7 @@
   "B09691PQHX": "2026-11-29T14:31:08.774946+00:00",
   "B0971NTY4Q": "2026-11-23T07:15:54.050627+00:00",
   "B097J3YNRB": "2026-12-14T05:01:44.224604+00:00",
+  "B097YTKJG5": "2026-12-14T16:31:29.164951+00:00",
   "B0989FZ3N6": "2026-12-05T17:15:54.837313+00:00",
   "B098KY5ZFM": "2026-12-09T10:04:21.447434+00:00",
   "B098NSHBQK": "2026-11-26T12:04:31.905234+00:00",
@@ -4190,6 +4206,7 @@
   "B0C3FTCYZL": "2026-11-19T08:31:27.582391+00:00",
   "B0C3V7VTT7": "2026-11-22T11:46:07.952193+00:00",
   "B0C42HJRBF": "2026-12-12T19:46:19.746482+00:00",
+  "B0C4G1S7H3": "2026-12-14T16:31:29.219986+00:00",
   "B0C54ZH8WW": "2026-11-24T14:15:43.224739+00:00",
   "B0C5JR4VQ8": "2026-12-11T07:30:59.095490+00:00",
   "B0C5R836QJ": "2026-12-02T14:45:51.468184+00:00",
@@ -4357,6 +4374,7 @@
   "B0FR47VYKH": "2026-11-26T12:45:48.386973+00:00",
   "B0FT393H2J": "2026-12-13T19:30:52.238248+00:00",
   "B0FTTGW9R7": "2026-12-09T17:31:28.832621+00:00",
+  "B0FTTGZTL7": "2026-12-14T16:31:29.196513+00:00",
   "B0FV296SWD": "2026-12-07T20:01:09.594350+00:00",
   "B0FV3TY5LH": "2026-11-19T16:34:06.856541+00:00",
   "B0FVF4FLGM": "2026-11-23T07:31:21.047741+00:00",
@@ -5412,5 +5430,5 @@
   "shot-1121-8"
  ],
  "since_ali": 1,
- "tg_offset": 260136887
+ "tg_offset": 260136889
 }
