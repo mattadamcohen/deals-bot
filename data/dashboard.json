@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-15T12:33:26.752342+00:00",
+ "generated_at": "2026-12-15T17:44:36.541469+00:00",
  "telegram": {
-  "subscribers": 587,
+  "subscribers": 599,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -61,10 +61,10 @@
    },
    {
     "date": "2026-12-15",
-    "subs": 587
+    "subs": 599
    }
   ],
-  "giveaway_entries": 10,
+  "giveaway_entries": 12,
   "entries_by_day": [
    [
     "2026-12-09",
@@ -84,18 +84,18 @@
    ],
    [
     "2026-12-15",
-    1
+    3
    ]
   ],
   "entries_via": {
-   "bot": 10
+   "bot": 12
   },
-  "referral_links": 18,
+  "referral_links": 20,
   "referral_joins": 0,
   "winner_chosen": false
  },
  "posts": {
-  "total": 1099,
+  "total": 1125,
   "by_day": [
    [
     "2026-11-14",
@@ -195,7 +195,7 @@
    ],
    [
     "2026-12-08",
-    43
+    42
    ],
    [
     "2026-12-09",
@@ -223,31 +223,31 @@
    ],
    [
     "2026-12-15",
-    29
+    56
    ]
   ],
   "by_store": {
-   "amazon": 495,
-   "aliexpress": 566,
+   "amazon": 516,
+   "aliexpress": 571,
    "ksp": 38
   },
   "by_theme": {
-   "tech": 229,
-   "fashion": 200,
-   "other": 193,
-   "home": 165,
+   "tech": 235,
+   "fashion": 213,
+   "other": 197,
+   "home": 167,
    "kids": 137,
    "kitchen": 71,
    "sport": 38,
    "beauty": 35,
-   "car": 31
+   "car": 32
   },
   "ships_from_israel": 20,
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 286,
-  "posts": 122
+  "followers": 285,
+  "posts": 125
  },
  "aliexpress": {
   "items": 79,
@@ -256,8 +256,8 @@
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 6,
-   "Payment Completed": 73,
+   "Buyer Confirmed Receipt": 9,
+   "Payment Completed": 70,
    "Invalid": 2
   },
   "by_day": [
@@ -410,13 +410,6 @@
    {
     "date": "2026-11-27",
     "status": "Payment Completed",
-    "sale": 5.27,
-    "commission": 0.05,
-    "title": "Leather Phone Case for Funda Samsung Galaxy A17 A07 A56 A36 "
-   },
-   {
-    "date": "2026-11-27",
-    "status": "Payment Completed",
     "sale": 3.33,
     "commission": 0.23,
     "title": "10Pcs LED Light Car Gauge Speed Dash Bulb Dashboard instrume"
@@ -472,14 +465,21 @@
    },
    {
     "date": "2026-11-27",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 5.27,
+    "commission": 0.05,
+    "title": "Leather Phone Case for Funda Samsung Galaxy A17 A07 A56 A36 "
+   },
+   {
+    "date": "2026-11-27",
+    "status": "Buyer Confirmed Receipt",
     "sale": 12.55,
     "commission": 0.12,
     "title": "POEDAGAR Top Original Male Clock Date Week Waterproof Lumino"
    },
    {
     "date": "2026-11-27",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 9.44,
     "commission": 0.09,
     "title": "POEDAGAR Men Watch New Top Brand Luxury Waterproof Luminous "
