@@ -1,32 +1,5 @@
 [
  {
-  "asin": "B0HH32TJ9C",
-  "title": "Calvin Klein Women's Cotton Cable Knit Sweater",
-  "title_he": "סוודר סריגת כבל כותנה לנשים של קלווין קליין",
-  "price": "$29.99",
-  "was": "",
-  "discount": "",
-  "rating": "",
-  "reviews": "",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2558,
-  "image": "https://m.media-amazon.com/images/I/61t9nm6ZmQL._AC_SL1500_.jpg",
-  "variant": 880,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-15T06:46:14.181219+00:00"
- },
- {
   "asin": "ali-1005012884025129",
   "title": "1PCS Simulate Gold Brick Squishy Slow Rising Stress Relief Toy Realistic Gold Bar Squeeze Anti-Anxiety Fidget Toy Party Favors",
   "title_he": "1 יחידות הדמיית לבני זהב סחוט איטי עולה צעצוע הפגת מתחים מציאותי בר זהב סחיטה נגד חרדה טובות מסיבת צעצוע",
@@ -1224,5 +1197,35 @@
   "category_en": "Smart home",
   "category_he": "בית חכם",
   "posted_at": "2026-12-15T15:46:00.795418+00:00"
+ },
+ {
+  "asin": "B0DBRF43QB",
+  "title": "Reebok Womens Quarter Socks 12 Pack Moisture Wicking Cushioned Athletic",
+  "title_he": "Reebok Womens Quarter Socks 12 Pack Moisture Wicking Cushioned Athletic",
+  "price": "$19.99",
+  "was": "",
+  "discount": "26%",
+  "rating": "4.7",
+  "reviews": "263",
+  "rank": "",
+  "source": "campaign",
+  "message_id": 2629,
+  "image": "https://m.media-amazon.com/images/I/71EPCB0OtwL._AC_SL1333_.jpg",
+  "variant": "",
+  "store": "amazon",
+  "link": "https://www.amazon.com/dp/B0DBRF43QB?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2KVSUC1P8K7YU&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2KVSUC1P8K7YU_1797148455125",
+  "sold": "",
+  "album_ids": [
+   2630,
+   2631
+  ],
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "",
+  "category_en": "",
+  "category_he": "",
+  "posted_at": "2026-12-15T16:06:30.586717+00:00"
  }
 ]
