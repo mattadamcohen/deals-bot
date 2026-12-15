@@ -54,6 +54,7 @@
   "travel packing cubes": "2026-12-14T15:45:59.566168+00:00",
   "tv backlight led sync": "2026-12-11T18:46:00.244358+00:00",
   "vegetable peeler": "2026-12-13T05:31:05.133648+00:00",
+  "wifi security camera outdoor": "2026-12-15T15:45:55.089358+00:00",
   "wireless earbuds": "2026-12-15T08:16:21.313601+00:00"
  },
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
@@ -148,7 +149,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 25
+  "2026-12-15": 26
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -965,6 +966,7 @@
   "intelligent sensor trash can": "2026-12-06T18:45:47.830798+00:00",
   "invicta pro diver collection": "2026-12-07T16:05:40.789834+00:00",
   "invicta pro diver crystal": "2026-12-07T16:05:40.845772+00:00",
+  "ip camera k mp": "2026-12-15T15:46:00.796701+00:00",
   "ip waterproof solar outdoor": "2026-11-19T19:01:02.117170+00:00",
   "iphone charger fast charging": "2026-11-23T14:05:33.168604+00:00",
   "j ver dress shirts": "2026-11-23T14:05:33.168577+00:00",
@@ -2435,7 +2437,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 598,
+ "giveaway_last_count": 599,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2890,7 +2892,8 @@
   "1390774364",
   "1749846644",
   "576632591",
-  "63044306"
+  "63044306",
+  "6726286001"
  ],
  "group_idx": 5,
  "group_sent": {
@@ -2910,7 +2913,7 @@
  "last_group_at": "2026-12-15T10:19:26.173564+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-15T13:35:06.154746+00:00",
- "last_post_at": "2026-12-15T15:31:43.005805+00:00",
+ "last_post_at": "2026-12-15T15:46:00.796560+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2967,7 +2970,7 @@
    "left": 8
   },
   "2026-12-15": {
-   "joined": 43,
+   "joined": 44,
    "left": 3
   }
  },
@@ -4833,6 +4836,7 @@
   "ali-1005007171042908": "2026-11-24T11:45:51.446318+00:00",
   "ali-1005007171109909": "2026-11-28T20:01:23.715936+00:00",
   "ali-1005007171256069": "2026-12-04T13:17:03.760507+00:00",
+  "ali-1005007171573166": "2026-12-15T15:46:00.653720+00:00",
   "ali-1005007171640079": "2026-11-29T12:30:57.039003+00:00",
   "ali-1005007187792794": "2026-12-04T06:47:11.787418+00:00",
   "ali-1005007189832730": "2026-11-30T13:45:48.461367+00:00",
@@ -5341,9 +5345,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/gift set for men",
-  "pick"
+  "pick",
+  "aliexpress/wifi security camera outdoor"
  ],
  "recent_groups": [
   "home-garden",
@@ -5354,17 +5358,16 @@
   "hi"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "home",
   "car",
   "tech",
   "fashion",
   "home",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler w/MagSlider Lid",
   "Simple Joys by Carter's Girls 4 piece Playwear Set",
   "1pcs Wifi DIY Interruptor Smart Switch Wireless Remote Controller Home Control Works with Alexa Google Home",
   "Levi's Men's 10-pack Boxer Brief, Soft Cotton, Tag-free, Breathable Comfort",
@@ -5375,7 +5378,8 @@
   "Wifi/Zigbee Noise Decibel Meter Tuya Sound Level Sensor Environmental Noise Detector Tester Smart Life APP Home Automation Scene",
   "Champion Men's Powerblend Pullover Hoodie",
   "Original Iron Man Helmet Mask 9 Styles War Machine MK16 MK42 MK85 Tony Stark DIY Toys Model Action Figure Assembled Gift",
-  "Fossil Men's Wallet, Wade Leather Bifold Wallet with Flip ID, Black"
+  "Fossil Men's Wallet, Wade Leather Bifold Wallet with Flip ID, Black",
+  "IP Camera 6K 9MP HD WiFi Outdoor Camera 8x Zoom Three Lens Dual Screen Home Security PTZ Camera 6MP Video Surveillance ICSee"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5664,6 +5668,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136985
+ "since_ali": 0,
+ "tg_offset": 260136986
 }
