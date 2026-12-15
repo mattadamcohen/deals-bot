@@ -153,12 +153,12 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 31
+  "2026-12-15": 32
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
-  "B002G9UDEQ": "2026-12-12T05:01:52.443647+00:00",
+  "B002G9UDEQ": "2026-12-15T18:17:12.169727+00:00",
   "B003URSIKO": "2026-12-03T19:46:00.012976+00:00",
   "B00M2UKQXC": "2026-12-08T19:01:13.388717+00:00",
   "B00X7HICQC": "2026-12-08T18:01:41.675468+00:00",
@@ -678,7 +678,7 @@
   "car vacuum cleaner pa": "2026-11-26T15:15:54.674647+00:00",
   "car vacuum cleaner wireless": "2026-11-18T17:30:57.470212+00:00",
   "carhartt force relaxed fit": "2026-12-07T08:16:08.989802+00:00",
-  "carhartt iconic k logo": "2026-12-12T05:01:52.443652+00:00",
+  "carhartt iconic k logo": "2026-12-15T18:17:12.169733+00:00",
   "carhartt loose fit heavyweight": "2026-12-12T18:02:04.383186+00:00",
   "carote ceramic nonstick qt": "2026-11-26T10:45:57.114803+00:00",
   "casio a wa series": "2026-12-08T16:50:22.162507+00:00",
@@ -2929,7 +2929,7 @@
  "last_group_at": "2026-12-15T17:19:06.817828+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-15T13:35:06.154746+00:00",
- "last_post_at": "2026-12-15T18:01:31.744832+00:00",
+ "last_post_at": "2026-12-15T18:17:12.169381+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4172,33 +4172,61 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-15-17",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-15-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-15-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-15-19",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "B0971NTY4Q",
+   "not_before": "2026-12-16T10:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1216-B0971NTY4Q",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0971NTY4Q"
+  },
+  {
+   "alt": [],
+   "id": "B0C9SS98LM",
+   "not_before": "2026-12-16T16:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1216-B0C9SS98LM",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0C9SS98LM"
+  },
+  {
+   "alt": [],
+   "id": "B08358MTV5",
+   "not_before": "2026-12-17T08:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1217-B08358MTV5",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B08358MTV5"
+  },
+  {
+   "alt": [],
+   "id": "B0GHMKCNGZ",
+   "not_before": "2026-12-17T12:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1217-B0GHMKCNGZ",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0GHMKCNGZ"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-15-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-15-20",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4221,6 +4249,7 @@
   "B005JVP2NU": "2026-12-08T16:50:22.119203+00:00",
   "B008AXURAW": "2026-12-01T10:46:14.825585+00:00",
   "B008CDT6E8": "2026-12-15T05:16:32.816219+00:00",
+  "B008G7JAMS": "2026-12-15T18:17:12.152285+00:00",
   "B00949CTQQ": "2026-11-22T17:16:16.059958+00:00",
   "B00ENF163I": "2026-12-07T16:05:40.789842+00:00",
   "B00FZN1MU4": "2026-11-27T11:45:50.899921+00:00",
@@ -5381,10 +5410,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/wifi security camera outdoor",
   "pick",
-  "aliexpress/vacuum storage bags"
+  "aliexpress/vacuum storage bags",
+  "pick"
  ],
  "recent_groups": [
   "home-garden",
@@ -5395,17 +5424,16 @@
   "hi"
  ],
  "recent_themes": [
-  "car",
   "tech",
   "fashion",
   "home",
   "fashion",
   "tech",
   "other",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "Levi's Men's 10-pack Boxer Brief, Soft Cotton, Tag-free, Breathable Comfort",
   "Bath Bombs Gift Set for Women, 12 Scents, Shea Butter Spa Fizzies",
   "UGREEN ClipBuds Open-Ear Wireless Headphones Bluetooth 6.0 with 4 Mic Clear Call, Earbuds Clip on Earphones 30H Playtime",
   "Extendable Magnetic Flashlight Magnet Pickup Tool,Stocking Stuffers for Men",
@@ -5416,7 +5444,8 @@
   "Fossil Men's Wallet, Wade Leather Bifold Wallet with Flip ID, Black",
   "IP Camera 6K 9MP HD WiFi Outdoor Camera 8x Zoom Three Lens Dual Screen Home Security PTZ Camera 6MP Video Surveillance ICSee",
   "imarku 10.1 Inch Non Stick Frying Pans, Healthy Hybrid Ceramic Frying Pans",
-  "FLEXTAIL X VOLLYC NANO BAG SET - Vacuum Bags with Electric Pump, Vacuum Compression Sealer Bag for Home Clothes Storage, Travel"
+  "FLEXTAIL X VOLLYC NANO BAG SET - Vacuum Bags with Electric Pump, Vacuum Compression Sealer Bag for Home Clothes Storage, Travel",
+  "Carhartt Men's Iconic K288 Logo Sweatshirt"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5619,8 +5648,12 @@
   "pick-1214-B0C9MWPKSG",
   "pick-1214-B0FR1G7446",
   "pick-1214-B0G26JBFNH",
+  "pick-1216-B0971NTY4Q",
   "pick-1216-B0B9X3P724",
+  "pick-1216-B0C9SS98LM",
   "pick-1216-B0DFVRRGVQ",
+  "pick-1217-B08358MTV5",
+  "pick-1217-B0GHMKCNGZ",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -5705,6 +5738,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136988
 }

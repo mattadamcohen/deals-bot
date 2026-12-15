@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0CFNPHCLN",
-  "title": "ASICS Unisex Hypersprint 8 Track & Field Shoe",
-  "title_he": "ASICS נעל יוניסקס Hypersprint 8 למסלול ושדה",
-  "price": "$73.69",
-  "was": "",
-  "discount": "",
-  "rating": "4.4",
-  "reviews": "265",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2587,
-  "image": "https://m.media-amazon.com/images/I/51N8DcXhWkL._AC_SL1200_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0CFNPHCLN?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2585,
-   2586,
-   2587
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/a69764ee-e9d5-4b20-a5e8-8c7e4b2d00f9.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Sneakers",
-  "category_he": "3 זוגות סניקרס של מותגים",
-  "posted_at": "2026-12-15T10:19:26.170997+00:00"
- },
- {
   "asin": "ali-1005005876048559",
   "title": "1pcs Wifi DIY Interruptor Smart Switch Wireless Remote Controller Home Control Works with Alexa Google Home",
   "title_he": "1 יחידות Wifi עשה זאת בעצמך מפסק חכם מתג חכם שלט רחוק אלחוטי שלט ביתי עובד עם Alexa Google Home",
@@ -1219,5 +1188,35 @@
   "category_en": "",
   "category_he": "",
   "posted_at": "2026-12-15T18:01:31.743082+00:00"
+ },
+ {
+  "asin": "B008G7JAMS",
+  "title": "Carhartt Men's Iconic K288 Logo Sweatshirt",
+  "title_he": "Carhartt Men's Iconic K288 Logo Sweatshirt",
+  "price": "$59.80",
+  "was": "",
+  "discount": "",
+  "rating": "4.8",
+  "reviews": "52,652",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2646,
+  "image": "https://m.media-amazon.com/images/I/61IV0Tc7hJL._AC_SL1500_.jpg",
+  "variant": 517,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2646,
+   2647
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/4e3eef5d-9473-4455-9a31-8c783ef4671e/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-15T18:17:12.167834+00:00"
  }
 ]
