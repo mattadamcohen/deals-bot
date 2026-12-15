@@ -10,6 +10,7 @@
   "camping lantern": "2026-12-13T14:17:00.309113+00:00",
   "car seat gap organizer": "2026-12-14T10:45:45.898007+00:00",
   "car trunk organizer": "2026-12-12T18:20:16.595034+00:00",
+  "car vacuum cleaner": "2026-12-15T14:16:23.277233+00:00",
   "cat toys": "2026-12-12T06:46:00.293626+00:00",
   "dog toys": "2026-12-13T13:16:22.793604+00:00",
   "espresso accessories": "2026-12-11T20:19:39.736075+00:00",
@@ -19,7 +20,6 @@
   "gaming mouse wireless": "2026-12-13T19:45:57.780261+00:00",
   "gift for women": "2026-12-14T20:31:08.316964+00:00",
   "kids camera": "2026-12-12T10:46:12.390931+00:00",
-  "kids gift toy": "2026-12-11T13:46:39.857085+00:00",
   "kids headphones": "2026-12-14T13:01:42.693992+00:00",
   "kids night light": "2026-12-14T06:45:45.031341+00:00",
   "kids school backpack": "2026-12-14T18:46:01.192948+00:00",
@@ -147,7 +147,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 20
+  "2026-12-15": 21
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1291,6 +1291,7 @@
   "rc stunt car children": "2026-12-14T15:16:42.842085+00:00",
   "realistic finished reborn doll": "2026-11-25T07:45:43.797000+00:00",
   "rear view monitor ips": "2026-11-18T09:01:37.043876+00:00",
+  "rechargeable wireless handheld car": "2026-12-15T14:16:30.202903+00:00",
   "record voice activated recorder": "2026-12-06T19:31:02.286519+00:00",
   "reebok aniwa running shoes": "2026-11-27T14:01:09.304681+00:00",
   "reebok club c double": "2026-12-07T08:31:11.943957+00:00",
@@ -1590,13 +1591,13 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-13-11",
   "focus-kitchen-and-home-2026-12-13-16",
   "focus-kitchen-and-home-2026-12-13-21",
   "focus-kitchen-and-home-2026-12-14-11",
   "focus-kitchen-and-home-2026-12-14-16",
   "focus-kitchen-and-home-2026-12-14-21",
   "focus-kitchen-and-home-2026-12-15-11",
+  "focus-kitchen-and-home-2026-12-15-16",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -2903,7 +2904,7 @@
  "last_group_at": "2026-12-15T10:19:26.173564+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-15T13:35:06.154746+00:00",
- "last_post_at": "2026-12-15T14:01:09.306799+00:00",
+ "last_post_at": "2026-12-15T14:16:30.202709+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4174,6 +4175,14 @@
    "sid": "focus-brand-tech-2026-12-15-15",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-15-16",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4827,6 +4836,7 @@
   "ali-1005007146966040": "2026-11-24T07:15:44.339976+00:00",
   "ali-1005007168676410": "2026-11-20T12:31:27.441484+00:00",
   "ali-1005007168889184": "2026-11-27T05:45:47.027335+00:00",
+  "ali-1005007170234886": "2026-12-15T14:16:30.144073+00:00",
   "ali-1005007170531432": "2026-11-25T07:45:43.707493+00:00",
   "ali-1005007170691993": "2026-11-17T10:31:40.667759+00:00",
   "ali-1005007171005590": "2026-11-28T17:45:50.873915+00:00",
@@ -5340,8 +5350,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "hi/328182011"
+  "hi/328182011",
+  "aliexpress/car vacuum cleaner"
  ],
  "recent_groups": [
   "home-garden",
@@ -5352,17 +5362,16 @@
   "hi"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "kids",
   "tech",
   "other",
   "other",
   "tech",
-  "home"
+  "home",
+  "car"
  ],
  "recent_titles": [
-  "WiFi Micro USB Adaptor 5V WiFi USB Power Adaptor Smart Timing Charge Plug Works with Tuya Alexa Google Assistant Smart Life",
   "Calvin Klein Women's Cotton Cable Knit Sweater",
   "1PCS Simulate Gold Brick Squishy Slow Rising Stress Relief Toy Realistic Gold Bar Squeeze Anti-Anxiety Fidget Toy Party Favors",
   "Levi's Women's Cinch Baggy",
@@ -5373,7 +5382,8 @@
   "Levi's Men's 10-pack Boxer Brief, Soft Cotton, Tag-free, Breathable Comfort",
   "Bath Bombs Gift Set for Women, 12 Scents, Shea Butter Spa Fizzies",
   "UGREEN ClipBuds Open-Ear Wireless Headphones Bluetooth 6.0 with 4 Mic Clear Call, Earbuds Clip on Earphones 30H Playtime",
-  "Extendable Magnetic Flashlight Magnet Pickup Tool,Stocking Stuffers for Men"
+  "Extendable Magnetic Flashlight Magnet Pickup Tool,Stocking Stuffers for Men",
+  "Rechargeable Wireless Handheld Car Vacuum Cleaner Strong Suction Wet Dry Dual Use Mini Portable Auto Household Vacuum Cleaner"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5662,6 +5672,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 0,
  "tg_offset": 260136982
 }
