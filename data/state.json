@@ -150,7 +150,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 26
+  "2026-12-15": 27
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -717,7 +717,7 @@
   "colors water ripple projector": "2026-12-02T06:31:09.601803+00:00",
   "coltura shabbat wall light": "2026-12-03T19:00:59.633934+00:00",
   "columbia ascender ii hooded": "2026-11-27T06:31:14.418163+00:00",
-  "columbia ascender softshell jacket": "2026-12-11T06:46:14.604441+00:00",
+  "columbia ascender softshell jacket": "2026-12-15T16:31:44.326973+00:00",
   "columbia benton spring ii": "2026-12-12T07:06:38.815993+00:00",
   "columbia benton springs full": "2026-11-23T07:46:01.761921+00:00",
   "columbia fast trek ii": "2026-12-15T05:16:32.889690+00:00",
@@ -1500,6 +1500,7 @@
   "under armour sportstyle tricot": "2026-12-10T17:48:41.855881+00:00",
   "under armour tech short-sleeve": "2026-11-30T10:01:35.586851+00:00",
   "under armour tech textured": "2026-11-30T07:30:54.520143+00:00",
+  "under armour unisex lockdown": "2026-12-15T16:31:44.363920+00:00",
   "uno pokemon board game": "2026-11-19T17:30:51.560155+00:00",
   "usb external hdd case": "2026-12-12T19:06:15.582591+00:00",
   "usb pc led strip": "2026-12-11T18:46:04.009028+00:00",
@@ -1533,6 +1534,7 @@
   "weather radio emergency multifunctional": "2026-12-11T14:31:09.034275+00:00",
   "where's wally amazing adventures": "2026-12-07T12:31:07.096790+00:00",
   "whiskey barrel coasters set": "2026-12-06T16:45:54.778586+00:00",
+  "whitin wide toe box": "2026-12-15T16:31:44.416846+00:00",
   "wifi diy interruptor smart": "2026-12-15T10:49:33.129039+00:00",
   "wifi micro usb adaptor": "2026-12-15T06:30:59.659886+00:00",
   "wifi zigbee noise decibel": "2026-12-15T14:31:17.289713+00:00",
@@ -1597,7 +1599,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-13-16",
   "focus-kitchen-and-home-2026-12-13-21",
   "focus-kitchen-and-home-2026-12-14-11",
   "focus-kitchen-and-home-2026-12-14-16",
@@ -1656,7 +1657,8 @@
   "focus-men-s-brand-fashion-2026-12-14-18",
   "focus-men-s-brand-fashion-2026-12-14-21",
   "focus-men-s-brand-fashion-2026-12-15-11",
-  "focus-men-s-brand-fashion-2026-12-15-12"
+  "focus-men-s-brand-fashion-2026-12-15-12",
+  "focus-men-s-brand-fashion-2026-12-15-18"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2438,7 +2440,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 600,
+ "giveaway_last_count": 599,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2915,7 +2917,7 @@
  "last_group_at": "2026-12-15T10:19:26.173564+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-15T13:35:06.154746+00:00",
- "last_post_at": "2026-12-15T16:06:30.588110+00:00",
+ "last_post_at": "2026-12-15T16:31:44.416858+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2928,7 +2930,8 @@
   "mgroup-1214-ilwh-home",
   "mgroup-1214-animal-print",
   "mgroup-1214-ali-finds",
-  "mgroup-1214-women-boots"
+  "mgroup-1214-women-boots",
+  "mgroup-1215-sale-fashion"
  ],
  "member_log": {
   "2026-12-05": {
@@ -2973,7 +2976,7 @@
   },
   "2026-12-15": {
    "joined": 45,
-   "left": 3
+   "left": 4
   }
  },
  "next_category": 12,
@@ -4177,6 +4180,22 @@
    "sid": "focus-brand-fashion-2026-12-15-17",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-15-18",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-15-18",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4450,6 +4469,7 @@
   "B0CLQT1SFZ": "2026-12-13T06:46:19.853382+00:00",
   "B0CLQY452C": "2026-12-07T06:31:15.661770+00:00",
   "B0CLQY615S": "2026-12-03T11:46:10.081781+00:00",
+  "B0CLQY7B6D": "2026-12-15T16:31:44.273999+00:00",
   "B0CLR7G8MK": "2026-11-27T06:31:14.399238+00:00",
   "B0CLR7V452": "2026-12-11T08:31:38.019386+00:00",
   "B0CLRB4QLM": "2026-12-11T06:46:14.576733+00:00",
@@ -4484,6 +4504,7 @@
   "B0D36NXKTB": "2026-12-10T13:16:28.288606+00:00",
   "B0D3M316PC": "2026-12-09T07:46:01.993212+00:00",
   "B0D4215HCX": "2026-11-26T11:01:02.567115+00:00",
+  "B0D53WJ81G": "2026-12-15T16:31:44.363931+00:00",
   "B0D5N9K63N": "2026-12-10T20:16:20.364755+00:00",
   "B0D5ZN2YL8": "2026-11-29T14:31:08.774981+00:00",
   "B0D6BH6RXN": "2026-11-29T13:01:29.042453+00:00",
@@ -4596,6 +4617,7 @@
   "B0FWBDLL6K": "2026-12-13T19:30:52.166867+00:00",
   "B0FWTH7ZTC": "2026-12-07T17:33:15.643862+00:00",
   "B0FX7MG53F": "2026-11-25T17:01:07.408939+00:00",
+  "B0FXMXGRNK": "2026-12-15T16:31:44.326984+00:00",
   "B0FXNF9QCT": "2026-12-08T17:08:36.346291+00:00",
   "B0FXNS71HM": "2026-12-14T07:16:20.859813+00:00",
   "B0FXNV8LQT": "2026-12-04T05:01:21.167198+00:00",
@@ -5671,5 +5693,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260136987
+ "tg_offset": 260136988
 }
