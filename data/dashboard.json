@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-15T08:31:10.247422+00:00",
+ "generated_at": "2026-12-15T11:51:47.648927+00:00",
  "telegram": {
-  "subscribers": 573,
+  "subscribers": 580,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -61,7 +61,7 @@
    },
    {
     "date": "2026-12-15",
-    "subs": 573
+    "subs": 580
    }
   ],
   "giveaway_entries": 9,
@@ -91,7 +91,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1079,
+  "total": 1096,
   "by_day": [
    [
     "2026-11-14",
@@ -115,7 +115,7 @@
    ],
    [
     "2026-11-19",
-    28
+    27
    ],
    [
     "2026-11-20",
@@ -187,7 +187,7 @@
    ],
    [
     "2026-12-07",
-    41
+    40
    ],
    [
     "2026-12-08",
@@ -219,21 +219,21 @@
    ],
    [
     "2026-12-15",
-    7
+    26
    ]
   ],
   "by_store": {
-   "aliexpress": 560,
-   "amazon": 481,
+   "amazon": 492,
+   "aliexpress": 566,
    "ksp": 38
   },
   "by_theme": {
-   "tech": 226,
+   "tech": 229,
    "fashion": 198,
-   "other": 187,
-   "home": 159,
-   "kids": 135,
-   "kitchen": 70,
+   "other": 192,
+   "home": 165,
+   "kids": 137,
+   "kitchen": 71,
    "sport": 38,
    "beauty": 35,
    "car": 31
@@ -242,8 +242,8 @@
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 285,
-  "posts": 120
+  "followers": 286,
+  "posts": 122
  },
  "aliexpress": {
   "items": 79,
