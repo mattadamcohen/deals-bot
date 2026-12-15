@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0GZY7P1HC",
-  "title": "Calvin Klein Women's Fleece Monogram Logo Quarter Zip Sweatshirt",
-  "title_he": "Calvin Klein סווטשירט פליז רבע רוכסן לנשים",
-  "price": "$34.11",
-  "was": "$44.99",
-  "discount": "24%",
-  "rating": "4.7",
-  "reviews": "46",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2461,
-  "image": "https://m.media-amazon.com/images/I/61dX68we6yL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0GZY7P1HC?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2459,
-   2460,
-   2461
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Women's winter",
-  "category_he": "חם ונוח לחורף: קפוצ׳ונים וג׳ינס של מותגים",
-  "posted_at": "2026-12-14T10:31:22.161851+00:00"
- },
- {
   "asin": "ali-1005009045143799",
   "title": "2Pcs Car Seat Gap Filler Seat Crevice Storage Box Bag Between Seats Console Organizer Decoration Interior Auto Accessories",
   "title_he": "2 יחידות מושב רכב מילוי מרווח מושב חריץ תיבת אחסון תיק בין מושבים קונסולת ארגונית קישוט פנים אביזרי רכב",
@@ -1205,5 +1174,35 @@
   "category_en": "Fidget toys",
   "category_he": "צעצועי פידג'ט",
   "posted_at": "2026-12-15T05:31:13.271916+00:00"
+ },
+ {
+  "asin": "B07GG1FZMR",
+  "title": "Tommy Hilfiger Men's Ultra Loft Lightweight Packable Puffer Jacket (Standard and Big & Tall)",
+  "title_he": "טומי הילפיגר גברים אולטרה לופט ז'קט קל משקל הניתן לארוז (סטנדרטי וגדול וגבוה)",
+  "price": "$63.01",
+  "was": "$89.99",
+  "discount": "30%",
+  "rating": "4.7",
+  "reviews": "6,941",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2555,
+  "image": "https://m.media-amazon.com/images/I/81ByzlOmpLL._AC_SL1500_.jpg",
+  "variant": 931,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2555,
+   2556
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/366175d6-d8bf-4c53-818c-1167a83375e5.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-15T06:16:39.037720+00:00"
  }
 ]
