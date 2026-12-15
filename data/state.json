@@ -146,7 +146,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 18
+  "2026-12-15": 19
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -753,6 +753,7 @@
   "cuisinart cfe- psn sienna": "2026-12-14T17:18:58.325400+00:00",
   "cuisinart pc ceramic coated": "2026-12-09T17:09:32.838104+00:00",
   "cupkin christmas sticker book": "2026-11-29T14:31:08.774998+00:00",
+  "cushionaire barbi kitten heel": "2026-12-15T13:16:56.690170+00:00",
   "custom acrylic plaque customizable": "2026-12-14T20:31:13.944011+00:00",
   "custom photo projection necklace": "2026-11-19T08:01:17.368084+00:00",
   "cusu memoria ram ddr": "2026-12-01T05:30:55.708826+00:00",
@@ -795,6 +796,9 @@
   "dkny pants": "2026-12-04T11:31:01.987757+00:00",
   "dodot baby dry": "2026-11-28T14:43:04.654254+00:00",
   "dotwise psi portable outdoor": "2026-11-24T15:01:21.189409+00:00",
+  "dream pairs chelsea ankle": "2026-12-15T13:16:56.578048+00:00",
+  "dream pairs knee high": "2026-12-15T13:16:56.614689+00:00",
+  "dream pairs square toe": "2026-12-15T13:16:56.734452+00:00",
   "duracell coppertop aa batteries": "2026-11-19T14:00:59.709488+00:00",
   "dust proof cover for": "2026-12-13T15:15:51.325011+00:00",
   "e intelligent campsite main": "2026-11-19T10:31:04.276724+00:00",
@@ -891,6 +895,7 @@
   "ggbingo crystal ball decoration": "2026-11-18T13:01:51.385967+00:00",
   "gisam brushless electric hammer": "2026-11-27T09:17:26.943993+00:00",
   "global version xiaomi watch": "2026-11-19T05:01:34.012989+00:00",
+  "globalwin mid calf moto": "2026-12-15T13:16:56.653670+00:00",
   "glow in the dark": "2026-11-25T06:15:44.441477+00:00",
   "gmk mechanical keyboard kit": "2026-11-24T07:31:04.879117+00:00",
   "goodr og polarized sunglasses": "2026-11-30T05:04:35.777882+00:00",
@@ -2413,7 +2418,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 588,
+ "giveaway_last_count": 589,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2848,7 +2853,8 @@
   "7682357432",
   "483477315",
   "615237571",
-  "5580733604"
+  "5580733604",
+  "891442789"
  ],
  "group_idx": 5,
  "group_sent": {
@@ -2868,7 +2874,7 @@
  "last_group_at": "2026-12-15T10:19:26.173564+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-15T10:49:24.450066+00:00",
- "last_post_at": "2026-12-15T13:01:07.847802+00:00",
+ "last_post_at": "2026-12-15T13:16:56.734462+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2880,7 +2886,8 @@
   "mgroup-1213-bags-women",
   "mgroup-1214-ilwh-home",
   "mgroup-1214-animal-print",
-  "mgroup-1214-ali-finds"
+  "mgroup-1214-ali-finds",
+  "mgroup-1214-women-boots"
  ],
  "member_log": {
   "2026-12-05": {
@@ -2924,7 +2931,7 @@
    "left": 8
   },
   "2026-12-15": {
-   "joined": 33,
+   "joined": 34,
    "left": 3
   }
  },
@@ -4123,6 +4130,30 @@
    "sid": "focus-brand-fashion-2026-12-15-14",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-15-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-15-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-15-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -4168,6 +4199,7 @@
   "B01C3LK3VE": "2026-12-13T20:16:21.040965+00:00",
   "B01C3LKC4W": "2026-12-10T10:04:23.273068+00:00",
   "B01CYZHGC8": "2026-11-20T15:00:56.986352+00:00",
+  "B01G990SNE": "2026-12-15T13:16:56.578058+00:00",
   "B01GQBVKVO": "2026-12-10T07:31:15.867642+00:00",
   "B01GQBVT56": "2026-11-30T15:01:31.682881+00:00",
   "B01H1V7WQU": "2026-11-24T05:31:38.762751+00:00",
@@ -4283,8 +4315,10 @@
   "B09691PQHX": "2026-11-29T14:31:08.774946+00:00",
   "B0971NTY4Q": "2026-11-23T07:15:54.050627+00:00",
   "B097J3YNRB": "2026-12-14T05:01:44.224604+00:00",
+  "B097SYS21S": "2026-12-15T13:16:56.456848+00:00",
   "B097YTKJG5": "2026-12-14T16:31:29.164951+00:00",
   "B0989FZ3N6": "2026-12-05T17:15:54.837313+00:00",
+  "B098FZQX39": "2026-12-15T13:16:56.614698+00:00",
   "B098KY5ZFM": "2026-12-09T10:04:21.447434+00:00",
   "B098NSHBQK": "2026-11-26T12:04:31.905234+00:00",
   "B099WTN2TR": "2026-12-06T16:18:56.697783+00:00",
@@ -4398,6 +4432,7 @@
   "B0CLRBNCG9": "2026-12-06T17:33:01.121150+00:00",
   "B0CLRBZYZQ": "2026-12-14T13:16:48.194088+00:00",
   "B0CM5FL5DS": "2026-11-30T07:49:01.206718+00:00",
+  "B0CMJWFJ1K": "2026-12-15T13:16:56.653680+00:00",
   "B0CMS2FYQT": "2026-11-30T07:01:47.382795+00:00",
   "B0CN7Z563F": "2026-12-07T08:16:08.963497+00:00",
   "B0CQ8RSTDW": "2026-11-21T11:30:57.438982+00:00",
@@ -4468,6 +4503,7 @@
   "B0DSVN5T4F": "2026-11-30T15:45:46.534909+00:00",
   "B0DT3P6M5Q": "2026-11-20T08:30:52.968717+00:00",
   "B0DTKL151W": "2026-11-27T13:46:11.071128+00:00",
+  "B0DWSZ35BG": "2026-12-15T13:16:56.690179+00:00",
   "B0DWX9HVK5": "2026-11-27T07:01:19.448896+00:00",
   "B0DWXMVSRP": "2026-11-26T13:01:07.468240+00:00",
   "B0DYTQ5GYQ": "2026-11-21T09:34:00.636336+00:00",
@@ -5607,5 +5643,5 @@
   "shot-1121-8"
  ],
  "since_ali": 2,
- "tg_offset": 260136973
+ "tg_offset": 260136974
 }
