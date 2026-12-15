@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0FYK3JQ9G",
-  "title": "Columbia womens Fire Side II Sherpa Full Zip",
-  "title_he": "Columbia Womens Fire Side II Sherpa Full Zip",
-  "price": "$57.00",
-  "was": "$95.00",
-  "discount": "40%",
-  "rating": "4.7",
-  "reviews": "4,743",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2502,
-  "image": "https://m.media-amazon.com/images/I/81dNWUwaSPL._AC_SL1500_.jpg",
-  "variant": 258,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2502,
-   2503
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/47a4ca10-d692-4e82-baf1-c0408467f5f0.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-14T16:16:42.574685+00:00"
- },
- {
   "asin": "B097YTKJG5",
   "title": "Calvin Klein Women's Lucy Triple Compartment Crossbody",
   "title_he": "Calvin Klein תיק צד Lucy עם 3 תאים",
@@ -1202,5 +1172,32 @@
   "category_en": "Sneakers",
   "category_he": "3 זוגות סניקרס של מותגים",
   "posted_at": "2026-12-15T10:19:26.170997+00:00"
+ },
+ {
+  "asin": "ali-1005005876048559",
+  "title": "1pcs Wifi DIY Interruptor Smart Switch Wireless Remote Controller Home Control Works with Alexa Google Home",
+  "title_he": "1 יחידות Wifi עשה זאת בעצמך מפסק חכם מתג חכם שלט רחוק אלחוטי שלט ביתי עובד עם Alexa Google Home",
+  "price": "$3.53",
+  "was": "$8.97",
+  "discount": "60%",
+  "rating": "94.1%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 2588,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7464b1bd98bf4d02ad6aad1726664318X.png",
+  "variant": 734,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4khzcstAogiZjxC5EfEk3eloXPSlGpKAaPBNRrLj3Ic0uNCnslnRTc7aqXzL2yAjIBlLEMpJ8aAj7nMrxfEr1prxrriaQuofSTI9ksEf38aGlgHWB2sUhRpHeWfRfGWpypwjZuOJju5PJV0jlDSgGiWYmfl18eKaZWBzzDaDZBNjnxLy4uUKhxS6BaC9kYs5FgH3zRVShDtYTrZXams46WVgWHRk3aCIZyipPsNYri1IVI5NHa56VWgE6KhZmJqJa2IzXONQOQ3WWEF25jiVK5nXWvOkYwxmH1uKqQHbi5ZTKBwM2v2Lhq5YIuodIrnJ463loQwlctEM5lrnGXOOPMRJANGD7VuHO2YlLwI4EBiiocDVp4MN8F4r0y1TWc3doAFWCtl9wqpCKiQzO3wte9PWaRGDs9aKoDhswBRelDsE2TH1snmz40O3naGJ5V5qq0HQ99AupzNbQrPyXC4sz9kygwnGYQY5oKN0A3SFSoGiyrFBEytckip6FyUyJAvfBqjfq52IcbGQCr9TvdV8Yv2tF3tSwN9YT508vii5Ppm37oER8Qdm0eVvDJS3GaAfNtoztkI8o6xt2aiBvA3xKgqoq4oZEGgMP8plgRHbIysq7XDSAp9yVHEzxIb9ZKPDgJ21ZA76ZiYWmfHNifbYQTyI7RbNNRRjeKaX3TGeiYIMLvDyBIL2B6hRY5CeViLifqvKC694q3iFqw",
+  "sold": "1,000",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/switch controller",
+  "category_en": "Gaming",
+  "category_he": "גיימינג",
+  "posted_at": "2026-12-15T10:49:33.125811+00:00"
  }
 ]
