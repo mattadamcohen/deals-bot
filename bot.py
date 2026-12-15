@@ -2889,6 +2889,12 @@ def main():
         return
     if arg("store") == "asin-check":  # ship-to-Israel check for a list of ASINs (keyword = comma list)
         for a in [x.strip() for x in arg("keyword").split(",") if x.strip()]:
+            if "/" in a:  # short link from Matt (link.amazon/...) -> ASIN (Dec 15)
+                p = parse_pick(a if a.startswith("http") else "https://" + a)
+                log(f"LINK {a} -> {p}")
+                if not p or p[0] != "amazon":
+                    continue
+                a = p[1]
             info = campaign_product(state, {"asin": a}) or {}
             keep = {k: info.get(k) for k in ("title", "price", "was", "discount", "rating", "reviews", "shipping", "delivery_text", "bought")}
             keep["n_img"], keep["n_vid"] = len(info.get("gallery") or []), len(info.get("videos") or [])
