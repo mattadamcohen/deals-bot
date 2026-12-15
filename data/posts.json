@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B07GG1FZMR",
-  "title": "Tommy Hilfiger Men's Ultra Loft Lightweight Packable Puffer Jacket (Standard and Big & Tall)",
-  "title_he": "טומי הילפיגר גברים אולטרה לופט ז'קט קל משקל הניתן לארוז (סטנדרטי וגדול וגבוה)",
-  "price": "$63.01",
-  "was": "$89.99",
-  "discount": "30%",
-  "rating": "4.7",
-  "reviews": "6,941",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2555,
-  "image": "https://m.media-amazon.com/images/I/81ByzlOmpLL._AC_SL1500_.jpg",
-  "variant": 931,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2555,
-   2556
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/366175d6-d8bf-4c53-818c-1167a83375e5.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-15T06:16:39.037720+00:00"
- },
- {
   "asin": "ali-1005006904711218",
   "title": "WiFi Micro USB Adaptor 5V WiFi USB Power Adaptor Smart Timing Charge Plug Works with Tuya Alexa Google Assistant Smart Life",
   "title_he": "WiFi מיקרו USB מתאם 5V WiFi USB מתאם חכם תזמון טעינה תקע עובד עם Tuya Alexa Google Assistant Smart Life",
@@ -1224,5 +1194,32 @@
   "category_en": "Hanukkah gifts",
   "category_he": "מתנות לחנוכה",
   "posted_at": "2026-12-15T15:15:56.156128+00:00"
+ },
+ {
+  "asin": "B072J2LJ97",
+  "title": "Fossil Men's Wallet, Wade Leather Bifold Wallet with Flip ID, Black",
+  "title_he": "ארנק גברים Fossil, ארנק Bifold מעור ווייד עם Flip ID, שחור",
+  "price": "$63.83",
+  "was": "",
+  "discount": "",
+  "rating": "4.7",
+  "reviews": "13,136",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2626,
+  "image": "https://m.media-amazon.com/images/I/81ZEiJrfiWL._AC_SL1500_.jpg",
+  "variant": 263,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-15T15:31:43.004060+00:00"
  }
 ]
