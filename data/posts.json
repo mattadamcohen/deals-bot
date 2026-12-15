@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0FXNVKGHM",
-  "title": "Under Armour Women's Rival Fleece Hoodie",
-  "title_he": "Under Armour קפוצ׳ון פליז Rival לנשים",
-  "price": "$36.00",
-  "was": "$60.00",
-  "discount": "40%",
-  "rating": "4.7",
-  "reviews": "992",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2459,
-  "image": "https://m.media-amazon.com/images/I/51saskm2QWL._AC_SL1000_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0FXNVKGHM?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2459,
-   2460,
-   2461
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/c7b3ad93-dbd7-4675-bbb4-e1c3c6dee010/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Women's winter",
-  "category_he": "חם ונוח לחורף: קפוצ׳ונים וג׳ינס של מותגים",
-  "posted_at": "2026-12-14T10:31:22.124072+00:00"
- },
- {
   "asin": "B0H6CYP13B",
   "title": "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
   "title_he": "Champion קפוצ׳ון Powerblend לנשים",
@@ -1210,5 +1179,35 @@
   "category_en": "Smart home",
   "category_he": "בית חכם",
   "posted_at": "2026-12-15T05:01:36.343134+00:00"
+ },
+ {
+  "asin": "B008CDT6E8",
+  "title": "Columbia Women's Fast Trek II Jacket",
+  "title_he": "מעיל נשים Fast Trek II של קולומביה",
+  "price": "$65.00",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "8,786",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2549,
+  "image": "https://m.media-amazon.com/images/I/61FZHy9FPTL._AC_SL1500_.jpg",
+  "variant": 224,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2549,
+   2550
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d593d1d4-cc21-47e7-8fdd-26312afabcc9/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-15T05:16:32.887713+00:00"
  }
 ]

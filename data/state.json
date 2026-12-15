@@ -123,7 +123,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 1
+  "2026-12-15": 2
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -141,7 +141,7 @@
   "B07CD4W3YD": "2026-12-13T05:16:13.734523+00:00",
   "B07F6SYJCJ": "2026-11-29T07:01:33.782557+00:00",
   "B07GK94R17": "2026-12-01T18:01:47.174114+00:00",
-  "B07J41KP2B": "2026-12-07T05:16:23.122977+00:00",
+  "B07J41KP2B": "2026-12-15T05:16:32.889686+00:00",
   "B07Q1RN4J2": "2026-12-06T12:01:14.809135+00:00",
   "B07TBJKQ87": "2026-12-13T16:31:20.514291+00:00",
   "B07WV49Q56": "2026-11-22T12:45:48.707561+00:00",
@@ -684,7 +684,7 @@
   "columbia ascender softshell jacket": "2026-12-11T06:46:14.604441+00:00",
   "columbia benton spring ii": "2026-12-12T07:06:38.815993+00:00",
   "columbia benton springs full": "2026-11-23T07:46:01.761921+00:00",
-  "columbia fast trek ii": "2026-12-07T05:16:23.122983+00:00",
+  "columbia fast trek ii": "2026-12-15T05:16:32.889690+00:00",
   "columbia fire side ii": "2026-12-14T16:16:42.576620+00:00",
   "columbia fire side reignited": "2026-12-09T05:16:30.627198+00:00",
   "columbia heavenly hooded jacket": "2026-11-30T07:01:47.401980+00:00",
@@ -2794,7 +2794,7 @@
  "last_group_at": "2026-12-14T17:18:58.584080+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-15T05:01:36.345489+00:00",
+ "last_post_at": "2026-12-15T05:16:32.889418+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4066,14 +4066,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-14-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-14-22",
    "store": "amazon_focus",
    "url": "focus"
@@ -4096,7 +4088,7 @@
   "B0051QGCIW": "2026-11-30T09:01:02.032727+00:00",
   "B005JVP2NU": "2026-12-08T16:50:22.119203+00:00",
   "B008AXURAW": "2026-12-01T10:46:14.825585+00:00",
-  "B008CDT6E8": "2026-12-07T05:16:23.103732+00:00",
+  "B008CDT6E8": "2026-12-15T05:16:32.816219+00:00",
   "B00949CTQQ": "2026-11-22T17:16:16.059958+00:00",
   "B00ENF163I": "2026-12-07T16:05:40.789842+00:00",
   "B00FZN1MU4": "2026-11-27T11:45:50.899921+00:00",
@@ -5212,10 +5204,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/gift for women",
   "pick",
-  "aliexpress/baby monitor camera"
+  "aliexpress/baby monitor camera",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -5226,17 +5218,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "tech",
   "kitchen",
   "other",
   "home",
   "kitchen",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Electronics Organizer Bag Waterproof Carrying Pouch Travel Bag Universal Cable Organizer Electronics Storage Bag Accessories",
   "Columbia womens Fire Side II Sherpa Full Zip",
   "3D Rolling Ball Maze Cube Brain Teaser Game for Kids Educational Sensory Fidget Toy Logical Thinking Family Board Games Gift",
   "Baseus 100W 20000mAh Power Bank Retractable USB-C Cable for iPhone 18 Duo 17 Pro Max Samsung S26 Portable Charger for Laptop",
@@ -5247,7 +5238,8 @@
   "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
   "1 Custom Acrylic Plaque \u2013 Customizable with Photos; Birthday Gift for Friends, Women, Mothers, and Grandmothers; Tabletop Orname",
   "T-fal Ultimate Hard Anodized Nonstick Fry Pan Set, 2-Pack, 10,12 in, Onyx",
-  "New 3.5'' Video Baby Monitor Night Vision Security Cam 2.4G Mother Kid 2 Way Audio Talk Video Surveillance Cam With Temperature"
+  "New 3.5'' Video Baby Monitor Night Vision Security Cam 2.4G Mother Kid 2 Way Audio Talk Video Surveillance Cam With Temperature",
+  "Columbia Women's Fast Trek II Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5534,6 +5526,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136947
 }
