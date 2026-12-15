@@ -135,7 +135,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 10
+  "2026-12-15": 11
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -586,6 +586,7 @@
   "beach sand play water": "2026-12-01T11:49:15.830287+00:00",
   "beard trimmer for men": "2026-11-19T18:01:09.178097+00:00",
   "bed sheet organizers and": "2026-11-30T15:45:46.614663+00:00",
+  "bedelite fleece blanket soft": "2026-12-15T09:16:20.138584+00:00",
   "bedroom galaxy projector night": "2026-12-14T06:45:48.244793+00:00",
   "bedsure comforter duvet insert": "2026-12-06T10:28:28.213911+00:00",
   "bedsure fleece bed blankets": "2026-11-16T06:31:23.838497+00:00",
@@ -670,6 +671,7 @@
   "champion powerblend pullover hoodie": "2026-12-05T19:46:20.420248+00:00",
   "champion reverse weave arena": "2026-11-30T11:16:30.663656+00:00",
   "channel wifi dash cam": "2026-11-28T17:01:05.431219+00:00",
+  "cheetah leopard print pillow": "2026-12-15T09:16:20.206278+00:00",
   "cheetah watches for women": "2026-11-29T15:30:53.155294+00:00",
   "choice lenovo le wireless": "2026-11-25T12:46:29.709699+00:00",
   "christmas advent calendar gift": "2026-11-17T16:31:18.234555+00:00",
@@ -914,6 +916,7 @@
   "htmck pockets over the": "2026-12-11T05:46:33.070531+00:00",
   "hy portable projector": "2026-11-22T20:16:14.350326+00:00",
   "hydrojug ease o insulated": "2026-11-29T10:15:52.669445+00:00",
+  "hydrojug everyday tumbler": "2026-12-15T09:16:20.443021+00:00",
   "hydrojug traveler": "2026-12-07T17:08:46.003796+00:00",
   "hydrojug traveler water bottle": "2026-12-04T14:05:41.156759+00:00",
   "hyperx cloud ii wired": "2026-12-08T05:20:56.074267+00:00",
@@ -1009,6 +1012,7 @@
   "lego star wars gingerbread": "2026-12-12T12:01:56.072292+00:00",
   "lego travel suitcase": "2026-11-26T17:31:03.764209+00:00",
   "leiboo wireless car air": "2026-12-06T09:01:10.132786+00:00",
+  "leopard print peel and": "2026-12-15T09:16:20.385152+00:00",
   "lesown portable gaming monitor": "2026-11-21T18:00:54.879853+00:00",
   "letsjoli jelly bras for": "2026-11-17T16:01:58.139179+00:00",
   "level massage gun fascia": "2026-11-23T05:45:47.881494+00:00",
@@ -1541,6 +1545,7 @@
   "yoga building blocks cubes": "2026-12-02T11:45:54.372681+00:00",
   "yoga kneeling mat thickened": "2026-12-11T08:01:11.253611+00:00",
   "yz for tesla model": "2026-11-16T14:16:40.544463+00:00",
+  "zebra print rug": "2026-12-15T09:16:20.290291+00:00",
   "zevo flying insect trap": "2026-11-19T08:31:27.609409+00:00",
   "zsus inch portable monitor": "2026-11-16T20:16:54.527996+00:00",
   "zulay kitchen extra- piece": "2026-12-09T17:09:32.888991+00:00",
@@ -1555,8 +1560,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-12-11",
-  "focus-kitchen-and-home-2026-12-12-16",
   "focus-kitchen-and-home-2026-12-12-21",
   "focus-kitchen-and-home-2026-12-13-11",
   "focus-kitchen-and-home-2026-12-13-16",
@@ -1564,6 +1567,7 @@
   "focus-kitchen-and-home-2026-12-14-11",
   "focus-kitchen-and-home-2026-12-14-16",
   "focus-kitchen-and-home-2026-12-14-21",
+  "focus-kitchen-and-home-2026-12-15-11",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1614,7 +1618,8 @@
   "focus-men-s-brand-fashion-2026-12-14-11",
   "focus-men-s-brand-fashion-2026-12-14-12",
   "focus-men-s-brand-fashion-2026-12-14-18",
-  "focus-men-s-brand-fashion-2026-12-14-21"
+  "focus-men-s-brand-fashion-2026-12-14-21",
+  "focus-men-s-brand-fashion-2026-12-15-11"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2378,7 +2383,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 574,
+ "giveaway_last_count": 576,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2794,7 +2799,9 @@
   "6832750481",
   "8765702395",
   "954136828",
-  "6096006941"
+  "6096006941",
+  "1890489602",
+  "8432589746"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -2814,7 +2821,7 @@
  "last_group_at": "2026-12-14T17:18:58.584080+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-15T08:34:23.143176+00:00",
- "last_post_at": "2026-12-15T09:01:12.192205+00:00",
+ "last_post_at": "2026-12-15T09:16:20.443028+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2824,7 +2831,8 @@
   "mgroup-1213-winter-women",
   "mgroup-1213-sneakers-women",
   "mgroup-1213-bags-women",
-  "mgroup-1214-ilwh-home"
+  "mgroup-1214-ilwh-home",
+  "mgroup-1214-animal-print"
  ],
  "member_log": {
   "2026-12-05": {
@@ -2868,7 +2876,7 @@
    "left": 8
   },
   "2026-12-15": {
-   "joined": 19,
+   "joined": 21,
    "left": 3
   }
  },
@@ -4050,6 +4058,38 @@
    "sid": "focus-brand-tech-2026-12-15-10",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-15-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-15-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-15-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-15-11",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4116,6 +4156,7 @@
   "B0725WFLMB": "2026-11-16T05:34:38.325606+00:00",
   "B072J2LJ97": "2026-12-08T07:31:12.408859+00:00",
   "B074PVTPBW": "2026-12-07T07:15:56.635155+00:00",
+  "B075WM9F47": "2026-12-15T09:16:20.206285+00:00",
   "B075ZNT138": "2026-12-14T17:18:58.214406+00:00",
   "B076CQWY41": "2026-12-14T17:18:58.325408+00:00",
   "B076ZHMR3S": "2026-12-12T15:19:45.926567+00:00",
@@ -4336,6 +4377,7 @@
   "B0CZ89PFG3": "2026-11-16T19:49:00.727765+00:00",
   "B0CZ8M87JF": "2026-12-14T13:46:20.758033+00:00",
   "B0CZJMQXSY": "2026-11-25T18:19:10.654476+00:00",
+  "B0D1CFG15S": "2026-12-15T09:16:20.290298+00:00",
   "B0D1DYBRLN": "2026-12-14T05:01:44.180740+00:00",
   "B0D1DYJWTS": "2026-12-07T14:05:50.408597+00:00",
   "B0D1XLNWP2": "2026-11-27T13:01:55.177613+00:00",
@@ -4431,12 +4473,14 @@
   "B0FG25KJLY": "2026-11-16T16:01:02.864687+00:00",
   "B0FG7RQXJ9": "2026-11-22T10:49:02.968469+00:00",
   "B0FH655984": "2026-11-23T09:34:52.064238+00:00",
+  "B0FH6HYPL7": "2026-12-15T09:16:20.138592+00:00",
   "B0FJN3BTPV": "2026-11-15T08:02:32.986884+00:00",
   "B0FK124QCT": "2026-12-11T05:21:03.612595+00:00",
   "B0FK1C3GDW": "2026-11-25T14:04:48.714844+00:00",
   "B0FK1LF5PM": "2026-11-15T12:07:07.358554+00:00",
   "B0FKWC9H3Y": "2026-11-30T11:16:30.571314+00:00",
   "B0FMPL7CBN": "2026-11-26T17:31:03.664014+00:00",
+  "B0FMRD4GSK": "2026-12-15T09:16:20.020193+00:00",
   "B0FMYXQVSQ": "2026-11-26T14:01:14.207097+00:00",
   "B0FPGR8SFP": "2026-12-10T10:04:23.222247+00:00",
   "B0FPPCFNKW": "2026-12-14T19:16:27.384744+00:00",
@@ -4460,6 +4504,7 @@
   "B0FXNV9CXF": "2026-12-03T09:46:10.589691+00:00",
   "B0FXNVKGHM": "2026-12-14T10:31:22.106503+00:00",
   "B0FXNWQYCR": "2026-12-13T18:31:02.838614+00:00",
+  "B0FXYGCYK6": "2026-12-15T09:16:20.385159+00:00",
   "B0FY4D1Q12": "2026-11-26T19:01:03.144511+00:00",
   "B0FY94MGDV": "2026-12-10T17:48:41.855889+00:00",
   "B0FYFDD1WW": "2026-12-03T08:17:23.915322+00:00",
@@ -5515,5 +5560,5 @@
   "shot-1121-8"
  ],
  "since_ali": 1,
- "tg_offset": 260136958
+ "tg_offset": 260136960
 }
