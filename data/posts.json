@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B000N8TJNS",
-  "title": "Dickies Men's Relaxed Fit Straight-leg Duck Carpenter Jean",
-  "title_he": "Dickies Men's Relaxed Fit Straight-leg Duck Carpenter Jean",
-  "price": "$39.99",
-  "was": "",
-  "discount": "",
-  "rating": "4.4",
-  "reviews": "40,786",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2472,
-  "image": "https://m.media-amazon.com/images/I/61dZNGlWW4L._AC_SL1500_.jpg",
-  "variant": 922,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2472,
-   2473
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/v2/eec0f437-26d0-58bf-a11f-c5d5b47ce20c/ShortForm-Generic-480p-16-9-1409173089793-rpcbe5.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-14T12:16:44.294877+00:00"
- },
- {
   "asin": "ali-1005009888110787",
   "title": "2K 5MP Wifi Home Security Camera Wireless Outdoor Magnetic Battery Powered Camera Surveillance AI Motion Detection Indoor HD Cam",
   "title_he": "2K 5MP Wifi מצלמת אבטחה ביתית אלחוטית חיצונית מגנטית מופעלת על ידי מצלמה מעקב AI זיהוי תנועה מצלמת HD פנימית",
@@ -1201,5 +1171,35 @@
   "category_en": "Squishies",
   "category_he": "סקווישים",
   "posted_at": "2026-12-15T07:15:53.129980+00:00"
+ },
+ {
+  "asin": "B0DJWQ6KK5",
+  "title": "Levi's Women's Cinch Baggy",
+  "title_he": "Levi's Women's Cinch Baggy",
+  "price": "$65.94",
+  "was": "$84.95",
+  "discount": "22%",
+  "rating": "4.5",
+  "reviews": "764",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2563,
+  "image": "https://m.media-amazon.com/images/I/41VkQLYRKGL._AC_SL1000_.jpg",
+  "variant": 327,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2563,
+   2564
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/ad630e16-5b21-41a2-bf78-d79d5312772e/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-15T07:46:33.509643+00:00"
  }
 ]

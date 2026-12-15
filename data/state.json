@@ -130,7 +130,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 7
+  "2026-12-15": 8
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -267,7 +267,7 @@
   "B0DJ2QFXVV": "2026-12-09T06:01:09.465217+00:00",
   "B0DJ99G7L7": "2026-12-01T20:16:07.802312+00:00",
   "B0DJPCC7C9": "2026-12-07T08:16:08.989795+00:00",
-  "B0DJWRLJMD": "2026-12-07T13:01:16.124575+00:00",
+  "B0DJWRLJMD": "2026-12-15T07:46:33.511478+00:00",
   "B0DJWTCSML": "2026-11-30T16:03:32.711934+00:00",
   "B0DJYW3SHQ": "2026-12-14T13:16:48.250812+00:00",
   "B0DK4BMP6Y": "2026-12-02T15:46:07.882535+00:00",
@@ -1010,7 +1010,7 @@
   "lesown portable gaming monitor": "2026-11-21T18:00:54.879853+00:00",
   "letsjoli jelly bras for": "2026-11-17T16:01:58.139179+00:00",
   "level massage gun fascia": "2026-11-23T05:45:47.881494+00:00",
-  "levi's cinch baggy": "2026-12-07T13:01:16.124580+00:00",
+  "levi's cinch baggy": "2026-12-15T07:46:33.511484+00:00",
   "levi's cotton canvas depot": "2026-12-06T17:33:01.121140+00:00",
   "levi's original fit jeans": "2026-12-05T16:17:45.428087+00:00",
   "levi's original trucker jacket": "2026-12-02T18:16:53.947578+00:00",
@@ -2379,7 +2379,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 571,
+ "giveaway_last_count": 572,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2792,7 +2792,8 @@
   "527013770",
   "5282730466",
   "684909076",
-  "6832750481"
+  "6832750481",
+  "8765702395"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -2812,7 +2813,7 @@
  "last_group_at": "2026-12-14T17:18:58.584080+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-15T07:15:53.132265+00:00",
+ "last_post_at": "2026-12-15T07:46:33.511132+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2866,7 +2867,7 @@
    "left": 8
   },
   "2026-12-15": {
-   "joined": 16,
+   "joined": 17,
    "left": 3
   }
  },
@@ -4084,14 +4085,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-15-8",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-15-9",
    "store": "amazon_focus",
    "url": "focus"
@@ -4417,7 +4410,7 @@
   "B0DJWNZFMN": "2026-11-21T14:04:37.205457+00:00",
   "B0DJWPP9VN": "2026-11-29T15:01:20.995733+00:00",
   "B0DJWPSST4": "2026-11-17T13:02:07.939021+00:00",
-  "B0DJWQ6KK5": "2026-12-07T13:01:16.054447+00:00",
+  "B0DJWQ6KK5": "2026-12-15T07:46:33.488159+00:00",
   "B0DK49XB3J": "2026-12-02T15:46:07.847198+00:00",
   "B0DK4MWMFP": "2026-12-09T13:01:07.339850+00:00",
   "B0DK4Y2YP3": "2026-11-22T15:19:53.142312+00:00",
@@ -5235,10 +5228,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/smart plug wifi",
   "pick",
-  "aliexpress/squishy toy"
+  "aliexpress/squishy toy",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -5249,17 +5242,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kitchen",
   "tech",
   "fashion",
   "kids",
   "fashion",
   "tech",
   "tech",
-  "kids"
+  "kids",
+  "other"
  ],
  "recent_titles": [
-  "U.S. POLO ASSN. Women's Crew Neck Sweaters \u2013 Raglan, Cable Knit & Striped",
   "3D Printer Filament Vacuum Storage Bags Kit with Pump Desiccants Clips Moisture Proof Sealed Bag for PLA ABS PETG Filament",
   "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
   "1 Custom Acrylic Plaque \u2013 Customizable with Photos; Birthday Gift for Friends, Women, Mothers, and Grandmothers; Tabletop Orname",
@@ -5270,7 +5262,8 @@
   "Tommy Hilfiger Men's Ultra Loft Lightweight Packable Puffer Jacket (Standard and Big & Tall)",
   "WiFi Micro USB Adaptor 5V WiFi USB Power Adaptor Smart Timing Charge Plug Works with Tuya Alexa Google Assistant Smart Life",
   "Calvin Klein Women's Cotton Cable Knit Sweater",
-  "1PCS Simulate Gold Brick Squishy Slow Rising Stress Relief Toy Realistic Gold Bar Squeeze Anti-Anxiety Fidget Toy Party Favors"
+  "1PCS Simulate Gold Brick Squishy Slow Rising Stress Relief Toy Realistic Gold Bar Squeeze Anti-Anxiety Fidget Toy Party Favors",
+  "Levi's Women's Cinch Baggy"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5557,6 +5550,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260136955
+ "since_ali": 1,
+ "tg_offset": 260136956
 }
