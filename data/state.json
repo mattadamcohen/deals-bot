@@ -47,6 +47,7 @@
   "solar garden lights": "2026-12-14T11:31:02.129957+00:00",
   "solar string lights outdoor": "2026-12-13T12:31:32.003699+00:00",
   "squishy set": "2026-12-14T07:45:57.509811+00:00",
+  "squishy toy": "2026-12-15T07:15:49.619891+00:00",
   "tool bag": "2026-12-12T06:00:55.936382+00:00",
   "toy storage organizer": "2026-12-12T13:46:55.038479+00:00",
   "travel packing cubes": "2026-12-14T15:45:59.566168+00:00",
@@ -129,7 +130,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 6
+  "2026-12-15": 7
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1313,6 +1314,7 @@
   "shoulder pad interior car": "2026-12-10T08:01:29.622119+00:00",
   "shower speaker": "2026-12-06T18:01:20.723832+00:00",
   "silicone suction cup phone": "2026-11-15T18:13:55.624540+00:00",
+  "simulate brick squishy slow": "2026-12-15T07:15:53.132510+00:00",
   "size magnetic building blocks": "2026-11-22T18:30:59.072057+00:00",
   "size vacuum storage bags": "2026-11-23T08:15:54.292663+00:00",
   "skechers after burn m": "2026-11-27T11:45:50.956878+00:00",
@@ -2809,7 +2811,7 @@
  "last_group_at": "2026-12-14T17:18:58.584080+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-15T07:01:39.807503+00:00",
+ "last_post_at": "2026-12-15T07:15:53.132265+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4076,6 +4078,22 @@
    "sid": "pick-1214-1005013146710368",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c3dkc6qV"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-15-8",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-15-9",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5086,6 +5104,7 @@
   "ali-1005012868436560": "2026-12-11T20:31:36.553544+00:00",
   "ali-1005012873002832": "2026-11-25T12:31:06.008110+00:00",
   "ali-1005012880721722": "2026-12-04T06:30:52.305091+00:00",
+  "ali-1005012884025129": "2026-12-15T07:15:53.022479+00:00",
   "ali-1005012890022315": "2026-11-20T05:30:55.529521+00:00",
   "ali-1005012904240001": "2026-12-01T15:31:13.332510+00:00",
   "ali-1005012910443615": "2026-11-28T17:01:05.325482+00:00",
@@ -5215,10 +5234,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/fidget toy",
   "pick",
   "aliexpress/smart plug wifi",
-  "pick"
+  "pick",
+  "aliexpress/squishy toy"
  ],
  "recent_groups": [
   "videogames",
@@ -5229,17 +5248,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "kitchen",
   "tech",
   "fashion",
   "kids",
   "fashion",
   "tech",
-  "tech"
+  "tech",
+  "kids"
  ],
  "recent_titles": [
-  "Kids LED Touch Pocket Watch for Women Men Backpack Pendant Silent Clock Portable Lanyard Fob Watches for Boys Girls School Gift",
   "U.S. POLO ASSN. Women's Crew Neck Sweaters \u2013 Raglan, Cable Knit & Striped",
   "3D Printer Filament Vacuum Storage Bags Kit with Pump Desiccants Clips Moisture Proof Sealed Bag for PLA ABS PETG Filament",
   "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
@@ -5250,7 +5268,8 @@
   "LED Light Keyboard Keychain Fidget Toy Clickable Button Stress Relief Portable Desk Accessory Office Decor Gift Anxiety Relief",
   "Tommy Hilfiger Men's Ultra Loft Lightweight Packable Puffer Jacket (Standard and Big & Tall)",
   "WiFi Micro USB Adaptor 5V WiFi USB Power Adaptor Smart Timing Charge Plug Works with Tuya Alexa Google Assistant Smart Life",
-  "Calvin Klein Women's Cotton Cable Knit Sweater"
+  "Calvin Klein Women's Cotton Cable Knit Sweater",
+  "1PCS Simulate Gold Brick Squishy Slow Rising Stress Relief Toy Realistic Gold Bar Squeeze Anti-Anxiety Fidget Toy Party Favors"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5537,6 +5556,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136954
 }
