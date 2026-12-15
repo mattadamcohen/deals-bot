@@ -2237,6 +2237,10 @@
   "carousel_every_days": 3,
   "video_slots": [],
   "scheduled_picks": [
+    {"store": "amazon", "id": "B0971NTY4Q", "url": "https://www.amazon.com/dp/B0971NTY4Q", "alt": [], "over_cap_ok": true, "sid": "pick-1216-B0971NTY4Q", "not_before": "2026-12-16T10:30:00+00:00"},
+    {"store": "amazon", "id": "B0C9SS98LM", "url": "https://www.amazon.com/dp/B0C9SS98LM", "alt": [], "over_cap_ok": true, "sid": "pick-1216-B0C9SS98LM", "not_before": "2026-12-16T16:30:00+00:00"},
+    {"store": "amazon", "id": "B08358MTV5", "url": "https://www.amazon.com/dp/B08358MTV5", "alt": [], "over_cap_ok": true, "sid": "pick-1217-B08358MTV5", "not_before": "2026-12-17T08:30:00+00:00"},
+    {"store": "amazon", "id": "B0GHMKCNGZ", "url": "https://www.amazon.com/dp/B0GHMKCNGZ", "alt": [], "over_cap_ok": true, "sid": "pick-1217-B0GHMKCNGZ", "not_before": "2026-12-17T12:30:00+00:00"},
     {"store": "amazon", "id": "B0B9X3P724", "url": "https://www.amazon.com/dp/B0B9X3P724", "alt": [], "over_cap_ok": true, "sid": "pick-1216-B0B9X3P724", "not_before": "2026-12-16T08:30:00+00:00"},
     {"store": "amazon", "id": "B0DFVRRGVQ", "url": "https://www.amazon.com/dp/B0DFVRRGVQ", "alt": [], "over_cap_ok": true, "sid": "pick-1216-B0DFVRRGVQ", "not_before": "2026-12-16T14:30:00+00:00"},
     {
