@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-15T04:42:04.612284+00:00",
+ "generated_at": "2026-12-15T08:29:43.756221+00:00",
  "telegram": {
-  "subscribers": 567,
+  "subscribers": 573,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -61,7 +61,7 @@
    },
    {
     "date": "2026-12-15",
-    "subs": 567
+    "subs": 573
    }
   ],
   "giveaway_entries": 9,
@@ -91,7 +91,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1068,
+  "total": 1079,
   "by_day": [
    [
     "2026-11-14",
@@ -187,7 +187,7 @@
    ],
    [
     "2026-12-07",
-    42
+    41
    ],
    [
     "2026-12-08",
@@ -215,21 +215,25 @@
    ],
    [
     "2026-12-14",
-    51
+    56
+   ],
+   [
+    "2026-12-15",
+    7
    ]
   ],
   "by_store": {
-   "aliexpress": 554,
-   "amazon": 476,
+   "aliexpress": 560,
+   "amazon": 481,
    "ksp": 38
   },
   "by_theme": {
-   "tech": 222,
-   "fashion": 197,
-   "other": 186,
-   "home": 158,
-   "kids": 133,
-   "kitchen": 68,
+   "tech": 226,
+   "fashion": 198,
+   "other": 187,
+   "home": 159,
+   "kids": 135,
+   "kitchen": 70,
    "sport": 38,
    "beauty": 35,
    "car": 31
@@ -239,17 +243,17 @@
  },
  "instagram": {
   "followers": 285,
-  "posts": 119
+  "posts": 120
  },
  "aliexpress": {
-  "items": 78,
-  "sales": 686.96,
-  "commission": 39.33,
+  "items": 79,
+  "sales": 720.51,
+  "commission": 41.67,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 6,
-   "Payment Completed": 72,
+   "Payment Completed": 73,
    "Invalid": 2
   },
   "by_day": [
@@ -348,6 +352,12 @@
     7,
     59.34,
     2.58
+   ],
+   [
+    "2026-12-15",
+    1,
+    33.55,
+    2.34
    ]
   ],
   "orders": [
@@ -910,6 +920,13 @@
     "sale": 4.59,
     "commission": 0.32,
     "title": "Armor Phone Case for Samsung Galaxy S26 Ultra S25 FE S24 S22"
+   },
+   {
+    "date": "2026-12-15",
+    "status": "Payment Completed",
+    "sale": 33.55,
+    "commission": 2.34,
+    "title": "Lenovo N3 Massage Device with Deep Muscle Relief, LED Touch "
    }
   ]
  },
