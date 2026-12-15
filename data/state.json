@@ -52,7 +52,8 @@
   "toy storage organizer": "2026-12-12T13:46:55.038479+00:00",
   "travel packing cubes": "2026-12-14T15:45:59.566168+00:00",
   "tv backlight led sync": "2026-12-11T18:46:00.244358+00:00",
-  "vegetable peeler": "2026-12-13T05:31:05.133648+00:00"
+  "vegetable peeler": "2026-12-13T05:31:05.133648+00:00",
+  "wireless earbuds": "2026-12-15T08:16:21.313601+00:00"
  },
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
@@ -131,7 +132,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 8
+  "2026-12-15": 9
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -906,7 +907,7 @@
   "hot glitter dumpling squishy": "2026-11-22T20:30:52.517048+00:00",
   "ht a d ac": "2026-11-23T11:01:10.658817+00:00",
   "htc ne real time": "2026-11-29T05:46:00.500732+00:00",
-  "htc ne tws bluetooth": "2026-11-30T11:46:03.139826+00:00",
+  "htc ne tws bluetooth": "2026-12-15T08:16:24.252673+00:00",
   "htmck electric smart robotic": "2026-11-20T14:30:56.295405+00:00",
   "htmck in cat scratching": "2026-11-30T16:01:09.284179+00:00",
   "htmck manual vacuum sealed": "2026-12-06T11:01:41.548262+00:00",
@@ -2815,7 +2816,7 @@
  "last_group_at": "2026-12-14T17:18:58.584080+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-15T08:02:03.499196+00:00",
+ "last_post_at": "2026-12-15T08:16:24.252474+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4090,6 +4091,14 @@
    "sid": "focus-brand-fashion-2026-12-15-9",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-15-10",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5068,6 +5077,7 @@
   "ali-1005012356700292": "2026-11-17T12:30:56.536813+00:00",
   "ali-1005012370649612": "2026-11-22T16:01:17.473481+00:00",
   "ali-1005012388919363": "2026-11-29T19:45:57.908472+00:00",
+  "ali-1005012390398338": "2026-12-15T08:16:24.208021+00:00",
   "ali-1005012399474701": "2026-11-18T18:31:03.540637+00:00",
   "ali-1005012418286028": "2026-11-23T14:31:46.286503+00:00",
   "ali-1005012421590631": "2026-12-09T11:30:57.698782+00:00",
@@ -5230,10 +5240,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/smart plug wifi",
   "pick",
   "aliexpress/squishy toy",
-  "pick"
+  "pick",
+  "aliexpress/wireless earbuds"
  ],
  "recent_groups": [
   "videogames",
@@ -5244,17 +5254,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "kids",
   "fashion",
   "tech",
   "tech",
   "kids",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "3D Printer Filament Vacuum Storage Bags Kit with Pump Desiccants Clips Moisture Proof Sealed Bag for PLA ABS PETG Filament",
   "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
   "1 Custom Acrylic Plaque \u2013 Customizable with Photos; Birthday Gift for Friends, Women, Mothers, and Grandmothers; Tabletop Orname",
   "T-fal Ultimate Hard Anodized Nonstick Fry Pan Set, 2-Pack, 10,12 in, Onyx",
@@ -5265,7 +5274,8 @@
   "WiFi Micro USB Adaptor 5V WiFi USB Power Adaptor Smart Timing Charge Plug Works with Tuya Alexa Google Assistant Smart Life",
   "Calvin Klein Women's Cotton Cable Knit Sweater",
   "1PCS Simulate Gold Brick Squishy Slow Rising Stress Relief Toy Realistic Gold Bar Squeeze Anti-Anxiety Fidget Toy Party Favors",
-  "Levi's Women's Cinch Baggy"
+  "Levi's Women's Cinch Baggy",
+  "HTC NE79 TWS Bluetooth 6.0 Earbuds AI Translation 135 Languages ENC Noise Cancelling HiFi Stereo Headphones with LED Display"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5552,6 +5562,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136957
 }
