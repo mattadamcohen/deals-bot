@@ -19,6 +19,7 @@
   "gaming headset": "2026-12-14T06:01:01.333797+00:00",
   "gaming mouse wireless": "2026-12-13T19:45:57.780261+00:00",
   "gift for women": "2026-12-14T20:31:08.316964+00:00",
+  "gift set for men": "2026-12-15T15:15:53.164904+00:00",
   "kids camera": "2026-12-12T10:46:12.390931+00:00",
   "kids headphones": "2026-12-14T13:01:42.693992+00:00",
   "kids night light": "2026-12-14T06:45:45.031341+00:00",
@@ -36,7 +37,6 @@
   "phone holder car": "2026-12-13T09:49:27.411912+00:00",
   "plush toy": "2026-12-12T08:45:56.784436+00:00",
   "portable fan": "2026-12-12T20:15:54.171038+00:00",
-  "power bank": "2026-12-11T14:31:04.245422+00:00",
   "ps5 accessories": "2026-12-13T15:15:47.416378+00:00",
   "rc wall climbing car": "2026-12-14T15:16:34.825544+00:00",
   "reusable zip lock bags": "2026-12-14T09:46:07.751752+00:00",
@@ -148,7 +148,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 23
+  "2026-12-15": 24
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1202,6 +1202,7 @@
   "oneplus charger original w": "2026-11-18T06:00:57.960511+00:00",
   "orico-nvme enclosure for pcie": "2026-11-23T19:46:10.711924+00:00",
   "original broadlink rm pro": "2026-11-19T14:30:55.884073+00:00",
+  "original iron man helmet": "2026-12-15T15:15:56.158152+00:00",
   "original roborock s maxv": "2026-11-17T18:30:57.115494+00:00",
   "original shimano mt mt": "2026-12-01T06:01:04.773697+00:00",
   "ourlife compact digital camera": "2026-12-11T19:01:53.266675+00:00",
@@ -2434,7 +2435,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 595,
+ "giveaway_last_count": 597,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2886,7 +2887,9 @@
   "742531147",
   "7753930123",
   "9046492974",
-  "1390774364"
+  "1390774364",
+  "1749846644",
+  "576632591"
  ],
  "group_idx": 5,
  "group_sent": {
@@ -2906,7 +2909,7 @@
  "last_group_at": "2026-12-15T10:19:26.173564+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-15T13:35:06.154746+00:00",
- "last_post_at": "2026-12-15T15:01:17.991344+00:00",
+ "last_post_at": "2026-12-15T15:15:56.157974+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2963,7 +2966,7 @@
    "left": 8
   },
   "2026-12-15": {
-   "joined": 40,
+   "joined": 42,
    "left": 3
   }
  },
@@ -4168,6 +4171,14 @@
    "sid": "focus-kitchen-and-home-2026-12-15-16",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-15-17",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5104,6 +5115,7 @@
   "ali-1005010759513552": "2026-12-12T13:46:58.985512+00:00",
   "ali-1005010759523552": "2026-11-25T19:15:50.022043+00:00",
   "ali-1005010759671024": "2026-12-13T19:46:00.622015+00:00",
+  "ali-1005010806361746": "2026-12-15T15:15:56.088546+00:00",
   "ali-1005011574489164": "2026-11-23T17:46:19.947172+00:00",
   "ali-1005011587245434": "2026-11-25T11:01:03.546583+00:00",
   "ali-1005011587378082": "2026-12-12T05:31:02.911891+00:00",
@@ -5335,10 +5347,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "hi/328182011",
   "aliexpress/car vacuum cleaner",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/gift set for men"
  ],
  "recent_groups": [
   "home-garden",
@@ -5349,17 +5361,16 @@
   "hi"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "other",
   "tech",
   "home",
   "car",
   "tech",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "Levi's Women's Cinch Baggy",
   "HTC NE79 TWS Bluetooth 6.0 Earbuds AI Translation 135 Languages ENC Noise Cancelling HiFi Stereo Headphones with LED Display",
   "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler w/MagSlider Lid",
   "Simple Joys by Carter's Girls 4 piece Playwear Set",
@@ -5370,7 +5381,8 @@
   "Extendable Magnetic Flashlight Magnet Pickup Tool,Stocking Stuffers for Men",
   "Rechargeable Wireless Handheld Car Vacuum Cleaner Strong Suction Wet Dry Dual Use Mini Portable Auto Household Vacuum Cleaner",
   "Wifi/Zigbee Noise Decibel Meter Tuya Sound Level Sensor Environmental Noise Detector Tester Smart Life APP Home Automation Scene",
-  "Champion Men's Powerblend Pullover Hoodie"
+  "Champion Men's Powerblend Pullover Hoodie",
+  "Original Iron Man Helmet Mask 9 Styles War Machine MK16 MK42 MK85 Tony Stark DIY Toys Model Action Figure Assembled Gift"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5659,6 +5671,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136982
+ "since_ali": 0,
+ "tg_offset": 260136984
 }
