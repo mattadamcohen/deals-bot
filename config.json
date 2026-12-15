@@ -5834,6 +5834,8 @@
   "finder_on": false,
   "manual_reply": {"chat_id": "8775276959", "send": true, "intro_he": "👞 היי שרגא! הנה נעלי Cole Haan אלגנטיות בשחור שמצאנו בשבילך:", "items": [{"url": "https://link.amazon/B02I0R9SO", "note_he": ""}, {"url": "https://link.amazon/B00x2zSlk", "note_he": ""}, {"url": "https://link.amazon/B03hFDm5i", "note_he": ""}, {"url": "https://link.amazon/B0681yqtq", "note_he": ""}], "outro_he": "🙏 צריך מידה מסוימת או משהו אחר? כתוב לנו כאן ונעזור.\n\nועוד דילים כל יום בערוץ: t.me/ilamazondeals"},
   "manual_groups": [
+    {"sid": "mgroup-1215-sale-fashion", "name": "Limited time sale: fashion", "emoji": "🔥", "title_he": "מבצע גדול לזמן מוגבל: ביגוד והנעלה", "sub_he": "עד 47% הנחה על Columbia, Under Armour ועוד. בחרו את שלכם:", "asins": ["B0CLQY7B6D", "B0FXMXGRNK", "B0D53WJ81G"], "names_he": {"B0CLQY7B6D": "Columbia ג׳קט סופטשל לגברים", "B0FXMXGRNK": "Under Armour נעלי כדורסל Lockdown 8", "B0D53WJ81G": "WHITIN נעלי ברפוט גבוהות לגברים, חרטום רחב"}, "not_before": "2099-01-01T00:00:00+00:00"},
+    {"sid": "mgroup-1215-sale-home", "name": "Limited time sale: home", "emoji": "🔥", "title_he": "מבצע גדול לזמן מוגבל: לבית ולמשרד", "sub_he": "עד 40% הנחה, רק לזמן מוגבל. בחרו את שלכם:", "asins": ["B09WGGXY3H", "B09K3FWMPL", "B0DLK3G2Y1", "B0GD6R7CFJ"], "names_he": {"B09WGGXY3H": "בקבוק HydroJug Sport תרמי, 1.2 ליטר", "B09K3FWMPL": "InnoView מסך נייד 15.6 אינץ׳ Full HD", "B0DLK3G2Y1": "Empune סט קרשי חיתוך מבמבוק (3+1)", "B0GD6R7CFJ": "BIODANCE מדבקות הידרוג׳ל לעיניים עם קולגן (60 יח׳)"}, "not_before": "2099-01-01T00:00:00+00:00"},
     {
       "sid": "mgroup-1207-watches",
       "name": "Watches",
