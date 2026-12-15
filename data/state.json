@@ -3,6 +3,7 @@
   "QOOVI": "2026-12-14T08:30:51.185021+00:00",
   "adhesive hooks": "2026-12-12T11:30:54.183759+00:00",
   "air fryer accessories": "2026-12-13T11:00:58.277452+00:00",
+  "baby monitor camera": "2026-12-15T05:01:16.394734+00:00",
   "backpack": "2026-12-12T09:45:52.853334+00:00",
   "bag sealing clips": "2026-12-14T19:45:52.306774+00:00",
   "board game family": "2026-12-14T16:46:30.585429+00:00",
@@ -122,7 +123,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-14": 39
+  "2026-12-15": 1
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1130,7 +1131,7 @@
   "new remote control car": "2026-12-03T11:30:58.169180+00:00",
   "new squishy watermelon fidget": "2026-11-21T06:31:24.904936+00:00",
   "new v electric go-kart": "2026-11-20T16:01:03.784343+00:00",
-  "new video baby monitor": "2026-12-03T18:01:01.387013+00:00",
+  "new video baby monitor": "2026-12-15T05:01:36.345725+00:00",
   "new xiaomi classic business": "2026-12-09T08:31:01.864564+00:00",
   "new zeblaze btalk pro": "2026-12-09T06:35:18.490297+00:00",
   "new zeblaze stratos pro": "2026-11-23T14:31:46.327848+00:00",
@@ -2793,7 +2794,7 @@
  "last_group_at": "2026-12-14T17:18:58.584080+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-14T20:47:21.034280+00:00",
+ "last_post_at": "2026-12-15T05:01:36.345489+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4657,6 +4658,7 @@
   "ali-1005006863788773": "2026-11-30T15:30:56.833506+00:00",
   "ali-1005006863903100": "2026-11-16T08:01:44.254640+00:00",
   "ali-1005006904438915": "2026-11-18T08:31:39.200481+00:00",
+  "ali-1005006904565659": "2026-12-15T05:01:36.173518+00:00",
   "ali-1005006904750083": "2026-11-26T08:30:56.730522+00:00",
   "ali-1005006926453576": "2026-12-07T15:01:14.967246+00:00",
   "ali-1005006935772315": "2026-11-27T11:31:02.330035+00:00",
@@ -5210,10 +5212,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/bag sealing clips",
   "pick",
   "aliexpress/gift for women",
-  "pick"
+  "pick",
+  "aliexpress/baby monitor camera"
  ],
  "recent_groups": [
   "videogames",
@@ -5224,17 +5226,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "home",
   "tech",
   "kitchen",
   "other",
   "home",
-  "kitchen"
+  "kitchen",
+  "tech"
  ],
  "recent_titles": [
-  "Reebok Mens Heavyweight Puffer Jacket with Hood, Fleece Lined Winter Coat",
   "Electronics Organizer Bag Waterproof Carrying Pouch Travel Bag Universal Cable Organizer Electronics Storage Bag Accessories",
   "Columbia womens Fire Side II Sherpa Full Zip",
   "3D Rolling Ball Maze Cube Brain Teaser Game for Kids Educational Sensory Fidget Toy Logical Thinking Family Board Games Gift",
@@ -5245,7 +5246,8 @@
   "3D Printer Filament Vacuum Storage Bags Kit with Pump Desiccants Clips Moisture Proof Sealed Bag for PLA ABS PETG Filament",
   "Cole Haan Men's Grand Crosscourt Traveler Sneaker",
   "1 Custom Acrylic Plaque \u2013 Customizable with Photos; Birthday Gift for Friends, Women, Mothers, and Grandmothers; Tabletop Orname",
-  "T-fal Ultimate Hard Anodized Nonstick Fry Pan Set, 2-Pack, 10,12 in, Onyx"
+  "T-fal Ultimate Hard Anodized Nonstick Fry Pan Set, 2-Pack, 10,12 in, Onyx",
+  "New 3.5'' Video Baby Monitor Night Vision Security Cam 2.4G Mother Kid 2 Way Audio Talk Video Surveillance Cam With Temperature"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5532,6 +5534,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136947
 }
