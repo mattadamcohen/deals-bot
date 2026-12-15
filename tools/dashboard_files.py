@@ -7,6 +7,8 @@ o = ROOT / "out" / "dash"; o.mkdir(parents=True, exist_ok=True)
 t, p, a, ig = d["telegram"], d["posts"], d["aliexpress"], d.get("instagram", {})
 kf = ROOT / "data" / "ksp_manual.json"
 ksp = json.loads(kf.read_text()) if kf.exists() else {}
+af = ROOT / "data" / "amazon_manual.json"
+amz = json.loads(af.read_text()) if af.exists() else {}
 THEME_HE = {"fashion": "Fashion", "tech": "Tech", "home": "Home & kitchen", "kids": "Kids & toys", "beauty": "Beauty",
             "sports": "Sports & outdoor", "other": "Other"}
 files = {
@@ -18,6 +20,7 @@ files = {
           "amz_clicks": d.get("amazon", {}).get("clicks"), "amz_items": d.get("amazon", {}).get("items_ordered"),
           "amz_revenue": d.get("amazon", {}).get("revenue"), "amz_commission": d.get("amazon", {}).get("commission"),
           "amz_as_of": d.get("amazon", {}).get("as_of"),
+          "amz_shipped_items": amz.get("items_shipped"), "amz_shipped_revenue": amz.get("shipped_revenue"),
           "ksp_orders": ksp.get("orders"), "ksp_sales": ksp.get("sales"), "ksp_commission": ksp.get("commission"),
           "ksp_as_of": ksp.get("as_of"), "updated": d["generated_at"][:16].replace("T", " ") + " UTC"}],
  "subs": [{"date": h["date"], "subscribers": h["subs"]} for h in t["subs_history"]],
