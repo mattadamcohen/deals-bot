@@ -14,6 +14,7 @@
   "dog toys": "2026-12-13T13:16:22.793604+00:00",
   "espresso accessories": "2026-12-11T20:19:39.736075+00:00",
   "external ssd": "2026-12-12T19:06:12.286530+00:00",
+  "fidget toy": "2026-12-15T05:31:07.858298+00:00",
   "gaming headset": "2026-12-14T06:01:01.333797+00:00",
   "gaming mouse wireless": "2026-12-13T19:45:57.780261+00:00",
   "gift for women": "2026-12-14T20:31:08.316964+00:00",
@@ -123,7 +124,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 2
+  "2026-12-15": 3
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -974,6 +975,7 @@
   "led digital kitchen timer": "2026-12-06T19:45:44.854160+00:00",
   "led drawing board for": "2026-12-09T18:01:10.936829+00:00",
   "led galaxy projector light": "2026-11-25T17:46:00.307886+00:00",
+  "led light keyboard keychain": "2026-12-15T05:31:13.318057+00:00",
   "led light up drawing": "2026-11-19T07:00:58.627989+00:00",
   "led light up magic": "2026-12-05T18:45:55.777408+00:00",
   "led pixel display x": "2026-12-10T15:30:58.913964+00:00",
@@ -2367,7 +2369,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 567,
+ "giveaway_last_count": 568,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2774,7 +2776,8 @@
   "5319402574",
   "7416582645",
   "9039314918",
-  "763895243"
+  "763895243",
+  "8382153994"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -2794,7 +2797,7 @@
  "last_group_at": "2026-12-14T17:18:58.584080+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-15T05:16:32.889418+00:00",
+ "last_post_at": "2026-12-15T05:31:13.317797+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2848,7 +2851,7 @@
    "left": 8
   },
   "2026-12-15": {
-   "joined": 10,
+   "joined": 11,
    "left": 1
   }
  },
@@ -5033,6 +5036,7 @@
   "ali-1005012218229628": "2026-12-07T07:45:54.791101+00:00",
   "ali-1005012218333240": "2026-11-27T17:02:38.848371+00:00",
   "ali-1005012221804328": "2026-12-02T10:46:04.388489+00:00",
+  "ali-1005012258621280": "2026-12-15T05:31:13.192342+00:00",
   "ali-1005012263172055": "2026-12-08T08:47:20.995235+00:00",
   "ali-1005012268199723": "2026-12-03T05:16:22.158611+00:00",
   "ali-1005012275621872": "2026-11-27T06:15:45.548903+00:00",
@@ -5204,10 +5208,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/gift for women",
   "pick",
   "aliexpress/baby monitor camera",
-  "pick"
+  "pick",
+  "aliexpress/fidget toy"
  ],
  "recent_groups": [
   "videogames",
@@ -5218,17 +5222,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "tech",
   "kitchen",
   "other",
   "home",
   "kitchen",
   "tech",
-  "fashion"
+  "fashion",
+  "kids"
  ],
  "recent_titles": [
-  "Columbia womens Fire Side II Sherpa Full Zip",
   "3D Rolling Ball Maze Cube Brain Teaser Game for Kids Educational Sensory Fidget Toy Logical Thinking Family Board Games Gift",
   "Baseus 100W 20000mAh Power Bank Retractable USB-C Cable for iPhone 18 Duo 17 Pro Max Samsung S26 Portable Charger for Laptop",
   "Tommy Hilfiger Men's Active Soft Shell Jacket",
@@ -5239,7 +5242,8 @@
   "1 Custom Acrylic Plaque \u2013 Customizable with Photos; Birthday Gift for Friends, Women, Mothers, and Grandmothers; Tabletop Orname",
   "T-fal Ultimate Hard Anodized Nonstick Fry Pan Set, 2-Pack, 10,12 in, Onyx",
   "New 3.5'' Video Baby Monitor Night Vision Security Cam 2.4G Mother Kid 2 Way Audio Talk Video Surveillance Cam With Temperature",
-  "Columbia Women's Fast Trek II Jacket"
+  "Columbia Women's Fast Trek II Jacket",
+  "LED Light Keyboard Keychain Fidget Toy Clickable Button Stress Relief Portable Desk Accessory Office Decor Gift Anxiety Relief"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5526,6 +5530,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260136947
+ "since_ali": 0,
+ "tg_offset": 260136948
 }
