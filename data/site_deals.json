@@ -1,5 +1,77 @@
 [
 {
+"id": "B0HHBXZHNR",
+"store": "amazon",
+"theme": "fashion",
+"title_he": "Karl Lagerfeld ג׳קט בומבר בטקסטורה לגברים",
+"title_en": "KARL LAGERFELD Men's Textured Bomber Jacket",
+"price": "$70.58",
+"was": "$84.99",
+"discount": "17%",
+"rating": "5.0",
+"reviews": "8",
+"sold": "",
+"pop": 8.0,
+"img": "https://m.media-amazon.com/images/I/91DCj-7p-AL._AC_SL1500_.jpg",
+"link": "https://www.amazon.com/dp/B0HHBXZHNR?tag=ilamazondeals-20",
+"posted_at": "2026-12-15T17:01:09.946023+00:00",
+"il": false,
+"msg": [
+2638,
+2636,
+2637,
+2638
+]
+},
+{
+"id": "B094S5TXLL",
+"store": "amazon",
+"theme": "fashion",
+"title_he": "Karl Lagerfeld טי שירט Kocktail Karl לגברים",
+"title_en": "KARL LAGERFELD Men's Kocktail Karl Short Sleeve Crew Neck T-Shirt",
+"price": "$25.62",
+"was": "$31.24",
+"discount": "18%",
+"rating": "4.6",
+"reviews": "998",
+"sold": "",
+"pop": 998.0,
+"img": "https://m.media-amazon.com/images/I/71Qoam1P0cL._AC_SL1500_.jpg",
+"link": "https://www.amazon.com/dp/B094S5TXLL?tag=ilamazondeals-20",
+"posted_at": "2026-12-15T17:01:09.914288+00:00",
+"il": false,
+"msg": [
+2637,
+2636,
+2637,
+2638
+]
+},
+{
+"id": "B0GRJNG8PD",
+"store": "amazon",
+"theme": "other",
+"title_he": "Karl Lagerfeld סניקרס Galvian לגברים",
+"title_en": "Karl Lagerfeld Men's Galvian Lace-Up Sneaker",
+"price": "$56.52",
+"was": "$145.00",
+"discount": "61%",
+"rating": "4.6",
+"reviews": "40",
+"sold": "",
+"pop": 40.0,
+"img": "https://m.media-amazon.com/images/I/717HIuucmFL._AC_SL1500_.jpg",
+"link": "https://www.amazon.com/dp/B0GRJNG8PD?tag=ilamazondeals-20",
+"posted_at": "2026-12-15T17:01:09.891398+00:00",
+"il": false,
+"msg": [
+2636,
+2636,
+2637,
+2638
+]
+},
+{
 "id": "B0H29B4KGR",
 "store": "amazon",
 "theme": "other",
