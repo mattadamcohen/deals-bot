@@ -138,7 +138,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 12
+  "2026-12-15": 13
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -552,6 +552,7 @@
   "apexshift winter jacket warm": "2026-12-11T11:01:07.565631+00:00",
   "ariel": "2026-12-10T13:45:53.556036+00:00",
   "asics gel-contend running shoes": "2026-12-12T17:19:00.277648+00:00",
+  "asics unisex hypersprint track": "2026-12-15T10:19:26.172785+00:00",
   "asometech w gan usb": "2026-12-02T16:30:54.471360+00:00",
   "astroai windshield cleaner tool": "2026-11-25T19:30:54.777020+00:00",
   "atk f v v": "2026-12-13T19:46:00.731203+00:00",
@@ -1134,7 +1135,7 @@
   "new balance": "2026-12-13T19:30:52.166860+00:00",
   "new balance core sneaker": "2026-12-14T13:46:20.692812+00:00",
   "new balance fresh foam": "2026-12-13T07:31:19.583721+00:00",
-  "new balance sneaker": "2026-12-11T06:01:35.841622+00:00",
+  "new balance sneaker": "2026-12-15T10:19:26.136079+00:00",
   "new balance unisex sneaker": "2026-12-10T10:04:23.273059+00:00",
   "new balance v sneakers": "2026-12-12T17:19:00.214614+00:00",
   "new classic smart watch": "2026-12-02T07:46:02.669568+00:00",
@@ -1329,6 +1330,7 @@
   "size vacuum storage bags": "2026-11-23T08:15:54.292663+00:00",
   "skechers after burn m": "2026-11-27T11:45:50.956878+00:00",
   "skechers afterburn e'lite grill": "2026-11-23T06:46:02.457867+00:00",
+  "skechers garner newick sneaker": "2026-12-15T10:19:26.155984+00:00",
   "skechers go walk flex": "2026-12-14T08:16:31.634066+00:00",
   "skechers max cushioning endeavour": "2026-12-14T13:46:20.786599+00:00",
   "skechers summits high range": "2026-12-08T12:02:43.726377+00:00",
@@ -1565,7 +1567,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-12-21",
   "focus-kitchen-and-home-2026-12-13-11",
   "focus-kitchen-and-home-2026-12-13-16",
   "focus-kitchen-and-home-2026-12-13-21",
@@ -1624,7 +1625,8 @@
   "focus-men-s-brand-fashion-2026-12-14-12",
   "focus-men-s-brand-fashion-2026-12-14-18",
   "focus-men-s-brand-fashion-2026-12-14-21",
-  "focus-men-s-brand-fashion-2026-12-15-11"
+  "focus-men-s-brand-fashion-2026-12-15-11",
+  "focus-men-s-brand-fashion-2026-12-15-12"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2806,11 +2808,12 @@
   "954136828",
   "6096006941",
   "1890489602",
-  "8432589746"
+  "8432589746",
+  "381668091"
  ],
- "group_idx": 4,
+ "group_idx": 5,
  "group_sent": {
-  "2026-12-14": 2
+  "2026-12-15": 1
  },
  "group_tries": {
   "2026-12-13": 1
@@ -2823,10 +2826,10 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_coupon_day": "2026-12-13",
- "last_group_at": "2026-12-14T17:18:58.584080+00:00",
+ "last_group_at": "2026-12-15T10:19:26.173564+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-15T09:34:33.791686+00:00",
- "last_post_at": "2026-12-15T10:01:35.519766+00:00",
+ "last_post_at": "2026-12-15T10:19:26.172792+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -2881,7 +2884,7 @@
    "left": 8
   },
   "2026-12-15": {
-   "joined": 21,
+   "joined": 22,
    "left": 3
   }
  },
@@ -4083,6 +4086,14 @@
    "sid": "focus-kitchen-and-home-2026-12-15-11",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-15-12",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4327,6 +4338,7 @@
   "B0C9MWPKSG": "2026-12-14T15:31:22.885370+00:00",
   "B0C9SS3W9K": "2026-11-23T07:01:06.786453+00:00",
   "B0C9SXK921": "2026-11-30T16:03:32.557146+00:00",
+  "B0CB216PR5": "2026-12-15T10:19:26.136088+00:00",
   "B0CBP8CL71": "2026-12-02T14:20:38.685746+00:00",
   "B0CBP9H61D": "2026-12-06T17:01:14.250922+00:00",
   "B0CCP5M5BS": "2026-12-06T16:45:54.750711+00:00",
@@ -4334,6 +4346,7 @@
   "B0CDZ88Z4B": "2026-12-13T19:30:52.406781+00:00",
   "B0CF9Z5SLZ": "2026-11-26T18:33:59.331892+00:00",
   "B0CFCLC9DC": "2026-11-26T16:31:04.927787+00:00",
+  "B0CFNPHCLN": "2026-12-15T10:19:26.155991+00:00",
   "B0CG65PYBV": "2026-11-19T19:30:52.286917+00:00",
   "B0CGVZL1M1": "2026-12-01T08:01:22.529231+00:00",
   "B0CHFS9K14": "2026-12-07T09:31:20.177910+00:00",
@@ -4439,6 +4452,7 @@
   "B0F34WYG88": "2026-12-13T10:48:34.837126+00:00",
   "B0F3G4NXW7": "2026-12-01T18:01:47.128176+00:00",
   "B0F3ZT4ZZR": "2026-12-11T10:04:09.921658+00:00",
+  "B0F4GSVSHL": "2026-12-15T10:19:25.787792+00:00",
   "B0F4GT1J6W": "2026-12-13T19:30:52.068645+00:00",
   "B0F4GTJJ5Y": "2026-12-07T17:33:15.553165+00:00",
   "B0F4GY83Q1": "2026-11-26T05:01:02.338254+00:00",
@@ -5554,5 +5568,5 @@
   "shot-1121-8"
  ],
  "since_ali": 3,
- "tg_offset": 260136960
+ "tg_offset": 260136961
 }
