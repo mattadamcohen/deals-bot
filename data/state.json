@@ -27,7 +27,6 @@
   "kids science experiment kit": "2026-12-13T06:31:11.280405+00:00",
   "kids toys": "2026-12-14T05:16:00.411866+00:00",
   "kitchen gadgets": "2026-12-13T08:05:02.051203+00:00",
-  "lint remover": "2026-12-11T16:02:00.621457+00:00",
   "magnetic building tiles": "2026-12-13T18:15:53.578220+00:00",
   "milk frother": "2026-12-12T15:46:06.571521+00:00",
   "mini projector": "2026-12-12T16:31:00.329607+00:00",
@@ -53,6 +52,7 @@
   "toy storage organizer": "2026-12-12T13:46:55.038479+00:00",
   "travel packing cubes": "2026-12-14T15:45:59.566168+00:00",
   "tv backlight led sync": "2026-12-11T18:46:00.244358+00:00",
+  "vacuum storage bags": "2026-12-15T17:45:58.943677+00:00",
   "vegetable peeler": "2026-12-13T05:31:05.133648+00:00",
   "wifi security camera outdoor": "2026-12-15T15:45:55.089358+00:00",
   "wireless earbuds": "2026-12-15T08:16:21.313601+00:00"
@@ -150,7 +150,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 30
+  "2026-12-15": 31
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -867,6 +867,7 @@
   "fifine rgb gaming headset": "2026-11-24T06:45:46.210184+00:00",
   "fifine usb xlr dynamic": "2026-11-25T05:31:00.423879+00:00",
   "finish power all in": "2026-11-29T19:45:57.969102+00:00",
+  "flextail x vollyc nano": "2026-12-15T17:46:02.030431+00:00",
   "flextail zero lantern": "2026-11-18T18:31:03.689614+00:00",
   "fntcase for iphone duo": "2026-11-24T17:49:35.767033+00:00",
   "fntcase for iphone pro": "2026-11-26T07:20:35.112618+00:00",
@@ -2925,7 +2926,7 @@
  "last_group_at": "2026-12-15T17:19:06.817828+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-15T13:35:06.154746+00:00",
- "last_post_at": "2026-12-15T17:19:06.817475+00:00",
+ "last_post_at": "2026-12-15T17:46:02.030262+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5144,6 +5145,7 @@
   "ali-1005010759513552": "2026-12-12T13:46:58.985512+00:00",
   "ali-1005010759523552": "2026-11-25T19:15:50.022043+00:00",
   "ali-1005010759671024": "2026-12-13T19:46:00.622015+00:00",
+  "ali-1005010775469144": "2026-12-15T17:46:01.935538+00:00",
   "ali-1005010806361746": "2026-12-15T15:15:56.088546+00:00",
   "ali-1005011574489164": "2026-11-23T17:46:19.947172+00:00",
   "ali-1005011587245434": "2026-11-25T11:01:03.546583+00:00",
@@ -5376,10 +5378,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/gift set for men",
   "pick",
   "aliexpress/wifi security camera outdoor",
-  "pick"
+  "pick",
+  "aliexpress/vacuum storage bags"
  ],
  "recent_groups": [
   "home-garden",
@@ -5390,17 +5392,16 @@
   "hi"
  ],
  "recent_themes": [
-  "home",
   "car",
   "tech",
   "fashion",
   "home",
   "fashion",
   "tech",
-  "other"
+  "other",
+  "home"
  ],
  "recent_titles": [
-  "1pcs Wifi DIY Interruptor Smart Switch Wireless Remote Controller Home Control Works with Alexa Google Home",
   "Levi's Men's 10-pack Boxer Brief, Soft Cotton, Tag-free, Breathable Comfort",
   "Bath Bombs Gift Set for Women, 12 Scents, Shea Butter Spa Fizzies",
   "UGREEN ClipBuds Open-Ear Wireless Headphones Bluetooth 6.0 with 4 Mic Clear Call, Earbuds Clip on Earphones 30H Playtime",
@@ -5411,7 +5412,8 @@
   "Original Iron Man Helmet Mask 9 Styles War Machine MK16 MK42 MK85 Tony Stark DIY Toys Model Action Figure Assembled Gift",
   "Fossil Men's Wallet, Wade Leather Bifold Wallet with Flip ID, Black",
   "IP Camera 6K 9MP HD WiFi Outdoor Camera 8x Zoom Three Lens Dual Screen Home Security PTZ Camera 6MP Video Surveillance ICSee",
-  "imarku 10.1 Inch Non Stick Frying Pans, Healthy Hybrid Ceramic Frying Pans"
+  "imarku 10.1 Inch Non Stick Frying Pans, Healthy Hybrid Ceramic Frying Pans",
+  "FLEXTAIL X VOLLYC NANO BAG SET - Vacuum Bags with Electric Pump, Vacuum Compression Sealer Bag for Home Clothes Storage, Travel"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5700,6 +5702,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136988
 }
