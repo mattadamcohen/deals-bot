@@ -156,7 +156,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 34
+  "2026-12-15": 35
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -361,6 +361,7 @@
   "B0FLKDZ75M": "2026-12-10T08:34:35.869140+00:00",
   "B0FLKGV6K2": "2026-12-11T05:21:03.656805+00:00",
   "B0FLKGX4B7": "2026-12-09T05:34:16.038260+00:00",
+  "B0FLT6Z1VP": "2026-12-15T19:46:54.174098+00:00",
   "B0FLWD97DD": "2026-12-10T07:31:16.016394+00:00",
   "B0FLXJWM5Z": "2026-12-06T13:15:54.242993+00:00",
   "B0FMPL7CBN": "2026-11-26T17:31:03.764202+00:00",
@@ -1557,6 +1558,7 @@
   "worx v electric screwdriver": "2026-12-02T09:01:02.007777+00:00",
   "worx v electrical screwdriver": "2026-12-04T14:47:09.880105+00:00",
   "wrangler authentics regular fit": "2026-11-26T15:01:28.855396+00:00",
+  "wrangler authentics stretch jacket": "2026-12-15T19:46:54.174105+00:00",
   "wrangler comfort flex waist": "2026-12-03T15:31:44.675690+00:00",
   "wrangler corduroy trucker jacket": "2026-12-13T10:48:34.946422+00:00",
   "wrangler cowboy cut slim": "2026-12-11T17:09:27.468146+00:00",
@@ -2931,7 +2933,7 @@
  "last_group_at": "2026-12-15T17:19:06.817828+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-15T19:19:54.288037+00:00",
- "last_post_at": "2026-12-15T19:20:05.398252+00:00",
+ "last_post_at": "2026-12-15T19:46:54.173647+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4198,14 +4200,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-15-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-15-20",
@@ -4377,6 +4371,7 @@
   "B08KHZY581": "2026-12-08T19:18:42.762027+00:00",
   "B08LNXPRC1": "2026-12-10T17:48:41.825002+00:00",
   "B08M84GGYP": "2026-11-27T11:01:26.027608+00:00",
+  "B08PHX1CFZ": "2026-12-15T19:46:54.127470+00:00",
   "B08TPXXCPL": "2026-12-04T07:05:39.649078+00:00",
   "B08WKDTWZ5": "2026-12-14T10:18:53.954657+00:00",
   "B08XRZJVKQ": "2026-12-07T08:31:11.924910+00:00",
@@ -5411,10 +5406,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/vacuum storage bags",
   "pick",
-  "aliexpress/Essager"
+  "aliexpress/Essager",
+  "pick"
  ],
  "recent_groups": [
   "home-garden",
@@ -5425,17 +5420,16 @@
   "hi"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "fashion",
   "tech",
   "other",
   "home",
   "other",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "UGREEN ClipBuds Open-Ear Wireless Headphones Bluetooth 6.0 with 4 Mic Clear Call, Earbuds Clip on Earphones 30H Playtime",
   "Extendable Magnetic Flashlight Magnet Pickup Tool,Stocking Stuffers for Men",
   "Rechargeable Wireless Handheld Car Vacuum Cleaner Strong Suction Wet Dry Dual Use Mini Portable Auto Household Vacuum Cleaner",
   "Wifi/Zigbee Noise Decibel Meter Tuya Sound Level Sensor Environmental Noise Detector Tester Smart Life APP Home Automation Scene",
@@ -5446,7 +5440,8 @@
   "imarku 10.1 Inch Non Stick Frying Pans, Healthy Hybrid Ceramic Frying Pans",
   "FLEXTAIL X VOLLYC NANO BAG SET - Vacuum Bags with Electric Pump, Vacuum Compression Sealer Bag for Home Clothes Storage, Travel",
   "Carhartt Men's Iconic K288 Logo Sweatshirt",
-  "Essager Gravity Car Phone Holder Air Vent Clip Mount Mobile Cell Phone Stand In Car GPS Support For iPhone 14 13 12 Pro Xiaomi"
+  "Essager Gravity Car Phone Holder Air Vent Clip Mount Mobile Cell Phone Stand In Car GPS Support For iPhone 14 13 12 Pro Xiaomi",
+  "Wrangler Authentics Women's Stretch Denim Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5739,6 +5734,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136993
 }
