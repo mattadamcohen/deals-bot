@@ -42,6 +42,7 @@
   "reusable zip lock bags": "2026-12-14T09:46:07.751752+00:00",
   "robot vacuum cleaner": "2026-12-13T05:01:30.962867+00:00",
   "shower head high pressure": "2026-12-13T07:05:37.366814+00:00",
+  "smart plug wifi": "2026-12-15T06:30:57.217666+00:00",
   "smart watch": "2026-12-12T05:30:59.125446+00:00",
   "solar garden lights": "2026-12-14T11:31:02.129957+00:00",
   "solar string lights outdoor": "2026-12-13T12:31:32.003699+00:00",
@@ -127,7 +128,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 4
+  "2026-12-15": 5
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1488,6 +1489,7 @@
   "weather radio emergency multifunctional": "2026-12-11T14:31:09.034275+00:00",
   "where's wally amazing adventures": "2026-12-07T12:31:07.096790+00:00",
   "whiskey barrel coasters set": "2026-12-06T16:45:54.778586+00:00",
+  "wifi micro usb adaptor": "2026-12-15T06:30:59.659886+00:00",
   "wiholl fall outfits for": "2026-11-20T16:34:31.176218+00:00",
   "windproof travel umbrella": "2026-11-14T16:08:08.123121+00:00",
   "wireless milk foamer coffee": "2026-12-12T15:46:10.220306+00:00",
@@ -2803,7 +2805,7 @@
  "last_group_at": "2026-12-14T17:18:58.584080+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-14T09:20:32.172416+00:00",
- "last_post_at": "2026-12-15T06:16:39.040498+00:00",
+ "last_post_at": "2026-12-15T06:30:59.659738+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4661,6 +4663,7 @@
   "ali-1005006863903100": "2026-11-16T08:01:44.254640+00:00",
   "ali-1005006904438915": "2026-11-18T08:31:39.200481+00:00",
   "ali-1005006904565659": "2026-12-15T05:01:36.173518+00:00",
+  "ali-1005006904711218": "2026-12-15T06:30:59.571305+00:00",
   "ali-1005006904750083": "2026-11-26T08:30:56.730522+00:00",
   "ali-1005006926453576": "2026-12-07T15:01:14.967246+00:00",
   "ali-1005006935772315": "2026-11-27T11:31:02.330035+00:00",
@@ -5215,10 +5218,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/baby monitor camera",
   "pick",
   "aliexpress/fidget toy",
-  "pick"
+  "pick",
+  "aliexpress/smart plug wifi"
  ],
  "recent_groups": [
   "videogames",
@@ -5229,17 +5232,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kitchen",
   "other",
   "home",
   "kitchen",
   "tech",
   "fashion",
   "kids",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Baseus 100W 20000mAh Power Bank Retractable USB-C Cable for iPhone 18 Duo 17 Pro Max Samsung S26 Portable Charger for Laptop",
   "Tommy Hilfiger Men's Active Soft Shell Jacket",
   "Kids LED Touch Pocket Watch for Women Men Backpack Pendant Silent Clock Portable Lanyard Fob Watches for Boys Girls School Gift",
   "U.S. POLO ASSN. Women's Crew Neck Sweaters \u2013 Raglan, Cable Knit & Striped",
@@ -5250,7 +5252,8 @@
   "New 3.5'' Video Baby Monitor Night Vision Security Cam 2.4G Mother Kid 2 Way Audio Talk Video Surveillance Cam With Temperature",
   "Columbia Women's Fast Trek II Jacket",
   "LED Light Keyboard Keychain Fidget Toy Clickable Button Stress Relief Portable Desk Accessory Office Decor Gift Anxiety Relief",
-  "Tommy Hilfiger Men's Ultra Loft Lightweight Packable Puffer Jacket (Standard and Big & Tall)"
+  "Tommy Hilfiger Men's Ultra Loft Lightweight Packable Puffer Jacket (Standard and Big & Tall)",
+  "WiFi Micro USB Adaptor 5V WiFi USB Power Adaptor Smart Timing Charge Plug Works with Tuya Alexa Google Assistant Smart Life"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5537,6 +5540,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260136951
 }
