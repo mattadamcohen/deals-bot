@@ -2307,8 +2307,13 @@ def manual_group_post(state, test=False):
             if g.get("store_url") and not g.get("store_link"):
                 g["store_link"] = aliexpress.link(g["store_url"]) or g["store_url"]
             for pid in g["ali_ids"]:
-                res = aliexpress.call("aliexpress.affiliate.productdetail.get", product_ids=pid, target_currency="USD",
-                                      target_language="EN", country="IL", tracking_id=aliexpress.TRACKING_ID)
+                try:
+                    time.sleep(1.2)  # the API allows ~1 call a second (a rate-limit error crashed the run, Dec 15)
+                    res = aliexpress.call("aliexpress.affiliate.productdetail.get", product_ids=pid, target_currency="USD",
+                                          target_language="EN", country="IL", tracking_id=aliexpress.TRACKING_ID)
+                except Exception as e:
+                    log(f"Manual group {g['sid']}: AliExpress lookup failed for {pid} ({str(e)[:80]})")
+                    continue
                 prods = aliexpress._products(res)
                 if not prods:
                     log(f"Manual group {g['sid']}: AliExpress didn't return {pid}")
@@ -2936,6 +2941,12 @@ def main():
         save_state(state)
         return
     due = post_due(state)
+    if not due and not arg("store") and not arg("category") and \
+            any(g["sid"] not in state.get("manual_groups_done", []) and g.get("not_before", "") <= now().isoformat()
+                for g in CONFIG.get("manual_groups", [])) and \
+            CONFIG.get("post_window", [7, 23])[0] <= israel_now().hour < CONFIG.get("post_window", [7, 23])[1]:
+        log("Matt's group post is due: posting it now, whatever the pacing (Dec 15)")
+        due = "group"
     if not due:
         save_state(state)
         return
@@ -3079,6 +3090,10 @@ def main():
             fdone.add(sid)
     state["focus_done"] = sorted(fdone)[-60:]
     # group posts go out at their hours even when Matt's picks are waiting (only twice a day)
+    if due == "group" and not targeted and not OWNER_TEST:
+        manual_group_post(state)
+        save_state(state)
+        return
     if due is True and not targeted and not OWNER_TEST and (manual_group_post(state) or ksp_cat_post(state) or group_post(state)):
         save_state(state)
         return
