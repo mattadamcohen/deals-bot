@@ -2237,6 +2237,8 @@
   "carousel_every_days": 3,
   "video_slots": [],
   "scheduled_picks": [
+    {"store": "amazon", "id": "B0B9X3P724", "url": "https://www.amazon.com/dp/B0B9X3P724", "alt": [], "over_cap_ok": true, "sid": "pick-1216-B0B9X3P724", "not_before": "2026-12-16T08:30:00+00:00"},
+    {"store": "amazon", "id": "B0DFVRRGVQ", "url": "https://www.amazon.com/dp/B0DFVRRGVQ", "alt": [], "over_cap_ok": true, "sid": "pick-1216-B0DFVRRGVQ", "not_before": "2026-12-16T14:30:00+00:00"},
     {
       "store": "amazon_search",
       "id": "COOK WITH COLOR 12 piece mixing bowls with lids",
