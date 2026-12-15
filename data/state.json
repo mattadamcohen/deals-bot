@@ -147,7 +147,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 21
+  "2026-12-15": 22
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1530,6 +1530,7 @@
   "whiskey barrel coasters set": "2026-12-06T16:45:54.778586+00:00",
   "wifi diy interruptor smart": "2026-12-15T10:49:33.129039+00:00",
   "wifi micro usb adaptor": "2026-12-15T06:30:59.659886+00:00",
+  "wifi zigbee noise decibel": "2026-12-15T14:31:17.289713+00:00",
   "wiholl fall outfits for": "2026-11-20T16:34:31.176218+00:00",
   "wireless milk foamer coffee": "2026-12-12T15:46:10.220306+00:00",
   "wireless peak car jump": "2026-11-23T20:01:08.097656+00:00",
@@ -2904,7 +2905,7 @@
  "last_group_at": "2026-12-15T10:19:26.173564+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-15T13:35:06.154746+00:00",
- "last_post_at": "2026-12-15T14:16:30.202709+00:00",
+ "last_post_at": "2026-12-15T14:31:17.289369+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4127,15 +4128,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005013146710368",
-   "not_before": "2026-12-15T14:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1214-1005013146710368",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3dkc6qV"
-  },
-  {
-   "alt": [],
    "id": "B0B9X3P724",
    "not_before": "2026-12-16T08:30:00+00:00",
    "over_cap_ok": true,
@@ -5244,6 +5236,7 @@
   "ali-1005013129535972": "2026-11-24T12:45:48.790268+00:00",
   "ali-1005013138365436": "2026-12-04T05:31:19.878933+00:00",
   "ali-1005013142211492": "2026-12-11T13:01:08.369840+00:00",
+  "ali-1005013146710368": "2026-12-15T14:31:17.133843+00:00",
   "ali-1005013148463497": "2026-11-26T18:30:54.405645+00:00",
   "ali-1005013158482764": "2026-11-19T09:01:16.635977+00:00",
   "ali-1005013161739006": "2026-12-11T09:45:48.951500+00:00",
@@ -5349,9 +5342,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "hi/328182011",
-  "aliexpress/car vacuum cleaner"
+  "aliexpress/car vacuum cleaner",
+  "pick"
  ],
  "recent_groups": [
   "home-garden",
@@ -5362,17 +5355,16 @@
   "hi"
  ],
  "recent_themes": [
-  "home",
   "kids",
   "tech",
   "other",
   "other",
   "tech",
   "home",
-  "car"
+  "car",
+  "tech"
  ],
  "recent_titles": [
-  "Calvin Klein Women's Cotton Cable Knit Sweater",
   "1PCS Simulate Gold Brick Squishy Slow Rising Stress Relief Toy Realistic Gold Bar Squeeze Anti-Anxiety Fidget Toy Party Favors",
   "Levi's Women's Cinch Baggy",
   "HTC NE79 TWS Bluetooth 6.0 Earbuds AI Translation 135 Languages ENC Noise Cancelling HiFi Stereo Headphones with LED Display",
@@ -5383,7 +5375,8 @@
   "Bath Bombs Gift Set for Women, 12 Scents, Shea Butter Spa Fizzies",
   "UGREEN ClipBuds Open-Ear Wireless Headphones Bluetooth 6.0 with 4 Mic Clear Call, Earbuds Clip on Earphones 30H Playtime",
   "Extendable Magnetic Flashlight Magnet Pickup Tool,Stocking Stuffers for Men",
-  "Rechargeable Wireless Handheld Car Vacuum Cleaner Strong Suction Wet Dry Dual Use Mini Portable Auto Household Vacuum Cleaner"
+  "Rechargeable Wireless Handheld Car Vacuum Cleaner Strong Suction Wet Dry Dual Use Mini Portable Auto Household Vacuum Cleaner",
+  "Wifi/Zigbee Noise Decibel Meter Tuya Sound Level Sensor Environmental Noise Detector Tester Smart Life APP Home Automation Scene"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
