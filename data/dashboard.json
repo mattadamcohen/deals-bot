@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-15T11:51:47.648927+00:00",
+ "generated_at": "2026-12-15T12:33:26.752342+00:00",
  "telegram": {
-  "subscribers": 580,
+  "subscribers": 587,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -61,10 +61,10 @@
    },
    {
     "date": "2026-12-15",
-    "subs": 580
+    "subs": 587
    }
   ],
-  "giveaway_entries": 9,
+  "giveaway_entries": 10,
   "entries_by_day": [
    [
     "2026-12-09",
@@ -81,17 +81,21 @@
    [
     "2026-12-14",
     3
+   ],
+   [
+    "2026-12-15",
+    1
    ]
   ],
   "entries_via": {
-   "bot": 9
+   "bot": 10
   },
-  "referral_links": 17,
+  "referral_links": 18,
   "referral_joins": 0,
   "winner_chosen": false
  },
  "posts": {
-  "total": 1096,
+  "total": 1099,
   "by_day": [
    [
     "2026-11-14",
@@ -219,18 +223,18 @@
    ],
    [
     "2026-12-15",
-    26
+    29
    ]
   ],
   "by_store": {
-   "amazon": 492,
+   "amazon": 495,
    "aliexpress": 566,
    "ksp": 38
   },
   "by_theme": {
    "tech": 229,
-   "fashion": 198,
-   "other": 192,
+   "fashion": 200,
+   "other": 193,
    "home": 165,
    "kids": 137,
    "kitchen": 71,
@@ -932,22 +936,22 @@
  },
  "amazon": {
   "connected": false,
-  "note": "19 items ordered but not shipped yet ($852 ordered): their commission isn't in the $35.33. Clothing & Accessories: 14 ordered, 10 shipped, $14.23; Other: 30 ordered, 15 shipped, $21.10. Dec 14 alone: 171 clicks, 5 items ordered.",
-  "source": "Amazon Associates earnings report, last 30 days Nov 15 - Dec 14 2026 (read from Matt's open tab Dec 15, last updated Dec 14 17:38 PST)",
-  "clicks": 1339,
+  "note": "11 items ordered but not shipped yet ($499 ordered): their commission isn't in the $49.12. Dec 14: 185 clicks, 5 ordered, $13.79 earned.",
+  "source": "Amazon Associates earnings report, last 30 days Nov 15 - Dec 14 2026 (read from Matt's open tab Dec 15 14:32, last updated Dec 15 04:07 PST)",
+  "clicks": 1353,
   "items_ordered": 44,
-  "items_shipped": 25,
+  "items_shipped": 33,
   "items_returned": 0,
   "revenue": 1793.74,
-  "commission_rate": 0.0375,
-  "commission": 35.33,
+  "commission_rate": 0.038,
+  "commission": 49.12,
   "as_of": "2026-12-14",
   "ordered_revenue": 1793.74,
-  "shipped_revenue": 942.19,
+  "shipped_revenue": 1294.33,
   "clicks_by_category": {
-   "Clothing & Accessories": 783,
-   "Shoes, Handbags": 208,
-   "Other": 205,
+   "Clothing & Accessories": 792,
+   "Shoes, Handbags": 211,
+   "Other": 207,
    "None": 44,
    "Kitchen & Dining": 40,
    "Computers": 34,
