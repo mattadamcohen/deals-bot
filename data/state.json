@@ -66,6 +66,7 @@
   "camp-B0FXMZBGH5": "2026-12-14T19:01:23.626607+00:00",
   "camp-B0GXT9CXT1": "2026-12-15T06:01:31.433636+00:00",
   "camp-B0H1H5F1WQ": "2026-12-15T09:01:12.192186+00:00",
+  "camp-new-B0HKH67VD1": "2026-12-15T10:01:35.519749+00:00",
   "camp-ototo": "2026-12-15T08:02:03.499176+00:00",
   "camp-qrooper": "2026-12-15T07:01:39.807484+00:00"
  },
@@ -115,7 +116,9 @@
   "camp-B0HMC6VCR2": [],
   "camp-B0HP6SJLQG": [],
   "camp-new-B0GXTVDYB9": [],
-  "camp-new-B0HKH67VD1": [],
+  "camp-new-B0HKH67VD1": [
+   "2026-12-15-12"
+  ],
   "camp-new-B0HNJWXKSF": [],
   "camp-new-B0HNK7KFSV": [],
   "camp-new-B0HQ1DH2V6": [],
@@ -2823,7 +2826,7 @@
  "last_group_at": "2026-12-14T17:18:58.584080+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-15T09:34:33.791686+00:00",
- "last_post_at": "2026-12-15T09:34:38.393977+00:00",
+ "last_post_at": "2026-12-15T10:01:35.519766+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
