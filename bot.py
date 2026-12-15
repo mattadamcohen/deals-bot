@@ -2673,6 +2673,22 @@ def campaign_set_caption(c, items):
     return "\n".join(lines).strip()
 
 
+def campaign_remember(c, it, info, ids):
+    """Log a paid-campaign post to posts.json so it also shows on the website (Matt, Dec 15)."""
+    try:
+        img = info.get("image") or (info.get("gallery") or [""])[0]
+        title = info.get("title") or ""
+        name_he = it.get("name_he") or c.get("name_he") or to_hebrew(short(title))
+        remember_post({"asin": it.get("asin") or c.get("asin"), "title": title, "title_he": name_he,
+                       "price": info.get("price", ""), "was": info.get("was", ""), "discount": info.get("discount", ""),
+                       "rating": info.get("rating", ""), "reviews": info.get("reviews", ""), "source": "campaign",
+                       "message_id": (ids or [None])[0], "album_ids": list(ids or [])[1:], "image": img,
+                       "store": "amazon", "link": it.get("link") or c.get("link", "")},
+                      {"slug": "", "en": "", "he": ""})
+    except Exception as e:
+        log(f"campaign {c.get('sid')}: couldn't log for the site ({e})")
+
+
 def campaign_set_send(c, items, text, chat):
     api = f"https://api.telegram.org/bot{TG_TOKEN}"
     photos = [ph for ph in (square_photo((info.get("gallery") or info.get("images") or [None])[0]) for _, info in items) if ph]
@@ -2741,7 +2757,9 @@ def campaign_post(state, mode=None):
                     if n == 0:
                         tg("sendMessage", chat_id=str(CONFIG.get("owner_chat_id")), text=f"📝 Campaign PREVIEW ({c['sid']}), not posted:")
                     campaign_set_send(c, items, text, str(CONFIG.get("owner_chat_id")))
-                elif campaign_set_send(c, items, text, TG_CHAT):
+                elif (ids := campaign_set_send(c, items, text, TG_CHAT)):
+                    for it, inf in items:
+                        campaign_remember(c, it, inf, ids)
                     sent.extend(k for k in [f"{slot[:10]}-{h}" for h in c.get("hours", []) if h <= int(slot[11:])] + [slot] if k not in sent)  # earlier missed slots that day count as done
                     state["campaign_sent"][c["sid"]] = sent[-60:]
                     state.setdefault("campaign_last", {})[c["sid"]] = now().isoformat()
@@ -2761,7 +2779,8 @@ def campaign_post(state, mode=None):
             for n in range(len(c.get("caption_he") or [[]]) if isinstance((c.get("caption_he") or [[]])[0], list) else 1):
                 campaign_send(c, info, campaign_caption(c, info, n), str(CONFIG.get("owner_chat_id")))
             continue
-        if campaign_send(c, info, text, TG_CHAT):
+        if (ids := campaign_send(c, info, text, TG_CHAT)):
+            campaign_remember(c, {"asin": c.get("asin"), "link": c.get("link")}, info, ids)
             sent.extend(k for k in [f"{slot[:10]}-{h}" for h in c.get("hours", []) if h <= int(slot[11:])] + [slot] if k not in sent)  # earlier missed slots that day count as done
             state["campaign_sent"][c["sid"]] = sent[-60:]
             state.setdefault("campaign_last", {})[c["sid"]] = now().isoformat()
