@@ -143,7 +143,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 17
+  "2026-12-15": 18
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1458,6 +1458,7 @@
   "u s polo assn": "2026-12-14T19:16:27.421886+00:00",
   "u-shaped neck pillow neck": "2026-11-29T19:02:13.393703+00:00",
   "ugg tasman ii slipper": "2026-12-04T05:46:10.249851+00:00",
+  "ugreen clipbuds open-ear wireless": "2026-12-15T12:46:22.408248+00:00",
   "ugreen k fhd p": "2026-12-07T13:46:26.379046+00:00",
   "ugreen magflow pro qi": "2026-12-09T11:30:57.725162+00:00",
   "ugreen magnetic car phone": "2026-12-13T09:49:34.006750+00:00",
@@ -2863,7 +2864,7 @@
  "last_group_at": "2026-12-15T10:19:26.173564+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-15T10:49:24.450066+00:00",
- "last_post_at": "2026-12-15T12:31:23.509111+00:00",
+ "last_post_at": "2026-12-15T12:46:22.407980+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4118,14 +4119,6 @@
    "sid": "focus-brand-fashion-2026-12-15-14",
    "store": "amazon_focus",
    "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-15-14",
-   "store": "ali_coupon",
-   "url": "coupon"
   }
  ],
  "posted": {
@@ -4646,6 +4639,7 @@
   "B0HN54M6Y2": "2026-12-05T17:45:50.768979+00:00",
   "B0HPN5F98K": "2026-12-08T19:18:42.662825+00:00",
   "ali-1005001604803924": "2026-12-03T18:01:01.296940+00:00",
+  "ali-1005003087368277": "2026-12-15T12:46:22.338995+00:00",
   "ali-1005003118120456": "2026-12-06T15:45:57.186512+00:00",
   "ali-1005004370747413": "2026-11-20T15:31:03.427709+00:00",
   "ali-1005005040902790": "2026-12-01T06:01:04.587796+00:00",
@@ -5284,8 +5278,8 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "fashion/1040664",
   "aliexpress/switch controller",
+  "pick",
   "pick",
   "pick"
  ],
@@ -5298,17 +5292,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "other",
   "tech",
   "home",
   "kids",
   "tech",
   "other",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "LED Light Keyboard Keychain Fidget Toy Clickable Button Stress Relief Portable Desk Accessory Office Decor Gift Anxiety Relief",
   "Tommy Hilfiger Men's Ultra Loft Lightweight Packable Puffer Jacket (Standard and Big & Tall)",
   "WiFi Micro USB Adaptor 5V WiFi USB Power Adaptor Smart Timing Charge Plug Works with Tuya Alexa Google Assistant Smart Life",
   "Calvin Klein Women's Cotton Cable Knit Sweater",
@@ -5319,7 +5312,8 @@
   "Simple Joys by Carter's Girls 4 piece Playwear Set",
   "1pcs Wifi DIY Interruptor Smart Switch Wireless Remote Controller Home Control Works with Alexa Google Home",
   "Levi's Men's 10-pack Boxer Brief, Soft Cotton, Tag-free, Breathable Comfort",
-  "Bath Bombs Gift Set for Women, 12 Scents, Shea Butter Spa Fizzies"
+  "Bath Bombs Gift Set for Women, 12 Scents, Shea Butter Spa Fizzies",
+  "UGREEN ClipBuds Open-Ear Wireless Headphones Bluetooth 6.0 with 4 Mic Clear Call, Earbuds Clip on Earphones 30H Playtime"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
