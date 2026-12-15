@@ -2399,6 +2399,12 @@
    "username": "",
    "via": "bot"
   },
+  "7753930123": {
+   "at": "2026-12-15T13:46:08.122715+00:00",
+   "name": "\u05dc\u05d0\u05d4",
+   "username": "",
+   "via": "bot"
+  },
   "8496744614": {
    "at": "2026-12-15T12:01:10.962767+00:00",
    "name": "\u05d0\u05d1\u05d9",
@@ -2418,7 +2424,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 590,
+ "giveaway_last_count": 593,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2428,6 +2434,7 @@
   "https://t.me/+AY5WLMUm-5g2ZTE0": "5513519488",
   "https://t.me/+Bl3oZJSe5vgzM2M0": "8496744614",
   "https://t.me/+IB0QTwZALxtjNDQ8": "1139221366",
+  "https://t.me/+IP4gFyjXFIMzMWU8": "7753930123",
   "https://t.me/+MHJ3W1PViw05MGVk": "1323592922",
   "https://t.me/+QiOA6dkwD3NjOTE8": "1763719082",
   "https://t.me/+UgymOZabwdRlZGU0": "8775276959",
@@ -2497,6 +2504,10 @@
   "758494005": {
    "joined": [],
    "link": "https://t.me/+d4DBdXVxb8kxZjRk"
+  },
+  "7753930123": {
+   "joined": [],
+   "link": "https://t.me/+IP4gFyjXFIMzMWU8"
   },
   "8496744614": {
    "joined": [],
@@ -2855,7 +2866,10 @@
   "615237571",
   "5580733604",
   "891442789",
-  "880530337"
+  "880530337",
+  "541557286",
+  "742531147",
+  "7753930123"
  ],
  "group_idx": 5,
  "group_sent": {
@@ -2932,7 +2946,7 @@
    "left": 8
   },
   "2026-12-15": {
-   "joined": 35,
+   "joined": 38,
    "left": 3
   }
  },
@@ -5635,5 +5649,5 @@
   "shot-1121-8"
  ],
  "since_ali": 3,
- "tg_offset": 260136975
+ "tg_offset": 260136979
 }
