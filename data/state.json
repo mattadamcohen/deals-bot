@@ -150,7 +150,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-15": 27
+  "2026-12-15": 28
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -529,6 +529,7 @@
   "B0HS8HJ4J5": "2026-11-23T13:49:08.988422+00:00",
   "B0HSJ56PGR": "2026-11-26T19:57:25.541471+00:00",
   "B0HSXN36WF": "2026-12-02T09:32:02.251365+00:00",
+  "B0HTFJR7XM": "2026-12-15T16:47:16.079362+00:00",
   "B0HTM11L5K": "2026-12-07T06:50:30.401022+00:00",
   "B0HTMMKF37": "2026-12-07T15:31:27.096610+00:00",
   "B0HTQP4YVN": "2026-12-12T14:49:45.291792+00:00",
@@ -952,6 +953,7 @@
   "ikape v impact espresso": "2026-11-22T05:31:18.328577+00:00",
   "imarku magnetic knife holder": "2026-12-14T05:31:21.222348+00:00",
   "imarku magnetic knife strip": "2026-12-12T20:31:23.343734+00:00",
+  "imarku non stick frying": "2026-12-15T16:47:16.079370+00:00",
   "imarku rolling knife sharpener": "2026-12-02T09:32:02.251374+00:00",
   "in precision screwdriver set": "2026-12-01T11:15:59.977549+00:00",
   "in- charging station for": "2026-12-06T18:15:55.406838+00:00",
@@ -2917,7 +2919,7 @@
  "last_group_at": "2026-12-15T10:19:26.173564+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-15T13:35:06.154746+00:00",
- "last_post_at": "2026-12-15T16:31:44.416858+00:00",
+ "last_post_at": "2026-12-15T16:47:16.078917+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4159,22 +4161,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-15-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-15-16",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-15-17",
@@ -4691,6 +4677,7 @@
   "B0GZYMJTJH": "2026-11-20T16:34:31.134246+00:00",
   "B0H1PPZSF3": "2026-12-07T06:01:08.077339+00:00",
   "B0H269JK8B": "2026-12-03T07:15:54.577740+00:00",
+  "B0H29B4KGR": "2026-12-15T16:47:16.051414+00:00",
   "B0H2FQ5FV1": "2026-11-16T13:46:30.672511+00:00",
   "B0H2JVZYZZ": "2026-12-08T17:31:04.658159+00:00",
   "B0H2K6W7P9": "2026-11-19T07:34:38.231616+00:00",
@@ -5368,10 +5355,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/gift set for men",
   "pick",
-  "aliexpress/wifi security camera outdoor"
+  "aliexpress/wifi security camera outdoor",
+  "pick"
  ],
  "recent_groups": [
   "home-garden",
@@ -5382,17 +5369,16 @@
   "hi"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "car",
   "tech",
   "fashion",
   "home",
   "fashion",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Simple Joys by Carter's Girls 4 piece Playwear Set",
   "1pcs Wifi DIY Interruptor Smart Switch Wireless Remote Controller Home Control Works with Alexa Google Home",
   "Levi's Men's 10-pack Boxer Brief, Soft Cotton, Tag-free, Breathable Comfort",
   "Bath Bombs Gift Set for Women, 12 Scents, Shea Butter Spa Fizzies",
@@ -5403,7 +5389,8 @@
   "Champion Men's Powerblend Pullover Hoodie",
   "Original Iron Man Helmet Mask 9 Styles War Machine MK16 MK42 MK85 Tony Stark DIY Toys Model Action Figure Assembled Gift",
   "Fossil Men's Wallet, Wade Leather Bifold Wallet with Flip ID, Black",
-  "IP Camera 6K 9MP HD WiFi Outdoor Camera 8x Zoom Three Lens Dual Screen Home Security PTZ Camera 6MP Video Surveillance ICSee"
+  "IP Camera 6K 9MP HD WiFi Outdoor Camera 8x Zoom Three Lens Dual Screen Home Security PTZ Camera 6MP Video Surveillance ICSee",
+  "imarku 10.1 Inch Non Stick Frying Pans, Healthy Hybrid Ceramic Frying Pans"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5692,6 +5679,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260136988
 }

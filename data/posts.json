@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0G67239QQ",
-  "title": "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler w/MagSlider Lid",
-  "title_he": "YETI Rambler 20 אונקיות מפלדת אל חלד מבודד ואקום עם מכסה MagSlider",
-  "price": "$35.00",
-  "was": "",
-  "discount": "",
-  "rating": "4.8",
-  "reviews": "184,739",
-  "rank": 8,
-  "source": "bestsellers",
-  "message_id": 2571,
-  "image": "https://m.media-amazon.com/images/I/51WV8pNBmIL._AC_SL1500_.jpg",
-  "variant": 15,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2571,
-   2572
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/8c7935a0-de43-4301-861d-83216d7bc9de.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "home-garden/3610841",
-  "category_en": "Home Storage & Organization",
-  "category_he": "אחסון וסידור לבית",
-  "posted_at": "2026-12-15T08:34:28.698977+00:00"
- },
- {
   "asin": "B0FMRD4GSK",
   "title": "BEDELITE Fleece Blanket Soft Plush Throw for Couch Brown Leopard 50\"x60\"",
   "title_he": "שמיכת פליז רכה בהדפס לאופרד (127x152 ס״מ)",
@@ -1236,5 +1206,32 @@
   "category_en": "Limited time sale: fashion",
   "category_he": "מבצע גדול לזמן מוגבל: ביגוד והנעלה",
   "posted_at": "2026-12-15T16:31:44.415346+00:00"
+ },
+ {
+  "asin": "B0H29B4KGR",
+  "title": "imarku 10.1 Inch Non Stick Frying Pans, Healthy Hybrid Ceramic Frying Pans",
+  "title_he": "imarku 10.1 אינץ' מחבתות נון סטיק, מחבתות קרמיות היברידיות בריאות",
+  "price": "$49.99",
+  "was": "$109.99",
+  "discount": "55%",
+  "rating": "4.4",
+  "reviews": "1,058",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2635,
+  "image": "https://m.media-amazon.com/images/I/71A8wIp9sDL._AC_SL1500_.jpg",
+  "variant": 1,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/ff836db0-397a-431a-884e-1401828390f2/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-15T16:47:16.076323+00:00"
  }
 ]
