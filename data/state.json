@@ -34,7 +34,6 @@
   "packing cubes travel": "2026-12-13T11:30:53.344481+00:00",
   "pet water fountain": "2026-12-13T16:16:17.237163+00:00",
   "phone holder car": "2026-12-13T09:49:27.411912+00:00",
-  "portable fan": "2026-12-12T20:15:54.171038+00:00",
   "ps5 accessories": "2026-12-13T15:15:47.416378+00:00",
   "rc climbing lizard toy": "2026-12-16T06:31:06.401787+00:00",
   "rc wall climbing car": "2026-12-14T15:16:34.825544+00:00",
@@ -48,6 +47,7 @@
   "squishy set": "2026-12-14T07:45:57.509811+00:00",
   "squishy toy": "2026-12-15T07:15:49.619891+00:00",
   "switch controller": "2026-12-15T10:49:28.973812+00:00",
+  "travel neck pillow": "2026-12-16T20:46:29.614509+00:00",
   "travel packing cubes": "2026-12-14T15:45:59.566168+00:00",
   "tv backlight led sync": "2026-12-16T08:15:57.665213+00:00",
   "vacuum storage bags": "2026-12-15T17:45:58.943677+00:00",
@@ -180,7 +180,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 38
+  "2026-12-16": 39
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1580,6 +1580,7 @@
   "watches sports outdoor waterproof": "2026-11-20T14:01:00.196002+00:00",
   "wavytalk blown away ionic": "2026-12-02T14:45:51.490992+00:00",
   "weather radio emergency multifunctional": "2026-12-11T14:31:09.034275+00:00",
+  "westtune camping pillow portable": "2026-12-16T20:46:33.817156+00:00",
   "where's wally amazing adventures": "2026-12-07T12:31:07.096790+00:00",
   "whiskey barrel coasters set": "2026-12-06T16:45:54.778586+00:00",
   "whitin wide toe box": "2026-12-15T16:31:44.416846+00:00",
@@ -3013,7 +3014,7 @@
  "last_group_at": "2026-12-16T17:04:15.739778+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T18:05:07.889363+00:00",
- "last_post_at": "2026-12-16T20:31:24.044743+00:00",
+ "last_post_at": "2026-12-16T20:46:33.817037+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4974,6 +4975,7 @@
   "ali-1005006160172696": "2026-12-16T14:32:00.180440+00:00",
   "ali-1005006178386492": "2026-11-30T14:46:04.832331+00:00",
   "ali-1005006212936185": "2026-11-25T07:30:49.469284+00:00",
+  "ali-1005006223752761": "2026-12-16T20:46:33.777605+00:00",
   "ali-1005006291767331": "2026-11-22T07:45:46.193302+00:00",
   "ali-1005006304425302": "2026-11-16T09:01:42.249767+00:00",
   "ali-1005006312891859": "2026-12-10T10:45:56.417204+00:00",
@@ -5594,10 +5596,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/handheld thermal printer",
   "pick",
   "aliexpress/glass food storage containers",
-  "pick"
+  "pick",
+  "aliexpress/travel neck pillow"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5608,17 +5610,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "other",
   "kitchen",
   "home",
   "other",
   "tech",
   "fashion",
   "kitchen",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "2-Tier Sliding Pull Out Kitchen Storage Rack PP Drawer Organizer for Under Sink Cabinet Bathroom Countertop Space Saving Basket",
   "GUESS Women's Juliet Mini Flap",
   "Cole Haan Men's Grand Atlantic Oxford",
   "720 Rotate Metal Magnetic Car Phone Holder Foldable Magsafe Phone Stand Air Vent Magnet Mount GPS Support For All Phones",
@@ -5629,7 +5630,8 @@
   "Marklife P15 Thermal Label Printer Mini Handheld Bluetooth Wireless Labeling Machine With Adhesive Label For Price Tags Noink",
   "GUESS Samantha Logo Shoulder Bag",
   "1pack Coffee Bean Storage Container Airtight Lid Sealed with Press-Down Vacuum Glass Coffee Canister,Food Storage,Coffee,Tea",
-  "USB C to Garmin Watch Charger Cable Adapter 4-Pack,Type-C Garmin Charging Cord Adapt for Fenix 9 8 7 6 Pro Solar,Vivoactive 6 5 4S,Venu 3 3S SQ,Forerunner 165/55/970/965/265,Tactix,Instinct 3,Epix 2"
+  "USB C to Garmin Watch Charger Cable Adapter 4-Pack,Type-C Garmin Charging Cord Adapt for Fenix 9 8 7 6 Pro Solar,Vivoactive 6 5 4S,Venu 3 3S SQ,Forerunner 165/55/970/965/265,Tactix,Instinct 3,Epix 2",
+  "Westtune Camping Pillow Portable Self Inflating Sleeping Pillow 3D Ultralight Sponge Compact Pillow Outdoor Travel Neck Pillow"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5932,6 +5934,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137039
 }
