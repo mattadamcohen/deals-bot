@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0HMC6VCR2",
-  "title": "Women's Cropped Trench Shirt Button Down Casual Jacket with Belt",
-  "title_he": "חולצת טרנץ' קצוצה לנשים מעיל קז'ואל עם חגורה",
-  "price": "$34.89",
-  "was": "$41.99",
-  "discount": "17%",
-  "rating": "4.1",
-  "reviews": "19",
-  "rank": "",
-  "source": "campaign",
-  "message_id": 2603,
-  "image": "https://m.media-amazon.com/images/I/716frj1SLxL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0HMC6VCR2?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2SGJ98E3APX2T&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2SGJ98E3APX2T_1797236715331",
-  "sold": "",
-  "album_ids": [
-   2604,
-   2605
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "",
-  "category_en": "",
-  "category_he": "",
-  "posted_at": "2026-12-15T13:01:07.846124+00:00"
- },
- {
   "asin": "B097SYS21S",
   "title": "DREAM PAIRS Women's Chelsea Ankle Boots Shoes",
   "title_he": "DREAM PAIRS מגפוני צ׳לסי",
@@ -1213,5 +1183,35 @@
   "category_en": "",
   "category_he": "",
   "posted_at": "2026-12-16T06:01:17.206551+00:00"
+ },
+ {
+  "asin": "B093QMCXMM",
+  "title": "New Balance Men's 574 V3 Sneakers",
+  "title_he": "סניקרס ניו באלאנס 574 V3 לגברים",
+  "price": "$73.00",
+  "was": "$99.99",
+  "discount": "27%",
+  "rating": "4.6",
+  "reviews": "14,648",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2668,
+  "image": "https://m.media-amazon.com/images/I/61uqRLMMYyL._AC_SL1500_.jpg",
+  "variant": 927,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2668,
+   2669
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/0f3db1fe-8334-4e05-9046-0ff17b4b20c7/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-16T06:16:11.138608+00:00"
  }
 ]

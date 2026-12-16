@@ -157,7 +157,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 2
+  "2026-12-16": 3
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -438,7 +438,7 @@
   "B0GYRKHXQL": "2026-11-22T09:45:59.095917+00:00",
   "B0GYRXHQXM": "2026-11-20T16:34:31.176210+00:00",
   "B0GYS3ZFYP": "2026-12-01T07:16:09.806653+00:00",
-  "B0GYWRT3HK": "2026-12-05T16:06:44.894680+00:00",
+  "B0GYWRT3HK": "2026-12-16T06:16:11.140835+00:00",
   "B0GZ4TG86H": "2026-12-02T10:31:39.650089+00:00",
   "B0GZ4X49K9": "2026-12-01T07:01:48.640790+00:00",
   "B0GZ4ZDWSC": "2026-12-01T15:01:31.462592+00:00",
@@ -1173,7 +1173,7 @@
   "new balance fresh foam": "2026-12-13T07:31:19.583721+00:00",
   "new balance sneaker": "2026-12-15T10:19:26.136079+00:00",
   "new balance unisex sneaker": "2026-12-10T10:04:23.273059+00:00",
-  "new balance v sneakers": "2026-12-12T17:19:00.214614+00:00",
+  "new balance v sneakers": "2026-12-16T06:16:11.140840+00:00",
   "new classic smart watch": "2026-12-02T07:46:02.669568+00:00",
   "new cotton linen shirts": "2026-12-11T19:46:00.801640+00:00",
   "new diy camera mirror": "2026-12-12T10:46:17.948834+00:00",
@@ -2942,7 +2942,7 @@
  "last_group_at": "2026-12-15T17:19:06.817828+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T05:24:40.907680+00:00",
- "last_post_at": "2026-12-16T06:01:17.224919+00:00",
+ "last_post_at": "2026-12-16T06:16:11.140527+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4250,22 +4250,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-15-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-15-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-15-21",
@@ -4277,6 +4261,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-15-22",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-16-8",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4442,7 +4434,7 @@
   "B093QJJLQ4": "2026-12-14T13:46:20.674036+00:00",
   "B093QJS2PG": "2026-11-27T05:19:00.836063+00:00",
   "B093QL739B": "2026-12-05T16:06:44.853058+00:00",
-  "B093QMCXMM": "2026-12-01T16:16:22.460942+00:00",
+  "B093QMCXMM": "2026-12-16T06:16:11.067964+00:00",
   "B094S5TXLL": "2026-12-15T17:01:09.893568+00:00",
   "B09691PQHX": "2026-11-29T14:31:08.774946+00:00",
   "B0971NTY4Q": "2026-11-23T07:15:54.050627+00:00",
@@ -5466,10 +5458,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/Essager",
   "pick",
   "toys-and-games/166164011",
-  "aliexpress/smart watch"
+  "aliexpress/smart watch",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -5480,17 +5472,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "home",
   "other",
   "tech",
   "fashion",
   "kids",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Wifi/Zigbee Noise Decibel Meter Tuya Sound Level Sensor Environmental Noise Detector Tester Smart Life APP Home Automation Scene",
   "Champion Men's Powerblend Pullover Hoodie",
   "Original Iron Man Helmet Mask 9 Styles War Machine MK16 MK42 MK85 Tony Stark DIY Toys Model Action Figure Assembled Gift",
   "Fossil Men's Wallet, Wade Leather Bifold Wallet with Flip ID, Black",
@@ -5501,7 +5492,8 @@
   "Essager Gravity Car Phone Holder Air Vent Clip Mount Mobile Cell Phone Stand In Car GPS Support For iPhone 14 13 12 Pro Xiaomi",
   "Wrangler Authentics Women's Stretch Denim Jacket",
   "Tic-Tac-Toe Bolt Game, 4-in-1 Handheld Puzzle Games Console, Electronic Tic-Tac-Toe Game for Educational and Memory Growth, Portable Travel Games for Car Ride, Board Games for Kids and Adults (Cyan)",
-  "New T-Rex3 Pro/HT33 1100mAh Battery Smart Watch GPS path 5ATM Waterproof Sports Run tracker Outdoors Compass Military Smartwatch"
+  "New T-Rex3 Pro/HT33 1100mAh Battery Smart Watch GPS path 5ATM Waterproof Sports Run tracker Outdoors Compass Military Smartwatch",
+  "New Balance Men's 574 V3 Sneakers"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5794,6 +5786,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137001
 }
