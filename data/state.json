@@ -4,6 +4,7 @@
   "Mijia": "2026-12-16T10:46:15.524676+00:00",
   "QOOVI": "2026-12-14T08:30:51.185021+00:00",
   "UGREEN": "2026-12-16T07:15:48.135665+00:00",
+  "adhesive hooks": "2026-12-16T13:16:43.894356+00:00",
   "air fryer accessories": "2026-12-13T11:00:58.277452+00:00",
   "baby monitor camera": "2026-12-15T05:01:16.394734+00:00",
   "bag sealing clips": "2026-12-14T19:45:52.306774+00:00",
@@ -164,7 +165,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 19
+  "2026-12-16": 20
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1213,6 +1214,7 @@
   "ninja thirsti": "2026-12-09T12:01:11.092237+00:00",
   "nintendo switch gb": "2026-12-06T15:15:46.064950+00:00",
   "nodpod patented gentle pressure": "2026-11-23T18:04:28.430506+00:00",
+  "non-punching adhesive hook plastic": "2026-12-16T13:16:46.351923+00:00",
   "nooni korean lip oil": "2026-11-25T18:19:10.695935+00:00",
   "nrobot window cleaner for": "2026-11-22T06:45:56.730169+00:00",
   "ocean wave aurora projector": "2026-12-03T12:46:39.706766+00:00",
@@ -2470,7 +2472,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 627,
+ "giveaway_last_count": 628,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2958,7 +2960,8 @@
   "841887444",
   "740312226",
   "5598481104",
-  "6914106803"
+  "6914106803",
+  "5138647619"
  ],
  "group_idx": 1,
  "group_sent": {
@@ -2978,7 +2981,7 @@
  "last_group_at": "2026-12-16T10:03:58.145366+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T07:49:13.313972+00:00",
- "last_post_at": "2026-12-16T13:01:21.872091+00:00",
+ "last_post_at": "2026-12-16T13:16:46.351697+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3042,7 +3045,7 @@
    "left": 5
   },
   "2026-12-16": {
-   "joined": 24,
+   "joined": 25,
    "left": 2
   }
  },
@@ -4267,14 +4270,6 @@
    "url": "https://www.amazon.com/dp/B0GHMKCNGZ"
   },
   {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-16-13",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "alt": [],
    "id": "B0GS73XX8M",
    "not_before": "2026-12-18T09:30:00+00:00",
@@ -4360,6 +4355,31 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-16-14",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "1005012360000909",
+   "not_before": "2026-12-19T10:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1219-1005012360000909",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005012360000909.html"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-16-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-16-15",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5403,6 +5423,7 @@
   "ali-1005012418286028": "2026-11-23T14:31:46.286503+00:00",
   "ali-1005012421590631": "2026-12-09T11:30:57.698782+00:00",
   "ali-1005012438054801": "2026-11-19T05:01:33.981533+00:00",
+  "ali-1005012445639820": "2026-12-16T13:16:46.254280+00:00",
   "ali-1005012477742341": "2026-11-29T05:46:00.453217+00:00",
   "ali-1005012479147490": "2026-11-24T16:15:57.174340+00:00",
   "ali-1005012491011983": "2026-11-17T19:01:48.005483+00:00",
@@ -5564,10 +5585,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "toys-and-games/166164011",
   "aliexpress/lint remover",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/adhesive hooks"
  ],
  "recent_groups": [
   "hi",
@@ -5578,17 +5599,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "other",
   "fashion",
   "tech",
   "kids",
   "home",
   "fashion",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "Yankee Candle Sugared Cinnamon Apple Scented Candle, 22oz Large Jar",
   "Trendy Queen Women's 2 Piece 2026 Fall Fashion Lounge Set with Pockets",
   "USB RGBIC Neon Rope Light WS2812 Flexible LED Tape Bluetooth Remote Control Music Sync Waterproof Holiday Party Atmosphere Lamp",
   "YMI Izmir Magnetic Travel Backgammon Set, 9 in",
@@ -5599,7 +5619,8 @@
   "Tonies Bluey Audio Toy Figurine 3 Pack Set - Bluey, Bingo, Muffin",
   "Self Cleaning Reusable Double Sided Lint Roller Static Dust Brush Pet Fur Remover For Dog Cat Sofa Carpet Clothes",
   "New Balance Men's 574 V3 Sneakers",
-  "ESSAGER 65W GaN Charger PD3.0 PPS QC4.0 Fully Compatible for iPhone 17 16 Samsung S26 MacBook Air Huawei Laptop PD Fast Charger"
+  "ESSAGER 65W GaN Charger PD3.0 PPS QC4.0 Fully Compatible for iPhone 17 16 Samsung S26 MacBook Air Huawei Laptop PD Fast Charger",
+  "10/20/30/40/50/60Pcs Non-Punching Adhesive Hook Plastic Hook Non-Marking Strong Horn Hook Hook Hook"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5817,6 +5838,7 @@
   "pick-1218m-1005007354557673",
   "pick-1218m-1005008031715143",
   "pick-1218m-B0GS73XX8M",
+  "pick-1219-1005012360000909",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -5901,6 +5923,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260137022
+ "since_ali": 0,
+ "tg_offset": 260137023
 }
