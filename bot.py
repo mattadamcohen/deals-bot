@@ -3062,7 +3062,8 @@ def main():
             post(v["it"], v["info"], v["category"])
         else:
             log(f"{reason}: reserve is empty")
-            post_ali(f"{reason} (Amazon stock empty)")
+            return post_ali(f"{reason} (Amazon stock empty)")
+        return True
 
     # picks scheduled in config (e.g. from Matt's screenshots) join the queue once
     done = set(state.get("scheduled_picks_done", []))
@@ -3335,7 +3336,11 @@ def main():
                 post(it, info, category)
             else:
                 log("  every candidate repeats a recent product type/brand; posting from stock instead")
-                post_reserve("Variety")
+                if not post_reserve("Variety") and posted_now == 0:
+                    # nothing else to post: better a repeat type than an empty slot (Matt, Dec 16)
+                    _, it, info, category = candidates[0]
+                    log(f"  nothing else to post: posting the top candidate anyway {it['asin']}")
+                    post(it, info, category)
     except Blocked as e:
         mins = CONFIG.get("block_cooldown_minutes", 60)
         log(f"\n! Amazon showed a robot check ({e}). Pausing Amazon requests for {mins} minutes.")
