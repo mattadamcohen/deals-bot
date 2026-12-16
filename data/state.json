@@ -37,6 +37,7 @@
   "plush toy": "2026-12-12T08:45:56.784436+00:00",
   "portable fan": "2026-12-12T20:15:54.171038+00:00",
   "ps5 accessories": "2026-12-13T15:15:47.416378+00:00",
+  "rc climbing lizard toy": "2026-12-16T06:31:06.401787+00:00",
   "rc wall climbing car": "2026-12-14T15:16:34.825544+00:00",
   "reusable zip lock bags": "2026-12-14T09:46:07.751752+00:00",
   "robot vacuum cleaner": "2026-12-13T05:01:30.962867+00:00",
@@ -48,7 +49,6 @@
   "squishy set": "2026-12-14T07:45:57.509811+00:00",
   "squishy toy": "2026-12-15T07:15:49.619891+00:00",
   "switch controller": "2026-12-15T10:49:28.973812+00:00",
-  "tool bag": "2026-12-12T06:00:55.936382+00:00",
   "toy storage organizer": "2026-12-12T13:46:55.038479+00:00",
   "travel packing cubes": "2026-12-14T15:45:59.566168+00:00",
   "vacuum storage bags": "2026-12-15T17:45:58.943677+00:00",
@@ -157,7 +157,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 3
+  "2026-12-16": 4
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1307,6 +1307,7 @@
   "razor holder bathroom storage": "2026-12-12T11:30:59.760655+00:00",
   "rc robot dog with": "2026-12-04T10:15:45.445485+00:00",
   "rc stunt car children": "2026-12-14T15:16:42.842085+00:00",
+  "rc wall-climbing gecko lizard": "2026-12-16T06:31:10.014686+00:00",
   "realistic finished reborn doll": "2026-11-25T07:45:43.797000+00:00",
   "rear view monitor ips": "2026-11-18T09:01:37.043876+00:00",
   "rechargeable wireless handheld car": "2026-12-15T14:16:30.202903+00:00",
@@ -2454,7 +2455,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 608,
+ "giveaway_last_count": 609,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2922,7 +2923,8 @@
   "58604125",
   "732160403",
   "7923535723",
-  "1810135034"
+  "1810135034",
+  "582482903"
  ],
  "group_idx": 6,
  "group_sent": {
@@ -2942,7 +2944,7 @@
  "last_group_at": "2026-12-15T17:19:06.817828+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T05:24:40.907680+00:00",
- "last_post_at": "2026-12-16T06:16:11.140527+00:00",
+ "last_post_at": "2026-12-16T06:31:10.014396+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3006,7 +3008,7 @@
    "left": 5
   },
   "2026-12-16": {
-   "joined": 4,
+   "joined": 5,
    "left": 1
   }
  },
@@ -5205,6 +5207,7 @@
   "ali-1005010572691726": "2026-12-13T06:31:15.766878+00:00",
   "ali-1005010572711731": "2026-11-16T05:01:11.714905+00:00",
   "ali-1005010572746398": "2026-11-25T07:00:58.066085+00:00",
+  "ali-1005010572803448": "2026-12-16T06:31:09.925011+00:00",
   "ali-1005010576061785": "2026-12-10T19:46:00.801828+00:00",
   "ali-1005010576787767": "2026-11-23T20:01:08.036088+00:00",
   "ali-1005010606760672": "2026-11-17T14:31:33.179063+00:00",
@@ -5458,10 +5461,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "toys-and-games/166164011",
   "aliexpress/smart watch",
-  "pick"
+  "pick",
+  "aliexpress/rc climbing lizard toy"
  ],
  "recent_groups": [
   "fashion",
@@ -5472,17 +5475,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "other",
   "home",
   "other",
   "tech",
   "fashion",
   "kids",
   "tech",
-  "fashion"
+  "fashion",
+  "kids"
  ],
  "recent_titles": [
-  "Champion Men's Powerblend Pullover Hoodie",
   "Original Iron Man Helmet Mask 9 Styles War Machine MK16 MK42 MK85 Tony Stark DIY Toys Model Action Figure Assembled Gift",
   "Fossil Men's Wallet, Wade Leather Bifold Wallet with Flip ID, Black",
   "IP Camera 6K 9MP HD WiFi Outdoor Camera 8x Zoom Three Lens Dual Screen Home Security PTZ Camera 6MP Video Surveillance ICSee",
@@ -5493,7 +5495,8 @@
   "Wrangler Authentics Women's Stretch Denim Jacket",
   "Tic-Tac-Toe Bolt Game, 4-in-1 Handheld Puzzle Games Console, Electronic Tic-Tac-Toe Game for Educational and Memory Growth, Portable Travel Games for Car Ride, Board Games for Kids and Adults (Cyan)",
   "New T-Rex3 Pro/HT33 1100mAh Battery Smart Watch GPS path 5ATM Waterproof Sports Run tracker Outdoors Compass Military Smartwatch",
-  "New Balance Men's 574 V3 Sneakers"
+  "New Balance Men's 574 V3 Sneakers",
+  "RC Wall-climbing Gecko Lizard Cockroach Red-eye Lights Electric Remote Control 2.4GHz Animal Car Children's Halloween Toy Gifts"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5786,6 +5789,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260137001
+ "since_ali": 0,
+ "tg_offset": 260137002
 }
