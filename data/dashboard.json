@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-15T17:44:36.541469+00:00",
+ "generated_at": "2026-12-16T04:32:34.733527+00:00",
  "telegram": {
-  "subscribers": 599,
+  "subscribers": null,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -95,7 +95,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1125,
+  "total": 1134,
   "by_day": [
    [
     "2026-11-14",
@@ -195,11 +195,11 @@
    ],
    [
     "2026-12-08",
-    42
+    41
    ],
    [
     "2026-12-09",
-    38
+    37
    ],
    [
     "2026-12-10",
@@ -223,41 +223,41 @@
    ],
    [
     "2026-12-15",
-    56
+    67
    ]
   ],
   "by_store": {
-   "amazon": 516,
-   "aliexpress": 571,
+   "amazon": 523,
+   "aliexpress": 573,
    "ksp": 38
   },
   "by_theme": {
    "tech": 235,
-   "fashion": 213,
-   "other": 197,
-   "home": 167,
-   "kids": 137,
+   "fashion": 214,
+   "other": 198,
+   "home": 172,
+   "kids": 138,
    "kitchen": 71,
    "sport": 38,
-   "beauty": 35,
+   "beauty": 36,
    "car": 32
   },
   "ships_from_israel": 20,
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 285,
-  "posts": 125
+  "followers": 286,
+  "posts": 126
  },
  "aliexpress": {
-  "items": 79,
-  "sales": 720.51,
-  "commission": 41.67,
+  "items": 80,
+  "sales": 723.92,
+  "commission": 41.9,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 9,
-   "Payment Completed": 70,
+   "Payment Completed": 71,
    "Invalid": 2
   },
   "by_day": [
@@ -359,9 +359,9 @@
    ],
    [
     "2026-12-15",
-    1,
-    33.55,
-    2.34
+    2,
+    36.96,
+    2.57
    ]
   ],
   "orders": [
@@ -924,6 +924,13 @@
     "sale": 4.59,
     "commission": 0.32,
     "title": "Armor Phone Case for Samsung Galaxy S26 Ultra S25 FE S24 S22"
+   },
+   {
+    "date": "2026-12-15",
+    "status": "Payment Completed",
+    "sale": 3.41,
+    "commission": 0.23,
+    "title": "Motorcycle Car Gps Tracker Gf07 Mini Tracking Locator Magnet"
    },
    {
     "date": "2026-12-15",
