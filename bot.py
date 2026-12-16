@@ -2662,9 +2662,14 @@ def campaign_set(state, c, n):
     return out
 
 
-def campaign_set_caption(c, items):
+def campaign_set_caption(c, items, n=0):
     lines = []
-    for line in c.get("caption_he") or []:
+    caps = c.get("set_captions")  # Matt, Dec 16: a different caption per set (group post vs single item)
+    cap = caps[n % len(caps)] if caps else (c.get("caption_he") or [])
+    prices = [float(re.sub(r"[^\d.]", "", info["price"]) or 0) for _, info in items if info.get("price")]
+    minp = shekels(f"${min(prices):.2f}").replace("~", "") if prices else ""
+    for line in cap:
+        line = line.replace("{min_price}", minp)
         if line == "{items}":
             for it, info in items:
                 price = shekels(info["price"]).replace("~", "")
@@ -2714,6 +2719,11 @@ def campaign_set_send(c, items, text, chat):
         files["v0"] = ("v0.mp4", video, "video/mp4")
         media.insert(1, {"type": "video", "media": "attach://v0", "supports_streaming": True})
     media[0].update(caption=text, parse_mode="HTML")  # Telegram counts the visible text (1024), not tags or link targets
+    if len(media) == 1:  # single-item set (Matt, Dec 16): a plain photo post
+        r = requests.post(f"{api}/sendPhoto", data={"chat_id": chat, "caption": text, "parse_mode": "HTML"},
+                          files={"photo": files["p0"]}, timeout=120)
+        log(f"campaign {c['sid']} -> {chat}: {r.status_code} {r.text[:120]}")
+        return [r.json()["result"]["message_id"]] if r.ok else None
     r = requests.post(f"{api}/sendMediaGroup", data={"chat_id": chat, "media": json.dumps(media)}, files=files, timeout=240)
     log(f"campaign {c['sid']} -> {chat}: {r.status_code} {r.text[:120]}")
     return [m["message_id"] for m in r.json()["result"]] if r.ok else None
@@ -2754,10 +2764,11 @@ def campaign_post(state, mode=None):
             nsets = len(c.get("sets") or [0])
             for n in (range(nsets) if mode == "test" else [len(sent)]):
                 items = campaign_set(state, c, n)
-                if len(items) < 2:
-                    log(f"campaign {c['sid']}: set {n} has fewer than 2 shippable items, skipping")
+                want = len((c.get("sets") or [c["items"]])[n % nsets])
+                if len(items) < min(2, want):
+                    log(f"campaign {c['sid']}: set {n} has too few shippable items, skipping")
                     continue
-                text = campaign_set_caption(c, items)
+                text = campaign_set_caption(c, items, n)
                 if mode == "test":
                     if n == 0:
                         tg("sendMessage", chat_id=str(CONFIG.get("owner_chat_id")), text=f"📝 Campaign PREVIEW ({c['sid']}), not posted:")
