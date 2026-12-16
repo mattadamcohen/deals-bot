@@ -178,7 +178,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 35
+  "2026-12-16": 36
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -490,6 +490,7 @@
   "B0H9V5XVRN": "2026-12-06T06:39:06.530267+00:00",
   "B0H9VMB3HP": "2026-11-27T09:49:12.053517+00:00",
   "B0H9X49XZB": "2026-12-08T13:46:01.692157+00:00",
+  "B0HBKBNXMM": "2026-12-16T19:46:21.377647+00:00",
   "B0HBW3N3S9": "2026-11-22T15:19:53.179665+00:00",
   "B0HBWQL5B4": "2026-12-08T18:46:22.060178+00:00",
   "B0HC85F8QC": "2026-11-27T14:01:09.304674+00:00",
@@ -945,6 +946,7 @@
   "guess juliet flap": "2026-12-16T15:46:12.683111+00:00",
   "guess loven sneaker": "2026-11-28T16:04:35.411122+00:00",
   "guess renzy sneaker": "2026-12-11T07:30:59.126415+00:00",
+  "guess samantha logo shoulder": "2026-12-16T19:46:21.377654+00:00",
   "guess sarai status satchel": "2026-12-08T13:16:08.368618+00:00",
   "hagon pro disposable rain": "2026-12-12T15:19:45.950138+00:00",
   "hair gem stamper kit": "2026-11-29T10:01:03.483728+00:00",
@@ -3005,7 +3007,7 @@
  "last_group_at": "2026-12-16T17:04:15.739778+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T18:05:07.889363+00:00",
- "last_post_at": "2026-12-16T19:30:57.022785+00:00",
+ "last_post_at": "2026-12-16T19:46:21.377319+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4342,14 +4344,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-16-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-16-20",
@@ -4867,6 +4861,7 @@
   "B0GMY3MKL2": "2026-12-08T18:31:38.986306+00:00",
   "B0GMY567VS": "2026-12-08T12:46:42.340217+00:00",
   "B0GN93PVYX": "2026-11-29T10:15:52.620945+00:00",
+  "B0GNS9FK8K": "2026-12-16T19:46:21.342719+00:00",
   "B0GP9T37P2": "2026-12-16T11:16:37.240395+00:00",
   "B0GQ4GHF2M": "2026-12-12T20:31:23.296458+00:00",
   "B0GQ4GPC6M": "2026-12-09T16:46:29.550839+00:00",
@@ -5591,10 +5586,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "kitchen/289913",
   "aliexpress/wall clock modern",
   "pick",
-  "aliexpress/handheld thermal printer"
+  "aliexpress/handheld thermal printer",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5606,16 +5601,15 @@
  ],
  "recent_themes": [
   "other",
-  "other",
   "tech",
   "other",
   "kitchen",
   "home",
   "other",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Carhartt Men's Force Relaxed Fit Midweight Short-Sleeve Pocket T-Shirt",
   "YI 2K 3MP Cameras 2/4Pack Homekit IP Security Protection System with Night Vision for Office/Baby/Nanny/Pet Monitor Wifi CCTV",
   "Luna Star Klee Kids Play Makeup Kit. Gentle and Non-Toxic. Kid-Friendly. Made in USA. (Berry Icing Fairy)",
   "2-Tier Sliding Pull Out Kitchen Storage Rack PP Drawer Organizer for Under Sink Cabinet Bathroom Countertop Space Saving Basket",
@@ -5626,7 +5620,8 @@
   "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set",
   "9 Inch Large Digital Wall Clock USB Powered TEMP Humidity Week Auto Dimmer DST Table Clock 12/24H Electronic LED Alarm Clock",
   "Clarks Men's Whiddon Cap",
-  "Marklife P15 Thermal Label Printer Mini Handheld Bluetooth Wireless Labeling Machine With Adhesive Label For Price Tags Noink"
+  "Marklife P15 Thermal Label Printer Mini Handheld Bluetooth Wireless Labeling Machine With Adhesive Label For Price Tags Noink",
+  "GUESS Samantha Logo Shoulder Bag"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5929,6 +5924,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137038
 }
