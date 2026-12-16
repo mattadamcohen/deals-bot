@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T11:25:56.356466+00:00",
+ "generated_at": "2026-12-16T13:12:16.428955+00:00",
  "telegram": {
-  "subscribers": 623,
+  "subscribers": 627,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -65,7 +65,7 @@
    },
    {
     "date": "2026-12-16",
-    "subs": 623
+    "subs": 627
    }
   ],
   "giveaway_entries": 12,
@@ -99,7 +99,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1158,
+  "total": 1159,
   "by_day": [
    [
     "2026-11-14",
@@ -175,7 +175,7 @@
    ],
    [
     "2026-12-02",
-    37
+    36
    ],
    [
     "2026-12-03",
@@ -227,21 +227,21 @@
    ],
    [
     "2026-12-15",
-    67
+    65
    ],
    [
     "2026-12-16",
-    27
+    31
    ]
   ],
   "by_store": {
-   "amazon": 541,
+   "amazon": 542,
    "aliexpress": 579,
    "ksp": 38
   },
   "by_theme": {
    "tech": 239,
-   "fashion": 218,
+   "fashion": 219,
    "other": 202,
    "home": 174,
    "kids": 143,
@@ -264,8 +264,8 @@
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 9,
-   "Payment Completed": 71,
+   "Buyer Confirmed Receipt": 10,
+   "Payment Completed": 70,
    "Invalid": 2
   },
   "by_day": [
@@ -606,7 +606,7 @@
    },
    {
     "date": "2026-12-03",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 3.01,
     "commission": 0.21,
     "title": "NEW LED Keyboard Keychain Fidget Toys Crystal Clicker Sensor"
@@ -951,22 +951,22 @@
  },
  "amazon": {
   "connected": false,
-  "note": "11 items ordered but not shipped yet ($499 ordered): their commission isn't in the $49.12. Dec 14: 185 clicks, 5 ordered, $13.79 earned.",
-  "source": "Amazon Associates earnings report, last 30 days Nov 15 - Dec 14 2026 (read from Matt's open tab Dec 15 14:32, last updated Dec 15 04:07 PST)",
-  "clicks": 1353,
-  "items_ordered": 44,
-  "items_shipped": 33,
+  "note": "Rolling 30 days (Nov 16 - Dec 15). 12 items ordered but not shipped yet ($479 ordered): their commission isn't in the $56.68.",
+  "source": "Amazon Associates earnings report, last 30 days Nov 16 - Dec 15 2026 (read from Matt's open tab Dec 16 15:11, last updated Dec 16 04:37 PST)",
+  "clicks": 1555,
+  "items_ordered": 48,
+  "items_shipped": 36,
   "items_returned": 0,
-  "revenue": 1793.74,
-  "commission_rate": 0.038,
-  "commission": 49.12,
-  "as_of": "2026-12-14",
-  "ordered_revenue": 1793.74,
-  "shipped_revenue": 1294.33,
+  "revenue": 1962.59,
+  "commission_rate": 0.0382,
+  "commission": 56.68,
+  "as_of": "2026-12-15",
+  "ordered_revenue": 1962.59,
+  "shipped_revenue": 1483.41,
   "clicks_by_category": {
-   "Clothing & Accessories": 792,
-   "Shoes, Handbags": 211,
-   "Other": 207,
+   "Clothing & Accessories": 901,
+   "Shoes, Handbags": 265,
+   "Other": 246,
    "None": 44,
    "Kitchen & Dining": 40,
    "Computers": 34,
