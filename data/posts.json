@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0B9X3P724",
-  "title": "YMI Izmir Magnetic Travel Backgammon Set, 9 in",
-  "title_he": "ערכת שש-בש לנסיעות מגנטי של YMI איזמיר, 9 אינץ'",
-  "price": "$44.99",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "745",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2688,
-  "image": "https://m.media-amazon.com/images/I/91fLSf8lvwL._AC_SL1500_.jpg",
-  "variant": 217,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2688,
-   2689
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/28104cc7-4b96-4108-8ddc-a3d317d2c304/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-16T08:31:17.436591+00:00"
- },
- {
   "asin": "B0H1H5F1WQ",
   "title": "White Foldable Wall Mounted Clothes Drying Rack,Laundry Hanger,1 Pack",
   "title_he": "מתלה לייבוש בגדים לקיר מתקפל לבן, קולב כביסה, חבילה אחת",
@@ -1205,5 +1175,32 @@
   "category_en": "Kitchen Small Appliances",
   "category_he": "מכשירי מטבח",
   "posted_at": "2026-12-16T18:05:31.909110+00:00"
+ },
+ {
+  "asin": "ali-1005007188472452",
+  "title": "9 Inch Large Digital Wall Clock USB Powered TEMP Humidity Week Auto Dimmer DST Table Clock 12/24H Electronic LED Alarm Clock",
+  "title_he": "9 אינץ' שעון קיר דיגיטלי גדול USB מופעל TEMP לחות שבוע אוטומטי דימר DST שעון שולחן 12/24H שעון מעורר LED אלקטרוני",
+  "price": "$11.45",
+  "was": "$33.68",
+  "discount": "66%",
+  "rating": "93.3%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 2764,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb3e5908e0ff647cfa2d9d3f8772def5c3.jpg",
+  "variant": 65,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mSrP3w5ifwsGzDiJbx9oDZHY7Ov1TKRrNPoMUm4Cg7aVAQWy0YYIeo6fPTPd7az0UpJFE65hcDMXoXQgT2xmv1cgXzGtf8SZUwvI98ubNFidjOTMXnmyucBTiNFd0YhYJLW3vEyhcgfh6iVmYULWsjF3khXVpcsoZsmfOMHEsVscqeFgpHWyCwQsBRqu11VR7Zm2kEcVo8br2UEvN5gytpTzr5DULRWaHIFj8l1tFzCIVHf0BR3IxUuq1mouB68PaBRFj5uWhYdj8mRl1PyEbSJKIr0RXKp1xRiEzHtsoObh1q4aLRZ6wpU9E6EqRzb2zqf01BOJjC7xEbSZ4y1IpgsMZpKv63lMctjQ55VYnjyMPzYW2WGXv2YAHRdzvHivkzCGJ0QGYhUztCWbGkOSMkvbGi35HedHQ7xDueLW3nJTyeRuCZmKyZ83qh1mdj2p0XSyTn0bvPZmnYqJfF0X1zJ5FFffmvSwQdlmBn37rlSWMU2GJvsWmuMX9HEmpzvZO3N9pQPowWuRlVYwJNGatwcDLRd0KjvpiJ6ITx5Ruuz8r4hM5eItHfKna0r7HpegNe7CHqc9Is35qvRPsm8flPDnhS7EWodaxvVUgbjYKJ1qvnEqxL4fTw0xu2qctq6g227apt3FY96g0pdLSkx40ExUqpOve2wGj4xUyIluXA0NqYu9gomykh0OvEmG7KyjhuUTDa3Lv7R2s",
+  "sold": "4,000",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/wall clock modern",
+  "category_en": "Home decor",
+  "category_he": "עיצוב הבית",
+  "posted_at": "2026-12-16T18:31:56.530543+00:00"
  }
 ]
