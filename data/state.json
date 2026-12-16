@@ -166,7 +166,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 21
+  "2026-12-16": 22
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -300,7 +300,7 @@
   "B0DH6YYBRV": "2026-11-30T07:30:54.520136+00:00",
   "B0DJ2QFXVV": "2026-12-09T06:01:09.465217+00:00",
   "B0DJ99G7L7": "2026-12-01T20:16:07.802312+00:00",
-  "B0DJPCC7C9": "2026-12-07T08:16:08.989795+00:00",
+  "B0DJPCC7C9": "2026-12-16T13:46:43.389670+00:00",
   "B0DJWRLJMD": "2026-12-15T07:46:33.511478+00:00",
   "B0DJWTCSML": "2026-11-30T16:03:32.711934+00:00",
   "B0DJYW3SHQ": "2026-12-14T13:16:48.250812+00:00",
@@ -686,7 +686,7 @@
   "car trunk storage bag": "2026-12-01T19:30:57.642329+00:00",
   "car vacuum cleaner pa": "2026-11-26T15:15:54.674647+00:00",
   "car vacuum cleaner wireless": "2026-11-18T17:30:57.470212+00:00",
-  "carhartt force relaxed fit": "2026-12-07T08:16:08.989802+00:00",
+  "carhartt force relaxed fit": "2026-12-16T13:46:43.389677+00:00",
   "carhartt iconic k logo": "2026-12-15T18:17:12.169733+00:00",
   "carhartt loose fit heavyweight": "2026-12-12T18:02:04.383186+00:00",
   "carote ceramic nonstick qt": "2026-11-26T10:45:57.114803+00:00",
@@ -2985,7 +2985,7 @@
  "last_group_at": "2026-12-16T10:03:58.145366+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T07:49:13.313972+00:00",
- "last_post_at": "2026-12-16T13:31:00.914629+00:00",
+ "last_post_at": "2026-12-16T13:46:43.389251+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4346,14 +4346,6 @@
    "url": "https://www.aliexpress.com/item/1005007354557673.html"
   },
   {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-16-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "alt": [],
    "id": "1005012360000909",
    "not_before": "2026-12-19T10:30:00+00:00",
@@ -4677,7 +4669,7 @@
   "B0CM5FL5DS": "2026-11-30T07:49:01.206718+00:00",
   "B0CMJWFJ1K": "2026-12-15T13:16:56.653680+00:00",
   "B0CMS2FYQT": "2026-11-30T07:01:47.382795+00:00",
-  "B0CN7Z563F": "2026-12-07T08:16:08.963497+00:00",
+  "B0CN7Z563F": "2026-12-16T13:46:43.324202+00:00",
   "B0CQ8RSTDW": "2026-11-21T11:30:57.438982+00:00",
   "B0CQVWW5QK": "2026-12-07T17:08:45.943627+00:00",
   "B0CRMWHW47": "2026-12-11T10:34:48.167036+00:00",
@@ -5590,8 +5582,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/adhesive hooks",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -5603,17 +5595,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "kids",
   "home",
   "fashion",
   "tech",
   "home",
-  "sport"
+  "sport",
+  "fashion"
  ],
  "recent_titles": [
-  "USB RGBIC Neon Rope Light WS2812 Flexible LED Tape Bluetooth Remote Control Music Sync Waterproof Holiday Party Atmosphere Lamp",
   "YMI Izmir Magnetic Travel Backgammon Set, 9 in",
   "10/20/30/40/50cm 3 in 1 Under Cabinet Lights LED Motion Sensor Light for Cupboard Bedroom Wardrobe Closet Indoor Night Light",
   "New Balance Women's 574 Core Sneaker",
@@ -5624,7 +5615,8 @@
   "New Balance Men's 574 V3 Sneakers",
   "ESSAGER 65W GaN Charger PD3.0 PPS QC4.0 Fully Compatible for iPhone 17 16 Samsung S26 MacBook Air Huawei Laptop PD Fast Charger",
   "10/20/30/40/50/60Pcs Non-Punching Adhesive Hook Plastic Hook Non-Marking Strong Horn Hook Hook Hook",
-  "LNGXO Men Women Waterproof Hiking Jackets Sun Protection Windbreaker Camping Climbing Outdoor Rain Coat Unisex Portable Clothes"
+  "LNGXO Men Women Waterproof Hiking Jackets Sun Protection Windbreaker Camping Climbing Outdoor Rain Coat Unisex Portable Clothes",
+  "Carhartt Men's Force Relaxed Fit Midweight Short-Sleeve Pocket T-Shirt"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5927,6 +5919,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137025
 }
