@@ -162,7 +162,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 15
+  "2026-12-16": 16
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -417,6 +417,7 @@
   "B0GMX1SJV9": "2026-12-13T07:31:19.583717+00:00",
   "B0GN4Y9MPY": "2026-11-30T10:01:35.586844+00:00",
   "B0GN56MFGM": "2026-12-03T09:46:10.612163+00:00",
+  "B0GP9T37P2": "2026-12-16T11:16:37.266271+00:00",
   "B0GPD4MBQS": "2026-12-16T07:32:38.135504+00:00",
   "B0GR2L13SV": "2026-11-30T12:05:04.311093+00:00",
   "B0GR4GWXVW": "2026-12-12T10:31:57.962465+00:00",
@@ -1467,6 +1468,7 @@
   "tommy hilfiger solid cate": "2026-12-12T08:16:42.155113+00:00",
   "tommy hilfiger ultra loft": "2026-12-15T06:16:39.040971+00:00",
   "tommy hilfiger women s": "2026-12-13T19:16:10.905156+00:00",
+  "tonies bluey audio toy": "2026-12-16T11:16:37.266275+00:00",
   "toocki in- retractable cable": "2026-11-20T05:01:02.300781+00:00",
   "toocki w type c": "2026-11-28T15:34:18.638064+00:00",
   "toothbrush storage rack capacity": "2026-11-20T08:00:54.335447+00:00",
@@ -2465,7 +2467,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 619,
+ "giveaway_last_count": 622,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2945,7 +2947,10 @@
   "1006994201",
   "571663746",
   "763704398",
-  "686795166"
+  "686795166",
+  "1548557706",
+  "716210323",
+  "585315538"
  ],
  "group_idx": 1,
  "group_sent": {
@@ -2965,7 +2970,7 @@
  "last_group_at": "2026-12-16T10:03:58.145366+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T07:49:13.313972+00:00",
- "last_post_at": "2026-12-16T11:01:39.570826+00:00",
+ "last_post_at": "2026-12-16T11:16:37.266130+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3029,7 +3034,7 @@
    "left": 5
   },
   "2026-12-16": {
-   "joined": 16,
+   "joined": 19,
    "left": 2
   }
  },
@@ -4255,22 +4260,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-16-10",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-16-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-16-11",
@@ -4282,6 +4271,14 @@
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-16-12",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-16-13",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4768,6 +4765,7 @@
   "B0GMY3MKL2": "2026-12-08T18:31:38.986306+00:00",
   "B0GMY567VS": "2026-12-08T12:46:42.340217+00:00",
   "B0GN93PVYX": "2026-11-29T10:15:52.620945+00:00",
+  "B0GP9T37P2": "2026-12-16T11:16:37.240395+00:00",
   "B0GQ4GHF2M": "2026-12-12T20:31:23.296458+00:00",
   "B0GQ4GPC6M": "2026-12-09T16:46:29.550839+00:00",
   "B0GQH2QVG7": "2026-12-06T18:15:55.347405+00:00",
@@ -5483,31 +5481,30 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/motion sensor night light",
   "pick",
   "pick",
-  "aliexpress/Mijia"
+  "aliexpress/Mijia",
+  "toys-and-games/166164011"
  ],
  "recent_groups": [
-  "fashion",
   "hi",
   "toys-and-games",
   "kitchen",
   "home-garden",
-  "fashion"
+  "fashion",
+  "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "tech",
   "other",
   "home",
   "other",
   "fashion",
-  "tech"
+  "tech",
+  "kids"
  ],
  "recent_titles": [
-  "New Balance Men's 574 V3 Sneakers",
   "RC Wall-climbing Gecko Lizard Cockroach Red-eye Lights Electric Remote Control 2.4GHz Animal Car Children's Halloween Toy Gifts",
   "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0",
   "UGREEN HDD Case 2.5'' SATA to USB 3.0 Hard Drive Enclosure for SSD Disk HDD Box USB C 3.1 Gen 2 Case HD External HDD Enclosure",
@@ -5518,7 +5515,8 @@
   "10/20/30/40/50cm 3 in 1 Under Cabinet Lights LED Motion Sensor Light for Cupboard Bedroom Wardrobe Closet Indoor Night Light",
   "New Balance Women's 574 Core Sneaker",
   "Reebok Womens Club C Double Revenge Platform Tennis Shoes for Women, Fashion Womens Sneakers",
-  "Xiaomi MIJIA Smart Hygrometer Thermometer 2 Bluetooth Wireless Electric Digital Hygrometer Thermograph With Mijia APP Smart Home"
+  "Xiaomi MIJIA Smart Hygrometer Thermometer 2 Bluetooth Wireless Electric Digital Hygrometer Thermograph With Mijia APP Smart Home",
+  "Tonies Bluey Audio Toy Figurine 3 Pack Set - Bluey, Bingo, Muffin"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5811,6 +5809,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260137014
+ "since_ali": 1,
+ "tg_offset": 260137017
 }
