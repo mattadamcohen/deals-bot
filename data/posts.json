@@ -1,38 +1,5 @@
 [
  {
-  "asin": "B01G990SNE",
-  "title": "DREAM PAIRS Women's Knee High Winter Slouchy Boots",
-  "title_he": "DREAM PAIRS מגפי ברך רכים לחורף",
-  "price": "$46.99",
-  "was": "$58.99",
-  "discount": "20%",
-  "rating": "4.4",
-  "reviews": "12,904",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2607,
-  "image": "https://m.media-amazon.com/images/I/61qMzzxMxlL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B01G990SNE?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2606,
-   2607,
-   2608,
-   2609,
-   2610
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/881b9efd-49af-4c1c-88d0-f2b8d5c7a348/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Women's winter boots",
-  "category_he": "מגפיים ומגפונים לחורף, עד 36% הנחה",
-  "posted_at": "2026-12-15T13:16:56.613334+00:00"
- },
- {
   "asin": "B098FZQX39",
   "title": "GLOBALWIN Women's Mid Calf Moto Boots With Buckle Straps",
   "title_he": "GLOBALWIN מגפי אופנוען עם אבזמים",
@@ -1207,5 +1174,35 @@
   "category_en": "Kids",
   "category_he": "ילדים",
   "posted_at": "2026-12-16T06:31:10.012444+00:00"
+ },
+ {
+  "asin": "B0DR9PMK1W",
+  "title": "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0",
+  "title_he": "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, שחור 2.0",
+  "price": "$35.00",
+  "was": "",
+  "discount": "",
+  "rating": "4.7",
+  "reviews": "21,206",
+  "rank": 12,
+  "source": "bestsellers",
+  "message_id": 2671,
+  "image": "https://m.media-amazon.com/images/I/61bsoRCHpDL._AC_SL1500_.jpg",
+  "variant": 248,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2671,
+   2672
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/2214a46a-a02e-4a2d-862e-ee49d1a903f8/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "kitchen/510136",
+  "category_en": "Kitchen Storage & Organization",
+  "category_he": "אחסון וסידור למטבח",
+  "posted_at": "2026-12-16T06:47:09.339666+00:00"
  }
 ]

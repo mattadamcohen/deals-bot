@@ -157,7 +157,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 4
+  "2026-12-16": 5
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -303,6 +303,7 @@
   "B0DKNZTJGF": "2026-12-12T15:19:45.950129+00:00",
   "B0DKP41HGB": "2026-12-06T13:01:09.308413+00:00",
   "B0DM6DBNBZ": "2026-12-07T10:31:17.333658+00:00",
+  "B0DMFK3MR7": "2026-12-16T06:47:09.341775+00:00",
   "B0DMNRG4X8": "2026-11-26T20:15:51.955042+00:00",
   "B0DMXB35V4": "2026-11-26T12:04:31.996568+00:00",
   "B0DNG29JFN": "2026-12-08T16:50:22.162498+00:00",
@@ -1412,6 +1413,7 @@
   "stainless steel oil pot": "2026-11-19T09:30:56.971727+00:00",
   "stainless steel wireless recharging": "2026-12-13T16:16:21.254376+00:00",
   "stanley everyday camp mug": "2026-11-22T15:46:33.323611+00:00",
+  "stanley iceflow flip straw": "2026-12-16T06:47:09.341780+00:00",
   "stanley quencher h flow": "2026-12-11T10:34:48.308489+00:00",
   "stereo p wireless headphone": "2026-12-04T13:17:03.811648+00:00",
   "stylish pu leather belt": "2026-11-23T10:45:57.548567+00:00",
@@ -2944,7 +2946,7 @@
  "last_group_at": "2026-12-15T17:19:06.817828+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T05:24:40.907680+00:00",
- "last_post_at": "2026-12-16T06:31:10.014396+00:00",
+ "last_post_at": "2026-12-16T06:47:09.341578+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4252,14 +4254,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-15-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-15-22",
@@ -4629,6 +4623,7 @@
   "B0DP542W7G": "2026-12-01T08:15:54.872830+00:00",
   "B0DPJJW76X": "2026-12-04T05:46:10.230735+00:00",
   "B0DQ8K2XH5": "2026-12-14T13:46:20.735957+00:00",
+  "B0DR9PMK1W": "2026-12-16T06:47:09.300539+00:00",
   "B0DRMGTXYW": "2026-12-10T06:31:19.539036+00:00",
   "B0DSJYWF1N": "2026-12-08T06:05:55.412786+00:00",
   "B0DSVN5T4F": "2026-11-30T15:45:46.534909+00:00",
@@ -5461,31 +5456,30 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "toys-and-games/166164011",
   "aliexpress/smart watch",
   "pick",
-  "aliexpress/rc climbing lizard toy"
+  "aliexpress/rc climbing lizard toy",
+  "kitchen/510136"
  ],
  "recent_groups": [
-  "fashion",
   "toys-and-games",
   "home-garden",
   "fashion",
   "hi",
-  "toys-and-games"
+  "toys-and-games",
+  "kitchen"
  ],
  "recent_themes": [
-  "home",
   "other",
   "tech",
   "fashion",
   "kids",
   "tech",
   "fashion",
-  "kids"
+  "kids",
+  "kitchen"
  ],
  "recent_titles": [
-  "Original Iron Man Helmet Mask 9 Styles War Machine MK16 MK42 MK85 Tony Stark DIY Toys Model Action Figure Assembled Gift",
   "Fossil Men's Wallet, Wade Leather Bifold Wallet with Flip ID, Black",
   "IP Camera 6K 9MP HD WiFi Outdoor Camera 8x Zoom Three Lens Dual Screen Home Security PTZ Camera 6MP Video Surveillance ICSee",
   "imarku 10.1 Inch Non Stick Frying Pans, Healthy Hybrid Ceramic Frying Pans",
@@ -5496,7 +5490,8 @@
   "Tic-Tac-Toe Bolt Game, 4-in-1 Handheld Puzzle Games Console, Electronic Tic-Tac-Toe Game for Educational and Memory Growth, Portable Travel Games for Car Ride, Board Games for Kids and Adults (Cyan)",
   "New T-Rex3 Pro/HT33 1100mAh Battery Smart Watch GPS path 5ATM Waterproof Sports Run tracker Outdoors Compass Military Smartwatch",
   "New Balance Men's 574 V3 Sneakers",
-  "RC Wall-climbing Gecko Lizard Cockroach Red-eye Lights Electric Remote Control 2.4GHz Animal Car Children's Halloween Toy Gifts"
+  "RC Wall-climbing Gecko Lizard Cockroach Red-eye Lights Electric Remote Control 2.4GHz Animal Car Children's Halloween Toy Gifts",
+  "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5789,6 +5784,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137002
 }
