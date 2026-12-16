@@ -30,7 +30,6 @@
   "magnetic building tiles": "2026-12-13T18:15:53.578220+00:00",
   "milk frother": "2026-12-12T15:46:06.571521+00:00",
   "mini projector": "2026-12-12T16:31:00.329607+00:00",
-  "motion sensor night light": "2026-12-12T07:46:23.291515+00:00",
   "packing cubes travel": "2026-12-13T11:30:53.344481+00:00",
   "pet water fountain": "2026-12-13T16:16:17.237163+00:00",
   "phone holder car": "2026-12-13T09:49:27.411912+00:00",
@@ -51,6 +50,7 @@
   "switch controller": "2026-12-15T10:49:28.973812+00:00",
   "toy storage organizer": "2026-12-12T13:46:55.038479+00:00",
   "travel packing cubes": "2026-12-14T15:45:59.566168+00:00",
+  "tv backlight led sync": "2026-12-16T08:15:57.665213+00:00",
   "vacuum storage bags": "2026-12-15T17:45:58.943677+00:00",
   "vegetable peeler": "2026-12-13T05:31:05.133648+00:00",
   "wifi security camera outdoor": "2026-12-15T15:45:55.089358+00:00",
@@ -159,7 +159,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 8
+  "2026-12-16": 9
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1519,6 +1519,7 @@
   "usb external hdd case": "2026-12-12T19:06:15.582591+00:00",
   "usb pc led strip": "2026-12-11T18:46:04.009028+00:00",
   "usb rechargeable led flashlight": "2026-11-29T12:00:55.785651+00:00",
+  "usb rgbic neon rope": "2026-12-16T08:16:01.915675+00:00",
   "usb starry sky projector": "2026-12-08T07:54:30.748767+00:00",
   "uwant y carpet spot": "2026-12-02T10:05:35.329241+00:00",
   "v charger for soundcore": "2026-12-08T15:02:21.768584+00:00",
@@ -2947,7 +2948,7 @@
  "last_group_at": "2026-12-15T17:19:06.817828+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T07:49:13.313972+00:00",
- "last_post_at": "2026-12-16T08:02:01.084498+00:00",
+ "last_post_at": "2026-12-16T08:16:01.915488+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4268,6 +4269,14 @@
    "sid": "focus-brand-fashion-2026-12-16-9",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-16-10",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5014,6 +5023,7 @@
   "ali-1005007805771153": "2026-11-27T12:01:43.422702+00:00",
   "ali-1005007806183543": "2026-11-24T16:46:17.360259+00:00",
   "ali-1005007832994653": "2026-12-06T19:15:48.506467+00:00",
+  "ali-1005007857050979": "2026-12-16T08:16:01.851294+00:00",
   "ali-1005007857255208": "2026-11-24T06:05:46.229490+00:00",
   "ali-1005007857279234": "2026-11-18T05:01:00.183846+00:00",
   "ali-1005007857307055": "2026-12-11T06:30:56.680906+00:00",
@@ -5459,10 +5469,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "kitchen/510136",
   "aliexpress/UGREEN",
   "home-garden",
-  "fashion/1040660"
+  "fashion/1040660",
+  "aliexpress/tv backlight led sync"
  ],
  "recent_groups": [
   "fashion",
@@ -5473,17 +5483,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "tech",
   "fashion",
   "kids",
   "kitchen",
   "tech",
   "home",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "FLEXTAIL X VOLLYC NANO BAG SET - Vacuum Bags with Electric Pump, Vacuum Compression Sealer Bag for Home Clothes Storage, Travel",
   "Carhartt Men's Iconic K288 Logo Sweatshirt",
   "Essager Gravity Car Phone Holder Air Vent Clip Mount Mobile Cell Phone Stand In Car GPS Support For iPhone 14 13 12 Pro Xiaomi",
   "Wrangler Authentics Women's Stretch Denim Jacket",
@@ -5494,7 +5503,8 @@
   "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0",
   "UGREEN HDD Case 2.5'' SATA to USB 3.0 Hard Drive Enclosure for SSD Disk HDD Box USB C 3.1 Gen 2 Case HD External HDD Enclosure",
   "Yankee Candle Sugared Cinnamon Apple Scented Candle, 22oz Large Jar",
-  "Trendy Queen Women's 2 Piece 2026 Fall Fashion Lounge Set with Pockets"
+  "Trendy Queen Women's 2 Piece 2026 Fall Fashion Lounge Set with Pockets",
+  "USB RGBIC Neon Rope Light WS2812 Flexible LED Tape Bluetooth Remote Control Music Sync Waterproof Holiday Party Atmosphere Lamp"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5787,6 +5797,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 0,
  "tg_offset": 260137005
 }
