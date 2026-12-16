@@ -14,12 +14,12 @@
   "car vacuum cleaner": "2026-12-15T14:16:23.277233+00:00",
   "dog toys": "2026-12-13T13:16:22.793604+00:00",
   "drawer organizer": "2026-12-16T15:31:30.265868+00:00",
-  "external ssd": "2026-12-12T19:06:12.286530+00:00",
   "fidget toy": "2026-12-15T05:31:07.858298+00:00",
   "gaming headset": "2026-12-14T06:01:01.333797+00:00",
   "gaming mouse wireless": "2026-12-13T19:45:57.780261+00:00",
   "gift for women": "2026-12-14T20:31:08.316964+00:00",
   "gift set for men": "2026-12-15T15:15:53.164904+00:00",
+  "handheld thermal printer": "2026-12-16T19:30:53.553097+00:00",
   "kids headphones": "2026-12-14T13:01:42.693992+00:00",
   "kids night light": "2026-12-14T06:45:45.031341+00:00",
   "kids school backpack": "2026-12-14T18:46:01.192948+00:00",
@@ -178,7 +178,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 34
+  "2026-12-16": 35
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1136,6 +1136,7 @@
   "makita original ddf v": "2026-11-25T09:01:42.747490+00:00",
   "makita v brushless drill": "2026-11-25T06:01:00.926737+00:00",
   "manual pressing garlic grinding": "2026-11-25T10:01:28.702636+00:00",
+  "marklife p thermal label": "2026-12-16T19:30:57.022881+00:00",
   "marvel legends spiderman ankle": "2026-12-09T15:02:14.318402+00:00",
   "mathematical intelligence math toys": "2026-12-01T14:46:22.793407+00:00",
   "matte cocktail shaker set": "2026-12-05T16:45:57.822748+00:00",
@@ -2483,7 +2484,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 636,
+ "giveaway_last_count": 637,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2983,7 +2984,8 @@
   "8999552597",
   "5952947937",
   "999131223",
-  "287563257"
+  "287563257",
+  "1079642397"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -3003,7 +3005,7 @@
  "last_group_at": "2026-12-16T17:04:15.739778+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T18:05:07.889363+00:00",
- "last_post_at": "2026-12-16T19:00:58.148874+00:00",
+ "last_post_at": "2026-12-16T19:30:57.022785+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3068,7 +3070,7 @@
    "left": 5
   },
   "2026-12-16": {
-   "joined": 36,
+   "joined": 37,
    "left": 5
   }
  },
@@ -4340,14 +4342,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-16-19",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-16-20",
@@ -5434,6 +5428,7 @@
   "ali-1005012421590631": "2026-12-09T11:30:57.698782+00:00",
   "ali-1005012438054801": "2026-11-19T05:01:33.981533+00:00",
   "ali-1005012445639820": "2026-12-16T13:16:46.254280+00:00",
+  "ali-1005012473858658": "2026-12-16T19:30:56.970006+00:00",
   "ali-1005012477742341": "2026-11-29T05:46:00.453217+00:00",
   "ali-1005012479147490": "2026-11-24T16:15:57.174340+00:00",
   "ali-1005012491011983": "2026-11-17T19:01:48.005483+00:00",
@@ -5596,10 +5591,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "kitchen/289913",
   "aliexpress/wall clock modern",
-  "pick"
+  "pick",
+  "aliexpress/handheld thermal printer"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5610,17 +5605,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "home",
   "other",
   "other",
   "tech",
   "other",
   "kitchen",
   "home",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "LNGXO Men Women Waterproof Hiking Jackets Sun Protection Windbreaker Camping Climbing Outdoor Rain Coat Unisex Portable Clothes",
   "Carhartt Men's Force Relaxed Fit Midweight Short-Sleeve Pocket T-Shirt",
   "YI 2K 3MP Cameras 2/4Pack Homekit IP Security Protection System with Night Vision for Office/Baby/Nanny/Pet Monitor Wifi CCTV",
   "Luna Star Klee Kids Play Makeup Kit. Gentle and Non-Toxic. Kid-Friendly. Made in USA. (Berry Icing Fairy)",
@@ -5631,7 +5625,8 @@
   "GUESS Carrie Mini Crossbody",
   "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set",
   "9 Inch Large Digital Wall Clock USB Powered TEMP Humidity Week Auto Dimmer DST Table Clock 12/24H Electronic LED Alarm Clock",
-  "Clarks Men's Whiddon Cap"
+  "Clarks Men's Whiddon Cap",
+  "Marklife P15 Thermal Label Printer Mini Handheld Bluetooth Wireless Labeling Machine With Adhesive Label For Price Tags Noink"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5934,6 +5929,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260137037
+ "since_ali": 0,
+ "tg_offset": 260137038
 }
