@@ -174,7 +174,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 25
+  "2026-12-16": 26
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -482,6 +482,7 @@
   "B0H6YCX627": "2026-12-07T20:01:09.670257+00:00",
   "B0H73CC1MD": "2026-11-25T17:01:07.519624+00:00",
   "B0H73XNBPS": "2026-11-17T12:01:22.931802+00:00",
+  "B0H7M19HGT": "2026-12-16T15:46:12.683104+00:00",
   "B0H8FL2PV8": "2026-12-05T16:17:45.428079+00:00",
   "B0H8NJVLC5": "2026-12-06T10:28:28.213903+00:00",
   "B0H94D9G3D": "2026-11-27T13:46:11.165693+00:00",
@@ -936,6 +937,7 @@
   "grace stella award winning": "2026-11-20T07:33:58.796727+00:00",
   "granny says cube storage": "2026-12-01T07:16:09.806657+00:00",
   "guess carrie crossbody": "2026-12-14T16:31:29.219969+00:00",
+  "guess juliet flap": "2026-12-16T15:46:12.683111+00:00",
   "guess loven sneaker": "2026-11-28T16:04:35.411122+00:00",
   "guess renzy sneaker": "2026-12-11T07:30:59.126415+00:00",
   "guess sarai status satchel": "2026-12-08T13:16:08.368618+00:00",
@@ -2485,7 +2487,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 634,
+ "giveaway_last_count": 635,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2981,7 +2983,8 @@
   "1243763263",
   "1927856497",
   "1029187904",
-  "9292538075"
+  "9292538075",
+  "8999552597"
  ],
  "group_idx": 1,
  "group_sent": {
@@ -3001,7 +3004,7 @@
  "last_group_at": "2026-12-16T10:03:58.145366+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T07:49:13.313972+00:00",
- "last_post_at": "2026-12-16T15:31:32.733005+00:00",
+ "last_post_at": "2026-12-16T15:46:12.682706+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3065,7 +3068,7 @@
    "left": 5
   },
   "2026-12-16": {
-   "joined": 32,
+   "joined": 33,
    "left": 3
   }
  },
@@ -4363,14 +4366,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-16-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-16-15",
@@ -4922,6 +4917,7 @@
   "B0H6CYP13B": "2026-12-14T10:31:22.126269+00:00",
   "B0H71RGBQ3": "2026-11-15T17:09:36.677208+00:00",
   "B0H75RQRZD": "2026-11-15T18:45:41.650155+00:00",
+  "B0H793GLP9": "2026-12-16T15:46:12.590391+00:00",
   "B0H85JSPWJ": "2026-11-23T08:01:13.160982+00:00",
   "B0H87K51V4": "2026-11-21T18:31:42.592257+00:00",
   "B0H9VKQLBT": "2026-12-13T18:31:03.009143+00:00",
@@ -5600,8 +5596,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/drawer organizer"
+  "aliexpress/drawer organizer",
+  "pick"
  ],
  "recent_groups": [
   "hi",
@@ -5612,17 +5608,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "home",
   "sport",
   "fashion",
   "kids",
   "kids",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "Reebok Womens Club C Double Revenge Platform Tennis Shoes for Women, Fashion Womens Sneakers",
   "Xiaomi MIJIA Smart Hygrometer Thermometer 2 Bluetooth Wireless Electric Digital Hygrometer Thermograph With Mijia APP Smart Home",
   "Tonies Bluey Audio Toy Figurine 3 Pack Set - Bluey, Bingo, Muffin",
   "Self Cleaning Reusable Double Sided Lint Roller Static Dust Brush Pet Fur Remover For Dog Cat Sofa Carpet Clothes",
@@ -5633,7 +5628,8 @@
   "Carhartt Men's Force Relaxed Fit Midweight Short-Sleeve Pocket T-Shirt",
   "YI 2K 3MP Cameras 2/4Pack Homekit IP Security Protection System with Night Vision for Office/Baby/Nanny/Pet Monitor Wifi CCTV",
   "Luna Star Klee Kids Play Makeup Kit. Gentle and Non-Toxic. Kid-Friendly. Made in USA. (Berry Icing Fairy)",
-  "2-Tier Sliding Pull Out Kitchen Storage Rack PP Drawer Organizer for Under Sink Cabinet Bathroom Countertop Space Saving Basket"
+  "2-Tier Sliding Pull Out Kitchen Storage Rack PP Drawer Organizer for Under Sink Cabinet Bathroom Countertop Space Saving Basket",
+  "GUESS Women's Juliet Mini Flap"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5936,6 +5932,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260137031
+ "since_ali": 1,
+ "tg_offset": 260137032
 }
