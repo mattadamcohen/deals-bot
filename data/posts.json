@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0F3DR5YWF",
-  "title": "Yankee Candle Sugared Cinnamon Apple Scented Candle, 22oz Large Jar",
-  "title_he": "נר יאנקי מסוכר קינמון תפוח נר בריח, 22 oz צנצנת גדולה",
-  "price": "$19.97",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "1,226",
-  "rank": 27,
-  "source": "bestsellers",
-  "message_id": 2678,
-  "image": "https://m.media-amazon.com/images/I/71bef2-4l4L._AC_SL1500_.jpg",
-  "variant": 997,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2678,
-   2679
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/9813e9c1-9878-4223-946c-e9081346daf8/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "home-garden",
-  "category_en": "Home & Kitchen",
-  "category_he": "בית ומטבח",
-  "posted_at": "2026-12-16T07:32:38.132693+00:00"
- },
- {
   "asin": "B0F9SW7V12",
   "title": "Trendy Queen Women's 2 Piece 2026 Fall Fashion Lounge Set with Pockets",
   "title_he": "סט טרקלין אופנה סתיו 2026 אופנתי לנשים עם כיסים",
@@ -1207,5 +1177,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-16T16:31:37.096753+00:00"
+ },
+ {
+  "asin": "ali-1005007012010264",
+  "title": "720 Rotate Metal Magnetic Car Phone Holder Foldable Magsafe Phone Stand Air Vent Magnet Mount GPS Support For All Phones",
+  "title_he": "720 סובב מתכת מגנטי מחזיק טלפון לרכב מתקפל Magsafe מעמד טלפון מעמד אוורור אוורור מגנט הר תמיכה GPS לכל הטלפונים",
+  "price": "$9.92",
+  "was": "$24.37",
+  "discount": "59%",
+  "rating": "93.7%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 2752,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4a1f09401d9648059db8919c81ba5987n.jpg",
+  "variant": 306,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4Efu3zQV2HShHTa9mwGF76i74Mnu8u5iLusiWjsZ27VsxKmrudYgPAh2BASn43HsOxmEldXk8K5LPG1ll4pb3EAhYvYK3ipCTFXwINCWj2b3zYqyGBxmVzdOQXDLOWdQNMHKiK4IHpnoBkFeTs9t4Npx7CAE9oODT5oPsihE41nv8cD5UE1Oi6JLqkbJEvi9NYc4Cwu1OCICMr2Py0FHX5EdQ6oDMgyF47OWl6rDX83OZXPCjEftvXqrQJJ72arp3vdQEpo87ZrJ7ODCnb7yDLkuwomMLfCTjobyh2WInpmaYe0kORyO0Ye85xY74RPOavOGf13IC6Wr01sj71EhCtmfrRSKOzcd9A3LlCojpGJbrHtAzk4BVr8th9aL9I0ATBeS4kf42o8inVhSaCEDSMcHPQw3puEQBU3u6dq5yU6EMwquKCgylKw3S70d6SYobPKxUFFamZ18WP6SmjuQnn0Z66V9QudJp2rWRCae3dGEmgsqdEEUpNeiSXrgOSKsPx7tQ1FbSjWf73dIy8ayKlK04lUKTut79rAJjZREUJnLGaRLSKzKHoI18DS5zXO999R8tMqYLpeKc7omwKDlryDazSXpYwQTQtmpqEZ5M0SkhoWwxreUik6Lb9VdIpgeXV44b0d17gpayec55FPhke9HHMcdU6TTCKb83lPcqmD0OyRNkXU23KDFnFv7cuJWpIPndMo9IdMJeC",
+  "sold": "1,000",
+  "album_ids": [
+   2752,
+   2753
+  ],
+  "coupon": "",
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/2670696494/p/1/e/6/t/10301/4000185826623.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/magsafe stand",
+  "category_en": "Phone & tablet",
+  "category_he": "טלפון וטאבלט",
+  "posted_at": "2026-12-16T16:45:58.292917+00:00"
  }
 ]

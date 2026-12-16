@@ -29,8 +29,7 @@
   "kitchen gadgets": "2026-12-13T08:05:02.051203+00:00",
   "lint remover": "2026-12-16T11:31:14.251325+00:00",
   "magnetic building tiles": "2026-12-13T18:15:53.578220+00:00",
-  "milk frother": "2026-12-12T15:46:06.571521+00:00",
-  "mini projector": "2026-12-12T16:31:00.329607+00:00",
+  "magsafe stand": "2026-12-16T16:45:52.892466+00:00",
   "motion sensor night light": "2026-12-16T09:15:47.297621+00:00",
   "packing cubes travel": "2026-12-13T11:30:53.344481+00:00",
   "pet water fountain": "2026-12-13T16:16:17.237163+00:00",
@@ -178,7 +177,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 27
+  "2026-12-16": 28
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1357,6 +1356,7 @@
   "rice washer strainer bowl": "2026-11-26T17:45:56.827419+00:00",
   "rolling laptop tripod stand": "2026-11-16T16:31:05.157723+00:00",
   "roofpax waterless car wash": "2026-12-06T13:01:09.308418+00:00",
+  "rotate metal magnetic car": "2026-12-16T16:45:58.294996+00:00",
   "router milling groove bracket": "2026-12-08T18:16:55.100741+00:00",
   "safer home flying insect": "2026-11-21T11:30:57.493045+00:00",
   "salon hair dryer w": "2026-11-27T06:15:45.631030+00:00",
@@ -3011,7 +3011,7 @@
  "last_group_at": "2026-12-16T10:03:58.145366+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T07:49:13.313972+00:00",
- "last_post_at": "2026-12-16T16:31:37.098566+00:00",
+ "last_post_at": "2026-12-16T16:45:58.294829+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5061,6 +5061,7 @@
   "ali-1005007010462402": "2026-11-29T13:49:06.749992+00:00",
   "ali-1005007010579208": "2026-11-15T19:15:42.273142+00:00",
   "ali-1005007011535785": "2026-11-19T11:01:21.077597+00:00",
+  "ali-1005007012010264": "2026-12-16T16:45:58.234568+00:00",
   "ali-1005007013974125": "2026-11-28T18:45:49.719728+00:00",
   "ali-1005007016024919": "2026-11-21T07:30:51.873176+00:00",
   "ali-1005007016064809": "2026-12-11T13:46:47.538516+00:00",
@@ -5601,10 +5602,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/drawer organizer",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/magsafe stand"
  ],
  "recent_groups": [
   "hi",
@@ -5615,17 +5616,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "sport",
   "fashion",
   "kids",
   "kids",
   "home",
   "other",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "Tonies Bluey Audio Toy Figurine 3 Pack Set - Bluey, Bingo, Muffin",
   "Self Cleaning Reusable Double Sided Lint Roller Static Dust Brush Pet Fur Remover For Dog Cat Sofa Carpet Clothes",
   "New Balance Men's 574 V3 Sneakers",
   "ESSAGER 65W GaN Charger PD3.0 PPS QC4.0 Fully Compatible for iPhone 17 16 Samsung S26 MacBook Air Huawei Laptop PD Fast Charger",
@@ -5636,7 +5636,8 @@
   "Luna Star Klee Kids Play Makeup Kit. Gentle and Non-Toxic. Kid-Friendly. Made in USA. (Berry Icing Fairy)",
   "2-Tier Sliding Pull Out Kitchen Storage Rack PP Drawer Organizer for Under Sink Cabinet Bathroom Countertop Space Saving Basket",
   "GUESS Women's Juliet Mini Flap",
-  "Cole Haan Men's Grand Atlantic Oxford"
+  "Cole Haan Men's Grand Atlantic Oxford",
+  "720 Rotate Metal Magnetic Car Phone Holder Foldable Magsafe Phone Stand Air Vent Magnet Mount GPS Support For All Phones"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5939,6 +5940,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 0,
  "tg_offset": 260137034
 }
