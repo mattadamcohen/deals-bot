@@ -158,7 +158,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 6
+  "2026-12-16": 7
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -415,6 +415,7 @@
   "B0GMX1SJV9": "2026-12-13T07:31:19.583717+00:00",
   "B0GN4Y9MPY": "2026-11-30T10:01:35.586844+00:00",
   "B0GN56MFGM": "2026-12-03T09:46:10.612163+00:00",
+  "B0GPD4MBQS": "2026-12-16T07:32:38.135504+00:00",
   "B0GR2L13SV": "2026-11-30T12:05:04.311093+00:00",
   "B0GR4GWXVW": "2026-12-12T10:31:57.962465+00:00",
   "B0GR574X4L": "2026-12-08T07:06:18.233706+00:00",
@@ -1591,6 +1592,7 @@
   "y d led h": "2026-11-28T19:31:07.322804+00:00",
   "yamazaki home cable management": "2026-11-29T19:16:19.220101+00:00",
   "yanhama k wet dry": "2026-12-14T18:31:14.760860+00:00",
+  "yankee candle sugared cinnamon": "2026-12-16T07:32:38.135511+00:00",
   "yeoreo ease workout leggings": "2026-11-16T16:01:02.943625+00:00",
   "yeti rambler stainless steel": "2026-12-15T08:34:28.701722+00:00",
   "yhkema noise cancelling headphones": "2026-12-08T10:32:38.036700+00:00",
@@ -2459,7 +2461,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 609,
+ "giveaway_last_count": 608,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2948,7 +2950,7 @@
  "last_group_at": "2026-12-15T17:19:06.817828+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T05:24:40.907680+00:00",
- "last_post_at": "2026-12-16T07:15:52.593042+00:00",
+ "last_post_at": "2026-12-16T07:32:38.135264+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3013,7 +3015,7 @@
   },
   "2026-12-16": {
    "joined": 5,
-   "left": 1
+   "left": 2
   }
  },
  "next_category": 12,
@@ -4258,14 +4260,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-15-22",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-16-8",
    "store": "amazon_focus",
    "url": "focus"
@@ -4651,6 +4645,7 @@
   "B0F3399WNC": "2026-12-10T10:04:23.171820+00:00",
   "B0F3421LBZ": "2026-12-11T14:05:49.156600+00:00",
   "B0F34WYG88": "2026-12-13T10:48:34.837126+00:00",
+  "B0F3DR5YWF": "2026-12-16T07:32:38.113438+00:00",
   "B0F3G4NXW7": "2026-12-01T18:01:47.128176+00:00",
   "B0F3ZT4ZZR": "2026-12-11T10:04:09.921658+00:00",
   "B0F4GSVSHL": "2026-12-15T10:19:25.787792+00:00",
@@ -5467,31 +5462,30 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/rc climbing lizard toy",
   "kitchen/510136",
-  "aliexpress/UGREEN"
+  "aliexpress/UGREEN",
+  "home-garden"
  ],
  "recent_groups": [
-  "toys-and-games",
   "home-garden",
   "fashion",
   "hi",
   "toys-and-games",
-  "kitchen"
+  "kitchen",
+  "home-garden"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "kids",
   "tech",
   "fashion",
   "kids",
   "kitchen",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "IP Camera 6K 9MP HD WiFi Outdoor Camera 8x Zoom Three Lens Dual Screen Home Security PTZ Camera 6MP Video Surveillance ICSee",
   "imarku 10.1 Inch Non Stick Frying Pans, Healthy Hybrid Ceramic Frying Pans",
   "FLEXTAIL X VOLLYC NANO BAG SET - Vacuum Bags with Electric Pump, Vacuum Compression Sealer Bag for Home Clothes Storage, Travel",
   "Carhartt Men's Iconic K288 Logo Sweatshirt",
@@ -5502,7 +5496,8 @@
   "New Balance Men's 574 V3 Sneakers",
   "RC Wall-climbing Gecko Lizard Cockroach Red-eye Lights Electric Remote Control 2.4GHz Animal Car Children's Halloween Toy Gifts",
   "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0",
-  "UGREEN HDD Case 2.5'' SATA to USB 3.0 Hard Drive Enclosure for SSD Disk HDD Box USB C 3.1 Gen 2 Case HD External HDD Enclosure"
+  "UGREEN HDD Case 2.5'' SATA to USB 3.0 Hard Drive Enclosure for SSD Disk HDD Box USB C 3.1 Gen 2 Case HD External HDD Enclosure",
+  "Yankee Candle Sugared Cinnamon Apple Scented Candle, 22oz Large Jar"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5795,6 +5790,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260137002
+ "since_ali": 1,
+ "tg_offset": 260137003
 }
