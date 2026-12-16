@@ -14,7 +14,6 @@
   "car vacuum cleaner": "2026-12-15T14:16:23.277233+00:00",
   "cat toys": "2026-12-12T06:46:00.293626+00:00",
   "dog toys": "2026-12-13T13:16:22.793604+00:00",
-  "espresso accessories": "2026-12-11T20:19:39.736075+00:00",
   "external ssd": "2026-12-12T19:06:12.286530+00:00",
   "fidget toy": "2026-12-15T05:31:07.858298+00:00",
   "gaming headset": "2026-12-14T06:01:01.333797+00:00",
@@ -43,7 +42,7 @@
   "robot vacuum cleaner": "2026-12-13T05:01:30.962867+00:00",
   "shower head high pressure": "2026-12-13T07:05:37.366814+00:00",
   "smart plug wifi": "2026-12-15T06:30:57.217666+00:00",
-  "smart watch": "2026-12-12T05:30:59.125446+00:00",
+  "smart watch": "2026-12-16T05:45:46.955403+00:00",
   "solar garden lights": "2026-12-14T11:31:02.129957+00:00",
   "solar string lights outdoor": "2026-12-13T12:31:32.003699+00:00",
   "squishy set": "2026-12-14T07:45:57.509811+00:00",
@@ -157,7 +156,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 1
+  "2026-12-16": 2
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1187,6 +1186,7 @@
   "new p air blower": "2026-11-18T07:01:06.771354+00:00",
   "new remote control car": "2026-12-03T11:30:58.169180+00:00",
   "new squishy watermelon fidget": "2026-11-21T06:31:24.904936+00:00",
+  "new t-rex pro ht": "2026-12-16T05:45:52.356022+00:00",
   "new v electric go-kart": "2026-11-20T16:01:03.784343+00:00",
   "new video baby monitor": "2026-12-15T05:01:36.345725+00:00",
   "new xiaomi classic business": "2026-12-09T08:31:01.864564+00:00",
@@ -2453,7 +2453,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 607,
+ "giveaway_last_count": 608,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2920,7 +2920,8 @@
   "8097618197",
   "58604125",
   "732160403",
-  "7923535723"
+  "7923535723",
+  "1810135034"
  ],
  "group_idx": 6,
  "group_sent": {
@@ -2940,7 +2941,7 @@
  "last_group_at": "2026-12-15T17:19:06.817828+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T05:24:40.907680+00:00",
- "last_post_at": "2026-12-16T05:24:46.103439+00:00",
+ "last_post_at": "2026-12-16T05:45:52.355737+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3004,7 +3005,7 @@
    "left": 5
   },
   "2026-12-16": {
-   "joined": 3,
+   "joined": 4,
    "left": 1
   }
  },
@@ -5234,6 +5235,7 @@
   "ali-1005010806361746": "2026-12-15T15:15:56.088546+00:00",
   "ali-1005011574489164": "2026-11-23T17:46:19.947172+00:00",
   "ali-1005011587245434": "2026-11-25T11:01:03.546583+00:00",
+  "ali-1005011587248629": "2026-12-16T05:45:52.265740+00:00",
   "ali-1005011587378082": "2026-12-12T05:31:02.911891+00:00",
   "ali-1005011590480079": "2026-12-03T06:01:34.618761+00:00",
   "ali-1005011594844647": "2026-12-03T16:01:57.050839+00:00",
@@ -5463,10 +5465,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/Essager",
   "pick",
-  "toys-and-games/166164011"
+  "toys-and-games/166164011",
+  "aliexpress/smart watch"
  ],
  "recent_groups": [
   "fashion",
@@ -5477,17 +5479,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "other",
   "home",
   "other",
   "tech",
   "fashion",
-  "kids"
+  "kids",
+  "tech"
  ],
  "recent_titles": [
-  "Rechargeable Wireless Handheld Car Vacuum Cleaner Strong Suction Wet Dry Dual Use Mini Portable Auto Household Vacuum Cleaner",
   "Wifi/Zigbee Noise Decibel Meter Tuya Sound Level Sensor Environmental Noise Detector Tester Smart Life APP Home Automation Scene",
   "Champion Men's Powerblend Pullover Hoodie",
   "Original Iron Man Helmet Mask 9 Styles War Machine MK16 MK42 MK85 Tony Stark DIY Toys Model Action Figure Assembled Gift",
@@ -5498,7 +5499,8 @@
   "Carhartt Men's Iconic K288 Logo Sweatshirt",
   "Essager Gravity Car Phone Holder Air Vent Clip Mount Mobile Cell Phone Stand In Car GPS Support For iPhone 14 13 12 Pro Xiaomi",
   "Wrangler Authentics Women's Stretch Denim Jacket",
-  "Tic-Tac-Toe Bolt Game, 4-in-1 Handheld Puzzle Games Console, Electronic Tic-Tac-Toe Game for Educational and Memory Growth, Portable Travel Games for Car Ride, Board Games for Kids and Adults (Cyan)"
+  "Tic-Tac-Toe Bolt Game, 4-in-1 Handheld Puzzle Games Console, Electronic Tic-Tac-Toe Game for Educational and Memory Growth, Portable Travel Games for Car Ride, Board Games for Kids and Adults (Cyan)",
+  "New T-Rex3 Pro/HT33 1100mAh Battery Smart Watch GPS path 5ATM Waterproof Sports Run tracker Outdoors Compass Military Smartwatch"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5791,6 +5793,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
- "tg_offset": 260137000
+ "since_ali": 0,
+ "tg_offset": 260137001
 }
