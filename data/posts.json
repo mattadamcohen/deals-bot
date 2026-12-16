@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0CLQY7B6D",
-  "title": "Columbia Men's Ascender Softshell Jacket",
-  "title_he": "Columbia ג׳קט סופטשל לגברים",
-  "price": "$66.50",
-  "was": "$125.00",
-  "discount": "47%",
-  "rating": "4.7",
-  "reviews": "1,846",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2632,
-  "image": "https://m.media-amazon.com/images/I/61trWp7GqWL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0CLQY7B6D?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2632,
-   2633,
-   2634
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/2575df7c-3125-4cf1-adc0-f1a70b070b89/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Limited time sale: fashion",
-  "category_he": "מבצע גדול לזמן מוגבל: ביגוד והנעלה",
-  "posted_at": "2026-12-15T16:31:44.325166+00:00"
- },
- {
   "asin": "B0FXMXGRNK",
   "title": "Under Armour Adult Unisex Lockdown 8 Basketball Shoe",
   "title_he": "Under Armour נעלי כדורסל Lockdown 8",
@@ -1205,5 +1174,35 @@
   "category_en": "Night lights",
   "category_he": "מנורות לילה",
   "posted_at": "2026-12-16T09:15:50.128249+00:00"
+ },
+ {
+  "asin": "B093QKC5KL",
+  "title": "New Balance Women's 574 Core Sneaker",
+  "title_he": "נעלי ספורט 574 Core לנשים של ניו באלאנס",
+  "price": "$74.95",
+  "was": "$99.99",
+  "discount": "25%",
+  "rating": "4.5",
+  "reviews": "13,671",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2694,
+  "image": "https://m.media-amazon.com/images/I/61XsXKmBdEL._AC_SL1500_.jpg",
+  "variant": 536,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2694,
+   2695
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/2bd59a76-6c6c-4948-9b52-d46bcee8c6ea/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-16T09:31:16.349285+00:00"
  }
 ]

@@ -160,7 +160,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 11
+  "2026-12-16": 12
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -407,7 +407,7 @@
   "B0GHMMYZWC": "2026-11-30T11:01:09.657167+00:00",
   "B0GHMZXX8Y": "2026-11-21T16:01:21.299090+00:00",
   "B0GHPG83YK": "2026-12-04T12:31:20.820532+00:00",
-  "B0GJ4TNZ7P": "2026-12-13T08:46:21.623209+00:00",
+  "B0GJ4TNZ7P": "2026-12-16T09:31:16.351682+00:00",
   "B0GJPGGQVS": "2026-12-01T08:15:54.893494+00:00",
   "B0GK125F3B": "2026-11-21T09:34:00.657935+00:00",
   "B0GK8GWZ86": "2026-11-18T05:34:41.618296+00:00",
@@ -1169,7 +1169,7 @@
   "nerf elite shockwave": "2026-12-13T09:15:54.386286+00:00",
   "netac ssd nvme m": "2026-11-16T11:01:01.700334+00:00",
   "new balance": "2026-12-13T19:30:52.166860+00:00",
-  "new balance core sneaker": "2026-12-14T13:46:20.692812+00:00",
+  "new balance core sneaker": "2026-12-16T09:31:16.351688+00:00",
   "new balance fresh foam": "2026-12-13T07:31:19.583721+00:00",
   "new balance sneaker": "2026-12-15T10:19:26.136079+00:00",
   "new balance unisex sneaker": "2026-12-10T10:04:23.273059+00:00",
@@ -2460,7 +2460,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 613,
+ "giveaway_last_count": 614,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2934,7 +2934,8 @@
   "9276244396",
   "941422571",
   "717589959",
-  "6927891533"
+  "6927891533",
+  "712931401"
  ],
  "group_idx": 6,
  "group_sent": {
@@ -2954,7 +2955,7 @@
  "last_group_at": "2026-12-15T17:19:06.817828+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T07:49:13.313972+00:00",
- "last_post_at": "2026-12-16T09:15:50.130617+00:00",
+ "last_post_at": "2026-12-16T09:31:16.351306+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3018,7 +3019,7 @@
    "left": 5
   },
   "2026-12-16": {
-   "joined": 10,
+   "joined": 11,
    "left": 2
   }
  },
@@ -4253,22 +4254,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-16-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-16-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-16-11",
@@ -4280,6 +4265,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-16-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-16-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4444,6 +4437,7 @@
   "B093QHHV2C": "2026-12-13T08:46:21.435606+00:00",
   "B093QJJLQ4": "2026-12-14T13:46:20.674036+00:00",
   "B093QJS2PG": "2026-11-27T05:19:00.836063+00:00",
+  "B093QKC5KL": "2026-12-16T09:31:16.299145+00:00",
   "B093QL739B": "2026-12-05T16:06:44.853058+00:00",
   "B093QMCXMM": "2026-12-16T06:16:11.067964+00:00",
   "B094S5TXLL": "2026-12-15T17:01:09.893568+00:00",
@@ -5476,10 +5470,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "fashion/1040660",
   "aliexpress/tv backlight led sync",
   "pick",
-  "aliexpress/motion sensor night light"
+  "aliexpress/motion sensor night light",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -5490,17 +5484,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "kitchen",
   "tech",
   "home",
   "fashion",
   "tech",
   "other",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "Wrangler Authentics Women's Stretch Denim Jacket",
   "Tic-Tac-Toe Bolt Game, 4-in-1 Handheld Puzzle Games Console, Electronic Tic-Tac-Toe Game for Educational and Memory Growth, Portable Travel Games for Car Ride, Board Games for Kids and Adults (Cyan)",
   "New T-Rex3 Pro/HT33 1100mAh Battery Smart Watch GPS path 5ATM Waterproof Sports Run tracker Outdoors Compass Military Smartwatch",
   "New Balance Men's 574 V3 Sneakers",
@@ -5511,7 +5504,8 @@
   "Trendy Queen Women's 2 Piece 2026 Fall Fashion Lounge Set with Pockets",
   "USB RGBIC Neon Rope Light WS2812 Flexible LED Tape Bluetooth Remote Control Music Sync Waterproof Holiday Party Atmosphere Lamp",
   "YMI Izmir Magnetic Travel Backgammon Set, 9 in",
-  "10/20/30/40/50cm 3 in 1 Under Cabinet Lights LED Motion Sensor Light for Cupboard Bedroom Wardrobe Closet Indoor Night Light"
+  "10/20/30/40/50cm 3 in 1 Under Cabinet Lights LED Motion Sensor Light for Cupboard Bedroom Wardrobe Closet Indoor Night Light",
+  "New Balance Women's 574 Core Sneaker"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5804,6 +5798,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260137008
+ "since_ali": 1,
+ "tg_offset": 260137009
 }
