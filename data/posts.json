@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0GRJNG8PD",
-  "title": "Karl Lagerfeld Men's Galvian Lace-Up Sneaker",
-  "title_he": "Karl Lagerfeld סניקרס Galvian לגברים",
-  "price": "$56.52",
-  "was": "$145.00",
-  "discount": "61%",
-  "rating": "4.6",
-  "reviews": "40",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2636,
-  "image": "https://m.media-amazon.com/images/I/717HIuucmFL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0GRJNG8PD?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2636,
-   2637,
-   2638
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/ab200a8a-c90b-4f3c-91dc-f999c9d81704.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Karl Lagerfeld men",
-  "category_he": "Karl Lagerfeld לגברים, עד 61% הנחה",
-  "posted_at": "2026-12-15T17:01:09.891398+00:00"
- },
- {
   "asin": "B094S5TXLL",
   "title": "KARL LAGERFELD Men's Kocktail Karl Short Sleeve Crew Neck T-Shirt",
   "title_he": "Karl Lagerfeld טי שירט Kocktail Karl לגברים",
@@ -1208,5 +1177,35 @@
   "category_en": "Men's jackets",
   "category_he": "3 ג'קטים של מותגים לגברים",
   "posted_at": "2026-12-16T10:03:58.142097+00:00"
+ },
+ {
+  "asin": "B0971NTY4Q",
+  "title": "Reebok Womens Club C Double Revenge Platform Tennis Shoes for Women, Fashion Womens Sneakers",
+  "title_he": "Reebok Womens Club C Double Revenge Platform נעלי טניס לנשים, נעלי ספורט אופנה לנשים",
+  "price": "$73.11",
+  "was": "",
+  "discount": "",
+  "rating": "4.5",
+  "reviews": "2,054",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2699,
+  "image": "https://m.media-amazon.com/images/I/71NQC8hf-XL._AC_SL1500_.jpg",
+  "variant": 403,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2699,
+   2700
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/cb5ff5ce-ca28-45a0-94cb-f9e8c6113b4a/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-16T10:31:00.529163+00:00"
  }
 ]
