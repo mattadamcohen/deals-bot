@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0GP9T37P2",
-  "title": "Tonies Bluey Audio Toy Figurine 3 Pack Set - Bluey, Bingo, Muffin",
-  "title_he": "Tonies Bluey Audio Toy Figurine 3 מארז סט - Bluey, בינגו, מאפין",
-  "price": "$49.94",
-  "was": "$59.99",
-  "discount": "17%",
-  "rating": "4.8",
-  "reviews": "229",
-  "rank": 25,
-  "source": "bestsellers",
-  "message_id": 2705,
-  "image": "https://m.media-amazon.com/images/I/713HpEmcrRL._AC_SL1500_.jpg",
-  "variant": 963,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2705,
-   2706
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/35e56a66-864b-4192-b15e-0550045af0f4/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "toys-and-games/166164011",
-  "category_en": "Kids' Electronics",
-  "category_he": "אלקטרוניקה לילדים",
-  "posted_at": "2026-12-16T11:16:37.264307+00:00"
- },
- {
   "asin": "ali-1005012986804011",
   "title": "Self Cleaning Reusable Double Sided Lint Roller Static Dust Brush Pet Fur Remover For Dog Cat Sofa Carpet Clothes",
   "title_he": "ניקוי עצמי לשימוש חוזר דו צדדי רולר אבק מברשת אבק סטטי מסיר פרווה לחיות מחמד לכלב חתול ספה בגדי שטיח",
@@ -1204,5 +1174,35 @@
   "category_en": "Kitchen",
   "category_he": "מטבח",
   "posted_at": "2026-12-16T20:16:03.429611+00:00"
+ },
+ {
+  "asin": "B0D4F71WQC",
+  "title": "USB C to Garmin Watch Charger Cable Adapter 4-Pack,Type-C Garmin Charging Cord Adapt for Fenix 9 8 7 6 Pro Solar,Vivoactive 6 5 4S,Venu 3 3S SQ,Forerunner 165/55/970/965/265,Tactix,Instinct 3,Epix 2",
+  "title_he": "מתאם כבל מטען USB C ל-Garmin Watch 4-Pack, Type-C כבל טעינה של Garmin Adapt for Fenix ​​9 8 7 6 Pro Solar, Vivoactive 6 5 4S, Venu…",
+  "price": "$9.99",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "2,984",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2777,
+  "image": "https://m.media-amazon.com/images/I/61s6TCBVDmL._AC_SL1500_.jpg",
+  "variant": 155,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2777,
+   2778
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/b438189c-c1f5-4762-988c-6c4b67c48eee/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-16T20:31:24.042434+00:00"
  }
 ]

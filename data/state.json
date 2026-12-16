@@ -180,7 +180,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 37
+  "2026-12-16": 38
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -503,6 +503,7 @@
   "B0HD6SQC54": "2026-11-27T14:16:00.485961+00:00",
   "B0HDG61T4D": "2026-11-27T11:45:50.956871+00:00",
   "B0HDN68GV9": "2026-11-27T10:30:55.363914+00:00",
+  "B0HDR7FLFR": "2026-12-16T20:31:24.045058+00:00",
   "B0HDRBYDS4": "2026-12-06T06:01:29.504365+00:00",
   "B0HDYQXT81": "2026-11-23T08:15:54.292655+00:00",
   "B0HFK98KBK": "2026-11-23T08:31:07.196747+00:00",
@@ -1547,6 +1548,7 @@
   "under armour unisex lockdown": "2026-12-15T16:31:44.363920+00:00",
   "under cabinet lights led": "2026-12-16T09:15:50.130902+00:00",
   "uno pokemon board game": "2026-11-19T17:30:51.560155+00:00",
+  "usb c to garmin": "2026-12-16T20:31:24.045064+00:00",
   "usb external hdd case": "2026-12-12T19:06:15.582591+00:00",
   "usb pc led strip": "2026-12-11T18:46:04.009028+00:00",
   "usb rechargeable led flashlight": "2026-11-29T12:00:55.785651+00:00",
@@ -3011,7 +3013,7 @@
  "last_group_at": "2026-12-16T17:04:15.739778+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T18:05:07.889363+00:00",
- "last_post_at": "2026-12-16T20:16:03.431759+00:00",
+ "last_post_at": "2026-12-16T20:31:24.044743+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4348,14 +4350,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-16-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-16-21",
@@ -4702,6 +4696,7 @@
   "B0D3M316PC": "2026-12-09T07:46:01.993212+00:00",
   "B0D4215HCX": "2026-11-26T11:01:02.567115+00:00",
   "B0D45BS8XH": "2026-12-16T17:04:15.506370+00:00",
+  "B0D4F71WQC": "2026-12-16T20:31:23.989554+00:00",
   "B0D4Y9BRZ2": "2026-12-16T19:00:58.083461+00:00",
   "B0D53WJ81G": "2026-12-15T16:31:44.363931+00:00",
   "B0D5N9K63N": "2026-12-10T20:16:20.364755+00:00",
@@ -5599,10 +5594,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/handheld thermal printer",
   "pick",
-  "aliexpress/glass food storage containers"
+  "aliexpress/glass food storage containers",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5613,17 +5608,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "kitchen",
   "home",
   "other",
   "tech",
   "fashion",
-  "kitchen"
+  "kitchen",
+  "tech"
  ],
  "recent_titles": [
-  "Luna Star Klee Kids Play Makeup Kit. Gentle and Non-Toxic. Kid-Friendly. Made in USA. (Berry Icing Fairy)",
   "2-Tier Sliding Pull Out Kitchen Storage Rack PP Drawer Organizer for Under Sink Cabinet Bathroom Countertop Space Saving Basket",
   "GUESS Women's Juliet Mini Flap",
   "Cole Haan Men's Grand Atlantic Oxford",
@@ -5634,7 +5628,8 @@
   "Clarks Men's Whiddon Cap",
   "Marklife P15 Thermal Label Printer Mini Handheld Bluetooth Wireless Labeling Machine With Adhesive Label For Price Tags Noink",
   "GUESS Samantha Logo Shoulder Bag",
-  "1pack Coffee Bean Storage Container Airtight Lid Sealed with Press-Down Vacuum Glass Coffee Canister,Food Storage,Coffee,Tea"
+  "1pack Coffee Bean Storage Container Airtight Lid Sealed with Press-Down Vacuum Glass Coffee Canister,Food Storage,Coffee,Tea",
+  "USB C to Garmin Watch Charger Cable Adapter 4-Pack,Type-C Garmin Charging Cord Adapt for Fenix 9 8 7 6 Pro Solar,Vivoactive 6 5 4S,Venu 3 3S SQ,Forerunner 165/55/970/965/265,Tactix,Instinct 3,Epix 2"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5937,6 +5932,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137039
 }
