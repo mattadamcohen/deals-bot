@@ -159,7 +159,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 9
+  "2026-12-16": 10
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -211,7 +211,7 @@
   "B09XGKJV3R": "2026-12-10T05:16:11.017536+00:00",
   "B09ZL9LQ9L": "2026-11-16T08:30:50.657512+00:00",
   "B0B9WN3PFY": "2026-11-24T09:19:41.368315+00:00",
-  "B0B9XB3TQS": "2026-12-05T17:15:54.916458+00:00",
+  "B0B9XB3TQS": "2026-12-16T08:31:17.439347+00:00",
   "B0BDBJ69RG": "2026-12-07T09:46:32.400003+00:00",
   "B0BGT8RYVC": "2026-11-24T10:01:08.455485+00:00",
   "B0BLXPNPQV": "2026-11-23T07:46:01.761914+00:00",
@@ -1595,6 +1595,7 @@
   "yi k mp cameras": "2026-12-08T14:06:15.405432+00:00",
   "ykywbike cycling bib shorts": "2026-11-26T13:16:58.887722+00:00",
   "ymi bozcaada magnetic travel": "2026-12-05T17:15:54.916466+00:00",
+  "ymi izmir magnetic travel": "2026-12-16T08:31:17.439353+00:00",
   "yofidra bar brushless high": "2026-12-09T16:01:22.077811+00:00",
   "yofidra bar high pressure": "2026-12-04T08:30:59.009873+00:00",
   "yofidra brushless electric hammer": "2026-12-12T13:16:50.843164+00:00",
@@ -2457,7 +2458,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 610,
+ "giveaway_last_count": 612,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2928,7 +2929,9 @@
   "1810135034",
   "582482903",
   "6490859468",
-  "9276244396"
+  "9276244396",
+  "941422571",
+  "717589959"
  ],
  "group_idx": 6,
  "group_sent": {
@@ -2948,7 +2951,7 @@
  "last_group_at": "2026-12-15T17:19:06.817828+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T07:49:13.313972+00:00",
- "last_post_at": "2026-12-16T08:16:01.915488+00:00",
+ "last_post_at": "2026-12-16T08:31:17.438965+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3012,7 +3015,7 @@
    "left": 5
   },
   "2026-12-16": {
-   "joined": 7,
+   "joined": 9,
    "left": 2
   }
  },
@@ -4202,15 +4205,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B0B9X3P724",
-   "not_before": "2026-12-16T08:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1216-B0B9X3P724",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0B9X3P724"
-  },
-  {
-   "alt": [],
    "id": "B0DFVRRGVQ",
    "not_before": "2026-12-16T14:30:00+00:00",
    "over_cap_ok": true,
@@ -4493,6 +4487,7 @@
   "B0B8B64PGC": "2026-12-04T07:31:07.748811+00:00",
   "B0B9BLJSJR": "2026-12-08T12:02:43.613657+00:00",
   "B0B9HPYZJH": "2026-11-24T14:45:49.589259+00:00",
+  "B0B9X3P724": "2026-12-16T08:31:17.376900+00:00",
   "B0BFP4VZCP": "2026-11-25T09:34:09.588963+00:00",
   "B0BG6GWWVY": "2026-12-10T19:31:31.273649+00:00",
   "B0BGWYD9KC": "2026-11-14T12:25:03.919624+00:00",
@@ -5469,10 +5464,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/UGREEN",
   "home-garden",
   "fashion/1040660",
-  "aliexpress/tv backlight led sync"
+  "aliexpress/tv backlight led sync",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -5483,17 +5478,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "kids",
   "kitchen",
   "tech",
   "home",
   "fashion",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Carhartt Men's Iconic K288 Logo Sweatshirt",
   "Essager Gravity Car Phone Holder Air Vent Clip Mount Mobile Cell Phone Stand In Car GPS Support For iPhone 14 13 12 Pro Xiaomi",
   "Wrangler Authentics Women's Stretch Denim Jacket",
   "Tic-Tac-Toe Bolt Game, 4-in-1 Handheld Puzzle Games Console, Electronic Tic-Tac-Toe Game for Educational and Memory Growth, Portable Travel Games for Car Ride, Board Games for Kids and Adults (Cyan)",
@@ -5504,7 +5498,8 @@
   "UGREEN HDD Case 2.5'' SATA to USB 3.0 Hard Drive Enclosure for SSD Disk HDD Box USB C 3.1 Gen 2 Case HD External HDD Enclosure",
   "Yankee Candle Sugared Cinnamon Apple Scented Candle, 22oz Large Jar",
   "Trendy Queen Women's 2 Piece 2026 Fall Fashion Lounge Set with Pockets",
-  "USB RGBIC Neon Rope Light WS2812 Flexible LED Tape Bluetooth Remote Control Music Sync Waterproof Holiday Party Atmosphere Lamp"
+  "USB RGBIC Neon Rope Light WS2812 Flexible LED Tape Bluetooth Remote Control Music Sync Waterproof Holiday Party Atmosphere Lamp",
+  "YMI Izmir Magnetic Travel Backgammon Set, 9 in"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5797,6 +5792,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260137005
+ "since_ali": 1,
+ "tg_offset": 260137007
 }
