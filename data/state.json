@@ -170,7 +170,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 23
+  "2026-12-16": 24
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -253,6 +253,7 @@
   "B0CH1CY8RK": "2026-12-08T06:05:55.444412+00:00",
   "B0CHN6XY9C": "2026-12-10T19:31:31.341087+00:00",
   "B0CHX77XKK": "2026-11-29T09:19:04.751519+00:00",
+  "B0CJQPVZ51": "2026-12-16T14:46:08.361098+00:00",
   "B0CKDJSCCR": "2026-12-07T09:31:20.280399+00:00",
   "B0CL9KDMYD": "2026-11-24T12:02:22.390815+00:00",
   "B0CLGS21T3": "2026-12-02T09:49:13.367010+00:00",
@@ -1097,6 +1098,7 @@
   "low-power wifi video doorbell": "2026-11-21T05:31:25.483514+00:00",
   "ls of new airflow": "2026-12-01T15:31:13.406371+00:00",
   "lubluelu v w hot": "2026-11-23T10:01:23.251585+00:00",
+  "luna star klee play": "2026-12-16T14:46:08.361103+00:00",
   "luncheon meat egg cutter": "2026-11-28T17:45:50.940133+00:00",
   "luxe color changing foundation": "2026-11-30T12:05:04.311102+00:00",
   "m led fairy string": "2026-11-28T19:00:56.429181+00:00",
@@ -2478,7 +2480,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 632,
+ "giveaway_last_count": 631,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2991,7 +2993,7 @@
  "last_group_at": "2026-12-16T10:03:58.145366+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T07:49:13.313972+00:00",
- "last_post_at": "2026-12-16T14:32:00.229602+00:00",
+ "last_post_at": "2026-12-16T14:46:08.360716+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3056,7 +3058,7 @@
   },
   "2026-12-16": {
    "joined": 29,
-   "left": 2
+   "left": 3
   }
  },
  "next_category": 12,
@@ -4245,15 +4247,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B0DFVRRGVQ",
-   "not_before": "2026-12-16T14:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1216-B0DFVRRGVQ",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0DFVRRGVQ"
-  },
-  {
-   "alt": [],
    "id": "B0C9SS98LM",
    "not_before": "2026-12-16T16:30:00+00:00",
    "over_cap_ok": true,
@@ -4719,6 +4712,7 @@
   "B0DDZN76T9": "2026-11-17T15:04:45.276241+00:00",
   "B0DF472VMZ": "2026-12-10T08:34:35.826475+00:00",
   "B0DFQ499XV": "2026-12-02T09:32:02.230323+00:00",
+  "B0DFVRRGVQ": "2026-12-16T14:46:08.211793+00:00",
   "B0DGB3TTQP": "2026-12-16T10:03:58.100080+00:00",
   "B0DGPSZVW3": "2026-11-21T12:30:52.946948+00:00",
   "B0DHCZXX2V": "2026-12-16T05:24:46.079723+00:00",
@@ -5587,7 +5581,7 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/adhesive hooks",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -5601,17 +5595,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kids",
   "home",
   "fashion",
   "tech",
   "home",
   "sport",
   "fashion",
+  "kids",
   "kids"
  ],
  "recent_titles": [
-  "10/20/30/40/50cm 3 in 1 Under Cabinet Lights LED Motion Sensor Light for Cupboard Bedroom Wardrobe Closet Indoor Night Light",
   "New Balance Women's 574 Core Sneaker",
   "Reebok Womens Club C Double Revenge Platform Tennis Shoes for Women, Fashion Womens Sneakers",
   "Xiaomi MIJIA Smart Hygrometer Thermometer 2 Bluetooth Wireless Electric Digital Hygrometer Thermograph With Mijia APP Smart Home",
@@ -5622,7 +5615,8 @@
   "10/20/30/40/50/60Pcs Non-Punching Adhesive Hook Plastic Hook Non-Marking Strong Horn Hook Hook Hook",
   "LNGXO Men Women Waterproof Hiking Jackets Sun Protection Windbreaker Camping Climbing Outdoor Rain Coat Unisex Portable Clothes",
   "Carhartt Men's Force Relaxed Fit Midweight Short-Sleeve Pocket T-Shirt",
-  "YI 2K 3MP Cameras 2/4Pack Homekit IP Security Protection System with Night Vision for Office/Baby/Nanny/Pet Monitor Wifi CCTV"
+  "YI 2K 3MP Cameras 2/4Pack Homekit IP Security Protection System with Night Vision for Office/Baby/Nanny/Pet Monitor Wifi CCTV",
+  "Luna Star Klee Kids Play Makeup Kit. Gentle and Non-Toxic. Kid-Friendly. Made in USA. (Berry Icing Fairy)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5925,6 +5919,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260137027
+ "since_ali": 2,
+ "tg_offset": 260137028
 }
