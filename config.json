@@ -6344,7 +6344,7 @@
       "sid": "camp-qrooper",
       "asin": "qrooper",
       "link": "",
-      "hours": [9],
+      "every_days": 3, "hours": [9],
       "from": "2026-12-13T08:20:05+00:00",
       "until": "2027-01-31",
       "video": true,
