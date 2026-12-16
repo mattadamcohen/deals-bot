@@ -1,12 +1,12 @@
 {
  "ali_query_used": {
   "Essager": "2026-12-15T19:20:00.476580+00:00",
+  "Mijia": "2026-12-16T10:46:15.524676+00:00",
   "QOOVI": "2026-12-14T08:30:51.185021+00:00",
   "UGREEN": "2026-12-16T07:15:48.135665+00:00",
   "adhesive hooks": "2026-12-12T11:30:54.183759+00:00",
   "air fryer accessories": "2026-12-13T11:00:58.277452+00:00",
   "baby monitor camera": "2026-12-15T05:01:16.394734+00:00",
-  "backpack": "2026-12-12T09:45:52.853334+00:00",
   "bag sealing clips": "2026-12-14T19:45:52.306774+00:00",
   "board game family": "2026-12-14T16:46:30.585429+00:00",
   "camping lantern": "2026-12-13T14:17:00.309113+00:00",
@@ -20,7 +20,6 @@
   "gaming mouse wireless": "2026-12-13T19:45:57.780261+00:00",
   "gift for women": "2026-12-14T20:31:08.316964+00:00",
   "gift set for men": "2026-12-15T15:15:53.164904+00:00",
-  "kids camera": "2026-12-12T10:46:12.390931+00:00",
   "kids headphones": "2026-12-14T13:01:42.693992+00:00",
   "kids night light": "2026-12-14T06:45:45.031341+00:00",
   "kids school backpack": "2026-12-14T18:46:01.192948+00:00",
@@ -160,7 +159,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 14
+  "2026-12-16": 15
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1576,6 +1575,7 @@
   "x big foot hst": "2026-12-10T16:01:04.376202+00:00",
   "xiaomi air fryer essential": "2026-12-01T14:01:02.411816+00:00",
   "xiaomi mijia automatic soap": "2026-11-21T10:01:04.487802+00:00",
+  "xiaomi mijia smart hygrometer": "2026-12-16T10:46:20.305097+00:00",
   "xiaomi mijia smart jump": "2026-11-20T06:30:51.416653+00:00",
   "xiaomi mijia wireless car": "2026-12-02T07:31:07.507704+00:00",
   "xiaomi new electric rechargeable": "2026-11-22T20:45:46.321561+00:00",
@@ -2462,7 +2462,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 617,
+ "giveaway_last_count": 618,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2940,7 +2940,8 @@
   "712931401",
   "6740183977",
   "1006994201",
-  "571663746"
+  "571663746",
+  "763704398"
  ],
  "group_idx": 1,
  "group_sent": {
@@ -2960,7 +2961,7 @@
  "last_group_at": "2026-12-16T10:03:58.145366+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T07:49:13.313972+00:00",
- "last_post_at": "2026-12-16T10:31:00.531148+00:00",
+ "last_post_at": "2026-12-16T10:46:20.304871+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3024,7 +3025,7 @@
    "left": 5
   },
   "2026-12-16": {
-   "joined": 14,
+   "joined": 15,
    "left": 2
   }
  },
@@ -4950,6 +4951,7 @@
   "ali-1005007039765295": "2026-11-20T09:01:03.629317+00:00",
   "ali-1005007043908778": "2026-11-23T16:01:20.777237+00:00",
   "ali-1005007097101468": "2026-12-16T09:15:50.093425+00:00",
+  "ali-1005007129005679": "2026-12-16T10:46:20.264057+00:00",
   "ali-1005007129112933": "2026-12-12T20:16:01.090968+00:00",
   "ali-1005007129340508": "2026-11-27T17:45:59.402381+00:00",
   "ali-1005007129528141": "2026-11-25T18:45:55.513842+00:00",
@@ -5477,10 +5479,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/motion sensor night light",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/Mijia"
  ],
  "recent_groups": [
   "fashion",
@@ -5491,17 +5493,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "fashion",
   "tech",
   "other",
   "home",
   "other",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "New T-Rex3 Pro/HT33 1100mAh Battery Smart Watch GPS path 5ATM Waterproof Sports Run tracker Outdoors Compass Military Smartwatch",
   "New Balance Men's 574 V3 Sneakers",
   "RC Wall-climbing Gecko Lizard Cockroach Red-eye Lights Electric Remote Control 2.4GHz Animal Car Children's Halloween Toy Gifts",
   "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0",
@@ -5512,7 +5513,8 @@
   "YMI Izmir Magnetic Travel Backgammon Set, 9 in",
   "10/20/30/40/50cm 3 in 1 Under Cabinet Lights LED Motion Sensor Light for Cupboard Bedroom Wardrobe Closet Indoor Night Light",
   "New Balance Women's 574 Core Sneaker",
-  "Reebok Womens Club C Double Revenge Platform Tennis Shoes for Women, Fashion Womens Sneakers"
+  "Reebok Womens Club C Double Revenge Platform Tennis Shoes for Women, Fashion Womens Sneakers",
+  "Xiaomi MIJIA Smart Hygrometer Thermometer 2 Bluetooth Wireless Electric Digital Hygrometer Thermograph With Mijia APP Smart Home"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5805,6 +5807,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
- "tg_offset": 260137012
+ "since_ali": 0,
+ "tg_offset": 260137013
 }
