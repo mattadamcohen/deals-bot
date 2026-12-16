@@ -30,10 +30,10 @@
   "magnetic building tiles": "2026-12-13T18:15:53.578220+00:00",
   "milk frother": "2026-12-12T15:46:06.571521+00:00",
   "mini projector": "2026-12-12T16:31:00.329607+00:00",
+  "motion sensor night light": "2026-12-16T09:15:47.297621+00:00",
   "packing cubes travel": "2026-12-13T11:30:53.344481+00:00",
   "pet water fountain": "2026-12-13T16:16:17.237163+00:00",
   "phone holder car": "2026-12-13T09:49:27.411912+00:00",
-  "plush toy": "2026-12-12T08:45:56.784436+00:00",
   "portable fan": "2026-12-12T20:15:54.171038+00:00",
   "ps5 accessories": "2026-12-13T15:15:47.416378+00:00",
   "rc climbing lizard toy": "2026-12-16T06:31:06.401787+00:00",
@@ -160,7 +160,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 10
+  "2026-12-16": 11
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1516,6 +1516,7 @@
   "under armour tech short-sleeve": "2026-11-30T10:01:35.586851+00:00",
   "under armour tech textured": "2026-11-30T07:30:54.520143+00:00",
   "under armour unisex lockdown": "2026-12-15T16:31:44.363920+00:00",
+  "under cabinet lights led": "2026-12-16T09:15:50.130902+00:00",
   "uno pokemon board game": "2026-11-19T17:30:51.560155+00:00",
   "usb external hdd case": "2026-12-12T19:06:15.582591+00:00",
   "usb pc led strip": "2026-12-11T18:46:04.009028+00:00",
@@ -1618,11 +1619,10 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-14-16",
-  "focus-kitchen-and-home-2026-12-14-21",
   "focus-kitchen-and-home-2026-12-15-11",
   "focus-kitchen-and-home-2026-12-15-16",
   "focus-kitchen-and-home-2026-12-15-21",
+  "focus-kitchen-and-home-2026-12-16-11",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1677,7 +1677,8 @@
   "focus-men-s-brand-fashion-2026-12-15-11",
   "focus-men-s-brand-fashion-2026-12-15-12",
   "focus-men-s-brand-fashion-2026-12-15-18",
-  "focus-men-s-brand-fashion-2026-12-15-21"
+  "focus-men-s-brand-fashion-2026-12-15-21",
+  "focus-men-s-brand-fashion-2026-12-16-11"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2459,7 +2460,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 612,
+ "giveaway_last_count": 613,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2932,7 +2933,8 @@
   "6490859468",
   "9276244396",
   "941422571",
-  "717589959"
+  "717589959",
+  "6927891533"
  ],
  "group_idx": 6,
  "group_sent": {
@@ -2952,7 +2954,7 @@
  "last_group_at": "2026-12-15T17:19:06.817828+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T07:49:13.313972+00:00",
- "last_post_at": "2026-12-16T09:01:07.949299+00:00",
+ "last_post_at": "2026-12-16T09:15:50.130617+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3016,7 +3018,7 @@
    "left": 5
   },
   "2026-12-16": {
-   "joined": 9,
+   "joined": 10,
    "left": 2
   }
  },
@@ -4251,9 +4253,9 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-16-8",
+   "sid": "focus-2026-12-16-11",
    "store": "amazon_focus",
    "url": "focus"
   },
@@ -4261,15 +4263,23 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-16-9",
+   "sid": "focus-brand-fashion-2026-12-16-11",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "Men's brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-16-10",
+   "sid": "focus-men-s-brand-fashion-2026-12-16-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-16-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4938,6 +4948,7 @@
   "ali-1005007038898033": "2026-11-30T17:06:05.830501+00:00",
   "ali-1005007039765295": "2026-11-20T09:01:03.629317+00:00",
   "ali-1005007043908778": "2026-11-23T16:01:20.777237+00:00",
+  "ali-1005007097101468": "2026-12-16T09:15:50.093425+00:00",
   "ali-1005007129112933": "2026-12-12T20:16:01.090968+00:00",
   "ali-1005007129340508": "2026-11-27T17:45:59.402381+00:00",
   "ali-1005007129528141": "2026-11-25T18:45:55.513842+00:00",
@@ -5465,10 +5476,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "home-garden",
   "fashion/1040660",
   "aliexpress/tv backlight led sync",
-  "pick"
+  "pick",
+  "aliexpress/motion sensor night light"
  ],
  "recent_groups": [
   "fashion",
@@ -5479,17 +5490,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "kids",
   "kitchen",
   "tech",
   "home",
   "fashion",
   "tech",
-  "other"
+  "other",
+  "home"
  ],
  "recent_titles": [
-  "Essager Gravity Car Phone Holder Air Vent Clip Mount Mobile Cell Phone Stand In Car GPS Support For iPhone 14 13 12 Pro Xiaomi",
   "Wrangler Authentics Women's Stretch Denim Jacket",
   "Tic-Tac-Toe Bolt Game, 4-in-1 Handheld Puzzle Games Console, Electronic Tic-Tac-Toe Game for Educational and Memory Growth, Portable Travel Games for Car Ride, Board Games for Kids and Adults (Cyan)",
   "New T-Rex3 Pro/HT33 1100mAh Battery Smart Watch GPS path 5ATM Waterproof Sports Run tracker Outdoors Compass Military Smartwatch",
@@ -5500,7 +5510,8 @@
   "Yankee Candle Sugared Cinnamon Apple Scented Candle, 22oz Large Jar",
   "Trendy Queen Women's 2 Piece 2026 Fall Fashion Lounge Set with Pockets",
   "USB RGBIC Neon Rope Light WS2812 Flexible LED Tape Bluetooth Remote Control Music Sync Waterproof Holiday Party Atmosphere Lamp",
-  "YMI Izmir Magnetic Travel Backgammon Set, 9 in"
+  "YMI Izmir Magnetic Travel Backgammon Set, 9 in",
+  "10/20/30/40/50cm 3 in 1 Under Cabinet Lights LED Motion Sensor Light for Cupboard Bedroom Wardrobe Closet Indoor Night Light"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5793,6 +5804,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260137007
+ "since_ali": 0,
+ "tg_offset": 260137008
 }
