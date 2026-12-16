@@ -178,7 +178,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 26
+  "2026-12-16": 27
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -397,6 +397,7 @@
   "B0FYJ5NKQQ": "2026-12-09T05:16:30.627189+00:00",
   "B0G1279DC2": "2026-12-08T06:46:13.321941+00:00",
   "B0G1C9R6J6": "2026-12-10T06:31:19.562125+00:00",
+  "B0G1VGJ6PG": "2026-12-16T16:31:37.098898+00:00",
   "B0G1VJ1537": "2026-12-14T20:16:08.890071+00:00",
   "B0G26TJLWV": "2026-11-29T14:31:08.774996+00:00",
   "B0G2MX1GKP": "2026-11-20T14:01:00.195959+00:00",
@@ -736,7 +737,7 @@
   "coca-cola zero sugar": "2026-11-24T07:00:57.064104+00:00",
   "coffee knock box anti": "2026-11-22T08:45:48.488821+00:00",
   "coffee knock box espresso": "2026-12-11T20:19:42.597798+00:00",
-  "cole haan grand atlantic": "2026-12-13T19:30:52.491281+00:00",
+  "cole haan grand atlantic": "2026-12-16T16:31:37.098903+00:00",
   "cole haan grand crosscourt": "2026-12-14T20:16:08.890077+00:00",
   "cole haan grandpro ashland": "2026-12-07T17:45:54.265954+00:00",
   "color and shape matching": "2026-12-03T13:50:06.831997+00:00",
@@ -1650,7 +1651,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-15-21",
   "focus-kitchen-and-home-2026-12-16-11",
   "focus-kitchen-and-home-2026-12-16-16",
   "focus-men-s-brand-fashion-2026-11-29-18",
@@ -1709,7 +1709,8 @@
   "focus-men-s-brand-fashion-2026-12-15-18",
   "focus-men-s-brand-fashion-2026-12-15-21",
   "focus-men-s-brand-fashion-2026-12-16-11",
-  "focus-men-s-brand-fashion-2026-12-16-12"
+  "focus-men-s-brand-fashion-2026-12-16-12",
+  "focus-men-s-brand-fashion-2026-12-16-18"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3010,7 +3011,7 @@
  "last_group_at": "2026-12-16T10:03:58.145366+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T07:49:13.313972+00:00",
- "last_post_at": "2026-12-16T16:16:15.190059+00:00",
+ "last_post_at": "2026-12-16T16:31:37.098566+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4264,15 +4265,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B0C9SS98LM",
-   "not_before": "2026-12-16T16:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1216-B0C9SS98LM",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0C9SS98LM"
-  },
-  {
-   "alt": [],
    "id": "B08358MTV5",
    "not_before": "2026-12-17T08:30:00+00:00",
    "over_cap_ok": true,
@@ -4372,14 +4364,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-16-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-16-16",
@@ -4391,6 +4375,22 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-16-17",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-16-18",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-16-18",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4650,6 +4650,7 @@
   "B0C9KFZTMS": "2026-12-13T12:16:16.141952+00:00",
   "B0C9MWPKSG": "2026-12-14T15:31:22.885370+00:00",
   "B0C9SS3W9K": "2026-11-23T07:01:06.786453+00:00",
+  "B0C9SS98LM": "2026-12-16T16:31:37.045078+00:00",
   "B0C9SXK921": "2026-11-30T16:03:32.557146+00:00",
   "B0CB216PR5": "2026-12-15T10:19:26.136088+00:00",
   "B0CBP8CL71": "2026-12-02T14:20:38.685746+00:00",
@@ -5601,8 +5602,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/drawer organizer",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -5614,17 +5615,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "sport",
   "fashion",
   "kids",
   "kids",
   "home",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "Xiaomi MIJIA Smart Hygrometer Thermometer 2 Bluetooth Wireless Electric Digital Hygrometer Thermograph With Mijia APP Smart Home",
   "Tonies Bluey Audio Toy Figurine 3 Pack Set - Bluey, Bingo, Muffin",
   "Self Cleaning Reusable Double Sided Lint Roller Static Dust Brush Pet Fur Remover For Dog Cat Sofa Carpet Clothes",
   "New Balance Men's 574 V3 Sneakers",
@@ -5635,7 +5635,8 @@
   "YI 2K 3MP Cameras 2/4Pack Homekit IP Security Protection System with Night Vision for Office/Baby/Nanny/Pet Monitor Wifi CCTV",
   "Luna Star Klee Kids Play Makeup Kit. Gentle and Non-Toxic. Kid-Friendly. Made in USA. (Berry Icing Fairy)",
   "2-Tier Sliding Pull Out Kitchen Storage Rack PP Drawer Organizer for Under Sink Cabinet Bathroom Countertop Space Saving Basket",
-  "GUESS Women's Juliet Mini Flap"
+  "GUESS Women's Juliet Mini Flap",
+  "Cole Haan Men's Grand Atlantic Oxford"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5938,6 +5939,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260137034
 }
