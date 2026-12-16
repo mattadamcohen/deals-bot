@@ -1,37 +1,5 @@
 [
  {
-  "asin": "B0C6MM4SFX",
-  "title": "OTOTO Measuring Spoons Set - Teaspoons for Dry & Liquid Ingredients, BPA-free & Dishwasher Safe, Funny Gifts, Baking Accessories, Unique Kitchen Gadgets (Shelly)",
-  "title_he": "🥄 סט כפות מדידה חמוד לאפייה",
-  "price": "$14.95",
-  "was": "$19.95",
-  "discount": "25%",
-  "rating": "4.6",
-  "reviews": "2,671",
-  "rank": "",
-  "source": "campaign",
-  "message_id": 2682,
-  "image": "https://m.media-amazon.com/images/I/71b8DODj8mL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0C6MM4SFX?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2PTDOXDS47C65&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2PTDOXDS47C65_1797148454029",
-  "sold": "",
-  "album_ids": [
-   2683,
-   2684,
-   2685,
-   2686
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "",
-  "category_en": "",
-  "category_he": "",
-  "posted_at": "2026-12-16T08:02:01.081987+00:00"
- },
- {
   "asin": "ali-1005007857050979",
   "title": "USB RGBIC Neon Rope Light WS2812 Flexible LED Tape Bluetooth Remote Control Music Sync Waterproof Holiday Party Atmosphere Lamp",
   "title_he": "USB RGBIC ניאון אור חבל WS2812 גמיש LED קלטת Bluetooth שלט רחוק מוסיקה סינכרון עמיד למים מנורת אווירה מסיבת חג",
@@ -1204,5 +1172,35 @@
   "category_en": "",
   "category_he": "",
   "posted_at": "2026-12-16T17:16:13.471103+00:00"
+ },
+ {
+  "asin": "B0FTTGW9R7",
+  "title": "GUESS Carrie Mini Crossbody",
+  "title_he": "GUESS קארי מיני קרוסבודי",
+  "price": "$52.36",
+  "was": "$98.00",
+  "discount": "47%",
+  "rating": "4.8",
+  "reviews": "40",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2760,
+  "image": "https://m.media-amazon.com/images/I/71qgFiIYbBL._AC_SL1500_.jpg",
+  "variant": 575,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2760,
+   2761
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/5e4a9313-5e05-4973-ae97-bbf176f39969.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-16T17:46:12.810162+00:00"
  }
 ]
