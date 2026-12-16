@@ -163,7 +163,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 17
+  "2026-12-16": 18
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -445,7 +445,7 @@
   "B0GYRKHXQL": "2026-11-22T09:45:59.095917+00:00",
   "B0GYRXHQXM": "2026-11-20T16:34:31.176210+00:00",
   "B0GYS3ZFYP": "2026-12-01T07:16:09.806653+00:00",
-  "B0GYWRT3HK": "2026-12-16T06:16:11.140835+00:00",
+  "B0GYWRT3HK": "2026-12-16T12:16:37.424034+00:00",
   "B0GZ4TG86H": "2026-12-02T10:31:39.650089+00:00",
   "B0GZ4X49K9": "2026-12-01T07:01:48.640790+00:00",
   "B0GZ4ZDWSC": "2026-12-01T15:01:31.462592+00:00",
@@ -1177,7 +1177,7 @@
   "new balance fresh foam": "2026-12-13T07:31:19.583721+00:00",
   "new balance sneaker": "2026-12-15T10:19:26.136079+00:00",
   "new balance unisex sneaker": "2026-12-10T10:04:23.273059+00:00",
-  "new balance v sneakers": "2026-12-16T06:16:11.140840+00:00",
+  "new balance v sneakers": "2026-12-16T12:16:37.424040+00:00",
   "new classic smart watch": "2026-12-02T07:46:02.669568+00:00",
   "new cotton linen shirts": "2026-12-11T19:46:00.801640+00:00",
   "new diy camera mirror": "2026-12-12T10:46:17.948834+00:00",
@@ -2974,7 +2974,7 @@
  "last_group_at": "2026-12-16T10:03:58.145366+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T07:49:13.313972+00:00",
- "last_post_at": "2026-12-16T12:01:10.754844+00:00",
+ "last_post_at": "2026-12-16T12:16:37.423394+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4266,25 +4266,106 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-16-11",
+   "sid": "focus-brand-fashion-2026-12-16-13",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
-   "focus": true,
-   "id": "Men's brand fashion",
+   "alt": [],
+   "id": "B0GS73XX8M",
+   "not_before": "2026-12-18T09:30:00+00:00",
    "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-16-12",
-   "store": "amazon_focus",
-   "url": "focus"
+   "sid": "pick-1218m-B0GS73XX8M",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0GS73XX8M"
+  },
+  {
+   "alt": [],
+   "id": "1005008031715143",
+   "not_before": "2026-12-18T12:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1218m-1005008031715143",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005008031715143.html"
+  },
+  {
+   "alt": [],
+   "id": "B09B4HCTC1",
+   "not_before": "2026-12-17T07:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1217m-B09B4HCTC1",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B09B4HCTC1"
+  },
+  {
+   "alt": [],
+   "id": "1005009960242702",
+   "not_before": "2026-12-17T11:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1217m-1005009960242702",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005009960242702.html"
+  },
+  {
+   "alt": [],
+   "id": "1005005481357697",
+   "not_before": "2026-12-16T18:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1216m-1005005481357697",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005005481357697.html"
+  },
+  {
+   "alt": [],
+   "id": "1005006363354572",
+   "not_before": "2026-12-16T13:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1216m-1005006363354572",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005006363354572.html"
+  },
+  {
+   "alt": [],
+   "id": "B0DJ1BLDC4",
+   "not_before": "2026-12-17T15:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1217m-B0DJ1BLDC4",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0DJ1BLDC4"
+  },
+  {
+   "alt": [],
+   "id": "1005006995024760",
+   "not_before": "2026-12-17T19:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1217m-1005006995024760",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005006995024760.html"
+  },
+  {
+   "alt": [],
+   "id": "1005007354557673",
+   "not_before": "2026-12-18T15:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1218m-1005007354557673",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005007354557673.html"
   },
   {
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-16-13",
+   "sid": "focus-brand-fashion-2026-12-16-14",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-16-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -4447,6 +4528,7 @@
   "B093QHHV2C": "2026-12-13T08:46:21.435606+00:00",
   "B093QJJLQ4": "2026-12-14T13:46:20.674036+00:00",
   "B093QJS2PG": "2026-11-27T05:19:00.836063+00:00",
+  "B093QJXJ1L": "2026-12-16T12:16:37.375730+00:00",
   "B093QKC5KL": "2026-12-16T09:31:16.299145+00:00",
   "B093QL739B": "2026-12-05T16:06:44.853058+00:00",
   "B093QMCXMM": "2026-12-16T06:16:11.067964+00:00",
@@ -5486,10 +5568,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/Mijia",
   "toys-and-games/166164011",
-  "aliexpress/lint remover"
+  "aliexpress/lint remover",
+  "pick"
  ],
  "recent_groups": [
   "hi",
@@ -5500,17 +5582,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "home",
   "other",
   "fashion",
   "tech",
   "kids",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0",
   "UGREEN HDD Case 2.5'' SATA to USB 3.0 Hard Drive Enclosure for SSD Disk HDD Box USB C 3.1 Gen 2 Case HD External HDD Enclosure",
   "Yankee Candle Sugared Cinnamon Apple Scented Candle, 22oz Large Jar",
   "Trendy Queen Women's 2 Piece 2026 Fall Fashion Lounge Set with Pockets",
@@ -5521,7 +5602,8 @@
   "Reebok Womens Club C Double Revenge Platform Tennis Shoes for Women, Fashion Womens Sneakers",
   "Xiaomi MIJIA Smart Hygrometer Thermometer 2 Bluetooth Wireless Electric Digital Hygrometer Thermograph With Mijia APP Smart Home",
   "Tonies Bluey Audio Toy Figurine 3 Pack Set - Bluey, Bingo, Muffin",
-  "Self Cleaning Reusable Double Sided Lint Roller Static Dust Brush Pet Fur Remover For Dog Cat Sofa Carpet Clothes"
+  "Self Cleaning Reusable Double Sided Lint Roller Static Dust Brush Pet Fur Remover For Dog Cat Sofa Carpet Clothes",
+  "New Balance Men's 574 V3 Sneakers"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5728,8 +5810,17 @@
   "pick-1216-B0B9X3P724",
   "pick-1216-B0C9SS98LM",
   "pick-1216-B0DFVRRGVQ",
+  "pick-1216m-1005005481357697",
+  "pick-1216m-1005006363354572",
   "pick-1217-B08358MTV5",
   "pick-1217-B0GHMKCNGZ",
+  "pick-1217m-1005006995024760",
+  "pick-1217m-1005009960242702",
+  "pick-1217m-B09B4HCTC1",
+  "pick-1217m-B0DJ1BLDC4",
+  "pick-1218m-1005007354557673",
+  "pick-1218m-1005008031715143",
+  "pick-1218m-B0GS73XX8M",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -5814,6 +5905,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137019
 }
