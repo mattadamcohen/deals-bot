@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0H1H5F1WQ",
-  "title": "White Foldable Wall Mounted Clothes Drying Rack,Laundry Hanger,1 Pack",
-  "title_he": "מתלה לייבוש בגדים לקיר מתקפל לבן, קולב כביסה, חבילה אחת",
-  "price": "$18.99",
-  "was": "$19.99",
-  "discount": "5%",
-  "rating": "4.7",
-  "reviews": "29",
-  "rank": "",
-  "source": "campaign",
-  "message_id": 2690,
-  "image": "https://m.media-amazon.com/images/I/61r9FPg26cL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0H1H5F1WQ?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.3LVGM20XBAWHI&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.3LVGM20XBAWHI_1797236715120",
-  "sold": "",
-  "album_ids": [
-   2691,
-   2692
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "",
-  "category_en": "",
-  "category_he": "",
-  "posted_at": "2026-12-16T09:01:07.947558+00:00"
- },
- {
   "asin": "ali-1005007097101468",
   "title": "10/20/30/40/50cm 3 in 1 Under Cabinet Lights LED Motion Sensor Light for Cupboard Bedroom Wardrobe Closet Indoor Night Light",
   "title_he": "10/20/30/40/50 ס\"מ 3 ב-1 אורות מתחת לארון LED אור חיישן תנועה לארון חדר שינה ארון בגדים ארון לילה מקורה",
@@ -1202,5 +1172,35 @@
   "category_en": "Home decor",
   "category_he": "עיצוב הבית",
   "posted_at": "2026-12-16T18:31:56.530543+00:00"
+ },
+ {
+  "asin": "B083FR4SFM",
+  "title": "Clarks Men's Whiddon Cap",
+  "title_he": "כובע ווידון לגברים של קלארקס",
+  "price": "$60.34",
+  "was": "$105.00",
+  "discount": "43%",
+  "rating": "4.5",
+  "reviews": "5,407",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2765,
+  "image": "https://m.media-amazon.com/images/I/71JcUALCK-L._AC_SL1500_.jpg",
+  "variant": 554,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2765,
+   2766
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/db77ad79-bd5d-4b3e-a483-2fafc765933d/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-16T18:46:28.701623+00:00"
  }
 ]

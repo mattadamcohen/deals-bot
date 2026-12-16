@@ -178,7 +178,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 32
+  "2026-12-16": 33
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -238,6 +238,7 @@
   "B0BQ3NSJCK": "2026-12-06T16:45:54.778578+00:00",
   "B0BQ5SQV4V": "2026-12-07T17:45:54.265946+00:00",
   "B0BTZCTZ7N": "2026-12-06T16:18:56.745761+00:00",
+  "B0BXX8ZBVM": "2026-12-16T18:46:28.703468+00:00",
   "B0BYJLQWYH": "2026-12-10T12:31:21.555556+00:00",
   "B0BZQRMFHK": "2026-12-09T15:02:14.318397+00:00",
   "B0C2FNTR64": "2026-11-29T19:16:19.220093+00:00",
@@ -723,6 +724,7 @@
   "chrleisure leggings with pockets": "2026-11-27T12:31:05.417590+00:00",
   "circle chain picture customiz": "2026-11-24T09:01:02.175909+00:00",
   "clarks tilden": "2026-12-10T12:31:21.555559+00:00",
+  "clarks whiddon cap": "2026-12-16T18:46:28.703473+00:00",
   "classic uno board games": "2026-11-19T18:30:53.440916+00:00",
   "clip dolls machine unicorn": "2026-11-20T11:31:01.271202+00:00",
   "closet storage baskets bins": "2026-11-30T07:49:01.229435+00:00",
@@ -2976,7 +2978,8 @@
   "9292538075",
   "8999552597",
   "5952947937",
-  "999131223"
+  "999131223",
+  "287563257"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -2996,7 +2999,7 @@
  "last_group_at": "2026-12-16T17:04:15.739778+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T18:05:07.889363+00:00",
- "last_post_at": "2026-12-16T18:31:56.532879+00:00",
+ "last_post_at": "2026-12-16T18:46:28.703246+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3060,8 +3063,8 @@
    "left": 5
   },
   "2026-12-16": {
-   "joined": 35,
-   "left": 4
+   "joined": 36,
+   "left": 5
   }
  },
  "next_category": 12,
@@ -4332,14 +4335,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-16-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-16-19",
@@ -4483,6 +4478,7 @@
   "B07ZSWRKZY": "2026-11-14T19:32:53.716210+00:00",
   "B0815BLNX1": "2026-11-23T13:49:08.963889+00:00",
   "B082PN4X5J": "2026-11-19T06:34:11.167876+00:00",
+  "B083FR4SFM": "2026-12-16T18:46:28.628295+00:00",
   "B083JHCCV2": "2026-11-22T09:15:55.313274+00:00",
   "B083XL5HHR": "2026-12-15T09:34:38.188634+00:00",
   "B0846KKHK2": "2026-11-18T19:04:42.905275+00:00",
@@ -5575,10 +5571,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/magsafe stand",
   "pick",
   "kitchen/289913",
-  "aliexpress/wall clock modern"
+  "aliexpress/wall clock modern",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5589,17 +5585,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "kids",
   "home",
   "other",
   "other",
   "tech",
   "other",
   "kitchen",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "10/20/30/40/50/60Pcs Non-Punching Adhesive Hook Plastic Hook Non-Marking Strong Horn Hook Hook Hook",
   "LNGXO Men Women Waterproof Hiking Jackets Sun Protection Windbreaker Camping Climbing Outdoor Rain Coat Unisex Portable Clothes",
   "Carhartt Men's Force Relaxed Fit Midweight Short-Sleeve Pocket T-Shirt",
   "YI 2K 3MP Cameras 2/4Pack Homekit IP Security Protection System with Night Vision for Office/Baby/Nanny/Pet Monitor Wifi CCTV",
@@ -5610,7 +5605,8 @@
   "720 Rotate Metal Magnetic Car Phone Holder Foldable Magsafe Phone Stand Air Vent Magnet Mount GPS Support For All Phones",
   "GUESS Carrie Mini Crossbody",
   "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set",
-  "9 Inch Large Digital Wall Clock USB Powered TEMP Humidity Week Auto Dimmer DST Table Clock 12/24H Electronic LED Alarm Clock"
+  "9 Inch Large Digital Wall Clock USB Powered TEMP Humidity Week Auto Dimmer DST Table Clock 12/24H Electronic LED Alarm Clock",
+  "Clarks Men's Whiddon Cap"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5913,6 +5909,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260137035
+ "since_ali": 1,
+ "tg_offset": 260137037
 }
