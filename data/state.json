@@ -14,6 +14,7 @@
   "car trunk organizer": "2026-12-12T18:20:16.595034+00:00",
   "car vacuum cleaner": "2026-12-15T14:16:23.277233+00:00",
   "dog toys": "2026-12-13T13:16:22.793604+00:00",
+  "drawer organizer": "2026-12-16T15:31:30.265868+00:00",
   "external ssd": "2026-12-12T19:06:12.286530+00:00",
   "fidget toy": "2026-12-15T05:31:07.858298+00:00",
   "gaming headset": "2026-12-14T06:01:01.333797+00:00",
@@ -48,7 +49,6 @@
   "squishy set": "2026-12-14T07:45:57.509811+00:00",
   "squishy toy": "2026-12-15T07:15:49.619891+00:00",
   "switch controller": "2026-12-15T10:49:28.973812+00:00",
-  "toy storage organizer": "2026-12-12T13:46:55.038479+00:00",
   "travel packing cubes": "2026-12-14T15:45:59.566168+00:00",
   "tv backlight led sync": "2026-12-16T08:15:57.665213+00:00",
   "vacuum storage bags": "2026-12-15T17:45:58.943677+00:00",
@@ -174,7 +174,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 24
+  "2026-12-16": 25
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1469,6 +1469,7 @@
   "thinkrider training mat yoga": "2026-11-27T08:31:00.977436+00:00",
   "thuram outdoor tactical bag": "2026-12-02T17:46:56.639388+00:00",
   "tic-tac-toe bolt game": "2026-12-16T05:24:46.104141+00:00",
+  "tier sliding pull out": "2026-12-16T15:31:32.733255+00:00",
   "timemore basic mirror pour": "2026-11-23T17:46:20.002492+00:00",
   "tnce tuya wifi zigbee": "2026-11-27T07:15:48.525966+00:00",
   "tom s of maine": "2026-12-06T12:15:56.138205+00:00",
@@ -2484,7 +2485,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 633,
+ "giveaway_last_count": 634,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2979,7 +2980,8 @@
   "1307277534",
   "1243763263",
   "1927856497",
-  "1029187904"
+  "1029187904",
+  "9292538075"
  ],
  "group_idx": 1,
  "group_sent": {
@@ -2999,7 +3001,7 @@
  "last_group_at": "2026-12-16T10:03:58.145366+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T07:49:13.313972+00:00",
- "last_post_at": "2026-12-16T15:16:11.898632+00:00",
+ "last_post_at": "2026-12-16T15:31:32.733005+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3063,7 +3065,7 @@
    "left": 5
   },
   "2026-12-16": {
-   "joined": 31,
+   "joined": 32,
    "left": 3
   }
  },
@@ -4382,6 +4384,14 @@
    "sid": "focus-kitchen-and-home-2026-12-16-16",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-16-17",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5475,6 +5485,7 @@
   "ali-1005013059954786": "2026-12-12T15:23:14.204374+00:00",
   "ali-1005013067433161": "2026-11-22T20:01:26.753313+00:00",
   "ali-1005013108764315": "2026-12-05T19:01:28.607496+00:00",
+  "ali-1005013110916906": "2026-12-16T15:31:32.694482+00:00",
   "ali-1005013110942778": "2026-11-23T12:02:06.237017+00:00",
   "ali-1005013114803528": "2026-12-04T10:46:27.201797+00:00",
   "ali-1005013125741328": "2026-11-19T17:00:55.530593+00:00",
@@ -5590,7 +5601,7 @@
   "pick",
   "pick",
   "pick",
-  "pick"
+  "aliexpress/drawer organizer"
  ],
  "recent_groups": [
   "hi",
@@ -5601,17 +5612,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "tech",
   "home",
   "sport",
   "fashion",
   "kids",
-  "kids"
+  "kids",
+  "home"
  ],
  "recent_titles": [
-  "New Balance Women's 574 Core Sneaker",
   "Reebok Womens Club C Double Revenge Platform Tennis Shoes for Women, Fashion Womens Sneakers",
   "Xiaomi MIJIA Smart Hygrometer Thermometer 2 Bluetooth Wireless Electric Digital Hygrometer Thermograph With Mijia APP Smart Home",
   "Tonies Bluey Audio Toy Figurine 3 Pack Set - Bluey, Bingo, Muffin",
@@ -5622,7 +5632,8 @@
   "LNGXO Men Women Waterproof Hiking Jackets Sun Protection Windbreaker Camping Climbing Outdoor Rain Coat Unisex Portable Clothes",
   "Carhartt Men's Force Relaxed Fit Midweight Short-Sleeve Pocket T-Shirt",
   "YI 2K 3MP Cameras 2/4Pack Homekit IP Security Protection System with Night Vision for Office/Baby/Nanny/Pet Monitor Wifi CCTV",
-  "Luna Star Klee Kids Play Makeup Kit. Gentle and Non-Toxic. Kid-Friendly. Made in USA. (Berry Icing Fairy)"
+  "Luna Star Klee Kids Play Makeup Kit. Gentle and Non-Toxic. Kid-Friendly. Made in USA. (Berry Icing Fairy)",
+  "2-Tier Sliding Pull Out Kitchen Storage Rack PP Drawer Organizer for Under Sink Cabinet Bathroom Countertop Space Saving Basket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5925,6 +5936,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
- "tg_offset": 260137030
+ "since_ali": 0,
+ "tg_offset": 260137031
 }
