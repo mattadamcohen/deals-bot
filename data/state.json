@@ -2,6 +2,7 @@
  "ali_query_used": {
   "Essager": "2026-12-15T19:20:00.476580+00:00",
   "QOOVI": "2026-12-14T08:30:51.185021+00:00",
+  "UGREEN": "2026-12-16T07:15:48.135665+00:00",
   "adhesive hooks": "2026-12-12T11:30:54.183759+00:00",
   "air fryer accessories": "2026-12-13T11:00:58.277452+00:00",
   "baby monitor camera": "2026-12-15T05:01:16.394734+00:00",
@@ -12,7 +13,6 @@
   "car seat gap organizer": "2026-12-14T10:45:45.898007+00:00",
   "car trunk organizer": "2026-12-12T18:20:16.595034+00:00",
   "car vacuum cleaner": "2026-12-15T14:16:23.277233+00:00",
-  "cat toys": "2026-12-12T06:46:00.293626+00:00",
   "dog toys": "2026-12-13T13:16:22.793604+00:00",
   "external ssd": "2026-12-12T19:06:12.286530+00:00",
   "fidget toy": "2026-12-15T05:31:07.858298+00:00",
@@ -158,7 +158,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 5
+  "2026-12-16": 6
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1491,6 +1491,7 @@
   "u-shaped neck pillow neck": "2026-11-29T19:02:13.393703+00:00",
   "ugg tasman ii slipper": "2026-12-04T05:46:10.249851+00:00",
   "ugreen clipbuds open-ear wireless": "2026-12-15T12:46:22.408248+00:00",
+  "ugreen hdd case sata": "2026-12-16T07:15:52.593329+00:00",
   "ugreen k fhd p": "2026-12-07T13:46:26.379046+00:00",
   "ugreen magflow pro qi": "2026-12-09T11:30:57.725162+00:00",
   "ugreen magnetic car phone": "2026-12-13T09:49:34.006750+00:00",
@@ -2947,7 +2948,7 @@
  "last_group_at": "2026-12-15T17:19:06.817828+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T05:24:40.907680+00:00",
- "last_post_at": "2026-12-16T07:01:34.721712+00:00",
+ "last_post_at": "2026-12-16T07:15:52.593042+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4268,6 +4269,14 @@
    "sid": "focus-brand-fashion-2026-12-16-8",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-16-9",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5410,6 +5419,7 @@
   "ali-1005013574194572": "2026-12-05T18:45:55.587429+00:00",
   "ali-1005013580073078": "2026-12-03T18:30:58.788428+00:00",
   "ali-1005013668472481": "2026-12-08T11:30:59.931622+00:00",
+  "ali-32815404045": "2026-12-16T07:15:52.549113+00:00",
   "ali-32822174868": "2026-12-05T18:16:00.574364+00:00",
   "ali-32835019753": "2026-11-17T14:01:29.414213+00:00",
   "ali-32863704575": "2026-11-17T07:31:35.264773+00:00",
@@ -5457,10 +5467,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/smart watch",
   "pick",
   "aliexpress/rc climbing lizard toy",
-  "kitchen/510136"
+  "kitchen/510136",
+  "aliexpress/UGREEN"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5471,17 +5481,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "fashion",
   "kids",
   "tech",
   "fashion",
   "kids",
-  "kitchen"
+  "kitchen",
+  "tech"
  ],
  "recent_titles": [
-  "Fossil Men's Wallet, Wade Leather Bifold Wallet with Flip ID, Black",
   "IP Camera 6K 9MP HD WiFi Outdoor Camera 8x Zoom Three Lens Dual Screen Home Security PTZ Camera 6MP Video Surveillance ICSee",
   "imarku 10.1 Inch Non Stick Frying Pans, Healthy Hybrid Ceramic Frying Pans",
   "FLEXTAIL X VOLLYC NANO BAG SET - Vacuum Bags with Electric Pump, Vacuum Compression Sealer Bag for Home Clothes Storage, Travel",
@@ -5492,7 +5501,8 @@
   "New T-Rex3 Pro/HT33 1100mAh Battery Smart Watch GPS path 5ATM Waterproof Sports Run tracker Outdoors Compass Military Smartwatch",
   "New Balance Men's 574 V3 Sneakers",
   "RC Wall-climbing Gecko Lizard Cockroach Red-eye Lights Electric Remote Control 2.4GHz Animal Car Children's Halloween Toy Gifts",
-  "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0"
+  "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0",
+  "UGREEN HDD Case 2.5'' SATA to USB 3.0 Hard Drive Enclosure for SSD Disk HDD Box USB C 3.1 Gen 2 Case HD External HDD Enclosure"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5785,6 +5795,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137002
 }
