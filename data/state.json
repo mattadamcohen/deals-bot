@@ -160,7 +160,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 12
+  "2026-12-16": 13
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1457,6 +1457,7 @@
   "tommy hilfiger classic zip": "2026-12-13T13:01:25.323076+00:00",
   "tommy hilfiger down alternative": "2026-12-01T20:16:07.802317+00:00",
   "tommy hilfiger leather orson": "2026-12-08T18:01:41.675474+00:00",
+  "tommy hilfiger lightweight water-resistant": "2026-12-16T10:03:58.144540+00:00",
   "tommy hilfiger lightweight waterproof": "2026-12-10T18:01:36.448020+00:00",
   "tommy hilfiger long sleeve": "2026-12-13T18:31:03.073315+00:00",
   "tommy hilfiger puffer jacket": "2026-12-08T18:31:39.124791+00:00",
@@ -1508,7 +1509,7 @@
   "umatoll toddler balance bike": "2026-11-23T06:15:47.071073+00:00",
   "under armour armour fleece": "2026-12-13T18:31:02.881856+00:00",
   "under armour charged+ ascend": "2026-12-11T14:05:49.184343+00:00",
-  "under armour cloudstrike jacket": "2026-12-13T10:48:34.887185+00:00",
+  "under armour cloudstrike jacket": "2026-12-16T10:03:58.100069+00:00",
   "under armour gl foundation": "2026-12-03T11:01:44.482215+00:00",
   "under armour rival fleece": "2026-12-14T10:31:22.126261+00:00",
   "under armour rival knit": "2026-12-08T17:08:36.422230+00:00",
@@ -1568,6 +1569,7 @@
   "wrangler comfort flex waist": "2026-12-03T15:31:44.675690+00:00",
   "wrangler corduroy trucker jacket": "2026-12-13T10:48:34.946422+00:00",
   "wrangler cowboy cut slim": "2026-12-11T17:09:27.468146+00:00",
+  "wrangler quilted lined jacket": "2026-12-16T10:03:58.121890+00:00",
   "wrangler relaxed fit stretch": "2026-11-25T14:45:47.411234+00:00",
   "wrangler retro slim fit": "2026-12-10T07:31:16.016401+00:00",
   "wurkkos cl lumens rechargeable": "2026-11-25T08:46:11.904580+00:00",
@@ -1619,7 +1621,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-15-11",
   "focus-kitchen-and-home-2026-12-15-16",
   "focus-kitchen-and-home-2026-12-15-21",
   "focus-kitchen-and-home-2026-12-16-11",
@@ -1678,7 +1679,8 @@
   "focus-men-s-brand-fashion-2026-12-15-12",
   "focus-men-s-brand-fashion-2026-12-15-18",
   "focus-men-s-brand-fashion-2026-12-15-21",
-  "focus-men-s-brand-fashion-2026-12-16-11"
+  "focus-men-s-brand-fashion-2026-12-16-11",
+  "focus-men-s-brand-fashion-2026-12-16-12"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2460,7 +2462,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 614,
+ "giveaway_last_count": 615,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2935,11 +2937,12 @@
   "941422571",
   "717589959",
   "6927891533",
-  "712931401"
+  "712931401",
+  "6740183977"
  ],
- "group_idx": 6,
+ "group_idx": 1,
  "group_sent": {
-  "2026-12-15": 2
+  "2026-12-16": 1
  },
  "group_tries": {
   "2026-12-13": 1
@@ -2952,10 +2955,10 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_coupon_day": "2026-12-13",
- "last_group_at": "2026-12-15T17:19:06.817828+00:00",
+ "last_group_at": "2026-12-16T10:03:58.145366+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T07:49:13.313972+00:00",
- "last_post_at": "2026-12-16T09:31:16.351306+00:00",
+ "last_post_at": "2026-12-16T10:03:58.144550+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3019,7 +3022,7 @@
    "left": 5
   },
   "2026-12-16": {
-   "joined": 11,
+   "joined": 12,
    "left": 2
   }
  },
@@ -4275,6 +4278,30 @@
    "sid": "focus-brand-tech-2026-12-16-10",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-16-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-16-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-16-12",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4610,6 +4637,7 @@
   "B0DDZN76T9": "2026-11-17T15:04:45.276241+00:00",
   "B0DF472VMZ": "2026-12-10T08:34:35.826475+00:00",
   "B0DFQ499XV": "2026-12-02T09:32:02.230323+00:00",
+  "B0DGB3TTQP": "2026-12-16T10:03:58.100080+00:00",
   "B0DGPSZVW3": "2026-11-21T12:30:52.946948+00:00",
   "B0DHCZXX2V": "2026-12-16T05:24:46.079723+00:00",
   "B0DHLR2TJM": "2026-12-02T05:19:26.018307+00:00",
@@ -4710,6 +4738,7 @@
   "B0FWTH7ZTC": "2026-12-07T17:33:15.643862+00:00",
   "B0FX7MG53F": "2026-11-25T17:01:07.408939+00:00",
   "B0FXMXGRNK": "2026-12-15T16:31:44.326984+00:00",
+  "B0FXNC96QV": "2026-12-16T10:03:58.078612+00:00",
   "B0FXNF9QCT": "2026-12-08T17:08:36.346291+00:00",
   "B0FXNS71HM": "2026-12-14T07:16:20.859813+00:00",
   "B0FXNV8LQT": "2026-12-04T05:01:21.167198+00:00",
@@ -4816,6 +4845,7 @@
   "B0HKFYK29C": "2026-12-06T14:01:15.022554+00:00",
   "B0HKL7TPQQ": "2026-12-03T06:16:12.025652+00:00",
   "B0HKLLLPR5": "2026-12-10T06:46:06.537418+00:00",
+  "B0HM1YDS6R": "2026-12-16T10:03:58.121899+00:00",
   "B0HMC3TGW7": "2026-11-21T19:01:11.969851+00:00",
   "B0HN54M6Y2": "2026-12-05T17:45:50.768979+00:00",
   "B0HPN5F98K": "2026-12-08T19:18:42.662825+00:00",
@@ -5799,5 +5829,5 @@
   "shot-1121-8"
  ],
  "since_ali": 1,
- "tg_offset": 260137009
+ "tg_offset": 260137010
 }
