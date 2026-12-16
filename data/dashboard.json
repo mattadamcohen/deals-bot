@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T04:32:34.733527+00:00",
+ "generated_at": "2026-12-16T04:34:08.205011+00:00",
  "telegram": {
-  "subscribers": null,
+  "subscribers": 605,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -62,6 +62,10 @@
    {
     "date": "2026-12-15",
     "subs": 599
+   },
+   {
+    "date": "2026-12-16",
+    "subs": 605
    }
   ],
   "giveaway_entries": 12,
