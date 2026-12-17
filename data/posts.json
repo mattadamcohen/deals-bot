@@ -1,37 +1,5 @@
 [
  {
-  "asin": "B0FD38JFPX",
-  "title": "Bruno Marc Men's KnitFlex Breeze Casual Dress Sneakers",
-  "title_he": "Bruno Marc סניקרס אלגנטיות KnitFlex Breeze",
-  "price": "$37.63",
-  "was": "$52.99",
-  "discount": "29%",
-  "rating": "4.6",
-  "reviews": "15,505",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2767,
-  "image": "https://m.media-amazon.com/images/I/71O+f-CXgsL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0FD38JFPX?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2767,
-   2768,
-   2769,
-   2770
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/046a7195-25b7-4cf7-a4e3-2c9939da21c0/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Bruno Marc men's shoes",
-  "category_he": "Bruno Marc לגברים: סטייל לכל אחד",
-  "posted_at": "2026-12-16T19:00:58.052262+00:00"
- },
- {
   "asin": "B0CQ24M2VN",
   "title": "Bruno Marc Men's KnitFlex Craft Mesh Oxfords Sneakers",
   "title_he": "Bruno Marc נעלי אוקספורד סניקרס KnitFlex מבד רשת",
@@ -1177,5 +1145,35 @@
   "category_en": "",
   "category_he": "",
   "posted_at": "2026-12-17T13:01:24.638161+00:00"
+ },
+ {
+  "asin": "B0H6CK52DX",
+  "title": "Champion Women's Powerblend Fleece Pullover Hoodie, C Logo",
+  "title_he": "קפוצ'ון סוודר פליס Powerblend נשים אלוף, לוגו C",
+  "price": "$34.50",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "67",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2829,
+  "image": "https://m.media-amazon.com/images/I/71i0qCq9c6L._AC_SL1500_.jpg",
+  "variant": 144,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2829,
+   2830
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/5b809239-6eb4-4033-9f53-c49c5e30c06e/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-17T13:16:26.654100+00:00"
  }
 ]
