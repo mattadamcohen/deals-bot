@@ -13,6 +13,7 @@
   "board game family": "2026-12-14T16:46:30.585429+00:00",
   "car seat gap organizer": "2026-12-14T10:45:45.898007+00:00",
   "car vacuum cleaner": "2026-12-15T14:16:23.277233+00:00",
+  "dash cam": "2026-12-17T20:31:28.279414+00:00",
   "drawer organizer": "2026-12-16T15:31:30.265868+00:00",
   "fidget toy": "2026-12-15T05:31:07.858298+00:00",
   "gaming headset": "2026-12-14T06:01:01.333797+00:00",
@@ -187,7 +188,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 37
+  "2026-12-17": 38
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1228,7 +1229,7 @@
   "new led keyboard keychain": "2026-12-03T05:16:22.180732+00:00",
   "new magnetic building blocks": "2026-11-30T06:15:47.191152+00:00",
   "new mai a dash": "2026-11-25T07:30:49.563851+00:00",
-  "new mai dash cam": "2026-11-22T18:01:10.958851+00:00",
+  "new mai dash cam": "2026-12-17T20:31:32.875970+00:00",
   "new metal magnetic basket": "2026-11-27T10:05:43.998073+00:00",
   "new mijia handheld garment": "2026-12-02T17:05:44.279968+00:00",
   "new p air blower": "2026-11-18T07:01:06.771354+00:00",
@@ -2514,7 +2515,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 639,
+ "giveaway_last_count": 640,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3025,7 +3026,8 @@
   "676408950",
   "712700967",
   "479358640",
-  "8020661026"
+  "8020661026",
+  "787597882"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -3045,7 +3047,7 @@
  "last_group_at": "2026-12-17T17:18:55.412245+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T19:04:51.049412+00:00",
- "last_post_at": "2026-12-17T20:17:07.796373+00:00",
+ "last_post_at": "2026-12-17T20:31:32.875798+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3115,7 +3117,7 @@
    "left": 7
   },
   "2026-12-17": {
-   "joined": 8,
+   "joined": 9,
    "left": 6
   }
  },
@@ -4362,15 +4364,6 @@
   },
   {
    "alt": [],
-   "id": "1005012535236864",
-   "not_before": "2026-12-17T20:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1217x-1005012535236864",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005012535236864.html"
-  },
-  {
-   "alt": [],
    "id": "B0DJ68S8QC",
    "not_before": "2026-12-18T05:30:00+00:00",
    "over_cap_ok": true,
@@ -5249,6 +5242,7 @@
   "ali-1005006641990725": "2026-12-02T17:05:44.254221+00:00",
   "ali-1005006648981013": "2026-11-19T14:30:55.749161+00:00",
   "ali-1005006656931458": "2026-12-06T12:30:58.798390+00:00",
+  "ali-1005006665031578": "2026-12-17T20:31:32.809060+00:00",
   "ali-1005006667923301": "2026-12-11T07:05:45.688206+00:00",
   "ali-1005006674062256": "2026-11-21T07:01:01.342436+00:00",
   "ali-1005006678192161": "2026-11-18T09:30:54.342358+00:00",
@@ -5871,10 +5865,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "toys-and-games/166220011",
   "pick",
   "aliexpress/pet water fountain",
-  "pick"
+  "pick",
+  "aliexpress/dash cam"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5885,17 +5879,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kitchen",
   "home",
   "tech",
   "other",
   "kids",
   "fashion",
   "pets",
-  "tech"
+  "tech",
+  "car"
  ],
  "recent_titles": [
-  "Pudolla Men's Softshell Jacket Hooded Fleece Lined Coats for Outdoor Work",
   "Universal Car Dashboard Phone Mount Non-Slip Silicone 360\u00b0 Rotation Cell Phone Holder for Head Up Navigation",
   "LEGO Disney Lilo and Stitch Beach House 43268",
   "ADDIESDIVE Stainless Steel Watch Men's European and American Business Leisure Quartz Watch Waterproof Outdoor Sports Watch",
@@ -5906,7 +5899,8 @@
   "TALES 150 Conversation Cards, Perfect for Dinners, Road Trips, Classrooms & Game Nights, Gifts & Gatherings, Conversation Starters to Spark Creativity (Family Edition)",
   "HOMEFISH Outdoor Lightweight Small Sports MEN'S Backpack",
   "Pets Water Fountain Auto Filter USB Electric Mute Cat Drinker Bowl 1200mL Recirculate Filtring Drinker for Cats Water Dispenser",
-  "Sony INZONE H3 Wired Over-Ear Gaming Headset with Mic PS5 Headphones, White"
+  "Sony INZONE H3 Wired Over-Ear Gaming Headset with Mic PS5 Headphones, White",
+  "\u3010New\u301170mai Dash Cam A410 Neo 1440P HDR Dual-Channel Built-in GPS f/1.6 Supercapacitor Wi-Fi 6 24H Parking Car DVR 70mai A410 Neo"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6238,6 +6232,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260137056
+ "since_ali": 0,
+ "tg_offset": 260137057
 }
