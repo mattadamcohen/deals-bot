@@ -23,11 +23,11 @@
   "glass food storage containers": "2026-12-16T20:15:58.941139+00:00",
   "handheld thermal printer": "2026-12-16T19:30:53.553097+00:00",
   "insulated water bottle straw": "2026-12-17T05:16:30.032815+00:00",
+  "kids camera": "2026-12-17T08:15:55.105970+00:00",
   "kids headphones": "2026-12-14T13:01:42.693992+00:00",
   "kids night light": "2026-12-14T06:45:45.031341+00:00",
   "kids school backpack": "2026-12-14T18:46:01.192948+00:00",
   "kids toys": "2026-12-14T05:16:00.411866+00:00",
-  "kitchen gadgets": "2026-12-13T08:05:02.051203+00:00",
   "lint remover": "2026-12-16T11:31:14.251325+00:00",
   "magnetic building tiles": "2026-12-13T18:15:53.578220+00:00",
   "magsafe stand": "2026-12-16T16:45:52.892466+00:00",
@@ -181,7 +181,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 8
+  "2026-12-17": 9
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1310,6 +1310,7 @@
   "powerful outdoor solar led": "2026-12-14T11:31:06.270122+00:00",
   "precision screwdriver set with": "2026-11-24T11:15:53.887482+00:00",
   "prettygarden fall oversized holiday": "2026-12-08T09:35:03.707036+00:00",
+  "pritom tablet for android": "2026-12-17T08:15:58.928539+00:00",
   "pritom tablet pc with": "2026-11-21T08:00:57.702280+00:00",
   "professional aroma diffuser electric": "2026-11-25T18:45:55.594790+00:00",
   "project cloud genuine leather": "2026-11-26T16:31:05.011328+00:00",
@@ -3023,7 +3024,7 @@
  "last_group_at": "2026-12-16T17:04:15.739778+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T06:19:31.926710+00:00",
- "last_post_at": "2026-12-17T08:01:59.233977+00:00",
+ "last_post_at": "2026-12-17T08:15:58.928297+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4365,6 +4366,14 @@
    "sid": "focus-brand-fashion-2026-12-17-9",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-17-10",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4995,6 +5004,7 @@
   "ali-1005006699028732": "2026-12-14T15:16:42.801720+00:00",
   "ali-1005006703940778": "2026-11-24T09:01:02.130578+00:00",
   "ali-1005006713514328": "2026-11-23T11:30:57.598076+00:00",
+  "ali-1005006727854053": "2026-12-17T08:15:58.900770+00:00",
   "ali-1005006735686376": "2026-12-15T11:20:35.253840+00:00",
   "ali-1005006738672284": "2026-11-21T11:01:03.255132+00:00",
   "ali-1005006754146514": "2026-12-10T08:01:29.576850+00:00",
@@ -5596,10 +5606,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/backpack",
   "pick",
   "aliexpress/video doorbell",
-  "pick"
+  "pick",
+  "aliexpress/kids camera"
  ],
  "recent_groups": [
   "home-garden",
@@ -5610,17 +5620,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "other",
   "kitchen",
   "beauty",
   "tech",
   "fashion",
   "fashion",
   "tech",
-  "kitchen"
+  "kitchen",
+  "kids"
  ],
  "recent_titles": [
-  "GUESS Samantha Logo Shoulder Bag",
   "1pack Coffee Bean Storage Container Airtight Lid Sealed with Press-Down Vacuum Glass Coffee Canister,Food Storage,Coffee,Tea",
   "USB C to Garmin Watch Charger Cable Adapter 4-Pack,Type-C Garmin Charging Cord Adapt for Fenix 9 8 7 6 Pro Solar,Vivoactive 6 5 4S,Venu 3 3S SQ,Forerunner 165/55/970/965/265,Tactix,Instinct 3,Epix 2",
   "Westtune Camping Pillow Portable Self Inflating Sleeping Pillow 3D Ultralight Sponge Compact Pillow Outdoor Travel Neck Pillow",
@@ -5631,7 +5640,8 @@
   "Care Bears Plush Keychain with Squeak Sound 15cm Cute Bear Pendant for Backpack Luggage Ornament Decor Kid Birthday Holiday Gift",
   "Tommy Hilfiger Men's Hooded Performance Fleece Jacket",
   "Smart Wireless Doorbell Door Chime Kit No Socket Required 300M/984 FT Remote 38 Songs Melodies Sound Home Door Bell Battery Type",
-  "Portable Camping Kitchen Utensil Set-27 Piece Cookware Kit, Stainless Steel Outdoor Cooking and Grilling Utensil Organizer Travel Set Perfect for Travel, Picnics, RVs, Camping, BBQs, Parties and More"
+  "Portable Camping Kitchen Utensil Set-27 Piece Cookware Kit, Stainless Steel Outdoor Cooking and Grilling Utensil Organizer Travel Set Perfect for Travel, Picnics, RVs, Camping, BBQs, Parties and More",
+  "PRITOM Tablet for Kids 7 Inch Android 13 32 GB WiFi Bluetooth Dual Camera Educational Software Installed with Proof Case"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5934,6 +5944,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137046
 }
