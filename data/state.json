@@ -184,7 +184,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 25
+  "2026-12-17": 26
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -319,6 +319,7 @@
   "B0DG5S7MKY": "2026-12-01T08:01:22.584227+00:00",
   "B0DH6N3VQL": "2026-11-26T16:31:05.011322+00:00",
   "B0DH6YYBRV": "2026-11-30T07:30:54.520136+00:00",
+  "B0DJ1BLDC4": "2026-12-17T15:31:07.439370+00:00",
   "B0DJ2QFXVV": "2026-12-09T06:01:09.465217+00:00",
   "B0DJ8LHMQ5": "2026-12-17T05:36:20.317801+00:00",
   "B0DJ99G7L7": "2026-12-01T20:16:07.802312+00:00",
@@ -1087,6 +1088,7 @@
   "lee men s extreme": "2026-12-11T17:09:27.562151+00:00",
   "lee relaxed fit straight": "2026-12-14T10:18:54.020652+00:00",
   "lee x soft regular": "2026-12-17T10:04:06.908598+00:00",
+  "lego disney lilo and": "2026-12-17T15:31:07.439374+00:00",
   "lego icons": "2026-12-13T15:30:48.917293+00:00",
   "lego pok mon": "2026-12-07T05:01:02.872491+00:00",
   "lego pok mon eevee": "2026-11-26T14:01:14.240166+00:00",
@@ -3039,7 +3041,7 @@
  "last_group_at": "2026-12-17T10:04:07.029458+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T11:19:53.444726+00:00",
- "last_post_at": "2026-12-17T15:01:09.764642+00:00",
+ "last_post_at": "2026-12-17T15:31:07.439029+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4333,15 +4335,6 @@
   },
   {
    "alt": [],
-   "id": "B0DJ1BLDC4",
-   "not_before": "2026-12-17T15:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1217m-B0DJ1BLDC4",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0DJ1BLDC4"
-  },
-  {
-   "alt": [],
    "id": "1005006995024760",
    "not_before": "2026-12-17T19:30:00+00:00",
    "over_cap_ok": true,
@@ -5002,6 +4995,7 @@
   "B0DGPSZVW3": "2026-11-21T12:30:52.946948+00:00",
   "B0DHCZXX2V": "2026-12-16T05:24:46.079723+00:00",
   "B0DHLR2TJM": "2026-12-02T05:19:26.018307+00:00",
+  "B0DJ1BLDC4": "2026-12-17T15:31:07.360544+00:00",
   "B0DJHC5KJS": "2026-12-12T17:19:00.114708+00:00",
   "B0DJTJ677Z": "2026-12-17T11:01:27.852496+00:00",
   "B0DJV36GVL": "2026-12-07T11:01:15.997239+00:00",
@@ -5889,10 +5883,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/Netac",
   "pick",
   "pick",
-  "aliexpress/phone holder car"
+  "aliexpress/phone holder car",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -5903,17 +5897,16 @@
   "pc"
  ],
  "recent_themes": [
-  "fashion",
   "kids",
   "fashion",
   "home",
   "tech",
   "other",
   "fashion",
-  "tech"
+  "tech",
+  "kids"
  ],
  "recent_titles": [
-  "Kitchen Foldable Food Mesh Cover Anti-fly Umbrella Tent Cover Vegetable Fruit Breathable Insect-Proof Lid Food Protection Gadget",
   "Under Armour Women's Rival Fleece Hoodie",
   "TP-Link ER605, Wired Gigabit VPN Router",
   "2027 Smart HD Video Doorbell Camera Wireless 1080P HD with Night Vision 2.4G WiFi Motion Detection 2-Way Audio and Cloud Service",
@@ -5924,7 +5917,8 @@
   "Netac DDR4 Memory Shadow Ill 3200MHz 3600MHz Ram UDIMM DDR4 8G 16G 8Gx2 16Gx2 with Aluminum Heatsink Support XMP2.0 for Desktop",
   "Calvin Klein Women's Floral Knit Short Sleeve Top",
   "Pudolla Men's Softshell Jacket Hooded Fleece Lined Coats for Outdoor Work",
-  "Universal Car Dashboard Phone Mount Non-Slip Silicone 360\u00b0 Rotation Cell Phone Holder for Head Up Navigation"
+  "Universal Car Dashboard Phone Mount Non-Slip Silicone 360\u00b0 Rotation Cell Phone Holder for Head Up Navigation",
+  "LEGO Disney Lilo and Stitch Beach House 43268"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6256,6 +6250,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137049
 }
