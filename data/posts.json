@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0F11L4J5J",
-  "title": "GUESS Women's Noelle II Top Zip Shoulder Bag",
-  "title_he": "תיק כתף עם רוכסן עליון לנשים GUESS Noelle II",
-  "price": "$61.80",
-  "was": "$78.57",
-  "discount": "21%",
-  "rating": "4.8",
-  "reviews": "102",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2807,
-  "image": "https://m.media-amazon.com/images/I/81ar9BDZjOL._AC_SL1500_.jpg",
-  "variant": 765,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2807,
-   2808
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/8943b9ec-5f21-4145-93e5-1208f870407b.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-17T09:31:38.845185+00:00"
- },
- {
   "asin": "B0DFVSPQ65",
   "title": "Lee Men's X Soft Regular Straight Jean",
   "title_he": "Lee Men's X Soft Regular Straight Jean",
@@ -1174,5 +1144,35 @@
   "category_en": "Car",
   "category_he": "לרכב",
   "posted_at": "2026-12-17T20:31:32.873582+00:00"
+ },
+ {
+  "asin": "B0FF79J2YP",
+  "title": "Reebok Mens Stretch Puffer Jacket - Quilted Insulated Hooded Winter Coat",
+  "title_he": "Reebok Mens Stretch Puffer Jacket - מעיל חורף קפוצ'ון מבודד קווילט",
+  "price": "$58.99",
+  "was": "$69.99",
+  "discount": "16%",
+  "rating": "4.7",
+  "reviews": "208",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2874,
+  "image": "https://m.media-amazon.com/images/I/71WPKjMf30L._AC_SL1500_.jpg",
+  "variant": 851,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2874,
+   2875
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/3898bad5-e426-4143-aa65-4cba0629a2f6.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-17T20:47:00.276695+00:00"
  }
 ]

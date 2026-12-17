@@ -188,7 +188,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 38
+  "2026-12-17": 39
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -307,6 +307,7 @@
   "B0D89H2ZHD": "2026-12-07T17:08:46.003787+00:00",
   "B0D89WGS3J": "2026-12-14T19:16:27.421879+00:00",
   "B0D98L6Q51": "2026-11-24T14:45:49.614879+00:00",
+  "B0D9KMJFXB": "2026-12-17T20:47:00.279513+00:00",
   "B0D9RRHH2T": "2026-11-17T19:46:09.918285+00:00",
   "B0DBM6YV9F": "2026-12-06T17:01:14.328435+00:00",
   "B0DBSJ1ZMT": "2026-12-09T16:21:57.243759+00:00",
@@ -1370,7 +1371,7 @@
   "reebok hooded puffer jacket": "2026-12-13T12:16:16.213271+00:00",
   "reebok royal bb hi": "2026-12-12T17:19:00.364010+00:00",
   "reebok sherpa lined zip": "2026-12-13T18:31:03.009131+00:00",
-  "reebok stretch puffer jacket": "2026-12-10T17:48:41.824993+00:00",
+  "reebok stretch puffer jacket": "2026-12-17T20:47:00.279519+00:00",
   "refrigerator storage box fridge": "2026-11-26T05:46:01.710083+00:00",
   "relic by fossil everly": "2026-12-14T16:31:29.259644+00:00",
   "remote control air mouse": "2026-11-23T12:30:54.387393+00:00",
@@ -3047,7 +3048,7 @@
  "last_group_at": "2026-12-17T17:18:55.412245+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T19:04:51.049412+00:00",
- "last_post_at": "2026-12-17T20:31:32.875798+00:00",
+ "last_post_at": "2026-12-17T20:47:00.279159+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4581,14 +4582,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-17-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-17-21",
@@ -5032,7 +5025,7 @@
   "B0FDQDCM3F": "2026-12-08T09:35:03.683432+00:00",
   "B0FDSJGV6S": "2026-12-13T10:48:34.887197+00:00",
   "B0FDX9T6DF": "2026-11-26T10:45:57.072313+00:00",
-  "B0FF79J2YP": "2026-12-10T17:48:41.794570+00:00",
+  "B0FF79J2YP": "2026-12-17T20:47:00.238969+00:00",
   "B0FFN4R7DJ": "2026-12-08T15:02:21.673898+00:00",
   "B0FFN6NRTZ": "2026-11-30T08:02:15.816662+00:00",
   "B0FFTLNC5S": "2026-11-24T05:04:23.574396+00:00",
@@ -5865,10 +5858,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/pet water fountain",
   "pick",
-  "aliexpress/dash cam"
+  "aliexpress/dash cam",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5879,17 +5872,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "tech",
   "other",
   "kids",
   "fashion",
   "pets",
   "tech",
-  "car"
+  "car",
+  "fashion"
  ],
  "recent_titles": [
-  "Universal Car Dashboard Phone Mount Non-Slip Silicone 360\u00b0 Rotation Cell Phone Holder for Head Up Navigation",
   "LEGO Disney Lilo and Stitch Beach House 43268",
   "ADDIESDIVE Stainless Steel Watch Men's European and American Business Leisure Quartz Watch Waterproof Outdoor Sports Watch",
   "SNOWCLAD Non Stick Frying Pans,12-Inch Stainless Steel Skillet,Pan with Lid",
@@ -5900,7 +5892,8 @@
   "HOMEFISH Outdoor Lightweight Small Sports MEN'S Backpack",
   "Pets Water Fountain Auto Filter USB Electric Mute Cat Drinker Bowl 1200mL Recirculate Filtring Drinker for Cats Water Dispenser",
   "Sony INZONE H3 Wired Over-Ear Gaming Headset with Mic PS5 Headphones, White",
-  "\u3010New\u301170mai Dash Cam A410 Neo 1440P HDR Dual-Channel Built-in GPS f/1.6 Supercapacitor Wi-Fi 6 24H Parking Car DVR 70mai A410 Neo"
+  "\u3010New\u301170mai Dash Cam A410 Neo 1440P HDR Dual-Channel Built-in GPS f/1.6 Supercapacitor Wi-Fi 6 24H Parking Car DVR 70mai A410 Neo",
+  "Reebok Mens Stretch Puffer Jacket - Quilted Insulated Hooded Winter Coat"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6232,6 +6225,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137057
 }
