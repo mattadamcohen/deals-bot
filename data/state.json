@@ -7,6 +7,7 @@
   "adhesive hooks": "2026-12-16T13:16:43.894356+00:00",
   "air fryer accessories": "2026-12-13T11:00:58.277452+00:00",
   "baby monitor camera": "2026-12-15T05:01:16.394734+00:00",
+  "backpack": "2026-12-17T06:46:39.335270+00:00",
   "bag sealing clips": "2026-12-14T19:45:52.306774+00:00",
   "board game family": "2026-12-14T16:46:30.585429+00:00",
   "camping lantern": "2026-12-13T14:17:00.309113+00:00",
@@ -25,7 +26,6 @@
   "kids headphones": "2026-12-14T13:01:42.693992+00:00",
   "kids night light": "2026-12-14T06:45:45.031341+00:00",
   "kids school backpack": "2026-12-14T18:46:01.192948+00:00",
-  "kids science experiment kit": "2026-12-13T06:31:11.280405+00:00",
   "kids toys": "2026-12-14T05:16:00.411866+00:00",
   "kitchen gadgets": "2026-12-13T08:05:02.051203+00:00",
   "lint remover": "2026-12-16T11:31:14.251325+00:00",
@@ -51,7 +51,6 @@
   "travel packing cubes": "2026-12-14T15:45:59.566168+00:00",
   "tv backlight led sync": "2026-12-16T08:15:57.665213+00:00",
   "vacuum storage bags": "2026-12-15T17:45:58.943677+00:00",
-  "vegetable peeler": "2026-12-13T05:31:05.133648+00:00",
   "wall clock modern": "2026-12-16T18:31:51.567535+00:00",
   "wifi security camera outdoor": "2026-12-15T15:45:55.089358+00:00",
   "wireless earbuds": "2026-12-15T08:16:21.313601+00:00"
@@ -181,7 +180,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 4
+  "2026-12-17": 5
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -701,6 +700,7 @@
   "car trunk storage bag": "2026-12-01T19:30:57.642329+00:00",
   "car vacuum cleaner pa": "2026-11-26T15:15:54.674647+00:00",
   "car vacuum cleaner wireless": "2026-11-18T17:30:57.470212+00:00",
+  "care bears plush keychain": "2026-12-17T06:46:43.916012+00:00",
   "carhartt force relaxed fit": "2026-12-16T13:46:43.389677+00:00",
   "carhartt iconic k logo": "2026-12-15T18:17:12.169733+00:00",
   "carhartt loose fit heavyweight": "2026-12-12T18:02:04.383186+00:00",
@@ -3016,7 +3016,7 @@
  "last_group_at": "2026-12-16T17:04:15.739778+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T06:19:31.926710+00:00",
- "last_post_at": "2026-12-17T06:19:39.500079+00:00",
+ "last_post_at": "2026-12-17T06:46:43.915800+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5424,6 +5424,7 @@
   "ali-1005012328446845": "2026-12-14T20:31:13.751549+00:00",
   "ali-1005012356700292": "2026-11-17T12:30:56.536813+00:00",
   "ali-1005012370649612": "2026-11-22T16:01:17.473481+00:00",
+  "ali-1005012374566208": "2026-12-17T06:46:43.866085+00:00",
   "ali-1005012388919363": "2026-11-29T19:45:57.908472+00:00",
   "ali-1005012390398338": "2026-12-15T08:16:24.208021+00:00",
   "ali-1005012399474701": "2026-11-18T18:31:03.540637+00:00",
@@ -5594,10 +5595,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/insulated water bottle straw",
   "beauty/11060451",
-  "videogames/402053011"
+  "videogames/402053011",
+  "aliexpress/backpack"
  ],
  "recent_groups": [
   "home-garden",
@@ -5608,17 +5609,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "kitchen",
   "tech",
   "fashion",
   "other",
   "kitchen",
   "beauty",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set",
   "9 Inch Large Digital Wall Clock USB Powered TEMP Humidity Week Auto Dimmer DST Table Clock 12/24H Electronic LED Alarm Clock",
   "Clarks Men's Whiddon Cap",
   "Marklife P15 Thermal Label Printer Mini Handheld Bluetooth Wireless Labeling Machine With Adhesive Label For Price Tags Noink",
@@ -5629,7 +5629,8 @@
   "Clarks Men's Bradley Vibe Oxfords",
   "600ml Thermos Portable Stainless Steel Coffee Cup Thermos Bottle with Straw Insulation Drinkware Does Not Contain BPA",
   "EADEM Tinted Lip Balm, Moisturizing Lip Gloss Tube for Women, Butter Mochi",
-  "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series"
+  "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series",
+  "Care Bears Plush Keychain with Squeak Sound 15cm Cute Bear Pendant for Backpack Luggage Ornament Decor Kid Birthday Holiday Gift"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5932,6 +5933,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 0,
  "tg_offset": 260137044
 }
