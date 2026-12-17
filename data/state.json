@@ -34,8 +34,8 @@
   "magsafe stand": "2026-12-16T16:45:52.892466+00:00",
   "minimalist watch": "2026-12-17T16:15:56.313603+00:00",
   "motion sensor night light": "2026-12-16T09:15:47.297621+00:00",
-  "pet water fountain": "2026-12-13T16:16:17.237163+00:00",
   "phone holder car": "2026-12-17T15:01:06.006144+00:00",
+  "portable fan": "2026-12-17T16:45:57.839838+00:00",
   "rc climbing lizard toy": "2026-12-16T06:31:06.401787+00:00",
   "rc wall climbing car": "2026-12-14T15:16:34.825544+00:00",
   "reusable zip lock bags": "2026-12-14T09:46:07.751752+00:00",
@@ -185,7 +185,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 28
+  "2026-12-17": 29
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -938,6 +938,7 @@
   "g free yoga pants": "2026-11-22T16:31:06.510441+00:00",
   "g kidiwatch": "2026-12-02T15:16:05.657621+00:00",
   "g thumb camera": "2026-12-04T12:01:00.433572+00:00",
+  "gaiatop usb desktop fan": "2026-12-17T16:46:05.092936+00:00",
   "gamepad wireless gaming controller": "2026-11-30T17:46:41.948301+00:00",
   "gamesir nova lite wireless": "2026-12-11T07:05:45.752137+00:00",
   "gamesir x s mobile": "2026-11-17T12:30:56.593447+00:00",
@@ -3045,7 +3046,7 @@
  "last_group_at": "2026-12-17T10:04:07.029458+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T11:19:53.444726+00:00",
- "last_post_at": "2026-12-17T16:31:40.669802+00:00",
+ "last_post_at": "2026-12-17T16:46:05.092724+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5216,6 +5217,7 @@
   "ali-1005005058062191": "2026-11-27T11:16:14.512926+00:00",
   "ali-1005005108782490": "2026-12-01T06:15:49.201725+00:00",
   "ali-1005005124857670": "2026-11-29T07:15:47.752250+00:00",
+  "ali-1005005192895845": "2026-12-17T16:46:04.952043+00:00",
   "ali-1005005200574065": "2026-12-12T13:16:50.770815+00:00",
   "ali-1005005210163156": "2026-11-22T18:45:55.684321+00:00",
   "ali-1005005266133348": "2026-11-26T13:16:58.791579+00:00",
@@ -5880,10 +5882,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/phone holder car",
   "pick",
   "aliexpress/minimalist watch",
-  "pick"
+  "pick",
+  "aliexpress/portable fan"
  ],
  "recent_groups": [
   "fashion",
@@ -5894,17 +5896,16 @@
   "pc"
  ],
  "recent_themes": [
-  "home",
   "tech",
   "other",
   "fashion",
   "tech",
   "kids",
   "fashion",
-  "kitchen"
+  "kitchen",
+  "home"
  ],
  "recent_titles": [
-  "2027 Smart HD Video Doorbell Camera Wireless 1080P HD with Night Vision 2.4G WiFi Motion Detection 2-Way Audio and Cloud Service",
   "Women's Ankle Socks, 5 Pairs, Bamboo Rayon Ultra Thin Low Cut",
   "DIY Balloon Car Racer 3D Puzzle Science Experiment Kits Balloon Powered Car for Boy Girls Kids Birthday Gift Children",
   "Champion Women's Powerblend Fleece Pullover Hoodie, C Logo",
@@ -5915,7 +5916,8 @@
   "Universal Car Dashboard Phone Mount Non-Slip Silicone 360\u00b0 Rotation Cell Phone Holder for Head Up Navigation",
   "LEGO Disney Lilo and Stitch Beach House 43268",
   "ADDIESDIVE Stainless Steel Watch Men's European and American Business Leisure Quartz Watch Waterproof Outdoor Sports Watch",
-  "SNOWCLAD Non Stick Frying Pans,12-Inch Stainless Steel Skillet,Pan with Lid"
+  "SNOWCLAD Non Stick Frying Pans,12-Inch Stainless Steel Skillet,Pan with Lid",
+  "GAIATOP Mini USB Desktop Fan Portable Fan Desktop Office USB Quiet Cooling Fans Three Speed Adjustment Suitable For Home Office"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6247,6 +6249,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137051
 }
