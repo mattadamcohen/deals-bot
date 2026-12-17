@@ -2245,6 +2245,7 @@
   "carousel_every_days": 3,
   "video_slots": [],
   "scheduled_picks": [
+    {"store": "amazon", "id": "B0HQZD8V3X", "url": "https://www.amazon.com/dp/B0HQZD8V3X", "alt": [], "over_cap_ok": true, "sid": "pick-1218x-B0HQZD8V3X", "not_before": "2026-12-18T07:30:00+00:00"},
     {"store": "aliexpress", "id": "1005008144807699", "url": "https://www.aliexpress.com/item/1005008144807699.html", "alt": [], "over_cap_ok": true, "sid": "pick-1217x-1005008144807699", "not_before": "2026-12-17T13:30:00+00:00"},
     {"store": "amazon", "id": "B0DDPBTWFN", "url": "https://www.amazon.com/dp/B0DDPBTWFN", "alt": [], "over_cap_ok": true, "sid": "pick-1217x-B0DDPBTWFN", "not_before": "2026-12-17T14:30:00+00:00"},
     {"store": "amazon", "id": "B0H5J27MLN", "url": "https://www.amazon.com/dp/B0H5J27MLN", "alt": [], "over_cap_ok": true, "sid": "pick-1217x-B0H5J27MLN", "not_before": "2026-12-17T16:30:00+00:00"},
