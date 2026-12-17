@@ -183,7 +183,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 12
+  "2026-12-17": 13
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1074,12 +1074,15 @@
   "led touch pocket watch": "2026-12-14T18:46:06.193641+00:00",
   "led wall lights outdoor": "2026-11-21T13:31:03.898090+00:00",
   "lee all purpose classic": "2026-12-06T13:15:54.242999+00:00",
+  "lee big tall legendary": "2026-12-17T10:04:07.028753+00:00",
   "lee extreme motion athletic": "2026-11-29T19:31:08.049466+00:00",
   "lee extreme motion regular": "2026-12-14T10:18:54.118521+00:00",
+  "lee legendary regular boot": "2026-12-17T10:04:06.958914+00:00",
   "lee legendary slim straight": "2026-12-09T10:04:21.503868+00:00",
   "lee legendary workwear carpenter": "2026-12-11T17:09:27.517923+00:00",
   "lee men s extreme": "2026-12-11T17:09:27.562151+00:00",
   "lee relaxed fit straight": "2026-12-14T10:18:54.020652+00:00",
+  "lee x soft regular": "2026-12-17T10:04:06.908598+00:00",
   "lego icons": "2026-12-13T15:30:48.917293+00:00",
   "lego pok mon": "2026-12-07T05:01:02.872491+00:00",
   "lego pok mon eevee": "2026-11-26T14:01:14.240166+00:00",
@@ -1664,7 +1667,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
   "focus-men-s-brand-fashion-2026-12-01-12",
@@ -1723,7 +1725,8 @@
   "focus-men-s-brand-fashion-2026-12-16-12",
   "focus-men-s-brand-fashion-2026-12-16-18",
   "focus-men-s-brand-fashion-2026-12-16-21",
-  "focus-men-s-brand-fashion-2026-12-17-11"
+  "focus-men-s-brand-fashion-2026-12-17-11",
+  "focus-men-s-brand-fashion-2026-12-17-12"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3013,9 +3016,9 @@
   "2075477135",
   "682933689"
  ],
- "group_idx": 2,
+ "group_idx": 3,
  "group_sent": {
-  "2026-12-16": 2
+  "2026-12-17": 1
  },
  "group_tries": {
   "2026-12-13": 1
@@ -3028,10 +3031,10 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_coupon_day": "2026-12-13",
- "last_group_at": "2026-12-16T17:04:15.739778+00:00",
+ "last_group_at": "2026-12-17T10:04:07.029458+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T06:19:31.926710+00:00",
- "last_post_at": "2026-12-17T09:31:38.847668+00:00",
+ "last_post_at": "2026-12-17T10:04:07.028764+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4372,6 +4375,30 @@
    "sid": "focus-brand-tech-2026-12-17-10",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-17-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-17-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-17-12",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4639,6 +4666,8 @@
   "B0C9SS98LM": "2026-12-16T16:31:37.045078+00:00",
   "B0C9SXK921": "2026-11-30T16:03:32.557146+00:00",
   "B0CB216PR5": "2026-12-15T10:19:26.136088+00:00",
+  "B0CBDJSGSX": "2026-12-17T10:04:06.958925+00:00",
+  "B0CBL1Z8YD": "2026-12-17T10:04:06.908611+00:00",
   "B0CBP8CL71": "2026-12-02T14:20:38.685746+00:00",
   "B0CBP9H61D": "2026-12-06T17:01:14.250922+00:00",
   "B0CCP5M5BS": "2026-12-06T16:45:54.750711+00:00",
@@ -4723,6 +4752,7 @@
   "B0DFQ499XV": "2026-12-02T09:32:02.230323+00:00",
   "B0DFRL3GHB": "2026-12-17T05:36:20.242100+00:00",
   "B0DFVRRGVQ": "2026-12-16T14:46:08.211793+00:00",
+  "B0DFVSPQ65": "2026-12-17T10:04:06.705556+00:00",
   "B0DGB3TTQP": "2026-12-16T10:03:58.100080+00:00",
   "B0DGPSZVW3": "2026-11-21T12:30:52.946948+00:00",
   "B0DHCZXX2V": "2026-12-16T05:24:46.079723+00:00",
