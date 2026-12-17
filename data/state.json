@@ -39,7 +39,6 @@
   "rc climbing lizard toy": "2026-12-16T06:31:06.401787+00:00",
   "rc wall climbing car": "2026-12-14T15:16:34.825544+00:00",
   "reusable zip lock bags": "2026-12-14T09:46:07.751752+00:00",
-  "shower head high pressure": "2026-12-13T07:05:37.366814+00:00",
   "smart plug wifi": "2026-12-15T06:30:57.217666+00:00",
   "smart watch": "2026-12-16T05:45:46.955403+00:00",
   "solar garden lights": "2026-12-14T11:31:02.129957+00:00",
@@ -51,6 +50,7 @@
   "travel packing cubes": "2026-12-14T15:45:59.566168+00:00",
   "tv backlight led sync": "2026-12-16T08:15:57.665213+00:00",
   "vacuum storage bags": "2026-12-15T17:45:58.943677+00:00",
+  "video doorbell": "2026-12-17T07:16:16.537975+00:00",
   "wall clock modern": "2026-12-16T18:31:51.567535+00:00",
   "wifi security camera outdoor": "2026-12-15T15:45:55.089358+00:00",
   "wireless earbuds": "2026-12-15T08:16:21.313601+00:00"
@@ -180,7 +180,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 6
+  "2026-12-17": 7
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1406,6 +1406,7 @@
   "sky dragon pendant marshmallow": "2026-12-12T08:46:00.892664+00:00",
   "slip on elastic chelsea": "2026-12-07T06:01:08.222156+00:00",
   "smart cat water fountain": "2026-11-27T08:02:08.073726+00:00",
+  "smart wireless doorbell door": "2026-12-17T07:16:20.740173+00:00",
   "smartai v cordless stick": "2026-11-27T18:00:57.077807+00:00",
   "smartrike breeze s": "2026-12-09T14:06:01.874194+00:00",
   "solar bubble balls lamp": "2026-11-29T06:01:00.295680+00:00",
@@ -3019,7 +3020,7 @@
  "last_group_at": "2026-12-16T17:04:15.739778+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T06:19:31.926710+00:00",
- "last_post_at": "2026-12-17T07:02:07.692803+00:00",
+ "last_post_at": "2026-12-17T07:16:20.739955+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5172,6 +5173,7 @@
   "ali-1005008226452050": "2026-11-21T05:31:25.446745+00:00",
   "ali-1005008248166146": "2026-12-11T14:31:08.972926+00:00",
   "ali-1005008285607100": "2026-12-05T15:30:50.165268+00:00",
+  "ali-1005008294996431": "2026-12-17T07:16:20.694764+00:00",
   "ali-1005008299487606": "2026-12-01T12:30:59.471051+00:00",
   "ali-1005008352874066": "2026-11-27T14:31:00.338732+00:00",
   "ali-1005008372564723": "2026-11-22T18:01:10.891697+00:00",
@@ -5599,10 +5601,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "beauty/11060451",
   "videogames/402053011",
   "aliexpress/backpack",
-  "pick"
+  "pick",
+  "aliexpress/video doorbell"
  ],
  "recent_groups": [
   "home-garden",
@@ -5613,17 +5615,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "other",
   "kitchen",
   "beauty",
   "tech",
   "fashion",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Clarks Men's Whiddon Cap",
   "Marklife P15 Thermal Label Printer Mini Handheld Bluetooth Wireless Labeling Machine With Adhesive Label For Price Tags Noink",
   "GUESS Samantha Logo Shoulder Bag",
   "1pack Coffee Bean Storage Container Airtight Lid Sealed with Press-Down Vacuum Glass Coffee Canister,Food Storage,Coffee,Tea",
@@ -5634,7 +5635,8 @@
   "EADEM Tinted Lip Balm, Moisturizing Lip Gloss Tube for Women, Butter Mochi",
   "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series",
   "Care Bears Plush Keychain with Squeak Sound 15cm Cute Bear Pendant for Backpack Luggage Ornament Decor Kid Birthday Holiday Gift",
-  "Tommy Hilfiger Men's Hooded Performance Fleece Jacket"
+  "Tommy Hilfiger Men's Hooded Performance Fleece Jacket",
+  "Smart Wireless Doorbell Door Chime Kit No Socket Required 300M/984 FT Remote 38 Songs Melodies Sound Home Door Bell Battery Type"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5937,6 +5939,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137045
 }
