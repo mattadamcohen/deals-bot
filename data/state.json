@@ -187,7 +187,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 34
+  "2026-12-17": 35
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -982,6 +982,7 @@
   "herd mentality board game": "2026-11-25T15:30:57.727908+00:00",
   "herschel unisex city backpack": "2026-12-08T20:31:56.301536+00:00",
   "high quality magnetic ott-box": "2026-12-04T10:01:01.351402+00:00",
+  "homefish outdoor lightweight sports": "2026-12-17T19:31:25.185581+00:00",
   "horizon group usa slimygloop": "2026-11-29T15:46:11.526488+00:00",
   "horusdy metric spanner set": "2026-11-29T09:02:34.174866+00:00",
   "hot cute assorted squishy": "2026-11-19T09:01:16.698013+00:00",
@@ -3041,7 +3042,7 @@
  "last_group_at": "2026-12-17T17:18:55.412245+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T19:04:51.049412+00:00",
- "last_post_at": "2026-12-17T19:06:56.507117+00:00",
+ "last_post_at": "2026-12-17T19:31:25.185128+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4340,15 +4341,6 @@
   },
   {
    "alt": [],
-   "id": "1005006995024760",
-   "not_before": "2026-12-17T19:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1217m-1005006995024760",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005006995024760.html"
-  },
-  {
-   "alt": [],
    "id": "1005007354557673",
    "not_before": "2026-12-18T15:30:00+00:00",
    "over_cap_ok": true,
@@ -5311,6 +5303,7 @@
   "ali-1005006994460937": "2026-12-03T18:45:59.671886+00:00",
   "ali-1005006994669841": "2026-11-18T11:31:07.167293+00:00",
   "ali-1005006994770005": "2026-11-27T16:15:52.322065+00:00",
+  "ali-1005006995024760": "2026-12-17T19:31:25.103729+00:00",
   "ali-1005006995411009": "2026-12-13T11:01:02.239533+00:00",
   "ali-1005006996206751": "2026-12-10T09:31:13.151275+00:00",
   "ali-1005006996242795": "2026-11-18T16:31:48.089006+00:00",
@@ -5881,10 +5874,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/portable fan",
   "pick",
   "pick",
-  "toys-and-games/166220011"
+  "toys-and-games/166220011",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5895,17 +5888,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "kids",
   "fashion",
   "kitchen",
   "home",
   "tech",
   "other",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "Jellyfish Lamp LED Color Changing Aquarium Light with 8 Colors, Home Decoration Night Light for Bedroom Living Room",
   "Netac DDR4 Memory Shadow Ill 3200MHz 3600MHz Ram UDIMM DDR4 8G 16G 8Gx2 16Gx2 with Aluminum Heatsink Support XMP2.0 for Desktop",
   "Calvin Klein Women's Floral Knit Short Sleeve Top",
   "Pudolla Men's Softshell Jacket Hooded Fleece Lined Coats for Outdoor Work",
@@ -5916,7 +5908,8 @@
   "GAIATOP Mini USB Desktop Fan Portable Fan Desktop Office USB Quiet Cooling Fans Three Speed Adjustment Suitable For Home Office",
   "Baseus GH02 Gaming Wireless Headphone with Mic Over-Ear Headphones Bluetooth 5.3 40mm Driver 2.4G/Wireless/Cable RGB Headsets",
   "New Balance Men's 608 V5 Cross Trainer",
-  "TALES 150 Conversation Cards, Perfect for Dinners, Road Trips, Classrooms & Game Nights, Gifts & Gatherings, Conversation Starters to Spark Creativity (Family Edition)"
+  "TALES 150 Conversation Cards, Perfect for Dinners, Road Trips, Classrooms & Game Nights, Gifts & Gatherings, Conversation Starters to Spark Creativity (Family Edition)",
+  "HOMEFISH Outdoor Lightweight Small Sports MEN'S Backpack"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
