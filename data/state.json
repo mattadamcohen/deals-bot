@@ -21,6 +21,7 @@
   "gift set for men": "2026-12-15T15:15:53.164904+00:00",
   "glass food storage containers": "2026-12-16T20:15:58.941139+00:00",
   "handheld thermal printer": "2026-12-16T19:30:53.553097+00:00",
+  "insulated water bottle straw": "2026-12-17T05:16:30.032815+00:00",
   "kids headphones": "2026-12-14T13:01:42.693992+00:00",
   "kids night light": "2026-12-14T06:45:45.031341+00:00",
   "kids school backpack": "2026-12-14T18:46:01.192948+00:00",
@@ -38,7 +39,6 @@
   "rc climbing lizard toy": "2026-12-16T06:31:06.401787+00:00",
   "rc wall climbing car": "2026-12-14T15:16:34.825544+00:00",
   "reusable zip lock bags": "2026-12-14T09:46:07.751752+00:00",
-  "robot vacuum cleaner": "2026-12-13T05:01:30.962867+00:00",
   "shower head high pressure": "2026-12-13T07:05:37.366814+00:00",
   "smart plug wifi": "2026-12-15T06:30:57.217666+00:00",
   "smart watch": "2026-12-16T05:45:46.955403+00:00",
@@ -180,7 +180,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 1
+  "2026-12-17": 2
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1472,6 +1472,7 @@
   "the binding of isaac": "2026-12-07T11:35:58.204081+00:00",
   "the uzzle board game": "2026-11-25T09:34:09.659230+00:00",
   "thermos funtainer water bottle": "2026-11-29T14:31:08.774979+00:00",
+  "thermos portable stainless steel": "2026-12-17T05:16:35.876224+00:00",
   "thicken camping mat inflatable": "2026-11-29T05:31:05.288848+00:00",
   "thinkrider training mat yoga": "2026-11-27T08:31:00.977436+00:00",
   "thuram outdoor tactical bag": "2026-12-02T17:46:56.639388+00:00",
@@ -3019,7 +3020,7 @@
  "last_group_at": "2026-12-16T17:04:15.739778+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T18:05:07.889363+00:00",
- "last_post_at": "2026-12-17T05:01:52.024817+00:00",
+ "last_post_at": "2026-12-17T05:16:35.876073+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4959,6 +4960,7 @@
   "ali-1005005703405239": "2026-11-23T11:01:10.622447+00:00",
   "ali-1005005705804534": "2026-12-11T19:46:00.759525+00:00",
   "ali-1005005876048559": "2026-12-15T10:49:33.043028+00:00",
+  "ali-1005005906219932": "2026-12-17T05:16:35.834122+00:00",
   "ali-1005005939932887": "2026-12-10T17:17:30.502432+00:00",
   "ali-1005005968742948": "2026-11-22T15:32:29.922830+00:00",
   "ali-1005005972760920": "2026-11-19T19:01:02.038780+00:00",
@@ -5598,10 +5600,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/glass food storage containers",
   "pick",
   "aliexpress/travel neck pillow",
-  "pick"
+  "pick",
+  "aliexpress/insulated water bottle straw"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5612,17 +5614,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "home",
   "other",
   "tech",
   "fashion",
   "kitchen",
   "tech",
   "fashion",
-  "other"
+  "other",
+  "kitchen"
  ],
  "recent_titles": [
-  "Cole Haan Men's Grand Atlantic Oxford",
   "720 Rotate Metal Magnetic Car Phone Holder Foldable Magsafe Phone Stand Air Vent Magnet Mount GPS Support For All Phones",
   "GUESS Carrie Mini Crossbody",
   "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set",
@@ -5633,7 +5634,8 @@
   "1pack Coffee Bean Storage Container Airtight Lid Sealed with Press-Down Vacuum Glass Coffee Canister,Food Storage,Coffee,Tea",
   "USB C to Garmin Watch Charger Cable Adapter 4-Pack,Type-C Garmin Charging Cord Adapt for Fenix 9 8 7 6 Pro Solar,Vivoactive 6 5 4S,Venu 3 3S SQ,Forerunner 165/55/970/965/265,Tactix,Instinct 3,Epix 2",
   "Westtune Camping Pillow Portable Self Inflating Sleeping Pillow 3D Ultralight Sponge Compact Pillow Outdoor Travel Neck Pillow",
-  "Clarks Men's Bradley Vibe Oxfords"
+  "Clarks Men's Bradley Vibe Oxfords",
+  "600ml Thermos Portable Stainless Steel Coffee Cup Thermos Bottle with Straw Insulation Drinkware Does Not Contain BPA"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5936,6 +5938,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137044
 }
