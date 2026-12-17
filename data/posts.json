@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0CN7Z563F",
-  "title": "Carhartt Men's Force Relaxed Fit Midweight Short-Sleeve Pocket T-Shirt",
-  "title_he": "Carhartt Men's Force Relaxed Fit חולצת כיס עם שרוולים קצרים בכושר בינוני",
-  "price": "$27.99",
-  "was": "",
-  "discount": "",
-  "rating": "4.7",
-  "reviews": "6,923",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2720,
-  "image": "https://m.media-amazon.com/images/I/81Z3kQzlsoL._AC_SL1500_.jpg",
-  "variant": 42,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2720,
-   2721
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/249a1b7e-0f45-446f-808d-7aa65de06c27/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-16T13:46:43.386672+00:00"
- },
- {
   "asin": "B0GV33HP5T",
   "title": "LovinPet Pajamas Set Long Sleeve Sleepwear, Unisex 2-Piece Pajama Set, Long-Sleeve Sleep Top and Lounge Pants for Adults",
   "title_he": "👕 סט פיג׳מה ארוך, חולצה ומכנסיים (הרבה צבעים והדפסים)",
@@ -1199,5 +1169,35 @@
   "category_en": "Bags",
   "category_he": "תיקים",
   "posted_at": "2026-12-17T06:46:43.914234+00:00"
+ },
+ {
+  "asin": "B0914WV1X9",
+  "title": "Tommy Hilfiger Men's Hooded Performance Fleece Jacket",
+  "title_he": "מעיל צמר פרפורמנס גברים של טומי הילפיגר",
+  "price": "$55.85",
+  "was": "",
+  "discount": "",
+  "rating": "4.7",
+  "reviews": "575",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2791,
+  "image": "https://m.media-amazon.com/images/I/91HvG06Y10S._AC_SL1500_.jpg",
+  "variant": 865,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2791,
+   2792
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/a4e5c5db-41f0-4aec-8eaf-1391323e0ab7.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-17T07:02:07.690549+00:00"
  }
 ]
