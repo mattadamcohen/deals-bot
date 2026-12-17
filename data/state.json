@@ -180,7 +180,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 7
+  "2026-12-17": 8
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -230,6 +230,7 @@
   "B09X21BH3P": "2026-12-02T08:16:46.550102+00:00",
   "B09XB4SHTB": "2026-11-26T06:01:06.279002+00:00",
   "B09XGKJV3R": "2026-12-10T05:16:11.017536+00:00",
+  "B09YV1GQRB": "2026-12-17T07:46:00.157118+00:00",
   "B0B9WN3PFY": "2026-11-24T09:19:41.368315+00:00",
   "B0B9XB3TQS": "2026-12-16T08:31:17.439347+00:00",
   "B0BDBJ69RG": "2026-12-07T09:46:32.400003+00:00",
@@ -1298,6 +1299,7 @@
   "popdeer pd-ja a in-": "2026-11-17T08:31:50.520762+00:00",
   "portable air pump wireless": "2026-12-02T13:30:55.189357+00:00",
   "portable and convenient stain": "2026-12-15T11:20:35.219768+00:00",
+  "portable camping kitchen utensil": "2026-12-17T07:46:00.157123+00:00",
   "portable folding camping egg": "2026-12-11T20:31:36.601194+00:00",
   "portable monitor hdmi-compatible laptop": "2026-11-30T05:46:04.509792+00:00",
   "portable monitor inch fhd": "2026-11-26T20:15:51.955050+00:00",
@@ -2494,7 +2496,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 640,
+ "giveaway_last_count": 639,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3020,7 +3022,7 @@
  "last_group_at": "2026-12-16T17:04:15.739778+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T06:19:31.926710+00:00",
- "last_post_at": "2026-12-17T07:16:20.739955+00:00",
+ "last_post_at": "2026-12-17T07:46:00.156742+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3090,7 +3092,7 @@
   },
   "2026-12-17": {
    "joined": 3,
-   "left": 0
+   "left": 1
   }
  },
  "next_category": 12,
@@ -4304,15 +4306,6 @@
   },
   {
    "alt": [],
-   "id": "B09B4HCTC1",
-   "not_before": "2026-12-17T07:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1217m-B09B4HCTC1",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B09B4HCTC1"
-  },
-  {
-   "alt": [],
    "id": "1005009960242702",
    "not_before": "2026-12-17T11:30:00+00:00",
    "over_cap_ok": true,
@@ -4552,6 +4545,7 @@
   "B098KY5ZFM": "2026-12-09T10:04:21.447434+00:00",
   "B098NSHBQK": "2026-11-26T12:04:31.905234+00:00",
   "B099WTN2TR": "2026-12-06T16:18:56.697783+00:00",
+  "B09B4HCTC1": "2026-12-17T07:46:00.109832+00:00",
   "B09BDG5RP3": "2026-11-18T10:05:20.176356+00:00",
   "B09BDGQYW5": "2026-12-13T11:16:54.917320+00:00",
   "B09H25VF96": "2026-12-04T09:30:56.631931+00:00",
@@ -5601,10 +5595,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "videogames/402053011",
   "aliexpress/backpack",
   "pick",
-  "aliexpress/video doorbell"
+  "aliexpress/video doorbell",
+  "pick"
  ],
  "recent_groups": [
   "home-garden",
@@ -5615,17 +5609,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "kitchen",
   "beauty",
   "tech",
   "fashion",
   "fashion",
-  "tech"
+  "tech",
+  "kitchen"
  ],
  "recent_titles": [
-  "Marklife P15 Thermal Label Printer Mini Handheld Bluetooth Wireless Labeling Machine With Adhesive Label For Price Tags Noink",
   "GUESS Samantha Logo Shoulder Bag",
   "1pack Coffee Bean Storage Container Airtight Lid Sealed with Press-Down Vacuum Glass Coffee Canister,Food Storage,Coffee,Tea",
   "USB C to Garmin Watch Charger Cable Adapter 4-Pack,Type-C Garmin Charging Cord Adapt for Fenix 9 8 7 6 Pro Solar,Vivoactive 6 5 4S,Venu 3 3S SQ,Forerunner 165/55/970/965/265,Tactix,Instinct 3,Epix 2",
@@ -5636,7 +5629,8 @@
   "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series",
   "Care Bears Plush Keychain with Squeak Sound 15cm Cute Bear Pendant for Backpack Luggage Ornament Decor Kid Birthday Holiday Gift",
   "Tommy Hilfiger Men's Hooded Performance Fleece Jacket",
-  "Smart Wireless Doorbell Door Chime Kit No Socket Required 300M/984 FT Remote 38 Songs Melodies Sound Home Door Bell Battery Type"
+  "Smart Wireless Doorbell Door Chime Kit No Socket Required 300M/984 FT Remote 38 Songs Melodies Sound Home Door Bell Battery Type",
+  "Portable Camping Kitchen Utensil Set-27 Piece Cookware Kit, Stainless Steel Outdoor Cooking and Grilling Utensil Organizer Travel Set Perfect for Travel, Picnics, RVs, Camping, BBQs, Parties and More"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5939,6 +5933,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260137045
+ "since_ali": 1,
+ "tg_offset": 260137046
 }
