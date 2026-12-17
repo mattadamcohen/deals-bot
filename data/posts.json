@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0CPLVLFK2",
-  "title": "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set",
-  "title_he": "סט בלנדר יד טבילה Turelar עם חוט, 1100W 5 ב-1",
-  "price": "$35.99",
-  "was": "$39.99",
-  "discount": "10%",
-  "rating": "4.5",
-  "reviews": "8,874",
-  "rank": 5,
-  "source": "bestsellers",
-  "message_id": 2762,
-  "image": "https://m.media-amazon.com/images/I/61XRVcpkxxL._AC_SL1500_.jpg",
-  "variant": 465,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2762,
-   2763
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/e84b0b10-99f5-4a8d-b004-137c7635b8ee/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "kitchen/289913",
-  "category_en": "Kitchen Small Appliances",
-  "category_he": "מכשירי מטבח",
-  "posted_at": "2026-12-16T18:05:31.909110+00:00"
- },
- {
   "asin": "ali-1005007188472452",
   "title": "9 Inch Large Digital Wall Clock USB Powered TEMP Humidity Week Auto Dimmer DST Table Clock 12/24H Electronic LED Alarm Clock",
   "title_he": "9 אינץ' שעון קיר דיגיטלי גדול USB מופעל TEMP לחות שבוע אוטומטי דימר DST שעון שולחן 12/24H שעון מעורר LED אלקטרוני",
@@ -1177,5 +1147,35 @@
   "category_en": "",
   "category_he": "",
   "posted_at": "2026-12-17T12:05:57.984072+00:00"
+ },
+ {
+  "asin": "B0GHMKCNGZ",
+  "title": "Women's Ankle Socks, 5 Pairs, Bamboo Rayon Ultra Thin Low Cut",
+  "title_he": "גרבי קרסול לנשים, 5 זוגות, גזרה נמוכה במיוחד במבוק קרן",
+  "price": "$8.99",
+  "was": "",
+  "discount": "31%",
+  "rating": "4.5",
+  "reviews": "865",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2823,
+  "image": "https://m.media-amazon.com/images/I/71lSS+wYXdL._AC_SL1500_.jpg",
+  "variant": 422,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2823,
+   2824
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/b4d41a7a-a087-4284-bc09-125057c349cf/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-17T12:31:19.599913+00:00"
  }
 ]

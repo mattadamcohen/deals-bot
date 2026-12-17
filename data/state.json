@@ -185,7 +185,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 17
+  "2026-12-17": 18
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -429,7 +429,7 @@
   "B0GCMKDSJB": "2026-11-27T14:49:08.342463+00:00",
   "B0GCZR3LGK": "2026-11-24T13:01:00.222788+00:00",
   "B0GGQQ2NQ1": "2026-11-19T18:01:09.178092+00:00",
-  "B0GHMMYZWC": "2026-11-30T11:01:09.657167+00:00",
+  "B0GHMMYZWC": "2026-12-17T12:31:19.603250+00:00",
   "B0GHMZXX8Y": "2026-11-21T16:01:21.299090+00:00",
   "B0GHPG83YK": "2026-12-04T12:31:20.820532+00:00",
   "B0GJ4TNZ7P": "2026-12-16T09:31:16.351682+00:00",
@@ -597,7 +597,7 @@
   "alloy car model set": "2026-12-09T13:45:55.208358+00:00",
   "amazon essentials cotton flannel": "2026-12-13T16:49:41.077393+00:00",
   "amoudo portable monitor x": "2026-11-20T11:00:57.363099+00:00",
-  "ankle socks": "2026-11-30T11:01:09.657174+00:00",
+  "ankle socks": "2026-12-17T12:31:19.603258+00:00",
   "anne klein resin bracelet": "2026-12-07T16:05:40.638662+00:00",
   "apexshift winter jacket warm": "2026-12-11T11:01:07.565631+00:00",
   "ariel": "2026-12-10T13:45:53.556036+00:00",
@@ -3033,7 +3033,7 @@
  "last_group_at": "2026-12-17T10:04:07.029458+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T11:19:53.444726+00:00",
- "last_post_at": "2026-12-17T12:05:57.986502+00:00",
+ "last_post_at": "2026-12-17T12:31:19.602717+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4309,15 +4309,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B0GHMKCNGZ",
-   "not_before": "2026-12-17T12:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1217-B0GHMKCNGZ",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0GHMKCNGZ"
-  },
-  {
-   "alt": [],
    "id": "B0GS73XX8M",
    "not_before": "2026-12-18T09:30:00+00:00",
    "over_cap_ok": true,
@@ -4369,14 +4360,6 @@
    "sid": "pick-1219-1005012360000909",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005012360000909.html"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-17-12",
-   "store": "amazon_focus",
-   "url": "focus"
   },
   {
    "focus": true,
@@ -4655,6 +4638,22 @@
    "sid": "pick-1222x-B0DX79V91R",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0DX79V91R"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-17-14",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-17-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -5153,7 +5152,7 @@
   "B0GD6R7CFJ": "2026-12-15T18:31:45.997898+00:00",
   "B0GF83FCQH": "2026-11-26T19:57:25.502821+00:00",
   "B0GGQQ2NQ1": "2026-11-19T18:01:09.096594+00:00",
-  "B0GHMKCNGZ": "2026-11-30T11:01:09.607776+00:00",
+  "B0GHMKCNGZ": "2026-12-17T12:31:19.488750+00:00",
   "B0GHMZXX8Y": "2026-11-21T16:01:21.144762+00:00",
   "B0GJS1GZB9": "2026-12-08T13:46:01.671262+00:00",
   "B0GK93SXHV": "2026-12-13T17:18:41.534390+00:00",
@@ -5897,9 +5896,9 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kitchen gadgets",
   "pick",
   "pc/300189",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -5912,16 +5911,15 @@
  ],
  "recent_themes": [
   "kids",
-  "kids",
   "tech",
   "fashion",
   "kitchen",
   "fashion",
   "tech",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Care Bears Plush Keychain with Squeak Sound 15cm Cute Bear Pendant for Backpack Luggage Ornament Decor Kid Birthday Holiday Gift",
   "Tommy Hilfiger Men's Hooded Performance Fleece Jacket",
   "Smart Wireless Doorbell Door Chime Kit No Socket Required 300M/984 FT Remote 38 Songs Melodies Sound Home Door Bell Battery Type",
   "Portable Camping Kitchen Utensil Set-27 Piece Cookware Kit, Stainless Steel Outdoor Cooking and Grilling Utensil Organizer Travel Set Perfect for Travel, Picnics, RVs, Camping, BBQs, Parties and More",
@@ -5932,7 +5930,8 @@
   "Kitchen Foldable Food Mesh Cover Anti-fly Umbrella Tent Cover Vegetable Fruit Breathable Insect-Proof Lid Food Protection Gadget",
   "Under Armour Women's Rival Fleece Hoodie",
   "TP-Link ER605, Wired Gigabit VPN Router",
-  "2027 Smart HD Video Doorbell Camera Wireless 1080P HD with Night Vision 2.4G WiFi Motion Detection 2-Way Audio and Cloud Service"
+  "2027 Smart HD Video Doorbell Camera Wireless 1080P HD with Night Vision 2.4G WiFi Motion Detection 2-Way Audio and Cloud Service",
+  "Women's Ankle Socks, 5 Pairs, Bamboo Rayon Ultra Thin Low Cut"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6264,6 +6263,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260137047
 }
