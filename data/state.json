@@ -183,7 +183,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 11
+  "2026-12-17": 12
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -422,6 +422,7 @@
   "B0GCB2B52D": "2026-11-19T06:34:11.261469+00:00",
   "B0GCC2JV65": "2026-11-30T16:11:24.514188+00:00",
   "B0GCFWHDM9": "2026-12-10T06:01:37.427605+00:00",
+  "B0GCJQP4HG": "2026-12-17T09:31:38.848124+00:00",
   "B0GCK3VH75": "2026-12-14T09:20:37.919116+00:00",
   "B0GCMKDSJB": "2026-11-27T14:49:08.342463+00:00",
   "B0GCZR3LGK": "2026-11-24T13:01:00.222788+00:00",
@@ -957,6 +958,7 @@
   "guess carrie crossbody": "2026-12-16T17:46:12.814573+00:00",
   "guess juliet flap": "2026-12-16T15:46:12.683111+00:00",
   "guess loven sneaker": "2026-11-28T16:04:35.411122+00:00",
+  "guess noelle ii top": "2026-12-17T09:31:38.848131+00:00",
   "guess renzy sneaker": "2026-12-11T07:30:59.126415+00:00",
   "guess samantha logo shoulder": "2026-12-16T19:46:21.377654+00:00",
   "guess sarai status satchel": "2026-12-08T13:16:08.368618+00:00",
@@ -3029,7 +3031,7 @@
  "last_group_at": "2026-12-16T17:04:15.739778+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T06:19:31.926710+00:00",
- "last_post_at": "2026-12-17T09:16:03.558504+00:00",
+ "last_post_at": "2026-12-17T09:31:38.847668+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4349,22 +4351,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-17-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-17-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-17-11",
@@ -4376,6 +4362,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-17-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-17-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4764,6 +4758,7 @@
   "B0DWXMVSRP": "2026-11-26T13:01:07.468240+00:00",
   "B0DYTQ5GYQ": "2026-11-21T09:34:00.636336+00:00",
   "B0DZBJ3CDW": "2026-12-16T19:00:58.121397+00:00",
+  "B0F11L4J5J": "2026-12-17T09:31:38.822371+00:00",
   "B0F1HGL69D": "2026-12-06T13:46:17.886483+00:00",
   "B0F1WB2PVS": "2026-11-17T12:01:22.904322+00:00",
   "B0F1XFSL64": "2026-12-14T13:46:20.713762+00:00",
@@ -5612,10 +5607,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/kids camera",
   "pick",
-  "aliexpress/Magcubic"
+  "aliexpress/Magcubic",
+  "pick"
  ],
  "recent_groups": [
   "home-garden",
@@ -5626,17 +5621,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "fashion",
   "tech",
   "kitchen",
   "kids",
   "kids",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Westtune Camping Pillow Portable Self Inflating Sleeping Pillow 3D Ultralight Sponge Compact Pillow Outdoor Travel Neck Pillow",
   "Clarks Men's Bradley Vibe Oxfords",
   "600ml Thermos Portable Stainless Steel Coffee Cup Thermos Bottle with Straw Insulation Drinkware Does Not Contain BPA",
   "EADEM Tinted Lip Balm, Moisturizing Lip Gloss Tube for Women, Butter Mochi",
@@ -5647,7 +5641,8 @@
   "Portable Camping Kitchen Utensil Set-27 Piece Cookware Kit, Stainless Steel Outdoor Cooking and Grilling Utensil Organizer Travel Set Perfect for Travel, Picnics, RVs, Camping, BBQs, Parties and More",
   "PRITOM Tablet for Kids 7 Inch Android 13 32 GB WiFi Bluetooth Dual Camera Educational Software Installed with Proof Case",
   "Baby Wearable Blanket - Baby Sleep Sack 100% Cotton - Sleep Sack 6-12 Months - Comfy Soft Lightweight, 2-Pack Set Gender Neutral Grey",
-  "Magcubic 8K Android 14 HY300 PRO Projector Dual Wifi6 290ANSI Allwinner H726 BT5.4 1080P 1280*720P Home Cinema Outdoor Projetor"
+  "Magcubic 8K Android 14 HY300 PRO Projector Dual Wifi6 290ANSI Allwinner H726 BT5.4 1080P 1280*720P Home Cinema Outdoor Projetor",
+  "GUESS Women's Noelle II Top Zip Shoulder Bag"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5950,6 +5945,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137046
 }
