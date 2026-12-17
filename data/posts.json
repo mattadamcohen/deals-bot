@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B083FR4SFM",
-  "title": "Clarks Men's Whiddon Cap",
-  "title_he": "כובע ווידון לגברים של קלארקס",
-  "price": "$60.34",
-  "was": "$105.00",
-  "discount": "43%",
-  "rating": "4.5",
-  "reviews": "5,407",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2765,
-  "image": "https://m.media-amazon.com/images/I/71JcUALCK-L._AC_SL1500_.jpg",
-  "variant": 554,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2765,
-   2766
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/db77ad79-bd5d-4b3e-a483-2fafc765933d/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-16T18:46:28.701623+00:00"
- },
- {
   "asin": "B0FD38JFPX",
   "title": "Bruno Marc Men's KnitFlex Breeze Casual Dress Sneakers",
   "title_he": "Bruno Marc סניקרס אלגנטיות KnitFlex Breeze",
@@ -1177,5 +1147,35 @@
   "category_en": "Kids activities",
   "category_he": "פעילות לילדים",
   "posted_at": "2026-12-17T12:46:49.085996+00:00"
+ },
+ {
+  "asin": "B0HMC6VCR2",
+  "title": "Women's Cropped Trench Shirt Button Down Casual Jacket with Belt",
+  "title_he": "חולצת טרנץ' קצוצה לנשים מעיל קז'ואל עם חגורה",
+  "price": "$34.89",
+  "was": "$41.99",
+  "discount": "17%",
+  "rating": "4.2",
+  "reviews": "20",
+  "rank": "",
+  "source": "campaign",
+  "message_id": 2826,
+  "image": "https://m.media-amazon.com/images/I/716frj1SLxL._AC_SL1500_.jpg",
+  "variant": "",
+  "store": "amazon",
+  "link": "https://www.amazon.com/dp/B0HMC6VCR2?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2SGJ98E3APX2T&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2SGJ98E3APX2T_1797236715331",
+  "sold": "",
+  "album_ids": [
+   2827,
+   2828
+  ],
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "",
+  "category_en": "",
+  "category_he": "",
+  "posted_at": "2026-12-17T13:01:24.638161+00:00"
  }
 ]
