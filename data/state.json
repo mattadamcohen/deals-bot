@@ -6,7 +6,6 @@
   "QOOVI": "2026-12-14T08:30:51.185021+00:00",
   "UGREEN": "2026-12-16T07:15:48.135665+00:00",
   "adhesive hooks": "2026-12-16T13:16:43.894356+00:00",
-  "air fryer accessories": "2026-12-13T11:00:58.277452+00:00",
   "baby monitor camera": "2026-12-15T05:01:16.394734+00:00",
   "backpack": "2026-12-17T06:46:39.335270+00:00",
   "bag sealing clips": "2026-12-14T19:45:52.306774+00:00",
@@ -28,13 +27,13 @@
   "kids headphones": "2026-12-14T13:01:42.693992+00:00",
   "kids night light": "2026-12-14T06:45:45.031341+00:00",
   "kids school backpack": "2026-12-14T18:46:01.192948+00:00",
+  "kids science experiment kit": "2026-12-17T12:46:44.600442+00:00",
   "kids toys": "2026-12-14T05:16:00.411866+00:00",
   "kitchen gadgets": "2026-12-17T10:45:55.225569+00:00",
   "lint remover": "2026-12-16T11:31:14.251325+00:00",
   "magnetic building tiles": "2026-12-13T18:15:53.578220+00:00",
   "magsafe stand": "2026-12-16T16:45:52.892466+00:00",
   "motion sensor night light": "2026-12-16T09:15:47.297621+00:00",
-  "packing cubes travel": "2026-12-13T11:30:53.344481+00:00",
   "pet water fountain": "2026-12-13T16:16:17.237163+00:00",
   "ps5 accessories": "2026-12-13T15:15:47.416378+00:00",
   "rc climbing lizard toy": "2026-12-16T06:31:06.401787+00:00",
@@ -43,7 +42,6 @@
   "smart plug wifi": "2026-12-15T06:30:57.217666+00:00",
   "smart watch": "2026-12-16T05:45:46.955403+00:00",
   "solar garden lights": "2026-12-14T11:31:02.129957+00:00",
-  "solar string lights outdoor": "2026-12-13T12:31:32.003699+00:00",
   "squishy set": "2026-12-14T07:45:57.509811+00:00",
   "squishy toy": "2026-12-15T07:15:49.619891+00:00",
   "switch controller": "2026-12-15T10:49:28.973812+00:00",
@@ -185,7 +183,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 18
+  "2026-12-17": 19
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -835,6 +833,7 @@
   "diy assemble magnetic track": "2026-11-25T11:45:51.698061+00:00",
   "diy assemble mechanical marble": "2026-11-27T06:45:51.237321+00:00",
   "diy automatic doll machine": "2026-11-22T07:15:50.624225+00:00",
+  "diy balloon car racer": "2026-12-17T12:46:49.089013+00:00",
   "diy cartoon animal d": "2026-11-27T07:30:56.615418+00:00",
   "diy pen creator studio": "2026-12-15T11:20:35.186080+00:00",
   "diy rc car model": "2026-12-13T06:31:15.792193+00:00",
@@ -2506,7 +2505,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 640,
+ "giveaway_last_count": 639,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3033,7 +3032,7 @@
  "last_group_at": "2026-12-17T10:04:07.029458+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T11:19:53.444726+00:00",
- "last_post_at": "2026-12-17T12:31:19.602717+00:00",
+ "last_post_at": "2026-12-17T12:46:49.088670+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3103,7 +3102,7 @@
   },
   "2026-12-17": {
    "joined": 4,
-   "left": 1
+   "left": 2
   }
  },
  "next_category": 12,
@@ -4646,14 +4645,6 @@
    "sid": "focus-brand-fashion-2026-12-17-14",
    "store": "amazon_focus",
    "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-17-14",
-   "store": "ali_coupon",
-   "url": "coupon"
   }
  ],
  "posted": {
@@ -5294,6 +5285,7 @@
   "ali-1005006727854053": "2026-12-17T08:15:58.900770+00:00",
   "ali-1005006735686376": "2026-12-15T11:20:35.253840+00:00",
   "ali-1005006738672284": "2026-11-21T11:01:03.255132+00:00",
+  "ali-1005006753899340": "2026-12-17T12:46:49.021147+00:00",
   "ali-1005006754146514": "2026-12-10T08:01:29.576850+00:00",
   "ali-1005006784598194": "2026-12-13T14:17:08.341236+00:00",
   "ali-1005006789393404": "2026-11-26T17:45:56.779833+00:00",
@@ -5896,10 +5888,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "pc/300189",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/kids science experiment kit"
  ],
  "recent_groups": [
   "fashion",
@@ -5910,17 +5902,16 @@
   "pc"
  ],
  "recent_themes": [
-  "kids",
   "tech",
   "fashion",
   "kitchen",
   "fashion",
   "tech",
   "tech",
-  "fashion"
+  "fashion",
+  "kids"
  ],
  "recent_titles": [
-  "Tommy Hilfiger Men's Hooded Performance Fleece Jacket",
   "Smart Wireless Doorbell Door Chime Kit No Socket Required 300M/984 FT Remote 38 Songs Melodies Sound Home Door Bell Battery Type",
   "Portable Camping Kitchen Utensil Set-27 Piece Cookware Kit, Stainless Steel Outdoor Cooking and Grilling Utensil Organizer Travel Set Perfect for Travel, Picnics, RVs, Camping, BBQs, Parties and More",
   "PRITOM Tablet for Kids 7 Inch Android 13 32 GB WiFi Bluetooth Dual Camera Educational Software Installed with Proof Case",
@@ -5931,7 +5922,8 @@
   "Under Armour Women's Rival Fleece Hoodie",
   "TP-Link ER605, Wired Gigabit VPN Router",
   "2027 Smart HD Video Doorbell Camera Wireless 1080P HD with Night Vision 2.4G WiFi Motion Detection 2-Way Audio and Cloud Service",
-  "Women's Ankle Socks, 5 Pairs, Bamboo Rayon Ultra Thin Low Cut"
+  "Women's Ankle Socks, 5 Pairs, Bamboo Rayon Ultra Thin Low Cut",
+  "DIY Balloon Car Racer 3D Puzzle Science Experiment Kits Balloon Powered Car for Boy Girls Kids Birthday Gift Children"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6263,6 +6255,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
- "tg_offset": 260137047
+ "since_ali": 0,
+ "tg_offset": 260137048
 }
