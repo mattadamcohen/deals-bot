@@ -181,7 +181,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 9
+  "2026-12-17": 10
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -203,6 +203,7 @@
   "B07Q1RN4J2": "2026-12-06T12:01:14.809135+00:00",
   "B07SGPJBZ6": "2026-12-15T08:34:28.701713+00:00",
   "B07TBJKQ87": "2026-12-13T16:31:20.514291+00:00",
+  "B07THH3ZQQ": "2026-12-17T08:31:03.535846+00:00",
   "B07WV49Q56": "2026-11-22T12:45:48.707561+00:00",
   "B07X6KGF9R": "2026-12-12T09:01:58.880332+00:00",
   "B07YXLS1JR": "2026-12-04T05:01:21.334726+00:00",
@@ -608,6 +609,7 @@
   "automatic garbage with lids": "2026-11-20T07:00:54.847423+00:00",
   "away toy story carry-on": "2026-12-05T17:01:05.982118+00:00",
   "baby cloth book toy": "2026-12-11T13:46:47.617063+00:00",
+  "baby wearable blanket": "2026-12-17T08:31:03.535853+00:00",
   "backpack school bag girl": "2026-11-24T20:31:35.812339+00:00",
   "balance stacking board games": "2026-11-23T15:01:13.989479+00:00",
   "banana holder stand keep": "2026-12-03T14:17:30.270925+00:00",
@@ -3024,7 +3026,7 @@
  "last_group_at": "2026-12-16T17:04:15.739778+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T06:19:31.926710+00:00",
- "last_post_at": "2026-12-17T08:15:58.928297+00:00",
+ "last_post_at": "2026-12-17T08:31:03.535424+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4272,15 +4274,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B08358MTV5",
-   "not_before": "2026-12-17T08:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1217-B08358MTV5",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B08358MTV5"
-  },
-  {
-   "alt": [],
    "id": "B0GHMKCNGZ",
    "not_before": "2026-12-17T12:30:00+00:00",
    "over_cap_ok": true,
@@ -4496,6 +4489,7 @@
   "B07ZSWRKZY": "2026-11-14T19:32:53.716210+00:00",
   "B0815BLNX1": "2026-11-23T13:49:08.963889+00:00",
   "B082PN4X5J": "2026-11-19T06:34:11.167876+00:00",
+  "B08358MTV5": "2026-12-17T08:31:03.451959+00:00",
   "B083FR4SFM": "2026-12-16T18:46:28.628295+00:00",
   "B083JHCCV2": "2026-11-22T09:15:55.313274+00:00",
   "B083XL5HHR": "2026-12-15T09:34:38.188634+00:00",
@@ -5606,10 +5600,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/video doorbell",
   "pick",
-  "aliexpress/kids camera"
+  "aliexpress/kids camera",
+  "pick"
  ],
  "recent_groups": [
   "home-garden",
@@ -5620,17 +5614,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "kitchen",
   "beauty",
   "tech",
   "fashion",
   "fashion",
   "tech",
   "kitchen",
+  "kids",
   "kids"
  ],
  "recent_titles": [
-  "1pack Coffee Bean Storage Container Airtight Lid Sealed with Press-Down Vacuum Glass Coffee Canister,Food Storage,Coffee,Tea",
   "USB C to Garmin Watch Charger Cable Adapter 4-Pack,Type-C Garmin Charging Cord Adapt for Fenix 9 8 7 6 Pro Solar,Vivoactive 6 5 4S,Venu 3 3S SQ,Forerunner 165/55/970/965/265,Tactix,Instinct 3,Epix 2",
   "Westtune Camping Pillow Portable Self Inflating Sleeping Pillow 3D Ultralight Sponge Compact Pillow Outdoor Travel Neck Pillow",
   "Clarks Men's Bradley Vibe Oxfords",
@@ -5641,7 +5634,8 @@
   "Tommy Hilfiger Men's Hooded Performance Fleece Jacket",
   "Smart Wireless Doorbell Door Chime Kit No Socket Required 300M/984 FT Remote 38 Songs Melodies Sound Home Door Bell Battery Type",
   "Portable Camping Kitchen Utensil Set-27 Piece Cookware Kit, Stainless Steel Outdoor Cooking and Grilling Utensil Organizer Travel Set Perfect for Travel, Picnics, RVs, Camping, BBQs, Parties and More",
-  "PRITOM Tablet for Kids 7 Inch Android 13 32 GB WiFi Bluetooth Dual Camera Educational Software Installed with Proof Case"
+  "PRITOM Tablet for Kids 7 Inch Android 13 32 GB WiFi Bluetooth Dual Camera Educational Software Installed with Proof Case",
+  "Baby Wearable Blanket - Baby Sleep Sack 100% Cotton - Sleep Sack 6-12 Months - Comfy Soft Lightweight, 2-Pack Set Gender Neutral Grey"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5944,6 +5938,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137046
 }

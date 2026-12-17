@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0FXMZBGH5",
-  "title": "Under Armour Adult Unisex Lockdown 8 Basketball Shoe",
-  "title_he": "Under Armour למבוגרים לשני המינים Lockdown 8 נעל כדורסל",
-  "price": "$52.50",
-  "was": "$70.00",
-  "discount": "25%",
-  "rating": "4.5",
-  "reviews": "198",
-  "rank": "",
-  "source": "campaign",
-  "message_id": 2734,
-  "image": "https://m.media-amazon.com/images/I/5194kuEx88L._AC_SL1000_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0FXMZBGH5?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2981PJ27P99O4&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2981PJ27P99O4_1797093510484",
-  "sold": "",
-  "album_ids": [
-   2735,
-   2736,
-   2737
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "",
-  "category_en": "",
-  "category_he": "",
-  "posted_at": "2026-12-16T15:01:14.094692+00:00"
- },
- {
   "asin": "B0D2GGDV8J",
   "title": "Disney Toy Story Buzz Lightyear Woody Long or Short Sleeve Boys Tees 2 Pack",
   "title_he": "Disney Toy Story Buzz Lightyear וודי שרוול ארוך או קצר לבנים חולצות 2 מארז",
@@ -1188,5 +1157,35 @@
   "category_en": "Kids",
   "category_he": "ילדים",
   "posted_at": "2026-12-17T08:15:58.926239+00:00"
+ },
+ {
+  "asin": "B08358MTV5",
+  "title": "Baby Wearable Blanket - Baby Sleep Sack 100% Cotton - Sleep Sack 6-12 Months - Comfy Soft Lightweight, 2-Pack Set Gender Neutral Grey",
+  "title_he": "שמיכה לבישה לתינוק - שק שינה לתינוק 100% כותנה - שק שינה 6-12 חודשים - נוח רך קל משקל, סט 2 חבילות אפור מגדר נייטרלי",
+  "price": "$26.99",
+  "was": "$34.99",
+  "discount": "23%",
+  "rating": "4.8",
+  "reviews": "6,134",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2802,
+  "image": "https://m.media-amazon.com/images/I/71EXGzT0J0L._SL1500_.jpg",
+  "variant": 429,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2802,
+   2803
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/eb5096ab-5784-4f60-bc0a-7af29c12bfb5/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-17T08:31:03.533601+00:00"
  }
 ]
