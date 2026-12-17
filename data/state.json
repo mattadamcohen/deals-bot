@@ -184,7 +184,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 22
+  "2026-12-17": 23
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -527,7 +527,7 @@
   "B0HKKWS293": "2026-12-10T06:46:06.568419+00:00",
   "B0HKM81MMZ": "2026-12-07T05:31:56.115485+00:00",
   "B0HKMW4WS7": "2026-11-26T13:30:56.014250+00:00",
-  "B0HKQ9YBYC": "2026-12-03T06:16:12.052023+00:00",
+  "B0HKQ9YBYC": "2026-12-17T14:06:35.626358+00:00",
   "B0HLDWB1PR": "2026-12-14T08:16:31.634060+00:00",
   "B0HLFZJF6T": "2026-11-25T14:45:47.411228+00:00",
   "B0HLKFXY24": "2026-12-03T07:15:54.675617+00:00",
@@ -683,7 +683,7 @@
   "calvin klein cotton cable": "2026-12-15T06:46:14.183935+00:00",
   "calvin klein cotton classics": "2026-12-13T16:31:20.514297+00:00",
   "calvin klein fleece monogram": "2026-12-14T10:31:22.163621+00:00",
-  "calvin klein floral knit": "2026-12-03T06:16:12.052030+00:00",
+  "calvin klein floral knit": "2026-12-17T14:06:35.626365+00:00",
   "calvin klein high rise": "2026-12-01T18:01:47.174122+00:00",
   "calvin klein icon sport": "2026-12-08T06:31:15.043044+00:00",
   "calvin klein lightweight water": "2026-12-08T17:08:36.346277+00:00",
@@ -3036,7 +3036,7 @@
  "last_group_at": "2026-12-17T10:04:07.029458+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T11:19:53.444726+00:00",
- "last_post_at": "2026-12-17T13:46:34.641172+00:00",
+ "last_post_at": "2026-12-17T14:06:35.625913+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4619,14 +4619,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-17-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-17-15",
@@ -4638,6 +4630,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-17-14",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-17-16",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5208,7 +5208,7 @@
   "B0HHBXZHNR": "2026-12-15T17:01:09.916004+00:00",
   "B0HHJYF7SS": "2026-11-19T13:00:58.376909+00:00",
   "B0HKFYK29C": "2026-12-06T14:01:15.022554+00:00",
-  "B0HKL7TPQQ": "2026-12-03T06:16:12.025652+00:00",
+  "B0HKL7TPQQ": "2026-12-17T14:06:35.576221+00:00",
   "B0HKLLLPR5": "2026-12-10T06:46:06.537418+00:00",
   "B0HM1YDS6R": "2026-12-16T10:03:58.121899+00:00",
   "B0HMC3TGW7": "2026-11-21T19:01:11.969851+00:00",
@@ -5885,10 +5885,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids science experiment kit",
   "pick",
   "pick",
-  "aliexpress/Netac"
+  "aliexpress/Netac",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -5899,17 +5899,16 @@
   "pc"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "tech",
   "fashion",
   "kids",
   "fashion",
   "home",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Baby Wearable Blanket - Baby Sleep Sack 100% Cotton - Sleep Sack 6-12 Months - Comfy Soft Lightweight, 2-Pack Set Gender Neutral Grey",
   "Magcubic 8K Android 14 HY300 PRO Projector Dual Wifi6 290ANSI Allwinner H726 BT5.4 1080P 1280*720P Home Cinema Outdoor Projetor",
   "GUESS Women's Noelle II Top Zip Shoulder Bag",
   "Kitchen Foldable Food Mesh Cover Anti-fly Umbrella Tent Cover Vegetable Fruit Breathable Insect-Proof Lid Food Protection Gadget",
@@ -5920,7 +5919,8 @@
   "DIY Balloon Car Racer 3D Puzzle Science Experiment Kits Balloon Powered Car for Boy Girls Kids Birthday Gift Children",
   "Champion Women's Powerblend Fleece Pullover Hoodie, C Logo",
   "Jellyfish Lamp LED Color Changing Aquarium Light with 8 Colors, Home Decoration Night Light for Bedroom Living Room",
-  "Netac DDR4 Memory Shadow Ill 3200MHz 3600MHz Ram UDIMM DDR4 8G 16G 8Gx2 16Gx2 with Aluminum Heatsink Support XMP2.0 for Desktop"
+  "Netac DDR4 Memory Shadow Ill 3200MHz 3600MHz Ram UDIMM DDR4 8G 16G 8Gx2 16Gx2 with Aluminum Heatsink Support XMP2.0 for Desktop",
+  "Calvin Klein Women's Floral Knit Short Sleeve Top"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6252,6 +6252,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137049
 }
