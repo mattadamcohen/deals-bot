@@ -1,37 +1,5 @@
 [
  {
-  "asin": "ali-1005012150674127",
-  "title": "ESSAGER 65W GaN Charger PD3.0 PPS QC4.0 Fully Compatible for iPhone 17 16 Samsung S26 MacBook Air Huawei Laptop PD Fast Charger",
-  "title_he": "מטען ESSAGER 65W GaN PD3.0 PPS QC4.0 תואם לחלוטין לאייפון 17 16 Samsung S26 MacBook Air Huawei Laptop PD מטען מהיר",
-  "price": "$14.40",
-  "was": "$17.59",
-  "discount": "18%",
-  "rating": "97.1%",
-  "reviews": "",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2713,
-  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S37fbbdc0722440199911f3e940fe6a3fp.jpg",
-  "variant": 617,
-  "store": "aliexpress",
-  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4otzNYW6qSfF0a8rGln2yaWNCpprbKnNHUUThkcOLMBNtHChhm8iLZOZVlYLuOVhkxue7n8xVP6p6E8Z1g8LFO207De5QHS72A0kNPwc5zByz6IxSYomhiGGVv7MthvS1HGV3tTaCV31838KZ7ZPakvIIjMgShu5US4g394Q1mR3EZrc4oqt21PjfdaavwoTDSZEgyvpWSN5xs9zqPvv6lEJVzrdm72YOzYlJS4OMnULrDoGRwrUQY7A9rv9IR2BYmmyS93AHNgDWLPj7eD1Svzoo04CTXoGg4g66kazKizMlxxkxwSipZTxrsVmZAVpEt3jmBNGPaRqMTu3rIPuWA5LndYJeedadcSNmTVS3zXlvVNs6ZkPo1jN0yTQDIoKCaVWqx3JzT49NwCmxTy01km6kvEGShpWuFsq9Kd15sM7FSLfohYSWnaesmpnyyL1JWr6nWnVmXijr520et49ZPJ6JVd8PHlbzbH0Fhhf0X3h9nKFWQMJkIqKkxRbomkbtppYaYhu9eFWWjUREtIkiYGNsPm34rCX8FkMqV3TGZtYNpTD34p0kZUD95YgP00f79sTTsxsbfY2dVJnJTwPvXyzBtaJ8X9xVz3y6GczdkCZqt5DKpy3PesW8jcTmh0e1uaZlIjXTUewmyplY8TVc31syAXs53l86P2j2Ey83BffU0zMpl87oCZj3l2sMSUV5F6EqejRyuInEa",
-  "sold": "3,000",
-  "album_ids": "",
-  "coupon": {
-   "code": "ESSAGER003",
-   "off": 3.0,
-   "min": 3.0,
-   "until": "2026-12-27"
-  },
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Coupon deal",
-  "category_he": "דיל עם קופון",
-  "posted_at": "2026-12-16T12:31:33.557082+00:00"
- },
- {
   "asin": "B0HMC6VCR2",
   "title": "Women's Cropped Trench Shirt Button Down Casual Jacket with Belt",
   "title_he": "חולצת טרנץ' קצוצה לנשים עם מעיל קז'ואל עם חגורה",
@@ -1201,5 +1169,35 @@
   "category_en": "Kitchen",
   "category_he": "מטבח",
   "posted_at": "2026-12-17T05:16:35.874462+00:00"
+ },
+ {
+  "asin": "B0DFRL3GHB",
+  "title": "EADEM Tinted Lip Balm, Moisturizing Lip Gloss Tube for Women, Butter Mochi",
+  "title_he": "EADEM Tinted Lip Balm, Moisturizing Lip Gloss Tube for Women, Butter Mochi",
+  "price": "$24.00",
+  "was": "$48.98",
+  "discount": "51%",
+  "rating": "4.6",
+  "reviews": "4,242",
+  "rank": 22,
+  "source": "bestsellers",
+  "message_id": 2783,
+  "image": "https://m.media-amazon.com/images/I/71MVhA00ECL._SL1500_.jpg",
+  "variant": 111,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2783,
+   2784
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/522f7b86-cd2e-4b3a-8ee4-ec090d11a7bc/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "beauty/11060451",
+  "category_en": "Skin Care",
+  "category_he": "טיפוח העור",
+  "posted_at": "2026-12-17T05:36:20.314881+00:00"
  }
 ]
