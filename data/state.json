@@ -187,7 +187,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 36
+  "2026-12-17": 37
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -392,6 +392,7 @@
   "B0FLT6Z1VP": "2026-12-15T19:46:54.174098+00:00",
   "B0FLWD97DD": "2026-12-10T07:31:16.016394+00:00",
   "B0FLXJWM5Z": "2026-12-06T13:15:54.242993+00:00",
+  "B0FM8STS73": "2026-12-17T20:17:07.796698+00:00",
   "B0FMPL7CBN": "2026-11-26T17:31:03.764202+00:00",
   "B0FMYXQVSQ": "2026-11-26T14:01:14.240161+00:00",
   "B0FPMN9D69": "2026-11-20T13:01:28.306048+00:00",
@@ -1441,6 +1442,7 @@
   "soloking gka baitcasting reel": "2026-11-24T14:30:56.365570+00:00",
   "soltam clipper": "2026-12-03T06:31:01.634296+00:00",
   "sonoff trvzb zigbee thermostatic": "2026-11-29T07:30:54.157944+00:00",
+  "sony inzone h wired": "2026-12-17T20:17:07.796702+00:00",
   "sony mdrzx nc noise": "2026-12-12T09:01:58.880338+00:00",
   "sony playstation slim tb": "2026-12-03T15:01:04.085422+00:00",
   "sony zx nc noise": "2026-12-15T17:19:06.695783+00:00",
@@ -3043,7 +3045,7 @@
  "last_group_at": "2026-12-17T17:18:55.412245+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T19:04:51.049412+00:00",
- "last_post_at": "2026-12-17T20:01:30.311802+00:00",
+ "last_post_at": "2026-12-17T20:17:07.796373+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4586,22 +4588,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-17-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-17-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-17-21",
@@ -4613,6 +4599,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-17-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-17-22",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4827,6 +4821,7 @@
   "B09ZJDPFWT": "2026-11-26T07:01:06.737470+00:00",
   "B09ZV2TX28": "2026-11-29T14:06:02.016122+00:00",
   "B0B1RWJ4QJ": "2026-11-23T18:04:28.402742+00:00",
+  "B0B1SXW7LB": "2026-12-17T20:17:07.760535+00:00",
   "B0B2RM68G2": "2026-11-20T13:01:28.290700+00:00",
   "B0B3HTQ4YT": "2026-11-27T12:31:05.205673+00:00",
   "B0B3NDRYW8": "2026-12-13T14:46:33.728453+00:00",
@@ -5876,10 +5871,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "toys-and-games/166220011",
   "pick",
-  "aliexpress/pet water fountain"
+  "aliexpress/pet water fountain",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5890,17 +5885,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "kitchen",
   "home",
   "tech",
   "other",
   "kids",
   "fashion",
-  "pets"
+  "pets",
+  "tech"
  ],
  "recent_titles": [
-  "Calvin Klein Women's Floral Knit Short Sleeve Top",
   "Pudolla Men's Softshell Jacket Hooded Fleece Lined Coats for Outdoor Work",
   "Universal Car Dashboard Phone Mount Non-Slip Silicone 360\u00b0 Rotation Cell Phone Holder for Head Up Navigation",
   "LEGO Disney Lilo and Stitch Beach House 43268",
@@ -5911,7 +5905,8 @@
   "New Balance Men's 608 V5 Cross Trainer",
   "TALES 150 Conversation Cards, Perfect for Dinners, Road Trips, Classrooms & Game Nights, Gifts & Gatherings, Conversation Starters to Spark Creativity (Family Edition)",
   "HOMEFISH Outdoor Lightweight Small Sports MEN'S Backpack",
-  "Pets Water Fountain Auto Filter USB Electric Mute Cat Drinker Bowl 1200mL Recirculate Filtring Drinker for Cats Water Dispenser"
+  "Pets Water Fountain Auto Filter USB Electric Mute Cat Drinker Bowl 1200mL Recirculate Filtring Drinker for Cats Water Dispenser",
+  "Sony INZONE H3 Wired Over-Ear Gaming Headset with Mic PS5 Headphones, White"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6243,6 +6238,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137056
 }
