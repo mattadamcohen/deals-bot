@@ -32,10 +32,10 @@
   "lint remover": "2026-12-16T11:31:14.251325+00:00",
   "magnetic building tiles": "2026-12-13T18:15:53.578220+00:00",
   "magsafe stand": "2026-12-16T16:45:52.892466+00:00",
+  "minimalist watch": "2026-12-17T16:15:56.313603+00:00",
   "motion sensor night light": "2026-12-16T09:15:47.297621+00:00",
   "pet water fountain": "2026-12-13T16:16:17.237163+00:00",
   "phone holder car": "2026-12-17T15:01:06.006144+00:00",
-  "ps5 accessories": "2026-12-13T15:15:47.416378+00:00",
   "rc climbing lizard toy": "2026-12-16T06:31:06.401787+00:00",
   "rc wall climbing car": "2026-12-14T15:16:34.825544+00:00",
   "reusable zip lock bags": "2026-12-14T09:46:07.751752+00:00",
@@ -185,7 +185,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 26
+  "2026-12-17": 27
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -579,6 +579,7 @@
   "acer iconia tab a": "2026-12-06T15:01:19.706366+00:00",
   "acrylic display storage box": "2026-11-28T18:15:52.646377+00:00",
   "acrylic organizer for collectible": "2026-11-24T05:45:49.450248+00:00",
+  "addiesdive stainless steel watch": "2026-12-17T16:16:02.493218+00:00",
   "adidas essentials warm-up slim": "2026-11-27T11:01:26.144017+00:00",
   "adidas fifa world cup": "2026-12-04T11:15:53.384150+00:00",
   "adidas galaxy running shoes": "2026-12-14T13:46:20.735945+00:00",
@@ -1673,7 +1674,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
   "focus-men-s-brand-fashion-2026-12-01-12",
   "focus-men-s-brand-fashion-2026-12-01-18",
@@ -1732,7 +1732,8 @@
   "focus-men-s-brand-fashion-2026-12-16-18",
   "focus-men-s-brand-fashion-2026-12-16-21",
   "focus-men-s-brand-fashion-2026-12-17-11",
-  "focus-men-s-brand-fashion-2026-12-17-12"
+  "focus-men-s-brand-fashion-2026-12-17-12",
+  "focus-men-s-brand-fashion-2026-12-17-18"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3042,7 +3043,7 @@
  "last_group_at": "2026-12-17T10:04:07.029458+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T11:19:53.444726+00:00",
- "last_post_at": "2026-12-17T16:01:19.524994+00:00",
+ "last_post_at": "2026-12-17T16:16:02.492746+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4609,22 +4610,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-17-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-17-16",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-17-15",
    "store": "amazon_focus",
    "url": "focus"
@@ -4634,6 +4619,22 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-17-17",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-17-18",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-17-18",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5233,6 +5234,7 @@
   "ali-1005005667575289": "2026-12-12T16:31:07.061920+00:00",
   "ali-1005005703405239": "2026-11-23T11:01:10.622447+00:00",
   "ali-1005005705804534": "2026-12-11T19:46:00.759525+00:00",
+  "ali-1005005767485122": "2026-12-17T16:16:02.335471+00:00",
   "ali-1005005876048559": "2026-12-15T10:49:33.043028+00:00",
   "ali-1005005906219932": "2026-12-17T05:16:35.834122+00:00",
   "ali-1005005939932887": "2026-12-10T17:17:30.502432+00:00",
@@ -5885,9 +5887,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/phone holder car",
-  "pick"
+  "pick",
+  "aliexpress/minimalist watch"
  ],
  "recent_groups": [
   "fashion",
@@ -5898,17 +5900,16 @@
   "pc"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "home",
   "tech",
   "other",
   "fashion",
   "tech",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "Under Armour Women's Rival Fleece Hoodie",
   "TP-Link ER605, Wired Gigabit VPN Router",
   "2027 Smart HD Video Doorbell Camera Wireless 1080P HD with Night Vision 2.4G WiFi Motion Detection 2-Way Audio and Cloud Service",
   "Women's Ankle Socks, 5 Pairs, Bamboo Rayon Ultra Thin Low Cut",
@@ -5919,7 +5920,8 @@
   "Calvin Klein Women's Floral Knit Short Sleeve Top",
   "Pudolla Men's Softshell Jacket Hooded Fleece Lined Coats for Outdoor Work",
   "Universal Car Dashboard Phone Mount Non-Slip Silicone 360\u00b0 Rotation Cell Phone Holder for Head Up Navigation",
-  "LEGO Disney Lilo and Stitch Beach House 43268"
+  "LEGO Disney Lilo and Stitch Beach House 43268",
+  "ADDIESDIVE Stainless Steel Watch Men's European and American Business Leisure Quartz Watch Waterproof Outdoor Sports Watch"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6251,6 +6253,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137050
 }
