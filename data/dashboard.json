@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17T03:19:17.009421+00:00",
+ "generated_at": "2026-12-17T08:15:25.029301+00:00",
  "telegram": {
-  "subscribers": 638,
+  "subscribers": 639,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -69,7 +69,7 @@
    },
    {
     "date": "2026-12-17",
-    "subs": 638
+    "subs": 639
    }
   ],
   "giveaway_entries": 12,
@@ -103,7 +103,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1188,
+  "total": 1197,
   "by_day": [
    [
     "2026-11-14",
@@ -203,7 +203,7 @@
    ],
    [
     "2026-12-08",
-    40
+    39
    ],
    [
     "2026-12-09",
@@ -235,23 +235,27 @@
    ],
    [
     "2026-12-16",
-    67
+    64
+   ],
+   [
+    "2026-12-17",
+    13
    ]
   ],
   "by_store": {
-   "aliexpress": 587,
-   "amazon": 563,
+   "amazon": 569,
+   "aliexpress": 590,
    "ksp": 38
   },
   "by_theme": {
-   "tech": 246,
-   "fashion": 225,
-   "other": 209,
+   "tech": 247,
+   "fashion": 227,
+   "other": 211,
    "home": 177,
-   "kids": 145,
-   "kitchen": 78,
+   "kids": 146,
+   "kitchen": 80,
    "sport": 40,
-   "beauty": 36,
+   "beauty": 37,
    "car": 32
   },
   "ships_from_israel": 20,
@@ -259,17 +263,17 @@
  },
  "instagram": {
   "followers": 285,
-  "posts": 133
+  "posts": 135
  },
  "aliexpress": {
-  "items": 80,
-  "sales": 723.92,
-  "commission": 41.9,
+  "items": 83,
+  "sales": 741.39,
+  "commission": 43.11,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 10,
-   "Payment Completed": 70,
+   "Payment Completed": 73,
    "Invalid": 2
   },
   "by_day": [
@@ -374,6 +378,12 @@
     2,
     36.96,
     2.57
+   ],
+   [
+    "2026-12-16",
+    3,
+    17.47,
+    1.21
    ]
   ],
   "orders": [
@@ -950,6 +960,27 @@
     "sale": 33.55,
     "commission": 2.34,
     "title": "Lenovo N3 Massage Device with Deep Muscle Relief, LED Touch "
+   },
+   {
+    "date": "2026-12-16",
+    "status": "Payment Completed",
+    "sale": 5.9,
+    "commission": 0.41,
+    "title": "Powerful Sucker Clitoris Sucking Vibrator Female Clit Nipple"
+   },
+   {
+    "date": "2026-12-16",
+    "status": "Payment Completed",
+    "sale": 3.31,
+    "commission": 0.23,
+    "title": "Powerful Bullet Vibrator for Women Wireless App Vibrating Eg"
+   },
+   {
+    "date": "2026-12-16",
+    "status": "Payment Completed",
+    "sale": 8.26,
+    "commission": 0.57,
+    "title": "Powerful Rabbit Vibrator Women G-Spot Clitoral Stimulator Va"
    }
   ]
  },
