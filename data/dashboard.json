@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17T11:29:38.053427+00:00",
+ "generated_at": "2026-12-17T16:31:33.856411+00:00",
  "telegram": {
-  "subscribers": 640,
+  "subscribers": 638,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -69,7 +69,7 @@
    },
    {
     "date": "2026-12-17",
-    "subs": 640
+    "subs": 638
    }
   ],
   "giveaway_entries": 12,
@@ -103,7 +103,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1207,
+  "total": 1213,
   "by_day": [
    [
     "2026-11-14",
@@ -171,7 +171,7 @@
    ],
    [
     "2026-11-30",
-    35
+    34
    ],
    [
     "2026-12-01",
@@ -183,7 +183,7 @@
    ],
    [
     "2026-12-03",
-    44
+    43
    ],
    [
     "2026-12-04",
@@ -203,7 +203,7 @@
    ],
    [
     "2026-12-08",
-    39
+    38
    ],
    [
     "2026-12-09",
@@ -231,28 +231,28 @@
    ],
    [
     "2026-12-15",
-    61
+    60
    ],
    [
     "2026-12-16",
-    63
+    60
    ],
    [
     "2026-12-17",
-    24
+    37
    ]
   ],
   "by_store": {
-   "amazon": 576,
-   "aliexpress": 593,
+   "aliexpress": 598,
+   "amazon": 577,
    "ksp": 38
   },
   "by_theme": {
-   "tech": 249,
-   "fashion": 229,
+   "tech": 250,
+   "fashion": 231,
    "other": 214,
-   "home": 177,
-   "kids": 148,
+   "home": 178,
+   "kids": 150,
    "kitchen": 81,
    "sport": 40,
    "beauty": 37,
@@ -263,17 +263,17 @@
  },
  "instagram": {
   "followers": 285,
-  "posts": 136
+  "posts": 137
  },
  "aliexpress": {
-  "items": 83,
-  "sales": 741.39,
-  "commission": 43.11,
+  "items": 84,
+  "sales": 742.38,
+  "commission": 43.17,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 10,
-   "Payment Completed": 73,
+   "Payment Completed": 74,
    "Invalid": 2
   },
   "by_day": [
@@ -384,6 +384,12 @@
     3,
     17.47,
     1.21
+   ],
+   [
+    "2026-12-17",
+    1,
+    0.99,
+    0.06
    ]
   ],
   "orders": [
@@ -981,6 +987,13 @@
     "sale": 8.26,
     "commission": 0.57,
     "title": "Powerful Rabbit Vibrator Women G-Spot Clitoral Stimulator Va"
+   },
+   {
+    "date": "2026-12-17",
+    "status": "Payment Completed",
+    "sale": 0.99,
+    "commission": 0.06,
+    "title": "Kitchen Foldable Food Mesh Cover Anti-fly Umbrella Tent Cove"
    }
   ]
  },
