@@ -1,6 +1,7 @@
 {
  "ali_query_used": {
   "Essager": "2026-12-15T19:20:00.476580+00:00",
+  "Magcubic": "2026-12-17T09:15:59.476848+00:00",
   "Mijia": "2026-12-16T10:46:15.524676+00:00",
   "QOOVI": "2026-12-14T08:30:51.185021+00:00",
   "UGREEN": "2026-12-16T07:15:48.135665+00:00",
@@ -182,7 +183,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 10
+  "2026-12-17": 11
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1125,6 +1126,7 @@
   "m m solar string": "2026-11-22T18:15:51.750745+00:00",
   "machina": "2026-12-02T16:15:55.093721+00:00",
   "mack s ultra soft": "2026-12-09T09:31:07.227129+00:00",
+  "magcubic k android hy": "2026-12-17T09:16:03.558796+00:00",
   "magcubic projector hy pro": "2026-11-30T13:45:48.504194+00:00",
   "magcubic projector k android": "2026-11-24T07:45:43.678226+00:00",
   "magic cube children educational": "2026-11-18T16:31:48.162309+00:00",
@@ -1660,7 +1662,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-kitchen-and-home-2026-12-16-21",
   "focus-men-s-brand-fashion-2026-11-29-18",
   "focus-men-s-brand-fashion-2026-11-30-12",
   "focus-men-s-brand-fashion-2026-11-30-18",
@@ -1719,7 +1720,8 @@
   "focus-men-s-brand-fashion-2026-12-16-11",
   "focus-men-s-brand-fashion-2026-12-16-12",
   "focus-men-s-brand-fashion-2026-12-16-18",
-  "focus-men-s-brand-fashion-2026-12-16-21"
+  "focus-men-s-brand-fashion-2026-12-16-21",
+  "focus-men-s-brand-fashion-2026-12-17-11"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3027,7 +3029,7 @@
  "last_group_at": "2026-12-16T17:04:15.739778+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T06:19:31.926710+00:00",
- "last_post_at": "2026-12-17T09:01:10.253892+00:00",
+ "last_post_at": "2026-12-17T09:16:03.558504+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4347,9 +4349,9 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-17-8",
+   "sid": "focus-2026-12-17-11",
    "store": "amazon_focus",
    "url": "focus"
   },
@@ -4357,15 +4359,23 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-17-9",
+   "sid": "focus-brand-fashion-2026-12-17-11",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "Men's brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-17-10",
+   "sid": "focus-men-s-brand-fashion-2026-12-17-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-17-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5033,6 +5043,7 @@
   "ali-1005006967218963": "2026-11-27T12:46:24.514504+00:00",
   "ali-1005006967315803": "2026-11-18T12:31:51.206916+00:00",
   "ali-1005006967391791": "2026-11-30T17:46:41.848958+00:00",
+  "ali-1005006967585012": "2026-12-17T09:16:03.476784+00:00",
   "ali-1005006974245321": "2026-12-12T13:01:40.067764+00:00",
   "ali-1005006980938074": "2026-11-26T16:01:15.652801+00:00",
   "ali-1005006982664881": "2026-12-12T15:46:10.085088+00:00",
@@ -5601,10 +5612,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/video doorbell",
   "pick",
   "aliexpress/kids camera",
-  "pick"
+  "pick",
+  "aliexpress/Magcubic"
  ],
  "recent_groups": [
   "home-garden",
@@ -5615,17 +5626,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "beauty",
   "tech",
   "fashion",
   "fashion",
   "tech",
   "kitchen",
   "kids",
-  "kids"
+  "kids",
+  "tech"
  ],
  "recent_titles": [
-  "USB C to Garmin Watch Charger Cable Adapter 4-Pack,Type-C Garmin Charging Cord Adapt for Fenix 9 8 7 6 Pro Solar,Vivoactive 6 5 4S,Venu 3 3S SQ,Forerunner 165/55/970/965/265,Tactix,Instinct 3,Epix 2",
   "Westtune Camping Pillow Portable Self Inflating Sleeping Pillow 3D Ultralight Sponge Compact Pillow Outdoor Travel Neck Pillow",
   "Clarks Men's Bradley Vibe Oxfords",
   "600ml Thermos Portable Stainless Steel Coffee Cup Thermos Bottle with Straw Insulation Drinkware Does Not Contain BPA",
@@ -5636,7 +5646,8 @@
   "Smart Wireless Doorbell Door Chime Kit No Socket Required 300M/984 FT Remote 38 Songs Melodies Sound Home Door Bell Battery Type",
   "Portable Camping Kitchen Utensil Set-27 Piece Cookware Kit, Stainless Steel Outdoor Cooking and Grilling Utensil Organizer Travel Set Perfect for Travel, Picnics, RVs, Camping, BBQs, Parties and More",
   "PRITOM Tablet for Kids 7 Inch Android 13 32 GB WiFi Bluetooth Dual Camera Educational Software Installed with Proof Case",
-  "Baby Wearable Blanket - Baby Sleep Sack 100% Cotton - Sleep Sack 6-12 Months - Comfy Soft Lightweight, 2-Pack Set Gender Neutral Grey"
+  "Baby Wearable Blanket - Baby Sleep Sack 100% Cotton - Sleep Sack 6-12 Months - Comfy Soft Lightweight, 2-Pack Set Gender Neutral Grey",
+  "Magcubic 8K Android 14 HY300 PRO Projector Dual Wifi6 290ANSI Allwinner H726 BT5.4 1080P 1280*720P Home Cinema Outdoor Projetor"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5939,6 +5950,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137046
 }
