@@ -11,7 +11,6 @@
   "backpack": "2026-12-17T06:46:39.335270+00:00",
   "bag sealing clips": "2026-12-14T19:45:52.306774+00:00",
   "board game family": "2026-12-14T16:46:30.585429+00:00",
-  "camping lantern": "2026-12-13T14:17:00.309113+00:00",
   "car seat gap organizer": "2026-12-14T10:45:45.898007+00:00",
   "car vacuum cleaner": "2026-12-15T14:16:23.277233+00:00",
   "drawer organizer": "2026-12-16T15:31:30.265868+00:00",
@@ -35,6 +34,7 @@
   "magsafe stand": "2026-12-16T16:45:52.892466+00:00",
   "motion sensor night light": "2026-12-16T09:15:47.297621+00:00",
   "pet water fountain": "2026-12-13T16:16:17.237163+00:00",
+  "phone holder car": "2026-12-17T15:01:06.006144+00:00",
   "ps5 accessories": "2026-12-13T15:15:47.416378+00:00",
   "rc climbing lizard toy": "2026-12-16T06:31:06.401787+00:00",
   "rc wall climbing car": "2026-12-14T15:16:34.825544+00:00",
@@ -184,7 +184,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 24
+  "2026-12-17": 25
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1566,6 +1566,7 @@
   "under armour tech textured": "2026-11-30T07:30:54.520143+00:00",
   "under armour unisex lockdown": "2026-12-15T16:31:44.363920+00:00",
   "under cabinet lights led": "2026-12-16T09:15:50.130902+00:00",
+  "universal car dashboard phone": "2026-12-17T15:01:09.764960+00:00",
   "uno pokemon board game": "2026-11-19T17:30:51.560155+00:00",
   "usb c to garmin": "2026-12-16T20:31:24.045064+00:00",
   "usb external hdd case": "2026-12-12T19:06:15.582591+00:00",
@@ -3038,7 +3039,7 @@
  "last_group_at": "2026-12-17T10:04:07.029458+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T11:19:53.444726+00:00",
- "last_post_at": "2026-12-17T14:31:02.433850+00:00",
+ "last_post_at": "2026-12-17T15:01:09.764642+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4612,14 +4613,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-17-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-17-14",
@@ -4639,6 +4632,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-17-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-17-17",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5792,6 +5793,7 @@
   "ali-1005013220261683": "2026-12-12T15:23:14.109538+00:00",
   "ali-1005013221359481": "2026-12-11T18:30:59.483317+00:00",
   "ali-1005013221749099": "2026-11-27T18:00:56.959728+00:00",
+  "ali-1005013255405462": "2026-12-17T15:01:09.726679+00:00",
   "ali-1005013255675231": "2026-11-18T15:01:02.388792+00:00",
   "ali-1005013261781803": "2026-11-21T18:00:54.788125+00:00",
   "ali-1005013263515383": "2026-12-03T11:30:58.119948+00:00",
@@ -5887,10 +5889,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/Netac",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/phone holder car"
  ],
  "recent_groups": [
   "fashion",
@@ -5901,17 +5903,16 @@
   "pc"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "kids",
   "fashion",
   "home",
   "tech",
   "other",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "GUESS Women's Noelle II Top Zip Shoulder Bag",
   "Kitchen Foldable Food Mesh Cover Anti-fly Umbrella Tent Cover Vegetable Fruit Breathable Insect-Proof Lid Food Protection Gadget",
   "Under Armour Women's Rival Fleece Hoodie",
   "TP-Link ER605, Wired Gigabit VPN Router",
@@ -5922,7 +5923,8 @@
   "Jellyfish Lamp LED Color Changing Aquarium Light with 8 Colors, Home Decoration Night Light for Bedroom Living Room",
   "Netac DDR4 Memory Shadow Ill 3200MHz 3600MHz Ram UDIMM DDR4 8G 16G 8Gx2 16Gx2 with Aluminum Heatsink Support XMP2.0 for Desktop",
   "Calvin Klein Women's Floral Knit Short Sleeve Top",
-  "Pudolla Men's Softshell Jacket Hooded Fleece Lined Coats for Outdoor Work"
+  "Pudolla Men's Softshell Jacket Hooded Fleece Lined Coats for Outdoor Work",
+  "Universal Car Dashboard Phone Mount Non-Slip Silicone 360\u00b0 Rotation Cell Phone Holder for Head Up Navigation"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6254,6 +6256,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 0,
  "tg_offset": 260137049
 }
