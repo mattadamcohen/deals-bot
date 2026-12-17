@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0D45BS8XH",
-  "title": "Govee Lights 2, 66FT 200LEDs Holiday String Lights, Green Wire",
-  "title_he": "Govee Lights 2",
-  "price": "$74.99",
-  "was": "",
-  "discount": "25%",
-  "rating": "4.4",
-  "reviews": "1,568",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2755,
-  "image": "https://m.media-amazon.com/images/I/81VDQdAZAOL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0D45BS8XH?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2754,
-   2755,
-   2756
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/ceab6136-39b0-4f85-bc60-d615b87afeb6/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Tech",
-  "category_he": "3 גאדג'טים של מותגים",
-  "posted_at": "2026-12-16T17:04:15.624248+00:00"
- },
- {
   "asin": "B07XHJX115",
   "title": "Govee Cool White LED Strip Lights 32.8ft with Control Box, 6500K, Dimmable",
   "title_he": "Govee Cool White LED Strip אורות 32.8ft",
@@ -1182,5 +1151,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-17T11:01:27.888045+00:00"
+ },
+ {
+  "asin": "B08QTXNWZ1",
+  "title": "TP-Link ER605, Wired Gigabit VPN Router",
+  "title_he": "TP-Link ER605, נתב VPN Wired Gigabit",
+  "price": "$56.97",
+  "was": "",
+  "discount": "",
+  "rating": "4.4",
+  "reviews": "5,089",
+  "rank": 22,
+  "source": "bestsellers",
+  "message_id": 2814,
+  "image": "https://m.media-amazon.com/images/I/61lIwZudsiL._AC_SL1500_.jpg",
+  "variant": 121,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2814,
+   2815
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/910f8ccb-2ee8-4394-a107-ddf0fd8f4188/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pc/300189",
+  "category_en": "Routers",
+  "category_he": "ראוטרים",
+  "posted_at": "2026-12-17T11:20:00.409978+00:00"
  }
 ]
