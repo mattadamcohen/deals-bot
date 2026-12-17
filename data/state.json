@@ -186,7 +186,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 30
+  "2026-12-17": 31
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -629,6 +629,7 @@
   "baseus enerfill w usb": "2026-12-13T17:18:41.534383+00:00",
   "baseus ep pro anc": "2026-11-29T10:47:21.722659+00:00",
   "baseus gan w desktop": "2026-11-22T18:45:55.848099+00:00",
+  "baseus gh gaming wireless": "2026-12-17T17:46:27.717832+00:00",
   "baseus magnetic car phone": "2026-11-19T16:01:27.640245+00:00",
   "baseus magnetic power bank": "2026-12-08T17:46:22.766767+00:00",
   "baseus mah car jump": "2026-12-06T15:45:57.284279+00:00",
@@ -3050,7 +3051,7 @@
  "last_group_at": "2026-12-17T17:18:55.412245+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T11:19:53.444726+00:00",
- "last_post_at": "2026-12-17T17:18:55.411440+00:00",
+ "last_post_at": "2026-12-17T17:46:27.717401+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4371,15 +4372,6 @@
   },
   {
    "alt": [],
-   "id": "1005005875379717",
-   "not_before": "2026-12-17T17:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1217x-1005005875379717",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005005875379717.html"
-  },
-  {
-   "alt": [],
    "id": "1005012535236864",
    "not_before": "2026-12-17T20:30:00+00:00",
    "over_cap_ok": true,
@@ -4603,14 +4595,6 @@
    "sid": "pick-1222x-B0DX79V91R",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0DX79V91R"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-17-15",
-   "store": "amazon_focus",
-   "url": "focus"
   },
   {
    "focus": true,
@@ -5246,6 +5230,7 @@
   "ali-1005005703405239": "2026-11-23T11:01:10.622447+00:00",
   "ali-1005005705804534": "2026-12-11T19:46:00.759525+00:00",
   "ali-1005005767485122": "2026-12-17T16:16:02.335471+00:00",
+  "ali-1005005875379717": "2026-12-17T17:46:27.649956+00:00",
   "ali-1005005876048559": "2026-12-15T10:49:33.043028+00:00",
   "ali-1005005906219932": "2026-12-17T05:16:35.834122+00:00",
   "ali-1005005939932887": "2026-12-10T17:17:30.502432+00:00",
@@ -5897,10 +5882,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/minimalist watch",
   "pick",
-  "aliexpress/portable fan"
+  "aliexpress/portable fan",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -5911,17 +5896,16 @@
   "pc"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "fashion",
   "tech",
   "kids",
   "fashion",
   "kitchen",
-  "home"
+  "home",
+  "tech"
  ],
  "recent_titles": [
-  "Women's Ankle Socks, 5 Pairs, Bamboo Rayon Ultra Thin Low Cut",
   "DIY Balloon Car Racer 3D Puzzle Science Experiment Kits Balloon Powered Car for Boy Girls Kids Birthday Gift Children",
   "Champion Women's Powerblend Fleece Pullover Hoodie, C Logo",
   "Jellyfish Lamp LED Color Changing Aquarium Light with 8 Colors, Home Decoration Night Light for Bedroom Living Room",
@@ -5932,7 +5916,8 @@
   "LEGO Disney Lilo and Stitch Beach House 43268",
   "ADDIESDIVE Stainless Steel Watch Men's European and American Business Leisure Quartz Watch Waterproof Outdoor Sports Watch",
   "SNOWCLAD Non Stick Frying Pans,12-Inch Stainless Steel Skillet,Pan with Lid",
-  "GAIATOP Mini USB Desktop Fan Portable Fan Desktop Office USB Quiet Cooling Fans Three Speed Adjustment Suitable For Home Office"
+  "GAIATOP Mini USB Desktop Fan Portable Fan Desktop Office USB Quiet Cooling Fans Three Speed Adjustment Suitable For Home Office",
+  "Baseus GH02 Gaming Wireless Headphone with Mic Over-Ear Headphones Bluetooth 5.3 40mm Driver 2.4G/Wireless/Cable RGB Headsets"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
