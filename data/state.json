@@ -185,7 +185,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 27
+  "2026-12-17": 28
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -573,6 +573,7 @@
   "B0HTQP4YVN": "2026-12-12T14:49:45.291792+00:00",
   "B0HV2Z7WSR": "2026-12-08T14:31:00.650800+00:00",
   "B0HW36WTL1": "2026-12-16T18:05:31.911590+00:00",
+  "B0HWCWL7MF": "2026-12-17T16:31:40.670393+00:00",
   "a pair of plush": "2026-11-25T13:31:24.203850+00:00",
   "acer aspire go ai": "2026-11-23T08:31:07.196751+00:00",
   "acer hk wired headphones": "2026-12-14T13:01:46.174626+00:00",
@@ -1430,6 +1431,7 @@
   "smart wireless doorbell door": "2026-12-17T07:16:20.740173+00:00",
   "smartai v cordless stick": "2026-11-27T18:00:57.077807+00:00",
   "smartrike breeze s": "2026-12-09T14:06:01.874194+00:00",
+  "snowclad non stick frying": "2026-12-17T16:31:40.670401+00:00",
   "solar bubble balls lamp": "2026-11-29T06:01:00.295680+00:00",
   "solar fence lights": "2026-11-23T06:31:02.420319+00:00",
   "solar ground lights": "2026-11-28T16:45:48.381337+00:00",
@@ -2515,7 +2517,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 639,
+ "giveaway_last_count": 638,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3043,7 +3045,7 @@
  "last_group_at": "2026-12-17T10:04:07.029458+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T11:19:53.444726+00:00",
- "last_post_at": "2026-12-17T16:16:02.492746+00:00",
+ "last_post_at": "2026-12-17T16:31:40.669802+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3113,7 +3115,7 @@
   },
   "2026-12-17": {
    "joined": 5,
-   "left": 3
+   "left": 4
   }
  },
  "next_category": 12,
@@ -4364,15 +4366,6 @@
   },
   {
    "alt": [],
-   "id": "B0H5J27MLN",
-   "not_before": "2026-12-17T16:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1217x-B0H5J27MLN",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0H5J27MLN"
-  },
-  {
-   "alt": [],
    "id": "1005005875379717",
    "not_before": "2026-12-17T17:30:00+00:00",
    "over_cap_ok": true,
@@ -5186,6 +5179,7 @@
   "B0H4ZG39CY": "2026-11-17T09:01:31.172010+00:00",
   "B0H51TZRMM": "2026-11-30T05:04:35.665836+00:00",
   "B0H5CFR1RD": "2026-12-11T11:01:07.484047+00:00",
+  "B0H5J27MLN": "2026-12-17T16:31:40.641753+00:00",
   "B0H5Q6ZYF6": "2026-12-09T19:31:34.821789+00:00",
   "B0H6CK52DX": "2026-12-17T13:16:26.587434+00:00",
   "B0H6CT6NQX": "2026-12-01T07:01:48.615460+00:00",
@@ -5886,10 +5880,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/phone holder car",
   "pick",
-  "aliexpress/minimalist watch"
+  "aliexpress/minimalist watch",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -5900,17 +5894,16 @@
   "pc"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "tech",
   "other",
   "fashion",
   "tech",
   "kids",
-  "fashion"
+  "fashion",
+  "kitchen"
  ],
  "recent_titles": [
-  "TP-Link ER605, Wired Gigabit VPN Router",
   "2027 Smart HD Video Doorbell Camera Wireless 1080P HD with Night Vision 2.4G WiFi Motion Detection 2-Way Audio and Cloud Service",
   "Women's Ankle Socks, 5 Pairs, Bamboo Rayon Ultra Thin Low Cut",
   "DIY Balloon Car Racer 3D Puzzle Science Experiment Kits Balloon Powered Car for Boy Girls Kids Birthday Gift Children",
@@ -5921,7 +5914,8 @@
   "Pudolla Men's Softshell Jacket Hooded Fleece Lined Coats for Outdoor Work",
   "Universal Car Dashboard Phone Mount Non-Slip Silicone 360\u00b0 Rotation Cell Phone Holder for Head Up Navigation",
   "LEGO Disney Lilo and Stitch Beach House 43268",
-  "ADDIESDIVE Stainless Steel Watch Men's European and American Business Leisure Quartz Watch Waterproof Outdoor Sports Watch"
+  "ADDIESDIVE Stainless Steel Watch Men's European and American Business Leisure Quartz Watch Waterproof Outdoor Sports Watch",
+  "SNOWCLAD Non Stick Frying Pans,12-Inch Stainless Steel Skillet,Pan with Lid"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6253,6 +6247,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260137050
+ "since_ali": 1,
+ "tg_offset": 260137051
 }
