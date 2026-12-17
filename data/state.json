@@ -180,7 +180,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-16": 39
+  "2026-12-17": 1
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -214,6 +214,7 @@
   "B08HGTC7B1": "2026-12-01T12:46:25.527859+00:00",
   "B08KG14KCT": "2026-12-14T11:16:24.499712+00:00",
   "B08RLRVXRN": "2026-12-14T16:16:42.576617+00:00",
+  "B08VNJMFBB": "2026-12-17T05:01:52.025129+00:00",
   "B08XMHN6YW": "2026-11-22T17:45:47.029414+00:00",
   "B096WSYDZM": "2026-12-12T08:16:42.155106+00:00",
   "B096XNVFP1": "2026-11-19T16:34:06.926534+00:00",
@@ -731,6 +732,7 @@
   "christmas projector light patterns": "2026-11-19T11:30:48.621221+00:00",
   "chrleisure leggings with pockets": "2026-11-27T12:31:05.417590+00:00",
   "circle chain picture customiz": "2026-11-24T09:01:02.175909+00:00",
+  "clarks bradley vibe oxfords": "2026-12-17T05:01:52.025135+00:00",
   "clarks tilden": "2026-12-10T12:31:21.555559+00:00",
   "clarks whiddon cap": "2026-12-16T18:46:28.703473+00:00",
   "classic uno board games": "2026-11-19T18:30:53.440916+00:00",
@@ -2492,7 +2494,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 638,
+ "giveaway_last_count": 639,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2996,7 +2998,8 @@
   "1079642397",
   "621043177",
   "6641805320",
-  "1687889939"
+  "1687889939",
+  "2075477135"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -3016,7 +3019,7 @@
  "last_group_at": "2026-12-16T17:04:15.739778+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-16T18:05:07.889363+00:00",
- "last_post_at": "2026-12-16T20:46:33.817037+00:00",
+ "last_post_at": "2026-12-17T05:01:52.024817+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3085,7 +3088,7 @@
    "left": 7
   },
   "2026-12-17": {
-   "joined": 1,
+   "joined": 2,
    "left": 0
   }
  },
@@ -4357,14 +4360,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-16-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-16-21",
@@ -4503,6 +4498,7 @@
   "B083FR4SFM": "2026-12-16T18:46:28.628295+00:00",
   "B083JHCCV2": "2026-11-22T09:15:55.313274+00:00",
   "B083XL5HHR": "2026-12-15T09:34:38.188634+00:00",
+  "B083Z13BM6": "2026-12-17T05:01:52.000301+00:00",
   "B0846KKHK2": "2026-11-18T19:04:42.905275+00:00",
   "B0846KLSD9": "2026-12-10T05:02:01.743038+00:00",
   "B0846L1432": "2026-12-05T20:01:22.871464+00:00",
@@ -5602,10 +5598,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/glass food storage containers",
   "pick",
-  "aliexpress/travel neck pillow"
+  "aliexpress/travel neck pillow",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5616,17 +5612,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "kitchen",
   "home",
   "other",
   "tech",
   "fashion",
   "kitchen",
   "tech",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "GUESS Women's Juliet Mini Flap",
   "Cole Haan Men's Grand Atlantic Oxford",
   "720 Rotate Metal Magnetic Car Phone Holder Foldable Magsafe Phone Stand Air Vent Magnet Mount GPS Support For All Phones",
   "GUESS Carrie Mini Crossbody",
@@ -5637,7 +5632,8 @@
   "GUESS Samantha Logo Shoulder Bag",
   "1pack Coffee Bean Storage Container Airtight Lid Sealed with Press-Down Vacuum Glass Coffee Canister,Food Storage,Coffee,Tea",
   "USB C to Garmin Watch Charger Cable Adapter 4-Pack,Type-C Garmin Charging Cord Adapt for Fenix 9 8 7 6 Pro Solar,Vivoactive 6 5 4S,Venu 3 3S SQ,Forerunner 165/55/970/965/265,Tactix,Instinct 3,Epix 2",
-  "Westtune Camping Pillow Portable Self Inflating Sleeping Pillow 3D Ultralight Sponge Compact Pillow Outdoor Travel Neck Pillow"
+  "Westtune Camping Pillow Portable Self Inflating Sleeping Pillow 3D Ultralight Sponge Compact Pillow Outdoor Travel Neck Pillow",
+  "Clarks Men's Bradley Vibe Oxfords"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -5940,6 +5936,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260137043
+ "since_ali": 1,
+ "tg_offset": 260137044
 }
