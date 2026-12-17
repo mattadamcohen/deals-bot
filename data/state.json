@@ -184,7 +184,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 23
+  "2026-12-17": 24
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -310,6 +310,7 @@
   "B0DCBL7V6C": "2026-12-09T07:46:02.040265+00:00",
   "B0DD97P1TX": "2026-12-14T18:16:51.668427+00:00",
   "B0DD9X44HM": "2026-11-21T10:30:52.763989+00:00",
+  "B0DDP6VF9P": "2026-12-17T14:31:02.434193+00:00",
   "B0DDT92PWJ": "2026-11-23T06:46:02.457860+00:00",
   "B0DF2KNRHC": "2026-11-23T18:04:28.430496+00:00",
   "B0DF6HJYVW": "2026-11-20T14:01:00.195999+00:00",
@@ -1327,6 +1328,7 @@
   "project cloud sandals genuine": "2026-11-25T17:01:07.519629+00:00",
   "projector flashlight for cards": "2026-12-10T13:02:06.961230+00:00",
   "projector p fhd support": "2026-11-26T19:57:25.541478+00:00",
+  "pudolla softshell jacket hooded": "2026-12-17T14:31:02.434197+00:00",
   "puma carina shoes": "2026-12-14T13:46:20.758023+00:00",
   "puma tazon cross training": "2026-12-13T20:16:21.100997+00:00",
   "puma unisex- accelerator duffel": "2026-11-27T13:46:11.165699+00:00",
@@ -3036,7 +3038,7 @@
  "last_group_at": "2026-12-17T10:04:07.029458+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T11:19:53.444726+00:00",
- "last_post_at": "2026-12-17T14:06:35.625913+00:00",
+ "last_post_at": "2026-12-17T14:31:02.433850+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4366,15 +4368,6 @@
   },
   {
    "alt": [],
-   "id": "B0DDPBTWFN",
-   "not_before": "2026-12-17T14:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1217x-B0DDPBTWFN",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0DDPBTWFN"
-  },
-  {
-   "alt": [],
    "id": "B0H5J27MLN",
    "not_before": "2026-12-17T16:30:00+00:00",
    "over_cap_ok": true,
@@ -4638,6 +4631,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-17-16",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-17-15",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4988,6 +4989,7 @@
   "B0DBHG7DBP": "2026-11-29T15:30:53.127960+00:00",
   "B0DBJ1YX3Z": "2026-12-12T08:16:42.113488+00:00",
   "B0DD8FF6B7": "2026-11-23T06:46:02.335759+00:00",
+  "B0DDPBTWFN": "2026-12-17T14:31:02.369776+00:00",
   "B0DDQJZVHW": "2026-12-13T06:01:23.536523+00:00",
   "B0DDZN76T9": "2026-11-17T15:04:45.276241+00:00",
   "B0DF472VMZ": "2026-12-10T08:34:35.826475+00:00",
@@ -5886,8 +5888,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/Netac",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -5900,16 +5902,15 @@
  ],
  "recent_themes": [
   "tech",
-  "tech",
   "fashion",
   "kids",
   "fashion",
   "home",
   "tech",
-  "other"
+  "other",
+  "fashion"
  ],
  "recent_titles": [
-  "Magcubic 8K Android 14 HY300 PRO Projector Dual Wifi6 290ANSI Allwinner H726 BT5.4 1080P 1280*720P Home Cinema Outdoor Projetor",
   "GUESS Women's Noelle II Top Zip Shoulder Bag",
   "Kitchen Foldable Food Mesh Cover Anti-fly Umbrella Tent Cover Vegetable Fruit Breathable Insect-Proof Lid Food Protection Gadget",
   "Under Armour Women's Rival Fleece Hoodie",
@@ -5920,7 +5921,8 @@
   "Champion Women's Powerblend Fleece Pullover Hoodie, C Logo",
   "Jellyfish Lamp LED Color Changing Aquarium Light with 8 Colors, Home Decoration Night Light for Bedroom Living Room",
   "Netac DDR4 Memory Shadow Ill 3200MHz 3600MHz Ram UDIMM DDR4 8G 16G 8Gx2 16Gx2 with Aluminum Heatsink Support XMP2.0 for Desktop",
-  "Calvin Klein Women's Floral Knit Short Sleeve Top"
+  "Calvin Klein Women's Floral Knit Short Sleeve Top",
+  "Pudolla Men's Softshell Jacket Hooded Fleece Lined Coats for Outdoor Work"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6252,6 +6254,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260137049
 }
