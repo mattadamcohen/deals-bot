@@ -187,7 +187,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 31
+  "2026-12-17": 32
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -520,6 +520,7 @@
   "B0HDYQXT81": "2026-11-23T08:15:54.292655+00:00",
   "B0HFK98KBK": "2026-11-23T08:31:07.196747+00:00",
   "B0HG3RVZLW": "2026-11-20T18:01:21.598106+00:00",
+  "B0HGRWRTCZ": "2026-12-17T18:16:29.215083+00:00",
   "B0HH3J7D3V": "2026-12-15T06:46:14.183929+00:00",
   "B0HHGV523Z": "2026-12-05T17:30:56.330902+00:00",
   "B0HHK9HHPD": "2026-11-19T13:00:58.397236+00:00",
@@ -1226,6 +1227,7 @@
   "new balance fresh foam": "2026-12-13T07:31:19.583721+00:00",
   "new balance sneaker": "2026-12-15T10:19:26.136079+00:00",
   "new balance unisex sneaker": "2026-12-10T10:04:23.273059+00:00",
+  "new balance v cross": "2026-12-17T18:16:29.215090+00:00",
   "new balance v sneakers": "2026-12-16T12:16:37.424040+00:00",
   "new classic smart watch": "2026-12-02T07:46:02.669568+00:00",
   "new cotton linen shirts": "2026-12-11T19:46:00.801640+00:00",
@@ -3053,7 +3055,7 @@
  "last_group_at": "2026-12-17T17:18:55.412245+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T11:19:53.444726+00:00",
- "last_post_at": "2026-12-17T18:01:31.039151+00:00",
+ "last_post_at": "2026-12-17T18:16:29.214582+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4600,33 +4602,25 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-17-17",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-17-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-17-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-17-19",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-17-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-17-20",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4709,6 +4703,7 @@
   "B0785VXRX2": "2026-11-30T10:01:35.523248+00:00",
   "B078GL8MD6": "2026-12-05T19:46:20.398575+00:00",
   "B078GLNW6P": "2026-12-15T14:46:15.393813+00:00",
+  "B07B41G645": "2026-12-17T18:16:29.170238+00:00",
   "B07B4YZ7N8": "2026-12-12T17:19:00.277660+00:00",
   "B07BHKQ8SM": "2026-11-29T19:31:08.029642+00:00",
   "B07BJKKD2T": "2026-12-13T16:49:41.037481+00:00",
@@ -5884,9 +5879,9 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/minimalist watch",
   "pick",
   "aliexpress/portable fan",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -5898,17 +5893,16 @@
   "pc"
  ],
  "recent_themes": [
-  "other",
   "fashion",
   "tech",
   "kids",
   "fashion",
   "kitchen",
   "home",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "DIY Balloon Car Racer 3D Puzzle Science Experiment Kits Balloon Powered Car for Boy Girls Kids Birthday Gift Children",
   "Champion Women's Powerblend Fleece Pullover Hoodie, C Logo",
   "Jellyfish Lamp LED Color Changing Aquarium Light with 8 Colors, Home Decoration Night Light for Bedroom Living Room",
   "Netac DDR4 Memory Shadow Ill 3200MHz 3600MHz Ram UDIMM DDR4 8G 16G 8Gx2 16Gx2 with Aluminum Heatsink Support XMP2.0 for Desktop",
@@ -5919,7 +5913,8 @@
   "ADDIESDIVE Stainless Steel Watch Men's European and American Business Leisure Quartz Watch Waterproof Outdoor Sports Watch",
   "SNOWCLAD Non Stick Frying Pans,12-Inch Stainless Steel Skillet,Pan with Lid",
   "GAIATOP Mini USB Desktop Fan Portable Fan Desktop Office USB Quiet Cooling Fans Three Speed Adjustment Suitable For Home Office",
-  "Baseus GH02 Gaming Wireless Headphone with Mic Over-Ear Headphones Bluetooth 5.3 40mm Driver 2.4G/Wireless/Cable RGB Headsets"
+  "Baseus GH02 Gaming Wireless Headphone with Mic Over-Ear Headphones Bluetooth 5.3 40mm Driver 2.4G/Wireless/Cable RGB Headsets",
+  "New Balance Men's 608 V5 Cross Trainer"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6251,6 +6246,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137053
 }
