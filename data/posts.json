@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0FTTGW9R7",
-  "title": "GUESS Carrie Mini Crossbody",
-  "title_he": "GUESS קארי מיני קרוסבודי",
-  "price": "$52.36",
-  "was": "$98.00",
-  "discount": "47%",
-  "rating": "4.8",
-  "reviews": "40",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2760,
-  "image": "https://m.media-amazon.com/images/I/71qgFiIYbBL._AC_SL1500_.jpg",
-  "variant": 575,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2760,
-   2761
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/5e4a9313-5e05-4973-ae97-bbf176f39969.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-16T17:46:12.810162+00:00"
- },
- {
   "asin": "B0CPLVLFK2",
   "title": "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set",
   "title_he": "סט בלנדר יד טבילה Turelar עם חוט, 1100W 5 ב-1",
@@ -1177,5 +1147,35 @@
   "category_en": "",
   "category_he": "",
   "posted_at": "2026-12-17T12:01:11.301967+00:00"
+ },
+ {
+  "asin": "B0HNK7KFSV",
+  "title": "LILLUSORY Women's Polo Shirts Short Sleeve Sweater Business Casual Tops",
+  "title_he": "חולצות פולו נשים LILLUSORY סוודר שרוולים קצרים חולצות עסקיות קז'ואל",
+  "price": "$19.99",
+  "was": "$24.99",
+  "discount": "20%",
+  "rating": "4.8",
+  "reviews": "8",
+  "rank": "",
+  "source": "campaign",
+  "message_id": 2820,
+  "image": "https://m.media-amazon.com/images/I/81SHqYBg34L._AC_SL1500_.jpg",
+  "variant": "",
+  "store": "amazon",
+  "link": "https://www.amazon.com/dp/B0HNK7KFSV?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.K9FGNYJK2WEE&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.K9FGNYJK2WEE_1797285900000",
+  "sold": "",
+  "album_ids": [
+   2821,
+   2822
+  ],
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "",
+  "category_en": "",
+  "category_he": "",
+  "posted_at": "2026-12-17T12:05:57.984072+00:00"
  }
 ]
