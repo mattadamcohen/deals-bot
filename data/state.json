@@ -189,7 +189,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 4
+  "2026-12-18": 5
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -498,6 +498,7 @@
   "B0H6YCX627": "2026-12-07T20:01:09.670257+00:00",
   "B0H73CC1MD": "2026-11-25T17:01:07.519624+00:00",
   "B0H7M19HGT": "2026-12-16T15:46:12.683104+00:00",
+  "B0H7N6D8GN": "2026-12-18T06:31:21.177258+00:00",
   "B0H8FL2PV8": "2026-12-05T16:17:45.428079+00:00",
   "B0H8NJVLC5": "2026-12-06T10:28:28.213903+00:00",
   "B0H94D9G3D": "2026-11-27T13:46:11.165693+00:00",
@@ -975,6 +976,7 @@
   "guess renzy sneaker": "2026-12-11T07:30:59.126415+00:00",
   "guess samantha logo shoulder": "2026-12-16T19:46:21.377654+00:00",
   "guess sarai status satchel": "2026-12-08T13:16:08.368618+00:00",
+  "guess yvonne logo hobo": "2026-12-18T06:31:21.177264+00:00",
   "hagon pro disposable rain": "2026-12-12T15:19:45.950138+00:00",
   "hair gem stamper kit": "2026-11-29T10:01:03.483728+00:00",
   "hand pressure foam sprayer": "2026-12-11T13:01:08.551050+00:00",
@@ -3062,7 +3064,7 @@
  "last_group_at": "2026-12-17T17:18:55.412245+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T19:04:51.049412+00:00",
- "last_post_at": "2026-12-18T06:16:39.811272+00:00",
+ "last_post_at": "2026-12-18T06:31:21.176879+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4593,14 +4595,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-17-22",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-18-8",
    "store": "amazon_focus",
    "url": "focus"
@@ -5166,6 +5160,7 @@
   "B0H6CYP13B": "2026-12-14T10:31:22.126269+00:00",
   "B0H71RGBQ3": "2026-11-15T17:09:36.677208+00:00",
   "B0H75RQRZD": "2026-11-15T18:45:41.650155+00:00",
+  "B0H791TCFB": "2026-12-18T06:31:21.114506+00:00",
   "B0H793GLP9": "2026-12-16T15:46:12.590391+00:00",
   "B0H85JSPWJ": "2026-11-23T08:01:13.160982+00:00",
   "B0H87K51V4": "2026-11-21T18:31:42.592257+00:00",
@@ -5871,10 +5866,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/storage organizer",
   "pick",
   "pick",
-  "aliexpress/gaming keyboard mechanical"
+  "aliexpress/gaming keyboard mechanical",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5885,17 +5880,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "pets",
   "tech",
   "car",
   "fashion",
   "home",
   "other",
   "kitchen",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Baseus GH02 Gaming Wireless Headphone with Mic Over-Ear Headphones Bluetooth 5.3 40mm Driver 2.4G/Wireless/Cable RGB Headsets",
   "New Balance Men's 608 V5 Cross Trainer",
   "TALES 150 Conversation Cards, Perfect for Dinners, Road Trips, Classrooms & Game Nights, Gifts & Gatherings, Conversation Starters to Spark Creativity (Family Edition)",
   "HOMEFISH Outdoor Lightweight Small Sports MEN'S Backpack",
@@ -5906,7 +5900,8 @@
   "Pop Up Foldable Mesh Laundry Hamper Large Capacity Dirty Clothes Storage Bin Bathroom Dorm Toy Organizer Basket",
   "Lodge Luxe Enameled Cast Iron Skillet, 11 Inch, Pesto",
   "Food Scale with Nutritional Calculator, Waterproof LED Display Digital Kitchen Scale for Weight Loss Cooking Baking Keto Macro Diet, Calorie Counting, Black Glass, 22lb/10kg",
-  "Hot-Swappable RGB Gaming Wired Mini Keyboard USB Portable Multi-Combination/Multi-Media Office/Gaming Custom Shortcut Keyboard"
+  "Hot-Swappable RGB Gaming Wired Mini Keyboard USB Portable Multi-Combination/Multi-Media Office/Gaming Custom Shortcut Keyboard",
+  "GUESS Yvonne Logo Hobo Bag"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6238,6 +6233,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137065
 }
