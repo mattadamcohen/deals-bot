@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0DDPBTWFN",
-  "title": "Pudolla Men's Softshell Jacket Hooded Fleece Lined Coats for Outdoor Work",
-  "title_he": "מעיל סופטשל גברים של Pudolla עם קפוצ'ון מרופדת פליסה לעבודה בחוץ",
-  "price": "$49.99",
-  "was": "$56.99",
-  "discount": "12%",
-  "rating": "4.6",
-  "reviews": "390",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2834,
-  "image": "https://m.media-amazon.com/images/I/71llbk9LJcL._AC_SL1500_.jpg",
-  "variant": 471,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2834,
-   2835
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/a4e5c5db-41f0-4aec-8eaf-1391323e0ab7.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-17T14:31:02.432116+00:00"
- },
- {
   "asin": "ali-1005013255405462",
   "title": "Universal Car Dashboard Phone Mount Non-Slip Silicone 360° Rotation Cell Phone Holder for Head Up Navigation",
   "title_he": "מחזיק לטלפון סלולרי אוניברסלי לרכב מחזיק טלפון נייד מונע החלקה סיליקון 360° עבור ניווט ראש למעלה",
@@ -1182,5 +1152,35 @@
   "category_en": "Women's Watches",
   "category_he": "שעונים לנשים",
   "posted_at": "2026-12-18T09:05:02.590892+00:00"
+ },
+ {
+  "asin": "B0GS73XX8M",
+  "title": "120-Inch Portable Projector Screen with Stand, Indoor/Outdoor, 16:9 4K HD",
+  "title_he": "מסך מקרן נייד בגודל 120 אינץ' עם מעמד, פנים/חוץ, 16:9 4K HD",
+  "price": "$39.99",
+  "was": "$79.99",
+  "discount": "50%",
+  "rating": "4.3",
+  "reviews": "64",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2900,
+  "image": "https://m.media-amazon.com/images/I/81lCcTJCicL._AC_SL1500_.jpg",
+  "variant": 866,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2900,
+   2901
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/89509d87-af4b-4c0b-93b3-cb2a0c21e5fe/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-18T09:31:21.970594+00:00"
  }
 ]

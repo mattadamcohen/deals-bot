@@ -191,7 +191,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 11
+  "2026-12-18": 12
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -578,6 +578,7 @@
   "B0HTFJR7XM": "2026-12-15T16:47:16.079362+00:00",
   "B0HTM11L5K": "2026-12-07T06:50:30.401022+00:00",
   "B0HTMMKF37": "2026-12-07T15:31:27.096610+00:00",
+  "B0HTPXQSMQ": "2026-12-18T09:31:21.973419+00:00",
   "B0HTQP4YVN": "2026-12-12T14:49:45.291792+00:00",
   "B0HV2Z7WSR": "2026-12-08T14:31:00.650800+00:00",
   "B0HW36WTL1": "2026-12-16T18:05:31.911590+00:00",
@@ -1028,6 +1029,7 @@
   "in- galaxy star projector": "2026-12-11T17:31:02.984536+00:00",
   "in- hair straightener curler": "2026-11-23T11:15:47.931315+00:00",
   "in- hand-cranked rotating fruit": "2026-11-25T06:45:51.498182+00:00",
+  "inch portable projector screen": "2026-12-18T09:31:21.973425+00:00",
   "inflatable travel pillows or": "2026-12-12T09:45:56.799580+00:00",
   "innoview portable monitor p": "2026-12-15T18:31:45.972721+00:00",
   "inphic a explorer v": "2026-12-11T11:16:25.996619+00:00",
@@ -2524,7 +2526,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 646,
+ "giveaway_last_count": 644,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3064,7 +3066,7 @@
  "last_group_at": "2026-12-17T17:18:55.412245+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:04:55.297892+00:00",
- "last_post_at": "2026-12-18T09:05:02.593089+00:00",
+ "last_post_at": "2026-12-18T09:31:21.972984+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3139,7 +3141,7 @@
   },
   "2026-12-18": {
    "joined": 3,
-   "left": 2
+   "left": 4
   }
  },
  "next_category": 12,
@@ -4347,15 +4349,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B0GS73XX8M",
-   "not_before": "2026-12-18T09:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1218m-B0GS73XX8M",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0GS73XX8M"
-  },
-  {
-   "alt": [],
    "id": "1005008031715143",
    "not_before": "2026-12-18T12:30:00+00:00",
    "over_cap_ok": true,
@@ -4573,14 +4566,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-18-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-18-11",
@@ -4592,6 +4577,22 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-18-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-18-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-18-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5120,6 +5121,7 @@
   "B0GQZFCYVY": "2026-12-11T16:16:37.762598+00:00",
   "B0GR6SKQV1": "2026-12-12T10:04:11.799760+00:00",
   "B0GRJNG8PD": "2026-12-15T17:01:09.865837+00:00",
+  "B0GS73XX8M": "2026-12-18T09:31:21.900693+00:00",
   "B0GS7RRWWJ": "2026-12-09T05:02:49.971307+00:00",
   "B0GTFH1DNL": "2026-11-23T08:31:07.168583+00:00",
   "B0GVVNJ359": "2026-12-05T16:17:45.382726+00:00",
@@ -5868,10 +5870,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/GaN charger 65W",
   "pick",
-  "fashion/6358543011"
+  "fashion/6358543011",
+  "pick"
  ],
  "recent_groups": [
   "kitchen",
@@ -5882,17 +5884,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "kids",
   "fashion",
   "other",
   "tech",
   "tech",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "Reebok Mens Stretch Puffer Jacket - Quilted Insulated Hooded Winter Coat",
   "Pop Up Foldable Mesh Laundry Hamper Large Capacity Dirty Clothes Storage Bin Bathroom Dorm Toy Organizer Basket",
   "Lodge Luxe Enameled Cast Iron Skillet, 11 Inch, Pesto",
   "Food Scale with Nutritional Calculator, Waterproof LED Display Digital Kitchen Scale for Weight Loss Cooking Baking Keto Macro Diet, Calorie Counting, Black Glass, 22lb/10kg",
@@ -5903,7 +5904,8 @@
   "Heart Shaped Charcuterie Board Set with Serving Tray for Christmas",
   "Essager 100W GaN USB Type C Caricabatterie PD QC Quick Charge 4.0 3.0 Type C Ricarica Rapida Per iPhone 14 13 12 Xiaomi Macbook",
   "BULLCAPTAIN Men's Genuine Leather Chest Bag Casual Retro 7.9-inch Mobile Phone Bag Multifunctional Anti-Theft Crossbody Bag",
-  "Casio LA20WH Series | Women's Digital Watch | Water Resistant | LED Light | Auto Calendar | Date Display | 1/100 SEC Stopwatch | Regular Time Keeping (HR, Min, SEC, PM, Date, Day) | 5 Yr Batt"
+  "Casio LA20WH Series | Women's Digital Watch | Water Resistant | LED Light | Auto Calendar | Date Display | 1/100 SEC Stopwatch | Regular Time Keeping (HR, Min, SEC, PM, Date, Day) | 5 Yr Batt",
+  "120-Inch Portable Projector Screen with Stand, Indoor/Outdoor, 16:9 4K HD"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6235,6 +6237,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260137067
+ "since_ali": 2,
+ "tg_offset": 260137069
 }
