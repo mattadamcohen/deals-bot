@@ -16,6 +16,7 @@
   "dash cam": "2026-12-17T20:31:28.279414+00:00",
   "drawer organizer": "2026-12-16T15:31:30.265868+00:00",
   "fidget toy": "2026-12-15T05:31:07.858298+00:00",
+  "gaming headset": "2026-12-18T14:16:40.812475+00:00",
   "gaming keyboard mechanical": "2026-12-18T06:16:37.073269+00:00",
   "gift for women": "2026-12-14T20:31:08.316964+00:00",
   "gift set for men": "2026-12-15T15:15:53.164904+00:00",
@@ -192,7 +193,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 22
+  "2026-12-18": 23
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1125,6 +1126,7 @@
   "lego star wars gingerbread": "2026-12-12T12:01:56.072292+00:00",
   "lego travel suitcase": "2026-11-26T17:31:03.764209+00:00",
   "leiboo wireless car air": "2026-12-06T09:01:10.132786+00:00",
+  "lenovo gm pro gaming": "2026-12-18T14:16:45.790876+00:00",
   "leopard print peel and": "2026-12-15T09:16:20.385152+00:00",
   "lesown portable gaming monitor": "2026-11-21T18:00:54.879853+00:00",
   "level massage gun fascia": "2026-11-23T05:45:47.881494+00:00",
@@ -3082,7 +3084,7 @@
  "last_group_at": "2026-12-18T10:19:01.734256+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T14:01:39.120701+00:00",
+ "last_post_at": "2026-12-18T14:16:45.790553+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4556,14 +4558,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-18-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-18-15",
@@ -4572,17 +4566,17 @@
   },
   {
    "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-18-14",
-   "store": "ali_coupon",
-   "url": "coupon"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-18-14",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-18-16",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5370,6 +5364,7 @@
   "ali-1005007476764489": "2026-12-12T19:06:15.533551+00:00",
   "ali-1005007476830338": "2026-11-24T08:30:48.570633+00:00",
   "ali-1005007481796012": "2026-11-21T08:30:46.204977+00:00",
+  "ali-1005007495084810": "2026-12-18T14:16:45.654378+00:00",
   "ali-1005007531326627": "2026-12-18T13:02:32.369455+00:00",
   "ali-1005007539842734": "2026-11-28T20:45:51.966766+00:00",
   "ali-1005007539958713": "2026-11-25T17:16:48.693461+00:00",
@@ -5872,10 +5867,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/tool set home",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/gaming headset"
  ],
  "recent_groups": [
   "beauty",
@@ -5886,17 +5881,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "kids",
   "other",
   "fashion",
   "tech",
   "kids",
   "home",
   "other",
-  "kids"
+  "kids",
+  "tech"
  ],
  "recent_titles": [
-  "BULLCAPTAIN Men's Genuine Leather Chest Bag Casual Retro 7.9-inch Mobile Phone Bag Multifunctional Anti-Theft Crossbody Bag",
   "Casio LA20WH Series | Women's Digital Watch | Water Resistant | LED Light | Auto Calendar | Date Display | 1/100 SEC Stopwatch | Regular Time Keeping (HR, Min, SEC, PM, Date, Day) | 5 Yr Batt",
   "120-Inch Portable Projector Screen with Stand, Indoor/Outdoor, 16:9 4K HD",
   "EURPMASK Rotating Headphone Stand,Adjustable Clamp-on Headset Holder Hanger",
@@ -5907,7 +5901,8 @@
   "48 Colors Air Dry Clay Ultra Light and Air Dry Clay for Children Non-Toxic and Eco-Friendly Modeling Magical Clay with Tools",
   "2Pcs/set Mini Vice Grip Style Locking Pliers 5' Long Nose and 4' Curve Jaw Labor-saving Clamp Welding Clamp Home Hand Tools",
   "Calvin Klein Men's Cotton Classics 3-Pack Undershirts",
-  "Dinosaur Race Track Toys, 271PCS Flexible Dino Car Track Set for Toddlers"
+  "Dinosaur Race Track Toys, 271PCS Flexible Dino Car Track Set for Toddlers",
+  "Lenovo GM2 Pro Gaming Earphones Bluetooth 5.4 Sport Headset Dual Mode HD Call Noise Reduction Earbuds with Mic Music Earphones"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6239,6 +6234,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 0,
  "tg_offset": 260137075
 }
