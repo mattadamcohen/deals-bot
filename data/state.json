@@ -10,7 +10,6 @@
   "baby monitor camera": "2026-12-15T05:01:16.394734+00:00",
   "backpack": "2026-12-17T06:46:39.335270+00:00",
   "bag sealing clips": "2026-12-14T19:45:52.306774+00:00",
-  "board game family": "2026-12-14T16:46:30.585429+00:00",
   "building blocks set": "2026-12-18T10:46:11.189152+00:00",
   "car vacuum cleaner": "2026-12-15T14:16:23.277233+00:00",
   "dash cam": "2026-12-17T20:31:28.279414+00:00",
@@ -46,6 +45,7 @@
   "travel neck pillow": "2026-12-16T20:46:29.614509+00:00",
   "tv backlight led sync": "2026-12-16T08:15:57.665213+00:00",
   "vacuum storage bags": "2026-12-15T17:45:58.943677+00:00",
+  "vegetable peeler": "2026-12-18T17:46:17.739411+00:00",
   "video doorbell": "2026-12-17T07:16:16.537975+00:00",
   "wall clock modern": "2026-12-16T18:31:51.567535+00:00",
   "wifi security camera outdoor": "2026-12-15T15:45:55.089358+00:00",
@@ -195,7 +195,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 30
+  "2026-12-18": 31
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1329,6 +1329,7 @@
   "pc disney toy story": "2026-12-12T15:23:14.009750+00:00",
   "pc disney winnie the": "2026-12-12T15:23:14.109525+00:00",
   "pc felt pet toy": "2026-12-10T16:16:16.743949+00:00",
+  "pcs peeler oak three-in-one": "2026-12-18T17:46:25.494584+00:00",
   "pefei tweezers set": "2026-11-27T09:49:12.053524+00:00",
   "pet ball for dogs": "2026-12-13T13:16:26.181583+00:00",
   "pet dance cat water": "2026-11-28T15:15:52.660324+00:00",
@@ -3099,7 +3100,7 @@
  "last_group_at": "2026-12-18T17:19:21.703899+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T17:19:21.703104+00:00",
+ "last_post_at": "2026-12-18T17:46:25.494300+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4410,15 +4411,6 @@
   },
   {
    "alt": [],
-   "id": "1005008704548378",
-   "not_before": "2026-12-18T17:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1218x-1005008704548378",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005008704548378.html"
-  },
-  {
-   "alt": [],
    "id": "B0GRJQJ61B",
    "not_before": "2026-12-18T19:30:00+00:00",
    "over_cap_ok": true,
@@ -5686,6 +5678,7 @@
   "ali-1005012218333240": "2026-11-27T17:02:38.848371+00:00",
   "ali-1005012221804328": "2026-12-02T10:46:04.388489+00:00",
   "ali-1005012258621280": "2026-12-15T05:31:13.192342+00:00",
+  "ali-1005012263024535": "2026-12-18T17:46:25.419799+00:00",
   "ali-1005012263172055": "2026-12-08T08:47:20.995235+00:00",
   "ali-1005012268199723": "2026-12-03T05:16:22.158611+00:00",
   "ali-1005012275621872": "2026-11-27T06:15:45.548903+00:00",
@@ -5869,10 +5862,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/desk organizer",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/vegetable peeler"
  ],
  "recent_groups": [
   "beauty",
@@ -5883,17 +5876,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "kids",
   "tech",
   "tech",
   "tech",
   "fashion",
   "home",
   "fashion",
-  "tech"
+  "tech",
+  "kitchen"
  ],
  "recent_titles": [
-  "UGREEN\u3010Dual System Compatibility\u3011Smart Finder For Apple Find My (iOS) & Find Hub App (Android) Bluetooth Tracker Card",
   "48 Colors Air Dry Clay Ultra Light and Air Dry Clay for Children Non-Toxic and Eco-Friendly Modeling Magical Clay with Tools",
   "2Pcs/set Mini Vice Grip Style Locking Pliers 5' Long Nose and 4' Curve Jaw Labor-saving Clamp Welding Clamp Home Hand Tools",
   "Calvin Klein Men's Cotton Classics 3-Pack Undershirts",
@@ -5904,7 +5896,8 @@
   "Calvin Klein Women's NEP V-Neck Sweater",
   "1pc 360 Degree Cute Rotating Pen Holder, Large Capacity Multifunctional Desktop Stationery Storage Box, Stationery Storage",
   "Levi's Women's Middy Wide Leg Jeans",
-  "Baseus 2 In 1 Car Jump Starter Power Bank Air Compressor Inflator Pump 1000A Portable Power Station Car Battery Charger Booster"
+  "Baseus 2 In 1 Car Jump Starter Power Bank Air Compressor Inflator Pump 1000A Portable Power Station Car Battery Charger Booster",
+  "1/2/3/pcs Peeler Oak Three-in-one Stainless Steel Wooden Handle For Peeling Slicing Onions Cutting Sugar Cane Cutting Fruits"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6236,6 +6229,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137079
 }
