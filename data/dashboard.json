@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17T21:07:21.788059+00:00",
+ "generated_at": "2026-12-18T07:15:57.650686+00:00",
  "telegram": {
-  "subscribers": 643,
+  "subscribers": 645,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -70,6 +70,10 @@
    {
     "date": "2026-12-17",
     "subs": 643
+   },
+   {
+    "date": "2026-12-18",
+    "subs": 645
    }
   ],
   "giveaway_entries": 12,
@@ -103,7 +107,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1227,
+  "total": 1234,
   "by_day": [
    [
     "2026-11-14",
@@ -239,21 +243,25 @@
    ],
    [
     "2026-12-17",
-    56
+    55
+   ],
+   [
+    "2026-12-18",
+    8
    ]
   ],
   "by_store": {
-   "amazon": 583,
-   "aliexpress": 606,
+   "amazon": 587,
+   "aliexpress": 609,
    "ksp": 38
   },
   "by_theme": {
-   "tech": 252,
-   "fashion": 235,
-   "other": 216,
-   "home": 182,
-   "kids": 150,
-   "kitchen": 82,
+   "tech": 253,
+   "fashion": 237,
+   "other": 217,
+   "home": 183,
+   "kids": 151,
+   "kitchen": 83,
    "sport": 40,
    "beauty": 37,
    "car": 33
@@ -263,17 +271,17 @@
  },
  "instagram": {
   "followers": 285,
-  "posts": 139
+  "posts": 140
  },
  "aliexpress": {
-  "items": 84,
-  "sales": 742.38,
-  "commission": 43.17,
+  "items": 85,
+  "sales": 750.49,
+  "commission": 43.73,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 10,
-   "Payment Completed": 74,
+   "Payment Completed": 75,
    "Invalid": 2
   },
   "by_day": [
@@ -387,9 +395,9 @@
    ],
    [
     "2026-12-17",
-    1,
-    0.99,
-    0.06
+    2,
+    9.1,
+    0.62
    ]
   ],
   "orders": [
@@ -987,6 +995,13 @@
     "sale": 8.26,
     "commission": 0.57,
     "title": "Powerful Rabbit Vibrator Women G-Spot Clitoral Stimulator Va"
+   },
+   {
+    "date": "2026-12-17",
+    "status": "Payment Completed",
+    "sale": 8.11,
+    "commission": 0.56,
+    "title": "LNGXO Men Women Waterproof Hiking Jackets Sun Protection Win"
    },
    {
     "date": "2026-12-17",
