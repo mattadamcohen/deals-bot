@@ -23,7 +23,6 @@
   "handheld thermal printer": "2026-12-16T19:30:53.553097+00:00",
   "insulated water bottle straw": "2026-12-17T05:16:30.032815+00:00",
   "kids camera": "2026-12-17T08:15:55.105970+00:00",
-  "kids headphones": "2026-12-14T13:01:42.693992+00:00",
   "kids school backpack": "2026-12-14T18:46:01.192948+00:00",
   "kids science experiment kit": "2026-12-17T12:46:44.600442+00:00",
   "kids toys": "2026-12-18T06:46:10.539677+00:00",
@@ -39,10 +38,10 @@
   "rc wall climbing car": "2026-12-14T15:16:34.825544+00:00",
   "smart plug wifi": "2026-12-15T06:30:57.217666+00:00",
   "smart watch": "2026-12-16T05:45:46.955403+00:00",
-  "solar garden lights": "2026-12-14T11:31:02.129957+00:00",
   "squishy toy": "2026-12-15T07:15:49.619891+00:00",
   "storage organizer": "2026-12-18T05:01:28.652449+00:00",
   "switch controller": "2026-12-15T10:49:28.973812+00:00",
+  "tool set home": "2026-12-18T13:02:27.772896+00:00",
   "travel neck pillow": "2026-12-16T20:46:29.614509+00:00",
   "travel packing cubes": "2026-12-14T15:45:59.566168+00:00",
   "tv backlight led sync": "2026-12-16T08:15:57.665213+00:00",
@@ -192,7 +191,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 19
+  "2026-12-18": 20
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1427,6 +1426,7 @@
   "set of premium scented": "2026-12-06T17:01:14.328441+00:00",
   "set travel bag organizer": "2026-11-24T10:46:00.174614+00:00",
   "set travel organizer storage": "2026-11-29T08:16:13.002505+00:00",
+  "set vice grip style": "2026-12-18T13:02:32.477234+00:00",
   "sets fashion flowers heart": "2026-11-29T11:45:50.073377+00:00",
   "sharpie s-gel pens": "2026-11-19T06:34:11.261476+00:00",
   "sheets paper airplane origami": "2026-11-28T18:02:08.582640+00:00",
@@ -3077,7 +3077,7 @@
  "last_group_at": "2026-12-18T10:19:01.734256+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T12:31:03.093107+00:00",
+ "last_post_at": "2026-12-18T13:02:32.476894+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4560,22 +4560,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-18-12",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-18-13",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-18-14",
@@ -4584,11 +4568,19 @@
   },
   {
    "focus": true,
-   "id": "coupon",
+   "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-18-14",
-   "store": "ali_coupon",
-   "url": "coupon"
+   "sid": "focus-brand-fashion-2026-12-18-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-18-15",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5372,6 +5364,7 @@
   "ali-1005007476764489": "2026-12-12T19:06:15.533551+00:00",
   "ali-1005007476830338": "2026-11-24T08:30:48.570633+00:00",
   "ali-1005007481796012": "2026-11-21T08:30:46.204977+00:00",
+  "ali-1005007531326627": "2026-12-18T13:02:32.369455+00:00",
   "ali-1005007539842734": "2026-11-28T20:45:51.966766+00:00",
   "ali-1005007539958713": "2026-11-25T17:16:48.693461+00:00",
   "ali-1005007540007398": "2026-11-21T08:00:57.442517+00:00",
@@ -5876,7 +5869,7 @@
   "pick",
   "pick",
   "pick",
-  "pick"
+  "aliexpress/tool set home"
  ],
  "recent_groups": [
   "beauty",
@@ -5887,17 +5880,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "tech",
   "kids",
   "other",
   "fashion",
   "tech",
-  "kids"
+  "kids",
+  "home"
  ],
  "recent_titles": [
-  "GUESS Lorella Tote Bag",
   "Heart Shaped Charcuterie Board Set with Serving Tray for Christmas",
   "Essager 100W GaN USB Type C Caricabatterie PD QC Quick Charge 4.0 3.0 Type C Ricarica Rapida Per iPhone 14 13 12 Xiaomi Macbook",
   "BULLCAPTAIN Men's Genuine Leather Chest Bag Casual Retro 7.9-inch Mobile Phone Bag Multifunctional Anti-Theft Crossbody Bag",
@@ -5908,7 +5900,8 @@
   "Christmas Gift for Women for Mom Wife Her, Gifts for Women Mom Sister Grandma Friends, Thoughtful Self-Care and Relaxation Spa Gift Basket Set",
   "Anne Klein Women's Leather Strap Watch",
   "UGREEN\u3010Dual System Compatibility\u3011Smart Finder For Apple Find My (iOS) & Find Hub App (Android) Bluetooth Tracker Card",
-  "48 Colors Air Dry Clay Ultra Light and Air Dry Clay for Children Non-Toxic and Eco-Friendly Modeling Magical Clay with Tools"
+  "48 Colors Air Dry Clay Ultra Light and Air Dry Clay for Children Non-Toxic and Eco-Friendly Modeling Magical Clay with Tools",
+  "2Pcs/set Mini Vice Grip Style Locking Pliers 5' Long Nose and 4' Curve Jaw Labor-saving Clamp Welding Clamp Home Hand Tools"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6240,6 +6233,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 0,
  "tg_offset": 260137073
 }
