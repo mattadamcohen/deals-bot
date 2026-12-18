@@ -2832,7 +2832,9 @@ def main():
         return
     if arg("store") == "dm":  # config "manual_dm" = {chat_id, text}: one plain message to a bot user (Matt's request)
         d = CONFIG.get("manual_dm") or {}
-        if d.get("chat_id") and d.get("text"):
+        if d.get("chat_id") and d.get("text") and d.get("send") is False:  # draft to Matt first (Dec 18)
+            tg_owner(f"📝 Draft to {d.get('name') or d['chat_id']} (chat {d['chat_id']}):\n\n{d['text']}")
+        elif d.get("chat_id") and d.get("text"):
             r = tg("sendMessage", chat_id=d["chat_id"], text=d["text"], disable_web_page_preview="true")
             log(f"dm {d['chat_id']}: {r.get('ok')}")
             tg_owner(f"✉️ Sent your message to {d['chat_id']}: {'ok' if r.get('ok') else r}")
@@ -3165,6 +3167,12 @@ def main():
             found = None
         except Exception as e:
             found = f"lookup failed ({e})"
+            if "ApiCallLimit" in str(e):  # AliExpress 1-second rate limit: try once more (Matt, Dec 18)
+                time.sleep(2)
+                try:
+                    found = pick_details(pk, amz_factory)
+                except Exception as e2:
+                    found = f"lookup failed ({e2})"
         if isinstance(found, tuple) and state["posted"].get(found[0]["asin"]) and \
                 is_recent(state["posted"][found[0]["asin"]], CONFIG["repost_after_days"]) and not pk.get("repost"):
             state["pick_queue"].remove(pk)
