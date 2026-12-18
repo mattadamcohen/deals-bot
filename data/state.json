@@ -200,7 +200,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 36
+  "2026-12-18": 37
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1635,6 +1635,7 @@
   "vacuum seal bags for": "2026-12-08T13:46:01.692163+00:00",
   "vacuum sealed tank coffee": "2026-11-26T15:30:56.024717+00:00",
   "vacuum sealer bags for": "2026-11-27T06:01:05.551693+00:00",
+  "vention ccc w mah": "2026-12-18T20:31:48.481043+00:00",
   "vention mah w pd": "2026-12-03T19:16:24.573100+00:00",
   "vgn dragonfly master plus": "2026-11-21T19:30:55.965608+00:00",
   "viahome": "2026-12-11T15:30:56.980369+00:00",
@@ -3114,7 +3115,7 @@
  "last_group_at": "2026-12-18T17:19:21.703899+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T20:16:11.850723+00:00",
+ "last_post_at": "2026-12-18T20:31:48.480575+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4426,15 +4427,6 @@
   },
   {
    "alt": [],
-   "id": "1005009418411818",
-   "not_before": "2026-12-18T20:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1218x-1005009418411818",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005009418411818.html"
-  },
-  {
-   "alt": [],
    "id": "B0D6YZZSXM",
    "not_before": "2026-12-19T06:30:00+00:00",
    "over_cap_ok": true,
@@ -5510,6 +5502,7 @@
   "ali-1005009384400767": "2026-12-04T15:15:54.218615+00:00",
   "ali-1005009385704664": "2026-11-18T07:01:06.726523+00:00",
   "ali-1005009414655478": "2026-11-25T08:02:23.508532+00:00",
+  "ali-1005009418411818": "2026-12-18T20:31:48.435638+00:00",
   "ali-1005009426432453": "2026-11-23T11:15:47.752708+00:00",
   "ali-1005009449232221": "2026-11-24T10:46:00.140499+00:00",
   "ali-1005009457140096": "2026-12-03T07:01:09.217565+00:00",
@@ -5884,10 +5877,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/hiking backpack lightweight",
   "pick",
-  "aliexpress/kids smart watch gps"
+  "aliexpress/kids smart watch gps",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5898,17 +5891,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "tech",
   "kitchen",
   "fashion",
   "sport",
   "other",
-  "kids"
+  "kids",
+  "tech"
  ],
  "recent_titles": [
-  "Lenovo GM2 Pro Gaming Earphones Bluetooth 5.4 Sport Headset Dual Mode HD Call Noise Reduction Earbuds with Mic Music Earphones",
   "MARPOU Smart Ceiling Lamp LED Lamp for Bedroom Ceiling Lights with Remote Control Dimmable LED Lights for Room Living Room",
   "ZSUS 10.5-Inch Portable Monitor 1280P 100%sRGB 15:10 Low Blue Light For XBox PS4 / 5 Switch Cell Phone PC Loptop Extension",
   "Calvin Klein Women's NEP V-Neck Sweater",
@@ -5919,7 +5911,8 @@
   "Carhartt Men's Loose Fit Heavyweight Short-Sleeve Pocket T-Shirt",
   "BANGE Lightweight 15.6 inch Laptop Backpack Waterproof USB Charge Port Multifunctional Travel Hiking School Bag Mochila for Men",
   "Karl Lagerfeld Mens Avenix Lace Up Sneaker",
-  "COLMI P91 Voice Calling Smart Watch Ultra 1.9 inch Screen 24H Health Monitor 100+ Sports Modes, Bluetooth Smartwatch Men Women"
+  "COLMI P91 Voice Calling Smart Watch Ultra 1.9 inch Screen 24H Health Monitor 100+ Sports Modes, Bluetooth Smartwatch Men Women",
+  "Vention CCC 45W 20000mAh Power Bank Fast Charging Portable Charger for iPhone 18 Pro Max Samsung Galaxy Battery 3C Powerbank"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
