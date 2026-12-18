@@ -1,6 +1,7 @@
 {
  "ali_query_used": {
   "Essager": "2026-12-15T19:20:00.476580+00:00",
+  "GaN charger 65W": "2026-12-18T08:16:11.438954+00:00",
   "Magcubic": "2026-12-17T09:15:59.476848+00:00",
   "Mijia": "2026-12-16T10:46:15.524676+00:00",
   "Netac": "2026-12-17T13:46:32.187965+00:00",
@@ -41,7 +42,6 @@
   "smart plug wifi": "2026-12-15T06:30:57.217666+00:00",
   "smart watch": "2026-12-16T05:45:46.955403+00:00",
   "solar garden lights": "2026-12-14T11:31:02.129957+00:00",
-  "squishy set": "2026-12-14T07:45:57.509811+00:00",
   "squishy toy": "2026-12-15T07:15:49.619891+00:00",
   "storage organizer": "2026-12-18T05:01:28.652449+00:00",
   "switch controller": "2026-12-15T10:49:28.973812+00:00",
@@ -191,7 +191,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 8
+  "2026-12-18": 9
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -901,6 +901,7 @@
   "essager gravity car phone": "2026-12-15T19:20:05.398535+00:00",
   "essager power bank mah": "2026-12-12T13:01:40.124620+00:00",
   "essager w gan charger": "2026-12-16T12:31:33.560078+00:00",
+  "essager w gan usb": "2026-12-18T08:16:16.514930+00:00",
   "essager w usb c": "2026-11-18T15:01:02.608036+00:00",
   "etenwolf t digital tire": "2026-11-29T18:35:40.496141+00:00",
   "eudele adhesive shower caddy": "2026-12-07T06:50:30.401028+00:00",
@@ -3071,7 +3072,7 @@
  "last_group_at": "2026-12-17T17:18:55.412245+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T19:04:51.049412+00:00",
- "last_post_at": "2026-12-18T08:02:00.076928+00:00",
+ "last_post_at": "2026-12-18T08:16:16.514751+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4604,6 +4605,14 @@
    "sid": "focus-brand-fashion-2026-12-18-8",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-18-10",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5243,6 +5252,7 @@
   "ali-1005006356702381": "2026-11-25T05:31:00.377419+00:00",
   "ali-1005006363309997": "2026-12-11T20:19:42.534410+00:00",
   "ali-1005006363354572": "2026-12-16T13:31:00.852821+00:00",
+  "ali-1005006436990810": "2026-12-18T08:16:16.470229+00:00",
   "ali-1005006444409403": "2026-11-23T09:05:43.791805+00:00",
   "ali-1005006490267843": "2026-11-22T17:30:56.650609+00:00",
   "ali-1005006615017276": "2026-12-05T16:45:57.766755+00:00",
@@ -5875,10 +5885,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/kids toys",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/GaN charger 65W"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5889,17 +5899,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "other",
   "kitchen",
   "tech",
   "fashion",
   "kids",
   "fashion",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "Pets Water Fountain Auto Filter USB Electric Mute Cat Drinker Bowl 1200mL Recirculate Filtring Drinker for Cats Water Dispenser",
   "Sony INZONE H3 Wired Over-Ear Gaming Headset with Mic PS5 Headphones, White",
   "\u3010New\u301170mai Dash Cam A410 Neo 1440P HDR Dual-Channel Built-in GPS f/1.6 Supercapacitor Wi-Fi 6 24H Parking Car DVR 70mai A410 Neo",
   "Reebok Mens Stretch Puffer Jacket - Quilted Insulated Hooded Winter Coat",
@@ -5910,7 +5919,8 @@
   "GUESS Yvonne Logo Hobo Bag",
   "Stress Relief Squishy Ball, Soft Squeeze Anti-Anxiety Sensory Fidget Toy, Washable Durable Stress Ball for Kids & Adults, ADHD",
   "GUESS Lorella Tote Bag",
-  "Heart Shaped Charcuterie Board Set with Serving Tray for Christmas"
+  "Heart Shaped Charcuterie Board Set with Serving Tray for Christmas",
+  "Essager 100W GaN USB Type C Caricabatterie PD QC Quick Charge 4.0 3.0 Type C Ricarica Rapida Per iPhone 14 13 12 Xiaomi Macbook"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6242,6 +6252,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 0,
  "tg_offset": 260137066
 }
