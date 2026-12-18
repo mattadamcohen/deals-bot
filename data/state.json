@@ -200,7 +200,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 37
+  "2026-12-18": 38
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -365,6 +365,7 @@
   "B0DPLDG17T": "2026-12-06T12:15:56.138200+00:00",
   "B0DQK5FQQY": "2026-12-04T11:15:53.384144+00:00",
   "B0DSHR829B": "2026-12-13T14:46:33.771492+00:00",
+  "B0DWV28HJ4": "2026-12-18T20:47:40.858648+00:00",
   "B0DWY189WB": "2026-11-19T14:00:59.709483+00:00",
   "B0DXC8K1S5": "2026-12-11T06:46:14.604433+00:00",
   "B0DYDC75Z6": "2026-12-01T10:46:14.872444+00:00",
@@ -1574,6 +1575,7 @@
   "touch dimmable pcb led": "2026-11-26T13:46:26.037257+00:00",
   "toylinx x-wing space fighter": "2026-11-25T19:15:50.202678+00:00",
   "tp-link er": "2026-12-17T11:20:00.412952+00:00",
+  "tp-link tl-sg m": "2026-12-18T20:47:40.858655+00:00",
   "trading card deck box": "2026-12-02T19:04:56.406935+00:00",
   "transparent storage box": "2026-11-24T16:31:01.682228+00:00",
   "transparent window cat water": "2026-11-29T11:31:00.329452+00:00",
@@ -3115,7 +3117,7 @@
  "last_group_at": "2026-12-18T17:19:21.703899+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T20:31:48.480575+00:00",
+ "last_post_at": "2026-12-18T20:47:40.858121+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4534,14 +4536,6 @@
    "url": "https://www.amazon.com/dp/B0DX79V91R"
   },
   {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-18-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "alt": [],
    "id": "1005008704548378",
    "not_before": "2026-12-19T11:30:00+00:00",
@@ -4744,6 +4738,7 @@
   "B08XRZJVKQ": "2026-12-07T08:31:11.924910+00:00",
   "B08XTWF6DH": "2026-11-21T10:30:52.729303+00:00",
   "B08YHLVJN3": "2026-11-29T09:19:04.712498+00:00",
+  "B08ZHZL5Q7": "2026-12-18T20:47:40.807400+00:00",
   "B0914WV1X9": "2026-12-17T07:02:07.647158+00:00",
   "B091BGMKYS": "2026-12-11T10:04:09.813044+00:00",
   "B091Z6JNX4": "2026-12-13T17:18:41.455220+00:00",
@@ -5877,9 +5872,9 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/hiking backpack lightweight",
   "pick",
   "aliexpress/kids smart watch gps",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -5891,17 +5886,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "kitchen",
   "fashion",
   "sport",
   "other",
   "kids",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "MARPOU Smart Ceiling Lamp LED Lamp for Bedroom Ceiling Lights with Remote Control Dimmable LED Lights for Room Living Room",
   "ZSUS 10.5-Inch Portable Monitor 1280P 100%sRGB 15:10 Low Blue Light For XBox PS4 / 5 Switch Cell Phone PC Loptop Extension",
   "Calvin Klein Women's NEP V-Neck Sweater",
   "1pc 360 Degree Cute Rotating Pen Holder, Large Capacity Multifunctional Desktop Stationery Storage Box, Stationery Storage",
@@ -5912,7 +5906,8 @@
   "BANGE Lightweight 15.6 inch Laptop Backpack Waterproof USB Charge Port Multifunctional Travel Hiking School Bag Mochila for Men",
   "Karl Lagerfeld Mens Avenix Lace Up Sneaker",
   "COLMI P91 Voice Calling Smart Watch Ultra 1.9 inch Screen 24H Health Monitor 100+ Sports Modes, Bluetooth Smartwatch Men Women",
-  "Vention CCC 45W 20000mAh Power Bank Fast Charging Portable Charger for iPhone 18 Pro Max Samsung Galaxy Battery 3C Powerbank"
+  "Vention CCC 45W 20000mAh Power Bank Fast Charging Portable Charger for iPhone 18 Pro Max Samsung Galaxy Battery 3C Powerbank",
+  "TP-Link TL-SG108-M2, 8 Port Multi-Gigabit Unmanaged Ethernet Switch"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6245,6 +6240,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137082
 }

@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0HKH67VD1",
-  "title": "IUGA PowerTight Compression Tummy Control Leggings with Pockets for Women",
-  "title_he": "חותלות IUGA PowerTight Compression Control בטן עם כיסים לנשים",
-  "price": "$19.99",
-  "was": "$32.99",
-  "discount": "39%",
-  "rating": "4.6",
-  "reviews": "221",
-  "rank": "",
-  "source": "campaign",
-  "message_id": 2904,
-  "image": "https://m.media-amazon.com/images/I/61WmcprZWEL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0HKH67VD1?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2XEAIREZ6LICT&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2XEAIREZ6LICT_1797285900000",
-  "sold": "",
-  "album_ids": [
-   2905,
-   2906
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "",
-  "category_en": "",
-  "category_he": "",
-  "posted_at": "2026-12-18T10:01:44.217588+00:00"
- },
- {
   "asin": "B0D1LMQPX7",
   "title": "New Balance Men's Fresh Foam X Kaiha Road Running Shoes",
   "title_he": "New Balance נעל ריצה כביש רעננה X Kaiha לגברים",
@@ -1176,5 +1146,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-18T20:31:48.479122+00:00"
+ },
+ {
+  "asin": "B08ZHZL5Q7",
+  "title": "TP-Link TL-SG108-M2, 8 Port Multi-Gigabit Unmanaged Ethernet Switch",
+  "title_he": "TP-Link TL-SG108-M2, 8 יציאות Multi-Gigabit Ethernet Switch Unmanaged",
+  "price": "$66.84",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "989",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2973,
+  "image": "https://m.media-amazon.com/images/I/511vrDqiGPL._AC_SL1500_.jpg",
+  "variant": 922,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2973,
+   2974
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/6021b0cc-aae4-4804-aa64-b3aa1d8c1d7e/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-18T20:47:40.855683+00:00"
  }
 ]
