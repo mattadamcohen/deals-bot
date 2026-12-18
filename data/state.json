@@ -192,7 +192,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 18
+  "2026-12-18": 19
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -776,6 +776,7 @@
   "color and shape matching": "2026-12-03T13:50:06.831997+00:00",
   "colorful liquid glass crystal": "2026-11-29T11:15:54.776178+00:00",
   "colorful telescopic tubes fidget": "2026-11-21T11:01:03.290707+00:00",
+  "colors air dry clay": "2026-12-18T12:31:03.093665+00:00",
   "colors dual tip brush": "2026-12-05T18:30:55.313884+00:00",
   "colors water ripple projector": "2026-12-02T06:31:09.601803+00:00",
   "coltura shabbat wall light": "2026-12-03T19:00:59.633934+00:00",
@@ -2534,7 +2535,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 643,
+ "giveaway_last_count": 644,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3055,7 +3056,8 @@
   "1879185402",
   "6313820511",
   "479595662",
-  "448180106"
+  "448180106",
+  "560967804"
  ],
  "group_idx": 5,
  "group_sent": {
@@ -3075,7 +3077,7 @@
  "last_group_at": "2026-12-18T10:19:01.734256+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T12:16:34.515959+00:00",
+ "last_post_at": "2026-12-18T12:31:03.093107+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3149,7 +3151,7 @@
    "left": 6
   },
   "2026-12-18": {
-   "joined": 4,
+   "joined": 5,
    "left": 6
   }
  },
@@ -4368,15 +4370,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005008031715143",
-   "not_before": "2026-12-18T12:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1218m-1005008031715143",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005008031715143.html"
-  },
-  {
-   "alt": [],
    "id": "1005007354557673",
    "not_before": "2026-12-18T15:30:00+00:00",
    "over_cap_ok": true,
@@ -4588,6 +4581,14 @@
    "sid": "focus-brand-fashion-2026-12-18-14",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-18-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -5418,6 +5419,7 @@
   "ali-1005007938071478": "2026-11-25T14:30:58.338140+00:00",
   "ali-1005007987706793": "2026-11-21T10:01:04.429315+00:00",
   "ali-1005007987710373": "2026-11-25T10:01:28.657555+00:00",
+  "ali-1005008031715143": "2026-12-18T12:31:03.023933+00:00",
   "ali-1005008073030576": "2026-11-27T09:17:26.904562+00:00",
   "ali-1005008077374870": "2026-11-17T17:31:56.422745+00:00",
   "ali-1005008077423934": "2026-11-27T08:31:00.908812+00:00",
@@ -5871,7 +5873,7 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/building blocks set",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -5885,17 +5887,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "other",
   "tech",
   "kids",
   "other",
   "fashion",
-  "tech"
+  "tech",
+  "kids"
  ],
  "recent_titles": [
-  "Stress Relief Squishy Ball, Soft Squeeze Anti-Anxiety Sensory Fidget Toy, Washable Durable Stress Ball for Kids & Adults, ADHD",
   "GUESS Lorella Tote Bag",
   "Heart Shaped Charcuterie Board Set with Serving Tray for Christmas",
   "Essager 100W GaN USB Type C Caricabatterie PD QC Quick Charge 4.0 3.0 Type C Ricarica Rapida Per iPhone 14 13 12 Xiaomi Macbook",
@@ -5906,7 +5907,8 @@
   "DIY Retro Electrical Appliances Furniture TV Computer Tape Walkman Play Game Consoles Radio Building Blocks Model Brick Set Toys",
   "Christmas Gift for Women for Mom Wife Her, Gifts for Women Mom Sister Grandma Friends, Thoughtful Self-Care and Relaxation Spa Gift Basket Set",
   "Anne Klein Women's Leather Strap Watch",
-  "UGREEN\u3010Dual System Compatibility\u3011Smart Finder For Apple Find My (iOS) & Find Hub App (Android) Bluetooth Tracker Card"
+  "UGREEN\u3010Dual System Compatibility\u3011Smart Finder For Apple Find My (iOS) & Find Hub App (Android) Bluetooth Tracker Card",
+  "48 Colors Air Dry Clay Ultra Light and Air Dry Clay for Children Non-Toxic and Eco-Friendly Modeling Magical Clay with Tools"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6239,5 +6241,5 @@
   "shot-1121-8"
  ],
  "since_ali": 2,
- "tg_offset": 260137072
+ "tg_offset": 260137073
 }
