@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:54:17.189333+00:00",
+ "generated_at": "2026-12-18T13:10:44.603797+00:00",
  "telegram": {
   "subscribers": 644,
   "subs_history": [
@@ -107,7 +107,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1240,
+  "total": 1249,
   "by_day": [
    [
     "2026-11-14",
@@ -239,28 +239,28 @@
    ],
    [
     "2026-12-16",
-    56
+    55
    ],
    [
     "2026-12-17",
-    53
+    52
    ],
    [
     "2026-12-18",
-    18
+    29
    ]
   ],
   "by_store": {
-   "amazon": 591,
-   "aliexpress": 611,
+   "aliexpress": 614,
+   "amazon": 597,
    "ksp": 38
   },
   "by_theme": {
-   "tech": 256,
-   "fashion": 238,
-   "other": 219,
+   "tech": 257,
+   "fashion": 243,
+   "other": 220,
    "home": 183,
-   "kids": 151,
+   "kids": 153,
    "kitchen": 83,
    "sport": 40,
    "beauty": 37,
@@ -271,7 +271,7 @@
  },
  "instagram": {
   "followers": 285,
-  "posts": 141
+  "posts": 142
  },
  "aliexpress": {
   "items": 86,
@@ -1027,18 +1027,18 @@
  },
  "amazon": {
   "connected": false,
-  "note": "Rolling 30 days (Nov 18 - Dec 17). 16 items ordered but not shipped yet ($525 ordered).",
-  "source": "Amazon Associates earnings report, last 30 days Nov 18 - Dec 17 2026 (read from Matt's open tab Dec 18, last updated Dec 18 01:34 PST)",
+  "note": "Home page summary Dec 18: 57 ordered, 49 shipped, $72.50 earned. Shipped revenue is an estimate (earnings / 3.82%).",
+  "source": "Amazon Associates home page summary, last 30 days (read from Matt's open tab Dec 18 13:10 London). Shipped revenue estimated from earnings at the report's average rate.",
   "clicks": 1945,
   "items_ordered": 57,
-  "items_shipped": 41,
+  "items_shipped": 49,
   "items_returned": 0,
   "revenue": 2185.59,
   "commission_rate": 0.0382,
-  "commission": 63.42,
-  "as_of": "2026-12-17",
+  "commission": 72.5,
+  "as_of": "2026-12-18",
   "ordered_revenue": 2185.59,
-  "shipped_revenue": 1660.77,
+  "shipped_revenue": 1898.55,
   "clicks_by_category": {
    "Clothing & Accessories": 1076,
    "Shoes, Handbags": 351,
