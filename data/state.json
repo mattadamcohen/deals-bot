@@ -2522,7 +2522,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 646,
+ "giveaway_last_count": 645,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3135,7 +3135,7 @@
   },
   "2026-12-18": {
    "joined": 1,
-   "left": 0
+   "left": 1
   }
  },
  "next_category": 12,
@@ -6228,5 +6228,5 @@
   "shot-1121-8"
  ],
  "since_ali": 2,
- "tg_offset": 260137063
+ "tg_offset": 260137064
 }
