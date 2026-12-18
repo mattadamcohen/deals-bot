@@ -16,7 +16,7 @@
   "dash cam": "2026-12-17T20:31:28.279414+00:00",
   "drawer organizer": "2026-12-16T15:31:30.265868+00:00",
   "fidget toy": "2026-12-15T05:31:07.858298+00:00",
-  "gaming headset": "2026-12-14T06:01:01.333797+00:00",
+  "gaming keyboard mechanical": "2026-12-18T06:16:37.073269+00:00",
   "gift for women": "2026-12-14T20:31:08.316964+00:00",
   "gift set for men": "2026-12-15T15:15:53.164904+00:00",
   "glass food storage containers": "2026-12-16T20:15:58.941139+00:00",
@@ -27,7 +27,6 @@
   "kids night light": "2026-12-14T06:45:45.031341+00:00",
   "kids school backpack": "2026-12-14T18:46:01.192948+00:00",
   "kids science experiment kit": "2026-12-17T12:46:44.600442+00:00",
-  "kids toys": "2026-12-14T05:16:00.411866+00:00",
   "kitchen gadgets": "2026-12-17T10:45:55.225569+00:00",
   "lint remover": "2026-12-16T11:31:14.251325+00:00",
   "magsafe stand": "2026-12-16T16:45:52.892466+00:00",
@@ -190,7 +189,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 3
+  "2026-12-18": 4
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -995,6 +994,7 @@
   "horusdy metric spanner set": "2026-11-29T09:02:34.174866+00:00",
   "hot cute assorted squishy": "2026-11-19T09:01:16.698013+00:00",
   "hot glitter dumpling squishy": "2026-11-22T20:30:52.517048+00:00",
+  "hot-swappable rgb gaming wired": "2026-12-18T06:16:39.811525+00:00",
   "ht a d ac": "2026-11-23T11:01:10.658817+00:00",
   "htc ne real time": "2026-11-29T05:46:00.500732+00:00",
   "htc ne tws bluetooth": "2026-12-15T08:16:24.252673+00:00",
@@ -3062,7 +3062,7 @@
  "last_group_at": "2026-12-17T17:18:55.412245+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T19:04:51.049412+00:00",
- "last_post_at": "2026-12-18T06:01:30.158980+00:00",
+ "last_post_at": "2026-12-18T06:16:39.811272+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4596,6 +4596,14 @@
    "sid": "focus-brand-fashion-2026-12-17-22",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-18-8",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5304,6 +5312,7 @@
   "ali-1005007010322211": "2026-11-22T14:16:27.476149+00:00",
   "ali-1005007010433260": "2026-12-06T09:01:10.111466+00:00",
   "ali-1005007010462402": "2026-11-29T13:49:06.749992+00:00",
+  "ali-1005007010515173": "2026-12-18T06:16:39.744606+00:00",
   "ali-1005007010579208": "2026-11-15T19:15:42.273142+00:00",
   "ali-1005007011535785": "2026-11-19T11:01:21.077597+00:00",
   "ali-1005007011721529": "2026-12-17T19:47:26.543798+00:00",
@@ -5862,10 +5871,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/storage organizer",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/gaming keyboard mechanical"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5876,17 +5885,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "pets",
   "tech",
   "car",
   "fashion",
   "home",
   "other",
-  "kitchen"
+  "kitchen",
+  "tech"
  ],
  "recent_titles": [
-  "GAIATOP Mini USB Desktop Fan Portable Fan Desktop Office USB Quiet Cooling Fans Three Speed Adjustment Suitable For Home Office",
   "Baseus GH02 Gaming Wireless Headphone with Mic Over-Ear Headphones Bluetooth 5.3 40mm Driver 2.4G/Wireless/Cable RGB Headsets",
   "New Balance Men's 608 V5 Cross Trainer",
   "TALES 150 Conversation Cards, Perfect for Dinners, Road Trips, Classrooms & Game Nights, Gifts & Gatherings, Conversation Starters to Spark Creativity (Family Edition)",
@@ -5897,7 +5905,8 @@
   "Reebok Mens Stretch Puffer Jacket - Quilted Insulated Hooded Winter Coat",
   "Pop Up Foldable Mesh Laundry Hamper Large Capacity Dirty Clothes Storage Bin Bathroom Dorm Toy Organizer Basket",
   "Lodge Luxe Enameled Cast Iron Skillet, 11 Inch, Pesto",
-  "Food Scale with Nutritional Calculator, Waterproof LED Display Digital Kitchen Scale for Weight Loss Cooking Baking Keto Macro Diet, Calorie Counting, Black Glass, 22lb/10kg"
+  "Food Scale with Nutritional Calculator, Waterproof LED Display Digital Kitchen Scale for Weight Loss Cooking Baking Keto Macro Diet, Calorie Counting, Black Glass, 22lb/10kg",
+  "Hot-Swappable RGB Gaming Wired Mini Keyboard USB Portable Multi-Combination/Multi-Media Office/Gaming Custom Shortcut Keyboard"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6229,6 +6238,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 0,
  "tg_offset": 260137065
 }
