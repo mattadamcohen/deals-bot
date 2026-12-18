@@ -195,7 +195,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 25
+  "2026-12-18": 26
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -541,7 +541,7 @@
   "B0HJWL12G4": "2026-11-26T18:01:37.306192+00:00",
   "B0HK3MVMMF": "2026-12-16T05:24:46.104133+00:00",
   "B0HKFYK29C": "2026-12-06T14:01:15.067621+00:00",
-  "B0HKKWS293": "2026-12-10T06:46:06.568419+00:00",
+  "B0HKKWS293": "2026-12-18T15:46:23.482202+00:00",
   "B0HKM81MMZ": "2026-12-07T05:31:56.115485+00:00",
   "B0HKMW4WS7": "2026-11-26T13:30:56.014250+00:00",
   "B0HKN24CJX": "2026-12-18T13:46:09.359578+00:00",
@@ -718,7 +718,7 @@
   "calvin klein microfiber pack": "2026-12-07T20:01:09.670264+00:00",
   "calvin klein moisture wicking": "2026-12-14T05:01:44.358990+00:00",
   "calvin klein monogram logo": "2026-12-11T19:31:22.369928+00:00",
-  "calvin klein nep v-neck": "2026-12-10T06:46:06.568426+00:00",
+  "calvin klein nep v-neck": "2026-12-18T15:46:23.482206+00:00",
   "calvin klein performance logo": "2026-12-03T20:46:04.591094+00:00",
   "calvin klein performance printed": "2026-12-10T06:01:37.427613+00:00",
   "calvin klein picio monogram": "2026-11-26T20:45:51.242372+00:00",
@@ -3092,7 +3092,7 @@
  "last_group_at": "2026-12-18T10:19:01.734256+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T15:31:14.420983+00:00",
+ "last_post_at": "2026-12-18T15:46:23.481867+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4548,14 +4548,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-18-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-18-16",
@@ -5168,7 +5160,7 @@
   "B0HJY3YTXT": "2026-12-18T05:17:26.059854+00:00",
   "B0HKFYK29C": "2026-12-06T14:01:15.022554+00:00",
   "B0HKL7TPQQ": "2026-12-17T14:06:35.576221+00:00",
-  "B0HKLLLPR5": "2026-12-10T06:46:06.537418+00:00",
+  "B0HKLLLPR5": "2026-12-18T15:46:23.337528+00:00",
   "B0HM1YDS6R": "2026-12-16T10:03:58.121899+00:00",
   "B0HMC3TGW7": "2026-11-21T19:01:11.969851+00:00",
   "B0HN54M6Y2": "2026-12-05T17:45:50.768979+00:00",
@@ -5866,8 +5858,8 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/gaming headset",
+  "pick",
   "pick",
   "pick"
  ],
@@ -5880,17 +5872,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "tech",
   "kids",
   "home",
   "other",
   "kids",
   "tech",
   "tech",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "EURPMASK Rotating Headphone Stand,Adjustable Clamp-on Headset Holder Hanger",
   "DIY Retro Electrical Appliances Furniture TV Computer Tape Walkman Play Game Consoles Radio Building Blocks Model Brick Set Toys",
   "Christmas Gift for Women for Mom Wife Her, Gifts for Women Mom Sister Grandma Friends, Thoughtful Self-Care and Relaxation Spa Gift Basket Set",
   "Anne Klein Women's Leather Strap Watch",
@@ -5901,7 +5892,8 @@
   "Dinosaur Race Track Toys, 271PCS Flexible Dino Car Track Set for Toddlers",
   "Lenovo GM2 Pro Gaming Earphones Bluetooth 5.4 Sport Headset Dual Mode HD Call Noise Reduction Earbuds with Mic Music Earphones",
   "MARPOU Smart Ceiling Lamp LED Lamp for Bedroom Ceiling Lights with Remote Control Dimmable LED Lights for Room Living Room",
-  "ZSUS 10.5-Inch Portable Monitor 1280P 100%sRGB 15:10 Low Blue Light For XBox PS4 / 5 Switch Cell Phone PC Loptop Extension"
+  "ZSUS 10.5-Inch Portable Monitor 1280P 100%sRGB 15:10 Low Blue Light For XBox PS4 / 5 Switch Cell Phone PC Loptop Extension",
+  "Calvin Klein Women's NEP V-Neck Sweater"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6233,6 +6225,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137079
 }
