@@ -192,7 +192,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 17
+  "2026-12-18": 18
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1562,6 +1562,7 @@
   "u-shaped neck pillow neck": "2026-11-29T19:02:13.393703+00:00",
   "ugg tasman ii slipper": "2026-12-04T05:46:10.249851+00:00",
   "ugreen clipbuds open-ear wireless": "2026-12-15T12:46:22.408248+00:00",
+  "ugreen dual system compatibility": "2026-12-18T12:16:34.516399+00:00",
   "ugreen hdd case sata": "2026-12-16T07:15:52.593329+00:00",
   "ugreen k fhd p": "2026-12-07T13:46:26.379046+00:00",
   "ugreen magflow pro qi": "2026-12-09T11:30:57.725162+00:00",
@@ -3074,7 +3075,7 @@
  "last_group_at": "2026-12-18T10:19:01.734256+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T12:01:38.813400+00:00",
+ "last_post_at": "2026-12-18T12:16:34.515959+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4566,22 +4567,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-18-10",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-18-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-18-12",
@@ -4593,6 +4578,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-18-13",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-18-14",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5600,6 +5593,7 @@
   "ali-1005010493813951": "2026-11-24T17:02:17.962882+00:00",
   "ali-1005010494917050": "2026-11-23T15:15:55.981299+00:00",
   "ali-1005010515388312": "2026-12-15T11:20:35.153655+00:00",
+  "ali-1005010521345133": "2026-12-18T12:16:34.486737+00:00",
   "ali-1005010530053881": "2026-11-25T11:45:51.654477+00:00",
   "ali-1005010530284521": "2026-11-18T06:00:57.865414+00:00",
   "ali-1005010535516482": "2026-12-01T16:01:08.745232+00:00",
@@ -5877,8 +5871,8 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "videogames/402053011",
   "aliexpress/building blocks set",
+  "pick",
   "pick",
   "pick"
  ],
@@ -5892,16 +5886,15 @@
  ],
  "recent_themes": [
   "tech",
-  "tech",
   "fashion",
   "other",
   "tech",
   "kids",
   "other",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "GUESS Yvonne Logo Hobo Bag",
   "Stress Relief Squishy Ball, Soft Squeeze Anti-Anxiety Sensory Fidget Toy, Washable Durable Stress Ball for Kids & Adults, ADHD",
   "GUESS Lorella Tote Bag",
   "Heart Shaped Charcuterie Board Set with Serving Tray for Christmas",
@@ -5912,7 +5905,8 @@
   "EURPMASK Rotating Headphone Stand,Adjustable Clamp-on Headset Holder Hanger",
   "DIY Retro Electrical Appliances Furniture TV Computer Tape Walkman Play Game Consoles Radio Building Blocks Model Brick Set Toys",
   "Christmas Gift for Women for Mom Wife Her, Gifts for Women Mom Sister Grandma Friends, Thoughtful Self-Care and Relaxation Spa Gift Basket Set",
-  "Anne Klein Women's Leather Strap Watch"
+  "Anne Klein Women's Leather Strap Watch",
+  "UGREEN\u3010Dual System Compatibility\u3011Smart Finder For Apple Find My (iOS) & Find Hub App (Android) Bluetooth Tracker Card"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
