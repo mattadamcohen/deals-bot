@@ -1452,6 +1452,10 @@ def inbox(state):
                 finder_request(state, m)
             elif (m.get("text") or "").strip():  # finder off (Matt, Dec 14): Matt answers by hand
                 u = m.get("from") or {}
+                state.setdefault("user_msgs", []).append({"at": now().isoformat(), "chat_id": m["chat"]["id"],
+                    "name": f"{u.get('first_name', '')} {u.get('last_name', '')}".strip(), "username": u.get("username", ""),
+                    "text": (m.get("text") or "")[:400]})  # so Claude can see who wrote last (Matt, Dec 18)
+                state["user_msgs"] = state["user_msgs"][-30:]
                 tg_owner(f"📩 Search request from {u.get('first_name', '')} {u.get('last_name', '')} "
                          f"(@{u.get('username', '-')}, chat {m['chat']['id']}):\n{(m.get('text') or '')[:400]}")
                 tg("sendMessage", chat_id=m["chat"]["id"], text="תודה! 🙏 קיבלנו את הבקשה, נחזור אליך כאן עם אפשרויות בהקדם.")
