@@ -14,6 +14,7 @@
   "building blocks set": "2026-12-18T10:46:11.189152+00:00",
   "car vacuum cleaner": "2026-12-15T14:16:23.277233+00:00",
   "dash cam": "2026-12-17T20:31:28.279414+00:00",
+  "desk organizer": "2026-12-18T16:01:29.548414+00:00",
   "drawer organizer": "2026-12-16T15:31:30.265868+00:00",
   "fidget toy": "2026-12-15T05:31:07.858298+00:00",
   "gaming headset": "2026-12-18T14:16:40.812475+00:00",
@@ -36,7 +37,6 @@
   "phone holder car": "2026-12-17T15:01:06.006144+00:00",
   "portable fan": "2026-12-17T16:45:57.839838+00:00",
   "rc climbing lizard toy": "2026-12-16T06:31:06.401787+00:00",
-  "rc wall climbing car": "2026-12-14T15:16:34.825544+00:00",
   "smart plug wifi": "2026-12-15T06:30:57.217666+00:00",
   "smart watch": "2026-12-16T05:45:46.955403+00:00",
   "squishy toy": "2026-12-15T07:15:49.619891+00:00",
@@ -44,7 +44,6 @@
   "switch controller": "2026-12-15T10:49:28.973812+00:00",
   "tool set home": "2026-12-18T13:02:27.772896+00:00",
   "travel neck pillow": "2026-12-16T20:46:29.614509+00:00",
-  "travel packing cubes": "2026-12-14T15:45:59.566168+00:00",
   "tv backlight led sync": "2026-12-16T08:15:57.665213+00:00",
   "vacuum storage bags": "2026-12-15T17:45:58.943677+00:00",
   "video doorbell": "2026-12-17T07:16:16.537975+00:00",
@@ -195,7 +194,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 26
+  "2026-12-18": 27
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1318,6 +1317,7 @@
   "pc case shell for": "2026-11-19T12:30:55.031143+00:00",
   "pc coffee beans vacuum": "2026-11-29T06:15:46.838590+00:00",
   "pc curve swerve soccer": "2026-12-08T11:30:59.985263+00:00",
+  "pc degree cute rotating": "2026-12-18T16:01:34.220926+00:00",
   "pc disney cute stitch": "2026-12-12T15:23:14.204362+00:00",
   "pc disney stitch game": "2026-12-12T15:23:14.394475+00:00",
   "pc disney toy story": "2026-12-12T15:23:14.009750+00:00",
@@ -1703,7 +1703,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-02-12",
   "focus-men-s-brand-fashion-2026-12-02-18",
   "focus-men-s-brand-fashion-2026-12-03-11",
   "focus-men-s-brand-fashion-2026-12-03-12",
@@ -1762,7 +1761,8 @@
   "focus-men-s-brand-fashion-2026-12-17-18",
   "focus-men-s-brand-fashion-2026-12-17-21",
   "focus-men-s-brand-fashion-2026-12-18-11",
-  "focus-men-s-brand-fashion-2026-12-18-12"
+  "focus-men-s-brand-fashion-2026-12-18-12",
+  "focus-men-s-brand-fashion-2026-12-18-18"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3092,7 +3092,7 @@
  "last_group_at": "2026-12-18T10:19:01.734256+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T15:46:23.481867+00:00",
+ "last_post_at": "2026-12-18T16:01:34.220619+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4548,14 +4548,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-18-16",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-18-15",
@@ -4567,6 +4559,22 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-18-17",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-18-18",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-18-18",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5554,6 +5562,7 @@
   "ali-1005010228911244": "2026-12-11T09:00:59.960056+00:00",
   "ali-1005010253550400": "2026-11-15T18:13:55.576662+00:00",
   "ali-1005010264262081": "2026-11-30T16:12:21.008946+00:00",
+  "ali-1005010279757904": "2026-12-18T16:01:34.126163+00:00",
   "ali-1005010285585107": "2026-12-02T06:45:54.076112+00:00",
   "ali-1005010285587177": "2026-12-03T14:17:30.234155+00:00",
   "ali-1005010323750589": "2026-11-19T06:01:02.107095+00:00",
@@ -5858,10 +5867,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/gaming headset",
   "pick",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/desk organizer"
  ],
  "recent_groups": [
   "beauty",
@@ -5872,17 +5881,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "kids",
   "home",
   "other",
   "kids",
   "tech",
   "tech",
   "tech",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "DIY Retro Electrical Appliances Furniture TV Computer Tape Walkman Play Game Consoles Radio Building Blocks Model Brick Set Toys",
   "Christmas Gift for Women for Mom Wife Her, Gifts for Women Mom Sister Grandma Friends, Thoughtful Self-Care and Relaxation Spa Gift Basket Set",
   "Anne Klein Women's Leather Strap Watch",
   "UGREEN\u3010Dual System Compatibility\u3011Smart Finder For Apple Find My (iOS) & Find Hub App (Android) Bluetooth Tracker Card",
@@ -5893,7 +5901,8 @@
   "Lenovo GM2 Pro Gaming Earphones Bluetooth 5.4 Sport Headset Dual Mode HD Call Noise Reduction Earbuds with Mic Music Earphones",
   "MARPOU Smart Ceiling Lamp LED Lamp for Bedroom Ceiling Lights with Remote Control Dimmable LED Lights for Room Living Room",
   "ZSUS 10.5-Inch Portable Monitor 1280P 100%sRGB 15:10 Low Blue Light For XBox PS4 / 5 Switch Cell Phone PC Loptop Extension",
-  "Calvin Klein Women's NEP V-Neck Sweater"
+  "Calvin Klein Women's NEP V-Neck Sweater",
+  "1pc 360 Degree Cute Rotating Pen Holder, Large Capacity Multifunctional Desktop Stationery Storage Box, Stationery Storage"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6225,6 +6234,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137079
 }
