@@ -190,7 +190,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 6
+  "2026-12-18": 7
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -498,6 +498,7 @@
   "B0H6WFTW7G": "2026-11-23T06:00:58.848495+00:00",
   "B0H6YCX627": "2026-12-07T20:01:09.670257+00:00",
   "B0H73CC1MD": "2026-11-25T17:01:07.519624+00:00",
+  "B0H7969TDP": "2026-12-18T07:06:08.003708+00:00",
   "B0H7M19HGT": "2026-12-16T15:46:12.683104+00:00",
   "B0H7N6D8GN": "2026-12-18T06:31:21.177258+00:00",
   "B0H8FL2PV8": "2026-12-05T16:17:45.428079+00:00",
@@ -972,6 +973,7 @@
   "granny says cube storage": "2026-12-01T07:16:09.806657+00:00",
   "guess carrie crossbody": "2026-12-16T17:46:12.814573+00:00",
   "guess juliet flap": "2026-12-16T15:46:12.683111+00:00",
+  "guess lorella tote bag": "2026-12-18T07:06:08.003713+00:00",
   "guess loven sneaker": "2026-11-28T16:04:35.411122+00:00",
   "guess noelle ii top": "2026-12-17T09:31:38.848131+00:00",
   "guess renzy sneaker": "2026-12-11T07:30:59.126415+00:00",
@@ -3066,7 +3068,7 @@
  "last_group_at": "2026-12-17T17:18:55.412245+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T19:04:51.049412+00:00",
- "last_post_at": "2026-12-18T06:46:15.580457+00:00",
+ "last_post_at": "2026-12-18T07:06:08.003401+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4597,7 +4599,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-18-8",
+   "sid": "focus-brand-fashion-2026-12-18-9",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5151,6 +5153,7 @@
   "B0H2K6W7P9": "2026-11-19T07:34:38.231616+00:00",
   "B0H2NCJDDD": "2026-11-30T09:32:07.177302+00:00",
   "B0H4HMC3BN": "2026-12-06T17:15:51.365627+00:00",
+  "B0H4MKGRHG": "2026-12-18T07:06:07.913013+00:00",
   "B0H4WF89N4": "2026-12-04T14:05:41.139578+00:00",
   "B0H4ZG39CY": "2026-11-17T09:01:31.172010+00:00",
   "B0H51TZRMM": "2026-11-30T05:04:35.665836+00:00",
@@ -5869,10 +5872,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/gaming keyboard mechanical",
   "pick",
-  "aliexpress/kids toys"
+  "aliexpress/kids toys",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5883,17 +5886,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "car",
   "fashion",
   "home",
   "other",
   "kitchen",
   "tech",
   "fashion",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "TALES 150 Conversation Cards, Perfect for Dinners, Road Trips, Classrooms & Game Nights, Gifts & Gatherings, Conversation Starters to Spark Creativity (Family Edition)",
   "HOMEFISH Outdoor Lightweight Small Sports MEN'S Backpack",
   "Pets Water Fountain Auto Filter USB Electric Mute Cat Drinker Bowl 1200mL Recirculate Filtring Drinker for Cats Water Dispenser",
   "Sony INZONE H3 Wired Over-Ear Gaming Headset with Mic PS5 Headphones, White",
@@ -5904,7 +5906,8 @@
   "Food Scale with Nutritional Calculator, Waterproof LED Display Digital Kitchen Scale for Weight Loss Cooking Baking Keto Macro Diet, Calorie Counting, Black Glass, 22lb/10kg",
   "Hot-Swappable RGB Gaming Wired Mini Keyboard USB Portable Multi-Combination/Multi-Media Office/Gaming Custom Shortcut Keyboard",
   "GUESS Yvonne Logo Hobo Bag",
-  "Stress Relief Squishy Ball, Soft Squeeze Anti-Anxiety Sensory Fidget Toy, Washable Durable Stress Ball for Kids & Adults, ADHD"
+  "Stress Relief Squishy Ball, Soft Squeeze Anti-Anxiety Sensory Fidget Toy, Washable Durable Stress Ball for Kids & Adults, ADHD",
+  "GUESS Lorella Tote Bag"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6236,6 +6239,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137066
 }
