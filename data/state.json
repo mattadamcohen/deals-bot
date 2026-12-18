@@ -192,7 +192,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 13
+  "2026-12-18": 14
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1233,7 +1233,7 @@
   "netac ddr memory shadow": "2026-12-17T13:46:34.641453+00:00",
   "new balance": "2026-12-13T19:30:52.166860+00:00",
   "new balance core sneaker": "2026-12-16T09:31:16.351688+00:00",
-  "new balance fresh foam": "2026-12-13T07:31:19.583721+00:00",
+  "new balance fresh foam": "2026-12-18T10:19:01.586968+00:00",
   "new balance sneaker": "2026-12-15T10:19:26.136079+00:00",
   "new balance unisex sneaker": "2026-12-10T10:04:23.273059+00:00",
   "new balance v cross": "2026-12-17T18:16:29.215090+00:00",
@@ -1352,7 +1352,7 @@
   "projector p fhd support": "2026-11-26T19:57:25.541478+00:00",
   "pudolla softshell jacket hooded": "2026-12-17T14:31:02.434197+00:00",
   "puma carina shoes": "2026-12-14T13:46:20.758023+00:00",
-  "puma tazon cross training": "2026-12-13T20:16:21.100997+00:00",
+  "puma tazon cross training": "2026-12-18T10:19:01.656781+00:00",
   "puma unisex- accelerator duffel": "2026-11-27T13:46:11.165699+00:00",
   "puma voltaic evo cross": "2026-12-13T19:30:52.406774+00:00",
   "pure champ sweatpants for": "2026-12-03T11:16:24.965128+00:00",
@@ -1378,6 +1378,7 @@
   "record voice activated recorder": "2026-12-06T19:31:02.286519+00:00",
   "reebok aniwa running shoes": "2026-11-27T14:01:09.304681+00:00",
   "reebok club c double": "2026-12-16T10:31:00.531621+00:00",
+  "reebok club c extra": "2026-12-18T10:19:01.733493+00:00",
   "reebok court advance sneakers": "2026-11-26T07:01:06.810508+00:00",
   "reebok fleece jacket": "2026-12-08T16:01:13.440770+00:00",
   "reebok heavyweight puffer jacket": "2026-12-14T15:31:22.939647+00:00",
@@ -1687,7 +1688,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-01-18",
   "focus-men-s-brand-fashion-2026-12-02-12",
   "focus-men-s-brand-fashion-2026-12-02-18",
   "focus-men-s-brand-fashion-2026-12-03-11",
@@ -1746,7 +1746,8 @@
   "focus-men-s-brand-fashion-2026-12-17-12",
   "focus-men-s-brand-fashion-2026-12-17-18",
   "focus-men-s-brand-fashion-2026-12-17-21",
-  "focus-men-s-brand-fashion-2026-12-18-11"
+  "focus-men-s-brand-fashion-2026-12-18-11",
+  "focus-men-s-brand-fashion-2026-12-18-12"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3050,9 +3051,9 @@
   "6313820511",
   "479595662"
  ],
- "group_idx": 4,
+ "group_idx": 5,
  "group_sent": {
-  "2026-12-17": 2
+  "2026-12-18": 1
  },
  "group_tries": {
   "2026-12-13": 1
@@ -3065,10 +3066,10 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_coupon_day": "2026-12-13",
- "last_group_at": "2026-12-17T17:18:55.412245+00:00",
+ "last_group_at": "2026-12-18T10:19:01.734256+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T10:01:44.220039+00:00",
+ "last_post_at": "2026-12-18T10:19:01.733503+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4607,6 +4608,14 @@
    "sid": "focus-brand-fashion-2026-12-18-11",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-18-12",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4669,6 +4678,7 @@
   "B01MSSDEPK": "2026-11-18T05:34:41.583845+00:00",
   "B06W2JSJ4H": "2026-11-16T18:16:27.038328+00:00",
   "B06XKM26TC": "2026-12-13T10:48:34.723779+00:00",
+  "B06XWJ569S": "2026-12-18T10:19:01.586978+00:00",
   "B071158G68": "2026-12-02T18:16:53.866602+00:00",
   "B071GGC6PM": "2026-12-11T17:09:27.517935+00:00",
   "B071NFVVNG": "2026-11-18T14:34:05.343668+00:00",
@@ -4817,6 +4827,7 @@
   "B09XRJBX1Q": "2026-12-11T06:01:35.759534+00:00",
   "B09YPRWH1T": "2026-11-24T09:19:41.327488+00:00",
   "B09Z65PBXP": "2026-11-27T14:16:00.382246+00:00",
+  "B09Z74MN5S": "2026-12-18T10:19:01.656789+00:00",
   "B09ZCDYPR6": "2026-12-03T11:16:24.943571+00:00",
   "B09ZJDPFWT": "2026-11-26T07:01:06.737470+00:00",
   "B09ZV2TX28": "2026-11-29T14:06:02.016122+00:00",
@@ -4934,6 +4945,7 @@
   "B0D1CFG15S": "2026-12-15T09:16:20.290298+00:00",
   "B0D1DYBRLN": "2026-12-14T05:01:44.180740+00:00",
   "B0D1DYJWTS": "2026-12-07T14:05:50.408597+00:00",
+  "B0D1LMQPX7": "2026-12-18T10:19:01.495226+00:00",
   "B0D1XLNWP2": "2026-11-27T13:01:55.177613+00:00",
   "B0D2JKWCZR": "2026-12-12T10:04:11.734421+00:00",
   "B0D2TPRBSF": "2026-11-30T07:30:54.482432+00:00",
