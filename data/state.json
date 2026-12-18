@@ -193,7 +193,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 23
+  "2026-12-18": 24
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1190,6 +1190,7 @@
   "makita v brushless drill": "2026-11-25T06:01:00.926737+00:00",
   "manual pressing garlic grinding": "2026-11-25T10:01:28.702636+00:00",
   "marklife p thermal label": "2026-12-16T19:30:57.022881+00:00",
+  "marpou smart ceiling lamp": "2026-12-18T14:31:28.666111+00:00",
   "marvel legends spiderman ankle": "2026-12-09T15:02:14.318402+00:00",
   "mathematical intelligence math toys": "2026-12-01T14:46:22.793407+00:00",
   "matte cocktail shaker set": "2026-12-05T16:45:57.822748+00:00",
@@ -2540,7 +2541,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 646,
+ "giveaway_last_count": 647,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3064,7 +3065,8 @@
   "448180106",
   "560967804",
   "69352399",
-  "8849517699"
+  "8849517699",
+  "668925899"
  ],
  "group_idx": 5,
  "group_sent": {
@@ -3084,7 +3086,7 @@
  "last_group_at": "2026-12-18T10:19:01.734256+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T14:16:45.790553+00:00",
+ "last_post_at": "2026-12-18T14:31:28.665596+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3158,7 +3160,7 @@
    "left": 6
   },
   "2026-12-18": {
-   "joined": 7,
+   "joined": 8,
    "left": 6
   }
  },
@@ -4404,15 +4406,6 @@
   },
   {
    "alt": [],
-   "id": "1005005136665791",
-   "not_before": "2026-12-18T14:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1218x-1005005136665791",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005005136665791.html"
-  },
-  {
-   "alt": [],
    "id": "1005004653139060",
    "not_before": "2026-12-18T16:30:00+00:00",
    "note_he": "\ud83d\ude97 \u05d7\u05d5\u05d1\u05d4 \u05d1\u05db\u05dc \u05e8\u05db\u05d1!",
@@ -4577,6 +4570,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-18-16",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-18-15",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5185,6 +5186,7 @@
   "ali-1005005058062191": "2026-11-27T11:16:14.512926+00:00",
   "ali-1005005108782490": "2026-12-01T06:15:49.201725+00:00",
   "ali-1005005124857670": "2026-11-29T07:15:47.752250+00:00",
+  "ali-1005005136665791": "2026-12-18T14:31:28.601492+00:00",
   "ali-1005005192895845": "2026-12-17T16:46:04.952043+00:00",
   "ali-1005005200574065": "2026-12-12T13:16:50.770815+00:00",
   "ali-1005005210163156": "2026-11-22T18:45:55.684321+00:00",
@@ -5867,10 +5869,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/tool set home",
   "pick",
   "pick",
-  "aliexpress/gaming headset"
+  "aliexpress/gaming headset",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5881,17 +5883,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "other",
   "fashion",
   "tech",
   "kids",
   "home",
   "other",
   "kids",
+  "tech",
   "tech"
  ],
  "recent_titles": [
-  "Casio LA20WH Series | Women's Digital Watch | Water Resistant | LED Light | Auto Calendar | Date Display | 1/100 SEC Stopwatch | Regular Time Keeping (HR, Min, SEC, PM, Date, Day) | 5 Yr Batt",
   "120-Inch Portable Projector Screen with Stand, Indoor/Outdoor, 16:9 4K HD",
   "EURPMASK Rotating Headphone Stand,Adjustable Clamp-on Headset Holder Hanger",
   "DIY Retro Electrical Appliances Furniture TV Computer Tape Walkman Play Game Consoles Radio Building Blocks Model Brick Set Toys",
@@ -5902,7 +5903,8 @@
   "2Pcs/set Mini Vice Grip Style Locking Pliers 5' Long Nose and 4' Curve Jaw Labor-saving Clamp Welding Clamp Home Hand Tools",
   "Calvin Klein Men's Cotton Classics 3-Pack Undershirts",
   "Dinosaur Race Track Toys, 271PCS Flexible Dino Car Track Set for Toddlers",
-  "Lenovo GM2 Pro Gaming Earphones Bluetooth 5.4 Sport Headset Dual Mode HD Call Noise Reduction Earbuds with Mic Music Earphones"
+  "Lenovo GM2 Pro Gaming Earphones Bluetooth 5.4 Sport Headset Dual Mode HD Call Noise Reduction Earbuds with Mic Music Earphones",
+  "MARPOU Smart Ceiling Lamp LED Lamp for Bedroom Ceiling Lights with Remote Control Dimmable LED Lights for Room Living Room"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6235,5 +6237,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260137075
+ "tg_offset": 260137076
 }
