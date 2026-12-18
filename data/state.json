@@ -195,7 +195,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 24
+  "2026-12-18": 25
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1691,6 +1691,7 @@
   "yoga kneeling mat thickened": "2026-12-11T08:01:11.253611+00:00",
   "zebra print rug": "2026-12-15T09:16:20.290291+00:00",
   "zevo flying insect trap": "2026-11-19T08:31:27.609409+00:00",
+  "zsus inch portable monitor": "2026-12-18T15:31:14.421461+00:00",
   "zulay kitchen extra- piece": "2026-12-09T17:09:32.888991+00:00",
   "zulay kitchen metal garlic": "2026-12-12T10:04:11.799748+00:00",
   "zulay kitchen piece teak": "2026-12-06T06:01:29.504372+00:00",
@@ -2543,7 +2544,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 649,
+ "giveaway_last_count": 650,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3070,7 +3071,8 @@
   "8849517699",
   "668925899",
   "275463476",
-  "6068657820"
+  "6068657820",
+  "1975281519"
  ],
  "group_idx": 5,
  "group_sent": {
@@ -3090,7 +3092,7 @@
  "last_group_at": "2026-12-18T10:19:01.734256+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T15:16:23.718623+00:00",
+ "last_post_at": "2026-12-18T15:31:14.420983+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3164,7 +3166,7 @@
    "left": 6
   },
   "2026-12-18": {
-   "joined": 10,
+   "joined": 11,
    "left": 6
   }
  },
@@ -4383,15 +4385,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005007354557673",
-   "not_before": "2026-12-18T15:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1218m-1005007354557673",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005007354557673.html"
-  },
-  {
-   "alt": [],
    "id": "1005012360000909",
    "not_before": "2026-12-19T10:30:00+00:00",
    "over_cap_ok": true,
@@ -4555,14 +4548,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-18-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-18-14",
@@ -4582,6 +4567,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-18-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-18-17",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5358,7 +5351,7 @@
   "ali-1005007345135328": "2026-11-24T07:31:04.842089+00:00",
   "ali-1005007345490854": "2026-11-23T19:46:10.661275+00:00",
   "ali-1005007351557375": "2026-11-21T13:31:03.852700+00:00",
-  "ali-1005007354557673": "2026-11-16T20:16:54.361181+00:00",
+  "ali-1005007354557673": "2026-12-18T15:31:14.346685+00:00",
   "ali-1005007379757891": "2026-11-26T05:46:01.685888+00:00",
   "ali-1005007383731576": "2026-11-27T07:45:56.821280+00:00",
   "ali-1005007385724960": "2026-11-26T15:45:59.660043+00:00",
@@ -5874,8 +5867,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/gaming headset",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -5887,17 +5880,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "kids",
   "home",
   "other",
   "kids",
   "tech",
+  "tech",
   "tech"
  ],
  "recent_titles": [
-  "120-Inch Portable Projector Screen with Stand, Indoor/Outdoor, 16:9 4K HD",
   "EURPMASK Rotating Headphone Stand,Adjustable Clamp-on Headset Holder Hanger",
   "DIY Retro Electrical Appliances Furniture TV Computer Tape Walkman Play Game Consoles Radio Building Blocks Model Brick Set Toys",
   "Christmas Gift for Women for Mom Wife Her, Gifts for Women Mom Sister Grandma Friends, Thoughtful Self-Care and Relaxation Spa Gift Basket Set",
@@ -5908,7 +5900,8 @@
   "Calvin Klein Men's Cotton Classics 3-Pack Undershirts",
   "Dinosaur Race Track Toys, 271PCS Flexible Dino Car Track Set for Toddlers",
   "Lenovo GM2 Pro Gaming Earphones Bluetooth 5.4 Sport Headset Dual Mode HD Call Noise Reduction Earbuds with Mic Music Earphones",
-  "MARPOU Smart Ceiling Lamp LED Lamp for Bedroom Ceiling Lights with Remote Control Dimmable LED Lights for Room Living Room"
+  "MARPOU Smart Ceiling Lamp LED Lamp for Bedroom Ceiling Lights with Remote Control Dimmable LED Lights for Room Living Room",
+  "ZSUS 10.5-Inch Portable Monitor 1280P 100%sRGB 15:10 Low Blue Light For XBox PS4 / 5 Switch Cell Phone PC Loptop Extension"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6241,5 +6234,5 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260137078
+ "tg_offset": 260137079
 }
