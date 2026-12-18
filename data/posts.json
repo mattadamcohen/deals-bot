@@ -1,32 +1,5 @@
 [
  {
-  "asin": "B0HKL7TPQQ",
-  "title": "Calvin Klein Women's Floral Knit Short Sleeve Top",
-  "title_he": "Calvin Klein Women's Floral Knit Short Sleeve Top",
-  "price": "$29.50",
-  "was": "",
-  "discount": "",
-  "rating": "5.0",
-  "reviews": "1",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2833,
-  "image": "https://m.media-amazon.com/images/I/61M4aZPrLVL._AC_SL1500_.jpg",
-  "variant": 400,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-17T14:06:35.624176+00:00"
- },
- {
   "asin": "B0DDPBTWFN",
   "title": "Pudolla Men's Softshell Jacket Hooded Fleece Lined Coats for Outdoor Work",
   "title_he": "מעיל סופטשל גברים של Pudolla עם קפוצ'ון מרופדת פליסה לעבודה בחוץ",
@@ -1179,5 +1152,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-18T08:31:04.615993+00:00"
+ },
+ {
+  "asin": "B075LJCPN6",
+  "title": "Casio LA20WH Series | Women's Digital Watch | Water Resistant | LED Light | Auto Calendar | Date Display | 1/100 SEC Stopwatch | Regular Time Keeping (HR, Min, SEC, PM, Date, Day) | 5 Yr Batt",
+  "title_he": "סדרת Casio LA20WH | שעון דיגיטלי לנשים | עמיד במים | אור LED | לוח שנה אוטומטי | תצוגת תאריך | שעון עצר 1/100 שניות | קָבוּעַ…",
+  "price": "$27.65",
+  "was": "$29.95",
+  "discount": "8%",
+  "rating": "4.5",
+  "reviews": "10,849",
+  "rank": 7,
+  "source": "bestsellers",
+  "message_id": 2898,
+  "image": "https://m.media-amazon.com/images/I/51e9B9j6P3L._AC_SL1102_.jpg",
+  "variant": 751,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2898,
+   2899
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/78a66948-12f4-40d4-b2a7-b2c7abf14804/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "fashion/6358543011",
+  "category_en": "Women's Watches",
+  "category_he": "שעונים לנשים",
+  "posted_at": "2026-12-18T09:05:02.590892+00:00"
  }
 ]
