@@ -44,6 +44,7 @@
   "solar garden lights": "2026-12-14T11:31:02.129957+00:00",
   "squishy set": "2026-12-14T07:45:57.509811+00:00",
   "squishy toy": "2026-12-15T07:15:49.619891+00:00",
+  "storage organizer": "2026-12-18T05:01:28.652449+00:00",
   "switch controller": "2026-12-15T10:49:28.973812+00:00",
   "travel neck pillow": "2026-12-16T20:46:29.614509+00:00",
   "travel packing cubes": "2026-12-14T15:45:59.566168+00:00",
@@ -188,7 +189,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-17": 39
+  "2026-12-18": 1
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1317,6 +1318,7 @@
   "polo ralph lauren classic": "2026-11-27T15:31:22.380173+00:00",
   "polo ralph lauren klarence": "2026-12-11T13:15:57.237343+00:00",
   "polo ralph lauren t-shirt": "2026-12-07T19:34:42.637401+00:00",
+  "pop up foldable mesh": "2026-12-18T05:01:33.328678+00:00",
   "portable air pump wireless": "2026-12-02T13:30:55.189357+00:00",
   "portable and convenient stain": "2026-12-15T11:20:35.219768+00:00",
   "portable camping kitchen utensil": "2026-12-17T07:46:00.157123+00:00",
@@ -3054,7 +3056,7 @@
  "last_group_at": "2026-12-17T17:18:55.412245+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T19:04:51.049412+00:00",
- "last_post_at": "2026-12-17T20:47:00.279159+00:00",
+ "last_post_at": "2026-12-18T05:01:33.328502+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5773,6 +5775,7 @@
   "ali-1005013221359481": "2026-12-11T18:30:59.483317+00:00",
   "ali-1005013221749099": "2026-11-27T18:00:56.959728+00:00",
   "ali-1005013255405462": "2026-12-17T15:01:09.726679+00:00",
+  "ali-1005013255479273": "2026-12-18T05:01:33.283111+00:00",
   "ali-1005013255675231": "2026-11-18T15:01:02.388792+00:00",
   "ali-1005013261781803": "2026-11-21T18:00:54.788125+00:00",
   "ali-1005013263515383": "2026-12-03T11:30:58.119948+00:00",
@@ -5868,10 +5871,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/pet water fountain",
   "pick",
   "aliexpress/dash cam",
-  "pick"
+  "pick",
+  "aliexpress/storage organizer"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5882,17 +5885,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "kids",
   "fashion",
   "pets",
   "tech",
   "car",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "LEGO Disney Lilo and Stitch Beach House 43268",
   "ADDIESDIVE Stainless Steel Watch Men's European and American Business Leisure Quartz Watch Waterproof Outdoor Sports Watch",
   "SNOWCLAD Non Stick Frying Pans,12-Inch Stainless Steel Skillet,Pan with Lid",
   "GAIATOP Mini USB Desktop Fan Portable Fan Desktop Office USB Quiet Cooling Fans Three Speed Adjustment Suitable For Home Office",
@@ -5903,7 +5905,8 @@
   "Pets Water Fountain Auto Filter USB Electric Mute Cat Drinker Bowl 1200mL Recirculate Filtring Drinker for Cats Water Dispenser",
   "Sony INZONE H3 Wired Over-Ear Gaming Headset with Mic PS5 Headphones, White",
   "\u3010New\u301170mai Dash Cam A410 Neo 1440P HDR Dual-Channel Built-in GPS f/1.6 Supercapacitor Wi-Fi 6 24H Parking Car DVR 70mai A410 Neo",
-  "Reebok Mens Stretch Puffer Jacket - Quilted Insulated Hooded Winter Coat"
+  "Reebok Mens Stretch Puffer Jacket - Quilted Insulated Hooded Winter Coat",
+  "Pop Up Foldable Mesh Laundry Hamper Large Capacity Dirty Clothes Storage Bin Bathroom Dorm Toy Organizer Basket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6235,6 +6238,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137063
 }
