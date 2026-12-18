@@ -5,14 +5,13 @@
   "Magcubic": "2026-12-17T09:15:59.476848+00:00",
   "Mijia": "2026-12-16T10:46:15.524676+00:00",
   "Netac": "2026-12-17T13:46:32.187965+00:00",
-  "QOOVI": "2026-12-14T08:30:51.185021+00:00",
   "UGREEN": "2026-12-16T07:15:48.135665+00:00",
   "adhesive hooks": "2026-12-16T13:16:43.894356+00:00",
   "baby monitor camera": "2026-12-15T05:01:16.394734+00:00",
   "backpack": "2026-12-17T06:46:39.335270+00:00",
   "bag sealing clips": "2026-12-14T19:45:52.306774+00:00",
   "board game family": "2026-12-14T16:46:30.585429+00:00",
-  "car seat gap organizer": "2026-12-14T10:45:45.898007+00:00",
+  "building blocks set": "2026-12-18T10:46:11.189152+00:00",
   "car vacuum cleaner": "2026-12-15T14:16:23.277233+00:00",
   "dash cam": "2026-12-17T20:31:28.279414+00:00",
   "drawer organizer": "2026-12-16T15:31:30.265868+00:00",
@@ -38,7 +37,6 @@
   "portable fan": "2026-12-17T16:45:57.839838+00:00",
   "rc climbing lizard toy": "2026-12-16T06:31:06.401787+00:00",
   "rc wall climbing car": "2026-12-14T15:16:34.825544+00:00",
-  "reusable zip lock bags": "2026-12-14T09:46:07.751752+00:00",
   "smart plug wifi": "2026-12-15T06:30:57.217666+00:00",
   "smart watch": "2026-12-16T05:45:46.955403+00:00",
   "solar garden lights": "2026-12-14T11:31:02.129957+00:00",
@@ -192,7 +190,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 14
+  "2026-12-18": 15
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -855,7 +853,7 @@
   "diy cartoon animal d": "2026-11-27T07:30:56.615418+00:00",
   "diy pen creator studio": "2026-12-15T11:20:35.186080+00:00",
   "diy rc car model": "2026-12-13T06:31:15.792193+00:00",
-  "diy retro electrical appliances": "2026-12-08T11:02:20.342935+00:00",
+  "diy retro electrical appliances": "2026-12-18T10:46:16.969335+00:00",
   "diy squishy making kit": "2026-12-05T17:45:50.794601+00:00",
   "dkny pants": "2026-12-04T11:31:01.987757+00:00",
   "dodot baby dry": "2026-11-28T14:43:04.654254+00:00",
@@ -2529,7 +2527,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 644,
+ "giveaway_last_count": 643,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3069,7 +3067,7 @@
  "last_group_at": "2026-12-18T10:19:01.734256+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T10:19:01.733503+00:00",
+ "last_post_at": "2026-12-18T10:46:16.968998+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3144,7 +3142,7 @@
   },
   "2026-12-18": {
    "joined": 3,
-   "left": 4
+   "left": 5
   }
  },
  "next_category": 12,
@@ -4579,14 +4577,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-18-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-18-11",
@@ -5264,6 +5254,7 @@
   "ali-1005006436990810": "2026-12-18T08:16:16.470229+00:00",
   "ali-1005006444409403": "2026-11-23T09:05:43.791805+00:00",
   "ali-1005006490267843": "2026-11-22T17:30:56.650609+00:00",
+  "ali-1005006579693673": "2026-12-18T10:46:16.863677+00:00",
   "ali-1005006615017276": "2026-12-05T16:45:57.766755+00:00",
   "ali-1005006641990725": "2026-12-02T17:05:44.254221+00:00",
   "ali-1005006648981013": "2026-11-19T14:30:55.749161+00:00",
@@ -5895,10 +5886,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "fashion/6358543011",
   "pick",
-  "videogames/402053011"
+  "videogames/402053011",
+  "aliexpress/building blocks set"
  ],
  "recent_groups": [
   "beauty",
@@ -5909,17 +5900,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "other",
   "tech",
   "tech",
   "fashion",
   "other",
-  "tech"
+  "tech",
+  "kids"
  ],
  "recent_titles": [
-  "Lodge Luxe Enameled Cast Iron Skillet, 11 Inch, Pesto",
   "Food Scale with Nutritional Calculator, Waterproof LED Display Digital Kitchen Scale for Weight Loss Cooking Baking Keto Macro Diet, Calorie Counting, Black Glass, 22lb/10kg",
   "Hot-Swappable RGB Gaming Wired Mini Keyboard USB Portable Multi-Combination/Multi-Media Office/Gaming Custom Shortcut Keyboard",
   "GUESS Yvonne Logo Hobo Bag",
@@ -5930,7 +5920,8 @@
   "BULLCAPTAIN Men's Genuine Leather Chest Bag Casual Retro 7.9-inch Mobile Phone Bag Multifunctional Anti-Theft Crossbody Bag",
   "Casio LA20WH Series | Women's Digital Watch | Water Resistant | LED Light | Auto Calendar | Date Display | 1/100 SEC Stopwatch | Regular Time Keeping (HR, Min, SEC, PM, Date, Day) | 5 Yr Batt",
   "120-Inch Portable Projector Screen with Stand, Indoor/Outdoor, 16:9 4K HD",
-  "EURPMASK Rotating Headphone Stand,Adjustable Clamp-on Headset Holder Hanger"
+  "EURPMASK Rotating Headphone Stand,Adjustable Clamp-on Headset Holder Hanger",
+  "DIY Retro Electrical Appliances Furniture TV Computer Tape Walkman Play Game Consoles Radio Building Blocks Model Brick Set Toys"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6262,6 +6253,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
- "tg_offset": 260137069
+ "since_ali": 0,
+ "tg_offset": 260137070
 }
