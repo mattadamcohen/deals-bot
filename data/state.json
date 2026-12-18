@@ -195,7 +195,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 31
+  "2026-12-18": 32
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -396,7 +396,7 @@
   "B0FH1MTM2X": "2026-12-06T11:31:27.480120+00:00",
   "B0FH21JLRJ": "2026-11-29T14:31:08.775014+00:00",
   "B0FHSQT1QS": "2026-11-22T08:15:43.912262+00:00",
-  "B0FJGG2V3X": "2026-12-12T18:02:04.383179+00:00",
+  "B0FJGG2V3X": "2026-12-18T18:01:36.840756+00:00",
   "B0FKWK2ZT8": "2026-11-30T11:16:30.663649+00:00",
   "B0FLKDZ75M": "2026-12-10T08:34:35.869140+00:00",
   "B0FLKGV6K2": "2026-12-11T05:21:03.656805+00:00",
@@ -740,7 +740,7 @@
   "care bears plush keychain": "2026-12-17T06:46:43.916012+00:00",
   "carhartt force relaxed fit": "2026-12-16T13:46:43.389677+00:00",
   "carhartt iconic k logo": "2026-12-15T18:17:12.169733+00:00",
-  "carhartt loose fit heavyweight": "2026-12-12T18:02:04.383186+00:00",
+  "carhartt loose fit heavyweight": "2026-12-18T18:01:36.840762+00:00",
   "carote ceramic nonstick qt": "2026-11-26T10:45:57.114803+00:00",
   "casio a wa series": "2026-12-08T16:50:22.162507+00:00",
   "casio g-shock gd b": "2026-12-03T19:46:00.012984+00:00",
@@ -2552,7 +2552,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 650,
+ "giveaway_last_count": 651,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3080,7 +3080,8 @@
   "668925899",
   "275463476",
   "6068657820",
-  "1975281519"
+  "1975281519",
+  "1317954778"
  ],
  "group_idx": 6,
  "group_sent": {
@@ -3100,7 +3101,7 @@
  "last_group_at": "2026-12-18T17:19:21.703899+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T17:46:25.494300+00:00",
+ "last_post_at": "2026-12-18T18:01:36.840230+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3174,7 +3175,7 @@
    "left": 6
   },
   "2026-12-18": {
-   "joined": 11,
+   "joined": 12,
    "left": 6
   }
  },
@@ -4537,33 +4538,25 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-18-17",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-18-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-18-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-18-19",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-18-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-18-20",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4578,6 +4571,7 @@
   "B000OR2RNM": "2026-11-15T06:33:10.959018+00:00",
   "B0018QTTG6": "2026-12-09T07:16:10.381759+00:00",
   "B002G9UD96": "2026-12-12T05:01:52.396406+00:00",
+  "B002GHC19I": "2026-12-18T18:01:36.758043+00:00",
   "B0035LCFNQ": "2026-11-19T14:00:59.646325+00:00",
   "B003L1B5Q8": "2026-12-17T17:18:55.350548+00:00",
   "B003NX8DH8": "2026-11-23T07:46:01.714845+00:00",
@@ -5862,10 +5856,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/desk organizer",
   "pick",
   "pick",
-  "aliexpress/vegetable peeler"
+  "aliexpress/vegetable peeler",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5878,15 +5872,14 @@
  "recent_themes": [
   "tech",
   "tech",
-  "tech",
   "fashion",
   "home",
   "fashion",
   "tech",
-  "kitchen"
+  "kitchen",
+  "fashion"
  ],
  "recent_titles": [
-  "48 Colors Air Dry Clay Ultra Light and Air Dry Clay for Children Non-Toxic and Eco-Friendly Modeling Magical Clay with Tools",
   "2Pcs/set Mini Vice Grip Style Locking Pliers 5' Long Nose and 4' Curve Jaw Labor-saving Clamp Welding Clamp Home Hand Tools",
   "Calvin Klein Men's Cotton Classics 3-Pack Undershirts",
   "Dinosaur Race Track Toys, 271PCS Flexible Dino Car Track Set for Toddlers",
@@ -5897,7 +5890,8 @@
   "1pc 360 Degree Cute Rotating Pen Holder, Large Capacity Multifunctional Desktop Stationery Storage Box, Stationery Storage",
   "Levi's Women's Middy Wide Leg Jeans",
   "Baseus 2 In 1 Car Jump Starter Power Bank Air Compressor Inflator Pump 1000A Portable Power Station Car Battery Charger Booster",
-  "1/2/3/pcs Peeler Oak Three-in-one Stainless Steel Wooden Handle For Peeling Slicing Onions Cutting Sugar Cane Cutting Fruits"
+  "1/2/3/pcs Peeler Oak Three-in-one Stainless Steel Wooden Handle For Peeling Slicing Onions Cutting Sugar Cane Cutting Fruits",
+  "Carhartt Men's Loose Fit Heavyweight Short-Sleeve Pocket T-Shirt"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6229,6 +6223,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260137079
+ "since_ali": 1,
+ "tg_offset": 260137080
 }

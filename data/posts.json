@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0H4MKGRHG",
-  "title": "GUESS Lorella Tote Bag",
-  "title_he": "תיק GUESS לורלה",
-  "price": "$70.80",
-  "was": "$118.00",
-  "discount": "40%",
-  "rating": "4.3",
-  "reviews": "9",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2887,
-  "image": "https://m.media-amazon.com/images/I/61RyQs6t0kL._AC_SL1500_.jpg",
-  "variant": 171,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2887,
-   2888
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/a6e4da9f-2305-43e2-bac6-d029c1b693a5.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-18T07:06:08.001230+00:00"
- },
- {
   "asin": "B0HQZD8V3X",
   "title": "Heart Shaped Charcuterie Board Set with Serving Tray for Christmas",
   "title_he": "סט לוח שרקוטרי בצורת לב עם מגש הגשה עבור",
@@ -1184,5 +1154,35 @@
   "category_en": "Kitchen gadgets",
   "category_he": "גאדג'טים למטבח",
   "posted_at": "2026-12-18T17:46:25.492378+00:00"
+ },
+ {
+  "asin": "B002GHC19I",
+  "title": "Carhartt Men's Loose Fit Heavyweight Short-Sleeve Pocket T-Shirt",
+  "title_he": "חולצת כיס עם שרוולים קצרים במשקל כבד לגברים Carhartt Loose Fit",
+  "price": "$25.02",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "124,491",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2954,
+  "image": "https://m.media-amazon.com/images/I/71SRrNMlH0L._AC_SL1500_.jpg",
+  "variant": 738,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2954,
+   2955
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/e299514e-07ca-4719-ba3f-d1d94f404031/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-18T18:01:36.837645+00:00"
  }
 ]
