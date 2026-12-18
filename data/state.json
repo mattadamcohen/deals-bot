@@ -22,9 +22,9 @@
   "gift set for men": "2026-12-15T15:15:53.164904+00:00",
   "glass food storage containers": "2026-12-16T20:15:58.941139+00:00",
   "handheld thermal printer": "2026-12-16T19:30:53.553097+00:00",
+  "hiking backpack lightweight": "2026-12-18T19:31:28.842909+00:00",
   "insulated water bottle straw": "2026-12-17T05:16:30.032815+00:00",
   "kids camera": "2026-12-17T08:15:55.105970+00:00",
-  "kids school backpack": "2026-12-14T18:46:01.192948+00:00",
   "kids science experiment kit": "2026-12-17T12:46:44.600442+00:00",
   "kids toys": "2026-12-18T06:46:10.539677+00:00",
   "kitchen gadgets": "2026-12-17T10:45:55.225569+00:00",
@@ -199,7 +199,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 33
+  "2026-12-18": 34
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -644,6 +644,7 @@
   "backpack school bag girl": "2026-11-24T20:31:35.812339+00:00",
   "balance stacking board games": "2026-11-23T15:01:13.989479+00:00",
   "banana holder stand keep": "2026-12-03T14:17:30.270925+00:00",
+  "bange lightweight laptop backpack": "2026-12-18T19:31:32.952219+00:00",
   "barbie dreamhouse mattel": "2026-12-07T18:30:55.673291+00:00",
   "baseus bass bs lite": "2026-12-01T16:01:08.835956+00:00",
   "baseus bass ep ultra": "2026-11-23T10:31:23.565832+00:00",
@@ -1718,7 +1719,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-02-18",
   "focus-men-s-brand-fashion-2026-12-03-11",
   "focus-men-s-brand-fashion-2026-12-03-12",
   "focus-men-s-brand-fashion-2026-12-03-18",
@@ -1777,7 +1777,8 @@
   "focus-men-s-brand-fashion-2026-12-17-21",
   "focus-men-s-brand-fashion-2026-12-18-11",
   "focus-men-s-brand-fashion-2026-12-18-12",
-  "focus-men-s-brand-fashion-2026-12-18-18"
+  "focus-men-s-brand-fashion-2026-12-18-18",
+  "focus-men-s-brand-fashion-2026-12-18-21"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2559,7 +2560,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 651,
+ "giveaway_last_count": 652,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3088,7 +3089,8 @@
   "275463476",
   "6068657820",
   "1975281519",
-  "1317954778"
+  "1317954778",
+  "665916621"
  ],
  "group_idx": 6,
  "group_sent": {
@@ -3108,7 +3110,7 @@
  "last_group_at": "2026-12-18T17:19:21.703899+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T19:16:06.907513+00:00",
+ "last_post_at": "2026-12-18T19:31:32.951926+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3183,7 +3185,7 @@
    "left": 6
   },
   "2026-12-18": {
-   "joined": 12,
+   "joined": 13,
    "left": 6
   }
  },
@@ -4546,14 +4548,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-18-19",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-18-20",
@@ -4565,6 +4559,31 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-18-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "1005008704548378",
+   "not_before": "2026-12-19T11:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1219r-1005008704548378",
+   "store": "aliexpress",
+   "url": "https://www.aliexpress.com/item/1005008704548378.html"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-18-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-18-21",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5323,6 +5342,7 @@
   "ali-1005007146966040": "2026-11-24T07:15:44.339976+00:00",
   "ali-1005007168676410": "2026-11-20T12:31:27.441484+00:00",
   "ali-1005007168889184": "2026-11-27T05:45:47.027335+00:00",
+  "ali-1005007170232910": "2026-12-18T19:31:32.922844+00:00",
   "ali-1005007170234886": "2026-12-15T14:16:30.144073+00:00",
   "ali-1005007170531432": "2026-11-25T07:45:43.707493+00:00",
   "ali-1005007170691993": "2026-11-17T10:31:40.667759+00:00",
@@ -5868,9 +5888,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/vegetable peeler",
-  "pick"
+  "pick",
+  "aliexpress/hiking backpack lightweight"
  ],
  "recent_groups": [
   "beauty",
@@ -5882,16 +5902,15 @@
  ],
  "recent_themes": [
   "tech",
-  "tech",
   "fashion",
   "home",
   "fashion",
   "tech",
   "kitchen",
-  "fashion"
+  "fashion",
+  "sport"
  ],
  "recent_titles": [
-  "2Pcs/set Mini Vice Grip Style Locking Pliers 5' Long Nose and 4' Curve Jaw Labor-saving Clamp Welding Clamp Home Hand Tools",
   "Calvin Klein Men's Cotton Classics 3-Pack Undershirts",
   "Dinosaur Race Track Toys, 271PCS Flexible Dino Car Track Set for Toddlers",
   "Lenovo GM2 Pro Gaming Earphones Bluetooth 5.4 Sport Headset Dual Mode HD Call Noise Reduction Earbuds with Mic Music Earphones",
@@ -5902,7 +5921,8 @@
   "Levi's Women's Middy Wide Leg Jeans",
   "Baseus 2 In 1 Car Jump Starter Power Bank Air Compressor Inflator Pump 1000A Portable Power Station Car Battery Charger Booster",
   "1/2/3/pcs Peeler Oak Three-in-one Stainless Steel Wooden Handle For Peeling Slicing Onions Cutting Sugar Cane Cutting Fruits",
-  "Carhartt Men's Loose Fit Heavyweight Short-Sleeve Pocket T-Shirt"
+  "Carhartt Men's Loose Fit Heavyweight Short-Sleeve Pocket T-Shirt",
+  "BANGE Lightweight 15.6 inch Laptop Backpack Waterproof USB Charge Port Multifunctional Travel Hiking School Bag Mochila for Men"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6137,6 +6157,7 @@
   "pick-1218x-B0HDB89F7C",
   "pick-1218x-B0HQZD8V3X",
   "pick-1219-1005012360000909",
+  "pick-1219r-1005008704548378",
   "pick-1219x-B0D6YZZSXM",
   "pick-1219x-B0FXNMRD9W",
   "pick-1219x-B0H5CFR1RD",
@@ -6234,6 +6255,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260137081
+ "since_ali": 0,
+ "tg_offset": 260137082
 }
