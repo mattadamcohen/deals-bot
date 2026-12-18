@@ -194,7 +194,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 27
+  "2026-12-18": 28
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -463,6 +463,7 @@
   "B0GTWFJM8M": "2026-12-08T10:01:30.523695+00:00",
   "B0GTY387C2": "2026-11-26T07:01:06.810501+00:00",
   "B0GVL5W1BZ": "2026-12-08T12:02:43.726371+00:00",
+  "B0GVX5JRVJ": "2026-12-18T16:16:12.745736+00:00",
   "B0GW2XT1FF": "2026-11-29T10:15:52.669441+00:00",
   "B0GWDT7L2T": "2026-12-09T05:02:49.986132+00:00",
   "B0GWHQPFS2": "2026-11-24T12:31:01.926835+00:00",
@@ -1133,6 +1134,7 @@
   "level massage gun fascia": "2026-11-23T05:45:47.881494+00:00",
   "levi's cinch baggy": "2026-12-15T07:46:33.511484+00:00",
   "levi's cotton canvas depot": "2026-12-06T17:33:01.121140+00:00",
+  "levi's middy wide leg": "2026-12-18T16:16:12.745740+00:00",
   "levi's original fit jeans": "2026-12-05T16:17:45.428087+00:00",
   "levi's original trucker jacket": "2026-12-02T18:16:53.947578+00:00",
   "levi's pack boxer brief": "2026-12-15T11:45:50.567505+00:00",
@@ -3092,7 +3094,7 @@
  "last_group_at": "2026-12-18T10:19:01.734256+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T16:01:34.220619+00:00",
+ "last_post_at": "2026-12-18T16:16:12.745411+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4550,14 +4552,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-18-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-18-17",
    "store": "amazon_focus",
    "url": "focus"
@@ -5116,6 +5110,7 @@
   "B0GVVNJ359": "2026-12-05T16:17:45.382726+00:00",
   "B0GVVVRP4W": "2026-11-28T15:01:17.845345+00:00",
   "B0GVVVRZKS": "2026-12-14T10:18:53.858839+00:00",
+  "B0GVWSFRSV": "2026-12-18T16:16:12.705949+00:00",
   "B0GWCWXN7Q": "2026-12-13T17:18:41.492094+00:00",
   "B0GWH4P77C": "2026-12-08T20:31:56.205815+00:00",
   "B0GWRR3V9R": "2026-12-05T17:01:05.913081+00:00",
@@ -5869,8 +5864,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/desk organizer"
+  "aliexpress/desk organizer",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5881,17 +5876,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "home",
   "other",
   "kids",
   "tech",
   "tech",
   "tech",
   "fashion",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "Christmas Gift for Women for Mom Wife Her, Gifts for Women Mom Sister Grandma Friends, Thoughtful Self-Care and Relaxation Spa Gift Basket Set",
   "Anne Klein Women's Leather Strap Watch",
   "UGREEN\u3010Dual System Compatibility\u3011Smart Finder For Apple Find My (iOS) & Find Hub App (Android) Bluetooth Tracker Card",
   "48 Colors Air Dry Clay Ultra Light and Air Dry Clay for Children Non-Toxic and Eco-Friendly Modeling Magical Clay with Tools",
@@ -5902,7 +5896,8 @@
   "MARPOU Smart Ceiling Lamp LED Lamp for Bedroom Ceiling Lights with Remote Control Dimmable LED Lights for Room Living Room",
   "ZSUS 10.5-Inch Portable Monitor 1280P 100%sRGB 15:10 Low Blue Light For XBox PS4 / 5 Switch Cell Phone PC Loptop Extension",
   "Calvin Klein Women's NEP V-Neck Sweater",
-  "1pc 360 Degree Cute Rotating Pen Holder, Large Capacity Multifunctional Desktop Stationery Storage Box, Stationery Storage"
+  "1pc 360 Degree Cute Rotating Pen Holder, Large Capacity Multifunctional Desktop Stationery Storage Box, Stationery Storage",
+  "Levi's Women's Middy Wide Leg Jeans"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6234,6 +6229,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137079
 }
