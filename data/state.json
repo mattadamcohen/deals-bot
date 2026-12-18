@@ -189,7 +189,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 2
+  "2026-12-18": 3
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -415,6 +415,7 @@
   "B0G2Y5PH7K": "2026-12-15T11:45:50.567500+00:00",
   "B0G32M3BS9": "2026-12-15T12:31:23.509399+00:00",
   "B0G347G9TL": "2026-12-11T06:01:35.841616+00:00",
+  "B0G3BK4MXW": "2026-12-18T05:31:15.768932+00:00",
   "B0G479TFPY": "2026-12-07T11:01:16.109444+00:00",
   "B0G545PFB3": "2026-11-23T10:15:55.012442+00:00",
   "B0G55V7L24": "2026-11-23T06:15:47.071060+00:00",
@@ -924,6 +925,7 @@
   "fntcase for iphone pro": "2026-11-26T07:20:35.112618+00:00",
   "foam airplanes": "2026-12-01T12:46:25.527864+00:00",
   "foldable sofa baby seat": "2026-12-05T19:30:55.094625+00:00",
+  "food scale with nutritional": "2026-12-18T05:31:15.768940+00:00",
   "for dji neo drone": "2026-11-30T17:30:55.420424+00:00",
   "for tineco floor one": "2026-11-29T13:30:51.966425+00:00",
   "fossil minimalist quartz stainless": "2026-12-07T16:05:40.739127+00:00",
@@ -3058,7 +3060,7 @@
  "last_group_at": "2026-12-17T17:18:55.412245+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T19:04:51.049412+00:00",
- "last_post_at": "2026-12-18T05:17:26.399918+00:00",
+ "last_post_at": "2026-12-18T05:31:15.768489+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4379,15 +4381,6 @@
   },
   {
    "alt": [],
-   "id": "B0DJ68S8QC",
-   "not_before": "2026-12-18T05:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1218x-B0DJ68S8QC",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0DJ68S8QC"
-  },
-  {
-   "alt": [],
    "id": "B0H5CFR1RD",
    "not_before": "2026-12-19T08:30:00+00:00",
    "over_cap_ok": true,
@@ -4965,6 +4958,7 @@
   "B0DHCZXX2V": "2026-12-16T05:24:46.079723+00:00",
   "B0DHLR2TJM": "2026-12-02T05:19:26.018307+00:00",
   "B0DJ1BLDC4": "2026-12-17T15:31:07.360544+00:00",
+  "B0DJ68S8QC": "2026-12-18T05:31:15.623240+00:00",
   "B0DJHC5KJS": "2026-12-12T17:19:00.114708+00:00",
   "B0DJTJ677Z": "2026-12-17T11:01:27.852496+00:00",
   "B0DJV36GVL": "2026-12-07T11:01:15.997239+00:00",
@@ -5866,9 +5860,9 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/dash cam",
   "pick",
   "aliexpress/storage organizer",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -5880,17 +5874,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "pets",
   "tech",
   "car",
   "fashion",
   "home",
-  "other"
+  "other",
+  "kitchen"
  ],
  "recent_titles": [
-  "SNOWCLAD Non Stick Frying Pans,12-Inch Stainless Steel Skillet,Pan with Lid",
   "GAIATOP Mini USB Desktop Fan Portable Fan Desktop Office USB Quiet Cooling Fans Three Speed Adjustment Suitable For Home Office",
   "Baseus GH02 Gaming Wireless Headphone with Mic Over-Ear Headphones Bluetooth 5.3 40mm Driver 2.4G/Wireless/Cable RGB Headsets",
   "New Balance Men's 608 V5 Cross Trainer",
@@ -5901,7 +5894,8 @@
   "\u3010New\u301170mai Dash Cam A410 Neo 1440P HDR Dual-Channel Built-in GPS f/1.6 Supercapacitor Wi-Fi 6 24H Parking Car DVR 70mai A410 Neo",
   "Reebok Mens Stretch Puffer Jacket - Quilted Insulated Hooded Winter Coat",
   "Pop Up Foldable Mesh Laundry Hamper Large Capacity Dirty Clothes Storage Bin Bathroom Dorm Toy Organizer Basket",
-  "Lodge Luxe Enameled Cast Iron Skillet, 11 Inch, Pesto"
+  "Lodge Luxe Enameled Cast Iron Skillet, 11 Inch, Pesto",
+  "Food Scale with Nutritional Calculator, Waterproof LED Display Digital Kitchen Scale for Weight Loss Cooking Baking Keto Macro Diet, Calorie Counting, Black Glass, 22lb/10kg"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6233,6 +6227,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260137063
 }

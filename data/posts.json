@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0CBDJSGSX",
-  "title": "Lee Men's Big & Tall Legendary Relaxed Straight Jean",
-  "title_he": "Lee Men's Big & Tall Legendary Relaxed Straight Jean",
-  "price": "$37.90",
-  "was": "$42.90",
-  "discount": "12%",
-  "rating": "4.5",
-  "reviews": "2,213",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2811,
-  "image": "https://m.media-amazon.com/images/I/61OOIZELLvL._AC_SL1333_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0CBDJSGSX?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2809,
-   2810,
-   2811
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d27293a4-40e0-4c1c-9826-3641aaaa649b/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Jeans",
-  "category_he": "3 ג'ינסים של מותגים",
-  "posted_at": "2026-12-17T10:04:07.027008+00:00"
- },
- {
   "asin": "ali-1005008102293044",
   "title": "Kitchen Foldable Food Mesh Cover Anti-fly Umbrella Tent Cover Vegetable Fruit Breathable Insect-Proof Lid Food Protection Gadget",
   "title_he": "כיסוי רשת מזון מתקפל למטבח כיסוי אוהל מטריה נגד זבובים כיסוי ירקות פירות מכסה עמיד נגד חרקים לנשימה גאדג'ט להגנה על מזון",
@@ -1169,5 +1138,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-18T05:17:26.397731+00:00"
+ },
+ {
+  "asin": "B0DJ68S8QC",
+  "title": "Food Scale with Nutritional Calculator, Waterproof LED Display Digital Kitchen Scale for Weight Loss Cooking Baking Keto Macro Diet, Calorie Counting, Black Glass, 22lb/10kg",
+  "title_he": "משקל מזון עם מחשבון תזונתי, צג LED עמיד למים משקל מטבח דיגיטלי לבישול ירידה במשקל אפייה דיאטת קטו מאקרו,...",
+  "price": "$14.99",
+  "was": "$16.49",
+  "discount": "9%",
+  "rating": "4.5",
+  "reviews": "108",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 2879,
+  "image": "https://m.media-amazon.com/images/I/81I-PLN349L._SL1500_.jpg",
+  "variant": 163,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   2879,
+   2880
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/c1fa5c68-c2cf-4758-b82d-e4c0064e20ca/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-18T05:31:15.765723+00:00"
  }
 ]
