@@ -191,7 +191,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 20
+  "2026-12-18": 21
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -212,7 +212,7 @@
   "B07J41KP2B": "2026-12-15T05:16:32.889686+00:00",
   "B07Q1RN4J2": "2026-12-06T12:01:14.809135+00:00",
   "B07SGPJBZ6": "2026-12-15T08:34:28.701713+00:00",
-  "B07TBJKQ87": "2026-12-13T16:31:20.514291+00:00",
+  "B07TBJKQ87": "2026-12-18T13:16:34.888600+00:00",
   "B07THH3ZQQ": "2026-12-17T08:31:03.535846+00:00",
   "B07WV49Q56": "2026-11-22T12:45:48.707561+00:00",
   "B07X6KGF9R": "2026-12-12T09:01:58.880332+00:00",
@@ -703,7 +703,7 @@
   "calvin klein bella novelty": "2026-12-14T16:31:29.241945+00:00",
   "calvin klein bubble lamb": "2026-12-09T07:01:25.333638+00:00",
   "calvin klein cotton cable": "2026-12-15T06:46:14.183935+00:00",
-  "calvin klein cotton classics": "2026-12-13T16:31:20.514297+00:00",
+  "calvin klein cotton classics": "2026-12-18T13:16:34.888605+00:00",
   "calvin klein fleece monogram": "2026-12-14T10:31:22.163621+00:00",
   "calvin klein floral knit": "2026-12-17T14:06:35.626365+00:00",
   "calvin klein high rise": "2026-12-01T18:01:47.174122+00:00",
@@ -3077,7 +3077,7 @@
  "last_group_at": "2026-12-18T10:19:01.734256+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T13:02:32.476894+00:00",
+ "last_post_at": "2026-12-18T13:16:34.888256+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4562,14 +4562,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-18-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-18-15",
    "store": "amazon_focus",
    "url": "focus"
@@ -4581,6 +4573,14 @@
    "sid": "focus-brand-tech-2026-12-18-15",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-18-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -4717,6 +4717,7 @@
   "B0846KLSD9": "2026-12-10T05:02:01.743038+00:00",
   "B0846L1432": "2026-12-05T20:01:22.871464+00:00",
   "B0846L1FFY": "2026-12-14T06:31:41.544312+00:00",
+  "B084HL8G4T": "2026-12-18T13:16:34.833200+00:00",
   "B084HLD1XX": "2026-12-13T16:31:20.305545+00:00",
   "B084JDVT64": "2026-12-12T10:04:11.656383+00:00",
   "B085DTZQNZ": "2026-12-09T05:34:15.989354+00:00",
@@ -5868,8 +5869,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/tool set home"
+  "aliexpress/tool set home",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5880,17 +5881,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "kids",
   "other",
   "fashion",
   "tech",
   "kids",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "Heart Shaped Charcuterie Board Set with Serving Tray for Christmas",
   "Essager 100W GaN USB Type C Caricabatterie PD QC Quick Charge 4.0 3.0 Type C Ricarica Rapida Per iPhone 14 13 12 Xiaomi Macbook",
   "BULLCAPTAIN Men's Genuine Leather Chest Bag Casual Retro 7.9-inch Mobile Phone Bag Multifunctional Anti-Theft Crossbody Bag",
   "Casio LA20WH Series | Women's Digital Watch | Water Resistant | LED Light | Auto Calendar | Date Display | 1/100 SEC Stopwatch | Regular Time Keeping (HR, Min, SEC, PM, Date, Day) | 5 Yr Batt",
@@ -5901,7 +5901,8 @@
   "Anne Klein Women's Leather Strap Watch",
   "UGREEN\u3010Dual System Compatibility\u3011Smart Finder For Apple Find My (iOS) & Find Hub App (Android) Bluetooth Tracker Card",
   "48 Colors Air Dry Clay Ultra Light and Air Dry Clay for Children Non-Toxic and Eco-Friendly Modeling Magical Clay with Tools",
-  "2Pcs/set Mini Vice Grip Style Locking Pliers 5' Long Nose and 4' Curve Jaw Labor-saving Clamp Welding Clamp Home Hand Tools"
+  "2Pcs/set Mini Vice Grip Style Locking Pliers 5' Long Nose and 4' Curve Jaw Labor-saving Clamp Welding Clamp Home Hand Tools",
+  "Calvin Klein Men's Cotton Classics 3-Pack Undershirts"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6233,6 +6234,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137073
 }
