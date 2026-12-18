@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0GS73XX8M",
-  "title": "120-Inch Portable Projector Screen with Stand, Indoor/Outdoor, 16:9 4K HD",
-  "title_he": "מסך מקרן נייד בגודל 120 אינץ' עם מעמד, פנים/חוץ, 16:9 4K HD",
-  "price": "$39.99",
-  "was": "$79.99",
-  "discount": "50%",
-  "rating": "4.3",
-  "reviews": "64",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2900,
-  "image": "https://m.media-amazon.com/images/I/81lCcTJCicL._AC_SL1500_.jpg",
-  "variant": 866,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2900,
-   2901
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/89509d87-af4b-4c0b-93b3-cb2a0c21e5fe/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-18T09:31:21.970594+00:00"
- },
- {
   "asin": "B07BVK2FQW",
   "title": "EURPMASK Rotating Headphone Stand,Adjustable Clamp-on Headset Holder Hanger",
   "title_he": "מעמד לאוזניות מסתובב EURPMASK, קולב למחזיק אוזניות מהדק מתכוונן",
@@ -1182,5 +1152,32 @@
   "category_en": "",
   "category_he": "",
   "posted_at": "2026-12-18T20:01:39.091366+00:00"
+ },
+ {
+  "asin": "ali-1005006593951067",
+  "title": "COLMI P91 Voice Calling Smart Watch Ultra 1.9 inch Screen 24H Health Monitor 100+ Sports Modes, Bluetooth Smartwatch Men Women",
+  "title_he": "COLMI P91 Voice Calling Smart Watch Ultra 1.9 אינץ' מסך 24H בריאות צג 100+ מצבי ספורט, Bluetooth Smartwatch גברים נשים",
+  "price": "$13.68",
+  "was": "$30.97",
+  "discount": "55%",
+  "rating": "95.2%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 2971,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc34809383768432aabed82ae597ee86b0.jpg",
+  "variant": 120,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4oDEjnWcMBlVsQVEYmzr09tjXuLDxfRMKcQrKZWPm4gXmF7Ja16NwUtEbLguLvoRe6EePwWJ0jP1r73UtA4IvMQQWLZxFsTpRIyjA3YBG9ZwhWpLVqXFSYyhKbR3esPleedDTImgwZvk40Mc9tdLUzaDpN5EYgfwMyLCOVPXZDZ0eSwsJ9N5FAPx8fZoFjHsKmWACMVfsaeRrXeDcgIjgoKjKeaBbNo6WfffGr1CJNBbWikglI3pv4j1T25AOtr8Vpsw7t0uOUIvPv3SERM5MGeuLhznmsxxEBiOus81jyZ8bfiargr48iyLBE1UE5AUQ6Jsk5tUt1D8bvULdlYm8Flnv8B0UvxufVsyDFpKZTO1dksGxSBJ0K5XglfPoEKkFSdMQQfVvw7UaWHre1G5gI9Rla6Rf3nqMMVZxErTM0vbDbciTwi4Wn3h03HaUYE2lVpLWrfdrNRrBgiEvH58PMRKIhVF7tdTHN3xjV16FFUeDC4FLIJK58XRMgNOdjDKfeBzcAz6eD1WJx2WzwZQ3bPFbwuVQvwkJVxOnlf4IU0UUROci5R6MQOOfsUTMF1iwSjDbQuVOmX57HPwoYwYnNThk3hwBVzAvTgqQH0ESXQt4QpfOWhd9LMAWME0jtlO7hZNkCBIntTalkmqpLsNJbiV6oZs1ZQGhJyB7OZwenlfA2ocHUzWa1RGWKg0yd5FRuyQZ6o1AZr0Q8",
+  "sold": "3,000",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/kids smart watch gps",
+  "category_en": "Kids smartwatches",
+  "category_he": "שעונים חכמים לילדים",
+  "posted_at": "2026-12-18T20:16:11.848736+00:00"
  }
 ]

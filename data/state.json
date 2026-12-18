@@ -9,7 +9,6 @@
   "adhesive hooks": "2026-12-16T13:16:43.894356+00:00",
   "baby monitor camera": "2026-12-15T05:01:16.394734+00:00",
   "backpack": "2026-12-17T06:46:39.335270+00:00",
-  "bag sealing clips": "2026-12-14T19:45:52.306774+00:00",
   "building blocks set": "2026-12-18T10:46:11.189152+00:00",
   "car vacuum cleaner": "2026-12-15T14:16:23.277233+00:00",
   "dash cam": "2026-12-17T20:31:28.279414+00:00",
@@ -26,6 +25,7 @@
   "insulated water bottle straw": "2026-12-17T05:16:30.032815+00:00",
   "kids camera": "2026-12-17T08:15:55.105970+00:00",
   "kids science experiment kit": "2026-12-17T12:46:44.600442+00:00",
+  "kids smart watch gps": "2026-12-18T20:16:08.051077+00:00",
   "kids toys": "2026-12-18T06:46:10.539677+00:00",
   "kitchen gadgets": "2026-12-17T10:45:55.225569+00:00",
   "lint remover": "2026-12-16T11:31:14.251325+00:00",
@@ -200,7 +200,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 35
+  "2026-12-18": 36
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -787,6 +787,7 @@
   "cole haan grand atlantic": "2026-12-16T16:31:37.098903+00:00",
   "cole haan grand crosscourt": "2026-12-14T20:16:08.890077+00:00",
   "cole haan grandpro ashland": "2026-12-07T17:45:54.265954+00:00",
+  "colmi p voice calling": "2026-12-18T20:16:11.850922+00:00",
   "color and shape matching": "2026-12-03T13:50:06.831997+00:00",
   "colorful liquid glass crystal": "2026-11-29T11:15:54.776178+00:00",
   "colorful telescopic tubes fidget": "2026-11-21T11:01:03.290707+00:00",
@@ -3113,7 +3114,7 @@
  "last_group_at": "2026-12-18T17:19:21.703899+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T20:01:39.092649+00:00",
+ "last_post_at": "2026-12-18T20:16:11.850723+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4542,14 +4543,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-18-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-18-20",
@@ -4578,6 +4571,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-18-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-18-22",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5244,6 +5245,7 @@
   "ali-1005006444409403": "2026-11-23T09:05:43.791805+00:00",
   "ali-1005006490267843": "2026-11-22T17:30:56.650609+00:00",
   "ali-1005006579693673": "2026-12-18T10:46:16.863677+00:00",
+  "ali-1005006593951067": "2026-12-18T20:16:11.803131+00:00",
   "ali-1005006615017276": "2026-12-05T16:45:57.766755+00:00",
   "ali-1005006641990725": "2026-12-02T17:05:44.254221+00:00",
   "ali-1005006648981013": "2026-11-19T14:30:55.749161+00:00",
@@ -5882,10 +5884,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/vegetable peeler",
   "pick",
   "aliexpress/hiking backpack lightweight",
-  "pick"
+  "pick",
+  "aliexpress/kids smart watch gps"
  ],
  "recent_groups": [
   "beauty",
@@ -5896,17 +5898,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "fashion",
   "tech",
   "kitchen",
   "fashion",
   "sport",
-  "other"
+  "other",
+  "kids"
  ],
  "recent_titles": [
-  "Dinosaur Race Track Toys, 271PCS Flexible Dino Car Track Set for Toddlers",
   "Lenovo GM2 Pro Gaming Earphones Bluetooth 5.4 Sport Headset Dual Mode HD Call Noise Reduction Earbuds with Mic Music Earphones",
   "MARPOU Smart Ceiling Lamp LED Lamp for Bedroom Ceiling Lights with Remote Control Dimmable LED Lights for Room Living Room",
   "ZSUS 10.5-Inch Portable Monitor 1280P 100%sRGB 15:10 Low Blue Light For XBox PS4 / 5 Switch Cell Phone PC Loptop Extension",
@@ -5917,7 +5918,8 @@
   "1/2/3/pcs Peeler Oak Three-in-one Stainless Steel Wooden Handle For Peeling Slicing Onions Cutting Sugar Cane Cutting Fruits",
   "Carhartt Men's Loose Fit Heavyweight Short-Sleeve Pocket T-Shirt",
   "BANGE Lightweight 15.6 inch Laptop Backpack Waterproof USB Charge Port Multifunctional Travel Hiking School Bag Mochila for Men",
-  "Karl Lagerfeld Mens Avenix Lace Up Sneaker"
+  "Karl Lagerfeld Mens Avenix Lace Up Sneaker",
+  "COLMI P91 Voice Calling Smart Watch Ultra 1.9 inch Screen 24H Health Monitor 100+ Sports Modes, Bluetooth Smartwatch Men Women"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6250,6 +6252,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137082
 }
