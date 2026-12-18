@@ -191,7 +191,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 9
+  "2026-12-18": 10
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -688,6 +688,7 @@
   "bruno marc knitflex breeze": "2026-12-16T19:00:58.054453+00:00",
   "bruno marc knitflex craft": "2026-12-16T19:00:58.083452+00:00",
   "brushless electric drill tapping": "2026-11-20T18:30:56.548042+00:00",
+  "bullcaptain genuine leather chest": "2026-12-18T08:31:04.619127+00:00",
   "butter stick wax cracking": "2026-11-20T20:16:04.722638+00:00",
   "c gb lossless bluetooth": "2026-11-29T09:46:04.591512+00:00",
   "calphalon brushed ply stainless": "2026-12-09T20:16:36.889642+00:00",
@@ -3072,7 +3073,7 @@
  "last_group_at": "2026-12-17T17:18:55.412245+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-17T19:04:51.049412+00:00",
- "last_post_at": "2026-12-18T08:16:16.514751+00:00",
+ "last_post_at": "2026-12-18T08:31:04.618679+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4402,15 +4403,6 @@
   },
   {
    "alt": [],
-   "id": "1005006819943909",
-   "not_before": "2026-12-18T08:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1218x-1005006819943909",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005006819943909.html"
-  },
-  {
-   "alt": [],
    "id": "B0CXP78TTW",
    "not_before": "2026-12-18T10:30:00+00:00",
    "over_cap_ok": true,
@@ -5276,6 +5268,7 @@
   "ali-1005006784598194": "2026-12-13T14:17:08.341236+00:00",
   "ali-1005006789393404": "2026-11-26T17:45:56.779833+00:00",
   "ali-1005006817161380": "2026-11-23T15:01:13.932210+00:00",
+  "ali-1005006819943909": "2026-12-18T08:31:04.448798+00:00",
   "ali-1005006832463652": "2026-11-16T11:01:01.638592+00:00",
   "ali-1005006833126281": "2026-12-05T19:15:52.292460+00:00",
   "ali-1005006860726664": "2026-11-26T15:15:54.537419+00:00",
@@ -5885,10 +5878,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids toys",
   "pick",
   "pick",
-  "aliexpress/GaN charger 65W"
+  "aliexpress/GaN charger 65W",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5899,17 +5892,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "other",
   "kitchen",
   "tech",
   "fashion",
   "kids",
   "fashion",
   "other",
+  "tech",
   "tech"
  ],
  "recent_titles": [
-  "Sony INZONE H3 Wired Over-Ear Gaming Headset with Mic PS5 Headphones, White",
   "\u3010New\u301170mai Dash Cam A410 Neo 1440P HDR Dual-Channel Built-in GPS f/1.6 Supercapacitor Wi-Fi 6 24H Parking Car DVR 70mai A410 Neo",
   "Reebok Mens Stretch Puffer Jacket - Quilted Insulated Hooded Winter Coat",
   "Pop Up Foldable Mesh Laundry Hamper Large Capacity Dirty Clothes Storage Bin Bathroom Dorm Toy Organizer Basket",
@@ -5920,7 +5912,8 @@
   "Stress Relief Squishy Ball, Soft Squeeze Anti-Anxiety Sensory Fidget Toy, Washable Durable Stress Ball for Kids & Adults, ADHD",
   "GUESS Lorella Tote Bag",
   "Heart Shaped Charcuterie Board Set with Serving Tray for Christmas",
-  "Essager 100W GaN USB Type C Caricabatterie PD QC Quick Charge 4.0 3.0 Type C Ricarica Rapida Per iPhone 14 13 12 Xiaomi Macbook"
+  "Essager 100W GaN USB Type C Caricabatterie PD QC Quick Charge 4.0 3.0 Type C Ricarica Rapida Per iPhone 14 13 12 Xiaomi Macbook",
+  "BULLCAPTAIN Men's Genuine Leather Chest Bag Casual Retro 7.9-inch Mobile Phone Bag Multifunctional Anti-Theft Crossbody Bag"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
