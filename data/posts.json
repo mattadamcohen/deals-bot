@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0DJ1BLDC4",
-  "title": "LEGO Disney Lilo and Stitch Beach House 43268",
-  "title_he": "LEGO Disney Lilo and Stitch Beach House 43268",
-  "price": "$70.28",
-  "was": "$89.99",
-  "discount": "22%",
-  "rating": "4.9",
-  "reviews": "883",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2837,
-  "image": "https://m.media-amazon.com/images/I/81HQeLornGL._AC_SL1500_.jpg",
-  "variant": 389,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2837,
-   2838
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/c51214a8-3532-4310-97ea-638e5d3f4e60/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-17T15:31:07.437387+00:00"
- },
- {
   "asin": "B0DBRF43QB",
   "title": "Reebok Womens Quarter Socks 12 Pack Moisture Wicking Cushioned Athletic",
   "title_he": "Reebok Womens Quarter Socks 12 Pack Moisture Wicking Cushioned Athletic",
@@ -1185,5 +1155,35 @@
   "category_en": "Gaming Headsets",
   "category_he": "אוזניות גיימינג",
   "posted_at": "2026-12-18T09:50:09.901242+00:00"
+ },
+ {
+  "asin": "B0HKH67VD1",
+  "title": "IUGA PowerTight Compression Tummy Control Leggings with Pockets for Women",
+  "title_he": "חותלות IUGA PowerTight Compression Control בטן עם כיסים לנשים",
+  "price": "$19.99",
+  "was": "$32.99",
+  "discount": "39%",
+  "rating": "4.6",
+  "reviews": "221",
+  "rank": "",
+  "source": "campaign",
+  "message_id": 2904,
+  "image": "https://m.media-amazon.com/images/I/61WmcprZWEL._AC_SL1500_.jpg",
+  "variant": "",
+  "store": "amazon",
+  "link": "https://www.amazon.com/dp/B0HKH67VD1?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2XEAIREZ6LICT&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2XEAIREZ6LICT_1797285900000",
+  "sold": "",
+  "album_ids": [
+   2905,
+   2906
+  ],
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "",
+  "category_en": "",
+  "category_he": "",
+  "posted_at": "2026-12-18T10:01:44.217588+00:00"
  }
 ]
