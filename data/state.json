@@ -151,6 +151,7 @@
    "2026-12-17-15"
   ],
   "camp-B0HP6SJLQG": [],
+  "camp-hansleep": [],
   "camp-lovinpet": [
    "2026-12-16-16"
   ],
@@ -2525,7 +2526,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 646,
+ "giveaway_last_count": 645,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3139,7 +3140,7 @@
   },
   "2026-12-18": {
    "joined": 2,
-   "left": 1
+   "left": 2
   }
  },
  "next_category": 12,
@@ -6234,5 +6235,5 @@
   "shot-1121-8"
  ],
  "since_ali": 1,
- "tg_offset": 260137065
+ "tg_offset": 260137066
 }
