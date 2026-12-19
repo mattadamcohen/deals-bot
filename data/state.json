@@ -204,7 +204,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 13
+  "2026-12-19": 14
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1139,6 +1139,7 @@
   "lego travel suitcase": "2026-11-26T17:31:03.764209+00:00",
   "leiboo wireless car air": "2026-12-06T09:01:10.132786+00:00",
   "lenovo gm pro gaming": "2026-12-18T14:16:45.790876+00:00",
+  "lenovo n massage device": "2026-12-19T10:30:58.054120+00:00",
   "leopard print peel and": "2026-12-15T09:16:20.385152+00:00",
   "lesown portable gaming monitor": "2026-11-21T18:00:54.879853+00:00",
   "level massage gun fascia": "2026-11-23T05:45:47.881494+00:00",
@@ -3116,7 +3117,7 @@
  "last_group_at": "2026-12-19T10:03:56.088894+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T10:03:56.088109+00:00",
+ "last_post_at": "2026-12-19T10:30:58.053791+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4397,15 +4398,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005012360000909",
-   "not_before": "2026-12-19T10:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1219-1005012360000909",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005012360000909.html"
-  },
-  {
-   "alt": [],
    "id": "B0HFNT3CV4",
    "not_before": "2026-12-19T15:30:00+00:00",
    "over_cap_ok": true,
@@ -4502,22 +4494,6 @@
    "sid": "pick-1219r-1005008704548378",
    "store": "aliexpress",
    "url": "https://www.aliexpress.com/item/1005008704548378.html"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-19-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-19-11",
-   "store": "amazon_focus",
-   "url": "focus"
   },
   {
    "focus": true,
@@ -5693,6 +5669,7 @@
   "ali-1005012326833838": "2026-12-12T09:45:56.736327+00:00",
   "ali-1005012328446845": "2026-12-14T20:31:13.751549+00:00",
   "ali-1005012356700292": "2026-11-17T12:30:56.536813+00:00",
+  "ali-1005012360000909": "2026-12-19T10:30:57.996051+00:00",
   "ali-1005012370649612": "2026-11-22T16:01:17.473481+00:00",
   "ali-1005012374566208": "2026-12-17T06:46:43.866085+00:00",
   "ali-1005012388919363": "2026-11-29T19:45:57.908472+00:00",
@@ -5867,9 +5844,9 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids night light",
   "pick",
   "aliexpress/portable monitor",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -5881,17 +5858,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "tech",
   "fashion",
   "home",
   "fashion",
   "tech",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "Multi\u2011Layer Space\u2011Saving Metal Clothes Hanger with Non\u2011Slip Foam Pads Closet Storage Organizer for Coats Sweaters Suits",
   "Skechers Men's Summits High Range Slip-in",
   "Digital Children Camera Photography Instant Print Photo 1080P HD Video Recorder Mini Thermal Printer Educational Birthday Gifts",
   "PUFFIT Long Puffer Jacket for Women Thickened Winter Down Coat with Pockets",
@@ -5902,7 +5878,8 @@
   "Remote Control Astronaut Galaxy Projector Night Light 360\u00b0 Rotatable Nebula Star Lamp for Kids Bedroom Party Ceiling Decor",
   "Apexshift Men's Winter Jacket Warm Fleece Coat Parka",
   "Baby White Noise Machine Portable Sleep Sound Machine 10 Soothing Sounds Volume Adjustable Rechargeable USB Baby Sleep Aid",
-  "Nike Men's Club Fleece Joggers - Mens Sweatpants with Pockets"
+  "Nike Men's Club Fleece Joggers - Mens Sweatpants with Pockets",
+  "Lenovo N3 Massage Device with Deep Muscle Relief, LED Touch Screen, Portable Design for Exercise and Relaxation, Relieve Sorenes"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
