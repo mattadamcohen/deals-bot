@@ -219,7 +219,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 38
+  "2026-12-19": 39
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -513,7 +513,7 @@
   "B0GYRKHXQL": "2026-11-22T09:45:59.095917+00:00",
   "B0GYRXHQXM": "2026-11-20T16:34:31.176210+00:00",
   "B0GYS3ZFYP": "2026-12-01T07:16:09.806653+00:00",
-  "B0GYWRT3HK": "2026-12-16T12:16:37.424034+00:00",
+  "B0GYWRT3HK": "2026-12-19T20:46:18.475887+00:00",
   "B0GZ4TG86H": "2026-12-19T18:31:29.359321+00:00",
   "B0GZ4X49K9": "2026-12-01T07:01:48.640790+00:00",
   "B0GZ4ZDWSC": "2026-12-01T15:01:31.462592+00:00",
@@ -1297,7 +1297,7 @@
   "new balance sneaker": "2026-12-15T10:19:26.136079+00:00",
   "new balance unisex sneaker": "2026-12-10T10:04:23.273059+00:00",
   "new balance v cross": "2026-12-17T18:16:29.215090+00:00",
-  "new balance v sneakers": "2026-12-16T12:16:37.424040+00:00",
+  "new balance v sneakers": "2026-12-19T20:46:18.475894+00:00",
   "new classic smart watch": "2026-12-02T07:46:02.669568+00:00",
   "new cotton linen shirts": "2026-12-11T19:46:00.801640+00:00",
   "new diy camera mirror": "2026-12-12T10:46:17.948834+00:00",
@@ -3165,7 +3165,7 @@
  "last_group_at": "2026-12-19T17:18:50.334864+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T20:31:22.972074+00:00",
+ "last_post_at": "2026-12-19T20:46:18.475470+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4509,14 +4509,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-19-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-19-21",
@@ -4709,6 +4701,7 @@
   "B091Z6JNX4": "2026-12-13T17:18:41.455220+00:00",
   "B093HBBMPT": "2026-11-25T15:30:57.638656+00:00",
   "B093QHHV2C": "2026-12-13T08:46:21.435606+00:00",
+  "B093QHVM8N": "2026-12-19T20:46:18.389765+00:00",
   "B093QJJLQ4": "2026-12-14T13:46:20.674036+00:00",
   "B093QJS2PG": "2026-11-27T05:19:00.836063+00:00",
   "B093QJXJ1L": "2026-12-16T12:16:37.375730+00:00",
@@ -5872,10 +5865,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/shower head high pressure",
   "pick",
-  "aliexpress/aroma diffuser"
+  "aliexpress/aroma diffuser",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5886,17 +5879,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "fashion",
   "car",
   "fashion",
   "other",
   "tech",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "L'OCCITANE Almond Favorites Gift Set, Travel Size Skincare Essentials",
   "2PCS Car Seat Gap Organizer Prevent Items from Falling between Seat Cushion And Backrest Auto Interior Accessories",
   "imarku Magnetic Knife Strip 16 Inch, Acacia Wood Wall Mount Knife Holder",
   "Acrylic Magnetic Bracket Case for Kindle Paperwhite Colorsoft 2024 2022 2021 10th 11th 12th Generation 6 6.8 7 Inch Cover Pouch",
@@ -5907,7 +5899,8 @@
   "Mens Flannel Jacket Fleece Lined Plaid Shirt Winter Zip Up Hoodies",
   "5 Spray Filtered Shower Heads High Pressure Large Flow ABS Portable Shower Head with Stop Button Universal Bathroom Nozzle",
   "for Eufy Doorbell Camera Mount, Anti-Theft Door Bell Kit for Eufy E340",
-  "Car Electric Air Diffuser Aroma Car Air Vent Humidifier Mist Aromatherapy Car Air Freshener For Removing Odors Car Accessories"
+  "Car Electric Air Diffuser Aroma Car Air Vent Humidifier Mist Aromatherapy Car Air Freshener For Removing Odors Car Accessories",
+  "New Balance Men's 574 V3 Sneakers"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6240,7 +6233,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137100,
  "user_msgs": [
   {
