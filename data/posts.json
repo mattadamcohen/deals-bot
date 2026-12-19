@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0CGVD3NYZ",
-  "title": "Hansleep Throw Dark Green Fleece Blanket, Soft Flannel Bed Blanket",
-  "title_he": "שמיכת פליס בצבע ירוק כהה של Hansleep Throw, שמיכת מיטת פלנל רכה",
-  "price": "$13.99",
-  "was": "",
-  "discount": "",
-  "rating": "4.4",
-  "reviews": "5,591",
-  "rank": "",
-  "source": "campaign",
-  "message_id": 2962,
-  "image": "https://m.media-amazon.com/images/I/81OB3+EmydL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0CGVD3NYZ?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.375FFXENLN4CV&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.375FFXENLN4CV_1797568300000",
-  "sold": "",
-  "album_ids": [
-   2963,
-   2964
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "",
-  "category_en": "",
-  "category_he": "",
-  "posted_at": "2026-12-18T19:16:06.905500+00:00"
- },
- {
   "asin": "ali-1005007170232910",
   "title": "BANGE Lightweight 15.6 inch Laptop Backpack Waterproof USB Charge Port Multifunctional Travel Hiking School Bag Mochila for Men",
   "title_he": "BANGE קל משקל 15.6 אינץ' תיק גב למחשב נייד עמיד למים יציאת טעינת USB רב תכליתי נסיעות טיולי הליכה תיק בית ספר מוצ'ילה לגברים",
@@ -1161,5 +1131,35 @@
   "category_en": "Gaming",
   "category_he": "גיימינג",
   "posted_at": "2026-12-19T13:16:36.543711+00:00"
+ },
+ {
+  "asin": "B0FXNMRD9W",
+  "title": "Under Armour Men's Armour Fleece Joggers",
+  "title_he": "אנדר ארמור ג'וגרי צמר שריון לגברים",
+  "price": "$39.00",
+  "was": "$65.00",
+  "discount": "40%",
+  "rating": "4.8",
+  "reviews": "12",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3026,
+  "image": "https://m.media-amazon.com/images/I/4175EPb0GwL._AC_SL1000_.jpg",
+  "variant": 168,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3026,
+   3027
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/a9f23c29-affb-4c3b-9662-44a9eeafa051.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-19T13:31:10.069467+00:00"
  }
 ]
