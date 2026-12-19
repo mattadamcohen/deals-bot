@@ -10,6 +10,7 @@
   "air dry clay kids": "2026-12-19T14:15:56.771234+00:00",
   "backpack": "2026-12-17T06:46:39.335270+00:00",
   "building blocks set": "2026-12-18T10:46:11.189152+00:00",
+  "car jump starter": "2026-12-19T19:15:56.845762+00:00",
   "car seat gap organizer": "2026-12-19T16:31:58.194096+00:00",
   "closet organizer": "2026-12-19T05:01:18.182775+00:00",
   "dash cam": "2026-12-17T20:31:28.279414+00:00",
@@ -216,7 +217,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 33
+  "2026-12-19": 34
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -936,6 +937,7 @@
   "electro max w wall": "2026-12-02T18:01:25.535823+00:00",
   "electronics organizer bag waterproof": "2026-12-14T15:46:02.709512+00:00",
   "elegoo matte pla filament": "2026-11-30T09:16:42.890394+00:00",
+  "emergency battery jump cable": "2026-12-19T19:16:01.553821+00:00",
   "empune bamboo cutting boards": "2026-12-15T18:31:45.997889+00:00",
   "energizer aa and aaa": "2026-11-22T05:04:10.388173+00:00",
   "ergonomic memory foam pillow": "2026-11-26T11:17:11.529462+00:00",
@@ -1751,7 +1753,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-03-21",
   "focus-men-s-brand-fashion-2026-12-04-11",
   "focus-men-s-brand-fashion-2026-12-04-12",
   "focus-men-s-brand-fashion-2026-12-05-18",
@@ -1810,7 +1811,8 @@
   "focus-men-s-brand-fashion-2026-12-18-21",
   "focus-men-s-brand-fashion-2026-12-19-11",
   "focus-men-s-brand-fashion-2026-12-19-12",
-  "focus-men-s-brand-fashion-2026-12-19-18"
+  "focus-men-s-brand-fashion-2026-12-19-18",
+  "focus-men-s-brand-fashion-2026-12-19-21"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2592,7 +2594,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 660,
+ "giveaway_last_count": 661,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3133,7 +3135,8 @@
   "6103938403",
   "9265451105",
   "5246640026",
-  "8872307278"
+  "8872307278",
+  "7917482864"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -3153,7 +3156,7 @@
  "last_group_at": "2026-12-19T17:18:50.334864+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T19:02:00.322503+00:00",
+ "last_post_at": "2026-12-19T19:16:01.553542+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3232,7 +3235,7 @@
    "left": 6
   },
   "2026-12-19": {
-   "joined": 9,
+   "joined": 10,
    "left": 3
   }
  },
@@ -4506,14 +4509,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-19-19",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-19-20",
@@ -4525,6 +4520,22 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-19-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-19-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-19-21",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5227,6 +5238,7 @@
   "ali-1005006738672284": "2026-11-21T11:01:03.255132+00:00",
   "ali-1005006753899340": "2026-12-17T12:46:49.021147+00:00",
   "ali-1005006754146514": "2026-12-10T08:01:29.576850+00:00",
+  "ali-1005006782963501": "2026-12-19T19:16:01.430162+00:00",
   "ali-1005006784598194": "2026-12-13T14:17:08.341236+00:00",
   "ali-1005006789393404": "2026-11-26T17:45:56.779833+00:00",
   "ali-1005006817161380": "2026-11-23T15:01:13.932210+00:00",
@@ -5864,10 +5876,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids tablet case",
   "pick",
   "aliexpress/makeup organizer",
-  "pick"
+  "pick",
+  "aliexpress/car jump starter"
  ],
  "recent_groups": [
   "beauty",
@@ -5878,17 +5890,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "home",
   "other",
   "fashion",
   "kitchen",
   "tech",
   "fashion",
   "home",
-  "fashion"
+  "fashion",
+  "car"
  ],
  "recent_titles": [
-  "Under Armour Men's Armour Fleece Joggers",
   "8BitDo - New Ultimate 2C Wireless Gaming Controller for PC, Windows 10, 11, Steam Deck, Raspberry Pi, Android",
   "12/24/36pcs Magic Air Dry Clay Set - Non-Toxic Modeling Fun for Kids & Gifts -includes Vibrant Colors and Deluxe Tool Kit",
   "Champion Men's Powerblend Pullover Hoodie",
@@ -5899,7 +5910,8 @@
   "Acrylic Magnetic Bracket Case for Kindle Paperwhite Colorsoft 2024 2022 2021 10th 11th 12th Generation 6 6.8 7 Inch Cover Pouch",
   "Levi's Women's Middy Balloon Jeans",
   "Plush Makeup Bags with Handle Soft Travel Cosmetic Storage Bag Portable Love Print Organizer Pencil Case Cute Clutch Pouch",
-  "Champion Men's Graphic Short Sleeve T-Shirt"
+  "Champion Men's Graphic Short Sleeve T-Shirt",
+  "Emergency Battery Jump Cable Clamps With EC5 Plug Connector 12V Starting Device Jump Starter Alligator Clip For Car Trucks"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6232,8 +6244,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260137098,
+ "since_ali": 0,
+ "tg_offset": 260137099,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
