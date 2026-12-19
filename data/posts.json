@@ -1,37 +1,5 @@
 [
  {
-  "asin": "B0C6MM4SFX",
-  "title": "OTOTO Measuring Spoons Set - Teaspoons for Dry & Liquid Ingredients, BPA-free & Dishwasher Safe, Funny Gifts, Baking Accessories, Unique Kitchen Gadgets (Shelly)",
-  "title_he": "🥄 סט כפות מדידה חמוד לאפייה",
-  "price": "$12.95",
-  "was": "$19.95",
-  "discount": "35%",
-  "rating": "4.6",
-  "reviews": "2,678",
-  "rank": "",
-  "source": "campaign",
-  "message_id": 2992,
-  "image": "https://m.media-amazon.com/images/I/71b8DODj8mL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0C6MM4SFX?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2PTDOXDS47C65&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2PTDOXDS47C65_1797148454029",
-  "sold": "",
-  "album_ids": [
-   2993,
-   2994,
-   2995,
-   2996
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "",
-  "category_en": "",
-  "category_he": "",
-  "posted_at": "2026-12-19T08:01:56.372090+00:00"
- },
- {
   "asin": "B0CBS7CBLD",
   "title": "OTOTO New Soapasaurous Dino Hand Soap Dispenser - Cute Bathroom Accessories, Liquid Dish Soap Dispenser, Dinosaur, Cute Kitchen Accessories, Gifts for Kids",
   "title_he": "🦖 מתקן סבון דינוזאור",
@@ -1172,5 +1140,35 @@
   "category_en": "Home storage",
   "category_he": "אחסון לבית",
   "posted_at": "2026-12-19T18:16:01.454544+00:00"
+ },
+ {
+  "asin": "B078L9XPC2",
+  "title": "Champion Men's Graphic Short Sleeve T-Shirt",
+  "title_he": "חולצה גרפית לגברים של אלוף עם שרוול קצר",
+  "price": "$18.75",
+  "was": "$25.00",
+  "discount": "25%",
+  "rating": "4.6",
+  "reviews": "47,262",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3059,
+  "image": "https://m.media-amazon.com/images/I/51GMipNnXUL._AC_SL1080_.jpg",
+  "variant": 55,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3059,
+   3060
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/c60aab3e-bac1-42da-b134-8cf31c542595/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-19T18:31:29.356525+00:00"
  }
 ]
