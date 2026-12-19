@@ -1,32 +1,5 @@
 [
  {
-  "asin": "B0DGB72NWX",
-  "title": "Wrangler Men's Quilted Lined Jacket with Sherpa Hood",
-  "title_he": "ז'קט מרופד קווילט לגברים של רנגלר עם ברדס שרפה",
-  "price": "$59.99",
-  "was": "",
-  "discount": "",
-  "rating": "4.7",
-  "reviews": "305",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2991,
-  "image": "https://m.media-amazon.com/images/I/714laMWqh7L._AC_SL1500_.jpg",
-  "variant": 671,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-19T07:46:27.798689+00:00"
- },
- {
   "asin": "B0FB3TM9G4",
   "title": "OTOTO Mini Vino, Mini 2-in-1 Wine Bottle Opener and Corkscrew",
   "title_he": "🦇 פותחן יין מיני בצורת עטלף",
@@ -1174,5 +1147,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-19T17:46:32.613211+00:00"
+ },
+ {
+  "asin": "B0H4GM6BHM",
+  "title": "Ekouaer Lounge Sets for Women Long Sleeve Ribbed Knit Pajama Set",
+  "title_he": "סט טרקלין Ekouaer לנשים סט פיג'מות סריג שרוולים ארוכים",
+  "price": "$23.39",
+  "was": "",
+  "discount": "16%",
+  "rating": "4.5",
+  "reviews": "130",
+  "rank": "",
+  "source": "campaign",
+  "message_id": 3055,
+  "image": "https://m.media-amazon.com/images/I/71o0MYk5WvL._AC_SL1500_.jpg",
+  "variant": "",
+  "store": "amazon",
+  "link": "https://www.amazon.com/dp/B0H4GM6BHM?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.16ERCHHVIO9FM&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.16ERCHHVIO9FM_1797284500000",
+  "sold": "",
+  "album_ids": [
+   3056,
+   3057
+  ],
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "",
+  "category_en": "",
+  "category_he": "",
+  "posted_at": "2026-12-19T18:01:19.855907+00:00"
  }
 ]
