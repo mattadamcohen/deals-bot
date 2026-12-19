@@ -11,13 +11,13 @@
   "backpack": "2026-12-17T06:46:39.335270+00:00",
   "building blocks set": "2026-12-18T10:46:11.189152+00:00",
   "car vacuum cleaner": "2026-12-15T14:16:23.277233+00:00",
+  "closet organizer": "2026-12-19T05:01:18.182775+00:00",
   "dash cam": "2026-12-17T20:31:28.279414+00:00",
   "desk organizer": "2026-12-18T16:01:29.548414+00:00",
   "drawer organizer": "2026-12-16T15:31:30.265868+00:00",
   "fidget toy": "2026-12-15T05:31:07.858298+00:00",
   "gaming headset": "2026-12-18T14:16:40.812475+00:00",
   "gaming keyboard mechanical": "2026-12-18T06:16:37.073269+00:00",
-  "gift for women": "2026-12-14T20:31:08.316964+00:00",
   "gift set for men": "2026-12-15T15:15:53.164904+00:00",
   "glass food storage containers": "2026-12-16T20:15:58.941139+00:00",
   "handheld thermal printer": "2026-12-16T19:30:53.553097+00:00",
@@ -200,7 +200,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-18": 38
+  "2026-12-19": 1
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1239,6 +1239,7 @@
   "motion sensor light led": "2026-12-12T07:46:28.459028+00:00",
   "mount cleverest original edition": "2026-11-20T14:01:00.195962+00:00",
   "mr multifunctional nail clippers": "2026-12-04T13:45:46.618747+00:00",
+  "multi layer space saving": "2026-12-19T05:01:20.929219+00:00",
   "multi purpose convenient foldable": "2026-12-03T20:02:10.813362+00:00",
   "multifunction wireless charger stand": "2026-12-15T11:20:35.286771+00:00",
   "multifunctional digital travel packing": "2026-12-13T11:30:57.100642+00:00",
@@ -3122,7 +3123,7 @@
  "last_group_at": "2026-12-18T17:19:21.703899+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-18T20:47:40.858121+00:00",
+ "last_post_at": "2026-12-19T05:01:20.928954+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5589,6 +5590,7 @@
   "ali-1005010376439460": "2026-11-27T05:01:01.073241+00:00",
   "ali-1005010376449332": "2026-12-11T16:02:08.700912+00:00",
   "ali-1005010378850372": "2026-12-07T20:17:33.182659+00:00",
+  "ali-1005010379032713": "2026-12-19T05:01:20.886217+00:00",
   "ali-1005010383637441": "2026-12-03T13:50:06.775890+00:00",
   "ali-1005010406777380": "2026-11-29T11:31:00.278812+00:00",
   "ali-1005010413999288": "2026-11-28T18:31:04.233507+00:00",
@@ -5881,10 +5883,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/kids smart watch gps",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/closet organizer"
  ],
  "recent_groups": [
   "beauty",
@@ -5895,17 +5897,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "tech",
   "kitchen",
   "fashion",
   "sport",
   "other",
   "kids",
   "tech",
-  "other"
+  "other",
+  "home"
  ],
  "recent_titles": [
-  "ZSUS 10.5-Inch Portable Monitor 1280P 100%sRGB 15:10 Low Blue Light For XBox PS4 / 5 Switch Cell Phone PC Loptop Extension",
   "Calvin Klein Women's NEP V-Neck Sweater",
   "1pc 360 Degree Cute Rotating Pen Holder, Large Capacity Multifunctional Desktop Stationery Storage Box, Stationery Storage",
   "Levi's Women's Middy Wide Leg Jeans",
@@ -5916,7 +5917,8 @@
   "Karl Lagerfeld Mens Avenix Lace Up Sneaker",
   "COLMI P91 Voice Calling Smart Watch Ultra 1.9 inch Screen 24H Health Monitor 100+ Sports Modes, Bluetooth Smartwatch Men Women",
   "Vention CCC 45W 20000mAh Power Bank Fast Charging Portable Charger for iPhone 18 Pro Max Samsung Galaxy Battery 3C Powerbank",
-  "TP-Link TL-SG108-M2, 8 Port Multi-Gigabit Unmanaged Ethernet Switch"
+  "TP-Link TL-SG108-M2, 8 Port Multi-Gigabit Unmanaged Ethernet Switch",
+  "Multi\u2011Layer Space\u2011Saving Metal Clothes Hanger with Non\u2011Slip Foam Pads Closet Storage Organizer for Coats Sweaters Suits"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6249,6 +6251,6 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137087
 }
