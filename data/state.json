@@ -217,7 +217,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 34
+  "2026-12-19": 35
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -578,6 +578,7 @@
   "B0HKN24CJX": "2026-12-18T13:46:09.359578+00:00",
   "B0HKQ9YBYC": "2026-12-17T14:06:35.626358+00:00",
   "B0HL2396L9": "2026-12-18T05:17:26.400231+00:00",
+  "B0HL8PWZJ6": "2026-12-19T19:31:12.462361+00:00",
   "B0HLDWB1PR": "2026-12-14T08:16:31.634060+00:00",
   "B0HLFZJF6T": "2026-11-25T14:45:47.411228+00:00",
   "B0HLKFXY24": "2026-12-03T07:15:54.675617+00:00",
@@ -969,6 +970,7 @@
   "fifine rgb gaming headset": "2026-11-24T06:45:46.210184+00:00",
   "fifine usb xlr dynamic": "2026-11-25T05:31:00.423879+00:00",
   "finish power all in": "2026-11-29T19:45:57.969102+00:00",
+  "flannel jacket fleece lined": "2026-12-19T19:31:12.462367+00:00",
   "flextail x vollyc nano": "2026-12-15T17:46:02.030431+00:00",
   "fntcase for iphone duo": "2026-11-24T17:49:35.767033+00:00",
   "fntcase for iphone pro": "2026-11-26T07:20:35.112618+00:00",
@@ -3156,7 +3158,7 @@
  "last_group_at": "2026-12-19T17:18:50.334864+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T19:16:01.553542+00:00",
+ "last_post_at": "2026-12-19T19:31:12.461886+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4455,15 +4457,6 @@
   },
   {
    "alt": [],
-   "id": "B0HL8N82H6",
-   "not_before": "2026-12-19T19:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1219x-B0HL8N82H6",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0HL8N82H6"
-  },
-  {
-   "alt": [],
    "id": "B0FXNWSWQ6",
    "not_before": "2026-12-20T09:30:00+00:00",
    "over_cap_ok": true,
@@ -5155,6 +5148,7 @@
   "B0HKFYK29C": "2026-12-06T14:01:15.022554+00:00",
   "B0HKL7TPQQ": "2026-12-17T14:06:35.576221+00:00",
   "B0HKLLLPR5": "2026-12-18T15:46:23.337528+00:00",
+  "B0HL8N82H6": "2026-12-19T19:31:12.398783+00:00",
   "B0HM1YDS6R": "2026-12-16T10:03:58.121899+00:00",
   "B0HMC3TGW7": "2026-11-21T19:01:11.969851+00:00",
   "B0HN54M6Y2": "2026-12-05T17:45:50.768979+00:00",
@@ -5876,10 +5870,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/makeup organizer",
   "pick",
-  "aliexpress/car jump starter"
+  "aliexpress/car jump starter",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5890,17 +5884,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "other",
   "fashion",
   "kitchen",
   "tech",
   "fashion",
   "home",
   "fashion",
-  "car"
+  "car",
+  "fashion"
  ],
  "recent_titles": [
-  "8BitDo - New Ultimate 2C Wireless Gaming Controller for PC, Windows 10, 11, Steam Deck, Raspberry Pi, Android",
   "12/24/36pcs Magic Air Dry Clay Set - Non-Toxic Modeling Fun for Kids & Gifts -includes Vibrant Colors and Deluxe Tool Kit",
   "Champion Men's Powerblend Pullover Hoodie",
   "50mm Door Bottom Seal Strip Self Adhesive Silicone Weather Stripping Soundproof Windproof Draft Stopper Gap Sealer Strip",
@@ -5911,7 +5904,8 @@
   "Levi's Women's Middy Balloon Jeans",
   "Plush Makeup Bags with Handle Soft Travel Cosmetic Storage Bag Portable Love Print Organizer Pencil Case Cute Clutch Pouch",
   "Champion Men's Graphic Short Sleeve T-Shirt",
-  "Emergency Battery Jump Cable Clamps With EC5 Plug Connector 12V Starting Device Jump Starter Alligator Clip For Car Trucks"
+  "Emergency Battery Jump Cable Clamps With EC5 Plug Connector 12V Starting Device Jump Starter Alligator Clip For Car Trucks",
+  "Mens Flannel Jacket Fleece Lined Plaid Shirt Winter Zip Up Hoodies"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6244,7 +6238,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137099,
  "user_msgs": [
   {
