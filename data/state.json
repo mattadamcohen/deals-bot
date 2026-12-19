@@ -14,6 +14,7 @@
   "dash cam": "2026-12-17T20:31:28.279414+00:00",
   "desk organizer": "2026-12-18T16:01:29.548414+00:00",
   "drawer organizer": "2026-12-16T15:31:30.265868+00:00",
+  "fridge organizer": "2026-12-19T10:46:05.125131+00:00",
   "gaming headset": "2026-12-18T14:16:40.812475+00:00",
   "gaming keyboard mechanical": "2026-12-18T06:16:37.073269+00:00",
   "gift set for men": "2026-12-15T15:15:53.164904+00:00",
@@ -204,7 +205,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 14
+  "2026-12-19": 15
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1187,6 +1188,7 @@
   "magna-tiles classic piece magnetic": "2026-11-22T19:34:12.138469+00:00",
   "magna-tiles micromags piece travel": "2026-12-14T09:20:37.919124+00:00",
   "magnetic action figures playset": "2026-11-26T12:45:48.413087+00:00",
+  "magnetic pen cup holder": "2026-12-19T10:46:08.571383+00:00",
   "magnetic screwdriver set phillips": "2026-11-24T12:45:48.939672+00:00",
   "magnetic suction phone mount": "2026-11-27T09:01:07.112190+00:00",
   "magnetic tile toys": "2026-12-13T18:15:58.187610+00:00",
@@ -3117,7 +3119,7 @@
  "last_group_at": "2026-12-19T10:03:56.088894+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T10:30:58.053791+00:00",
+ "last_post_at": "2026-12-19T10:46:08.571023+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4497,14 +4499,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-19-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-19-10",
@@ -4524,6 +4518,14 @@
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-19-12",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-19-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5580,6 +5582,7 @@
   "ali-1005010606760672": "2026-11-17T14:31:33.179063+00:00",
   "ali-1005010653263794": "2026-11-25T15:01:09.552286+00:00",
   "ali-1005010653275845": "2026-12-02T07:31:07.463990+00:00",
+  "ali-1005010653483316": "2026-12-19T10:46:08.524371+00:00",
   "ali-1005010670131898": "2026-12-05T19:30:55.044030+00:00",
   "ali-1005010682275851": "2026-12-13T18:15:58.124701+00:00",
   "ali-1005010698999267": "2026-11-26T13:46:26.018108+00:00",
@@ -5844,10 +5847,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/portable monitor",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/fridge organizer"
  ],
  "recent_groups": [
   "beauty",
@@ -5858,17 +5861,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "fashion",
   "home",
   "fashion",
   "tech",
   "other",
-  "other"
+  "other",
+  "kitchen"
  ],
  "recent_titles": [
-  "Skechers Men's Summits High Range Slip-in",
   "Digital Children Camera Photography Instant Print Photo 1080P HD Video Recorder Mini Thermal Printer Educational Birthday Gifts",
   "PUFFIT Long Puffer Jacket for Women Thickened Winter Down Coat with Pockets",
   "DIY Automatic Doll Machine Kids Coin Operated Play Game Mini Claw Catch Toys Crane Machines Music Doll for Christmas gifts",
@@ -5879,7 +5881,8 @@
   "Apexshift Men's Winter Jacket Warm Fleece Coat Parka",
   "Baby White Noise Machine Portable Sleep Sound Machine 10 Soothing Sounds Volume Adjustable Rechargeable USB Baby Sleep Aid",
   "Nike Men's Club Fleece Joggers - Mens Sweatpants with Pockets",
-  "Lenovo N3 Massage Device with Deep Muscle Relief, LED Touch Screen, Portable Design for Exercise and Relaxation, Relieve Sorenes"
+  "Lenovo N3 Massage Device with Deep Muscle Relief, LED Touch Screen, Portable Design for Exercise and Relaxation, Relieve Sorenes",
+  "Magnetic Pen Cup Holder Strong Magnet Fridge Locker Organizer Dry Erase Marker Storage Holder for Drill Office Home Whiteboard"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6212,7 +6215,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137091,
  "user_msgs": [
   {
