@@ -207,7 +207,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 18
+  "2026-12-19": 19
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -366,7 +366,7 @@
   "B0DNG24BB6": "2026-12-18T09:05:02.593669+00:00",
   "B0DNG29JFN": "2026-12-08T16:50:22.162498+00:00",
   "B0DNHPJMCM": "2026-12-03T12:31:11.371709+00:00",
-  "B0DP1QVV61": "2026-12-11T08:31:38.104402+00:00",
+  "B0DP1QVV61": "2026-12-19T12:46:40.514725+00:00",
   "B0DP5G1BB6": "2026-12-12T14:06:18.052080+00:00",
   "B0DPJKGYZ9": "2026-12-15T09:34:38.394698+00:00",
   "B0DPJKQ7NS": "2026-12-04T05:46:10.249847+00:00",
@@ -809,7 +809,7 @@
   "columbia fire side ii": "2026-12-14T16:16:42.576620+00:00",
   "columbia fire side reignited": "2026-12-09T05:16:30.627198+00:00",
   "columbia heavenly hooded jacket": "2026-11-30T07:01:47.401980+00:00",
-  "columbia kruser ridge iii": "2026-12-11T08:31:38.104407+00:00",
+  "columbia kruser ridge iii": "2026-12-19T12:46:40.514731+00:00",
   "columbia labyrinth loop ii": "2026-12-06T17:33:01.184328+00:00",
   "columbia men s glennaker": "2026-12-19T10:03:56.088099+00:00",
   "columbia men s hart": "2026-12-13T18:31:02.944785+00:00",
@@ -3125,7 +3125,7 @@
  "last_group_at": "2026-12-19T10:03:56.088894+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T12:31:40.651081+00:00",
+ "last_post_at": "2026-12-19T12:46:40.514283+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4498,14 +4498,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-19-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-19-13",
    "store": "amazon_focus",
    "url": "focus"
@@ -4517,6 +4509,14 @@
    "sid": "focus-brand-fashion-2026-12-19-14",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-19-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -4828,7 +4828,7 @@
   "B0CLQY615S": "2026-12-03T11:46:10.081781+00:00",
   "B0CLQY7B6D": "2026-12-15T16:31:44.273999+00:00",
   "B0CLR7G8MK": "2026-11-27T06:31:14.399238+00:00",
-  "B0CLR7V452": "2026-12-11T08:31:38.019386+00:00",
+  "B0CLR7V452": "2026-12-19T12:46:40.491359+00:00",
   "B0CLR8C2PV": "2026-12-19T10:03:56.038211+00:00",
   "B0CLRB4QLM": "2026-12-11T06:46:14.576733+00:00",
   "B0CLRBNCG9": "2026-12-06T17:33:01.121150+00:00",
@@ -5839,10 +5839,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/fridge organizer",
   "pick",
   "pick",
-  "aliexpress/precision screwdriver set"
+  "aliexpress/precision screwdriver set",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5853,17 +5853,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "other",
   "other",
   "kitchen",
   "kids",
   "kitchen",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "Dickies Mens Original 874\u00ae Work Pants",
   "KERUI Keyless USB Charging Fingerprint Lock Smart Padlock Waterproof Door Lock 0.2sec Unlock Portable Anti-theft Padlock Zinc",
   "Wrangler Men's Quilted Lined Jacket with Sherpa Hood",
   "Remote Control Astronaut Galaxy Projector Night Light 360\u00b0 Rotatable Nebula Star Lamp for Kids Bedroom Party Ceiling Decor",
@@ -5874,7 +5873,8 @@
   "Magnetic Pen Cup Holder Strong Magnet Fridge Locker Organizer Dry Erase Marker Storage Holder for Drill Office Home Whiteboard",
   "Schylling NeeDoh Fuzz Ball Flower Power - Sensory Toy with a Velvet Texture and Soft Cloud Squish - Pattern You Can See and Feel - Ages 3 and Up - Color May Vary; One Per Pack",
   "Grey/Silver Pull Out Kitchen Faucet, Flexible Hot and Cold Water Kitchen Sink Mixer Faucet Deck Mounted with Stream Shower Mode",
-  "13-In-1 Precision Ratchet Screwdriver Set,Cross/Slotted/Plum Blossom Bits,CR-V Magnetic,Adjustable Dual-purpose Head"
+  "13-In-1 Precision Ratchet Screwdriver Set,Cross/Slotted/Plum Blossom Bits,CR-V Magnetic,Adjustable Dual-purpose Head",
+  "Columbia Women's Kruser Ridge III Softshell Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6207,7 +6207,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137092,
  "user_msgs": [
   {
