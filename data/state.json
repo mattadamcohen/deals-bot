@@ -201,7 +201,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 5
+  "2026-12-19": 6
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -485,7 +485,7 @@
   "B0GXW2PZR8": "2026-12-06T18:15:55.406833+00:00",
   "B0GXX9VHRJ": "2026-12-09T20:16:36.889637+00:00",
   "B0GY5JZBFD": "2026-12-11T16:16:37.798096+00:00",
-  "B0GY7XWWBL": "2026-12-10T13:16:28.373858+00:00",
+  "B0GY7XWWBL": "2026-12-19T07:16:56.115438+00:00",
   "B0GYPPKBF3": "2026-12-01T05:04:33.534055+00:00",
   "B0GYPX7F13": "2026-11-29T14:31:08.774976+00:00",
   "B0GYRKHXQL": "2026-11-22T09:45:59.095917+00:00",
@@ -853,7 +853,7 @@
   "denokin portable espresso coffee": "2026-11-21T06:01:01.176222+00:00",
   "dewalt wireless brushless high-power": "2026-11-29T20:31:02.589218+00:00",
   "dickies loose fit double": "2026-12-08T07:06:18.233712+00:00",
-  "dickies original work pants": "2026-12-10T13:16:28.373863+00:00",
+  "dickies original work pants": "2026-12-19T07:16:56.115445+00:00",
   "dickies relaxed fit straight-leg": "2026-12-14T12:16:44.297640+00:00",
   "diesel double down silicone": "2026-11-30T09:01:02.054858+00:00",
   "digital camera p vedio": "2026-11-25T14:30:58.408646+00:00",
@@ -2549,7 +2549,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 657,
+ "giveaway_last_count": 658,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3084,7 +3084,8 @@
   "1504792982",
   "1392980781",
   "1317681136",
-  "6846310372"
+  "6846310372",
+  "1595990604"
  ],
  "group_idx": 6,
  "group_sent": {
@@ -3104,7 +3105,7 @@
  "last_group_at": "2026-12-18T17:19:21.703899+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T07:01:56.228805+00:00",
+ "last_post_at": "2026-12-19T07:16:56.114994+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3183,7 +3184,7 @@
    "left": 6
   },
   "2026-12-19": {
-   "joined": 3,
+   "joined": 4,
    "left": 0
   }
  },
@@ -4513,7 +4514,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-18-22",
+   "sid": "focus-brand-fashion-2026-12-19-8",
    "store": "amazon_focus",
    "url": "focus"
   },
@@ -4521,7 +4522,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-19-8",
+   "sid": "focus-brand-fashion-2026-12-19-9",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4868,7 +4869,7 @@
   "B0D2ZWXRT7": "2026-11-27T16:00:59.500528+00:00",
   "B0D32K3FKS": "2026-12-13T19:30:52.317864+00:00",
   "B0D3692N4F": "2026-12-08T07:06:18.214723+00:00",
-  "B0D36NXKTB": "2026-12-10T13:16:28.288606+00:00",
+  "B0D36NXKTB": "2026-12-19T07:16:56.019263+00:00",
   "B0D3M316PC": "2026-12-09T07:46:01.993212+00:00",
   "B0D4215HCX": "2026-11-26T11:01:02.567115+00:00",
   "B0D45BS8XH": "2026-12-16T17:04:15.506370+00:00",
@@ -5833,10 +5834,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/kids thermal printer",
   "pick",
-  "aliexpress/kids gift toy"
+  "aliexpress/kids gift toy",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5847,17 +5848,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "kids",
   "tech",
   "other",
   "home",
   "other",
   "tech",
   "fashion",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "1/2/3/pcs Peeler Oak Three-in-one Stainless Steel Wooden Handle For Peeling Slicing Onions Cutting Sugar Cane Cutting Fruits",
   "Carhartt Men's Loose Fit Heavyweight Short-Sleeve Pocket T-Shirt",
   "BANGE Lightweight 15.6 inch Laptop Backpack Waterproof USB Charge Port Multifunctional Travel Hiking School Bag Mochila for Men",
   "Karl Lagerfeld Mens Avenix Lace Up Sneaker",
@@ -5868,7 +5868,8 @@
   "Skechers Men's Summits High Range Slip-in",
   "Digital Children Camera Photography Instant Print Photo 1080P HD Video Recorder Mini Thermal Printer Educational Birthday Gifts",
   "PUFFIT Long Puffer Jacket for Women Thickened Winter Down Coat with Pockets",
-  "DIY Automatic Doll Machine Kids Coin Operated Play Game Mini Claw Catch Toys Crane Machines Music Doll for Christmas gifts"
+  "DIY Automatic Doll Machine Kids Coin Operated Play Game Mini Claw Catch Toys Crane Machines Music Doll for Christmas gifts",
+  "Dickies Mens Original 874\u00ae Work Pants"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6201,8 +6202,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260137088,
+ "since_ali": 1,
+ "tg_offset": 260137089,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
