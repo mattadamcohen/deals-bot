@@ -7,7 +7,6 @@
   "Netac": "2026-12-17T13:46:32.187965+00:00",
   "UGREEN": "2026-12-16T07:15:48.135665+00:00",
   "adhesive hooks": "2026-12-16T13:16:43.894356+00:00",
-  "baby monitor camera": "2026-12-15T05:01:16.394734+00:00",
   "backpack": "2026-12-17T06:46:39.335270+00:00",
   "building blocks set": "2026-12-18T10:46:11.189152+00:00",
   "car vacuum cleaner": "2026-12-15T14:16:23.277233+00:00",
@@ -26,6 +25,7 @@
   "kids camera": "2026-12-17T08:15:55.105970+00:00",
   "kids science experiment kit": "2026-12-17T12:46:44.600442+00:00",
   "kids smart watch gps": "2026-12-18T20:16:08.051077+00:00",
+  "kids thermal printer": "2026-12-19T05:31:18.512466+00:00",
   "kids toys": "2026-12-18T06:46:10.539677+00:00",
   "kitchen gadgets": "2026-12-17T10:45:55.225569+00:00",
   "lint remover": "2026-12-16T11:31:14.251325+00:00",
@@ -200,7 +200,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 2
+  "2026-12-19": 3
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -864,6 +864,7 @@
   "diesel double down silicone": "2026-11-30T09:01:02.054858+00:00",
   "digital camera p vedio": "2026-11-25T14:30:58.408646+00:00",
   "digital children camera for": "2026-11-29T12:15:54.950728+00:00",
+  "digital children camera photography": "2026-12-19T05:31:23.519065+00:00",
   "digital wall clock usb": "2026-12-16T18:31:56.533004+00:00",
   "dinosaur race track toys": "2026-12-18T13:46:09.359586+00:00",
   "disney toddler little big": "2026-11-19T16:34:06.926542+00:00",
@@ -3123,7 +3124,7 @@
  "last_group_at": "2026-12-18T17:19:21.703899+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-19T05:16:21.336893+00:00",
+ "last_post_at": "2026-12-19T05:31:23.518786+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5377,6 +5378,7 @@
   "ali-1005007540124409": "2026-11-24T09:45:55.479241+00:00",
   "ali-1005007542126006": "2026-12-13T05:31:09.330786+00:00",
   "ali-1005007549932308": "2026-12-13T09:49:33.957408+00:00",
+  "ali-1005007550257226": "2026-12-19T05:31:23.421277+00:00",
   "ali-1005007567580023": "2026-11-26T19:16:13.561262+00:00",
   "ali-1005007589172508": "2026-12-01T14:31:05.321879+00:00",
   "ali-1005007598186123": "2026-12-15T11:20:35.219778+00:00",
@@ -5876,9 +5878,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/closet organizer",
-  "pick"
+  "pick",
+  "aliexpress/kids thermal printer"
  ],
  "recent_groups": [
   "beauty",
@@ -5889,17 +5891,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "sport",
   "other",
   "kids",
   "tech",
   "other",
   "home",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "1pc 360 Degree Cute Rotating Pen Holder, Large Capacity Multifunctional Desktop Stationery Storage Box, Stationery Storage",
   "Levi's Women's Middy Wide Leg Jeans",
   "Baseus 2 In 1 Car Jump Starter Power Bank Air Compressor Inflator Pump 1000A Portable Power Station Car Battery Charger Booster",
   "1/2/3/pcs Peeler Oak Three-in-one Stainless Steel Wooden Handle For Peeling Slicing Onions Cutting Sugar Cane Cutting Fruits",
@@ -5910,7 +5911,8 @@
   "Vention CCC 45W 20000mAh Power Bank Fast Charging Portable Charger for iPhone 18 Pro Max Samsung Galaxy Battery 3C Powerbank",
   "TP-Link TL-SG108-M2, 8 Port Multi-Gigabit Unmanaged Ethernet Switch",
   "Multi\u2011Layer Space\u2011Saving Metal Clothes Hanger with Non\u2011Slip Foam Pads Closet Storage Organizer for Coats Sweaters Suits",
-  "Skechers Men's Summits High Range Slip-in"
+  "Skechers Men's Summits High Range Slip-in",
+  "Digital Children Camera Photography Instant Print Photo 1080P HD Video Recorder Mini Thermal Printer Educational Birthday Gifts"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6243,7 +6245,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137088,
  "user_msgs": [
   {
