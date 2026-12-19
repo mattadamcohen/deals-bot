@@ -201,7 +201,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 3
+  "2026-12-19": 4
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -316,6 +316,7 @@
   "B0D5N3T9C7": "2026-12-10T20:16:20.411558+00:00",
   "B0D66BZRYN": "2026-12-18T09:50:09.904656+00:00",
   "B0D6V79DLZ": "2026-11-22T16:31:06.510433+00:00",
+  "B0D73SNTLK": "2026-12-19T06:31:09.869661+00:00",
   "B0D7QD8MTR": "2026-12-13T11:16:54.974710+00:00",
   "B0D84FBHBX": "2026-12-12T19:31:14.858515+00:00",
   "B0D89H2ZHD": "2026-12-07T17:08:46.003787+00:00",
@@ -1367,6 +1368,7 @@
   "projector flashlight for cards": "2026-12-10T13:02:06.961230+00:00",
   "projector p fhd support": "2026-11-26T19:57:25.541478+00:00",
   "pudolla softshell jacket hooded": "2026-12-17T14:31:02.434197+00:00",
+  "puffit long puffer jacket": "2026-12-19T06:31:09.869669+00:00",
   "puma carina shoes": "2026-12-14T13:46:20.758023+00:00",
   "puma tazon cross training": "2026-12-18T10:19:01.656781+00:00",
   "puma unisex- accelerator duffel": "2026-11-27T13:46:11.165699+00:00",
@@ -3102,7 +3104,7 @@
  "last_group_at": "2026-12-18T17:19:21.703899+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T06:01:32.044439+00:00",
+ "last_post_at": "2026-12-19T06:31:09.869109+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4401,15 +4403,6 @@
   },
   {
    "alt": [],
-   "id": "B0D6YZZSXM",
-   "not_before": "2026-12-19T06:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1219x-B0D6YZZSXM",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0D6YZZSXM"
-  },
-  {
-   "alt": [],
    "id": "B0HFNT3CV4",
    "not_before": "2026-12-19T15:30:00+00:00",
    "over_cap_ok": true,
@@ -4885,6 +4878,7 @@
   "B0D5N9K63N": "2026-12-10T20:16:20.364755+00:00",
   "B0D5ZN2YL8": "2026-11-29T14:31:08.774981+00:00",
   "B0D6BH6RXN": "2026-11-29T13:01:29.042453+00:00",
+  "B0D6YZZSXM": "2026-12-19T06:31:09.848640+00:00",
   "B0D83HVR87": "2026-12-12T11:17:47.370765+00:00",
   "B0D8FJVTBG": "2026-11-15T16:02:05.882080+00:00",
   "B0D8HYLBFS": "2026-11-19T05:30:57.561688+00:00",
@@ -5838,10 +5832,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/closet organizer",
   "pick",
-  "aliexpress/kids thermal printer"
+  "aliexpress/kids thermal printer",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5852,17 +5846,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "sport",
   "other",
   "kids",
   "tech",
   "other",
   "home",
   "other",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Levi's Women's Middy Wide Leg Jeans",
   "Baseus 2 In 1 Car Jump Starter Power Bank Air Compressor Inflator Pump 1000A Portable Power Station Car Battery Charger Booster",
   "1/2/3/pcs Peeler Oak Three-in-one Stainless Steel Wooden Handle For Peeling Slicing Onions Cutting Sugar Cane Cutting Fruits",
   "Carhartt Men's Loose Fit Heavyweight Short-Sleeve Pocket T-Shirt",
@@ -5873,7 +5866,8 @@
   "TP-Link TL-SG108-M2, 8 Port Multi-Gigabit Unmanaged Ethernet Switch",
   "Multi\u2011Layer Space\u2011Saving Metal Clothes Hanger with Non\u2011Slip Foam Pads Closet Storage Organizer for Coats Sweaters Suits",
   "Skechers Men's Summits High Range Slip-in",
-  "Digital Children Camera Photography Instant Print Photo 1080P HD Video Recorder Mini Thermal Printer Educational Birthday Gifts"
+  "Digital Children Camera Photography Instant Print Photo 1080P HD Video Recorder Mini Thermal Printer Educational Birthday Gifts",
+  "PUFFIT Long Puffer Jacket for Women Thickened Winter Down Coat with Pockets"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6206,7 +6200,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137088,
  "user_msgs": [
   {
