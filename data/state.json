@@ -202,7 +202,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 9
+  "2026-12-19": 10
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -511,7 +511,7 @@
   "B0H487S4HK": "2026-12-06T06:16:26.744024+00:00",
   "B0H4HMC3BN": "2026-12-06T17:15:51.514682+00:00",
   "B0H4JNX1SB": "2026-12-04T09:30:56.660362+00:00",
-  "B0H5CMPYMW": "2026-12-11T11:01:07.565626+00:00",
+  "B0H5CMPYMW": "2026-12-19T08:31:03.505055+00:00",
   "B0H5KS154B": "2026-11-19T07:34:38.275829+00:00",
   "B0H6WFTW7G": "2026-11-23T06:00:58.848495+00:00",
   "B0H6YCX627": "2026-12-07T20:01:09.670257+00:00",
@@ -628,7 +628,7 @@
   "ankle socks": "2026-12-17T12:31:19.603258+00:00",
   "anne klein leather strap": "2026-12-18T11:31:07.813502+00:00",
   "anne klein resin bracelet": "2026-12-07T16:05:40.638662+00:00",
-  "apexshift winter jacket warm": "2026-12-11T11:01:07.565631+00:00",
+  "apexshift winter jacket warm": "2026-12-19T08:31:03.505061+00:00",
   "ariel": "2026-12-10T13:45:53.556036+00:00",
   "asics gel-contend running shoes": "2026-12-12T17:19:00.277648+00:00",
   "asics unisex hypersprint track": "2026-12-15T10:19:26.172785+00:00",
@@ -3109,7 +3109,7 @@
  "last_group_at": "2026-12-18T17:19:21.703899+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T08:16:58.714275+00:00",
+ "last_post_at": "2026-12-19T08:31:03.504672+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4399,15 +4399,6 @@
   },
   {
    "alt": [],
-   "id": "B0H5CFR1RD",
-   "not_before": "2026-12-19T08:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1219x-B0H5CFR1RD",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0H5CFR1RD"
-  },
-  {
-   "alt": [],
    "id": "B0HFNT3CV4",
    "not_before": "2026-12-19T15:30:00+00:00",
    "over_cap_ok": true,
@@ -5105,7 +5096,7 @@
   "B0H4WF89N4": "2026-12-04T14:05:41.139578+00:00",
   "B0H4ZG39CY": "2026-11-17T09:01:31.172010+00:00",
   "B0H51TZRMM": "2026-11-30T05:04:35.665836+00:00",
-  "B0H5CFR1RD": "2026-12-11T11:01:07.484047+00:00",
+  "B0H5CFR1RD": "2026-12-19T08:31:03.460226+00:00",
   "B0H5J27MLN": "2026-12-17T16:31:40.641753+00:00",
   "B0H5Q6ZYF6": "2026-12-09T19:31:34.821789+00:00",
   "B0H6CK52DX": "2026-12-17T13:16:26.587434+00:00",
@@ -5841,10 +5832,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/smart door lock fingerprint",
   "pick",
-  "aliexpress/kids night light"
+  "aliexpress/kids night light",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5855,17 +5846,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "fashion",
   "home",
   "fashion",
   "tech",
   "fashion",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "COLMI P91 Voice Calling Smart Watch Ultra 1.9 inch Screen 24H Health Monitor 100+ Sports Modes, Bluetooth Smartwatch Men Women",
   "Vention CCC 45W 20000mAh Power Bank Fast Charging Portable Charger for iPhone 18 Pro Max Samsung Galaxy Battery 3C Powerbank",
   "TP-Link TL-SG108-M2, 8 Port Multi-Gigabit Unmanaged Ethernet Switch",
   "Multi\u2011Layer Space\u2011Saving Metal Clothes Hanger with Non\u2011Slip Foam Pads Closet Storage Organizer for Coats Sweaters Suits",
@@ -5876,7 +5866,8 @@
   "Dickies Mens Original 874\u00ae Work Pants",
   "KERUI Keyless USB Charging Fingerprint Lock Smart Padlock Waterproof Door Lock 0.2sec Unlock Portable Anti-theft Padlock Zinc",
   "Wrangler Men's Quilted Lined Jacket with Sherpa Hood",
-  "Remote Control Astronaut Galaxy Projector Night Light 360\u00b0 Rotatable Nebula Star Lamp for Kids Bedroom Party Ceiling Decor"
+  "Remote Control Astronaut Galaxy Projector Night Light 360\u00b0 Rotatable Nebula Star Lamp for Kids Bedroom Party Ceiling Decor",
+  "Apexshift Men's Winter Jacket Warm Fleece Coat Parka"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6209,7 +6200,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137090,
  "user_msgs": [
   {
