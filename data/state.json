@@ -201,7 +201,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 7
+  "2026-12-19": 8
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -352,6 +352,7 @@
   "B0DK69LY2D": "2026-12-13T06:46:19.905869+00:00",
   "B0DKNZTJGF": "2026-12-12T15:19:45.950129+00:00",
   "B0DKP41HGB": "2026-12-06T13:01:09.308413+00:00",
+  "B0DLBTRRLS": "2026-12-19T07:46:27.801732+00:00",
   "B0DM6DBNBZ": "2026-12-07T10:31:17.333658+00:00",
   "B0DMFK3MR7": "2026-12-16T06:47:09.341775+00:00",
   "B0DMNRG4X8": "2026-11-26T20:15:51.955042+00:00",
@@ -1659,7 +1660,7 @@
   "wrangler comfort flex waist": "2026-12-03T15:31:44.675690+00:00",
   "wrangler corduroy trucker jacket": "2026-12-13T10:48:34.946422+00:00",
   "wrangler cowboy cut slim": "2026-12-11T17:09:27.468146+00:00",
-  "wrangler quilted lined jacket": "2026-12-16T10:03:58.121890+00:00",
+  "wrangler quilted lined jacket": "2026-12-19T07:46:27.801741+00:00",
   "wrangler relaxed fit stretch": "2026-11-25T14:45:47.411234+00:00",
   "wrangler retro slim fit": "2026-12-10T07:31:16.016401+00:00",
   "wurkkos cl lumens rechargeable": "2026-11-25T08:46:11.904580+00:00",
@@ -3106,7 +3107,7 @@
  "last_group_at": "2026-12-18T17:19:21.703899+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T07:31:39.056031+00:00",
+ "last_post_at": "2026-12-19T07:46:27.801115+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4515,14 +4516,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-19-8",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-19-9",
    "store": "amazon_focus",
    "url": "focus"
@@ -4901,6 +4894,7 @@
   "B0DFVRRGVQ": "2026-12-16T14:46:08.211793+00:00",
   "B0DFVSPQ65": "2026-12-17T10:04:06.705556+00:00",
   "B0DGB3TTQP": "2026-12-16T10:03:58.100080+00:00",
+  "B0DGB72NWX": "2026-12-19T07:46:27.676763+00:00",
   "B0DGPSZVW3": "2026-11-21T12:30:52.946948+00:00",
   "B0DHCZXX2V": "2026-12-16T05:24:46.079723+00:00",
   "B0DHLR2TJM": "2026-12-02T05:19:26.018307+00:00",
@@ -5836,10 +5830,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/kids gift toy",
   "pick",
-  "aliexpress/smart door lock fingerprint"
+  "aliexpress/smart door lock fingerprint",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5850,17 +5844,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "other",
   "home",
   "other",
   "tech",
   "fashion",
   "home",
   "fashion",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "BANGE Lightweight 15.6 inch Laptop Backpack Waterproof USB Charge Port Multifunctional Travel Hiking School Bag Mochila for Men",
   "Karl Lagerfeld Mens Avenix Lace Up Sneaker",
   "COLMI P91 Voice Calling Smart Watch Ultra 1.9 inch Screen 24H Health Monitor 100+ Sports Modes, Bluetooth Smartwatch Men Women",
   "Vention CCC 45W 20000mAh Power Bank Fast Charging Portable Charger for iPhone 18 Pro Max Samsung Galaxy Battery 3C Powerbank",
@@ -5871,7 +5864,8 @@
   "PUFFIT Long Puffer Jacket for Women Thickened Winter Down Coat with Pockets",
   "DIY Automatic Doll Machine Kids Coin Operated Play Game Mini Claw Catch Toys Crane Machines Music Doll for Christmas gifts",
   "Dickies Mens Original 874\u00ae Work Pants",
-  "KERUI Keyless USB Charging Fingerprint Lock Smart Padlock Waterproof Door Lock 0.2sec Unlock Portable Anti-theft Padlock Zinc"
+  "KERUI Keyless USB Charging Fingerprint Lock Smart Padlock Waterproof Door Lock 0.2sec Unlock Portable Anti-theft Padlock Zinc",
+  "Wrangler Men's Quilted Lined Jacket with Sherpa Hood"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6204,7 +6198,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137089,
  "user_msgs": [
   {
