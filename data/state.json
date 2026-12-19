@@ -36,8 +36,8 @@
   "phone holder car": "2026-12-17T15:01:06.006144+00:00",
   "portable fan": "2026-12-17T16:45:57.839838+00:00",
   "rc climbing lizard toy": "2026-12-16T06:31:06.401787+00:00",
+  "smart door lock fingerprint": "2026-12-19T07:31:36.969531+00:00",
   "smart watch": "2026-12-16T05:45:46.955403+00:00",
-  "squishy toy": "2026-12-15T07:15:49.619891+00:00",
   "storage organizer": "2026-12-18T05:01:28.652449+00:00",
   "switch controller": "2026-12-15T10:49:28.973812+00:00",
   "tool set home": "2026-12-18T13:02:27.772896+00:00",
@@ -201,7 +201,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 6
+  "2026-12-19": 7
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1079,6 +1079,7 @@
   "kawaii cartoon game needy": "2026-12-02T06:45:54.110197+00:00",
   "kawaii rainbow dumpling squishy": "2026-11-21T16:31:10.248017+00:00",
   "kemei cordless hair clipper": "2026-11-27T17:45:59.494342+00:00",
+  "kerui keyless usb charging": "2026-12-19T07:31:39.056321+00:00",
   "kerui outdoor waterproof mp": "2026-11-19T10:00:55.679796+00:00",
   "kerui smart fingerprint padlock": "2026-11-30T12:45:59.736832+00:00",
   "keys knob rgb programming": "2026-12-01T07:34:05.237801+00:00",
@@ -3105,7 +3106,7 @@
  "last_group_at": "2026-12-18T17:19:21.703899+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T07:16:56.114994+00:00",
+ "last_post_at": "2026-12-19T07:31:39.056031+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5390,6 +5391,7 @@
   "ali-1005008159200887": "2026-12-02T17:46:56.141065+00:00",
   "ali-1005008175176270": "2026-12-03T09:01:00.538707+00:00",
   "ali-1005008226452050": "2026-11-21T05:31:25.446745+00:00",
+  "ali-1005008248091532": "2026-12-19T07:31:39.030550+00:00",
   "ali-1005008248166146": "2026-12-11T14:31:08.972926+00:00",
   "ali-1005008285607100": "2026-12-05T15:30:50.165268+00:00",
   "ali-1005008294996431": "2026-12-17T07:16:20.694764+00:00",
@@ -5834,10 +5836,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids thermal printer",
   "pick",
   "aliexpress/kids gift toy",
-  "pick"
+  "pick",
+  "aliexpress/smart door lock fingerprint"
  ],
  "recent_groups": [
   "beauty",
@@ -5848,17 +5850,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "home",
   "other",
   "tech",
   "fashion",
   "home",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Carhartt Men's Loose Fit Heavyweight Short-Sleeve Pocket T-Shirt",
   "BANGE Lightweight 15.6 inch Laptop Backpack Waterproof USB Charge Port Multifunctional Travel Hiking School Bag Mochila for Men",
   "Karl Lagerfeld Mens Avenix Lace Up Sneaker",
   "COLMI P91 Voice Calling Smart Watch Ultra 1.9 inch Screen 24H Health Monitor 100+ Sports Modes, Bluetooth Smartwatch Men Women",
@@ -5869,7 +5870,8 @@
   "Digital Children Camera Photography Instant Print Photo 1080P HD Video Recorder Mini Thermal Printer Educational Birthday Gifts",
   "PUFFIT Long Puffer Jacket for Women Thickened Winter Down Coat with Pockets",
   "DIY Automatic Doll Machine Kids Coin Operated Play Game Mini Claw Catch Toys Crane Machines Music Doll for Christmas gifts",
-  "Dickies Mens Original 874\u00ae Work Pants"
+  "Dickies Mens Original 874\u00ae Work Pants",
+  "KERUI Keyless USB Charging Fingerprint Lock Smart Padlock Waterproof Door Lock 0.2sec Unlock Portable Anti-theft Padlock Zinc"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6202,7 +6204,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137089,
  "user_msgs": [
   {
