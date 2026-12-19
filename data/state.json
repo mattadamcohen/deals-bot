@@ -205,7 +205,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 16
+  "2026-12-19": 17
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1381,6 +1381,7 @@
   "projector p fhd support": "2026-11-26T19:57:25.541478+00:00",
   "pudolla softshell jacket hooded": "2026-12-17T14:31:02.434197+00:00",
   "puffit long puffer jacket": "2026-12-19T06:31:09.869669+00:00",
+  "pull out kitchen faucet": "2026-12-19T11:31:43.632808+00:00",
   "puma carina shoes": "2026-12-14T13:46:20.758023+00:00",
   "puma tazon cross training": "2026-12-18T10:19:01.656781+00:00",
   "puma unisex- accelerator duffel": "2026-11-27T13:46:11.165699+00:00",
@@ -3121,7 +3122,7 @@
  "last_group_at": "2026-12-19T10:03:56.088894+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T11:16:45.566237+00:00",
+ "last_post_at": "2026-12-19T11:31:43.632301+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4491,15 +4492,6 @@
    "url": "https://www.amazon.com/dp/B0DX79V91R"
   },
   {
-   "alt": [],
-   "id": "1005008704548378",
-   "not_before": "2026-12-19T11:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1219r-1005008704548378",
-   "store": "aliexpress",
-   "url": "https://www.aliexpress.com/item/1005008704548378.html"
-  },
-  {
    "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
@@ -5421,6 +5413,7 @@
   "ali-1005008660141760": "2026-11-22T17:02:02.015534+00:00",
   "ali-1005008660353405": "2026-12-13T11:30:57.028725+00:00",
   "ali-1005008678152252": "2026-11-22T20:45:46.294994+00:00",
+  "ali-1005008704548378": "2026-12-19T11:31:43.598372+00:00",
   "ali-1005008704761553": "2026-11-17T09:30:53.351970+00:00",
   "ali-1005008743381509": "2026-12-02T09:01:01.958346+00:00",
   "ali-1005008779230421": "2026-11-25T12:01:57.069555+00:00",
@@ -5843,8 +5836,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/fridge organizer",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -5856,17 +5849,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "fashion",
   "tech",
   "other",
   "other",
   "kitchen",
-  "kids"
+  "kids",
+  "kitchen"
  ],
  "recent_titles": [
-  "PUFFIT Long Puffer Jacket for Women Thickened Winter Down Coat with Pockets",
   "DIY Automatic Doll Machine Kids Coin Operated Play Game Mini Claw Catch Toys Crane Machines Music Doll for Christmas gifts",
   "Dickies Mens Original 874\u00ae Work Pants",
   "KERUI Keyless USB Charging Fingerprint Lock Smart Padlock Waterproof Door Lock 0.2sec Unlock Portable Anti-theft Padlock Zinc",
@@ -5877,7 +5869,8 @@
   "Nike Men's Club Fleece Joggers - Mens Sweatpants with Pockets",
   "Lenovo N3 Massage Device with Deep Muscle Relief, LED Touch Screen, Portable Design for Exercise and Relaxation, Relieve Sorenes",
   "Magnetic Pen Cup Holder Strong Magnet Fridge Locker Organizer Dry Erase Marker Storage Holder for Drill Office Home Whiteboard",
-  "Schylling NeeDoh Fuzz Ball Flower Power - Sensory Toy with a Velvet Texture and Soft Cloud Squish - Pattern You Can See and Feel - Ages 3 and Up - Color May Vary; One Per Pack"
+  "Schylling NeeDoh Fuzz Ball Flower Power - Sensory Toy with a Velvet Texture and Soft Cloud Squish - Pattern You Can See and Feel - Ages 3 and Up - Color May Vary; One Per Pack",
+  "Grey/Silver Pull Out Kitchen Faucet, Flexible Hot and Cold Water Kitchen Sink Mixer Faucet Deck Mounted with Stream Shower Mode"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
