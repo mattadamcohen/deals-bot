@@ -10,6 +10,7 @@
   "air dry clay kids": "2026-12-19T14:15:56.771234+00:00",
   "backpack": "2026-12-17T06:46:39.335270+00:00",
   "building blocks set": "2026-12-18T10:46:11.189152+00:00",
+  "car seat gap organizer": "2026-12-19T16:31:58.194096+00:00",
   "closet organizer": "2026-12-19T05:01:18.182775+00:00",
   "dash cam": "2026-12-17T20:31:28.279414+00:00",
   "desk organizer": "2026-12-18T16:01:29.548414+00:00",
@@ -18,7 +19,6 @@
   "fridge organizer": "2026-12-19T10:46:05.125131+00:00",
   "gaming headset": "2026-12-18T14:16:40.812475+00:00",
   "gaming keyboard mechanical": "2026-12-18T06:16:37.073269+00:00",
-  "gift set for men": "2026-12-15T15:15:53.164904+00:00",
   "glass food storage containers": "2026-12-16T20:15:58.941139+00:00",
   "handheld thermal printer": "2026-12-16T19:30:53.553097+00:00",
   "hiking backpack lightweight": "2026-12-18T19:31:28.842909+00:00",
@@ -51,8 +51,7 @@
   "vacuum storage bags": "2026-12-15T17:45:58.943677+00:00",
   "vegetable peeler": "2026-12-18T17:46:17.739411+00:00",
   "video doorbell": "2026-12-17T07:16:16.537975+00:00",
-  "wall clock modern": "2026-12-16T18:31:51.567535+00:00",
-  "wifi security camera outdoor": "2026-12-15T15:45:55.089358+00:00"
+  "wall clock modern": "2026-12-16T18:31:51.567535+00:00"
  },
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
@@ -213,7 +212,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 26
+  "2026-12-19": 27
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -756,6 +755,7 @@
   "car mirror radio multimedia": "2026-11-20T19:00:59.482341+00:00",
   "car scratch remover and": "2026-12-06T05:01:48.235410+00:00",
   "car seat gap filler": "2026-12-14T10:45:49.956278+00:00",
+  "car seat gap organizer": "2026-12-19T16:32:02.372171+00:00",
   "car seat headrest adjustable": "2026-11-28T14:44:01.005776+00:00",
   "car trunk storage bag": "2026-12-01T19:30:57.642329+00:00",
   "car vacuum cleaner pa": "2026-11-26T15:15:54.674647+00:00",
@@ -1740,7 +1740,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-03-18",
   "focus-men-s-brand-fashion-2026-12-03-21",
   "focus-men-s-brand-fashion-2026-12-04-11",
   "focus-men-s-brand-fashion-2026-12-04-12",
@@ -1799,7 +1798,8 @@
   "focus-men-s-brand-fashion-2026-12-18-18",
   "focus-men-s-brand-fashion-2026-12-18-21",
   "focus-men-s-brand-fashion-2026-12-19-11",
-  "focus-men-s-brand-fashion-2026-12-19-12"
+  "focus-men-s-brand-fashion-2026-12-19-12",
+  "focus-men-s-brand-fashion-2026-12-19-18"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3139,7 +3139,7 @@
  "last_group_at": "2026-12-19T10:03:56.088894+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T16:05:50.086841+00:00",
+ "last_post_at": "2026-12-19T16:32:02.371904+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4492,22 +4492,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-19-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-19-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-19-16",
@@ -4519,6 +4503,22 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-19-17",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-19-18",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-19-18",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5504,6 +5504,7 @@
   "ali-1005009880927454": "2026-12-19T06:46:23.133005+00:00",
   "ali-1005009888110787": "2026-12-14T12:31:42.664125+00:00",
   "ali-1005009888234857": "2026-12-03T12:46:39.624944+00:00",
+  "ali-1005009916227563": "2026-12-19T16:32:02.285961+00:00",
   "ali-1005009926440797": "2026-12-09T15:32:44.090831+00:00",
   "ali-1005009937260935": "2026-11-20T11:31:01.224284+00:00",
   "ali-1005009959986967": "2026-11-24T05:45:49.349217+00:00",
@@ -5850,10 +5851,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/air dry clay kids",
   "pick",
   "aliexpress/door draft stopper",
-  "pick"
+  "pick",
+  "aliexpress/car seat gap organizer"
  ],
  "recent_groups": [
   "beauty",
@@ -5864,17 +5865,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "other",
   "tech",
   "kids",
   "fashion",
   "home",
-  "other"
+  "other",
+  "fashion"
  ],
  "recent_titles": [
-  "Magnetic Pen Cup Holder Strong Magnet Fridge Locker Organizer Dry Erase Marker Storage Holder for Drill Office Home Whiteboard",
   "Schylling NeeDoh Fuzz Ball Flower Power - Sensory Toy with a Velvet Texture and Soft Cloud Squish - Pattern You Can See and Feel - Ages 3 and Up - Color May Vary; One Per Pack",
   "Grey/Silver Pull Out Kitchen Faucet, Flexible Hot and Cold Water Kitchen Sink Mixer Faucet Deck Mounted with Stream Shower Mode",
   "13-In-1 Precision Ratchet Screwdriver Set,Cross/Slotted/Plum Blossom Bits,CR-V Magnetic,Adjustable Dual-purpose Head",
@@ -5885,7 +5885,8 @@
   "12/24/36pcs Magic Air Dry Clay Set - Non-Toxic Modeling Fun for Kids & Gifts -includes Vibrant Colors and Deluxe Tool Kit",
   "Champion Men's Powerblend Pullover Hoodie",
   "50mm Door Bottom Seal Strip Self Adhesive Silicone Weather Stripping Soundproof Windproof Draft Stopper Gap Sealer Strip",
-  "L'OCCITANE Almond Favorites Gift Set, Travel Size Skincare Essentials"
+  "L'OCCITANE Almond Favorites Gift Set, Travel Size Skincare Essentials",
+  "2PCS Car Seat Gap Organizer Prevent Items from Falling between Seat Cushion And Backrest Auto Interior Accessories"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6218,7 +6219,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137094,
  "user_msgs": [
   {
