@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:33:37.688179+00:00",
+ "generated_at": "2026-12-19T16:53:24.613354+00:00",
  "telegram": {
   "subscribers": 658,
   "subs_history": [
@@ -111,7 +111,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1286,
+  "total": 1292,
   "by_day": [
    [
     "2026-11-14",
@@ -215,7 +215,7 @@
    ],
    [
     "2026-12-09",
-    36
+    35
    ],
    [
     "2026-12-10",
@@ -223,7 +223,7 @@
    ],
    [
     "2026-12-11",
-    40
+    39
    ],
    [
     "2026-12-12",
@@ -243,11 +243,11 @@
    ],
    [
     "2026-12-16",
-    50
+    48
    ],
    [
     "2026-12-17",
-    46
+    44
    ],
    [
     "2026-12-18",
@@ -255,21 +255,21 @@
    ],
    [
     "2026-12-19",
-    30
+    42
    ]
   ],
   "by_store": {
-   "aliexpress": 632,
-   "amazon": 616,
+   "amazon": 619,
+   "aliexpress": 635,
    "ksp": 38
   },
   "by_theme": {
-   "tech": 266,
-   "fashion": 249,
-   "other": 226,
+   "tech": 268,
+   "fashion": 251,
+   "other": 228,
    "home": 189,
-   "kids": 156,
-   "kitchen": 86,
+   "kids": 157,
+   "kitchen": 85,
    "sport": 41,
    "beauty": 37,
    "car": 36
@@ -279,18 +279,18 @@
  },
  "instagram": {
   "followers": 286,
-  "posts": 149
+  "posts": 150
  },
  "aliexpress": {
-  "items": 92,
-  "sales": 782.18,
-  "commission": 45.9,
+  "items": 93,
+  "sales": 819.79,
+  "commission": 48.53,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 22,
-   "Payment Completed": 70,
-   "Invalid": 2
+   "Buyer Confirmed Receipt": 24,
+   "Invalid": 2,
+   "Payment Completed": 69
   },
   "by_day": [
    [
@@ -415,9 +415,9 @@
    ],
    [
     "2026-12-19",
-    5,
-    26.49,
-    1.82
+    6,
+    64.1,
+    4.45
    ]
   ],
   "orders": [
@@ -465,13 +465,6 @@
    },
    {
     "date": "2026-11-27",
-    "status": "Payment Completed",
-    "sale": 2.99,
-    "commission": 0.2,
-    "title": "Tow Plug Tube Cap Protector Waterproof Trailer Hitch Cover D"
-   },
-   {
-    "date": "2026-11-27",
     "status": "Buyer Confirmed Receipt",
     "sale": 5.27,
     "commission": 0.05,
@@ -504,6 +497,13 @@
     "sale": 3.59,
     "commission": 0.03,
     "title": "5cm 5m/10m Gold Car Motorcycle Exhaust Wrap Pipe Header Heat"
+   },
+   {
+    "date": "2026-11-27",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 2.99,
+    "commission": 0.2,
+    "title": "Tow Plug Tube Cap Protector Waterproof Trailer Hitch Cover D"
    },
    {
     "date": "2026-11-27",
@@ -626,13 +626,6 @@
    },
    {
     "date": "2026-12-03",
-    "status": "Payment Completed",
-    "sale": 4.55,
-    "commission": 0.31,
-    "title": "Funny Frog Scale Math Toys for Children Early Education Inte"
-   },
-   {
-    "date": "2026-12-03",
     "status": "Buyer Confirmed Receipt",
     "sale": 2.84,
     "commission": 0.19,
@@ -651,6 +644,13 @@
     "sale": 3.18,
     "commission": 0.22,
     "title": "Car Scratch Remover Paint Care Tools Auto Swirl Remover Scra"
+   },
+   {
+    "date": "2026-12-03",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 4.55,
+    "commission": 0.31,
+    "title": "Funny Frog Scale Math Toys for Children Early Education Inte"
    },
    {
     "date": "2026-12-03",
@@ -1043,6 +1043,13 @@
     "sale": 3.41,
     "commission": 0.23,
     "title": "Essager Gravity Car Phone Holder Air Vent Clip Mount Mobile "
+   },
+   {
+    "date": "2026-12-19",
+    "status": "Payment Completed",
+    "sale": 37.61,
+    "commission": 2.63,
+    "title": "New 6.0 For Dyson V11 Replacement Lithium 25.2V Battery Abso"
    },
    {
     "date": "2026-12-19",
