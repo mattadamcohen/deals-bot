@@ -7,6 +7,7 @@
   "UGREEN": "2026-12-16T07:15:48.135665+00:00",
   "adhesive hooks": "2026-12-16T13:16:43.894356+00:00",
   "air dry clay kids": "2026-12-19T14:15:56.771234+00:00",
+  "aroma diffuser": "2026-12-19T20:31:18.568298+00:00",
   "backpack": "2026-12-17T06:46:39.335270+00:00",
   "building blocks set": "2026-12-18T10:46:11.189152+00:00",
   "car jump starter": "2026-12-19T19:15:56.845762+00:00",
@@ -218,7 +219,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 37
+  "2026-12-19": 38
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -762,6 +763,7 @@
   "canon ixy m": "2026-12-05T20:30:53.575554+00:00",
   "capacity acrylic organizer for": "2026-12-12T13:46:59.022450+00:00",
   "capacity clothes storage bag": "2026-11-22T15:32:30.042662+00:00",
+  "car electric air diffuser": "2026-12-19T20:31:22.972387+00:00",
   "car mirror radio multimedia": "2026-11-20T19:00:59.482341+00:00",
   "car scratch remover and": "2026-12-06T05:01:48.235410+00:00",
   "car seat gap filler": "2026-12-14T10:45:49.956278+00:00",
@@ -3163,7 +3165,7 @@
  "last_group_at": "2026-12-19T17:18:50.334864+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T20:16:39.579263+00:00",
+ "last_post_at": "2026-12-19T20:31:22.972074+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5409,6 +5411,7 @@
   "ali-1005008135475553": "2026-11-29T09:02:34.103579+00:00",
   "ali-1005008144807699": "2026-12-17T13:31:15.136478+00:00",
   "ali-1005008144823603": "2026-11-22T16:46:12.818000+00:00",
+  "ali-1005008144842594": "2026-12-19T20:31:22.945850+00:00",
   "ali-1005008158147569": "2026-12-12T11:30:59.690034+00:00",
   "ali-1005008159200887": "2026-12-02T17:46:56.141065+00:00",
   "ali-1005008175176270": "2026-12-03T09:01:00.538707+00:00",
@@ -5869,10 +5872,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/car jump starter",
   "pick",
   "aliexpress/shower head high pressure",
-  "pick"
+  "pick",
+  "aliexpress/aroma diffuser"
  ],
  "recent_groups": [
   "beauty",
@@ -5883,17 +5886,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "home",
   "fashion",
   "car",
   "fashion",
   "other",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "50mm Door Bottom Seal Strip Self Adhesive Silicone Weather Stripping Soundproof Windproof Draft Stopper Gap Sealer Strip",
   "L'OCCITANE Almond Favorites Gift Set, Travel Size Skincare Essentials",
   "2PCS Car Seat Gap Organizer Prevent Items from Falling between Seat Cushion And Backrest Auto Interior Accessories",
   "imarku Magnetic Knife Strip 16 Inch, Acacia Wood Wall Mount Knife Holder",
@@ -5904,7 +5906,8 @@
   "Emergency Battery Jump Cable Clamps With EC5 Plug Connector 12V Starting Device Jump Starter Alligator Clip For Car Trucks",
   "Mens Flannel Jacket Fleece Lined Plaid Shirt Winter Zip Up Hoodies",
   "5 Spray Filtered Shower Heads High Pressure Large Flow ABS Portable Shower Head with Stop Button Universal Bathroom Nozzle",
-  "for Eufy Doorbell Camera Mount, Anti-Theft Door Bell Kit for Eufy E340"
+  "for Eufy Doorbell Camera Mount, Anti-Theft Door Bell Kit for Eufy E340",
+  "Car Electric Air Diffuser Aroma Car Air Vent Humidifier Mist Aromatherapy Car Air Freshener For Removing Odors Car Accessories"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6237,7 +6240,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137100,
  "user_msgs": [
   {

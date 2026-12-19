@@ -1,32 +1,5 @@
 [
  {
-  "asin": "B0HBCGRHX9",
-  "title": "Nike Men's Club Fleece Joggers - Mens Sweatpants with Pockets",
-  "title_he": "מכנסי טרנינג לגברים עם כיסים של נייק גברים",
-  "price": "$44.99",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "40",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3004,
-  "image": "https://m.media-amazon.com/images/I/51OQVc-Yd7L._AC_SL1200_.jpg",
-  "variant": 271,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-19T09:31:08.710292+00:00"
- },
- {
   "asin": "B0B786QJZJ",
   "title": "Tommy Hilfiger Men's Ultra Loft Lightweight Packable Puffer Jacket (Standard and Big & Tall)",
   "title_he": "Tommy Hilfiger גברים אולטרה לופט קל משקל לאריזה",
@@ -1166,5 +1139,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-19T20:16:39.577597+00:00"
+ },
+ {
+  "asin": "ali-1005008144842594",
+  "title": "Car Electric Air Diffuser Aroma Car Air Vent Humidifier Mist Aromatherapy Car Air Freshener For Removing Odors Car Accessories",
+  "title_he": "Car Electric Air Diffuser Aroma Car Air Vent Humidifier Mist Aromatherapy Car Air Freshener For Removing Odors Car Accessories",
+  "price": "$10.40",
+  "was": "$21.85",
+  "discount": "52%",
+  "rating": "98.0%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 3073,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sce7683fc50fd416ea3d9dd291ca185ceM.jpg",
+  "variant": 647,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kjWZgBsy0S1a0hH8FiTyXRA38io7iNUpHQkm10VPElvS6rOEEPeDFJiLpIWctapKAHoeKSYtc7vtcALHfsNoNJSBzovy7wEK1XA4No4COXIKzE5eJqXmL7hq3nJoPQjOmvhNSL8GDw1H0eXWVfo14DvIzkJ7eJTqSHqs1HkTtk5gGYsybK8nurr9HL3DOujx7Rjrw5qHY8mQpMRZRuTPGgrfUxKjcyqtofCDSr4OTWtJaRSc1xLs39skhXH7RotV86UPAAT4q6L4Pqk1vjj10w1bfu3Q1TXtzVjutBgFO79fODQ6T0DCholuXywLZFTUnmee6BUy1T46EyEZHtAJ5tGHTnHw6p3Tf8b0kP6Jc1qPIMZ2WMT21xgGDy9WfV5AfOelGwTwYv5BJWXpj33Ajizld5LqelwseIFAdxz5A86alUEI8eAl50HOhhZhqjVHyXgy5OKlMdJHbHDyQozyNwNd6RpWoMtvaspt1IKRjLfIRZr1VhR6iadAKbGpZz4iai1GD6CoxNE3ZR2ZGKZ9Ydp8VgRW2gtUJorhCaGLBxwcOcpM5iUlf4LMhrdWmcPOO4pU2FuhcY9ZXQ7PAPKem2gmx7k7tHhChc7hNC0V7O0bu78GAVSskEmsrVE1cSBgD4XYpGC3tinV9aupQrq9j3DLEDdzsiHsCDQAEg6uY20q1qkbetcGvh2JbGKQIdB6KDeXcKhr5Y2pi",
+  "sold": "1,000",
+  "album_ids": [
+   3073,
+   3074
+  ],
+  "coupon": "",
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/2674875238/p/1/e/6/t/10301/1100217003652.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/aroma diffuser",
+  "category_en": "Home decor",
+  "category_he": "עיצוב הבית",
+  "posted_at": "2026-12-19T20:31:22.969889+00:00"
  }
 ]
