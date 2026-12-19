@@ -10,10 +10,10 @@
   "air dry clay kids": "2026-12-19T14:15:56.771234+00:00",
   "backpack": "2026-12-17T06:46:39.335270+00:00",
   "building blocks set": "2026-12-18T10:46:11.189152+00:00",
-  "car vacuum cleaner": "2026-12-15T14:16:23.277233+00:00",
   "closet organizer": "2026-12-19T05:01:18.182775+00:00",
   "dash cam": "2026-12-17T20:31:28.279414+00:00",
   "desk organizer": "2026-12-18T16:01:29.548414+00:00",
+  "door draft stopper": "2026-12-19T15:01:02.263177+00:00",
   "drawer organizer": "2026-12-16T15:31:30.265868+00:00",
   "fridge organizer": "2026-12-19T10:46:05.125131+00:00",
   "gaming headset": "2026-12-18T14:16:40.812475+00:00",
@@ -211,7 +211,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 24
+  "2026-12-19": 25
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -892,6 +892,7 @@
   "diy squishy making kit": "2026-12-05T17:45:50.794601+00:00",
   "dkny pants": "2026-12-04T11:31:01.987757+00:00",
   "dodot baby dry": "2026-11-28T14:43:04.654254+00:00",
+  "door bottom seal strip": "2026-12-19T15:01:06.043303+00:00",
   "dotwise psi portable outdoor": "2026-11-24T15:01:21.189409+00:00",
   "dream pairs chelsea ankle": "2026-12-15T13:16:56.578048+00:00",
   "dream pairs knee high": "2026-12-15T13:16:56.614689+00:00",
@@ -3133,7 +3134,7 @@
  "last_group_at": "2026-12-19T10:03:56.088894+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T14:46:49.001778+00:00",
+ "last_post_at": "2026-12-19T15:01:06.042975+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4516,6 +4517,14 @@
    "sid": "focus-kitchen-and-home-2026-12-19-16",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-19-17",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5748,6 +5757,7 @@
   "ali-1005013221749099": "2026-11-27T18:00:56.959728+00:00",
   "ali-1005013255405462": "2026-12-17T15:01:09.726679+00:00",
   "ali-1005013255479273": "2026-12-18T05:01:33.283111+00:00",
+  "ali-1005013255533109": "2026-12-19T15:01:05.994350+00:00",
   "ali-1005013255675231": "2026-11-18T15:01:02.388792+00:00",
   "ali-1005013261781803": "2026-11-21T18:00:54.788125+00:00",
   "ali-1005013263515383": "2026-12-03T11:30:58.119948+00:00",
@@ -5844,9 +5854,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/air dry clay kids",
-  "pick"
+  "pick",
+  "aliexpress/door draft stopper"
  ],
  "recent_groups": [
   "beauty",
@@ -5857,17 +5867,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "kitchen",
   "home",
   "fashion",
   "tech",
   "other",
   "tech",
   "kids",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "Nike Men's Club Fleece Joggers - Mens Sweatpants with Pockets",
   "Lenovo N3 Massage Device with Deep Muscle Relief, LED Touch Screen, Portable Design for Exercise and Relaxation, Relieve Sorenes",
   "Magnetic Pen Cup Holder Strong Magnet Fridge Locker Organizer Dry Erase Marker Storage Holder for Drill Office Home Whiteboard",
   "Schylling NeeDoh Fuzz Ball Flower Power - Sensory Toy with a Velvet Texture and Soft Cloud Squish - Pattern You Can See and Feel - Ages 3 and Up - Color May Vary; One Per Pack",
@@ -5878,7 +5887,8 @@
   "Under Armour Men's Armour Fleece Joggers",
   "8BitDo - New Ultimate 2C Wireless Gaming Controller for PC, Windows 10, 11, Steam Deck, Raspberry Pi, Android",
   "12/24/36pcs Magic Air Dry Clay Set - Non-Toxic Modeling Fun for Kids & Gifts -includes Vibrant Colors and Deluxe Tool Kit",
-  "Champion Men's Powerblend Pullover Hoodie"
+  "Champion Men's Powerblend Pullover Hoodie",
+  "50mm Door Bottom Seal Strip Self Adhesive Silicone Weather Stripping Soundproof Windproof Draft Stopper Gap Sealer Strip"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6211,7 +6221,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137092,
  "user_msgs": [
   {
