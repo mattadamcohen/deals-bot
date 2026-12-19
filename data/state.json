@@ -218,7 +218,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 36
+  "2026-12-19": 37
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -572,6 +572,7 @@
   "B0HJLJ87KD": "2026-11-21T19:01:12.081604+00:00",
   "B0HJWL12G4": "2026-11-26T18:01:37.306192+00:00",
   "B0HK3MVMMF": "2026-12-16T05:24:46.104133+00:00",
+  "B0HKF4RW54": "2026-12-19T20:16:39.579705+00:00",
   "B0HKFYK29C": "2026-12-06T14:01:15.067621+00:00",
   "B0HKKWS293": "2026-12-18T15:46:23.482202+00:00",
   "B0HKM81MMZ": "2026-12-07T05:31:56.115485+00:00",
@@ -979,6 +980,7 @@
   "foldable sofa baby seat": "2026-12-05T19:30:55.094625+00:00",
   "food scale with nutritional": "2026-12-18T05:31:15.768940+00:00",
   "for dji neo drone": "2026-11-30T17:30:55.420424+00:00",
+  "for eufy doorbell camera": "2026-12-19T20:16:39.579710+00:00",
   "for tineco floor one": "2026-11-29T13:30:51.966425+00:00",
   "fossil minimalist quartz stainless": "2026-12-07T16:05:40.739127+00:00",
   "fossil wallet": "2026-12-15T15:31:43.006244+00:00",
@@ -3161,7 +3163,7 @@
  "last_group_at": "2026-12-19T17:18:50.334864+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T20:01:14.044546+00:00",
+ "last_post_at": "2026-12-19T20:16:39.579263+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4505,22 +4507,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-19-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-19-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-19-21",
@@ -4532,6 +4518,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-19-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-19-22",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5100,6 +5094,7 @@
   "B0GWH4P77C": "2026-12-08T20:31:56.205815+00:00",
   "B0GWRR3V9R": "2026-12-05T17:01:05.913081+00:00",
   "B0GX7SGSRG": "2026-12-14T05:01:44.311874+00:00",
+  "B0GX9M2PWP": "2026-12-19T20:16:39.537215+00:00",
   "B0GYRPLKQ9": "2026-11-22T09:45:59.050772+00:00",
   "B0GYXS1BPX": "2026-12-10T16:47:52.565029+00:00",
   "B0GYZ6JR5P": "2026-12-12T17:19:00.214627+00:00",
@@ -5874,10 +5869,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/car jump starter",
   "pick",
-  "aliexpress/shower head high pressure"
+  "aliexpress/shower head high pressure",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5888,17 +5883,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "kitchen",
   "tech",
   "fashion",
   "home",
   "fashion",
   "car",
   "fashion",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "Champion Men's Powerblend Pullover Hoodie",
   "50mm Door Bottom Seal Strip Self Adhesive Silicone Weather Stripping Soundproof Windproof Draft Stopper Gap Sealer Strip",
   "L'OCCITANE Almond Favorites Gift Set, Travel Size Skincare Essentials",
   "2PCS Car Seat Gap Organizer Prevent Items from Falling between Seat Cushion And Backrest Auto Interior Accessories",
@@ -5909,7 +5903,8 @@
   "Champion Men's Graphic Short Sleeve T-Shirt",
   "Emergency Battery Jump Cable Clamps With EC5 Plug Connector 12V Starting Device Jump Starter Alligator Clip For Car Trucks",
   "Mens Flannel Jacket Fleece Lined Plaid Shirt Winter Zip Up Hoodies",
-  "5 Spray Filtered Shower Heads High Pressure Large Flow ABS Portable Shower Head with Stop Button Universal Bathroom Nozzle"
+  "5 Spray Filtered Shower Heads High Pressure Large Flow ABS Portable Shower Head with Stop Button Universal Bathroom Nozzle",
+  "for Eufy Doorbell Camera Mount, Anti-Theft Door Bell Kit for Eufy E340"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6242,7 +6237,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137100,
  "user_msgs": [
   {
