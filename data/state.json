@@ -204,7 +204,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 11
+  "2026-12-19": 12
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -529,6 +529,7 @@
   "B0H9V5XVRN": "2026-12-06T06:39:06.530267+00:00",
   "B0H9VMB3HP": "2026-11-27T09:49:12.053517+00:00",
   "B0H9X49XZB": "2026-12-08T13:46:01.692157+00:00",
+  "B0HBCXLXTY": "2026-12-19T09:31:08.713116+00:00",
   "B0HBKBNXMM": "2026-12-16T19:46:21.377647+00:00",
   "B0HBW3N3S9": "2026-11-22T15:19:53.179665+00:00",
   "B0HBWQL5B4": "2026-12-08T18:46:22.060178+00:00",
@@ -1282,6 +1283,7 @@
   "niimbot b portable thermal": "2026-12-09T13:15:57.621356+00:00",
   "niimbot b thermal printer": "2026-11-20T15:31:03.473352+00:00",
   "nike all day micro": "2026-12-14T05:01:44.311864+00:00",
+  "nike club fleece joggers": "2026-12-19T09:31:08.713123+00:00",
   "nike nike pegasus gore-tex": "2026-12-12T14:06:18.052086+00:00",
   "nike sb heritage vulc": "2026-12-14T05:01:44.265603+00:00",
   "nike sportswear club pullover": "2026-12-08T10:01:30.523701+00:00",
@@ -3113,7 +3115,7 @@
  "last_group_at": "2026-12-18T17:19:21.703899+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T09:16:05.989655+00:00",
+ "last_post_at": "2026-12-19T09:31:08.712660+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4439,15 +4441,6 @@
   },
   {
    "alt": [],
-   "id": "B0HBCGRHX9",
-   "not_before": "2026-12-19T09:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1219x-B0HBCGRHX9",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0HBCGRHX9"
-  },
-  {
-   "alt": [],
    "id": "B0HL8N82H6",
    "not_before": "2026-12-19T19:30:00+00:00",
    "over_cap_ok": true,
@@ -4511,14 +4504,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-19-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-19-11",
@@ -4538,6 +4523,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-19-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-19-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5131,6 +5124,7 @@
   "B0H9VKQLBT": "2026-12-13T18:31:03.009143+00:00",
   "B0H9XMRTKL": "2026-11-26T08:01:24.180465+00:00",
   "B0HB4ZPDF4": "2026-12-02T18:46:20.724172+00:00",
+  "B0HBCGRHX9": "2026-12-19T09:31:08.679511+00:00",
   "B0HBWCCJDN": "2026-12-08T18:46:22.021175+00:00",
   "B0HCYX8QBJ": "2026-11-17T17:01:01.934936+00:00",
   "B0HDB89F7C": "2026-12-18T13:46:09.249132+00:00",
@@ -5853,10 +5847,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/kids night light",
   "pick",
-  "aliexpress/portable monitor"
+  "aliexpress/portable monitor",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5867,17 +5861,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "fashion",
   "tech",
   "fashion",
   "home",
   "fashion",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "TP-Link TL-SG108-M2, 8 Port Multi-Gigabit Unmanaged Ethernet Switch",
   "Multi\u2011Layer Space\u2011Saving Metal Clothes Hanger with Non\u2011Slip Foam Pads Closet Storage Organizer for Coats Sweaters Suits",
   "Skechers Men's Summits High Range Slip-in",
   "Digital Children Camera Photography Instant Print Photo 1080P HD Video Recorder Mini Thermal Printer Educational Birthday Gifts",
@@ -5888,7 +5881,8 @@
   "Wrangler Men's Quilted Lined Jacket with Sherpa Hood",
   "Remote Control Astronaut Galaxy Projector Night Light 360\u00b0 Rotatable Nebula Star Lamp for Kids Bedroom Party Ceiling Decor",
   "Apexshift Men's Winter Jacket Warm Fleece Coat Parka",
-  "Baby White Noise Machine Portable Sleep Sound Machine 10 Soothing Sounds Volume Adjustable Rechargeable USB Baby Sleep Aid"
+  "Baby White Noise Machine Portable Sleep Sound Machine 10 Soothing Sounds Volume Adjustable Rechargeable USB Baby Sleep Aid",
+  "Nike Men's Club Fleece Joggers - Mens Sweatpants with Pockets"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6221,7 +6215,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137091,
  "user_msgs": [
   {
