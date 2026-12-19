@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B077R9RBGG",
-  "title": "Bose SoundTrue Ultra in-ear headphones - Apple devices, Frost (Renewed)",
-  "title_he": "Bose אוזניות SoundTrue Ultra בתוך האוזן",
-  "price": "$59.99",
-  "was": "",
-  "discount": "",
-  "rating": "4.2",
-  "reviews": "160",
-  "rank": 0,
-  "source": "group",
-  "message_id": 2951,
-  "image": "https://m.media-amazon.com/images/I/61OoMz+ZqYL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B077R9RBGG?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   2950,
-   2951,
-   2952
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/229877fa-68fa-494e-9d28-4888698ebc7a.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Audio",
-  "category_he": "3 אוזניות ורמקולים של מותגים",
-  "posted_at": "2026-12-18T17:19:21.661940+00:00"
- },
- {
   "asin": "B0DVH82565",
   "title": "JBL Tune 520C USB-C - Wired On-Ear Headphones - White",
   "title_he": "JBL כוונון 520C USB-C",
@@ -1172,5 +1141,35 @@
   "category_en": "Kitchen storage",
   "category_he": "אחסון למטבח",
   "posted_at": "2026-12-19T10:46:08.568733+00:00"
+ },
+ {
+  "asin": "B0DR3JPPTX",
+  "title": "Schylling NeeDoh Fuzz Ball Flower Power - Sensory Toy with a Velvet Texture and Soft Cloud Squish - Pattern You Can See and Feel - Ages 3 and Up - Color May Vary; One Per Pack",
+  "title_he": "Schylling NeeDoh Fuzz Ball Flower Power - Sensory Toy with a Velvet Texture and Soft Cloud Squish - Pattern You Can See and Feel - Ages…",
+  "price": "$9.99",
+  "was": "$30.99",
+  "discount": "68%",
+  "rating": "4.5",
+  "reviews": "741",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3010,
+  "image": "https://m.media-amazon.com/images/I/71jIBzi8etL._AC_SL1500_.jpg",
+  "variant": 205,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3010,
+   3011
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/b09aab96-ff48-4e6f-8c62-dc01e39c093e/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-19T11:16:45.564301+00:00"
  }
 ]

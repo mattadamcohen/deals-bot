@@ -205,7 +205,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 15
+  "2026-12-19": 16
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -390,6 +390,7 @@
   "B0F495VFT8": "2026-11-23T14:05:33.168623+00:00",
   "B0F4KVRVZC": "2026-11-30T09:01:02.054850+00:00",
   "B0F59CYVPV": "2026-11-27T07:01:19.516001+00:00",
+  "B0F5SMW4L8": "2026-12-19T11:16:45.566660+00:00",
   "B0F7QRFKZ7": "2026-12-18T11:16:36.181377+00:00",
   "B0F864161X": "2026-12-11T07:30:59.126407+00:00",
   "B0F99PXPH6": "2026-11-26T18:33:59.350514+00:00",
@@ -1435,6 +1436,7 @@
   "sandisk tb extreme portable": "2026-11-28T14:31:39.099629+00:00",
   "scentsicles winter fir scented": "2026-11-23T14:05:33.168625+00:00",
   "schylling nee doh soft": "2026-11-28T16:31:08.179290+00:00",
+  "schylling needoh fuzz ball": "2026-12-19T11:16:45.566665+00:00",
   "schylling needoh nice cube": "2026-11-23T17:02:27.404089+00:00",
   "scodi flannel shirt jacket": "2026-11-24T09:19:41.368323+00:00",
   "screenless pocket digital camera": "2026-11-30T16:30:56.372652+00:00",
@@ -3119,7 +3121,7 @@
  "last_group_at": "2026-12-19T10:03:56.088894+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T10:46:08.571023+00:00",
+ "last_post_at": "2026-12-19T11:16:45.566237+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4499,22 +4501,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-19-10",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-19-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-19-12",
@@ -4526,6 +4512,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-19-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-19-13",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4932,6 +4926,7 @@
   "B0DP542W7G": "2026-12-01T08:15:54.872830+00:00",
   "B0DPJJW76X": "2026-12-04T05:46:10.230735+00:00",
   "B0DQ8K2XH5": "2026-12-14T13:46:20.735957+00:00",
+  "B0DR3JPPTX": "2026-12-19T11:16:45.544382+00:00",
   "B0DR9PMK1W": "2026-12-16T06:47:09.300539+00:00",
   "B0DRMGTXYW": "2026-12-10T06:31:19.539036+00:00",
   "B0DSJYWF1N": "2026-12-08T06:05:55.412786+00:00",
@@ -5847,10 +5842,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/portable monitor",
   "pick",
   "pick",
-  "aliexpress/fridge organizer"
+  "aliexpress/fridge organizer",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5861,17 +5856,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "home",
   "fashion",
   "tech",
   "other",
   "other",
-  "kitchen"
+  "kitchen",
+  "kids"
  ],
  "recent_titles": [
-  "Digital Children Camera Photography Instant Print Photo 1080P HD Video Recorder Mini Thermal Printer Educational Birthday Gifts",
   "PUFFIT Long Puffer Jacket for Women Thickened Winter Down Coat with Pockets",
   "DIY Automatic Doll Machine Kids Coin Operated Play Game Mini Claw Catch Toys Crane Machines Music Doll for Christmas gifts",
   "Dickies Mens Original 874\u00ae Work Pants",
@@ -5882,7 +5876,8 @@
   "Baby White Noise Machine Portable Sleep Sound Machine 10 Soothing Sounds Volume Adjustable Rechargeable USB Baby Sleep Aid",
   "Nike Men's Club Fleece Joggers - Mens Sweatpants with Pockets",
   "Lenovo N3 Massage Device with Deep Muscle Relief, LED Touch Screen, Portable Design for Exercise and Relaxation, Relieve Sorenes",
-  "Magnetic Pen Cup Holder Strong Magnet Fridge Locker Organizer Dry Erase Marker Storage Holder for Drill Office Home Whiteboard"
+  "Magnetic Pen Cup Holder Strong Magnet Fridge Locker Organizer Dry Erase Marker Storage Holder for Drill Office Home Whiteboard",
+  "Schylling NeeDoh Fuzz Ball Flower Power - Sensory Toy with a Velvet Texture and Soft Cloud Squish - Pattern You Can See and Feel - Ages 3 and Up - Color May Vary; One Per Pack"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6215,7 +6210,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137092,
  "user_msgs": [
   {
