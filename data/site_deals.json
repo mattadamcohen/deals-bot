@@ -1,5 +1,28 @@
 [
 {
+"id": "B0D6YZZSXM",
+"store": "amazon",
+"theme": "fashion",
+"title_he": "מעיל פוך חורף מעובה PUFFIT ארוך לנשים עם כיסים",
+"title_en": "PUFFIT Long Puffer Jacket for Women Thickened Winter Down Coat with Pockets",
+"price": "$57.79",
+"was": "$67.95",
+"discount": "15%",
+"rating": "4.5",
+"reviews": "1,480",
+"sold": "",
+"pop": 1480.0,
+"img": "https://m.media-amazon.com/images/I/51jPcbkxtDL._AC_SL1500_.jpg",
+"link": "https://www.amazon.com/dp/B0D6YZZSXM?tag=ilamazondeals-20",
+"posted_at": "2026-12-19T06:31:09.866985+00:00",
+"il": false,
+"msg": [
+2982,
+2982,
+2983
+]
+},
+{
 "id": "B0GXT9CXT1",
 "store": "amazon",
 "theme": "other",
@@ -85,29 +108,6 @@
 "il": false,
 "msg": [
 2975
-]
-},
-{
-"id": "B08ZHZL5Q7",
-"store": "amazon",
-"theme": "other",
-"title_he": "TP-Link TL-SG108-M2, 8 יציאות Multi-Gigabit Ethernet Switch Unmanaged",
-"title_en": "TP-Link TL-SG108-M2, 8 Port Multi-Gigabit Unmanaged Ethernet Switch",
-"price": "$66.84",
-"was": "",
-"discount": "",
-"rating": "4.6",
-"reviews": "989",
-"sold": "",
-"pop": 989.0,
-"img": "https://m.media-amazon.com/images/I/511vrDqiGPL._AC_SL1500_.jpg",
-"link": "https://www.amazon.com/dp/B08ZHZL5Q7?tag=ilamazondeals-20",
-"posted_at": "2026-12-18T20:47:40.855683+00:00",
-"il": false,
-"msg": [
-2973,
-2973,
-2974
 ]
 },
 {
