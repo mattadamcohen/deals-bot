@@ -40,6 +40,7 @@
   "portable monitor": "2026-12-19T09:15:59.597322+00:00",
   "precision screwdriver set": "2026-12-19T12:31:35.892635+00:00",
   "rc climbing lizard toy": "2026-12-16T06:31:06.401787+00:00",
+  "retro handheld game console": "2026-12-19T13:16:32.493598+00:00",
   "smart door lock fingerprint": "2026-12-19T07:31:36.969531+00:00",
   "smart watch": "2026-12-16T05:45:46.955403+00:00",
   "storage organizer": "2026-12-18T05:01:28.652449+00:00",
@@ -208,7 +209,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 19
+  "2026-12-19": 20
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -976,6 +977,7 @@
   "g thumb camera": "2026-12-04T12:01:00.433572+00:00",
   "gaiatop usb desktop fan": "2026-12-17T16:46:05.092936+00:00",
   "gamepad wireless gaming controller": "2026-11-30T17:46:41.948301+00:00",
+  "games handheld game players": "2026-12-19T13:16:36.546318+00:00",
   "gamesir nova lite wireless": "2026-12-11T07:05:45.752137+00:00",
   "garmin quick release bracelet": "2026-12-13T14:46:33.771497+00:00",
   "garmin quickfit watch band": "2026-12-11T10:04:10.030524+00:00",
@@ -3126,7 +3128,7 @@
  "last_group_at": "2026-12-19T10:03:56.088894+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T13:01:28.531997+00:00",
+ "last_post_at": "2026-12-19T13:16:36.546003+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4499,7 +4501,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-19-13",
+   "sid": "focus-brand-fashion-2026-12-19-14",
    "store": "amazon_focus",
    "url": "focus"
   },
@@ -4507,17 +4509,17 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-19-14",
+   "sid": "focus-brand-fashion-2026-12-19-15",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "coupon",
+   "id": "Brand tech",
    "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-19-14",
-   "store": "ali_coupon",
-   "url": "coupon"
+   "sid": "focus-brand-tech-2026-12-19-15",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5506,6 +5508,7 @@
   "ali-1005009984118747": "2026-11-23T10:01:23.227151+00:00",
   "ali-1005010037325307": "2026-11-22T13:15:44.525647+00:00",
   "ali-1005010041961832": "2026-11-20T11:00:57.309222+00:00",
+  "ali-1005010044119234": "2026-12-19T13:16:36.476227+00:00",
   "ali-1005010044157341": "2026-11-22T18:30:59.017288+00:00",
   "ali-1005010044245184": "2026-12-02T13:46:28.537999+00:00",
   "ali-1005010064173908": "2026-11-22T05:31:18.289285+00:00",
@@ -5841,9 +5844,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/precision screwdriver set",
-  "pick"
+  "pick",
+  "aliexpress/retro handheld game console"
  ],
  "recent_groups": [
   "beauty",
@@ -5854,17 +5857,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "other",
   "kitchen",
   "kids",
   "kitchen",
   "home",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "KERUI Keyless USB Charging Fingerprint Lock Smart Padlock Waterproof Door Lock 0.2sec Unlock Portable Anti-theft Padlock Zinc",
   "Wrangler Men's Quilted Lined Jacket with Sherpa Hood",
   "Remote Control Astronaut Galaxy Projector Night Light 360\u00b0 Rotatable Nebula Star Lamp for Kids Bedroom Party Ceiling Decor",
   "Apexshift Men's Winter Jacket Warm Fleece Coat Parka",
@@ -5875,7 +5877,8 @@
   "Schylling NeeDoh Fuzz Ball Flower Power - Sensory Toy with a Velvet Texture and Soft Cloud Squish - Pattern You Can See and Feel - Ages 3 and Up - Color May Vary; One Per Pack",
   "Grey/Silver Pull Out Kitchen Faucet, Flexible Hot and Cold Water Kitchen Sink Mixer Faucet Deck Mounted with Stream Shower Mode",
   "13-In-1 Precision Ratchet Screwdriver Set,Cross/Slotted/Plum Blossom Bits,CR-V Magnetic,Adjustable Dual-purpose Head",
-  "Columbia Women's Kruser Ridge III Softshell Jacket"
+  "Columbia Women's Kruser Ridge III Softshell Jacket",
+  "Games Handheld Game Players Portable Retro Video Console Boy 8 Bit 3.0 Inch Color LCD Screen Games"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6208,7 +6211,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137092,
  "user_msgs": [
   {
