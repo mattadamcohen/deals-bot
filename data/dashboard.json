@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T16:53:24.613354+00:00",
+ "generated_at": "2026-12-19T20:24:39.621698+00:00",
  "telegram": {
-  "subscribers": 658,
+  "subscribers": 662,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -77,7 +77,7 @@
    },
    {
     "date": "2026-12-19",
-    "subs": 658
+    "subs": 662
    }
   ],
   "giveaway_entries": 12,
@@ -111,7 +111,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1292,
+  "total": 1303,
   "by_day": [
    [
     "2026-11-14",
@@ -247,50 +247,50 @@
    ],
    [
     "2026-12-17",
-    44
+    43
    ],
    [
     "2026-12-18",
-    53
+    50
    ],
    [
     "2026-12-19",
-    42
+    57
    ]
   ],
   "by_store": {
-   "amazon": 619,
-   "aliexpress": 635,
+   "amazon": 626,
+   "aliexpress": 639,
    "ksp": 38
   },
   "by_theme": {
-   "tech": 268,
-   "fashion": 251,
-   "other": 228,
-   "home": 189,
+   "tech": 273,
+   "fashion": 254,
+   "other": 229,
+   "home": 190,
    "kids": 157,
    "kitchen": 85,
    "sport": 41,
-   "beauty": 37,
-   "car": 36
+   "car": 37,
+   "beauty": 37
   },
   "ships_from_israel": 20,
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 286,
-  "posts": 150
+  "followers": 287,
+  "posts": 152
  },
  "aliexpress": {
-  "items": 93,
-  "sales": 819.79,
-  "commission": 48.53,
+  "items": 97,
+  "sales": 857.37,
+  "commission": 51.14,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 24,
    "Invalid": 2,
-   "Payment Completed": 69
+   "Payment Completed": 73
   },
   "by_day": [
    [
@@ -415,9 +415,9 @@
    ],
    [
     "2026-12-19",
-    6,
-    64.1,
-    4.45
+    10,
+    101.68,
+    7.06
    ]
   ],
   "orders": [
@@ -1043,6 +1043,34 @@
     "sale": 3.41,
     "commission": 0.23,
     "title": "Essager Gravity Car Phone Holder Air Vent Clip Mount Mobile "
+   },
+   {
+    "date": "2026-12-19",
+    "status": "Payment Completed",
+    "sale": 3.66,
+    "commission": 0.25,
+    "title": "USB Charging Cable for RC Car Battery, SM 2.0 Connector 2P/3"
+   },
+   {
+    "date": "2026-12-19",
+    "status": "Payment Completed",
+    "sale": 2.05,
+    "commission": 0.14,
+    "title": "Anime Movie Superhero Scalable Toothbrush Cute Spider Lens F"
+   },
+   {
+    "date": "2026-12-19",
+    "status": "Payment Completed",
+    "sale": 27.92,
+    "commission": 1.95,
+    "title": "Black Nickel Bathroom Basin Faucet 304 Stainless Steel Hot C"
+   },
+   {
+    "date": "2026-12-19",
+    "status": "Payment Completed",
+    "sale": 3.95,
+    "commission": 0.27,
+    "title": "Frameless Iridescent Professional Cycling Sports Sunglasses,"
    },
    {
     "date": "2026-12-19",
