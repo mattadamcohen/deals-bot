@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0GXT9CXT1",
-  "title": "Acer A640 4K Webcam with AI Noise Canceling Mic for Streaming Meetings",
-  "title_he": "מצלמת אינטרנט Acer A640 4K עם מיקרופון לביטול רעשים בינה מלאכותית לסטרימינג של פגישות",
-  "price": "$39.98",
-  "was": "$49.99",
-  "discount": "20%",
-  "rating": "4.5",
-  "reviews": "891",
-  "rank": "",
-  "source": "campaign",
-  "message_id": 2979,
-  "image": "https://m.media-amazon.com/images/I/61uLRnPVjPL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0GXT9CXT1?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2NP3TJL2UDXS0&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2NP3TJL2UDXS0_1797236714909",
-  "sold": "",
-  "album_ids": [
-   2980,
-   2981
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "",
-  "category_en": "",
-  "category_he": "",
-  "posted_at": "2026-12-19T06:01:32.041966+00:00"
- },
- {
   "asin": "B0D6YZZSXM",
   "title": "PUFFIT Long Puffer Jacket for Women Thickened Winter Down Coat with Pockets",
   "title_he": "מעיל פוך חורף מעובה PUFFIT ארוך לנשים עם כיסים",
@@ -1168,5 +1138,35 @@
   "category_en": "Car accessories",
   "category_he": "אביזרים לרכב",
   "posted_at": "2026-12-19T16:32:02.369918+00:00"
+ },
+ {
+  "asin": "B0GQ4GPC6M",
+  "title": "imarku Magnetic Knife Strip 16 Inch, Acacia Wood Wall Mount Knife Holder",
+  "title_he": "imarku רצועת סכינים מגנטית 16 אינץ', מחזיק סכין לקיר מעץ שיטה",
+  "price": "$39.99",
+  "was": "",
+  "discount": "5%",
+  "rating": "4.6",
+  "reviews": "106",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3044,
+  "image": "https://m.media-amazon.com/images/I/61oMXu0A6RL._AC_SL1254_.jpg",
+  "variant": 235,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3044,
+   3045
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/09f32d50-8538-4e72-b750-81558bb6a7cf.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-19T16:46:20.169568+00:00"
  }
 ]

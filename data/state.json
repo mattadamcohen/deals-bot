@@ -212,7 +212,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 27
+  "2026-12-19": 28
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -494,7 +494,7 @@
   "B0GWRSTNMJ": "2026-11-24T05:31:38.805664+00:00",
   "B0GWRWC9YH": "2026-12-03T11:16:24.965123+00:00",
   "B0GX2WYTJL": "2026-11-22T17:16:16.095589+00:00",
-  "B0GXB6LLJQ": "2026-12-12T20:31:23.343727+00:00",
+  "B0GXB6LLJQ": "2026-12-19T16:46:20.172775+00:00",
   "B0GXN8NPQX": "2026-12-08T18:31:39.124784+00:00",
   "B0GXW2PZR8": "2026-12-06T18:15:55.406833+00:00",
   "B0GXX9VHRJ": "2026-12-09T20:16:36.889637+00:00",
@@ -1055,7 +1055,7 @@
   "ikape carrying bag": "2026-11-23T15:15:56.037110+00:00",
   "ikape v impact espresso": "2026-11-22T05:31:18.328577+00:00",
   "imarku magnetic knife holder": "2026-12-14T05:31:21.222348+00:00",
-  "imarku magnetic knife strip": "2026-12-12T20:31:23.343734+00:00",
+  "imarku magnetic knife strip": "2026-12-19T16:46:20.172782+00:00",
   "imarku non stick frying": "2026-12-15T16:47:16.079370+00:00",
   "imarku rolling knife sharpener": "2026-12-02T09:32:02.251374+00:00",
   "in precision screwdriver set": "2026-12-01T11:15:59.977549+00:00",
@@ -3139,7 +3139,7 @@
  "last_group_at": "2026-12-19T10:03:56.088894+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T16:32:02.371904+00:00",
+ "last_post_at": "2026-12-19T16:46:20.172197+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4492,14 +4492,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-19-16",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-19-17",
@@ -5064,7 +5056,7 @@
   "B0GNS9FK8K": "2026-12-16T19:46:21.342719+00:00",
   "B0GP9T37P2": "2026-12-16T11:16:37.240395+00:00",
   "B0GQ4GHF2M": "2026-12-12T20:31:23.296458+00:00",
-  "B0GQ4GPC6M": "2026-12-09T16:46:29.550839+00:00",
+  "B0GQ4GPC6M": "2026-12-19T16:46:20.145386+00:00",
   "B0GQH2QVG7": "2026-12-06T18:15:55.347405+00:00",
   "B0GQVL33CS": "2026-12-12T10:31:57.914336+00:00",
   "B0GQZFCYVY": "2026-12-11T16:16:37.762598+00:00",
@@ -5851,10 +5843,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/door draft stopper",
   "pick",
-  "aliexpress/car seat gap organizer"
+  "aliexpress/car seat gap organizer",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5865,17 +5857,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "tech",
   "kids",
   "fashion",
   "home",
   "other",
-  "fashion"
+  "fashion",
+  "kitchen"
  ],
  "recent_titles": [
-  "Schylling NeeDoh Fuzz Ball Flower Power - Sensory Toy with a Velvet Texture and Soft Cloud Squish - Pattern You Can See and Feel - Ages 3 and Up - Color May Vary; One Per Pack",
   "Grey/Silver Pull Out Kitchen Faucet, Flexible Hot and Cold Water Kitchen Sink Mixer Faucet Deck Mounted with Stream Shower Mode",
   "13-In-1 Precision Ratchet Screwdriver Set,Cross/Slotted/Plum Blossom Bits,CR-V Magnetic,Adjustable Dual-purpose Head",
   "Columbia Women's Kruser Ridge III Softshell Jacket",
@@ -5886,7 +5877,8 @@
   "Champion Men's Powerblend Pullover Hoodie",
   "50mm Door Bottom Seal Strip Self Adhesive Silicone Weather Stripping Soundproof Windproof Draft Stopper Gap Sealer Strip",
   "L'OCCITANE Almond Favorites Gift Set, Travel Size Skincare Essentials",
-  "2PCS Car Seat Gap Organizer Prevent Items from Falling between Seat Cushion And Backrest Auto Interior Accessories"
+  "2PCS Car Seat Gap Organizer Prevent Items from Falling between Seat Cushion And Backrest Auto Interior Accessories",
+  "imarku Magnetic Knife Strip 16 Inch, Acacia Wood Wall Mount Knife Holder"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6219,7 +6211,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137094,
  "user_msgs": [
   {
