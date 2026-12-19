@@ -214,7 +214,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 30
+  "2026-12-19": 31
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -488,6 +488,7 @@
   "B0GTWFJM8M": "2026-12-08T10:01:30.523695+00:00",
   "B0GTY387C2": "2026-11-26T07:01:06.810501+00:00",
   "B0GVL5W1BZ": "2026-12-19T05:16:21.337214+00:00",
+  "B0GVWWGYBW": "2026-12-19T17:46:32.616040+00:00",
   "B0GVX5JRVJ": "2026-12-18T16:16:12.745736+00:00",
   "B0GW2XT1FF": "2026-11-29T10:15:52.669441+00:00",
   "B0GWDT7L2T": "2026-12-09T05:02:49.986132+00:00",
@@ -1167,6 +1168,7 @@
   "level massage gun fascia": "2026-11-23T05:45:47.881494+00:00",
   "levi's cinch baggy": "2026-12-15T07:46:33.511484+00:00",
   "levi's cotton canvas depot": "2026-12-06T17:33:01.121140+00:00",
+  "levi's middy balloon jeans": "2026-12-19T17:46:32.616048+00:00",
   "levi's middy wide leg": "2026-12-18T16:16:12.745740+00:00",
   "levi's original fit jeans": "2026-12-05T16:17:45.428087+00:00",
   "levi's original trucker jacket": "2026-12-02T18:16:53.947578+00:00",
@@ -3147,7 +3149,7 @@
  "last_group_at": "2026-12-19T17:18:50.334864+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T17:31:54.881118+00:00",
+ "last_post_at": "2026-12-19T17:46:32.615524+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4502,14 +4504,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-19-17",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-19-18",
    "store": "amazon_focus",
    "url": "focus"
@@ -5088,6 +5082,7 @@
   "B0GVVNJ359": "2026-12-05T16:17:45.382726+00:00",
   "B0GVVVRP4W": "2026-11-28T15:01:17.845345+00:00",
   "B0GVVVRZKS": "2026-12-14T10:18:53.858839+00:00",
+  "B0GVW4C335": "2026-12-19T17:46:32.554440+00:00",
   "B0GVWSFRSV": "2026-12-18T16:16:12.705949+00:00",
   "B0GWCWXN7Q": "2026-12-13T17:18:41.492094+00:00",
   "B0GWH4P77C": "2026-12-08T20:31:56.205815+00:00",
@@ -5863,10 +5858,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/car seat gap organizer",
   "pick",
-  "aliexpress/kids tablet case"
+  "aliexpress/kids tablet case",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5877,17 +5872,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "tech",
   "kids",
   "fashion",
   "home",
   "other",
   "fashion",
   "kitchen",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "13-In-1 Precision Ratchet Screwdriver Set,Cross/Slotted/Plum Blossom Bits,CR-V Magnetic,Adjustable Dual-purpose Head",
   "Columbia Women's Kruser Ridge III Softshell Jacket",
   "Games Handheld Game Players Portable Retro Video Console Boy 8 Bit 3.0 Inch Color LCD Screen Games",
   "Under Armour Men's Armour Fleece Joggers",
@@ -5898,7 +5892,8 @@
   "L'OCCITANE Almond Favorites Gift Set, Travel Size Skincare Essentials",
   "2PCS Car Seat Gap Organizer Prevent Items from Falling between Seat Cushion And Backrest Auto Interior Accessories",
   "imarku Magnetic Knife Strip 16 Inch, Acacia Wood Wall Mount Knife Holder",
-  "Acrylic Magnetic Bracket Case for Kindle Paperwhite Colorsoft 2024 2022 2021 10th 11th 12th Generation 6 6.8 7 Inch Cover Pouch"
+  "Acrylic Magnetic Bracket Case for Kindle Paperwhite Colorsoft 2024 2022 2021 10th 11th 12th Generation 6 6.8 7 Inch Cover Pouch",
+  "Levi's Women's Middy Balloon Jeans"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6231,7 +6226,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137096,
  "user_msgs": [
   {
