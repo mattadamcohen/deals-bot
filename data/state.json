@@ -200,7 +200,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 1
+  "2026-12-19": 2
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -470,7 +470,7 @@
   "B0GS1X69LD": "2026-12-02T14:45:51.490985+00:00",
   "B0GTWFJM8M": "2026-12-08T10:01:30.523695+00:00",
   "B0GTY387C2": "2026-11-26T07:01:06.810501+00:00",
-  "B0GVL5W1BZ": "2026-12-08T12:02:43.726371+00:00",
+  "B0GVL5W1BZ": "2026-12-19T05:16:21.337214+00:00",
   "B0GVX5JRVJ": "2026-12-18T16:16:12.745736+00:00",
   "B0GW2XT1FF": "2026-11-29T10:15:52.669441+00:00",
   "B0GWDT7L2T": "2026-12-09T05:02:49.986132+00:00",
@@ -1470,7 +1470,7 @@
   "skechers garner newick sneaker": "2026-12-15T10:19:26.155984+00:00",
   "skechers go walk flex": "2026-12-14T08:16:31.634066+00:00",
   "skechers max cushioning endeavour": "2026-12-14T13:46:20.786599+00:00",
-  "skechers summits high range": "2026-12-08T12:02:43.726377+00:00",
+  "skechers summits high range": "2026-12-19T05:16:21.337219+00:00",
   "skechers women s summits": "2026-12-11T15:02:02.354135+00:00",
   "skin spf": "2026-12-03T16:45:46.204336+00:00",
   "sky dragon pendant marshmallow": "2026-12-12T08:46:00.892664+00:00",
@@ -3123,7 +3123,7 @@
  "last_group_at": "2026-12-18T17:19:21.703899+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-18T09:50:04.759940+00:00",
- "last_post_at": "2026-12-19T05:01:20.928954+00:00",
+ "last_post_at": "2026-12-19T05:16:21.336893+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4556,14 +4556,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-18-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-18-21",
@@ -4820,7 +4812,7 @@
   "B0BFP4VZCP": "2026-11-25T09:34:09.588963+00:00",
   "B0BG6GWWVY": "2026-12-10T19:31:31.273649+00:00",
   "B0BGWYD9KC": "2026-11-14T12:25:03.919624+00:00",
-  "B0BJ291V2G": "2026-12-03T09:20:03.898654+00:00",
+  "B0BJ291V2G": "2026-12-19T05:16:21.308602+00:00",
   "B0BLSCY6PR": "2026-12-07T06:50:30.334982+00:00",
   "B0BNQTXY6C": "2026-12-09T17:09:32.785854+00:00",
   "B0BPLB81LX": "2026-12-06T18:30:57.948194+00:00",
@@ -5883,10 +5875,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids smart watch gps",
   "pick",
   "pick",
-  "aliexpress/closet organizer"
+  "aliexpress/closet organizer",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5897,17 +5889,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "kitchen",
   "fashion",
   "sport",
   "other",
   "kids",
   "tech",
   "other",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "Calvin Klein Women's NEP V-Neck Sweater",
   "1pc 360 Degree Cute Rotating Pen Holder, Large Capacity Multifunctional Desktop Stationery Storage Box, Stationery Storage",
   "Levi's Women's Middy Wide Leg Jeans",
   "Baseus 2 In 1 Car Jump Starter Power Bank Air Compressor Inflator Pump 1000A Portable Power Station Car Battery Charger Booster",
@@ -5918,7 +5909,8 @@
   "COLMI P91 Voice Calling Smart Watch Ultra 1.9 inch Screen 24H Health Monitor 100+ Sports Modes, Bluetooth Smartwatch Men Women",
   "Vention CCC 45W 20000mAh Power Bank Fast Charging Portable Charger for iPhone 18 Pro Max Samsung Galaxy Battery 3C Powerbank",
   "TP-Link TL-SG108-M2, 8 Port Multi-Gigabit Unmanaged Ethernet Switch",
-  "Multi\u2011Layer Space\u2011Saving Metal Clothes Hanger with Non\u2011Slip Foam Pads Closet Storage Organizer for Coats Sweaters Suits"
+  "Multi\u2011Layer Space\u2011Saving Metal Clothes Hanger with Non\u2011Slip Foam Pads Closet Storage Organizer for Coats Sweaters Suits",
+  "Skechers Men's Summits High Range Slip-in"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6251,6 +6243,15 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260137087
+ "since_ali": 1,
+ "tg_offset": 260137088,
+ "user_msgs": [
+  {
+   "at": "2026-12-19T05:15:47.916363+00:00",
+   "chat_id": 6464359626,
+   "name": "mig guy",
+   "text": "\u05de\u05e2\u05d9\u05dc",
+   "username": ""
+  }
+ ]
 }
