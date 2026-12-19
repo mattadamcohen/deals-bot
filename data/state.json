@@ -36,6 +36,7 @@
   "pet water fountain": "2026-12-17T19:47:19.305552+00:00",
   "phone holder car": "2026-12-17T15:01:06.006144+00:00",
   "portable fan": "2026-12-17T16:45:57.839838+00:00",
+  "portable monitor": "2026-12-19T09:15:59.597322+00:00",
   "rc climbing lizard toy": "2026-12-16T06:31:06.401787+00:00",
   "smart door lock fingerprint": "2026-12-19T07:31:36.969531+00:00",
   "smart watch": "2026-12-16T05:45:46.955403+00:00",
@@ -203,7 +204,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 10
+  "2026-12-19": 11
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -643,6 +644,7 @@
   "automatic garbage with lids": "2026-11-20T07:00:54.847423+00:00",
   "away toy story carry-on": "2026-12-05T17:01:05.982118+00:00",
   "baby cloth book toy": "2026-12-11T13:46:47.617063+00:00",
+  "baby noise machine portable": "2026-12-19T09:16:05.990037+00:00",
   "baby wearable blanket": "2026-12-17T08:31:03.535853+00:00",
   "backpack school bag girl": "2026-11-24T20:31:35.812339+00:00",
   "balance stacking board games": "2026-11-23T15:01:13.989479+00:00",
@@ -1713,7 +1715,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-03-11",
   "focus-men-s-brand-fashion-2026-12-03-12",
   "focus-men-s-brand-fashion-2026-12-03-18",
   "focus-men-s-brand-fashion-2026-12-03-21",
@@ -1772,7 +1773,8 @@
   "focus-men-s-brand-fashion-2026-12-18-11",
   "focus-men-s-brand-fashion-2026-12-18-12",
   "focus-men-s-brand-fashion-2026-12-18-18",
-  "focus-men-s-brand-fashion-2026-12-18-21"
+  "focus-men-s-brand-fashion-2026-12-18-21",
+  "focus-men-s-brand-fashion-2026-12-19-11"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3111,7 +3113,7 @@
  "last_group_at": "2026-12-18T17:19:21.703899+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T09:01:20.270550+00:00",
+ "last_post_at": "2026-12-19T09:16:05.989655+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4509,17 +4511,33 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-19-9",
+   "sid": "focus-2026-12-19-11",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-19-10",
+   "sid": "focus-brand-fashion-2026-12-19-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-19-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-19-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5216,6 +5234,7 @@
   "ali-1005006833126281": "2026-12-05T19:15:52.292460+00:00",
   "ali-1005006860726664": "2026-11-26T15:15:54.537419+00:00",
   "ali-1005006860744511": "2026-12-08T05:48:08.413528+00:00",
+  "ali-1005006860794423": "2026-12-19T09:16:05.900732+00:00",
   "ali-1005006860866850": "2026-12-14T05:16:07.225632+00:00",
   "ali-1005006860909709": "2026-11-28T19:15:51.246670+00:00",
   "ali-1005006860956768": "2026-12-02T07:46:02.553487+00:00",
@@ -5834,10 +5853,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/smart door lock fingerprint",
   "pick",
   "aliexpress/kids night light",
-  "pick"
+  "pick",
+  "aliexpress/portable monitor"
  ],
  "recent_groups": [
   "beauty",
@@ -5848,17 +5867,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "home",
   "fashion",
   "tech",
   "fashion",
   "home",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Vention CCC 45W 20000mAh Power Bank Fast Charging Portable Charger for iPhone 18 Pro Max Samsung Galaxy Battery 3C Powerbank",
   "TP-Link TL-SG108-M2, 8 Port Multi-Gigabit Unmanaged Ethernet Switch",
   "Multi\u2011Layer Space\u2011Saving Metal Clothes Hanger with Non\u2011Slip Foam Pads Closet Storage Organizer for Coats Sweaters Suits",
   "Skechers Men's Summits High Range Slip-in",
@@ -5869,7 +5887,8 @@
   "KERUI Keyless USB Charging Fingerprint Lock Smart Padlock Waterproof Door Lock 0.2sec Unlock Portable Anti-theft Padlock Zinc",
   "Wrangler Men's Quilted Lined Jacket with Sherpa Hood",
   "Remote Control Astronaut Galaxy Projector Night Light 360\u00b0 Rotatable Nebula Star Lamp for Kids Bedroom Party Ceiling Decor",
-  "Apexshift Men's Winter Jacket Warm Fleece Coat Parka"
+  "Apexshift Men's Winter Jacket Warm Fleece Coat Parka",
+  "Baby White Noise Machine Portable Sleep Sound Machine 10 Soothing Sounds Volume Adjustable Rechargeable USB Baby Sleep Aid"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6202,7 +6221,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137091,
  "user_msgs": [
   {
