@@ -2659,7 +2659,7 @@ def campaign_set(state, c, n):
     for i in sets[n % len(sets)]:
         it = c["items"][i]
         info = campaign_product(state, {"asin": it["asin"]}) or {}
-        if not info.get("price") or info.get("shipping") == "no":
+        if not info.get("price") or info.get("shipping") == "no" or (over_cap(info) and not c.get("over_cap_ok")):
             log(f"campaign {c['sid']}: skipping {it['asin']} (no price or doesn't ship)")
             continue
         out.append((it, info))
@@ -2792,6 +2792,9 @@ def campaign_post(state, mode=None):
             continue
         if info.get("shipping") == "no":
             log(f"campaign {c['sid']}: no longer ships to Israel, skipping")
+            continue
+        if over_cap(info) and not c.get("over_cap_ok"):  # Matt, Dec 19: campaigns follow the $75 cap too
+            log(f"campaign {c['sid']}: {info.get('price')} is over the ${CONFIG.get('max_price_usd', 75)} cap, skipping")
             continue
         text = campaign_caption(c, info, len(sent))
         if mode == "test":
