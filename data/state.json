@@ -204,7 +204,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 12
+  "2026-12-19": 13
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -807,7 +807,7 @@
   "columbia heavenly hooded jacket": "2026-11-30T07:01:47.401980+00:00",
   "columbia kruser ridge iii": "2026-12-11T08:31:38.104407+00:00",
   "columbia labyrinth loop ii": "2026-12-06T17:33:01.184328+00:00",
-  "columbia men s glennaker": "2026-12-11T11:31:15.897792+00:00",
+  "columbia men s glennaker": "2026-12-19T10:03:56.088099+00:00",
   "columbia men s hart": "2026-12-13T18:31:02.944785+00:00",
   "columbia northern utilizer ii": "2026-12-13T06:46:19.905873+00:00",
   "columbia park sherpa pullover": "2026-12-08T13:01:13.729834+00:00",
@@ -1558,7 +1558,7 @@
   "tommy hilfiger puffer jacket": "2026-12-08T18:31:39.124791+00:00",
   "tommy hilfiger slim fit": "2026-12-07T17:33:15.599508+00:00",
   "tommy hilfiger solid cate": "2026-12-12T08:16:42.155113+00:00",
-  "tommy hilfiger ultra loft": "2026-12-15T06:16:39.040971+00:00",
+  "tommy hilfiger ultra loft": "2026-12-19T10:03:55.990355+00:00",
   "tommy hilfiger women s": "2026-12-13T19:16:10.905156+00:00",
   "tonies bluey audio toy": "2026-12-16T11:16:37.266275+00:00",
   "toocki in- retractable cable": "2026-11-20T05:01:02.300781+00:00",
@@ -1611,6 +1611,7 @@
   "under armour sportstyle tricot": "2026-12-10T17:48:41.855881+00:00",
   "under armour tech short-sleeve": "2026-11-30T10:01:35.586851+00:00",
   "under armour tech textured": "2026-11-30T07:30:54.520143+00:00",
+  "under armour twister jacket": "2026-12-19T10:03:56.038199+00:00",
   "under armour unisex lockdown": "2026-12-15T16:31:44.363920+00:00",
   "under cabinet lights led": "2026-12-16T09:15:50.130902+00:00",
   "universal car dashboard phone": "2026-12-17T15:01:09.764960+00:00",
@@ -1717,7 +1718,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-03-12",
   "focus-men-s-brand-fashion-2026-12-03-18",
   "focus-men-s-brand-fashion-2026-12-03-21",
   "focus-men-s-brand-fashion-2026-12-04-11",
@@ -1776,7 +1776,8 @@
   "focus-men-s-brand-fashion-2026-12-18-12",
   "focus-men-s-brand-fashion-2026-12-18-18",
   "focus-men-s-brand-fashion-2026-12-18-21",
-  "focus-men-s-brand-fashion-2026-12-19-11"
+  "focus-men-s-brand-fashion-2026-12-19-11",
+  "focus-men-s-brand-fashion-2026-12-19-12"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3097,9 +3098,9 @@
   "1595990604",
   "863982514"
  ],
- "group_idx": 6,
+ "group_idx": 1,
  "group_sent": {
-  "2026-12-18": 2
+  "2026-12-19": 1
  },
  "group_tries": {
   "2026-12-13": 1
@@ -3112,10 +3113,10 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_coupon_day": "2026-12-13",
- "last_group_at": "2026-12-18T17:19:21.703899+00:00",
+ "last_group_at": "2026-12-19T10:03:56.088894+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T09:31:08.712660+00:00",
+ "last_post_at": "2026-12-19T10:03:56.088109+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4533,6 +4534,22 @@
    "sid": "focus-brand-tech-2026-12-19-10",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-19-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-19-12",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4769,6 +4786,7 @@
   "B0B73XM8ZB": "2026-11-24T12:31:01.844488+00:00",
   "B0B7535QC3": "2026-11-16T11:31:03.776706+00:00",
   "B0B785VC19": "2026-12-09T09:31:07.204648+00:00",
+  "B0B786QJZJ": "2026-12-19T10:03:55.940204+00:00",
   "B0B8B64PGC": "2026-12-04T07:31:07.748811+00:00",
   "B0B9BLJSJR": "2026-12-08T12:02:43.613657+00:00",
   "B0B9HPYZJH": "2026-11-24T14:45:49.589259+00:00",
@@ -4844,6 +4862,7 @@
   "B0CLQY7B6D": "2026-12-15T16:31:44.273999+00:00",
   "B0CLR7G8MK": "2026-11-27T06:31:14.399238+00:00",
   "B0CLR7V452": "2026-12-11T08:31:38.019386+00:00",
+  "B0CLR8C2PV": "2026-12-19T10:03:56.038211+00:00",
   "B0CLRB4QLM": "2026-12-11T06:46:14.576733+00:00",
   "B0CLRBNCG9": "2026-12-06T17:33:01.121150+00:00",
   "B0CLRBZYZQ": "2026-12-14T13:16:48.194088+00:00",
@@ -4957,6 +4976,7 @@
   "B0F3399WNC": "2026-12-10T10:04:23.171820+00:00",
   "B0F3421LBZ": "2026-12-11T14:05:49.156600+00:00",
   "B0F34WYG88": "2026-12-13T10:48:34.837126+00:00",
+  "B0F35GY71B": "2026-12-19T10:03:55.990366+00:00",
   "B0F3DR5YWF": "2026-12-16T07:32:38.113438+00:00",
   "B0F3G4NXW7": "2026-12-01T18:01:47.128176+00:00",
   "B0F3ZT4ZZR": "2026-12-11T10:04:09.921658+00:00",
