@@ -7,6 +7,7 @@
   "Netac": "2026-12-17T13:46:32.187965+00:00",
   "UGREEN": "2026-12-16T07:15:48.135665+00:00",
   "adhesive hooks": "2026-12-16T13:16:43.894356+00:00",
+  "air dry clay kids": "2026-12-19T14:15:56.771234+00:00",
   "backpack": "2026-12-17T06:46:39.335270+00:00",
   "building blocks set": "2026-12-18T10:46:11.189152+00:00",
   "car vacuum cleaner": "2026-12-15T14:16:23.277233+00:00",
@@ -210,7 +211,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 22
+  "2026-12-19": 23
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1195,6 +1196,7 @@
   "magcubic k android hy": "2026-12-17T09:16:03.558796+00:00",
   "magcubic projector hy pro": "2026-11-30T13:45:48.504194+00:00",
   "magcubic projector k android": "2026-11-24T07:45:43.678226+00:00",
+  "magic air dry clay": "2026-12-19T14:15:59.284807+00:00",
   "magna-tiles classic piece magnetic": "2026-11-22T19:34:12.138469+00:00",
   "magna-tiles micromags piece travel": "2026-12-14T09:20:37.919124+00:00",
   "magnetic action figures playset": "2026-11-26T12:45:48.413087+00:00",
@@ -3131,7 +3133,7 @@
  "last_group_at": "2026-12-19T10:03:56.088894+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T14:01:26.441814+00:00",
+ "last_post_at": "2026-12-19T14:15:59.284471+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4514,6 +4516,14 @@
    "sid": "focus-brand-tech-2026-12-19-15",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-19-16",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5275,6 +5285,7 @@
   "ali-1005007039765295": "2026-11-20T09:01:03.629317+00:00",
   "ali-1005007043908778": "2026-11-23T16:01:20.777237+00:00",
   "ali-1005007097101468": "2026-12-16T09:15:50.093425+00:00",
+  "ali-1005007118426807": "2026-12-19T14:15:59.255048+00:00",
   "ali-1005007129005679": "2026-12-16T10:46:20.264057+00:00",
   "ali-1005007129112933": "2026-12-12T20:16:01.090968+00:00",
   "ali-1005007129340508": "2026-11-27T17:45:59.402381+00:00",
@@ -5839,10 +5850,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/retro handheld game console",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/air dry clay kids"
  ],
  "recent_groups": [
   "beauty",
@@ -5853,17 +5864,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "kitchen",
   "kids",
   "kitchen",
   "home",
   "fashion",
   "tech",
   "other",
-  "tech"
+  "tech",
+  "kids"
  ],
  "recent_titles": [
-  "Apexshift Men's Winter Jacket Warm Fleece Coat Parka",
   "Baby White Noise Machine Portable Sleep Sound Machine 10 Soothing Sounds Volume Adjustable Rechargeable USB Baby Sleep Aid",
   "Nike Men's Club Fleece Joggers - Mens Sweatpants with Pockets",
   "Lenovo N3 Massage Device with Deep Muscle Relief, LED Touch Screen, Portable Design for Exercise and Relaxation, Relieve Sorenes",
@@ -5874,7 +5884,8 @@
   "Columbia Women's Kruser Ridge III Softshell Jacket",
   "Games Handheld Game Players Portable Retro Video Console Boy 8 Bit 3.0 Inch Color LCD Screen Games",
   "Under Armour Men's Armour Fleece Joggers",
-  "8BitDo - New Ultimate 2C Wireless Gaming Controller for PC, Windows 10, 11, Steam Deck, Raspberry Pi, Android"
+  "8BitDo - New Ultimate 2C Wireless Gaming Controller for PC, Windows 10, 11, Steam Deck, Raspberry Pi, Android",
+  "12/24/36pcs Magic Air Dry Clay Set - Non-Toxic Modeling Fun for Kids & Gifts -includes Vibrant Colors and Deluxe Tool Kit"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6207,7 +6218,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137092,
  "user_msgs": [
   {
