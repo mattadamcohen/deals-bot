@@ -38,11 +38,11 @@
   "phone holder car": "2026-12-17T15:01:06.006144+00:00",
   "portable fan": "2026-12-17T16:45:57.839838+00:00",
   "portable monitor": "2026-12-19T09:15:59.597322+00:00",
+  "precision screwdriver set": "2026-12-19T12:31:35.892635+00:00",
   "rc climbing lizard toy": "2026-12-16T06:31:06.401787+00:00",
   "smart door lock fingerprint": "2026-12-19T07:31:36.969531+00:00",
   "smart watch": "2026-12-16T05:45:46.955403+00:00",
   "storage organizer": "2026-12-18T05:01:28.652449+00:00",
-  "switch controller": "2026-12-15T10:49:28.973812+00:00",
   "tool set home": "2026-12-18T13:02:27.772896+00:00",
   "travel neck pillow": "2026-12-16T20:46:29.614509+00:00",
   "tv backlight led sync": "2026-12-16T08:15:57.665213+00:00",
@@ -207,7 +207,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 17
+  "2026-12-19": 18
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1054,6 +1054,7 @@
   "in- galaxy star projector": "2026-12-11T17:31:02.984536+00:00",
   "in- hair straightener curler": "2026-11-23T11:15:47.931315+00:00",
   "in- hand-cranked rotating fruit": "2026-11-25T06:45:51.498182+00:00",
+  "in- precision ratchet screwdriver": "2026-12-19T12:31:40.651511+00:00",
   "inch portable projector screen": "2026-12-18T09:31:21.973425+00:00",
   "inflatable travel pillows or": "2026-12-12T09:45:56.799580+00:00",
   "innoview portable monitor p": "2026-12-15T18:31:45.972721+00:00",
@@ -3124,7 +3125,7 @@
  "last_group_at": "2026-12-19T10:03:56.088894+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T12:05:57.581103+00:00",
+ "last_post_at": "2026-12-19T12:31:40.651081+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4495,14 +4496,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-19-12",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-19-11",
@@ -4514,6 +4507,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-19-13",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-19-14",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5637,6 +5638,7 @@
   "ali-1005012014144008": "2026-11-23T12:30:54.356825+00:00",
   "ali-1005012014473802": "2026-12-14T16:46:35.214455+00:00",
   "ali-1005012030079876": "2026-11-21T09:00:55.161403+00:00",
+  "ali-1005012058025444": "2026-12-19T12:31:40.620415+00:00",
   "ali-1005012062436481": "2026-11-25T18:01:06.868045+00:00",
   "ali-1005012071661126": "2026-12-03T20:20:18.304411+00:00",
   "ali-1005012072371593": "2026-12-17T13:46:34.485811+00:00",
@@ -5837,10 +5839,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/fridge organizer",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/precision screwdriver set"
  ],
  "recent_groups": [
   "beauty",
@@ -5851,17 +5853,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "tech",
   "other",
   "other",
   "kitchen",
   "kids",
-  "kitchen"
+  "kitchen",
+  "home"
  ],
  "recent_titles": [
-  "DIY Automatic Doll Machine Kids Coin Operated Play Game Mini Claw Catch Toys Crane Machines Music Doll for Christmas gifts",
   "Dickies Mens Original 874\u00ae Work Pants",
   "KERUI Keyless USB Charging Fingerprint Lock Smart Padlock Waterproof Door Lock 0.2sec Unlock Portable Anti-theft Padlock Zinc",
   "Wrangler Men's Quilted Lined Jacket with Sherpa Hood",
@@ -5872,7 +5873,8 @@
   "Lenovo N3 Massage Device with Deep Muscle Relief, LED Touch Screen, Portable Design for Exercise and Relaxation, Relieve Sorenes",
   "Magnetic Pen Cup Holder Strong Magnet Fridge Locker Organizer Dry Erase Marker Storage Holder for Drill Office Home Whiteboard",
   "Schylling NeeDoh Fuzz Ball Flower Power - Sensory Toy with a Velvet Texture and Soft Cloud Squish - Pattern You Can See and Feel - Ages 3 and Up - Color May Vary; One Per Pack",
-  "Grey/Silver Pull Out Kitchen Faucet, Flexible Hot and Cold Water Kitchen Sink Mixer Faucet Deck Mounted with Stream Shower Mode"
+  "Grey/Silver Pull Out Kitchen Faucet, Flexible Hot and Cold Water Kitchen Sink Mixer Faucet Deck Mounted with Stream Shower Mode",
+  "13-In-1 Precision Ratchet Screwdriver Set,Cross/Slotted/Plum Blossom Bits,CR-V Magnetic,Adjustable Dual-purpose Head"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6205,7 +6207,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137092,
  "user_msgs": [
   {
