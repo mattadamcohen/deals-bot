@@ -23,6 +23,7 @@
   "insulated water bottle straw": "2026-12-17T05:16:30.032815+00:00",
   "kids camera": "2026-12-17T08:15:55.105970+00:00",
   "kids gift toy": "2026-12-19T06:46:19.086602+00:00",
+  "kids night light": "2026-12-19T08:16:53.451406+00:00",
   "kids science experiment kit": "2026-12-17T12:46:44.600442+00:00",
   "kids smart watch gps": "2026-12-18T20:16:08.051077+00:00",
   "kids thermal printer": "2026-12-19T05:31:18.512466+00:00",
@@ -47,8 +48,7 @@
   "vegetable peeler": "2026-12-18T17:46:17.739411+00:00",
   "video doorbell": "2026-12-17T07:16:16.537975+00:00",
   "wall clock modern": "2026-12-16T18:31:51.567535+00:00",
-  "wifi security camera outdoor": "2026-12-15T15:45:55.089358+00:00",
-  "wireless earbuds": "2026-12-15T08:16:21.313601+00:00"
+  "wifi security camera outdoor": "2026-12-15T15:45:55.089358+00:00"
  },
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
@@ -202,7 +202,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 8
+  "2026-12-19": 9
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1410,6 +1410,7 @@
   "refrigerator storage box fridge": "2026-11-26T05:46:01.710083+00:00",
   "relic by fossil everly": "2026-12-14T16:31:29.259644+00:00",
   "remote control air mouse": "2026-11-23T12:30:54.387393+00:00",
+  "remote control astronaut galaxy": "2026-12-19T08:16:58.714567+00:00",
   "retevis walkie talkie pmr": "2026-12-04T10:46:27.288118+00:00",
   "reusable food storage bags": "2026-12-14T09:46:17.978709+00:00",
   "revasri golf laser rangefinder": "2026-12-05T19:15:52.319513+00:00",
@@ -3108,7 +3109,7 @@
  "last_group_at": "2026-12-18T17:19:21.703899+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T08:01:56.507634+00:00",
+ "last_post_at": "2026-12-19T08:16:58.714275+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4520,6 +4521,14 @@
    "sid": "focus-brand-fashion-2026-12-19-9",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-19-10",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5654,6 +5663,7 @@
   "ali-1005012304405104": "2026-11-30T17:30:55.351727+00:00",
   "ali-1005012306488894": "2026-11-18T13:31:21.375142+00:00",
   "ali-1005012308408858": "2026-12-18T06:46:15.536593+00:00",
+  "ali-1005012308696033": "2026-12-19T08:16:58.652093+00:00",
   "ali-1005012326833838": "2026-12-12T09:45:56.736327+00:00",
   "ali-1005012328446845": "2026-12-14T20:31:13.751549+00:00",
   "ali-1005012356700292": "2026-11-17T12:30:56.536813+00:00",
@@ -5831,10 +5841,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids gift toy",
   "pick",
   "aliexpress/smart door lock fingerprint",
-  "pick"
+  "pick",
+  "aliexpress/kids night light"
  ],
  "recent_groups": [
   "beauty",
@@ -5845,17 +5855,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "home",
   "other",
   "tech",
   "fashion",
   "home",
   "fashion",
   "tech",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "Karl Lagerfeld Mens Avenix Lace Up Sneaker",
   "COLMI P91 Voice Calling Smart Watch Ultra 1.9 inch Screen 24H Health Monitor 100+ Sports Modes, Bluetooth Smartwatch Men Women",
   "Vention CCC 45W 20000mAh Power Bank Fast Charging Portable Charger for iPhone 18 Pro Max Samsung Galaxy Battery 3C Powerbank",
   "TP-Link TL-SG108-M2, 8 Port Multi-Gigabit Unmanaged Ethernet Switch",
@@ -5866,7 +5875,8 @@
   "DIY Automatic Doll Machine Kids Coin Operated Play Game Mini Claw Catch Toys Crane Machines Music Doll for Christmas gifts",
   "Dickies Mens Original 874\u00ae Work Pants",
   "KERUI Keyless USB Charging Fingerprint Lock Smart Padlock Waterproof Door Lock 0.2sec Unlock Portable Anti-theft Padlock Zinc",
-  "Wrangler Men's Quilted Lined Jacket with Sherpa Hood"
+  "Wrangler Men's Quilted Lined Jacket with Sherpa Hood",
+  "Remote Control Astronaut Galaxy Projector Night Light 360\u00b0 Rotatable Nebula Star Lamp for Kids Bedroom Party Ceiling Decor"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6199,7 +6209,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137090,
  "user_msgs": [
   {
