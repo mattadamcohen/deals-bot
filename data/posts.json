@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0H5CFR1RD",
-  "title": "Apexshift Men's Winter Jacket Warm Fleece Coat Parka",
-  "title_he": "מעיל חורף גברים Apexshift מעיל פליסה חם",
-  "price": "$47.99",
-  "was": "$69.99",
-  "discount": "31%",
-  "rating": "4.3",
-  "reviews": "57",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 2998,
-  "image": "https://m.media-amazon.com/images/I/81sYquhafBL._AC_SL1500_.jpg",
-  "variant": 577,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   2998,
-   2999
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/58546337-5f5c-436c-b5b6-4aa5b990ca6a/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-19T08:31:03.502872+00:00"
- },
- {
   "asin": "B0H1H5F1WQ",
   "title": "White Foldable Wall Mounted Clothes Drying Rack,Laundry Hanger,1 Pack",
   "title_he": "מתלה לייבוש בגדים לקיר מתקפל לבן, קולב כביסה, חבילה אחת",
@@ -1166,5 +1136,32 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-19T19:31:12.459435+00:00"
+ },
+ {
+  "asin": "ali-1005012977953504",
+  "title": "5 Spray Filtered Shower Heads High Pressure Large Flow ABS Portable Shower Head with Stop Button Universal Bathroom Nozzle",
+  "title_he": "5 ראשי מקלחת מסוננים בהתזה בלחץ גבוה זרימה גדולה ABS ראש מקלחת נייד עם לחצן עצירה זרבובית אוניברסלית לאמבטיה",
+  "price": "$2.72",
+  "was": "$5.66",
+  "discount": "52%",
+  "rating": "98.0%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 3067,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9dc6f1f7b48a4e2faf1e272f8d1dd8350.jpg",
+  "variant": 621,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mliYVaEADx9Sc6W99WXY2tumArcvsKCkXb05TAzpsGikuyn28ovPW0JaO08pxdIXxYj5o5WzeJwIN98LGhCkiGiimhre35pp4HJvU5cnn0CFmsVFKfPfCDQCQmWel1SAr7ERagnULxbuKEVtZngMYeGN9zsirLWComJ62BooBKreddts5yVBkDzQrXA8a0Y7S9CQHVi1vCLzcgi6NY15x58DWHkW8iAU07teM2sf9WAYNB6p7qRPwHKmFKKgxJCggN3vRQFzAhFndL1FnIICQ3KW04KBk5pMi1DNcKr7jRDfSuOfKuZL0L7sQZCBueD59VgnqNjLFSksOl5I6FRsLKwPYmLxDEIC9BuXcjxPaPlhGbmSLlhslzY2RFnHsEKeSIhNMEkmkw0zCspfjFbCRne5WAp6jTGHr6HGKAqZ4cb0M5jwcLgEPA9FjRW5ZTnm3eTd8r7xthmcrZG6FGmUZs7zjg1GEWJEY12zBOiKtQRpKQVxEDBm7BeU52Z9vPZcVFD6w5RT8yT4jZmMqabKvurd2IHsPv05AvDFq1vjIoylJbkho2GJoJbpHBVe0psf2NzkkruY2q09q3VfCylHlyLkrBBE294jdfxY0pajmvqEQIQ1hobiMx6Qkwe1O5FwIazQ9PvMnSFXd6j3nNe1ry5Z9gfsbyUc75Myfi4IieNjkmTRrIQeV14HEapk9r5rZeEX8gouOQeNk",
+  "sold": "10,000",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/shower head high pressure",
+  "category_en": "Bathroom",
+  "category_he": "אמבטיה",
+  "posted_at": "2026-12-19T19:46:14.036346+00:00"
  }
 ]

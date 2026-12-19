@@ -1,6 +1,5 @@
 {
  "ali_query_used": {
-  "Essager": "2026-12-15T19:20:00.476580+00:00",
   "GaN charger 65W": "2026-12-18T08:16:11.438954+00:00",
   "Magcubic": "2026-12-17T09:15:59.476848+00:00",
   "Mijia": "2026-12-16T10:46:15.524676+00:00",
@@ -45,6 +44,7 @@
   "precision screwdriver set": "2026-12-19T12:31:35.892635+00:00",
   "rc climbing lizard toy": "2026-12-16T06:31:06.401787+00:00",
   "retro handheld game console": "2026-12-19T13:16:32.493598+00:00",
+  "shower head high pressure": "2026-12-19T19:46:09.993593+00:00",
   "smart door lock fingerprint": "2026-12-19T07:31:36.969531+00:00",
   "smart watch": "2026-12-16T05:45:46.955403+00:00",
   "storage organizer": "2026-12-18T05:01:28.652449+00:00",
@@ -217,7 +217,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 35
+  "2026-12-19": 36
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1532,6 +1532,7 @@
   "speed professional muscle massage": "2026-12-03T09:01:00.728956+00:00",
   "splash place swim goggles": "2026-12-07T09:46:32.400010+00:00",
   "spray abs portable shower": "2026-12-13T07:05:41.278194+00:00",
+  "spray filtered shower heads": "2026-12-19T19:46:14.038678+00:00",
   "springrain wool blend pea": "2026-11-24T12:02:22.390821+00:00",
   "squeeze stress relief dumplings": "2026-11-23T19:00:57.069250+00:00",
   "squishy simulated chocolate squeeze": "2026-11-29T14:45:47.493039+00:00",
@@ -2596,7 +2597,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 661,
+ "giveaway_last_count": 662,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3138,7 +3139,8 @@
   "9265451105",
   "5246640026",
   "8872307278",
-  "7917482864"
+  "7917482864",
+  "6963095943"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -3158,7 +3160,7 @@
  "last_group_at": "2026-12-19T17:18:50.334864+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T19:31:12.461886+00:00",
+ "last_post_at": "2026-12-19T19:46:14.038323+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3237,7 +3239,7 @@
    "left": 6
   },
   "2026-12-19": {
-   "joined": 10,
+   "joined": 11,
    "left": 3
   }
  },
@@ -5743,6 +5745,7 @@
   "ali-1005012959367143": "2026-11-22T11:15:44.234592+00:00",
   "ali-1005012977857852": "2026-12-11T08:01:11.193401+00:00",
   "ali-1005012977941551": "2026-12-12T06:01:02.440696+00:00",
+  "ali-1005012977953504": "2026-12-19T19:46:13.991247+00:00",
   "ali-1005012986804011": "2026-12-16T11:31:19.200524+00:00",
   "ali-1005012987036887": "2026-11-20T20:16:04.316538+00:00",
   "ali-1005013003731239": "2026-12-14T17:45:58.209362+00:00",
@@ -5870,10 +5873,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/makeup organizer",
   "pick",
   "aliexpress/car jump starter",
-  "pick"
+  "pick",
+  "aliexpress/shower head high pressure"
  ],
  "recent_groups": [
   "beauty",
@@ -5884,17 +5887,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "kitchen",
   "tech",
   "fashion",
   "home",
   "fashion",
   "car",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "12/24/36pcs Magic Air Dry Clay Set - Non-Toxic Modeling Fun for Kids & Gifts -includes Vibrant Colors and Deluxe Tool Kit",
   "Champion Men's Powerblend Pullover Hoodie",
   "50mm Door Bottom Seal Strip Self Adhesive Silicone Weather Stripping Soundproof Windproof Draft Stopper Gap Sealer Strip",
   "L'OCCITANE Almond Favorites Gift Set, Travel Size Skincare Essentials",
@@ -5905,7 +5907,8 @@
   "Plush Makeup Bags with Handle Soft Travel Cosmetic Storage Bag Portable Love Print Organizer Pencil Case Cute Clutch Pouch",
   "Champion Men's Graphic Short Sleeve T-Shirt",
   "Emergency Battery Jump Cable Clamps With EC5 Plug Connector 12V Starting Device Jump Starter Alligator Clip For Car Trucks",
-  "Mens Flannel Jacket Fleece Lined Plaid Shirt Winter Zip Up Hoodies"
+  "Mens Flannel Jacket Fleece Lined Plaid Shirt Winter Zip Up Hoodies",
+  "5 Spray Filtered Shower Heads High Pressure Large Flow ABS Portable Shower Head with Stop Button Universal Bathroom Nozzle"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6238,8 +6241,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260137099,
+ "since_ali": 0,
+ "tg_offset": 260137100,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
