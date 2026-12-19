@@ -211,7 +211,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-19": 23
+  "2026-12-19": 24
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -508,7 +508,7 @@
   "B0GZ4TG86H": "2026-12-02T10:31:39.650089+00:00",
   "B0GZ4X49K9": "2026-12-01T07:01:48.640790+00:00",
   "B0GZ4ZDWSC": "2026-12-01T15:01:31.462592+00:00",
-  "B0GZ4ZGGS9": "2026-12-15T14:46:15.431444+00:00",
+  "B0GZ4ZGGS9": "2026-12-19T14:46:49.002230+00:00",
   "B0GZHH3JJ9": "2026-12-10T16:47:52.584207+00:00",
   "B0GZWX5GNW": "2026-12-08T06:31:15.043037+00:00",
   "B0GZWZ5T1Z": "2026-12-02T07:16:41.815652+00:00",
@@ -774,7 +774,7 @@
   "champion powerblend fleece hoodie": "2026-12-14T10:31:22.145385+00:00",
   "champion powerblend fleece pullover": "2026-12-17T13:16:26.662469+00:00",
   "champion powerblend hoodie": "2026-12-01T07:01:48.640797+00:00",
-  "champion powerblend pullover hoodie": "2026-12-15T14:46:15.431451+00:00",
+  "champion powerblend pullover hoodie": "2026-12-19T14:46:49.002237+00:00",
   "champion reverse weave arena": "2026-11-30T11:16:30.663656+00:00",
   "channel wifi dash cam": "2026-11-28T17:01:05.431219+00:00",
   "cheetah leopard print pillow": "2026-12-15T09:16:20.206278+00:00",
@@ -3133,7 +3133,7 @@
  "last_group_at": "2026-12-19T10:03:56.088894+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-19T14:15:59.284471+00:00",
+ "last_post_at": "2026-12-19T14:46:49.001778+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4497,14 +4497,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-19-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-19-15",
    "store": "amazon_focus",
    "url": "focus"
@@ -5030,6 +5022,7 @@
   "B0FYJ1FJF6": "2026-12-04T14:48:58.179819+00:00",
   "B0FYK3JQ9G": "2026-12-14T16:16:42.521868+00:00",
   "B0FYMN9QWG": "2026-11-23T06:15:47.029993+00:00",
+  "B0FZP7KWNY": "2026-12-19T14:46:48.883931+00:00",
   "B0FZP925SD": "2026-12-09T08:16:17.267625+00:00",
   "B0G1VBDXYF": "2026-11-30T12:05:04.265542+00:00",
   "B0G1ZGW9PV": "2026-12-10T18:01:36.424816+00:00",
@@ -5850,10 +5843,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/retro handheld game console",
   "pick",
   "pick",
-  "aliexpress/air dry clay kids"
+  "aliexpress/air dry clay kids",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5864,17 +5857,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "kids",
   "kitchen",
   "home",
   "fashion",
   "tech",
   "other",
   "tech",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "Baby White Noise Machine Portable Sleep Sound Machine 10 Soothing Sounds Volume Adjustable Rechargeable USB Baby Sleep Aid",
   "Nike Men's Club Fleece Joggers - Mens Sweatpants with Pockets",
   "Lenovo N3 Massage Device with Deep Muscle Relief, LED Touch Screen, Portable Design for Exercise and Relaxation, Relieve Sorenes",
   "Magnetic Pen Cup Holder Strong Magnet Fridge Locker Organizer Dry Erase Marker Storage Holder for Drill Office Home Whiteboard",
@@ -5885,7 +5877,8 @@
   "Games Handheld Game Players Portable Retro Video Console Boy 8 Bit 3.0 Inch Color LCD Screen Games",
   "Under Armour Men's Armour Fleece Joggers",
   "8BitDo - New Ultimate 2C Wireless Gaming Controller for PC, Windows 10, 11, Steam Deck, Raspberry Pi, Android",
-  "12/24/36pcs Magic Air Dry Clay Set - Non-Toxic Modeling Fun for Kids & Gifts -includes Vibrant Colors and Deluxe Tool Kit"
+  "12/24/36pcs Magic Air Dry Clay Set - Non-Toxic Modeling Fun for Kids & Gifts -includes Vibrant Colors and Deluxe Tool Kit",
+  "Champion Men's Powerblend Pullover Hoodie"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6218,7 +6211,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137092,
  "user_msgs": [
   {
