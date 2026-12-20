@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0CGVD3NYZ",
-  "title": "Hansleep Throw Dark Green Fleece Blanket, Soft Flannel Bed Blanket",
-  "title_he": "Hansleep Throw Dark Green Fleece Blanket, Soft Flannel Bed Blanket",
-  "price": "$13.99",
-  "was": "",
-  "discount": "",
-  "rating": "4.4",
-  "reviews": "5,595",
-  "rank": "",
-  "source": "campaign",
-  "message_id": 3061,
-  "image": "https://m.media-amazon.com/images/I/81OB3+EmydL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0CGVD3NYZ?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.375FFXENLN4CV&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.375FFXENLN4CV_1797568300000",
-  "sold": "",
-  "album_ids": [
-   3062,
-   3063
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "",
-  "category_en": "",
-  "category_he": "",
-  "posted_at": "2026-12-19T19:02:00.320691+00:00"
- },
- {
   "asin": "ali-1005006782963501",
   "title": "Emergency Battery Jump Cable Clamps With EC5 Plug Connector 12V Starting Device Jump Starter Alligator Clip For Car Trucks",
   "title_he": "מהדקי כבל קפיצת סוללה לשעת חירום עם מחבר תקע EC5 12V מכשיר התנעה קפיצה מתנע קליפ תנין למשאיות רכב",
@@ -1182,5 +1152,35 @@
   "category_en": "",
   "category_he": "",
   "posted_at": "2026-12-20T14:01:27.482673+00:00"
+ },
+ {
+  "asin": "B0GMY567VS",
+  "title": "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
+  "title_he": "טומי הילפיגר ז'קט לנשים, ז'קט קל לאריזה",
+  "price": "$66.06",
+  "was": "$69.99",
+  "discount": "6%",
+  "rating": "4.7",
+  "reviews": "350",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3128,
+  "image": "https://m.media-amazon.com/images/I/81h+M854dAL._AC_SL1500_.jpg",
+  "variant": 180,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3128,
+   3129
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/bc00f2a5-0b8f-423d-98ba-c78628b3169f.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-20T14:16:20.635734+00:00"
  }
 ]

@@ -226,7 +226,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 22
+  "2026-12-20": 23
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -508,7 +508,7 @@
   "B0GWRWC9YH": "2026-12-03T11:16:24.965123+00:00",
   "B0GX2WYTJL": "2026-11-22T17:16:16.095589+00:00",
   "B0GXB6LLJQ": "2026-12-19T16:46:20.172775+00:00",
-  "B0GXN8NPQX": "2026-12-08T18:31:39.124784+00:00",
+  "B0GXN8NPQX": "2026-12-20T14:16:20.638558+00:00",
   "B0GXW2PZR8": "2026-12-06T18:15:55.406833+00:00",
   "B0GXX9VHRJ": "2026-12-09T20:16:36.889637+00:00",
   "B0GY5JZBFD": "2026-12-11T16:16:37.798096+00:00",
@@ -1584,7 +1584,7 @@
   "tommy hilfiger lightweight water-resistant": "2026-12-16T10:03:58.144540+00:00",
   "tommy hilfiger lightweight waterproof": "2026-12-10T18:01:36.448020+00:00",
   "tommy hilfiger long sleeve": "2026-12-13T18:31:03.073315+00:00",
-  "tommy hilfiger puffer jacket": "2026-12-08T18:31:39.124791+00:00",
+  "tommy hilfiger puffer jacket": "2026-12-20T14:16:20.638564+00:00",
   "tommy hilfiger slim fit": "2026-12-07T17:33:15.599508+00:00",
   "tommy hilfiger solid cate": "2026-12-12T08:16:42.155113+00:00",
   "tommy hilfiger ultra loft": "2026-12-19T10:03:55.990355+00:00",
@@ -3158,7 +3158,7 @@
  "last_group_at": "2026-12-20T10:18:58.328069+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-20T11:20:53.072986+00:00",
- "last_post_at": "2026-12-20T14:01:27.485080+00:00",
+ "last_post_at": "2026-12-20T14:16:20.638120+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4446,14 +4446,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-20-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-20-15",
@@ -4465,6 +4457,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-20-14",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-20-16",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5019,7 +5019,7 @@
   "B0GL9RB7KF": "2026-12-14T17:18:58.469197+00:00",
   "B0GMWYYRQL": "2026-11-28T14:31:38.998016+00:00",
   "B0GMY3MKL2": "2026-12-08T18:31:38.986306+00:00",
-  "B0GMY567VS": "2026-12-08T12:46:42.340217+00:00",
+  "B0GMY567VS": "2026-12-20T14:16:20.600732+00:00",
   "B0GN93PVYX": "2026-11-29T10:15:52.620945+00:00",
   "B0GNS9FK8K": "2026-12-16T19:46:21.342719+00:00",
   "B0GP9T37P2": "2026-12-16T11:16:37.240395+00:00",
@@ -5829,10 +5829,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/espresso accessories",
   "pick",
   "pick",
-  "aliexpress/led drawing board kids"
+  "aliexpress/led drawing board kids",
+  "pick"
  ],
  "recent_groups": [
   "pc",
@@ -5843,17 +5843,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kitchen",
   "fashion",
   "tech",
   "fashion",
   "kitchen",
   "fashion",
   "car",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "RELIC by Fossil Women's Watch",
   "HAYLOU Watch Faro Voice Calling Smart Watch 2.01'' HD Screen 24H Health Monitor 150+ Sports Modes Bluetooth Smartwatch Men Women",
   "Under Armour Men's Armour Fleece Twist Hoodie",
   "LUNA STORYTIME Kids Book Projector - 5 Read Aloud Fairytale Stories, 5 Songs, Ages 3+",
@@ -5864,7 +5863,8 @@
   "2026 Stainless Steel Coffee Portafilter Remover Tool Durable Espresso Machine Accessory for Coffee Powder Cup Disassembly",
   "Calvin Klein Women's Monogram Logo Crewneck T-Shirt",
   "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories",
-  "LED Note Board DIY Acrylic Message Board Children\u2018s Drawing Board With Night Light Colorful Pens Kids Persent Birthday Gift"
+  "LED Note Board DIY Acrylic Message Board Children\u2018s Drawing Board With Night Light Colorful Pens Kids Persent Birthday Gift",
+  "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6197,7 +6197,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137118,
  "user_msgs": [
   {
