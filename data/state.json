@@ -225,7 +225,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 20
+  "2026-12-20": 21
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -781,7 +781,7 @@
   "casual belt": "2026-11-23T16:15:54.830998+00:00",
   "ceiling fan lamps speeds": "2026-11-23T19:30:56.109634+00:00",
   "celimax the vita a": "2026-11-22T15:19:53.179672+00:00",
-  "cenrr pa car vacuum": "2026-12-12T12:31:36.336975+00:00",
+  "cenrr pa car vacuum": "2026-12-20T13:16:40.245898+00:00",
   "champion graphic short sleeve": "2026-12-19T18:31:29.359327+00:00",
   "champion powerblend fleece hoodie": "2026-12-14T10:31:22.145385+00:00",
   "champion powerblend fleece pullover": "2026-12-17T13:16:26.662469+00:00",
@@ -3132,7 +3132,8 @@
   "9024944974",
   "893866174",
   "2095647056",
-  "1436873230"
+  "1436873230",
+  "8148596354"
  ],
  "group_idx": 3,
  "group_sent": {
@@ -3152,7 +3153,7 @@
  "last_group_at": "2026-12-20T10:18:58.328069+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-20T11:20:53.072986+00:00",
- "last_post_at": "2026-12-20T13:01:28.059484+00:00",
+ "last_post_at": "2026-12-20T13:16:40.245508+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3235,7 +3236,7 @@
    "left": 3
   },
   "2026-12-20": {
-   "joined": 5,
+   "joined": 6,
    "left": 2
   }
  },
@@ -4440,14 +4441,6 @@
   },
   {
    "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-20-14",
-   "store": "ali_coupon",
-   "url": "coupon"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-20-15",
@@ -4459,6 +4452,14 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-20-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-20-14",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5307,7 +5308,7 @@
   "ali-1005007567580023": "2026-11-26T19:16:13.561262+00:00",
   "ali-1005007589172508": "2026-12-01T14:31:05.321879+00:00",
   "ali-1005007598186123": "2026-12-15T11:20:35.219778+00:00",
-  "ali-1005007600399738": "2026-12-12T12:31:36.304232+00:00",
+  "ali-1005007600399738": "2026-12-20T13:16:40.192589+00:00",
   "ali-1005007604361403": "2026-11-28T19:00:56.366313+00:00",
   "ali-1005007605939585": "2026-11-22T08:45:48.430699+00:00",
   "ali-1005007628433434": "2026-11-23T19:30:56.080876+00:00",
@@ -5822,9 +5823,9 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/wireless earbuds",
   "pick",
   "aliexpress/espresso accessories",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -5836,17 +5837,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "kids",
   "kitchen",
   "fashion",
   "tech",
   "fashion",
   "kitchen",
-  "fashion"
+  "fashion",
+  "car"
  ],
  "recent_titles": [
-  "Papillon Back Massager with Heat,Shiatsu Pillow for Body Pain Relief Gray",
   "Magnetic Suction Phone Mount 360\u00b0 Adjustable Vacuum Foldable Phone Holder Car Mounted Adsorption Bracket Universal Car Bracket",
   "RELIC by Fossil Women's Watch",
   "HAYLOU Watch Faro Voice Calling Smart Watch 2.01'' HD Screen 24H Health Monitor 150+ Sports Modes Bluetooth Smartwatch Men Women",
@@ -5857,7 +5857,8 @@
   "QCY T13 ANC Active Noise Cancelling Wireless Earbuds Bluetooth 5.3 Headphones 4 Mics ENC Clear Calls Earphones 30H Playtime IPX5",
   "U.S. POLO ASSN. Men\u2019s Quarter Zip Mock Neck Sweater, Textured Knit Pullover",
   "2026 Stainless Steel Coffee Portafilter Remover Tool Durable Espresso Machine Accessory for Coffee Powder Cup Disassembly",
-  "Calvin Klein Women's Monogram Logo Crewneck T-Shirt"
+  "Calvin Klein Women's Monogram Logo Crewneck T-Shirt",
+  "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6191,7 +6192,7 @@
   "shot-1121-8"
  ],
  "since_ali": 1,
- "tg_offset": 260137114,
+ "tg_offset": 260137115,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
