@@ -222,7 +222,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 3
+  "2026-12-20": 4
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -396,7 +396,7 @@
   "B0DYP8XXB9": "2026-12-13T06:01:23.602473+00:00",
   "B0DZ2T631C": "2026-12-04T07:31:07.837384+00:00",
   "B0DZML2RR7": "2026-11-27T06:31:14.418153+00:00",
-  "B0DZZSD339": "2026-12-11T11:31:15.897786+00:00",
+  "B0DZZSD339": "2026-12-20T06:16:50.724146+00:00",
   "B0F1HGL69D": "2026-12-06T13:46:17.927773+00:00",
   "B0F1Y8WH4Y": "2026-11-23T06:31:02.420314+00:00",
   "B0F29C7KHK": "2026-11-30T15:45:46.614659+00:00",
@@ -835,7 +835,7 @@
   "columbia heavenly hooded jacket": "2026-11-30T07:01:47.401980+00:00",
   "columbia kruser ridge iii": "2026-12-19T12:46:40.514731+00:00",
   "columbia labyrinth loop ii": "2026-12-06T17:33:01.184328+00:00",
-  "columbia men s glennaker": "2026-12-19T10:03:56.088099+00:00",
+  "columbia men s glennaker": "2026-12-20T06:16:50.724153+00:00",
   "columbia men s hart": "2026-12-13T18:31:02.944785+00:00",
   "columbia northern utilizer ii": "2026-12-13T06:46:19.905873+00:00",
   "columbia park sherpa pullover": "2026-12-08T13:01:13.729834+00:00",
@@ -3174,7 +3174,7 @@
  "last_group_at": "2026-12-19T17:18:50.334864+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-20T06:01:40.539854+00:00",
+ "last_post_at": "2026-12-20T06:16:50.723613+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4524,7 +4524,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-19-22",
+   "sid": "focus-brand-fashion-2026-12-20-8",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5033,7 +5033,7 @@
   "B0FY94MGDV": "2026-12-10T17:48:41.855889+00:00",
   "B0FYFDD1WW": "2026-12-03T08:17:23.915322+00:00",
   "B0FYHVN9RY": "2026-12-12T06:32:13.459672+00:00",
-  "B0FYHWZCS2": "2026-12-11T11:31:15.814383+00:00",
+  "B0FYHWZCS2": "2026-12-20T06:16:50.701373+00:00",
   "B0FYHXW4VM": "2026-12-09T05:16:30.515630+00:00",
   "B0FYJ1FJF6": "2026-12-04T14:48:58.179819+00:00",
   "B0FYK3JQ9G": "2026-12-14T16:16:42.521868+00:00",
@@ -5872,10 +5872,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/power bank",
   "pick",
-  "aliexpress/squishy blind box"
+  "aliexpress/squishy blind box",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5886,17 +5886,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "tech",
   "home",
   "fashion",
   "tech",
   "home",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "Levi's Women's Middy Balloon Jeans",
   "Plush Makeup Bags with Handle Soft Travel Cosmetic Storage Bag Portable Love Print Organizer Pencil Case Cute Clutch Pouch",
   "Champion Men's Graphic Short Sleeve T-Shirt",
   "Emergency Battery Jump Cable Clamps With EC5 Plug Connector 12V Starting Device Jump Starter Alligator Clip For Car Trucks",
@@ -5907,7 +5906,8 @@
   "New Balance Men's 574 V3 Sneakers",
   "Wurkkos HD20 Rechargeable Headlamp 2000LM Magnetic Torch IP68 Spotlight Floodlight 21700 EDC Headlight Power Bank for Camping",
   "Calphalon Ceramic Nonstick Cookware Set, Quick Cleaning, Metal Utensil-Safe",
-  "30PCS Pop Fidget Toys Mini Pop Keychains Toddler Toys Fidgets Pack Sensory Toys Bulk Packs Reduce Pressure Party Favors Gifts"
+  "30PCS Pop Fidget Toys Mini Pop Keychains Toddler Toys Fidgets Pack Sensory Toys Bulk Packs Reduce Pressure Party Favors Gifts",
+  "Columbia Men\u2019s Glennaker Lake II Rain Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6240,7 +6240,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137106,
  "user_msgs": [
   {

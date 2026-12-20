@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0DR3JPPTX",
-  "title": "Schylling NeeDoh Fuzz Ball Flower Power - Sensory Toy with a Velvet Texture and Soft Cloud Squish - Pattern You Can See and Feel - Ages 3 and Up - Color May Vary; One Per Pack",
-  "title_he": "Schylling NeeDoh Fuzz Ball Flower Power - Sensory Toy with a Velvet Texture and Soft Cloud Squish - Pattern You Can See and Feel - Ages…",
-  "price": "$9.99",
-  "was": "$30.99",
-  "discount": "68%",
-  "rating": "4.5",
-  "reviews": "741",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3010,
-  "image": "https://m.media-amazon.com/images/I/71jIBzi8etL._AC_SL1500_.jpg",
-  "variant": 205,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3010,
-   3011
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/b09aab96-ff48-4e6f-8c62-dc01e39c093e/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-19T11:16:45.564301+00:00"
- },
- {
   "asin": "ali-1005008704548378",
   "title": "Grey/Silver Pull Out Kitchen Faucet, Flexible Hot and Cold Water Kitchen Sink Mixer Faucet Deck Mounted with Stream Shower Mode",
   "title_he": "ברז מטבח אפור/כסף נשלף, מים חמים וקרים גמישים למיקסר כיור מטבח סיפון מותקן עם מצב מקלחת זרם",
@@ -1174,5 +1144,35 @@
   "category_en": "",
   "category_he": "",
   "posted_at": "2026-12-20T06:01:40.538259+00:00"
+ },
+ {
+  "asin": "B0FYHWZCS2",
+  "title": "Columbia Men’s Glennaker Lake II Rain Jacket",
+  "title_he": "מעיל גשם גלנאקר לייק II של קולומביה לגברים",
+  "price": "$42.00",
+  "was": "$70.00",
+  "discount": "40%",
+  "rating": "4.5",
+  "reviews": "5,152",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3085,
+  "image": "https://m.media-amazon.com/images/I/61131OFfp9L._AC_SL1500_.jpg",
+  "variant": 674,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3085,
+   3086
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/eecc4ee0-a609-4af1-8580-1cf4331c8749.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-20T06:16:50.721396+00:00"
  }
 ]
