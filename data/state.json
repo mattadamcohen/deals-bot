@@ -18,6 +18,7 @@
   "desk organizer": "2026-12-18T16:01:29.548414+00:00",
   "door draft stopper": "2026-12-19T15:01:02.263177+00:00",
   "drawer organizer": "2026-12-16T15:31:30.265868+00:00",
+  "espresso accessories": "2026-12-20T12:31:04.810749+00:00",
   "fridge organizer": "2026-12-19T10:46:05.125131+00:00",
   "gaming headset": "2026-12-18T14:16:40.812475+00:00",
   "gaming keyboard mechanical": "2026-12-18T06:16:37.073269+00:00",
@@ -224,7 +225,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 18
+  "2026-12-20": 19
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1528,6 +1529,7 @@
   "squishy snowflake ice cubes": "2026-12-07T07:45:54.817153+00:00",
   "stackable tool box organizer": "2026-11-22T19:00:55.566215+00:00",
   "stainless steel": "2026-12-13T05:31:09.376053+00:00",
+  "stainless steel coffee portafilter": "2026-12-20T12:31:09.299341+00:00",
   "stainless steel divided food": "2026-12-06T19:01:05.345085+00:00",
   "stainless steel wireless recharging": "2026-12-13T16:16:21.254376+00:00",
   "stanley everyday camp mug": "2026-11-22T15:46:33.323611+00:00",
@@ -3150,7 +3152,7 @@
  "last_group_at": "2026-12-20T10:18:58.328069+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-20T11:20:53.072986+00:00",
- "last_post_at": "2026-12-20T12:16:48.202983+00:00",
+ "last_post_at": "2026-12-20T12:31:09.298943+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4420,15 +4422,6 @@
   },
   {
    "alt": [],
-   "id": "B097S7MYK2",
-   "not_before": "2026-12-20T12:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1220x-B097S7MYK2",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B097S7MYK2"
-  },
-  {
-   "alt": [],
    "id": "B0DDTNJD9P",
    "not_before": "2026-12-21T12:30:00+00:00",
    "over_cap_ok": true,
@@ -5196,6 +5189,7 @@
   "ali-1005006860956768": "2026-12-02T07:46:02.553487+00:00",
   "ali-1005006860959251": "2026-11-24T06:45:46.165980+00:00",
   "ali-1005006860965680": "2026-12-09T14:31:03.877265+00:00",
+  "ali-1005006861178072": "2026-12-20T12:31:09.267148+00:00",
   "ali-1005006863722805": "2026-11-30T05:46:04.415075+00:00",
   "ali-1005006863785746": "2026-12-10T19:01:33.307611+00:00",
   "ali-1005006863788773": "2026-11-30T15:30:56.833506+00:00",
@@ -5828,10 +5822,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/bag sealing clips",
   "fashion/679394011",
   "aliexpress/wireless earbuds",
-  "pick"
+  "pick",
+  "aliexpress/espresso accessories"
  ],
  "recent_groups": [
   "pc",
@@ -5842,17 +5836,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "fashion",
   "kids",
   "kitchen",
   "fashion",
   "tech",
-  "fashion"
+  "fashion",
+  "kitchen"
  ],
  "recent_titles": [
-  "Skechers Women's Squad Chaos in Color Sneaker",
   "BANGE Expandable Men's Backpack Waterproof 17.3 in Laptop Backpack Man Large Capacity Hiking Travel Bag Male Backpacks for Men",
   "Papillon Back Massager with Heat,Shiatsu Pillow for Body Pain Relief Gray",
   "Magnetic Suction Phone Mount 360\u00b0 Adjustable Vacuum Foldable Phone Holder Car Mounted Adsorption Bracket Universal Car Bracket",
@@ -5863,7 +5856,8 @@
   "Random Color Food Sealing Clips Keep Snacks Fresh And Dry Practical Helper For Daily Kitchen Storage Organization",
   "Skechers Women's Summits Dazzling Haze",
   "QCY T13 ANC Active Noise Cancelling Wireless Earbuds Bluetooth 5.3 Headphones 4 Mics ENC Clear Calls Earphones 30H Playtime IPX5",
-  "U.S. POLO ASSN. Men\u2019s Quarter Zip Mock Neck Sweater, Textured Knit Pullover"
+  "U.S. POLO ASSN. Men\u2019s Quarter Zip Mock Neck Sweater, Textured Knit Pullover",
+  "2026 Stainless Steel Coffee Portafilter Remover Tool Durable Espresso Machine Accessory for Coffee Powder Cup Disassembly"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6196,7 +6190,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137114,
  "user_msgs": [
   {
