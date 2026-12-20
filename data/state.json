@@ -3152,7 +3152,8 @@
   "6963095943",
   "502701342",
   "7810770556",
-  "8505155185"
+  "8505155185",
+  "9024944974"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -3255,7 +3256,7 @@
    "left": 3
   },
   "2026-12-20": {
-   "joined": 1,
+   "joined": 2,
    "left": 1
   }
  },
@@ -6239,7 +6240,7 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260137104,
+ "tg_offset": 260137106,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
@@ -6253,6 +6254,13 @@
    "chat_id": 6464359626,
    "name": "mig guy",
    "text": "\u05dc\u05de\u05d4 \u05dc\u05d5\u05e7\u05d7 \u05dc\u05da \u05e9\u05e2\u05d5\u05ea \u05dc\u05d7\u05d6\u05d5\u05e8 \u05d0\u05dc\u05d9\u05d9? \u05d2\u05dd \u05d0\u05e0\u05d9 \u05d9\u05d5\u05d3\u05e2 \u05dc\u05d7\u05e4\u05e9 \u05d1\u05d0\u05de\u05d6\u05d5\u05df. \u05de\u05d4 \u05de\u05d9\u05d5\u05d7\u05d3 \u05d1\u05da?",
+   "username": ""
+  },
+  {
+   "at": "2026-12-20T05:45:57.891130+00:00",
+   "chat_id": -2074374120304,
+   "name": "Dani Zi",
+   "text": "\u05d0\u05d4\u05d5\u05d1\u05d4 \u05e9\u05dc\u05d9 \u05d1\u05d5\u05e7\u05d9\u05d9\u05d9 \u05d8\u05d5\u05d9\u05d9\u05d9 \u05d4\u05ea\u05e2\u05d5\u05e8\u05e8\u05ea\u05d9 \u05de\u05d4\u05e0\u05d9\u05ea\u05d5\u05d7",
    "username": ""
   }
  ]
