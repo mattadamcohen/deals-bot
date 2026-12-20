@@ -223,7 +223,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 13
+  "2026-12-20": 14
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1141,6 +1141,7 @@
   "lee big tall legendary": "2026-12-17T10:04:07.028753+00:00",
   "lee extreme motion athletic": "2026-11-29T19:31:08.049466+00:00",
   "lee extreme motion regular": "2026-12-14T10:18:54.118521+00:00",
+  "lee extreme motion straight": "2026-12-20T10:18:58.327351+00:00",
   "lee legendary regular boot": "2026-12-17T10:04:06.958914+00:00",
   "lee legendary slim straight": "2026-12-09T10:04:21.503868+00:00",
   "lee legendary workwear carpenter": "2026-12-11T17:09:27.517923+00:00",
@@ -1167,7 +1168,7 @@
   "levi's original fit jeans": "2026-12-05T16:17:45.428087+00:00",
   "levi's original trucker jacket": "2026-12-02T18:16:53.947578+00:00",
   "levi's pack boxer brief": "2026-12-15T11:45:50.567505+00:00",
-  "levi's regular fit jeans": "2026-12-09T07:16:10.437418+00:00",
+  "levi's regular fit jeans": "2026-12-20T10:18:58.242693+00:00",
   "levi's ribcage straight full": "2026-11-28T15:01:17.892787+00:00",
   "levi's shaping tailored wide": "2026-12-14T10:18:53.954642+00:00",
   "levi's shaping wide-leg jeans": "2026-11-21T14:04:37.236250+00:00",
@@ -1686,6 +1687,7 @@
   "wrangler comfort flex waist": "2026-12-03T15:31:44.675690+00:00",
   "wrangler corduroy trucker jacket": "2026-12-13T10:48:34.946422+00:00",
   "wrangler cowboy cut slim": "2026-12-11T17:09:27.468146+00:00",
+  "wrangler original fit active": "2026-12-20T10:18:58.289036+00:00",
   "wrangler quilted lined jacket": "2026-12-19T07:46:27.801741+00:00",
   "wrangler relaxed fit stretch": "2026-11-25T14:45:47.411234+00:00",
   "wrangler retro slim fit": "2026-12-10T07:31:16.016401+00:00",
@@ -1735,7 +1737,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-04-12",
   "focus-men-s-brand-fashion-2026-12-05-18",
   "focus-men-s-brand-fashion-2026-12-05-21",
   "focus-men-s-brand-fashion-2026-12-06-11",
@@ -1794,7 +1795,8 @@
   "focus-men-s-brand-fashion-2026-12-19-12",
   "focus-men-s-brand-fashion-2026-12-19-18",
   "focus-men-s-brand-fashion-2026-12-19-21",
-  "focus-men-s-brand-fashion-2026-12-20-11"
+  "focus-men-s-brand-fashion-2026-12-20-11",
+  "focus-men-s-brand-fashion-2026-12-20-12"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3127,9 +3129,9 @@
   "893866174",
   "2095647056"
  ],
- "group_idx": 2,
+ "group_idx": 3,
  "group_sent": {
-  "2026-12-19": 2
+  "2026-12-20": 1
  },
  "group_tries": {
   "2026-12-13": 1
@@ -3142,10 +3144,10 @@
  ],
  "last_bundle_day": "2026-11-29",
  "last_coupon_day": "2026-12-13",
- "last_group_at": "2026-12-19T17:18:50.334864+00:00",
+ "last_group_at": "2026-12-20T10:18:58.328069+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-20T09:49:58.063191+00:00",
- "last_post_at": "2026-12-20T09:50:05.579172+00:00",
+ "last_post_at": "2026-12-20T10:18:58.327360+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4452,6 +4454,22 @@
    "sid": "focus-2026-12-20-11",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-20-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-20-12",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4462,6 +4480,7 @@
   "B000GAYQJ0": "2026-11-20T12:04:43.929256+00:00",
   "B000N8TJNS": "2026-12-14T12:16:44.260341+00:00",
   "B000OR2RNM": "2026-11-15T06:33:10.959018+00:00",
+  "B0018QS4B2": "2026-12-20T10:18:58.224972+00:00",
   "B0018QTTG6": "2026-12-09T07:16:10.381759+00:00",
   "B002G9UD96": "2026-12-12T05:01:52.396406+00:00",
   "B002GHC19I": "2026-12-18T18:01:36.758043+00:00",
@@ -4518,6 +4537,7 @@
   "B06W2JSJ4H": "2026-11-16T18:16:27.038328+00:00",
   "B06XKM26TC": "2026-12-13T10:48:34.723779+00:00",
   "B06XWJ569S": "2026-12-18T10:19:01.586978+00:00",
+  "B06ZY68Q55": "2026-12-20T10:18:58.289045+00:00",
   "B071158G68": "2026-12-02T18:16:53.866602+00:00",
   "B071GGC6PM": "2026-12-11T17:09:27.517935+00:00",
   "B071NFVVNG": "2026-11-18T14:34:05.343668+00:00",
@@ -4641,6 +4661,7 @@
   "B093QMCXMM": "2026-12-16T06:16:11.067964+00:00",
   "B094S5TXLL": "2026-12-15T17:01:09.893568+00:00",
   "B09691PQHX": "2026-11-29T14:31:08.774946+00:00",
+  "B096G6TN11": "2026-12-20T10:18:58.242702+00:00",
   "B0971NTY4Q": "2026-12-16T10:31:00.471226+00:00",
   "B097J3YNRB": "2026-12-14T05:01:44.224604+00:00",
   "B097S7MYK2": "2026-12-18T18:31:20.761994+00:00",
