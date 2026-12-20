@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-20T07:41:34.570806+00:00",
+ "generated_at": "2026-12-20T11:20:53.910992+00:00",
  "telegram": {
-  "subscribers": 663,
+  "subscribers": 665,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -81,7 +81,7 @@
    },
    {
     "date": "2026-12-20",
-    "subs": 663
+    "subs": 665
    }
   ],
   "giveaway_entries": 12,
@@ -115,7 +115,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1311,
+  "total": 1320,
   "by_day": [
    [
     "2026-11-14",
@@ -255,31 +255,31 @@
    ],
    [
     "2026-12-18",
-    50
+    47
    ],
    [
     "2026-12-19",
-    58
+    56
    ],
    [
     "2026-12-20",
-    9
+    23
    ]
   ],
   "by_store": {
-   "amazon": 629,
-   "aliexpress": 644,
+   "amazon": 635,
+   "aliexpress": 647,
    "ksp": 38
   },
   "by_theme": {
-   "tech": 274,
-   "fashion": 256,
-   "other": 230,
+   "tech": 275,
+   "fashion": 260,
+   "other": 231,
    "home": 192,
-   "kids": 158,
-   "kitchen": 85,
+   "kids": 159,
+   "kitchen": 86,
    "sport": 42,
-   "car": 37,
+   "car": 38,
    "beauty": 37
   },
   "ships_from_israel": 20,
@@ -287,7 +287,7 @@
  },
  "instagram": {
   "followers": 287,
-  "posts": 153
+  "posts": 154
  },
  "aliexpress": {
   "items": 97,
@@ -296,9 +296,9 @@
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 24,
+   "Buyer Confirmed Receipt": 26,
    "Invalid": 2,
-   "Payment Completed": 73
+   "Payment Completed": 71
   },
   "by_day": [
    [
@@ -676,14 +676,14 @@
    },
    {
     "date": "2026-12-04",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 5.12,
     "commission": 0.35,
     "title": "Night Light with Twilight Sensor, 5 Brightness Levels, ON/OF"
    },
    {
     "date": "2026-12-04",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 1.41,
     "commission": 0.09,
     "title": "Ultra-strong Double Sided Adhesive Monster Tape Home Applian"
