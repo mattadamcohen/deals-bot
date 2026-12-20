@@ -10,6 +10,7 @@
   "aroma diffuser": "2026-12-19T20:31:18.568298+00:00",
   "backpack": "2026-12-17T06:46:39.335270+00:00",
   "building blocks set": "2026-12-18T10:46:11.189152+00:00",
+  "camping lantern": "2026-12-20T06:31:10.182232+00:00",
   "car jump starter": "2026-12-19T19:15:56.845762+00:00",
   "car seat gap organizer": "2026-12-19T16:31:58.194096+00:00",
   "closet organizer": "2026-12-19T05:01:18.182775+00:00",
@@ -48,7 +49,6 @@
   "retro handheld game console": "2026-12-19T13:16:32.493598+00:00",
   "shower head high pressure": "2026-12-19T19:46:09.993593+00:00",
   "smart door lock fingerprint": "2026-12-19T07:31:36.969531+00:00",
-  "smart watch": "2026-12-16T05:45:46.955403+00:00",
   "squishy blind box": "2026-12-20T05:31:04.684824+00:00",
   "storage organizer": "2026-12-18T05:01:28.652449+00:00",
   "tool set home": "2026-12-18T13:02:27.772896+00:00",
@@ -222,7 +222,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 4
+  "2026-12-20": 5
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1666,7 +1666,7 @@
   "usb c to garmin": "2026-12-16T20:31:24.045064+00:00",
   "usb external hdd case": "2026-12-12T19:06:15.582591+00:00",
   "usb pc led strip": "2026-12-11T18:46:04.009028+00:00",
-  "usb rechargeable led flashlight": "2026-11-29T12:00:55.785651+00:00",
+  "usb rechargeable led flashlight": "2026-12-20T06:31:14.456315+00:00",
   "usb rgbic neon rope": "2026-12-16T08:16:01.915675+00:00",
   "usb starry sky projector": "2026-12-08T07:54:30.748767+00:00",
   "uwant y carpet spot": "2026-12-02T10:05:35.329241+00:00",
@@ -3174,7 +3174,7 @@
  "last_group_at": "2026-12-19T17:18:50.334864+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-20T06:16:50.723613+00:00",
+ "last_post_at": "2026-12-20T06:31:14.455984+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5669,6 +5669,7 @@
   "ali-1005012014144008": "2026-11-23T12:30:54.356825+00:00",
   "ali-1005012014473802": "2026-12-14T16:46:35.214455+00:00",
   "ali-1005012030079876": "2026-11-21T09:00:55.161403+00:00",
+  "ali-1005012049683326": "2026-12-20T06:31:14.428926+00:00",
   "ali-1005012058025444": "2026-12-19T12:31:40.620415+00:00",
   "ali-1005012062436481": "2026-11-25T18:01:06.868045+00:00",
   "ali-1005012071661126": "2026-12-03T20:20:18.304411+00:00",
@@ -5872,10 +5873,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/power bank",
   "pick",
   "aliexpress/squishy blind box",
-  "pick"
+  "pick",
+  "aliexpress/camping lantern"
  ],
  "recent_groups": [
   "beauty",
@@ -5886,17 +5887,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "home",
   "fashion",
   "tech",
   "home",
   "kids",
-  "fashion"
+  "fashion",
+  "sport"
  ],
  "recent_titles": [
-  "Plush Makeup Bags with Handle Soft Travel Cosmetic Storage Bag Portable Love Print Organizer Pencil Case Cute Clutch Pouch",
   "Champion Men's Graphic Short Sleeve T-Shirt",
   "Emergency Battery Jump Cable Clamps With EC5 Plug Connector 12V Starting Device Jump Starter Alligator Clip For Car Trucks",
   "Mens Flannel Jacket Fleece Lined Plaid Shirt Winter Zip Up Hoodies",
@@ -5907,7 +5907,8 @@
   "Wurkkos HD20 Rechargeable Headlamp 2000LM Magnetic Torch IP68 Spotlight Floodlight 21700 EDC Headlight Power Bank for Camping",
   "Calphalon Ceramic Nonstick Cookware Set, Quick Cleaning, Metal Utensil-Safe",
   "30PCS Pop Fidget Toys Mini Pop Keychains Toddler Toys Fidgets Pack Sensory Toys Bulk Packs Reduce Pressure Party Favors Gifts",
-  "Columbia Men\u2019s Glennaker Lake II Rain Jacket"
+  "Columbia Men\u2019s Glennaker Lake II Rain Jacket",
+  "MINI USB Rechargeable LED Flashlight Portable Tail Magnet Work Light Super Bright Camping Lantern Side COB Emergency Torch Light"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6240,7 +6241,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137106,
  "user_msgs": [
   {
