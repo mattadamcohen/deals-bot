@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:36:35.038249+00:00",
+ "generated_at": "2026-12-20T07:41:34.570806+00:00",
  "telegram": {
   "subscribers": 663,
   "subs_history": [
@@ -1126,25 +1126,25 @@
  },
  "amazon": {
   "connected": false,
-  "note": "Rolling 30 days (Nov 19 - Dec 18). 7 items ordered but not shipped yet ($224).",
-  "source": "Amazon Associates earnings report, last 30 days Nov 19 - Dec 18 2026 (read from Matt's open tab Dec 20, last updated Dec 19 22:39 PST)",
-  "clicks": 2101,
-  "items_ordered": 59,
+  "note": "All time (Nov 1 - Dec 19). 11 items ordered but not shipped yet ($330).",
+  "source": "Amazon Associates earnings report, custom range Nov 1 - Dec 19 2026 (all time, read from Matt's open tab Dec 20, last updated Dec 19 22:39 PST)",
+  "clicks": 2279,
+  "items_ordered": 63,
   "items_shipped": 52,
   "items_returned": 0,
-  "revenue": 2245.3,
+  "revenue": 2351.76,
   "commission_rate": 0.0384,
   "commission": 77.61,
-  "as_of": "2026-12-18",
-  "ordered_revenue": 2245.3,
+  "as_of": "2026-12-19",
+  "ordered_revenue": 2351.76,
   "shipped_revenue": 2021.66,
   "clicks_by_category": {
-   "Clothing & Accessories": 1129,
+   "Clothing & Accessories": 1228,
+   "Other": 426,
    "Shoes, Handbags": 398,
-   "Other": 358,
    "Kitchen & Dining": 76,
+   "Home": 49,
    "None": 44,
-   "Home": 38,
    "Computers": 34,
    "Beauty & Grooming": 13,
    "Toys & Games": 11
