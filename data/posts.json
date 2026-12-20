@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B093QHVM8N",
-  "title": "New Balance Men's 574 V3 Sneakers",
-  "title_he": "New Balance Men's 574 V3 Sneakers",
-  "price": "$74.95",
-  "was": "$99.99",
-  "discount": "25%",
-  "rating": "4.6",
-  "reviews": "374",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3075,
-  "image": "https://m.media-amazon.com/images/I/61m7fnIF6mL._AC_SL1500_.jpg",
-  "variant": 154,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3075,
-   3076
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/c5f2ba73-6c74-4804-8420-f30b39b1e1bf/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-19T20:46:18.472784+00:00"
- },
- {
   "asin": "ali-1005008539635172",
   "title": "Wurkkos HD20 Rechargeable Headlamp 2000LM Magnetic Torch IP68 Spotlight Floodlight 21700 EDC Headlight Power Bank for Camping",
   "title_he": "Workkos HD20 פנס נטענת 2000LM לפיד מגנטי IP68 זרקור פנס 21700 EDC פנס כוח בנק לקמפינג",
@@ -1179,5 +1149,32 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-20T16:02:24.758884+00:00"
+ },
+ {
+  "asin": "ali-1005011843167825",
+  "title": "DATA FROG High-Rise Thumb Grip Caps For PS4 Controller / For Xbox One Controller Analog Stick Joystick Cover FPS Gaming",
+  "title_he": "DATA FROG כובעי אחיזה גבוהים עבור בקר PS4 / עבור בקר Xbox One אנלוגי מקל ג'ויסטיק כיסוי FPS Gaming",
+  "price": "$2.76",
+  "was": "$6.66",
+  "discount": "58%",
+  "rating": "95.3%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 3141,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S06a00cea8c194744b750f2195ff2ae57A.jpg",
+  "variant": 436,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4k72BfLsLocQ0rvxjxTOeNKDdDNes2wtJHb1wQFawDmKJ1TpnX2XcKfJxA16FkjKJN1Dagx6qrqicsc27m0evs2BJsUkxy6dH0XYfs7Hnsl81yySATrUBdvQedHP5i98InTJR1hJkdVyiHYB1mQDBd0hX5KSW9vJ5wPBiU7j6qTjGrCBxfcPbutBLaACtNj7peaMbrHfQKX7Oc1C2jsPfWMWJ5PZyMs3bH35IdspoLka00Eq2Bvgq8m7PGpwDewXnOB7zNIfN6WkFwWRcrvjHfdtd22Y4r2njoOrZ6x5oNfCydUZlAqdImODG5BnPp3u1Vn1And8VRVdToXrdEBUvXNo0KobwcgPWyZcAs2OjHyZil47TPFGgrRmo23NbEQizgCIgrDChI95MtkY19qi5nVZMlmCkLLHJgQ22zBxCz5mWVM5OTd6VQceEW0UOIPm3NdVaBi7OQ8tDSZj8MlV5IflGExuIaTb9BJ0850f9oBhhnapZ0JqxRhlzBUKjcd2GO88iL6WEFJ1wqGGNgUr9Qj2m2IeHH1IJYzrHpZA3RK2YR4g8vLu4TPYFHKgbYWlisnKgFkIa5vNQAB0MoZ51R5afCSPd5sg6hvaXwWLWnINFQra20RgvzDPDPXFoQS4y1NdPm5oqxEdsTETsFw9CNrfrfHlFMMkVLHi9l8as4FRelkHhju8Of3wwwHdaFXKJ0a6dl6DOR8NP4",
+  "sold": "1,000",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/ps5 accessories",
+  "category_en": "Gaming",
+  "category_he": "גיימינג",
+  "posted_at": "2026-12-20T16:16:04.193602+00:00"
  }
 ]
