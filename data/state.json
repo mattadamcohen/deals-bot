@@ -230,12 +230,12 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 31
+  "2026-12-20": 32
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
   "B000CBSNKQ": "2026-11-22T19:34:12.138464+00:00",
-  "B002G9UDEQ": "2026-12-15T18:17:12.169727+00:00",
+  "B002G9UDEQ": "2026-12-20T18:01:54.216843+00:00",
   "B003URSIKO": "2026-12-03T19:46:00.012976+00:00",
   "B00M2UKQXC": "2026-12-08T19:01:13.388717+00:00",
   "B00X7HICQC": "2026-12-08T18:01:41.675468+00:00",
@@ -779,7 +779,7 @@
   "car vacuum cleaner pa": "2026-11-26T15:15:54.674647+00:00",
   "care bears plush keychain": "2026-12-17T06:46:43.916012+00:00",
   "carhartt force relaxed fit": "2026-12-16T13:46:43.389677+00:00",
-  "carhartt iconic k logo": "2026-12-15T18:17:12.169733+00:00",
+  "carhartt iconic k logo": "2026-12-20T18:01:54.216849+00:00",
   "carhartt loose fit heavyweight": "2026-12-18T18:01:36.840762+00:00",
   "carote ceramic nonstick qt": "2026-11-26T10:45:57.114803+00:00",
   "casio a wa series": "2026-12-08T16:50:22.162507+00:00",
@@ -3173,7 +3173,7 @@
  "last_group_at": "2026-12-20T17:34:23.595197+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-20T11:20:53.072986+00:00",
- "last_post_at": "2026-12-20T17:34:23.594431+00:00",
+ "last_post_at": "2026-12-20T18:01:54.216326+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4461,25 +4461,25 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-20-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-20-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-20-19",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-20-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-20-20",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4505,6 +4505,7 @@
   "B005JVP2NU": "2026-12-08T16:50:22.119203+00:00",
   "B008AXURAW": "2026-12-01T10:46:14.825585+00:00",
   "B008CDT6E8": "2026-12-15T05:16:32.816219+00:00",
+  "B008G7AD6K": "2026-12-20T18:01:54.162145+00:00",
   "B008G7JAMS": "2026-12-15T18:17:12.152285+00:00",
   "B00949CTQQ": "2026-11-22T17:16:16.059958+00:00",
   "B00ENF163I": "2026-12-07T16:05:40.789842+00:00",
@@ -5853,10 +5854,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/ps5 accessories",
   "pick",
-  "aliexpress/lint remover"
+  "aliexpress/lint remover",
+  "pick"
  ],
  "recent_groups": [
   "pc",
@@ -5867,17 +5868,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "tech",
   "home",
   "fashion",
   "tech",
   "fashion",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "2026 Stainless Steel Coffee Portafilter Remover Tool Durable Espresso Machine Accessory for Coffee Powder Cup Disassembly",
   "Calvin Klein Women's Monogram Logo Crewneck T-Shirt",
   "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories",
   "LED Note Board DIY Acrylic Message Board Children\u2018s Drawing Board With Night Light Colorful Pens Kids Persent Birthday Gift",
@@ -5888,7 +5888,8 @@
   "Columbia Women's Kruser Ridge III Softshell Jacket",
   "DATA FROG High-Rise Thumb Grip Caps For PS4 Controller / For Xbox One Controller Analog Stick Joystick Cover FPS Gaming",
   "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
-  "Portable Lint Remover Pet Hair Remover Brush Manual Lint Roller Sofa Clothes Cleaning Lint Brush Fuzz Fabric Shaver Brush Tool"
+  "Portable Lint Remover Pet Hair Remover Brush Manual Lint Roller Sofa Clothes Cleaning Lint Brush Fuzz Fabric Shaver Brush Tool",
+  "Carhartt Men's Iconic K288 Logo Sweatshirt"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6221,7 +6222,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137121,
  "user_msgs": [
   {
