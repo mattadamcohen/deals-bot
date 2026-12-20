@@ -52,6 +52,7 @@
   "smart door lock fingerprint": "2026-12-19T07:31:36.969531+00:00",
   "smart watch": "2026-12-20T09:01:07.100321+00:00",
   "squishy blind box": "2026-12-20T05:31:04.684824+00:00",
+  "squishy set": "2026-12-20T20:46:04.025254+00:00",
   "storage organizer": "2026-12-18T05:01:28.652449+00:00",
   "tool set home": "2026-12-18T13:02:27.772896+00:00",
   "travel neck pillow": "2026-12-16T20:46:29.614509+00:00",
@@ -232,7 +233,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 38
+  "2026-12-20": 39
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -890,6 +891,7 @@
   "dae cactus fruit in": "2026-12-02T05:19:26.047223+00:00",
   "dancing cactus song speaker": "2026-12-14T05:16:07.262212+00:00",
   "data frog high-rise thumb": "2026-12-20T16:16:04.195858+00:00",
+  "day christmas dumpling squishy": "2026-12-20T20:46:06.733454+00:00",
   "ddpai dash cam n": "2026-12-08T09:07:13.146613+00:00",
   "denokin portable espresso coffee": "2026-11-21T06:01:01.176222+00:00",
   "dewalt wireless brushless high-power": "2026-11-29T20:31:02.589218+00:00",
@@ -2607,7 +2609,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 672,
+ "giveaway_last_count": 675,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3164,7 +3166,10 @@
   "9057391809",
   "415388805",
   "6030540377",
-  "1042886660"
+  "1042886660",
+  "7727451222",
+  "1631535011",
+  "2031201623"
  ],
  "group_idx": 5,
  "group_sent": {
@@ -3184,7 +3189,7 @@
  "last_group_at": "2026-12-20T17:34:23.595197+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-20T11:20:53.072986+00:00",
- "last_post_at": "2026-12-20T20:32:21.689594+00:00",
+ "last_post_at": "2026-12-20T20:46:06.733234+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3267,7 +3272,7 @@
    "left": 3
   },
   "2026-12-20": {
-   "joined": 12,
+   "joined": 15,
    "left": 3
   }
  },
@@ -5797,6 +5802,7 @@
   "ali-1005013410767445": "2026-11-20T05:01:02.226983+00:00",
   "ali-1005013410819294": "2026-11-19T12:30:54.859058+00:00",
   "ali-1005013422308954": "2026-12-04T12:01:00.391164+00:00",
+  "ali-1005013423760679": "2026-12-20T20:46:06.645480+00:00",
   "ali-1005013443338171": "2026-12-01T09:00:58.339238+00:00",
   "ali-1005013453925282": "2026-12-14T18:31:14.871075+00:00",
   "ali-1005013457363886": "2026-12-03T17:30:52.376381+00:00",
@@ -5871,10 +5877,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/GL.iNet",
   "pick",
   "aliexpress/motion sensor night light",
-  "pick"
+  "pick",
+  "aliexpress/squishy set"
  ],
  "recent_groups": [
   "pc",
@@ -5885,17 +5891,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "home",
   "other",
   "kids",
   "fashion",
   "tech",
   "tech",
   "kitchen",
-  "fashion"
+  "fashion",
+  "kids"
  ],
  "recent_titles": [
-  "Foldable Fabric Shoe Box with Lid, Dustproof Organizer for Clothes & Accessories, Multifunctional Home Storage",
   "Columbia Women's Kruser Ridge III Softshell Jacket",
   "DATA FROG High-Rise Thumb Grip Caps For PS4 Controller / For Xbox One Controller Analog Stick Joystick Cover FPS Gaming",
   "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
@@ -5906,7 +5911,8 @@
   "GL.iNet GL-SFT1200 (Opal) Secure Travel WiFi - AC1200 Dual Band Gigabit Ethernet Wireless Internet Router",
   "Solar Panel for Eufy Outdoor Camera, 5W Solar Panel Charger Compatible with Eufycam, Continuous Power Supply, 9.8ft Charging Cable, IP65 Waterproof, Adjustable Wall Mount, 2 Pack",
   "Motion Sensor Light Wireless LED Night Light Type C Rechargeable Light Cabinet Wardrobe Lamp Staircase Backlight For Kitchen LED",
-  "Carhartt Men's Dearborn Loose Henley T-Shirt"
+  "Carhartt Men's Dearborn Loose Henley T-Shirt",
+  "24 Day Christmas Dumpling Squishy Advent Calendar 2026 Fidget Sensory Countdown Surprise Gift Set for Stress Relief & Relaxation"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6239,8 +6245,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260137122,
+ "since_ali": 0,
+ "tg_offset": 260137125,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
