@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0HL8N82H6",
-  "title": "Mens Flannel Jacket Fleece Lined Plaid Shirt Winter Zip Up Hoodies",
-  "title_he": "ג'קט פלנל לגברים חולצה משובצת משובצת חורף קפוצ'ונים עם רוכסן",
-  "price": "$44.99",
-  "was": "$49.99",
-  "discount": "10%",
-  "rating": "4.6",
-  "reviews": "36",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3065,
-  "image": "https://m.media-amazon.com/images/I/817DdjSz6nL._AC_SL1500_.jpg",
-  "variant": 990,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3065,
-   3066
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/8dce5a8e-dcbe-4647-81c9-b51c8ea303bd/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-19T19:31:12.459435+00:00"
- },
- {
   "asin": "ali-1005012977953504",
   "title": "5 Spray Filtered Shower Heads High Pressure Large Flow ABS Portable Shower Head with Stop Button Universal Bathroom Nozzle",
   "title_he": "5 ראשי מקלחת מסוננים בהתזה בלחץ גבוה זרימה גדולה ABS ראש מקלחת נייד עם לחצן עצירה זרבובית אוניברסלית לאמבטיה",
@@ -1182,5 +1152,36 @@
   "category_en": "Top brands",
   "category_he": "מותגים מובילים",
   "posted_at": "2026-12-20T14:46:05.841148+00:00"
+ },
+ {
+  "asin": "B0FXMZBGH5",
+  "title": "Under Armour Adult Unisex Lockdown 8 Basketball Shoe",
+  "title_he": "Under Armour למבוגרים לשני המינים Lockdown 8 נעל כדורסל",
+  "price": "$52.50",
+  "was": "$70.00",
+  "discount": "25%",
+  "rating": "4.5",
+  "reviews": "222",
+  "rank": "",
+  "source": "campaign",
+  "message_id": 3131,
+  "image": "https://m.media-amazon.com/images/I/5194kuEx88L._AC_SL1000_.jpg",
+  "variant": "",
+  "store": "amazon",
+  "link": "https://www.amazon.com/dp/B0FXMZBGH5?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2981PJ27P99O4&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2981PJ27P99O4_1797093510484",
+  "sold": "",
+  "album_ids": [
+   3132,
+   3133,
+   3134
+  ],
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "",
+  "category_en": "",
+  "category_he": "",
+  "posted_at": "2026-12-20T15:01:23.052223+00:00"
  }
 ]
