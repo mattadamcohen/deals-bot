@@ -232,7 +232,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 33
+  "2026-12-20": 34
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -337,6 +337,7 @@
   "B0CWLNRM2W": "2026-12-08T08:13:23.900733+00:00",
   "B0CYGCLR96": "2026-11-21T15:00:57.312819+00:00",
   "B0CZLLQN45": "2026-12-10T09:04:26.659150+00:00",
+  "B0D11MQ8ZM": "2026-12-20T19:16:59.475432+00:00",
   "B0D1KZ6TDJ": "2026-12-07T14:05:50.535995+00:00",
   "B0D2RYC8T1": "2026-11-21T05:04:19.867253+00:00",
   "B0D3Z563SY": "2026-12-02T14:20:38.753395+00:00",
@@ -1049,6 +1050,7 @@
   "haylou watch s gps": "2026-11-26T06:15:58.985706+00:00",
   "heart shaped charcuterie board": "2026-12-18T07:31:12.916583+00:00",
   "herd mentality board game": "2026-11-25T15:30:57.727908+00:00",
+  "herschel pop quiz backpack": "2026-12-20T19:16:59.475437+00:00",
   "herschel unisex city backpack": "2026-12-08T20:31:56.301536+00:00",
   "high quality magnetic ott-box": "2026-12-04T10:01:01.351402+00:00",
   "homefish outdoor lightweight sports": "2026-12-17T19:31:25.185581+00:00",
@@ -1758,7 +1760,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-05-21",
   "focus-men-s-brand-fashion-2026-12-06-11",
   "focus-men-s-brand-fashion-2026-12-06-12",
   "focus-men-s-brand-fashion-2026-12-06-18",
@@ -1817,7 +1818,8 @@
   "focus-men-s-brand-fashion-2026-12-19-21",
   "focus-men-s-brand-fashion-2026-12-20-11",
   "focus-men-s-brand-fashion-2026-12-20-12",
-  "focus-men-s-brand-fashion-2026-12-20-18"
+  "focus-men-s-brand-fashion-2026-12-20-18",
+  "focus-men-s-brand-fashion-2026-12-20-21"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3176,7 +3178,7 @@
  "last_group_at": "2026-12-20T17:34:23.595197+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-20T11:20:53.072986+00:00",
- "last_post_at": "2026-12-20T19:01:35.992410+00:00",
+ "last_post_at": "2026-12-20T19:16:59.474993+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4464,25 +4466,25 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-20-19",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-20-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-20-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-20-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-20-21",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4757,6 +4759,7 @@
   "B0C12S8QKP": "2026-12-03T11:01:44.462272+00:00",
   "B0C21CW5MK": "2026-12-06T06:01:29.432699+00:00",
   "B0C26ZL5JV": "2026-11-14T07:26:49.591232+00:00",
+  "B0C3B3D66K": "2026-12-20T19:16:59.449718+00:00",
   "B0C3BP6RJ6": "2026-12-07T09:46:32.355144+00:00",
   "B0C3FTCYZL": "2026-11-19T08:31:27.582391+00:00",
   "B0C3V7VTT7": "2026-11-22T11:46:07.952193+00:00",
@@ -5858,10 +5861,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/lint remover",
   "pick",
-  "aliexpress/fidget toy"
+  "aliexpress/fidget toy",
+  "pick"
  ],
  "recent_groups": [
   "pc",
@@ -5872,17 +5875,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "fashion",
   "tech",
   "fashion",
   "home",
   "other",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories",
   "LED Note Board DIY Acrylic Message Board Children\u2018s Drawing Board With Night Light Colorful Pens Kids Persent Birthday Gift",
   "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
   "Essager Mini 30W Type C Charger PD QC3.0 Fast Type C Charger For iPhone 16 15 14 13 Pro Samsung S25 Xiaomi iPad Travel Adapter",
@@ -5893,7 +5895,8 @@
   "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
   "Portable Lint Remover Pet Hair Remover Brush Manual Lint Roller Sofa Clothes Cleaning Lint Brush Fuzz Fabric Shaver Brush Tool",
   "Carhartt Men's Iconic K288 Logo Sweatshirt",
-  "4 Pack Mini Pop Tube Sensory Fidget Toy Colorful Heavy-Duty for Construction Building Educational Toys for Stress Autism ADHD"
+  "4 Pack Mini Pop Tube Sensory Fidget Toy Colorful Heavy-Duty for Construction Building Educational Toys for Stress Autism ADHD",
+  "Herschel Pop Quiz Backpack, Navy/Tan"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6226,7 +6229,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137122,
  "user_msgs": [
   {
