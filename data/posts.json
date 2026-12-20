@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0F35GY71B",
-  "title": "Under Armour Men's Twister Jacket",
-  "title_he": "Under Armour ז'קט טוויסטר לגברים",
-  "price": "$48.61",
-  "was": "",
-  "discount": "28%",
-  "rating": "4.4",
-  "reviews": "21",
-  "rank": 0,
-  "source": "group",
-  "message_id": 3006,
-  "image": "https://m.media-amazon.com/images/I/51fQPs2DmaL._AC_SL1000_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0F35GY71B?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   3005,
-   3006,
-   3007
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/d85a163f-c513-4699-ae79-158d9e9f1c5f.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Men's jackets",
-  "category_he": "3 ג'קטים של מותגים לגברים",
-  "posted_at": "2026-12-19T10:03:56.035875+00:00"
- },
- {
   "asin": "B0CLR8C2PV",
   "title": "Columbia Men’s Glennaker Lake II Rain Jacket",
   "title_he": "Columbia מעיל גשם של Glennaker Lake II לגברים",
@@ -1168,5 +1137,40 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-19T20:46:18.472784+00:00"
+ },
+ {
+  "asin": "ali-1005008539635172",
+  "title": "Wurkkos HD20 Rechargeable Headlamp 2000LM Magnetic Torch IP68 Spotlight Floodlight 21700 EDC Headlight Power Bank for Camping",
+  "title_he": "Workkos HD20 פנס נטענת 2000LM לפיד מגנטי IP68 זרקור פנס 21700 EDC פנס כוח בנק לקמפינג",
+  "price": "$33.26",
+  "was": "$77.74",
+  "discount": "57%",
+  "rating": "98.5%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 3077,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sce6fa4a0baa243598241a043285b5469q.png",
+  "variant": 80,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4nQ4XUTIXjjxEwva2p8xq5Gs6JMGxyly6XXQTuRrpbOExZc3XGm3AKkE6sBce2TqYpHBqvw4oumJ5sugq5QqmcVTof9cgtJm4KqB7OlOzjvrK1xp6tYLkLBqKgjt3kUYl9QGXkXVnBljtrIZwE4j6Qd6Jyh4kloT5YGofediexIqCbxyvwPmu07mdJLYruFxMpuUwxfeETlBLKr6wlviP9lngyQdgVX69FJvdCYOGKH5Ts7Ljullz2JsMiXmnDjlWLBcD9eFHuHZjt1FPHRPhfxcvEQZzMlbC4xpAeZWGU7pSnkgeyuSpFYJoqO5o9fdh50uaZom0D8e0t74Y0kYwpF1sBZ7aZAJdmgrwopUwRpjmKQ6HozuWVkPBhhFidYW2ZMONyHzTwQKQt31GtgM6XGRP8Z3qyB0Iy5xXDSFGgS982CQ3NZ1d1yzZefjU1EJUxYAzi8RqnqUrAiqk5SIBeeTtcSNQqpGJ9DdAb09MKsipQaydfTMagOM8nhX2YLrDTqnW7dQl7bLdZFDvTMnfybLdE2Qitwt34NyOQhoLqtfHHCcY7hfMUjBV3fkfvV9SNDiDrr8CmiNulDwg4L9svFA1YI6NhFogoksIlWzesP2BHbCWWIodrLDDjlRSUsEt8pZMseyFwWOYyBijhIPuwQlaSJhvXHvMQs2RQKsJsUzpgUJyO4UPUiiTvQQerYYfMVCJgwLHszspt",
+  "sold": "2,000",
+  "album_ids": [
+   3077,
+   3078
+  ],
+  "coupon": {
+   "code": "9U9QU5AKHYV1",
+   "off": 4.19,
+   "min": 22.4,
+   "until": "2026-12-31"
+  },
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/2683563146/p/1/e/6/t/10301/4000176862036.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/power bank",
+  "category_en": "Tech",
+  "category_he": "גאדג'טים",
+  "posted_at": "2026-12-20T05:01:38.965204+00:00"
  }
 ]
