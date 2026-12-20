@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0DYF4ZKDH",
-  "title": "LEONC RGB+CCT Smart Floor Lamp, 65 in, 1800 lm, Remote & App",
-  "title_he": "מנורת רצפה חכמה LEONC RGB+CCT, 65 אינץ', 1800 lm, שלט ואפליקציה",
-  "price": "$122.73",
-  "was": "",
-  "discount": "",
-  "rating": "4.4",
-  "reviews": "3,021",
-  "rank": "",
-  "source": "campaign",
-  "message_id": 3046,
-  "image": "https://m.media-amazon.com/images/I/619HuYByAWL._AC_SL1024_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0DYF4ZKDH?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.3NQTMU7B0GYHO&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.3NQTMU7B0GYHO_1797093349417",
-  "sold": "",
-  "album_ids": [
-   3047,
-   3048
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "",
-  "category_en": "",
-  "category_he": "",
-  "posted_at": "2026-12-19T17:01:20.853079+00:00"
- },
- {
   "asin": "B01N5IB20Q",
   "title": "Kingston A400 240GB 2.5\" SATA 3 Internal SSD",
   "title_he": "Kingston A400 240GB 2.5 אינץ' SATA 3 SSD פנימי",
@@ -1186,5 +1156,35 @@
   "category_en": "",
   "category_he": "",
   "posted_at": "2026-12-20T11:01:12.694428+00:00"
+ },
+ {
+  "asin": "B0BQ3537SP",
+  "title": "Skechers Women's Summits Dazzling Haze",
+  "title_he": "Skechers Women's Summits Dazzling Haze",
+  "price": "$61.48",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "26,818",
+  "rank": 7,
+  "source": "bestsellers",
+  "message_id": 3112,
+  "image": "https://m.media-amazon.com/images/I/81zsERQmIIL._AC_SL1500_.jpg",
+  "variant": 305,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3112,
+   3113
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/37471953-0bae-4e7c-9f4e-9549a1fc7060/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "fashion/679394011",
+  "category_en": "Women's Sneakers",
+  "category_he": "סניקרס לנשים",
+  "posted_at": "2026-12-20T11:20:57.032382+00:00"
  }
 ]
