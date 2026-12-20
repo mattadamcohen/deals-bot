@@ -18,6 +18,7 @@
   "desk organizer": "2026-12-18T16:01:29.548414+00:00",
   "door draft stopper": "2026-12-19T15:01:02.263177+00:00",
   "espresso accessories": "2026-12-20T12:31:04.810749+00:00",
+  "fidget toy": "2026-12-20T18:31:46.466157+00:00",
   "fridge organizer": "2026-12-19T10:46:05.125131+00:00",
   "gaming headset": "2026-12-18T14:16:40.812475+00:00",
   "gaming keyboard mechanical": "2026-12-18T06:16:37.073269+00:00",
@@ -230,7 +231,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 32
+  "2026-12-20": 33
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1389,6 +1390,7 @@
   "polo ralph lauren klarence": "2026-12-11T13:15:57.237343+00:00",
   "polo ralph lauren t-shirt": "2026-12-07T19:34:42.637401+00:00",
   "pop fidget toys pop": "2026-12-20T05:31:08.676233+00:00",
+  "pop tube sensory fidget": "2026-12-20T18:31:54.721951+00:00",
   "pop up foldable mesh": "2026-12-18T05:01:33.328678+00:00",
   "portable air pump wireless": "2026-12-02T13:30:55.189357+00:00",
   "portable and convenient stain": "2026-12-15T11:20:35.219768+00:00",
@@ -3173,7 +3175,7 @@
  "last_group_at": "2026-12-20T17:34:23.595197+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-20T11:20:53.072986+00:00",
- "last_post_at": "2026-12-20T18:01:54.216326+00:00",
+ "last_post_at": "2026-12-20T18:31:54.721664+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5136,6 +5138,7 @@
   "ali-1005005192895845": "2026-12-17T16:46:04.952043+00:00",
   "ali-1005005200574065": "2026-12-12T13:16:50.770815+00:00",
   "ali-1005005210163156": "2026-11-22T18:45:55.684321+00:00",
+  "ali-1005005230220915": "2026-12-20T18:31:54.651063+00:00",
   "ali-1005005266133348": "2026-11-26T13:16:58.791579+00:00",
   "ali-1005005269415897": "2026-12-03T07:46:18.017599+00:00",
   "ali-1005005310387519": "2026-12-04T08:30:57.248304+00:00",
@@ -5854,10 +5857,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/ps5 accessories",
   "pick",
   "aliexpress/lint remover",
-  "pick"
+  "pick",
+  "aliexpress/fidget toy"
  ],
  "recent_groups": [
   "pc",
@@ -5869,16 +5872,15 @@
  ],
  "recent_themes": [
   "tech",
-  "tech",
   "home",
   "fashion",
   "tech",
   "fashion",
   "home",
-  "other"
+  "other",
+  "kids"
  ],
  "recent_titles": [
-  "Calvin Klein Women's Monogram Logo Crewneck T-Shirt",
   "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories",
   "LED Note Board DIY Acrylic Message Board Children\u2018s Drawing Board With Night Light Colorful Pens Kids Persent Birthday Gift",
   "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
@@ -5889,7 +5891,8 @@
   "DATA FROG High-Rise Thumb Grip Caps For PS4 Controller / For Xbox One Controller Analog Stick Joystick Cover FPS Gaming",
   "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
   "Portable Lint Remover Pet Hair Remover Brush Manual Lint Roller Sofa Clothes Cleaning Lint Brush Fuzz Fabric Shaver Brush Tool",
-  "Carhartt Men's Iconic K288 Logo Sweatshirt"
+  "Carhartt Men's Iconic K288 Logo Sweatshirt",
+  "4 Pack Mini Pop Tube Sensory Fidget Toy Colorful Heavy-Duty for Construction Building Educational Toys for Stress Autism ADHD"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6222,7 +6225,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137121,
  "user_msgs": [
   {
