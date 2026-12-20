@@ -1,37 +1,5 @@
 [
  {
-  "asin": "B0FB3TM9G4",
-  "title": "OTOTO Mini Vino, Mini 2-in-1 Wine Bottle Opener and Corkscrew",
-  "title_he": "🦇 פותחן יין מיני בצורת עטלף",
-  "price": "$12.95",
-  "was": "$29.95",
-  "discount": "57%",
-  "rating": "4.6",
-  "reviews": "7,666",
-  "rank": "",
-  "source": "campaign",
-  "message_id": 3094,
-  "image": "https://m.media-amazon.com/images/I/71+MFm+qiBL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0FB3TM9G4?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.DSPBEWZTSNUJ&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.DSPBEWZTSNUJ_1797148453892",
-  "sold": "",
-  "album_ids": [
-   3095,
-   3096,
-   3097,
-   3098
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "",
-  "category_en": "",
-  "category_he": "",
-  "posted_at": "2026-12-20T08:02:01.193563+00:00"
- },
- {
   "asin": "B0DPQF5HD9",
   "title": "OTOTO Avocado Spoon Rest for Stove Top - Silicone Spoon Rest for Kitchen Counter, for Ladles, Tongs, Spatula Funny Cool Cute Kitchen Gifts Gadgets Accessories",
   "title_he": "🥑 מעמד אבוקדו לכף הבישול",
@@ -1178,5 +1146,35 @@
   "category_en": "Top brands",
   "category_he": "מותגים מובילים",
   "posted_at": "2026-12-20T19:31:37.380587+00:00"
+ },
+ {
+  "asin": "B0DDXJKC1D",
+  "title": "Solar Panel for Eufy Outdoor Camera, 5W Solar Panel Charger Compatible with Eufycam, Continuous Power Supply, 9.8ft Charging Cable, IP65 Waterproof, Adjustable Wall Mount, 2 Pack",
+  "title_he": "פאנל סולארי למצלמה חיצונית של Eufy, מטען לפנל סולארי 5W תואם Eufycam, אספקת חשמל רציפה, כבל טעינה 9.8 רגל, IP65…",
+  "price": "$29.99",
+  "was": "",
+  "discount": "",
+  "rating": "4.5",
+  "reviews": "534",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3160,
+  "image": "https://m.media-amazon.com/images/I/81b5SjOGtrL._AC_SL1500_.jpg",
+  "variant": 370,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3160,
+   3161
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/83318af2-3680-4aac-a480-2c9ac78f98a9/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-20T19:46:53.408265+00:00"
  }
 ]
