@@ -1230,8 +1230,9 @@ def parse_pick(url):
 # ---------------------------------------------------------------- deal finder (people send the bot what they want)
 
 FINDER_WELCOME = ("👋 היי! כאן הבוט של IL Deals.\n\n"
-                  "🔎 כתבו לי מה אתם מחפשים ואמצא לכם את הדילים הכי שווים באליאקספרס: מחיר טוב, דירוג גבוה ומשלוח לישראל.\n\n"
-                  "✍️ למשל: \"אוזניות אלחוטיות עד 100 ש״ח\" או \"מתנה לילד בן 8\"")
+                  "🔎 מחפשים משהו מסוים? כתבו לנו בצורה ברורה מה אתם רוצים: סוג המוצר, מותג, מידה ותקציב, "
+                  "ונשלח לכם אפשרויות עם משלוח חינם. אם משהו לא יהיה ברור, נשאל אתכם לפני שנשלח.\n\n"
+                  "✍️ למשל: \"מעיל Columbia לגבר, מידה L, עד 300 ש״ח\"")
 
 
 def to_english(text):
@@ -1458,7 +1459,7 @@ def inbox(state):
                 state["user_msgs"] = state["user_msgs"][-30:]
                 tg_owner(f"📩 Search request from {u.get('first_name', '')} {u.get('last_name', '')} "
                          f"(@{u.get('username', '-')}, chat {m['chat']['id']}):\n{(m.get('text') or '')[:400]}")
-                tg("sendMessage", chat_id=m["chat"]["id"], text="תודה! 🙏 קיבלנו את הבקשה, נחזור אליך כאן עם אפשרויות בהקדם.")
+                tg("sendMessage", chat_id=m["chat"]["id"], text=CONFIG.get("finder_ack_he") or "תודה! 🙏 קיבלנו את ההודעה.\nכדי שנוכל לעזור, כתבו בבקשה בצורה ברורה מה אתם מחפשים: סוג המוצר, מותג, מידה ותקציב. נעבור על זה ונשלח לכם אפשרויות. אם משהו לא יהיה ברור, נשאל אתכם קודם.")
             continue
         text = (m.get("text") or m.get("caption") or "")
         if m.get("forward_origin") or m.get("forward_from") or m.get("forward_from_chat") or m.get("forward_date"):
