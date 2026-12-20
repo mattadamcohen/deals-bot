@@ -8,6 +8,7 @@
   "air dry clay kids": "2026-12-19T14:15:56.771234+00:00",
   "aroma diffuser": "2026-12-19T20:31:18.568298+00:00",
   "backpack": "2026-12-17T06:46:39.335270+00:00",
+  "bag sealing clips": "2026-12-20T10:46:06.234099+00:00",
   "building blocks set": "2026-12-18T10:46:11.189152+00:00",
   "camping lantern": "2026-12-20T06:31:10.182232+00:00",
   "car jump starter": "2026-12-19T19:15:56.845762+00:00",
@@ -39,7 +40,6 @@
   "magsafe stand": "2026-12-16T16:45:52.892466+00:00",
   "makeup organizer": "2026-12-19T18:15:57.822107+00:00",
   "minimalist watch": "2026-12-17T16:15:56.313603+00:00",
-  "motion sensor night light": "2026-12-16T09:15:47.297621+00:00",
   "pet water fountain": "2026-12-17T19:47:19.305552+00:00",
   "phone holder car": "2026-12-17T15:01:06.006144+00:00",
   "portable fan": "2026-12-17T16:45:57.839838+00:00",
@@ -223,7 +223,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 14
+  "2026-12-20": 15
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1412,6 +1412,7 @@
   "quartz watch luxury women": "2026-11-23T13:01:33.084305+00:00",
   "queen size sheet set": "2026-11-26T17:05:06.681739+00:00",
   "racing car building blocks": "2026-11-27T13:16:22.857072+00:00",
+  "random color food sealing": "2026-12-20T10:46:10.263080+00:00",
   "rapoo vt max vt": "2026-11-25T10:31:31.672195+00:00",
   "rattan bread proofing basket": "2026-12-13T08:05:07.772552+00:00",
   "ray-ban rb round sunglasses": "2026-12-09T19:01:57.319992+00:00",
@@ -3147,7 +3148,7 @@
  "last_group_at": "2026-12-20T10:18:58.328069+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-20T09:49:58.063191+00:00",
- "last_post_at": "2026-12-20T10:18:58.327360+00:00",
+ "last_post_at": "2026-12-20T10:46:10.262731+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4425,22 +4426,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-20-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-20-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-20-10",
@@ -5585,6 +5570,7 @@
   "ali-1005011608627646": "2026-11-20T06:30:51.349599+00:00",
   "ali-1005011624497609": "2026-11-30T12:31:19.154178+00:00",
   "ali-1005011632977549": "2026-11-20T10:30:48.778629+00:00",
+  "ali-1005011654048119": "2026-12-20T10:46:10.186335+00:00",
   "ali-1005011654080055": "2026-11-29T08:31:03.163084+00:00",
   "ali-1005011696952939": "2026-11-15T20:15:52.261614+00:00",
   "ali-1005011748059121": "2026-12-11T17:31:02.940814+00:00",
@@ -5827,10 +5813,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/smart watch",
   "pick",
-  "toys-and-games/166164011"
+  "toys-and-games/166164011",
+  "aliexpress/bag sealing clips"
  ],
  "recent_groups": [
   "videogames",
@@ -5841,17 +5827,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "other",
   "fashion",
   "home",
   "car",
   "fashion",
   "tech",
   "fashion",
-  "kids"
+  "kids",
+  "kitchen"
  ],
  "recent_titles": [
-  "Calphalon Ceramic Nonstick Cookware Set, Quick Cleaning, Metal Utensil-Safe",
   "30PCS Pop Fidget Toys Mini Pop Keychains Toddler Toys Fidgets Pack Sensory Toys Bulk Packs Reduce Pressure Party Favors Gifts",
   "Columbia Men\u2019s Glennaker Lake II Rain Jacket",
   "MINI USB Rechargeable LED Flashlight Portable Tail Magnet Work Light Super Bright Camping Lantern Side COB Emergency Torch Light",
@@ -5862,7 +5847,8 @@
   "RELIC by Fossil Women's Watch",
   "HAYLOU Watch Faro Voice Calling Smart Watch 2.01'' HD Screen 24H Health Monitor 150+ Sports Modes Bluetooth Smartwatch Men Women",
   "Under Armour Men's Armour Fleece Twist Hoodie",
-  "LUNA STORYTIME Kids Book Projector - 5 Read Aloud Fairytale Stories, 5 Songs, Ages 3+"
+  "LUNA STORYTIME Kids Book Projector - 5 Read Aloud Fairytale Stories, 5 Songs, Ages 3+",
+  "Random Color Food Sealing Clips Keep Snacks Fresh And Dry Practical Helper For Daily Kitchen Storage Organization"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6195,7 +6181,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 0,
  "tg_offset": 260137113,
  "user_msgs": [
   {
