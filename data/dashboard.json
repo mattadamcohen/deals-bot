@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-20T13:51:32.046136+00:00",
+ "generated_at": "2026-12-20T18:58:14.675189+00:00",
  "telegram": {
-  "subscribers": 670,
+  "subscribers": 672,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -81,7 +81,7 @@
    },
    {
     "date": "2026-12-20",
-    "subs": 670
+    "subs": 672
    }
   ],
   "giveaway_entries": 12,
@@ -115,7 +115,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1324,
+  "total": 1335,
   "by_day": [
    [
     "2026-11-14",
@@ -215,11 +215,11 @@
    ],
    [
     "2026-12-08",
-    38
+    37
    ],
    [
     "2026-12-09",
-    34
+    33
    ],
    [
     "2026-12-10",
@@ -255,7 +255,7 @@
    ],
    [
     "2026-12-18",
-    47
+    44
    ],
    [
     "2026-12-19",
@@ -263,20 +263,20 @@
    ],
    [
     "2026-12-20",
-    31
+    47
    ]
   ],
   "by_store": {
-   "aliexpress": 650,
-   "amazon": 636,
+   "aliexpress": 655,
+   "amazon": 642,
    "ksp": 38
   },
   "by_theme": {
-   "tech": 276,
-   "fashion": 262,
-   "other": 230,
-   "home": 192,
-   "kids": 160,
+   "tech": 279,
+   "fashion": 265,
+   "other": 232,
+   "home": 194,
+   "kids": 161,
    "kitchen": 87,
    "sport": 42,
    "car": 38,
@@ -287,18 +287,18 @@
  },
  "instagram": {
   "followers": 288,
-  "posts": 155
+  "posts": 157
  },
  "aliexpress": {
-  "items": 97,
-  "sales": 857.37,
-  "commission": 51.14,
+  "items": 103,
+  "sales": 872.46,
+  "commission": 52.18,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 26,
+   "Buyer Confirmed Receipt": 30,
    "Invalid": 2,
-   "Payment Completed": 71
+   "Payment Completed": 73
   },
   "by_day": [
    [
@@ -426,6 +426,12 @@
     10,
     101.68,
     7.06
+   ],
+   [
+    "2026-12-20",
+    6,
+    15.09,
+    1.04
    ]
   ],
   "orders": [
@@ -690,28 +696,28 @@
    },
    {
     "date": "2026-12-05",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 1.02,
     "commission": 0.07,
     "title": "1pcs/2pcs/6pcs Hand Woven Umbrella Rope Outdoor Keychain Wri"
    },
    {
     "date": "2026-12-05",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 4.55,
     "commission": 0.41,
     "title": "5 Pairs Kids Socks Cartoon Cat Pattern Comfortable Breathabl"
    },
    {
     "date": "2026-12-05",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 0.85,
     "commission": 0.05,
     "title": "Sewing Clips-Easy To Use,Suitable For Beginners,Housewives,T"
    },
    {
     "date": "2026-12-05",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 1.72,
     "commission": 0.12,
     "title": "10-30X Gold/Silver Boxed Portable Blinds Folding Three Piece"
@@ -1121,6 +1127,48 @@
     "sale": 4.55,
     "commission": 0.31,
     "title": "MIin Hamster Learn To Imitate Talking,Funny Animal Plush Toy"
+   },
+   {
+    "date": "2026-12-20",
+    "status": "Payment Completed",
+    "sale": 2.59,
+    "commission": 0.18,
+    "title": "DIY Electric Swing Fan STEM Model Kit Wooden Assembly Physic"
+   },
+   {
+    "date": "2026-12-20",
+    "status": "Payment Completed",
+    "sale": 2.28,
+    "commission": 0.16,
+    "title": "DIY STEM Automatic Ball Serve Machine Kinetic Energy Transfe"
+   },
+   {
+    "date": "2026-12-20",
+    "status": "Payment Completed",
+    "sale": 1.44,
+    "commission": 0.1,
+    "title": "Solar Car Toy for Kids Mini DIY Assembled Energy Powered Car"
+   },
+   {
+    "date": "2026-12-20",
+    "status": "Payment Completed",
+    "sale": 3.91,
+    "commission": 0.27,
+    "title": "Wooden Air Suspension Ball DIY Science Experiment Kit Kids H"
+   },
+   {
+    "date": "2026-12-20",
+    "status": "Payment Completed",
+    "sale": 2.61,
+    "commission": 0.18,
+    "title": "Science Experiment Toy Early Learning Toy Technology Small P"
+   },
+   {
+    "date": "2026-12-20",
+    "status": "Payment Completed",
+    "sale": 2.26,
+    "commission": 0.15,
+    "title": "Science Experiment Toy Early Learning Toy Technology Small P"
    }
   ]
  },
