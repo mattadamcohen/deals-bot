@@ -6272,7 +6272,7 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260137108,
+ "tg_offset": 260137109,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
@@ -6301,6 +6301,13 @@
    "name": "Channel",
    "text": "\u05d1\u05d5\u05e7\u05e8 \u05d8\u05d5\u05d1 \u2600\ufe0f",
    "username": "Channel_Bot"
+  },
+  {
+   "at": "2026-12-20T09:05:33.304061+00:00",
+   "chat_id": -2074374120304,
+   "name": "Dani Zi",
+   "text": "\u05d0\u05ea \u05d1\u05e1\u05d3\u05e8 \u05e2\u05dd \u05d6\u05d4?",
+   "username": ""
   }
  ]
 }
