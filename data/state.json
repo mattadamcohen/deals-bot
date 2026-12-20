@@ -23,7 +23,6 @@
   "fridge organizer": "2026-12-19T10:46:05.125131+00:00",
   "gaming headset": "2026-12-18T14:16:40.812475+00:00",
   "gaming keyboard mechanical": "2026-12-18T06:16:37.073269+00:00",
-  "glass food storage containers": "2026-12-16T20:15:58.941139+00:00",
   "hiking backpack lightweight": "2026-12-18T19:31:28.842909+00:00",
   "insulated water bottle straw": "2026-12-17T05:16:30.032815+00:00",
   "kids camera": "2026-12-17T08:15:55.105970+00:00",
@@ -40,6 +39,7 @@
   "magnetic car phone holder": "2026-12-20T08:15:55.215654+00:00",
   "makeup organizer": "2026-12-19T18:15:57.822107+00:00",
   "minimalist watch": "2026-12-17T16:15:56.313603+00:00",
+  "motion sensor night light": "2026-12-20T20:16:51.574672+00:00",
   "pet water fountain": "2026-12-17T19:47:19.305552+00:00",
   "phone holder car": "2026-12-17T15:01:06.006144+00:00",
   "portable fan": "2026-12-17T16:45:57.839838+00:00",
@@ -232,7 +232,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 36
+  "2026-12-20": 37
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1271,6 +1271,7 @@
   "monster ultra sugar-free energy": "2026-11-30T13:02:07.029642+00:00",
   "morf worm d sensory": "2026-11-27T16:00:59.582372+00:00",
   "motion sensor light led": "2026-12-12T07:46:28.459028+00:00",
+  "motion sensor light wireless": "2026-12-20T20:16:58.536955+00:00",
   "mount cleverest original edition": "2026-11-20T14:01:00.195962+00:00",
   "mr multifunctional nail clippers": "2026-12-04T13:45:46.618747+00:00",
   "multi layer space saving": "2026-12-19T05:01:20.929219+00:00",
@@ -3181,7 +3182,7 @@
  "last_group_at": "2026-12-20T17:34:23.595197+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-20T11:20:53.072986+00:00",
- "last_post_at": "2026-12-20T20:01:30.696812+00:00",
+ "last_post_at": "2026-12-20T20:16:58.536681+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4490,6 +4491,14 @@
    "sid": "focus-brand-fashion-2026-12-20-20",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-20-22",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5254,6 +5263,7 @@
   "ali-1005006994460937": "2026-12-03T18:45:59.671886+00:00",
   "ali-1005006994669841": "2026-11-18T11:31:07.167293+00:00",
   "ali-1005006994770005": "2026-11-27T16:15:52.322065+00:00",
+  "ali-1005006994791021": "2026-12-20T20:16:58.505909+00:00",
   "ali-1005006995024760": "2026-12-17T19:31:25.103729+00:00",
   "ali-1005006995411009": "2026-12-13T11:01:02.239533+00:00",
   "ali-1005006996206751": "2026-12-10T09:31:13.151275+00:00",
@@ -5866,10 +5876,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/fidget toy",
   "pick",
   "aliexpress/GL.iNet",
-  "pick"
+  "pick",
+  "aliexpress/motion sensor night light"
  ],
  "recent_groups": [
   "pc",
@@ -5880,17 +5890,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "home",
   "other",
   "kids",
   "fashion",
   "tech",
-  "tech"
+  "tech",
+  "kitchen"
  ],
  "recent_titles": [
-  "Essager Mini 30W Type C Charger PD QC3.0 Fast Type C Charger For iPhone 16 15 14 13 Pro Samsung S25 Xiaomi iPad Travel Adapter",
   "Calvin Klein Women's Cable Knit Cotton Crewneck Sweater",
   "Foldable Fabric Shoe Box with Lid, Dustproof Organizer for Clothes & Accessories, Multifunctional Home Storage",
   "Columbia Women's Kruser Ridge III Softshell Jacket",
@@ -5901,7 +5910,8 @@
   "4 Pack Mini Pop Tube Sensory Fidget Toy Colorful Heavy-Duty for Construction Building Educational Toys for Stress Autism ADHD",
   "Herschel Pop Quiz Backpack, Navy/Tan",
   "GL.iNet GL-SFT1200 (Opal) Secure Travel WiFi - AC1200 Dual Band Gigabit Ethernet Wireless Internet Router",
-  "Solar Panel for Eufy Outdoor Camera, 5W Solar Panel Charger Compatible with Eufycam, Continuous Power Supply, 9.8ft Charging Cable, IP65 Waterproof, Adjustable Wall Mount, 2 Pack"
+  "Solar Panel for Eufy Outdoor Camera, 5W Solar Panel Charger Compatible with Eufycam, Continuous Power Supply, 9.8ft Charging Cable, IP65 Waterproof, Adjustable Wall Mount, 2 Pack",
+  "Motion Sensor Light Wireless LED Night Light Type C Rechargeable Light Cabinet Wardrobe Lamp Staircase Backlight For Kitchen LED"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6234,7 +6244,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137122,
  "user_msgs": [
   {
