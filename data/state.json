@@ -224,7 +224,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 17
+  "2026-12-20": 18
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -260,6 +260,7 @@
   "B08HGTC7B1": "2026-12-01T12:46:25.527859+00:00",
   "B08KG14KCT": "2026-12-14T11:16:24.499712+00:00",
   "B08QTXNWZ1": "2026-12-17T11:20:00.412946+00:00",
+  "B08R8B1GDH": "2026-12-20T12:16:48.203538+00:00",
   "B08RLRVXRN": "2026-12-14T16:16:42.576617+00:00",
   "B08VNJMFBB": "2026-12-17T05:01:52.025129+00:00",
   "B08XMHN6YW": "2026-11-22T17:45:47.029414+00:00",
@@ -1602,7 +1603,7 @@
   "turtle beach recon wired": "2026-11-22T08:15:43.912267+00:00",
   "tuya p wifi door": "2026-12-07T19:00:59.583886+00:00",
   "tymo automatic rotating curling": "2026-12-01T08:15:54.893500+00:00",
-  "u s polo assn": "2026-12-14T19:16:27.421886+00:00",
+  "u s polo assn": "2026-12-20T12:16:48.203545+00:00",
   "u-shaped neck pillow neck": "2026-11-29T19:02:13.393703+00:00",
   "ugg tasman ii slipper": "2026-12-04T05:46:10.249851+00:00",
   "ugreen clipbuds open-ear wireless": "2026-12-15T12:46:22.408248+00:00",
@@ -3149,7 +3150,7 @@
  "last_group_at": "2026-12-20T10:18:58.328069+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-20T11:20:53.072986+00:00",
- "last_post_at": "2026-12-20T12:01:10.465525+00:00",
+ "last_post_at": "2026-12-20T12:16:48.202983+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4448,15 +4449,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-20-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-20-12",
+   "sid": "focus-brand-fashion-2026-12-20-13",
    "store": "amazon_focus",
    "url": "focus"
   },
@@ -4464,9 +4457,17 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-20-13",
+   "sid": "focus-brand-fashion-2026-12-20-14",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-20-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -4856,6 +4857,7 @@
   "B0DGB3TTQP": "2026-12-16T10:03:58.100080+00:00",
   "B0DGB72NWX": "2026-12-19T07:46:27.676763+00:00",
   "B0DGPSZVW3": "2026-11-21T12:30:52.946948+00:00",
+  "B0DH9LSW2P": "2026-12-20T12:16:48.163905+00:00",
   "B0DHCZXX2V": "2026-12-16T05:24:46.079723+00:00",
   "B0DHLR2TJM": "2026-12-02T05:19:26.018307+00:00",
   "B0DJ1BLDC4": "2026-12-17T15:31:07.360544+00:00",
@@ -5826,10 +5828,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "toys-and-games/166164011",
   "aliexpress/bag sealing clips",
   "fashion/679394011",
-  "aliexpress/wireless earbuds"
+  "aliexpress/wireless earbuds",
+  "pick"
  ],
  "recent_groups": [
   "pc",
@@ -5840,17 +5842,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "car",
   "fashion",
   "tech",
   "fashion",
   "kids",
   "kitchen",
   "fashion",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "MINI USB Rechargeable LED Flashlight Portable Tail Magnet Work Light Super Bright Camping Lantern Side COB Emergency Torch Light",
   "Skechers Women's Squad Chaos in Color Sneaker",
   "BANGE Expandable Men's Backpack Waterproof 17.3 in Laptop Backpack Man Large Capacity Hiking Travel Bag Male Backpacks for Men",
   "Papillon Back Massager with Heat,Shiatsu Pillow for Body Pain Relief Gray",
@@ -5861,7 +5862,8 @@
   "LUNA STORYTIME Kids Book Projector - 5 Read Aloud Fairytale Stories, 5 Songs, Ages 3+",
   "Random Color Food Sealing Clips Keep Snacks Fresh And Dry Practical Helper For Daily Kitchen Storage Organization",
   "Skechers Women's Summits Dazzling Haze",
-  "QCY T13 ANC Active Noise Cancelling Wireless Earbuds Bluetooth 5.3 Headphones 4 Mics ENC Clear Calls Earphones 30H Playtime IPX5"
+  "QCY T13 ANC Active Noise Cancelling Wireless Earbuds Bluetooth 5.3 Headphones 4 Mics ENC Clear Calls Earphones 30H Playtime IPX5",
+  "U.S. POLO ASSN. Men\u2019s Quarter Zip Mock Neck Sweater, Textured Knit Pullover"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6194,7 +6196,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137114,
  "user_msgs": [
   {
