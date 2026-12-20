@@ -2,7 +2,6 @@
  "ali_query_used": {
   "GaN charger 65W": "2026-12-18T08:16:11.438954+00:00",
   "Magcubic": "2026-12-17T09:15:59.476848+00:00",
-  "Mijia": "2026-12-16T10:46:15.524676+00:00",
   "Netac": "2026-12-17T13:46:32.187965+00:00",
   "adhesive hooks": "2026-12-16T13:16:43.894356+00:00",
   "air dry clay kids": "2026-12-19T14:15:56.771234+00:00",
@@ -35,7 +34,6 @@
   "kids thermal printer": "2026-12-19T05:31:18.512466+00:00",
   "kids toys": "2026-12-18T06:46:10.539677+00:00",
   "kitchen gadgets": "2026-12-17T10:45:55.225569+00:00",
-  "lint remover": "2026-12-16T11:31:14.251325+00:00",
   "magnetic car phone holder": "2026-12-20T08:15:55.215654+00:00",
   "magsafe stand": "2026-12-16T16:45:52.892466+00:00",
   "makeup organizer": "2026-12-19T18:15:57.822107+00:00",
@@ -56,7 +54,8 @@
   "travel neck pillow": "2026-12-16T20:46:29.614509+00:00",
   "vegetable peeler": "2026-12-18T17:46:17.739411+00:00",
   "video doorbell": "2026-12-17T07:16:16.537975+00:00",
-  "wall clock modern": "2026-12-16T18:31:51.567535+00:00"
+  "wall clock modern": "2026-12-16T18:31:51.567535+00:00",
+  "wireless earbuds": "2026-12-20T11:46:05.802184+00:00"
  },
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
@@ -224,7 +223,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 16
+  "2026-12-20": 17
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1406,6 +1405,7 @@
   "pure sine wave inverter": "2026-11-30T14:05:41.188405+00:00",
   "push up board": "2026-11-24T12:31:01.926840+00:00",
   "qcy melobuds a wireless": "2026-12-03T20:20:18.341919+00:00",
+  "qcy t anc active": "2026-12-20T11:46:12.722724+00:00",
   "qoovi magnetic car phone": "2026-12-14T08:30:54.972746+00:00",
   "quartz watch luxury women": "2026-11-23T13:01:33.084305+00:00",
   "queen size sheet set": "2026-11-26T17:05:06.681739+00:00",
@@ -3148,7 +3148,7 @@
  "last_group_at": "2026-12-20T10:18:58.328069+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-20T11:20:53.072986+00:00",
- "last_post_at": "2026-12-20T11:20:57.034558+00:00",
+ "last_post_at": "2026-12-20T11:46:12.722333+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5537,6 +5537,7 @@
   "ali-1005010494917050": "2026-11-23T15:15:55.981299+00:00",
   "ali-1005010515388312": "2026-12-15T11:20:35.153655+00:00",
   "ali-1005010521345133": "2026-12-18T12:16:34.486737+00:00",
+  "ali-1005010530034527": "2026-12-20T11:46:12.685971+00:00",
   "ali-1005010530053881": "2026-11-25T11:45:51.654477+00:00",
   "ali-1005010530284521": "2026-11-18T06:00:57.865414+00:00",
   "ali-1005010535516482": "2026-12-01T16:01:08.745232+00:00",
@@ -5824,10 +5825,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "toys-and-games/166164011",
   "aliexpress/bag sealing clips",
-  "fashion/679394011"
+  "fashion/679394011",
+  "aliexpress/wireless earbuds"
  ],
  "recent_groups": [
   "pc",
@@ -5838,17 +5839,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "home",
   "car",
   "fashion",
   "tech",
   "fashion",
   "kids",
   "kitchen",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Columbia Men\u2019s Glennaker Lake II Rain Jacket",
   "MINI USB Rechargeable LED Flashlight Portable Tail Magnet Work Light Super Bright Camping Lantern Side COB Emergency Torch Light",
   "Skechers Women's Squad Chaos in Color Sneaker",
   "BANGE Expandable Men's Backpack Waterproof 17.3 in Laptop Backpack Man Large Capacity Hiking Travel Bag Male Backpacks for Men",
@@ -5859,7 +5859,8 @@
   "Under Armour Men's Armour Fleece Twist Hoodie",
   "LUNA STORYTIME Kids Book Projector - 5 Read Aloud Fairytale Stories, 5 Songs, Ages 3+",
   "Random Color Food Sealing Clips Keep Snacks Fresh And Dry Practical Helper For Daily Kitchen Storage Organization",
-  "Skechers Women's Summits Dazzling Haze"
+  "Skechers Women's Summits Dazzling Haze",
+  "QCY T13 ANC Active Noise Cancelling Wireless Earbuds Bluetooth 5.3 Headphones 4 Mics ENC Clear Calls Earphones 30H Playtime IPX5"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6192,7 +6193,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137114,
  "user_msgs": [
   {
