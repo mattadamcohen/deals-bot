@@ -220,7 +220,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 1
+  "2026-12-20": 2
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -497,7 +497,7 @@
   "B0GVWWGYBW": "2026-12-19T17:46:32.616040+00:00",
   "B0GVX5JRVJ": "2026-12-18T16:16:12.745736+00:00",
   "B0GW2XT1FF": "2026-11-29T10:15:52.669441+00:00",
-  "B0GWDT7L2T": "2026-12-09T05:02:49.986132+00:00",
+  "B0GWDT7L2T": "2026-12-20T05:16:34.697159+00:00",
   "B0GWHQPFS2": "2026-11-24T12:31:01.926835+00:00",
   "B0GWMM2QRN": "2026-11-24T10:31:25.532727+00:00",
   "B0GWRSTNMJ": "2026-11-24T05:31:38.805664+00:00",
@@ -738,7 +738,7 @@
   "butter stick wax cracking": "2026-11-20T20:16:04.722638+00:00",
   "c gb lossless bluetooth": "2026-11-29T09:46:04.591512+00:00",
   "calphalon brushed ply stainless": "2026-12-09T20:16:36.889642+00:00",
-  "calphalon ceramic nonstick cookware": "2026-12-09T05:02:49.986137+00:00",
+  "calphalon ceramic nonstick cookware": "2026-12-20T05:16:34.697169+00:00",
   "calphalon titan cookie sheet": "2026-12-17T17:18:55.411431+00:00",
   "calphalon titan steel core": "2026-12-17T17:18:55.389375+00:00",
   "calphalon tri-ply stainless steel": "2026-12-17T17:18:55.369634+00:00",
@@ -3170,7 +3170,7 @@
  "last_group_at": "2026-12-19T17:18:50.334864+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-20T05:01:38.966735+00:00",
+ "last_post_at": "2026-12-20T05:16:34.696729+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4518,14 +4518,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-19-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-19-22",
@@ -5087,7 +5079,7 @@
   "B0GRJNG8PD": "2026-12-15T17:01:09.865837+00:00",
   "B0GRJQJ61B": "2026-12-18T19:46:34.311781+00:00",
   "B0GS73XX8M": "2026-12-18T09:31:21.900693+00:00",
-  "B0GS7RRWWJ": "2026-12-09T05:02:49.971307+00:00",
+  "B0GS7RRWWJ": "2026-12-20T05:16:34.657413+00:00",
   "B0GTFH1DNL": "2026-11-23T08:31:07.168583+00:00",
   "B0GVVNJ359": "2026-12-05T16:17:45.382726+00:00",
   "B0GVVVRP4W": "2026-11-28T15:01:17.845345+00:00",
@@ -5875,10 +5867,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/aroma diffuser",
   "pick",
-  "aliexpress/power bank"
+  "aliexpress/power bank",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5889,17 +5881,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "car",
   "fashion",
   "other",
   "tech",
   "home",
   "fashion",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "imarku Magnetic Knife Strip 16 Inch, Acacia Wood Wall Mount Knife Holder",
   "Acrylic Magnetic Bracket Case for Kindle Paperwhite Colorsoft 2024 2022 2021 10th 11th 12th Generation 6 6.8 7 Inch Cover Pouch",
   "Levi's Women's Middy Balloon Jeans",
   "Plush Makeup Bags with Handle Soft Travel Cosmetic Storage Bag Portable Love Print Organizer Pencil Case Cute Clutch Pouch",
@@ -5910,7 +5901,8 @@
   "for Eufy Doorbell Camera Mount, Anti-Theft Door Bell Kit for Eufy E340",
   "Car Electric Air Diffuser Aroma Car Air Vent Humidifier Mist Aromatherapy Car Air Freshener For Removing Odors Car Accessories",
   "New Balance Men's 574 V3 Sneakers",
-  "Wurkkos HD20 Rechargeable Headlamp 2000LM Magnetic Torch IP68 Spotlight Floodlight 21700 EDC Headlight Power Bank for Camping"
+  "Wurkkos HD20 Rechargeable Headlamp 2000LM Magnetic Torch IP68 Spotlight Floodlight 21700 EDC Headlight Power Bank for Camping",
+  "Calphalon Ceramic Nonstick Cookware Set, Quick Cleaning, Metal Utensil-Safe"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6243,7 +6235,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137103,
  "user_msgs": [
   {

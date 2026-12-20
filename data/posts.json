@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0CLR8C2PV",
-  "title": "Columbia Men’s Glennaker Lake II Rain Jacket",
-  "title_he": "Columbia מעיל גשם של Glennaker Lake II לגברים",
-  "price": "$42.00",
-  "was": "$49.00",
-  "discount": "14%",
-  "rating": "4.5",
-  "reviews": "5,148",
-  "rank": 0,
-  "source": "group",
-  "message_id": 3007,
-  "image": "https://m.media-amazon.com/images/I/61DZJanQ-vL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0CLR8C2PV?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   3005,
-   3006,
-   3007
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/949b3e8e-34fc-48a1-a49d-2329f7cb27af/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Men's jackets",
-  "category_he": "3 ג'קטים של מותגים לגברים",
-  "posted_at": "2026-12-19T10:03:56.085802+00:00"
- },
- {
   "asin": "ali-1005012360000909",
   "title": "Lenovo N3 Massage Device with Deep Muscle Relief, LED Touch Screen, Portable Design for Exercise and Relaxation, Relieve Sorenes",
   "title_he": "מכשיר עיסוי Lenovo N3 עם הקלה עמוקה בשרירים, מסך מגע LED, עיצוב נייד לפעילות גופנית והרפיה, הקלה על כאבים",
@@ -1172,5 +1141,35 @@
   "category_en": "Tech",
   "category_he": "גאדג'טים",
   "posted_at": "2026-12-20T05:01:38.965204+00:00"
+ },
+ {
+  "asin": "B0GS7RRWWJ",
+  "title": "Calphalon Ceramic Nonstick Cookware Set, Quick Cleaning, Metal Utensil-Safe",
+  "title_he": "סט כלי בישול נון-סטיק מסוג קלפאלון, ניקוי מהיר, בטוח לכלי מתכת",
+  "price": "$54.99",
+  "was": "$69.99",
+  "discount": "21%",
+  "rating": "4.2",
+  "reviews": "629",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3079,
+  "image": "https://m.media-amazon.com/images/I/51Y8zt3tSrL._AC_SL1500_.jpg",
+  "variant": 157,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3079,
+   3080
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/6fe4b024-fbc9-43a8-aa90-02f94ccbd9ce/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-20T05:16:34.694669+00:00"
  }
 ]
