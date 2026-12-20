@@ -223,7 +223,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 11
+  "2026-12-20": 12
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -250,6 +250,7 @@
   "B07X6KGF9R": "2026-12-12T09:01:58.880332+00:00",
   "B07YXLS1JR": "2026-12-04T05:01:21.334726+00:00",
   "B07YXMPW1M": "2026-12-17T11:01:27.890783+00:00",
+  "B07YXN6WZF": "2026-12-20T09:31:23.362970+00:00",
   "B081JXF75T": "2026-12-09T07:01:25.333631+00:00",
   "B0846KM4RB": "2026-12-14T06:31:41.619780+00:00",
   "B084TM98QR": "2026-12-14T12:16:44.297634+00:00",
@@ -1658,7 +1659,7 @@
   "ultra-strong double sided adhesive": "2026-12-07T15:01:14.993239+00:00",
   "ultralight compact self inflating": "2026-11-22T14:16:27.503392+00:00",
   "umatoll toddler balance bike": "2026-11-23T06:15:47.071073+00:00",
-  "under armour armour fleece": "2026-12-19T13:31:10.072172+00:00",
+  "under armour armour fleece": "2026-12-20T09:31:23.362975+00:00",
   "under armour charged+ ascend": "2026-12-11T14:05:49.184343+00:00",
   "under armour cloudstrike jacket": "2026-12-16T10:03:58.100069+00:00",
   "under armour gl foundation": "2026-12-03T11:01:44.482215+00:00",
@@ -2616,7 +2617,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 663,
+ "giveaway_last_count": 665,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3163,7 +3164,9 @@
   "502701342",
   "7810770556",
   "8505155185",
-  "9024944974"
+  "9024944974",
+  "893866174",
+  "2095647056"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -3183,7 +3186,7 @@
  "last_group_at": "2026-12-19T17:18:50.334864+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-20T09:01:10.824934+00:00",
+ "last_post_at": "2026-12-20T09:31:23.362549+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3266,7 +3269,7 @@
    "left": 3
   },
   "2026-12-20": {
-   "joined": 2,
+   "joined": 4,
    "left": 2
   }
  },
@@ -4477,15 +4480,6 @@
   },
   {
    "alt": [],
-   "id": "B0FXNWSWQ6",
-   "not_before": "2026-12-20T09:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1220x-B0FXNWSWQ6",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0FXNWSWQ6"
-  },
-  {
-   "alt": [],
    "id": "B0FXNWRWTS",
    "not_before": "2026-12-21T09:30:00+00:00",
    "over_cap_ok": true,
@@ -4522,14 +4516,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-20-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-20-11",
@@ -4549,6 +4535,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-20-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-20-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5055,6 +5049,7 @@
   "B0FXNV9CXF": "2026-12-03T09:46:10.589691+00:00",
   "B0FXNVKGHM": "2026-12-14T10:31:22.106503+00:00",
   "B0FXNWQYCR": "2026-12-13T18:31:02.838614+00:00",
+  "B0FXNWSWQ6": "2026-12-20T09:31:23.347113+00:00",
   "B0FXYGCYK6": "2026-12-15T09:16:20.385159+00:00",
   "B0FY4D1Q12": "2026-11-26T19:01:03.144511+00:00",
   "B0FY94MGDV": "2026-12-10T17:48:41.855889+00:00",
@@ -5903,10 +5898,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/magnetic car phone holder",
   "pick",
-  "aliexpress/smart watch"
+  "aliexpress/smart watch",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5917,17 +5912,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "sport",
   "other",
   "fashion",
   "home",
   "car",
   "fashion",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "New Balance Men's 574 V3 Sneakers",
   "Wurkkos HD20 Rechargeable Headlamp 2000LM Magnetic Torch IP68 Spotlight Floodlight 21700 EDC Headlight Power Bank for Camping",
   "Calphalon Ceramic Nonstick Cookware Set, Quick Cleaning, Metal Utensil-Safe",
   "30PCS Pop Fidget Toys Mini Pop Keychains Toddler Toys Fidgets Pack Sensory Toys Bulk Packs Reduce Pressure Party Favors Gifts",
@@ -5938,7 +5932,8 @@
   "Papillon Back Massager with Heat,Shiatsu Pillow for Body Pain Relief Gray",
   "Magnetic Suction Phone Mount 360\u00b0 Adjustable Vacuum Foldable Phone Holder Car Mounted Adsorption Bracket Universal Car Bracket",
   "RELIC by Fossil Women's Watch",
-  "HAYLOU Watch Faro Voice Calling Smart Watch 2.01'' HD Screen 24H Health Monitor 150+ Sports Modes Bluetooth Smartwatch Men Women"
+  "HAYLOU Watch Faro Voice Calling Smart Watch 2.01'' HD Screen 24H Health Monitor 150+ Sports Modes Bluetooth Smartwatch Men Women",
+  "Under Armour Men's Armour Fleece Twist Hoodie"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6271,8 +6266,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260137111,
+ "since_ali": 1,
+ "tg_offset": 260137113,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",

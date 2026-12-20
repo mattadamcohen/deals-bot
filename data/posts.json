@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0FZP7KWNY",
-  "title": "Champion Men's Powerblend Pullover Hoodie",
-  "title_he": "קפוצ'ון Powerblend סוודר אלוף לגברים",
-  "price": "$37.50",
-  "was": "$50.00",
-  "discount": "25%",
-  "rating": "4.7",
-  "reviews": "50,422",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3032,
-  "image": "https://m.media-amazon.com/images/I/81LvNTEvW-L._AC_SL1500_.jpg",
-  "variant": 185,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3032,
-   3033
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/3421ffa5-a0ec-431d-9311-2dc90229fe40/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-19T14:46:48.999380+00:00"
- },
- {
   "asin": "ali-1005013255533109",
   "title": "50mm Door Bottom Seal Strip Self Adhesive Silicone Weather Stripping Soundproof Windproof Draft Stopper Gap Sealer Strip",
   "title_he": "רצועת איטום תחתית דלת 50 מ\"מ סיליקון דביק עצמי רצועת מזג האוויר אטום לרעש אטום רוח אטום טיוטה רצועת אוטם מרווח גאפ",
@@ -1181,5 +1151,35 @@
   "category_en": "Tech",
   "category_he": "גאדג'טים",
   "posted_at": "2026-12-20T09:01:10.822919+00:00"
+ },
+ {
+  "asin": "B0FXNWSWQ6",
+  "title": "Under Armour Men's Armour Fleece Twist Hoodie",
+  "title_he": "קפוצ'ון טוויסט טוויסט לגברים של אנדר ארמור",
+  "price": "$39.00",
+  "was": "$65.00",
+  "discount": "40%",
+  "rating": "4.7",
+  "reviews": "3,267",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3102,
+  "image": "https://m.media-amazon.com/images/I/418tY0lPF-L._AC_SL1000_.jpg",
+  "variant": 647,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3102,
+   3103
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/15db7003-6b8e-4580-849d-a4972a733179.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-20T09:31:23.360952+00:00"
  }
 ]
