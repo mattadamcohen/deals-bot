@@ -2609,7 +2609,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 664,
+ "giveaway_last_count": 663,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3260,7 +3260,7 @@
   },
   "2026-12-20": {
    "joined": 2,
-   "left": 1
+   "left": 2
   }
  },
  "next_category": 12,
@@ -6237,7 +6237,7 @@
   "shot-1121-8"
  ],
  "since_ali": 1,
- "tg_offset": 260137106,
+ "tg_offset": 260137108,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
@@ -6259,6 +6259,13 @@
    "name": "Dani Zi",
    "text": "\u05d0\u05d4\u05d5\u05d1\u05d4 \u05e9\u05dc\u05d9 \u05d1\u05d5\u05e7\u05d9\u05d9\u05d9 \u05d8\u05d5\u05d9\u05d9\u05d9 \u05d4\u05ea\u05e2\u05d5\u05e8\u05e8\u05ea\u05d9 \u05de\u05d4\u05e0\u05d9\u05ea\u05d5\u05d7",
    "username": ""
+  },
+  {
+   "at": "2026-12-20T07:01:42.855654+00:00",
+   "chat_id": -2074374120304,
+   "name": "Channel",
+   "text": "\u05d1\u05d5\u05e7\u05e8 \u05d8\u05d5\u05d1 \u2600\ufe0f",
+   "username": "Channel_Bot"
   }
  ]
 }
