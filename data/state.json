@@ -1,6 +1,7 @@
 {
  "ali_query_used": {
   "Essager": "2026-12-20T14:46:01.339129+00:00",
+  "GL.iNet": "2026-12-20T19:31:29.697135+00:00",
   "GaN charger 65W": "2026-12-18T08:16:11.438954+00:00",
   "Magcubic": "2026-12-17T09:15:59.476848+00:00",
   "Netac": "2026-12-17T13:46:32.187965+00:00",
@@ -23,7 +24,6 @@
   "gaming headset": "2026-12-18T14:16:40.812475+00:00",
   "gaming keyboard mechanical": "2026-12-18T06:16:37.073269+00:00",
   "glass food storage containers": "2026-12-16T20:15:58.941139+00:00",
-  "handheld thermal printer": "2026-12-16T19:30:53.553097+00:00",
   "hiking backpack lightweight": "2026-12-18T19:31:28.842909+00:00",
   "insulated water bottle straw": "2026-12-17T05:16:30.032815+00:00",
   "kids camera": "2026-12-17T08:15:55.105970+00:00",
@@ -58,7 +58,6 @@
   "under bed storage": "2026-12-20T15:46:12.894575+00:00",
   "vegetable peeler": "2026-12-18T17:46:17.739411+00:00",
   "video doorbell": "2026-12-17T07:16:16.537975+00:00",
-  "wall clock modern": "2026-12-16T18:31:51.567535+00:00",
   "wireless earbuds": "2026-12-20T11:46:05.802184+00:00"
  },
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
@@ -232,7 +231,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 34
+  "2026-12-20": 35
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1013,6 +1012,7 @@
   "geeetech kg in one": "2026-11-27T14:31:00.418093+00:00",
   "gifts for men": "2026-12-18T18:31:20.877666+00:00",
   "gisam brushless electric hammer": "2026-11-27T09:17:26.943993+00:00",
+  "gl inet gl-sft secure": "2026-12-20T19:31:37.383835+00:00",
   "global version xiaomi mi": "2026-12-17T18:31:29.265849+00:00",
   "globalwin mid calf moto": "2026-12-15T13:16:56.653670+00:00",
   "glow in the dark": "2026-11-25T06:15:44.441477+00:00",
@@ -3178,7 +3178,7 @@
  "last_group_at": "2026-12-20T17:34:23.595197+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-20T11:20:53.072986+00:00",
- "last_post_at": "2026-12-20T19:16:59.474993+00:00",
+ "last_post_at": "2026-12-20T19:31:37.383467+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4487,6 +4487,14 @@
    "sid": "focus-kitchen-and-home-2026-12-20-21",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-20-20",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5203,6 +5211,7 @@
   "ali-1005006699028732": "2026-12-14T15:16:42.801720+00:00",
   "ali-1005006703940778": "2026-11-24T09:01:02.130578+00:00",
   "ali-1005006713514328": "2026-11-23T11:30:57.598076+00:00",
+  "ali-1005006727661615": "2026-12-20T19:31:37.318204+00:00",
   "ali-1005006727854053": "2026-12-17T08:15:58.900770+00:00",
   "ali-1005006735686376": "2026-12-15T11:20:35.253840+00:00",
   "ali-1005006738672284": "2026-11-21T11:01:03.255132+00:00",
@@ -5861,10 +5870,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/lint remover",
   "pick",
   "aliexpress/fidget toy",
-  "pick"
+  "pick",
+  "aliexpress/GL.iNet"
  ],
  "recent_groups": [
   "pc",
@@ -5875,17 +5884,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "tech",
   "fashion",
   "home",
   "other",
   "kids",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "LED Note Board DIY Acrylic Message Board Children\u2018s Drawing Board With Night Light Colorful Pens Kids Persent Birthday Gift",
   "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
   "Essager Mini 30W Type C Charger PD QC3.0 Fast Type C Charger For iPhone 16 15 14 13 Pro Samsung S25 Xiaomi iPad Travel Adapter",
   "Calvin Klein Women's Cable Knit Cotton Crewneck Sweater",
@@ -5896,7 +5904,8 @@
   "Portable Lint Remover Pet Hair Remover Brush Manual Lint Roller Sofa Clothes Cleaning Lint Brush Fuzz Fabric Shaver Brush Tool",
   "Carhartt Men's Iconic K288 Logo Sweatshirt",
   "4 Pack Mini Pop Tube Sensory Fidget Toy Colorful Heavy-Duty for Construction Building Educational Toys for Stress Autism ADHD",
-  "Herschel Pop Quiz Backpack, Navy/Tan"
+  "Herschel Pop Quiz Backpack, Navy/Tan",
+  "GL.iNet GL-SFT1200 (Opal) Secure Travel WiFi - AC1200 Dual Band Gigabit Ethernet Wireless Internet Router"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6229,7 +6238,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137122,
  "user_msgs": [
   {
