@@ -13,6 +13,7 @@
   "camping lantern": "2026-12-20T06:31:10.182232+00:00",
   "car jump starter": "2026-12-19T19:15:56.845762+00:00",
   "car seat gap organizer": "2026-12-19T16:31:58.194096+00:00",
+  "carry on backpack": "2026-12-20T07:05:54.459601+00:00",
   "closet organizer": "2026-12-19T05:01:18.182775+00:00",
   "dash cam": "2026-12-17T20:31:28.279414+00:00",
   "desk organizer": "2026-12-18T16:01:29.548414+00:00",
@@ -45,7 +46,6 @@
   "portable monitor": "2026-12-19T09:15:59.597322+00:00",
   "power bank": "2026-12-20T05:01:29.252269+00:00",
   "precision screwdriver set": "2026-12-19T12:31:35.892635+00:00",
-  "rc climbing lizard toy": "2026-12-16T06:31:06.401787+00:00",
   "retro handheld game console": "2026-12-19T13:16:32.493598+00:00",
   "shower head high pressure": "2026-12-19T19:46:09.993593+00:00",
   "smart door lock fingerprint": "2026-12-19T07:31:36.969531+00:00",
@@ -222,7 +222,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 6
+  "2026-12-20": 7
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -676,6 +676,7 @@
   "backpack school bag girl": "2026-11-24T20:31:35.812339+00:00",
   "balance stacking board games": "2026-11-23T15:01:13.989479+00:00",
   "banana holder stand keep": "2026-12-03T14:17:30.270925+00:00",
+  "bange expandable backpack waterproof": "2026-12-20T07:06:00.477060+00:00",
   "bange lightweight laptop backpack": "2026-12-18T19:31:32.952219+00:00",
   "barbie dreamhouse mattel": "2026-12-07T18:30:55.673291+00:00",
   "baseus bass bs lite": "2026-12-01T16:01:08.835956+00:00",
@@ -3176,7 +3177,7 @@
  "last_group_at": "2026-12-19T17:18:50.334864+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-19T06:21:48.631060+00:00",
- "last_post_at": "2026-12-20T06:46:49.842085+00:00",
+ "last_post_at": "2026-12-20T07:06:00.476721+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4521,6 +4522,22 @@
    "sid": "pick-1222x-B0DX79V91R",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0DX79V91R"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-20-8",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-20-9",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5337,6 +5354,7 @@
   "ali-1005007383731576": "2026-11-27T07:45:56.821280+00:00",
   "ali-1005007385724960": "2026-11-26T15:45:59.660043+00:00",
   "ali-1005007391590551": "2026-11-20T18:30:56.482014+00:00",
+  "ali-1005007402692778": "2026-12-20T07:06:00.453517+00:00",
   "ali-1005007411823302": "2026-12-14T15:46:02.625292+00:00",
   "ali-1005007448464047": "2026-12-09T13:15:57.555787+00:00",
   "ali-1005007476723482": "2026-12-01T09:16:57.720321+00:00",
@@ -5868,10 +5886,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/squishy blind box",
   "pick",
   "aliexpress/camping lantern",
-  "pick"
+  "pick",
+  "aliexpress/carry on backpack"
  ],
  "recent_groups": [
   "beauty",
@@ -5882,17 +5900,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "tech",
   "home",
   "kids",
   "fashion",
   "sport",
-  "other"
+  "other",
+  "fashion"
  ],
  "recent_titles": [
-  "Emergency Battery Jump Cable Clamps With EC5 Plug Connector 12V Starting Device Jump Starter Alligator Clip For Car Trucks",
   "Mens Flannel Jacket Fleece Lined Plaid Shirt Winter Zip Up Hoodies",
   "5 Spray Filtered Shower Heads High Pressure Large Flow ABS Portable Shower Head with Stop Button Universal Bathroom Nozzle",
   "for Eufy Doorbell Camera Mount, Anti-Theft Door Bell Kit for Eufy E340",
@@ -5903,7 +5920,8 @@
   "30PCS Pop Fidget Toys Mini Pop Keychains Toddler Toys Fidgets Pack Sensory Toys Bulk Packs Reduce Pressure Party Favors Gifts",
   "Columbia Men\u2019s Glennaker Lake II Rain Jacket",
   "MINI USB Rechargeable LED Flashlight Portable Tail Magnet Work Light Super Bright Camping Lantern Side COB Emergency Torch Light",
-  "Skechers Women's Squad Chaos in Color Sneaker"
+  "Skechers Women's Squad Chaos in Color Sneaker",
+  "BANGE Expandable Men's Backpack Waterproof 17.3 in Laptop Backpack Man Large Capacity Hiking Travel Bag Male Backpacks for Men"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6236,7 +6254,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137108,
  "user_msgs": [
   {
