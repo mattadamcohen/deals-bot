@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0C3B3D66K",
-  "title": "Herschel Pop Quiz Backpack, Navy/Tan",
-  "title_he": "תיק גב הרשל פופ חידון, חיל הים/שיזוף",
-  "price": "$59.98",
-  "was": "",
-  "discount": "",
-  "rating": "4.5",
-  "reviews": "14",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3156,
-  "image": "https://m.media-amazon.com/images/I/81JUkajo0ZL._AC_SL1500_.jpg",
-  "variant": 302,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3156,
-   3157
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-eu-west-1-prod/464490e6-2b56-45f8-b08c-433510968e93/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-20T19:16:59.472920+00:00"
- },
- {
   "asin": "ali-1005006727661615",
   "title": "GL.iNet GL-SFT1200 (Opal) Secure Travel WiFi - AC1200 Dual Band Gigabit Ethernet Wireless Internet Router",
   "title_he": "GL.iNet GL-SFT1200 (Opal) Secure Travel WiFi - AC1200 Dual Band Gigabit Ethernet נתב אינטרנט אלחוטי",
@@ -1181,5 +1151,32 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-21T13:31:22.317365+00:00"
+ },
+ {
+  "asin": "ali-1005010089098893",
+  "title": "Hot Intelligent Pet Toy Ball Electronic Pet Interactive Toy Moving Ball USB Puppy Automatic Moving Bounce Gift Cat Products.",
+  "title_he": "חם אינטליגנטי חיות מחמד צעצוע כדור אלקטרוני לחיות מחמד אינטראקטיבי צעצוע נע כדור USB גור אוטומטי תנועה להקפיץ מתנה מוצרי חתול.",
+  "price": "$3.62",
+  "was": "$8.02",
+  "discount": "54%",
+  "rating": "98.0%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 3227,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S95f0bc6279b043a6a71c985e013d9f93R.jpg",
+  "variant": 108,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4k8SmeKZs4e9aDjm1Q2gk8AsDIrzdF2wSbiqwNNsuHfmrMxy4nKakigPXY9BXk6bDnZGVXfvlWFCJ8tOwoN3PK2af6iM316f8Dpn76eWe7ZRItEmFa6OpJGxIPg3Xpl3hcTzJzvL3uaSUg3LP2Qec2nd952awWKsk6ymJdvcmKqIQzVScqbjcrjO0PFW5sNsJTM0fFTNIndmdz2c3m6P7yHjle3gzdbocnrF9ZfijhGilQr2wuIncP63yySjdonzRYr6muAxilhKB3mhGGh8JaeelDvU0lnHqGAqqx8XpMT9jtdrXbZy0QiTt8ZCoodMwFmvi2WvzARa07mHlti7gxSVPXRS0qYOvjg3LzTO9h9dPrEUvXtzKoHY6hp6Gv158qziGOWdmZa2O26NhUIkE3NkBD2eyqMbF8LSTku0hyXQ2TL1v0IaeUSsOkwmARTUQDIc9Gn6cEAwqBt5obkrKiiqaVhZYLIJ907Jo6iqKITJgbSaKOXVoIVvQSuTgllptOcEs8q238MIxctQBsVFCpPo6Rbwk4k4eaEPuunhWyEgNi6PDvfdze4d9xwx1uesxnzqjIoTW0QBkGjALUrGecX4ayvsTJf2WTCN4Yetg1i3ZIJjlwVcLHAyoVDOZngLbaFcccbt43XDtvPSKpnNWj7LGuw4ogBucbgMTcouZSdsCONLGa8yhvYf1OsdueaBlG3hNukYfDYuYK",
+  "sold": "4,000",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/cat toys",
+  "category_en": "Pets",
+  "category_he": "לחיות מחמד",
+  "posted_at": "2026-12-21T13:46:35.618439+00:00"
  }
 ]
