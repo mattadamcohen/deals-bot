@@ -241,7 +241,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 27
+  "2026-12-21": 28
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -615,6 +615,7 @@
   "B0HNT61H5S": "2026-11-30T09:32:07.206578+00:00",
   "B0HNTMM1FZ": "2026-12-20T16:46:20.823305+00:00",
   "B0HPTHLY7T": "2026-11-23T14:05:33.168602+00:00",
+  "B0HQ78T5PC": "2026-12-21T16:46:52.868034+00:00",
   "B0HQ7FPZ5Z": "2026-12-08T20:31:56.301528+00:00",
   "B0HQ7ZPHR7": "2026-11-29T10:01:03.483721+00:00",
   "B0HQTY6D5J": "2026-12-15T13:35:10.358882+00:00",
@@ -1050,6 +1051,7 @@
   "heart shaped charcuterie board": "2026-12-18T07:31:12.916583+00:00",
   "herd mentality board game": "2026-11-25T15:30:57.727908+00:00",
   "herschel pop quiz backpack": "2026-12-20T19:16:59.475437+00:00",
+  "herschel supply co kaslo": "2026-12-21T16:46:52.868038+00:00",
   "herschel unisex city backpack": "2026-12-08T20:31:56.301536+00:00",
   "high quality magnetic ott-box": "2026-12-04T10:01:01.351402+00:00",
   "homefish outdoor lightweight sports": "2026-12-17T19:31:25.185581+00:00",
@@ -3175,7 +3177,7 @@
  "last_group_at": "2026-12-21T10:33:57.403642+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T16:19:58.258422+00:00",
- "last_post_at": "2026-12-21T16:20:07.450858+00:00",
+ "last_post_at": "2026-12-21T16:46:52.867716+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4456,14 +4458,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-21-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-21-17",
    "store": "amazon_focus",
    "url": "focus"
@@ -4906,6 +4900,7 @@
   "B0DM9943TP": "2026-12-07T10:31:17.287249+00:00",
   "B0DMNRG4X8": "2026-11-26T20:15:51.903237+00:00",
   "B0DN154461": "2026-11-23T06:31:02.375398+00:00",
+  "B0DNQJ11GX": "2026-12-21T16:46:52.836972+00:00",
   "B0DP2KS5N7": "2026-11-29T14:31:08.775000+00:00",
   "B0DP542W7G": "2026-12-01T08:15:54.872830+00:00",
   "B0DPJJW76X": "2026-12-04T05:46:10.230735+00:00",
@@ -5883,10 +5878,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/car vacuum cleaner",
   "pick",
   "videogames/402053011",
-  "aliexpress/jigsaw puzzle 1000 pieces"
+  "aliexpress/jigsaw puzzle 1000 pieces",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5897,17 +5892,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "pets",
   "other",
   "car",
   "fashion",
   "tech",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "Anti Fly Mosquito Net Diy Self-Adhesive Window Mesh Insect Bug Net Curtains for Windows",
   "Under Armour Men's Rival Fleece Hooded Sweatshirt",
   "Multi-Joint Movable Action Figure Transformable Robot Handheld Doll, Character & Dog Shape Model Toy, Kids Collectible Gift",
   "Calphalon Prime 7-Piece Silicone and Teak Wood Kitchen Tool Set, Stainless Steel Kitchen Utensil Set, Kitchen Spoon And Spatula Set, Heat Resistant Non-Slip Kitchen Gadgets Set - Taupe",
@@ -5918,7 +5912,8 @@
   "USB Rechargeable Mini Handheld Vacuum Cleaner Portable Cordless Vacuum with High Power Strong Suction Hand Vacuum for Car Sofa",
   "Columbia Men's Watertight II Rain Jacket",
   "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black",
-  "Professional Puzzle Roll Mat Blanket Felt Mat up to 1500/2000/3000 Pieces Accessories Puzzle Portable Travel Storage Bag"
+  "Professional Puzzle Roll Mat Blanket Felt Mat up to 1500/2000/3000 Pieces Accessories Puzzle Portable Travel Storage Bag",
+  "Herschel Supply Co. Kaslo Backpack, Black Tonal, Mod - 24L"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6251,7 +6246,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137138,
  "user_msgs": [
   {

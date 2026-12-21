@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B01KWHW2CE",
-  "title": "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
-  "title_he": "טומי הילפיגר ז'קט פליסה פולארי קלאסי רוכסן לגברים",
-  "price": "$48.20",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "8,214",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3170,
-  "image": "https://m.media-amazon.com/images/I/81rETb9793L._AC_SL1500_.jpg",
-  "variant": 475,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3170,
-   3171
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/be56f7d5-8e7a-48fd-9de6-c16fb429c76a/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-21T05:17:10.198798+00:00"
- },
- {
   "asin": "ali-1005009626987106",
   "title": "USB3.1 M.2 SSD Enclosure Mobile Case Supports NVME Protocol To Type-C Solid Metal External Hard Disk Case Laptop Phone SSD",
   "title_he": "מארז נייד USB3.1 M.2 SSD תומך בפרוטוקול NVME למתכת מוצקה מסוג C חיצוני דיסק קשיח נרתיק טלפון נייד SSD",
@@ -1175,5 +1145,32 @@
   "category_en": "Puzzles",
   "category_he": "פאזלים",
   "posted_at": "2026-12-21T16:20:07.448606+00:00"
+ },
+ {
+  "asin": "B0DNQJ11GX",
+  "title": "Herschel Supply Co. Kaslo Backpack, Black Tonal, Mod - 24L",
+  "title_he": "תרמיל Herschel Supply Co. Kaslo, Black Tonal, Mod - 24L",
+  "price": "$63.00",
+  "was": "",
+  "discount": "",
+  "rating": "4.0",
+  "reviews": "7",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3239,
+  "image": "https://m.media-amazon.com/images/I/71qPUgMNe3L._AC_SL1500_.jpg",
+  "variant": 482,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-21T16:46:52.865942+00:00"
  }
 ]
