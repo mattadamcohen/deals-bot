@@ -235,7 +235,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 10
+  "2026-12-21": 11
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -400,6 +400,7 @@
   "B0DPLDG17T": "2026-12-06T12:15:56.138200+00:00",
   "B0DQK5FQQY": "2026-12-04T11:15:53.384144+00:00",
   "B0DSHR829B": "2026-12-13T14:46:33.771492+00:00",
+  "B0DV4BCCHV": "2026-12-21T09:17:09.473577+00:00",
   "B0DWV28HJ4": "2026-12-18T20:47:40.858648+00:00",
   "B0DXC8K1S5": "2026-12-11T06:46:14.604433+00:00",
   "B0DYDC75Z6": "2026-12-01T10:46:14.872444+00:00",
@@ -1462,6 +1463,7 @@
   "scentsicles winter fir scented": "2026-11-23T14:05:33.168625+00:00",
   "schylling nee doh soft": "2026-11-28T16:31:08.179290+00:00",
   "schylling needoh fuzz ball": "2026-12-19T11:16:45.566665+00:00",
+  "schylling needoh mello mallo": "2026-12-21T09:17:09.473582+00:00",
   "schylling needoh nice cube": "2026-11-23T17:02:27.404089+00:00",
   "scodi flannel shirt jacket": "2026-11-24T09:19:41.368323+00:00",
   "screenless pocket digital camera": "2026-11-30T16:30:56.372652+00:00",
@@ -1744,7 +1746,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-06-11",
   "focus-men-s-brand-fashion-2026-12-06-12",
   "focus-men-s-brand-fashion-2026-12-06-18",
   "focus-men-s-brand-fashion-2026-12-06-21",
@@ -1803,7 +1804,8 @@
   "focus-men-s-brand-fashion-2026-12-20-11",
   "focus-men-s-brand-fashion-2026-12-20-12",
   "focus-men-s-brand-fashion-2026-12-20-18",
-  "focus-men-s-brand-fashion-2026-12-20-21"
+  "focus-men-s-brand-fashion-2026-12-20-21",
+  "focus-men-s-brand-fashion-2026-12-21-11"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3170,7 +3172,7 @@
  "last_group_at": "2026-12-20T17:34:23.595197+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T08:49:17.416324+00:00",
- "last_post_at": "2026-12-21T09:01:35.188131+00:00",
+ "last_post_at": "2026-12-21T09:17:09.473278+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4461,15 +4463,23 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-21-9",
+   "sid": "focus-brand-fashion-2026-12-21-11",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "Men's brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-21-10",
+   "sid": "focus-men-s-brand-fashion-2026-12-21-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-21-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4902,6 +4912,7 @@
   "B0DSVN5T4F": "2026-11-30T15:45:46.534909+00:00",
   "B0DT3P6M5Q": "2026-12-17T19:06:56.366683+00:00",
   "B0DTKL151W": "2026-11-27T13:46:11.071128+00:00",
+  "B0DV4BCCHV": "2026-12-21T09:17:09.432451+00:00",
   "B0DVH82565": "2026-12-18T17:19:21.663214+00:00",
   "B0DWSZ35BG": "2026-12-15T13:16:56.690179+00:00",
   "B0DWX9HVK5": "2026-11-27T07:01:19.448896+00:00",
@@ -5857,10 +5868,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/solar garden lights",
   "pc",
   "fashion/1044646",
-  "aliexpress/camping cookware set"
+  "aliexpress/camping cookware set",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -5871,17 +5882,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "fashion",
   "beauty",
   "home",
   "tech",
   "fashion",
-  "sport"
+  "sport",
+  "kids"
  ],
  "recent_titles": [
-  "Carhartt Men's Dearborn Loose Henley T-Shirt",
   "24 Day Christmas Dumpling Squishy Advent Calendar 2026 Fidget Sensory Countdown Surprise Gift Set for Stress Relief & Relaxation",
   "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
   "USB3.1 M.2 SSD Enclosure Mobile Case Supports NVME Protocol To Type-C Solid Metal External Hard Disk Case Laptop Phone SSD",
@@ -5892,7 +5902,8 @@
   "Solar LED Outdoor Light Solar Lighting Sensor Lamp Streetlights Exterior Garden Decoration Garland Waterproof Solar Wall Light",
   "Miracase Magnetic for iPhone 18 Pro Max Case 6.9\", Glacier Blue",
   "Hagon PRO Disposable Rain Ponchos for Adults, Hooded Poncho, Family 5 Pack",
-  "Naturehike Camping Kitchen Seasoning Jar Portable Spice Container Cookware Set Supplies Liquid Powder Bbq Picnic Seasoning Can"
+  "Naturehike Camping Kitchen Seasoning Jar Portable Spice Container Cookware Set Supplies Liquid Powder Bbq Picnic Seasoning Can",
+  "Schylling NeeDoh Mello Mallo - Sensory Toy with a Satisfying Dough Filling - Changes Color in the Sun - Color May Vary (1 Per Pack)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6225,7 +6236,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137130,
  "user_msgs": [
   {
