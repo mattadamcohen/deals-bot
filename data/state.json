@@ -46,6 +46,7 @@
   "power bank": "2026-12-20T05:01:29.252269+00:00",
   "precision screwdriver set": "2026-12-19T12:31:35.892635+00:00",
   "ps5 accessories": "2026-12-20T16:15:58.930402+00:00",
+  "resistance bands set": "2026-12-21T18:31:49.345018+00:00",
   "retro handheld game console": "2026-12-19T13:16:32.493598+00:00",
   "shower head high pressure": "2026-12-19T19:46:09.993593+00:00",
   "smart door lock fingerprint": "2026-12-19T07:31:36.969531+00:00",
@@ -242,7 +243,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 31
+  "2026-12-21": 32
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1141,6 +1142,7 @@
   "laneige lip sleeping mask": "2026-11-24T14:45:49.614884+00:00",
   "latest wifi camera features": "2026-11-22T20:01:26.796564+00:00",
   "laura geller baked balance-n-brighten": "2026-11-24T05:31:38.805669+00:00",
+  "lbs resistance bands set": "2026-12-21T18:31:56.449959+00:00",
   "lcd writing board doodle": "2026-12-01T09:46:16.937253+00:00",
   "led desktop desk lamp": "2026-12-11T12:31:33.511824+00:00",
   "led digital kitchen timer": "2026-12-06T19:45:44.854160+00:00",
@@ -3184,7 +3186,7 @@
  "last_group_at": "2026-12-21T17:04:27.296339+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T16:19:58.258422+00:00",
- "last_post_at": "2026-12-21T18:01:33.874371+00:00",
+ "last_post_at": "2026-12-21T18:31:56.449735+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4463,14 +4465,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-21-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-21-18",
@@ -4482,6 +4476,22 @@
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-21-19",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-21-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-21-20",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5792,6 +5802,7 @@
   "ali-1005013255405462": "2026-12-17T15:01:09.726679+00:00",
   "ali-1005013255479273": "2026-12-18T05:01:33.283111+00:00",
   "ali-1005013255533109": "2026-12-19T15:01:05.994350+00:00",
+  "ali-1005013255577592": "2026-12-21T18:31:56.404497+00:00",
   "ali-1005013255675231": "2026-11-18T15:01:02.388792+00:00",
   "ali-1005013261781803": "2026-11-21T18:00:54.788125+00:00",
   "ali-1005013263515383": "2026-12-03T11:30:58.119948+00:00",
@@ -5889,10 +5900,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/jigsaw puzzle 1000 pieces",
   "pick",
   "aliexpress/furniture wheels self adhesive",
-  "pick"
+  "pick",
+  "aliexpress/resistance bands set"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5903,17 +5914,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "other",
   "car",
   "fashion",
   "tech",
   "kids",
   "fashion",
   "home",
-  "fashion"
+  "fashion",
+  "sport"
  ],
  "recent_titles": [
-  "Calphalon Prime 7-Piece Silicone and Teak Wood Kitchen Tool Set, Stainless Steel Kitchen Utensil Set, Kitchen Spoon And Spatula Set, Heat Resistant Non-Slip Kitchen Gadgets Set - Taupe",
   "Lenovo 5MP WiFi Indoor Security Camera 2.4G 5G Dual Band PTZ Auto Tracking Two Way Audio Color Night Vision Baby Pet Monitor",
   "Wrangler Authentics Men's Regular Fit Comfort Flex Waist Jean",
   "Hot Intelligent Pet Toy Ball Electronic Pet Interactive Toy Moving Ball USB Puppy Automatic Moving Bounce Gift Cat Products.",
@@ -5924,7 +5934,8 @@
   "Professional Puzzle Roll Mat Blanket Felt Mat up to 1500/2000/3000 Pieces Accessories Puzzle Portable Travel Storage Bag",
   "Herschel Supply Co. Kaslo Backpack, Black Tonal, Mod - 24L",
   "4PCS Self Adhesive Caster Wheels Super Load-bearing 5 Beads Universal 360\u00b0 Rotating Wheels For Home Appliances Storage Boxes",
-  "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo"
+  "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
+  "10-40Lbs Resistance Bands Set 5 Different Levels Yoga Loop Bands Stretch Home Gym Exercise Fitness Equipment Pilates Training"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6257,7 +6268,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137142,
  "user_msgs": [
   {
