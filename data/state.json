@@ -236,7 +236,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 16
+  "2026-12-21": 17
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -494,7 +494,7 @@
   "B0GKXKL4MS": "2026-12-08T13:01:13.729827+00:00",
   "B0GMX1SJV9": "2026-12-13T07:31:19.583717+00:00",
   "B0GN4Y9MPY": "2026-11-30T10:01:35.586844+00:00",
-  "B0GN56MFGM": "2026-12-03T09:46:10.612163+00:00",
+  "B0GN56MFGM": "2026-12-21T11:31:18.896668+00:00",
   "B0GP9T37P2": "2026-12-16T11:16:37.266271+00:00",
   "B0GPD4MBQS": "2026-12-16T07:32:38.135504+00:00",
   "B0GQBZ67Z2": "2026-12-19T13:31:10.072164+00:00",
@@ -1642,7 +1642,7 @@
   "under armour cloudstrike jacket": "2026-12-16T10:03:58.100069+00:00",
   "under armour forefront rain": "2026-12-21T10:33:57.354524+00:00",
   "under armour gl foundation": "2026-12-03T11:01:44.482215+00:00",
-  "under armour rival fleece": "2026-12-17T11:01:27.890791+00:00",
+  "under armour rival fleece": "2026-12-21T11:31:18.896674+00:00",
   "under armour rival knit": "2026-12-08T17:08:36.422230+00:00",
   "under armour sportstyle tricot": "2026-12-10T17:48:41.855881+00:00",
   "under armour tech short-sleeve": "2026-11-30T10:01:35.586851+00:00",
@@ -3180,7 +3180,7 @@
  "last_group_at": "2026-12-21T10:33:57.403642+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T08:49:17.416324+00:00",
- "last_post_at": "2026-12-21T11:15:56.430401+00:00",
+ "last_post_at": "2026-12-21T11:31:18.896351+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4460,14 +4460,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-21-12",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-21-11",
@@ -4999,7 +4991,7 @@
   "B0FXNMRD9W": "2026-12-19T13:31:10.018064+00:00",
   "B0FXNS71HM": "2026-12-14T07:16:20.859813+00:00",
   "B0FXNV8LQT": "2026-12-04T05:01:21.167198+00:00",
-  "B0FXNV9CXF": "2026-12-03T09:46:10.589691+00:00",
+  "B0FXNV9CXF": "2026-12-21T11:31:18.861193+00:00",
   "B0FXNVKGHM": "2026-12-14T10:31:22.106503+00:00",
   "B0FXNWQYCR": "2026-12-13T18:31:02.838614+00:00",
   "B0FXNWRWTS": "2026-12-21T09:31:01.405240+00:00",
@@ -5873,10 +5865,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/gaming mouse wireless",
   "pick",
-  "aliexpress/adhesive hooks"
+  "aliexpress/adhesive hooks",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -5887,17 +5879,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "sport",
   "kids",
   "fashion",
   "tech",
   "fashion",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "Fiberglass Cloth Aluminum Foil Tape High Temperature Resistant Waterproof Tape Sun Protection Range Hood Flame Retardant",
   "Columbia Women's Fast Trek II Jacket",
   "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea)",
   "Solar LED Outdoor Light Solar Lighting Sensor Lamp Streetlights Exterior Garden Decoration Garland Waterproof Solar Wall Light",
@@ -5908,7 +5899,8 @@
   "Under Armour Men's Armour Fleece Big Logo Hoodie",
   "[Merry Christmas] Attack Shark X11 Tri-Mode Wireless Gaming Mouse Comfortable Grip Ultra Responsive Long Standby Time Quiet",
   "Nautica Men's Quarter-Zip Sweater",
-  "Anti Fly Mosquito Net Diy Self-Adhesive Window Mesh Insect Bug Net Curtains for Windows"
+  "Anti Fly Mosquito Net Diy Self-Adhesive Window Mesh Insect Bug Net Curtains for Windows",
+  "Under Armour Men's Rival Fleece Hooded Sweatshirt"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6241,7 +6233,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137133,
  "user_msgs": [
   {

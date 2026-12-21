@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0FZP925SD",
-  "title": "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
-  "title_he": "קפוצ'ון פליסה Powerblend נשים אלוף, לוגו תסריט טונאלי",
-  "price": "$37.50",
-  "was": "",
-  "discount": "",
-  "rating": "4.5",
-  "reviews": "53",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3142,
-  "image": "https://m.media-amazon.com/images/I/81bUZ+SK+mL._AC_SL1500_.jpg",
-  "variant": 825,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3142,
-   3143
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/92e5619c-3276-49c7-b23a-95d1a63462ee.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-20T16:46:20.820226+00:00"
- },
- {
   "asin": "ali-1005007169642822",
   "title": "Portable Lint Remover Pet Hair Remover Brush Manual Lint Roller Sofa Clothes Cleaning Lint Brush Fuzz Fabric Shaver Brush Tool",
   "title_he": "מסיר מוך נייד מברשת מסיר שיער לחיות מחמד מברשת ידנית בגדי מוך רולר ספה ניקוי מוך מברשת מברשת מכונת גילוח בד Fuzz כלי מברשת גילוח",
@@ -1190,5 +1160,35 @@
   "category_en": "Home organization",
   "category_he": "סידור הבית",
   "posted_at": "2026-12-21T11:15:56.427513+00:00"
+ },
+ {
+  "asin": "B0FXNV9CXF",
+  "title": "Under Armour Men's Rival Fleece Hooded Sweatshirt",
+  "title_he": "סווטשירט קפוצ'ון פליסה מתחרה לגברים אנדר ארמור",
+  "price": "$36.00",
+  "was": "$60.00",
+  "discount": "40%",
+  "rating": "4.7",
+  "reviews": "16,428",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3210,
+  "image": "https://m.media-amazon.com/images/I/41lQiqKt2JL._AC_SL1000_.jpg",
+  "variant": 754,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3210,
+   3211
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/621020d9-526c-43af-ad5a-474117ad209f/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-21T11:31:18.894368+00:00"
  }
 ]
