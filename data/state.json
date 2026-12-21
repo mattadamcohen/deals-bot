@@ -19,12 +19,12 @@
   "desk organizer": "2026-12-18T16:01:29.548414+00:00",
   "door draft stopper": "2026-12-19T15:01:02.263177+00:00",
   "espresso accessories": "2026-12-20T12:31:04.810749+00:00",
+  "external ssd": "2026-12-21T05:31:11.120203+00:00",
   "fidget toy": "2026-12-20T18:31:46.466157+00:00",
   "fridge organizer": "2026-12-19T10:46:05.125131+00:00",
   "gaming headset": "2026-12-18T14:16:40.812475+00:00",
   "gaming keyboard mechanical": "2026-12-18T06:16:37.073269+00:00",
   "hiking backpack lightweight": "2026-12-18T19:31:28.842909+00:00",
-  "insulated water bottle straw": "2026-12-17T05:16:30.032815+00:00",
   "kids camera": "2026-12-17T08:15:55.105970+00:00",
   "kids gift toy": "2026-12-19T06:46:19.086602+00:00",
   "kids night light": "2026-12-19T08:16:53.451406+00:00",
@@ -55,7 +55,6 @@
   "squishy set": "2026-12-20T20:46:04.025254+00:00",
   "storage organizer": "2026-12-18T05:01:28.652449+00:00",
   "tool set home": "2026-12-18T13:02:27.772896+00:00",
-  "travel neck pillow": "2026-12-16T20:46:29.614509+00:00",
   "under bed storage": "2026-12-20T15:46:12.894575+00:00",
   "vegetable peeler": "2026-12-18T17:46:17.739411+00:00",
   "video doorbell": "2026-12-17T07:16:16.537975+00:00",
@@ -233,7 +232,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 1
+  "2026-12-21": 2
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1644,6 +1643,7 @@
   "universal car dashboard phone": "2026-12-17T15:01:09.764960+00:00",
   "usb c to garmin": "2026-12-16T20:31:24.045064+00:00",
   "usb external hdd case": "2026-12-12T19:06:15.582591+00:00",
+  "usb m ssd enclosure": "2026-12-21T05:31:15.721065+00:00",
   "usb pc led strip": "2026-12-11T18:46:04.009028+00:00",
   "usb rechargeable led flashlight": "2026-12-20T06:31:14.456315+00:00",
   "usb rgbic neon rope": "2026-12-16T08:16:01.915675+00:00",
@@ -3164,7 +3164,7 @@
  "last_group_at": "2026-12-20T17:34:23.595197+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T05:06:29.148641+00:00",
- "last_post_at": "2026-12-21T05:17:10.201229+00:00",
+ "last_post_at": "2026-12-21T05:31:15.720687+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5441,6 +5441,7 @@
   "ali-1005009523711986": "2026-11-29T13:30:51.896735+00:00",
   "ali-1005009548888829": "2026-11-25T12:46:29.668968+00:00",
   "ali-1005009588145624": "2026-12-06T12:46:02.216507+00:00",
+  "ali-1005009626987106": "2026-12-21T05:31:15.696952+00:00",
   "ali-1005009627622084": "2026-12-02T06:31:09.548674+00:00",
   "ali-1005009648930864": "2026-11-19T10:00:55.607269+00:00",
   "ali-1005009648983754": "2026-12-08T10:32:37.994323+00:00",
@@ -5820,10 +5821,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/motion sensor night light",
   "pick",
   "aliexpress/squishy set",
-  "pick"
+  "pick",
+  "aliexpress/external ssd"
  ],
  "recent_groups": [
   "pc",
@@ -5834,17 +5835,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "tech",
   "tech",
   "kitchen",
   "fashion",
   "kids",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "DATA FROG High-Rise Thumb Grip Caps For PS4 Controller / For Xbox One Controller Analog Stick Joystick Cover FPS Gaming",
   "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
   "Portable Lint Remover Pet Hair Remover Brush Manual Lint Roller Sofa Clothes Cleaning Lint Brush Fuzz Fabric Shaver Brush Tool",
   "Carhartt Men's Iconic K288 Logo Sweatshirt",
@@ -5855,7 +5855,8 @@
   "Motion Sensor Light Wireless LED Night Light Type C Rechargeable Light Cabinet Wardrobe Lamp Staircase Backlight For Kitchen LED",
   "Carhartt Men's Dearborn Loose Henley T-Shirt",
   "24 Day Christmas Dumpling Squishy Advent Calendar 2026 Fidget Sensory Countdown Surprise Gift Set for Stress Relief & Relaxation",
-  "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket"
+  "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
+  "USB3.1 M.2 SSD Enclosure Mobile Case Supports NVME Protocol To Type-C Solid Metal External Hard Disk Case Laptop Phone SSD"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6188,7 +6189,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137127,
  "user_msgs": [
   {
