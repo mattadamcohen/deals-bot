@@ -232,7 +232,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 2
+  "2026-12-21": 3
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -510,7 +510,7 @@
   "B0GWRWC9YH": "2026-12-03T11:16:24.965123+00:00",
   "B0GX2WYTJL": "2026-11-22T17:16:16.095589+00:00",
   "B0GXB6LLJQ": "2026-12-19T16:46:20.172775+00:00",
-  "B0GXN8NPQX": "2026-12-20T14:16:20.638558+00:00",
+  "B0GXN8NPQX": "2026-12-21T05:46:21.420244+00:00",
   "B0GXW2PZR8": "2026-12-06T18:15:55.406833+00:00",
   "B0GXX9VHRJ": "2026-12-09T20:16:36.889637+00:00",
   "B0GY5JZBFD": "2026-12-11T16:16:37.798096+00:00",
@@ -1583,7 +1583,7 @@
   "tommy hilfiger lightweight water-resistant": "2026-12-16T10:03:58.144540+00:00",
   "tommy hilfiger lightweight waterproof": "2026-12-10T18:01:36.448020+00:00",
   "tommy hilfiger long sleeve": "2026-12-13T18:31:03.073315+00:00",
-  "tommy hilfiger puffer jacket": "2026-12-20T14:16:20.638564+00:00",
+  "tommy hilfiger puffer jacket": "2026-12-21T05:46:21.420253+00:00",
   "tommy hilfiger slim fit": "2026-12-07T17:33:15.599508+00:00",
   "tommy hilfiger solid cate": "2026-12-12T08:16:42.155113+00:00",
   "tommy hilfiger ultra loft": "2026-12-19T10:03:55.990355+00:00",
@@ -2582,7 +2582,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 677,
+ "giveaway_last_count": 678,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3144,7 +3144,8 @@
   "1631535011",
   "2031201623",
   "7068567112",
-  "6661992680"
+  "6661992680",
+  "1608444803"
  ],
  "group_idx": 5,
  "group_sent": {
@@ -3164,7 +3165,7 @@
  "last_group_at": "2026-12-20T17:34:23.595197+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T05:06:29.148641+00:00",
- "last_post_at": "2026-12-21T05:31:15.720687+00:00",
+ "last_post_at": "2026-12-21T05:46:21.419663+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3251,7 +3252,7 @@
    "left": 3
   },
   "2026-12-21": {
-   "joined": 2,
+   "joined": 3,
    "left": 0
   }
  },
@@ -4433,14 +4434,6 @@
    "sid": "pick-1222x-B0DX79V91R",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0DX79V91R"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-20-22",
-   "store": "amazon_focus",
-   "url": "focus"
   }
  ],
  "posted": {
@@ -5000,7 +4993,7 @@
   "B0GKQSF8R1": "2026-12-08T13:01:13.670296+00:00",
   "B0GL9RB7KF": "2026-12-14T17:18:58.469197+00:00",
   "B0GMWYYRQL": "2026-11-28T14:31:38.998016+00:00",
-  "B0GMY3MKL2": "2026-12-08T18:31:38.986306+00:00",
+  "B0GMY3MKL2": "2026-12-21T05:46:21.398253+00:00",
   "B0GMY567VS": "2026-12-20T14:16:20.600732+00:00",
   "B0GN93PVYX": "2026-11-29T10:15:52.620945+00:00",
   "B0GNS9FK8K": "2026-12-16T19:46:21.342719+00:00",
@@ -5821,10 +5814,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/squishy set",
   "pick",
-  "aliexpress/external ssd"
+  "aliexpress/external ssd",
+  "pick"
  ],
  "recent_groups": [
   "pc",
@@ -5835,17 +5828,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "tech",
   "kitchen",
   "fashion",
   "kids",
   "fashion",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
   "Portable Lint Remover Pet Hair Remover Brush Manual Lint Roller Sofa Clothes Cleaning Lint Brush Fuzz Fabric Shaver Brush Tool",
   "Carhartt Men's Iconic K288 Logo Sweatshirt",
   "4 Pack Mini Pop Tube Sensory Fidget Toy Colorful Heavy-Duty for Construction Building Educational Toys for Stress Autism ADHD",
@@ -5856,7 +5848,8 @@
   "Carhartt Men's Dearborn Loose Henley T-Shirt",
   "24 Day Christmas Dumpling Squishy Advent Calendar 2026 Fidget Sensory Countdown Surprise Gift Set for Stress Relief & Relaxation",
   "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
-  "USB3.1 M.2 SSD Enclosure Mobile Case Supports NVME Protocol To Type-C Solid Metal External Hard Disk Case Laptop Phone SSD"
+  "USB3.1 M.2 SSD Enclosure Mobile Case Supports NVME Protocol To Type-C Solid Metal External Hard Disk Case Laptop Phone SSD",
+  "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6189,8 +6182,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260137127,
+ "since_ali": 1,
+ "tg_offset": 260137128,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
