@@ -1,32 +1,5 @@
 [
  {
-  "asin": "B0G75W32MH",
-  "title": "Calvin Klein Women's Monogram Logo Crewneck T-Shirt",
-  "title_he": "חולצת טריקו עם צווארון עם צווארון מונוגרמה לנשים של קלווין קליין",
-  "price": "$16.31",
-  "was": "",
-  "discount": "",
-  "rating": "4.7",
-  "reviews": "442",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3122,
-  "image": "https://m.media-amazon.com/images/I/61mscDbAczL._AC_SL1500_.jpg",
-  "variant": 21,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-20T13:01:28.057219+00:00"
- },
- {
   "asin": "ali-1005007600399738",
   "title": "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories",
   "title_he": "CENRR 998000PA שואב אבק לרכב רב עוצמה נייד כף יד שואב אבק לרכב שואב אלחוטי לרכב אביזרי רכב רובוט",
@@ -1184,5 +1157,35 @@
   "category_en": "",
   "category_he": "",
   "posted_at": "2026-12-21T08:02:38.166924+00:00"
+ },
+ {
+  "asin": "B076ZHMR3S",
+  "title": "Hagon PRO Disposable Rain Ponchos for Adults, Hooded Poncho, Family 5 Pack",
+  "title_he": "פונצ'ו גשם חד פעמי של Hagon PRO למבוגרים, פונצ'ו ברדס, חבילה משפחתית 5",
+  "price": "$11.99",
+  "was": "$14.99",
+  "discount": "20%",
+  "rating": "4.4",
+  "reviews": "18,847",
+  "rank": 23,
+  "source": "bestsellers",
+  "message_id": 3192,
+  "image": "https://m.media-amazon.com/images/I/51Y8sl82ozL._AC_SX679_.jpg",
+  "variant": 697,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3192,
+   3193
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d0d8bb07-65f7-41bf-b686-c130d7de560f/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "fashion/1044646",
+  "category_en": "Women's Coats & Jackets",
+  "category_he": "מעילים לנשים",
+  "posted_at": "2026-12-21T08:19:35.702276+00:00"
  }
 ]
