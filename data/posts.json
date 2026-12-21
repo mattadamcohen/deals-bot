@@ -1,37 +1,5 @@
 [
  {
-  "asin": "B0G2Y33VZW",
-  "title": "OTOTO Gnomeo Toothpick Holder with Lid, Gnomes Toothpick Dispenser, Red",
-  "title_he": "🍄 מתקן קיסמים בצורת גמד",
-  "price": "$9.95",
-  "was": "$19.95",
-  "discount": "50%",
-  "rating": "4.5",
-  "reviews": "37",
-  "rank": "",
-  "source": "campaign",
-  "message_id": 3187,
-  "image": "https://m.media-amazon.com/images/I/71iznTcu5-L._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0G2Y33VZW?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2PTDOXDS47C65&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2PTDOXDS47C65_1797148454303",
-  "sold": "",
-  "album_ids": [
-   3188,
-   3189,
-   3190,
-   3191
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "",
-  "category_en": "",
-  "category_he": "",
-  "posted_at": "2026-12-21T08:02:38.166924+00:00"
- },
- {
   "asin": "B076ZHMR3S",
   "title": "Hagon PRO Disposable Rain Ponchos for Adults, Hooded Poncho, Family 5 Pack",
   "title_he": "פונצ'ו גשם חד פעמי של Hagon PRO למבוגרים, פונצ'ו ברדס, חבילה משפחתית 5",
@@ -1169,5 +1137,35 @@
   "category_en": "Tools",
   "category_he": "כלי עבודה",
   "posted_at": "2026-12-21T19:31:14.143541+00:00"
+ },
+ {
+  "asin": "B0DSJYWF1N",
+  "title": "Calvin Klein Men's Cotton Classics 5-Pack Undershirts",
+  "title_he": "גופיות כותנה קלאסיות לגברים של קלווין קליין 5 חבילות",
+  "price": "$59.90",
+  "was": "",
+  "discount": "",
+  "rating": "4.3",
+  "reviews": "49",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3260,
+  "image": "https://m.media-amazon.com/images/I/41lej0t9pLL._AC_SL1500_.jpg",
+  "variant": 297,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3260,
+   3261
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/e2282c0e-8501-4e10-bc32-4209bc9d80ff.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-21T19:46:39.949366+00:00"
  }
 ]
