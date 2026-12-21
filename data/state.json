@@ -233,7 +233,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-20": 39
+  "2026-12-21": 1
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -278,7 +278,7 @@
   "B09JFMBWJX": "2026-11-23T14:05:33.168573+00:00",
   "B09QT4DRMB": "2026-11-26T15:01:28.855389+00:00",
   "B09S19H7SP": "2026-12-04T07:05:39.881595+00:00",
-  "B09SXLKFPH": "2026-12-13T13:01:25.323071+00:00",
+  "B09SXLKFPH": "2026-12-21T05:17:10.201692+00:00",
   "B09V1V63NH": "2026-12-12T19:46:19.769031+00:00",
   "B09VNTLBCT": "2026-12-10T18:01:36.448012+00:00",
   "B09X1VJFF2": "2026-11-27T12:31:05.417582+00:00",
@@ -1577,7 +1577,7 @@
   "tom s of maine": "2026-12-06T12:15:56.138205+00:00",
   "tommy hilfiger active soft": "2026-12-14T18:16:51.668434+00:00",
   "tommy hilfiger cable knit": "2026-12-10T20:16:20.411566+00:00",
-  "tommy hilfiger classic zip": "2026-12-13T13:01:25.323076+00:00",
+  "tommy hilfiger classic zip": "2026-12-21T05:17:10.201698+00:00",
   "tommy hilfiger down alternative": "2026-12-01T20:16:07.802317+00:00",
   "tommy hilfiger hooded performance": "2026-12-17T07:02:07.693182+00:00",
   "tommy hilfiger leather orson": "2026-12-08T18:01:41.675474+00:00",
@@ -3164,7 +3164,7 @@
  "last_group_at": "2026-12-20T17:34:23.595197+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T05:06:29.148641+00:00",
- "last_post_at": "2026-12-20T20:46:06.733234+00:00",
+ "last_post_at": "2026-12-21T05:17:10.201229+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4438,14 +4438,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-20-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-20-22",
    "store": "amazon_focus",
    "url": "focus"
@@ -4508,7 +4500,7 @@
   "B01HIUTCW6": "2026-12-01T15:01:31.405434+00:00",
   "B01K5CTWPG": "2026-12-15T17:19:06.638127+00:00",
   "B01KNM3AFQ": "2026-11-17T06:01:17.335441+00:00",
-  "B01KWHW2CE": "2026-12-13T13:01:25.263688+00:00",
+  "B01KWHW2CE": "2026-12-21T05:17:10.100067+00:00",
   "B01KWHXTOE": "2026-12-06T16:03:19.981820+00:00",
   "B01M0AGUPO": "2026-11-16T12:46:27.773496+00:00",
   "B01M16WBW1": "2026-11-26T17:05:06.625425+00:00",
@@ -5828,10 +5820,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/motion sensor night light",
   "pick",
-  "aliexpress/squishy set"
+  "aliexpress/squishy set",
+  "pick"
  ],
  "recent_groups": [
   "pc",
@@ -5842,17 +5834,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "kids",
   "fashion",
   "tech",
   "tech",
   "kitchen",
   "fashion",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "Columbia Women's Kruser Ridge III Softshell Jacket",
   "DATA FROG High-Rise Thumb Grip Caps For PS4 Controller / For Xbox One Controller Analog Stick Joystick Cover FPS Gaming",
   "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
   "Portable Lint Remover Pet Hair Remover Brush Manual Lint Roller Sofa Clothes Cleaning Lint Brush Fuzz Fabric Shaver Brush Tool",
@@ -5863,7 +5854,8 @@
   "Solar Panel for Eufy Outdoor Camera, 5W Solar Panel Charger Compatible with Eufycam, Continuous Power Supply, 9.8ft Charging Cable, IP65 Waterproof, Adjustable Wall Mount, 2 Pack",
   "Motion Sensor Light Wireless LED Night Light Type C Rechargeable Light Cabinet Wardrobe Lamp Staircase Backlight For Kitchen LED",
   "Carhartt Men's Dearborn Loose Henley T-Shirt",
-  "24 Day Christmas Dumpling Squishy Advent Calendar 2026 Fidget Sensory Countdown Surprise Gift Set for Stress Relief & Relaxation"
+  "24 Day Christmas Dumpling Squishy Advent Calendar 2026 Fidget Sensory Countdown Surprise Gift Set for Stress Relief & Relaxation",
+  "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6196,7 +6188,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137127,
  "user_msgs": [
   {
