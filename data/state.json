@@ -42,7 +42,7 @@
   "magnetic car phone holder": "2026-12-20T08:15:55.215654+00:00",
   "makeup organizer": "2026-12-19T18:15:57.822107+00:00",
   "motion sensor night light": "2026-12-20T20:16:51.574672+00:00",
-  "pet water fountain": "2026-12-17T19:47:19.305552+00:00",
+  "pet water fountain": "2026-12-21T20:01:26.924197+00:00",
   "portable monitor": "2026-12-19T09:15:59.597322+00:00",
   "power bank": "2026-12-20T05:01:29.252269+00:00",
   "precision screwdriver set": "2026-12-19T12:31:35.892635+00:00",
@@ -246,7 +246,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 35
+  "2026-12-21": 36
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1367,6 +1367,7 @@
   "pc disney toy story": "2026-12-12T15:23:14.009750+00:00",
   "pc disney winnie the": "2026-12-12T15:23:14.109525+00:00",
   "pc felt pet toy": "2026-12-10T16:16:16.743949+00:00",
+  "pc water pump for": "2026-12-21T20:01:33.985315+00:00",
   "pcs peeler oak three-in-one": "2026-12-18T17:46:25.494584+00:00",
   "pefei tweezers set": "2026-11-27T09:49:12.053524+00:00",
   "pet ball for dogs": "2026-12-13T13:16:26.181583+00:00",
@@ -3190,7 +3191,7 @@
  "last_group_at": "2026-12-21T17:04:27.296339+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T16:19:58.258422+00:00",
- "last_post_at": "2026-12-21T19:46:39.951464+00:00",
+ "last_post_at": "2026-12-21T20:01:33.985084+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4490,6 +4491,14 @@
    "sid": "focus-kitchen-and-home-2026-12-21-21",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-21-22",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5273,6 +5282,7 @@
   "ali-1005006994770005": "2026-11-27T16:15:52.322065+00:00",
   "ali-1005006994791021": "2026-12-20T20:16:58.505909+00:00",
   "ali-1005006995024760": "2026-12-17T19:31:25.103729+00:00",
+  "ali-1005006995183614": "2026-12-21T20:01:33.923028+00:00",
   "ali-1005006995411009": "2026-12-13T11:01:02.239533+00:00",
   "ali-1005006996206751": "2026-12-10T09:31:13.151275+00:00",
   "ali-1005006996242795": "2026-11-18T16:31:48.089006+00:00",
@@ -5897,10 +5907,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/resistance bands set",
   "pick",
   "aliexpress/cordless drill brushless",
-  "pick"
+  "pick",
+  "aliexpress/pet water fountain"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5911,17 +5921,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "home",
   "fashion",
   "sport",
   "fashion",
   "home",
-  "other"
+  "other",
+  "pets"
  ],
  "recent_titles": [
-  "Skechers Women's Summits Dazzling Haze",
   "USB Rechargeable Mini Handheld Vacuum Cleaner Portable Cordless Vacuum with High Power Strong Suction Hand Vacuum for Car Sofa",
   "Columbia Men's Watertight II Rain Jacket",
   "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black",
@@ -5932,7 +5941,8 @@
   "10-40Lbs Resistance Bands Set 5 Different Levels Yoga Loop Bands Stretch Home Gym Exercise Fitness Equipment Pilates Training",
   "Reebok Mens Hooded Puffer Jacket - Lightweight Quilted Winter Coat",
   "DEWALT DCD887 Wireless Brushless Electric Screwdriver Drill Tool Cordless Power Tool for Removing Screws And Drilling",
-  "Calvin Klein Men's Cotton Classics 5-Pack Undershirts"
+  "Calvin Klein Men's Cotton Classics 5-Pack Undershirts",
+  "1pc Water Pump For Pet Fountain Stainless Steel Water Feeder Water Pump SMA-800 Ultra-Quiet USB\uff08No Plug Only Water Pump \uff09"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6265,7 +6275,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137142,
  "user_msgs": [
   {
