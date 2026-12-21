@@ -29,7 +29,6 @@
   "hiking backpack lightweight": "2026-12-18T19:31:28.842909+00:00",
   "kids gift toy": "2026-12-19T06:46:19.086602+00:00",
   "kids night light": "2026-12-19T08:16:53.451406+00:00",
-  "kids science experiment kit": "2026-12-17T12:46:44.600442+00:00",
   "kids smart watch gps": "2026-12-18T20:16:08.051077+00:00",
   "kids tablet case": "2026-12-19T17:31:52.140095+00:00",
   "kids thermal printer": "2026-12-19T05:31:18.512466+00:00",
@@ -52,6 +51,7 @@
   "smart door lock fingerprint": "2026-12-19T07:31:36.969531+00:00",
   "smart watch": "2026-12-20T09:01:07.100321+00:00",
   "solar garden lights": "2026-12-21T07:15:52.145321+00:00",
+  "solar security camera outdoor": "2026-12-21T13:16:36.595239+00:00",
   "squishy blind box": "2026-12-20T05:31:04.684824+00:00",
   "squishy set": "2026-12-20T20:46:04.025254+00:00",
   "storage organizer": "2026-12-18T05:01:28.652449+00:00",
@@ -240,7 +240,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 19
+  "2026-12-21": 20
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1179,6 +1179,7 @@
   "lego travel suitcase": "2026-11-26T17:31:03.764209+00:00",
   "leiboo wireless car air": "2026-12-06T09:01:10.132786+00:00",
   "lenovo gm pro gaming": "2026-12-18T14:16:45.790876+00:00",
+  "lenovo mp wifi indoor": "2026-12-21T13:16:39.666988+00:00",
   "lenovo n massage device": "2026-12-19T10:30:58.054120+00:00",
   "leopard print peel and": "2026-12-15T09:16:20.385152+00:00",
   "lesown portable gaming monitor": "2026-11-21T18:00:54.879853+00:00",
@@ -3187,7 +3188,7 @@
  "last_group_at": "2026-12-21T10:33:57.403642+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T08:49:17.416324+00:00",
- "last_post_at": "2026-12-21T13:01:20.620003+00:00",
+ "last_post_at": "2026-12-21T13:16:39.666774+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4460,7 +4461,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-21-13",
+   "sid": "focus-brand-fashion-2026-12-21-14",
    "store": "amazon_focus",
    "url": "focus"
   },
@@ -4468,17 +4469,17 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-21-14",
+   "sid": "focus-brand-fashion-2026-12-21-15",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "coupon",
+   "id": "Brand tech",
    "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-21-14",
-   "store": "ali_coupon",
-   "url": "coupon"
+   "sid": "focus-brand-tech-2026-12-21-15",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5346,6 +5347,7 @@
   "ali-1005007549932308": "2026-12-13T09:49:33.957408+00:00",
   "ali-1005007550257226": "2026-12-19T05:31:23.421277+00:00",
   "ali-1005007567580023": "2026-11-26T19:16:13.561262+00:00",
+  "ali-1005007575302849": "2026-12-21T13:16:39.628454+00:00",
   "ali-1005007589172508": "2026-12-01T14:31:05.321879+00:00",
   "ali-1005007598186123": "2026-12-15T11:20:35.219778+00:00",
   "ali-1005007600399738": "2026-12-20T13:16:40.192589+00:00",
@@ -5873,10 +5875,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/adhesive hooks",
   "pick",
   "aliexpress/dog toys",
-  "pick"
+  "pick",
+  "aliexpress/solar security camera outdoor"
  ],
  "recent_groups": [
   "videogames",
@@ -5887,17 +5889,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "tech",
   "fashion",
   "home",
   "other",
   "pets",
-  "kitchen"
+  "kitchen",
+  "tech"
  ],
  "recent_titles": [
-  "Solar LED Outdoor Light Solar Lighting Sensor Lamp Streetlights Exterior Garden Decoration Garland Waterproof Solar Wall Light",
   "Miracase Magnetic for iPhone 18 Pro Max Case 6.9\", Glacier Blue",
   "Hagon PRO Disposable Rain Ponchos for Adults, Hooded Poncho, Family 5 Pack",
   "Naturehike Camping Kitchen Seasoning Jar Portable Spice Container Cookware Set Supplies Liquid Powder Bbq Picnic Seasoning Can",
@@ -5908,7 +5909,8 @@
   "Anti Fly Mosquito Net Diy Self-Adhesive Window Mesh Insect Bug Net Curtains for Windows",
   "Under Armour Men's Rival Fleece Hooded Sweatshirt",
   "Multi-Joint Movable Action Figure Transformable Robot Handheld Doll, Character & Dog Shape Model Toy, Kids Collectible Gift",
-  "Calphalon Prime 7-Piece Silicone and Teak Wood Kitchen Tool Set, Stainless Steel Kitchen Utensil Set, Kitchen Spoon And Spatula Set, Heat Resistant Non-Slip Kitchen Gadgets Set - Taupe"
+  "Calphalon Prime 7-Piece Silicone and Teak Wood Kitchen Tool Set, Stainless Steel Kitchen Utensil Set, Kitchen Spoon And Spatula Set, Heat Resistant Non-Slip Kitchen Gadgets Set - Taupe",
+  "Lenovo 5MP WiFi Indoor Security Camera 2.4G 5G Dual Band PTZ Auto Tracking Two Way Audio Color Night Vision Baby Pet Monitor"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6241,7 +6243,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137134,
  "user_msgs": [
   {
