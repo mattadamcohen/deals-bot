@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0018QS4B2",
-  "title": "Levi's Men's 505 Regular Fit Jeans",
-  "title_he": "Levi's ג'ין 505 Regular Fit לגברים",
-  "price": "$64.99",
-  "was": "$74.95",
-  "discount": "13%",
-  "rating": "4.5",
-  "reviews": "33,942",
-  "rank": 0,
-  "source": "group",
-  "message_id": 3106,
-  "image": "https://m.media-amazon.com/images/I/51XquqDhOgL._AC_SL1000_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0018QS4B2?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   3106,
-   3107,
-   3108
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/dae66a77-c6ed-4497-a565-15f8c1044730/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Jeans",
-  "category_he": "3 ג'ינסים של מותגים",
-  "posted_at": "2026-12-20T10:18:58.240764+00:00"
- },
- {
   "asin": "B096G6TN11",
   "title": "Wrangler Original Fit Active Flex Stonewash Jeans",
   "title_he": "Wrangler Original Fit Active Flex Stonewash Jean",
@@ -1175,5 +1144,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-21T05:46:21.417592+00:00"
+ },
+ {
+  "asin": "B0GXT9CXT1",
+  "title": "Acer A640 4K Webcam with AI Noise Canceling Mic for Streaming Meetings",
+  "title_he": "מצלמת אינטרנט Acer A640 4K עם מיקרופון לביטול רעשים בינה מלאכותית לסטרימינג של פגישות",
+  "price": "$39.98",
+  "was": "$49.99",
+  "discount": "20%",
+  "rating": "4.5",
+  "reviews": "898",
+  "rank": "",
+  "source": "campaign",
+  "message_id": 3175,
+  "image": "https://m.media-amazon.com/images/I/61uLRnPVjPL._AC_SL1500_.jpg",
+  "variant": "",
+  "store": "amazon",
+  "link": "https://www.amazon.com/dp/B0GXT9CXT1?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2NP3TJL2UDXS0&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2NP3TJL2UDXS0_1797236714909",
+  "sold": "",
+  "album_ids": [
+   3176,
+   3177
+  ],
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "",
+  "category_en": "",
+  "category_he": "",
+  "posted_at": "2026-12-21T06:01:14.477824+00:00"
  }
 ]
