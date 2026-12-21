@@ -17,6 +17,7 @@
   "closet organizer": "2026-12-19T05:01:18.182775+00:00",
   "dash cam": "2026-12-17T20:31:28.279414+00:00",
   "desk organizer": "2026-12-18T16:01:29.548414+00:00",
+  "dog toys": "2026-12-21T12:31:12.510671+00:00",
   "door draft stopper": "2026-12-19T15:01:02.263177+00:00",
   "espresso accessories": "2026-12-20T12:31:04.810749+00:00",
   "external ssd": "2026-12-21T05:31:11.120203+00:00",
@@ -238,7 +239,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 17
+  "2026-12-21": 18
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1273,6 +1274,7 @@
   "mr multifunctional nail clippers": "2026-12-04T13:45:46.618747+00:00",
   "multi layer space saving": "2026-12-19T05:01:20.929219+00:00",
   "multi purpose convenient foldable": "2026-12-03T20:02:10.813362+00:00",
+  "multi-joint movable action figure": "2026-12-21T12:31:16.778891+00:00",
   "multifunction wireless charger stand": "2026-12-15T11:20:35.286771+00:00",
   "multifunctional digital travel packing": "2026-12-13T11:30:57.100642+00:00",
   "multifunctional foldable camping cooler": "2026-11-21T15:30:50.781999+00:00",
@@ -3182,7 +3184,7 @@
  "last_group_at": "2026-12-21T10:33:57.403642+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T08:49:17.416324+00:00",
- "last_post_at": "2026-12-21T12:05:48.852431+00:00",
+ "last_post_at": "2026-12-21T12:31:16.778591+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4444,15 +4446,6 @@
   },
   {
    "alt": [],
-   "id": "B0DDTNJD9P",
-   "not_before": "2026-12-21T12:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1221x-B0DDTNJD9P",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0DDTNJD9P"
-  },
-  {
-   "alt": [],
    "id": "B0DX79V91R",
    "not_before": "2026-12-22T10:30:00+00:00",
    "over_cap_ok": true,
@@ -4475,6 +4468,22 @@
    "sid": "focus-brand-fashion-2026-12-21-13",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-21-14",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-21-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -5518,6 +5527,7 @@
   "ali-1005009984118747": "2026-11-23T10:01:23.227151+00:00",
   "ali-1005010037325307": "2026-11-22T13:15:44.525647+00:00",
   "ali-1005010041961832": "2026-11-20T11:00:57.309222+00:00",
+  "ali-1005010044059225": "2026-12-21T12:31:16.704332+00:00",
   "ali-1005010044078793": "2026-12-20T08:15:58.533110+00:00",
   "ali-1005010044119234": "2026-12-19T13:16:36.476227+00:00",
   "ali-1005010044157341": "2026-11-22T18:30:59.017288+00:00",
@@ -5867,10 +5877,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/gaming mouse wireless",
   "pick",
   "aliexpress/adhesive hooks",
-  "pick"
+  "pick",
+  "aliexpress/dog toys"
  ],
  "recent_groups": [
   "videogames",
@@ -5881,17 +5891,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "sport",
   "kids",
   "fashion",
   "tech",
   "fashion",
   "home",
-  "other"
+  "other",
+  "pets"
  ],
  "recent_titles": [
-  "Columbia Women's Fast Trek II Jacket",
   "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea)",
   "Solar LED Outdoor Light Solar Lighting Sensor Lamp Streetlights Exterior Garden Decoration Garland Waterproof Solar Wall Light",
   "Miracase Magnetic for iPhone 18 Pro Max Case 6.9\", Glacier Blue",
@@ -5902,7 +5911,8 @@
   "[Merry Christmas] Attack Shark X11 Tri-Mode Wireless Gaming Mouse Comfortable Grip Ultra Responsive Long Standby Time Quiet",
   "Nautica Men's Quarter-Zip Sweater",
   "Anti Fly Mosquito Net Diy Self-Adhesive Window Mesh Insect Bug Net Curtains for Windows",
-  "Under Armour Men's Rival Fleece Hooded Sweatshirt"
+  "Under Armour Men's Rival Fleece Hooded Sweatshirt",
+  "Multi-Joint Movable Action Figure Transformable Robot Handheld Doll, Character & Dog Shape Model Toy, Kids Collectible Gift"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6235,7 +6245,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137134,
  "user_msgs": [
   {
