@@ -241,7 +241,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 22
+  "2026-12-21": 23
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -253,7 +253,7 @@
   "B01J0AT2EK": "2026-12-13T20:16:21.100990+00:00",
   "B01MS0IYBR": "2026-11-30T07:01:47.401969+00:00",
   "B01MZBTUOZ": "2026-11-22T05:04:10.388165+00:00",
-  "B0719WYQQ7": "2026-12-20T11:20:57.035490+00:00",
+  "B0719WYQQ7": "2026-12-21T14:06:48.950482+00:00",
   "B0796B148H": "2026-12-03T11:01:44.482208+00:00",
   "B07CD4W3YD": "2026-12-13T05:16:13.734523+00:00",
   "B07F6SYJCJ": "2026-11-29T07:01:33.782557+00:00",
@@ -1510,7 +1510,7 @@
   "skechers go walk flex": "2026-12-14T08:16:31.634066+00:00",
   "skechers max cushioning endeavour": "2026-12-14T13:46:20.786599+00:00",
   "skechers squad chaos in": "2026-12-20T06:46:49.842602+00:00",
-  "skechers summits dazzling haze": "2026-12-20T11:20:57.035498+00:00",
+  "skechers summits dazzling haze": "2026-12-21T14:06:48.950488+00:00",
   "skechers summits high range": "2026-12-19T05:16:21.337219+00:00",
   "skechers women s summits": "2026-12-11T15:02:02.354135+00:00",
   "skin spf": "2026-12-03T16:45:46.204336+00:00",
@@ -3192,7 +3192,7 @@
  "last_group_at": "2026-12-21T10:33:57.403642+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T08:49:17.416324+00:00",
- "last_post_at": "2026-12-21T13:46:35.620608+00:00",
+ "last_post_at": "2026-12-21T14:06:48.950165+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4463,14 +4463,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-21-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-21-15",
@@ -4482,6 +4474,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-21-14",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-21-16",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4725,6 +4725,7 @@
   "B0B3NDRYW8": "2026-12-13T14:46:33.728453+00:00",
   "B0B4H6K6J7": "2026-12-06T09:31:14.956245+00:00",
   "B0B4KSWGWX": "2026-12-09T17:09:32.718816+00:00",
+  "B0B4T65TYG": "2026-12-21T14:06:48.930802+00:00",
   "B0B69H6656": "2026-12-14T20:16:08.826808+00:00",
   "B0B69J7QTC": "2026-12-09T19:46:20.320697+00:00",
   "B0B6B25BKW": "2026-11-20T14:01:00.195937+00:00",
@@ -5880,10 +5881,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/solar security camera outdoor",
   "pick",
-  "aliexpress/cat toys"
+  "aliexpress/cat toys",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -5894,17 +5895,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "other",
   "pets",
   "kitchen",
   "tech",
   "other",
-  "pets"
+  "pets",
+  "other"
  ],
  "recent_titles": [
-  "Naturehike Camping Kitchen Seasoning Jar Portable Spice Container Cookware Set Supplies Liquid Powder Bbq Picnic Seasoning Can",
   "Schylling NeeDoh Mello Mallo - Sensory Toy with a Satisfying Dough Filling - Changes Color in the Sun - Color May Vary (1 Per Pack)",
   "Under Armour Men's Armour Fleece Big Logo Hoodie",
   "[Merry Christmas] Attack Shark X11 Tri-Mode Wireless Gaming Mouse Comfortable Grip Ultra Responsive Long Standby Time Quiet",
@@ -5915,7 +5915,8 @@
   "Calphalon Prime 7-Piece Silicone and Teak Wood Kitchen Tool Set, Stainless Steel Kitchen Utensil Set, Kitchen Spoon And Spatula Set, Heat Resistant Non-Slip Kitchen Gadgets Set - Taupe",
   "Lenovo 5MP WiFi Indoor Security Camera 2.4G 5G Dual Band PTZ Auto Tracking Two Way Audio Color Night Vision Baby Pet Monitor",
   "Wrangler Authentics Men's Regular Fit Comfort Flex Waist Jean",
-  "Hot Intelligent Pet Toy Ball Electronic Pet Interactive Toy Moving Ball USB Puppy Automatic Moving Bounce Gift Cat Products."
+  "Hot Intelligent Pet Toy Ball Electronic Pet Interactive Toy Moving Ball USB Puppy Automatic Moving Bounce Gift Cat Products.",
+  "Skechers Women's Summits Dazzling Haze"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6248,7 +6249,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137137,
  "user_msgs": [
   {
