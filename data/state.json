@@ -243,7 +243,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 32
+  "2026-12-21": 33
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -322,7 +322,7 @@
   "B0C7RG2W9K": "2026-12-09T19:01:57.319986+00:00",
   "B0C8FKKDD3": "2026-12-08T05:01:49.050528+00:00",
   "B0C9RW9C72": "2026-12-14T15:31:22.939642+00:00",
-  "B0C9RWN5DH": "2026-12-13T12:16:16.213264+00:00",
+  "B0C9RWN5DH": "2026-12-21T18:47:16.547019+00:00",
   "B0C9S3ZD41": "2026-12-08T16:01:13.440763+00:00",
   "B0CF2DP48G": "2026-12-06T18:30:57.974560+00:00",
   "B0CGD5TGFX": "2026-11-22T11:46:07.988429+00:00",
@@ -1441,7 +1441,7 @@
   "reebok court advance sneakers": "2026-12-20T17:34:23.594422+00:00",
   "reebok fleece jacket": "2026-12-08T16:01:13.440770+00:00",
   "reebok heavyweight puffer jacket": "2026-12-21T10:33:57.303419+00:00",
-  "reebok hooded puffer jacket": "2026-12-13T12:16:16.213271+00:00",
+  "reebok hooded puffer jacket": "2026-12-21T18:47:16.547027+00:00",
   "reebok royal bb hi": "2026-12-12T17:19:00.364010+00:00",
   "reebok sherpa lined zip": "2026-12-13T18:31:03.009131+00:00",
   "reebok stretch puffer jacket": "2026-12-17T20:47:00.279519+00:00",
@@ -3186,7 +3186,7 @@
  "last_group_at": "2026-12-21T17:04:27.296339+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T16:19:58.258422+00:00",
- "last_post_at": "2026-12-21T18:31:56.449735+00:00",
+ "last_post_at": "2026-12-21T18:47:16.546548+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4465,14 +4465,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-21-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-21-19",
@@ -4789,7 +4781,7 @@
   "B0C7LK7N4G": "2026-12-06T13:15:54.219666+00:00",
   "B0C7ZBNWL5": "2026-11-22T16:31:06.474029+00:00",
   "B0C9K4FZPF": "2026-12-06T17:33:00.947867+00:00",
-  "B0C9KFZTMS": "2026-12-13T12:16:16.141952+00:00",
+  "B0C9KFZTMS": "2026-12-21T18:47:16.526789+00:00",
   "B0C9MSDZVF": "2026-12-21T10:33:57.026920+00:00",
   "B0C9MWPKSG": "2026-12-14T15:31:22.885370+00:00",
   "B0C9SS3W9K": "2026-11-23T07:01:06.786453+00:00",
@@ -5900,10 +5892,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/furniture wheels self adhesive",
   "pick",
-  "aliexpress/resistance bands set"
+  "aliexpress/resistance bands set",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5914,17 +5906,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "car",
   "fashion",
   "tech",
   "kids",
   "fashion",
   "home",
   "fashion",
-  "sport"
+  "sport",
+  "fashion"
  ],
  "recent_titles": [
-  "Lenovo 5MP WiFi Indoor Security Camera 2.4G 5G Dual Band PTZ Auto Tracking Two Way Audio Color Night Vision Baby Pet Monitor",
   "Wrangler Authentics Men's Regular Fit Comfort Flex Waist Jean",
   "Hot Intelligent Pet Toy Ball Electronic Pet Interactive Toy Moving Ball USB Puppy Automatic Moving Bounce Gift Cat Products.",
   "Skechers Women's Summits Dazzling Haze",
@@ -5935,7 +5926,8 @@
   "Herschel Supply Co. Kaslo Backpack, Black Tonal, Mod - 24L",
   "4PCS Self Adhesive Caster Wheels Super Load-bearing 5 Beads Universal 360\u00b0 Rotating Wheels For Home Appliances Storage Boxes",
   "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
-  "10-40Lbs Resistance Bands Set 5 Different Levels Yoga Loop Bands Stretch Home Gym Exercise Fitness Equipment Pilates Training"
+  "10-40Lbs Resistance Bands Set 5 Different Levels Yoga Loop Bands Stretch Home Gym Exercise Fitness Equipment Pilates Training",
+  "Reebok Mens Hooded Puffer Jacket - Lightweight Quilted Winter Coat"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6268,7 +6260,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137142,
  "user_msgs": [
   {

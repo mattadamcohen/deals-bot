@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0HCVX8XHV",
-  "title": "Miracase Magnetic for iPhone 18 Pro Max Case 6.9\", Glacier Blue",
-  "title_he": "Miracase Magnetic עבור iPhone 18 Pro Max Case 6.9\", Glacier Blue",
-  "price": "$22.99",
-  "was": "",
-  "discount": "",
-  "rating": "4.5",
-  "reviews": "41,508",
-  "rank": 1,
-  "source": "bestsellers",
-  "message_id": 3185,
-  "image": "https://m.media-amazon.com/images/I/61QBBf1CHiL._AC_SL1500_.jpg",
-  "variant": 777,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3185,
-   3186
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/0e5060b8-6521-446d-8ce5-00bb63e24736/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pc",
-  "category_en": "Computers",
-  "category_he": "מחשבים",
-  "posted_at": "2026-12-21T07:47:53.889853+00:00"
- },
- {
   "asin": "B0FB3TM9G4",
   "title": "OTOTO Mini Vino, Mini 2-in-1 Wine Bottle Opener and Corkscrew",
   "title_he": "🦇 פותחן יין מיני בצורת עטלף",
@@ -1178,5 +1148,35 @@
   "category_en": "Fitness",
   "category_he": "כושר",
   "posted_at": "2026-12-21T18:31:56.448182+00:00"
+ },
+ {
+  "asin": "B0C9KFZTMS",
+  "title": "Reebok Mens Hooded Puffer Jacket - Lightweight Quilted Winter Coat",
+  "title_he": "Reebok Mens hooded Jacket Puffer - מעיל חורף מרופד קל משקל",
+  "price": "$49.99",
+  "was": "",
+  "discount": "",
+  "rating": "4.3",
+  "reviews": "1,490",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3251,
+  "image": "https://m.media-amazon.com/images/I/61wM-KZqZAL._AC_SL1254_.jpg",
+  "variant": 373,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3251,
+   3252
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/70e2af46-ecd5-42ee-9759-1424f204ddc6.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-21T18:47:16.544961+00:00"
  }
 ]
