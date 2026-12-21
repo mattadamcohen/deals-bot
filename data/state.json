@@ -246,7 +246,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 36
+  "2026-12-21": 37
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -588,7 +588,7 @@
   "B0HHSBF35P": "2026-12-02T18:46:20.744475+00:00",
   "B0HJ23SWJZ": "2026-12-04T08:01:52.109423+00:00",
   "B0HJLJ87KD": "2026-11-21T19:01:12.081604+00:00",
-  "B0HJWL12G4": "2026-11-26T18:01:37.306192+00:00",
+  "B0HJWL12G4": "2026-12-21T20:16:42.318295+00:00",
   "B0HK3MVMMF": "2026-12-16T05:24:46.104133+00:00",
   "B0HKF4RW54": "2026-12-19T20:16:39.579705+00:00",
   "B0HKFYK29C": "2026-12-06T14:01:15.067621+00:00",
@@ -1638,7 +1638,7 @@
   "ugreen revodok usb c": "2026-12-08T19:18:42.762017+00:00",
   "ugreen ultra slim w": "2026-11-23T11:30:57.650238+00:00",
   "ugreen usb c docking": "2026-12-16T17:04:15.506362+00:00",
-  "ugreen usb c hub": "2026-11-26T18:01:37.306197+00:00",
+  "ugreen usb c hub": "2026-12-21T20:16:42.318300+00:00",
   "ugreen vertical laptop stand": "2026-12-01T18:17:13.230005+00:00",
   "ultra-strong double sided adhesive": "2026-12-07T15:01:14.993239+00:00",
   "ultralight compact self inflating": "2026-11-22T14:16:27.503392+00:00",
@@ -2597,7 +2597,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 686,
+ "giveaway_last_count": 687,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3171,7 +3171,8 @@
   "6310901321",
   "8677009704",
   "8634501331",
-  "1492762300"
+  "1492762300",
+  "1503384083"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -3191,7 +3192,7 @@
  "last_group_at": "2026-12-21T17:04:27.296339+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T16:19:58.258422+00:00",
- "last_post_at": "2026-12-21T20:01:33.985084+00:00",
+ "last_post_at": "2026-12-21T20:16:42.317908+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3278,7 +3279,7 @@
    "left": 3
   },
   "2026-12-21": {
-   "joined": 14,
+   "joined": 15,
    "left": 3
   }
  },
@@ -4470,14 +4471,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-21-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-21-21",
@@ -4765,7 +4758,7 @@
   "B0BNQTXY6C": "2026-12-09T17:09:32.785854+00:00",
   "B0BPLB81LX": "2026-12-06T18:30:57.948194+00:00",
   "B0BQ3537SP": "2026-12-20T11:20:57.008515+00:00",
-  "B0BR3M8XHK": "2026-11-26T18:01:37.272955+00:00",
+  "B0BR3M8XHK": "2026-12-21T20:16:42.232785+00:00",
   "B0BRMYHMS5": "2026-11-24T13:01:00.201591+00:00",
   "B0BSRFKKZJ": "2026-12-01T05:04:33.467292+00:00",
   "B0BW2TLQ8S": "2026-12-08T19:18:42.712492+00:00",
@@ -5907,10 +5900,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/cordless drill brushless",
   "pick",
-  "aliexpress/pet water fountain"
+  "aliexpress/pet water fountain",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5921,17 +5914,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "fashion",
   "sport",
   "fashion",
   "home",
   "other",
-  "pets"
+  "pets",
+  "tech"
  ],
  "recent_titles": [
-  "USB Rechargeable Mini Handheld Vacuum Cleaner Portable Cordless Vacuum with High Power Strong Suction Hand Vacuum for Car Sofa",
   "Columbia Men's Watertight II Rain Jacket",
   "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black",
   "Professional Puzzle Roll Mat Blanket Felt Mat up to 1500/2000/3000 Pieces Accessories Puzzle Portable Travel Storage Bag",
@@ -5942,7 +5934,8 @@
   "Reebok Mens Hooded Puffer Jacket - Lightweight Quilted Winter Coat",
   "DEWALT DCD887 Wireless Brushless Electric Screwdriver Drill Tool Cordless Power Tool for Removing Screws And Drilling",
   "Calvin Klein Men's Cotton Classics 5-Pack Undershirts",
-  "1pc Water Pump For Pet Fountain Stainless Steel Water Feeder Water Pump SMA-800 Ultra-Quiet USB\uff08No Plug Only Water Pump \uff09"
+  "1pc Water Pump For Pet Fountain Stainless Steel Water Feeder Water Pump SMA-800 Ultra-Quiet USB\uff08No Plug Only Water Pump \uff09",
+  "UGREEN USB C Hub 5 in 1 Multiport USB Adapter 4K HDMI, 100W Power Delivery"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6275,8 +6268,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260137142,
+ "since_ali": 1,
+ "tg_offset": 260137143,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
