@@ -24,6 +24,7 @@
   "external ssd": "2026-12-21T05:31:11.120203+00:00",
   "fidget toy": "2026-12-20T18:31:46.466157+00:00",
   "fridge organizer": "2026-12-19T10:46:05.125131+00:00",
+  "furniture wheels self adhesive": "2026-12-21T17:16:33.074136+00:00",
   "gaming headset": "2026-12-18T14:16:40.812475+00:00",
   "gaming keyboard mechanical": "2026-12-18T06:16:37.073269+00:00",
   "gaming mouse wireless": "2026-12-21T10:18:18.376181+00:00",
@@ -41,7 +42,6 @@
   "makeup organizer": "2026-12-19T18:15:57.822107+00:00",
   "motion sensor night light": "2026-12-20T20:16:51.574672+00:00",
   "pet water fountain": "2026-12-17T19:47:19.305552+00:00",
-  "portable fan": "2026-12-17T16:45:57.839838+00:00",
   "portable monitor": "2026-12-19T09:15:59.597322+00:00",
   "power bank": "2026-12-20T05:01:29.252269+00:00",
   "precision screwdriver set": "2026-12-19T12:31:35.892635+00:00",
@@ -241,7 +241,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 29
+  "2026-12-21": 30
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1471,7 +1471,7 @@
   "scodi flannel shirt jacket": "2026-11-24T09:19:41.368323+00:00",
   "screenless pocket digital camera": "2026-11-30T16:30:56.372652+00:00",
   "scrub daddy bbq steam": "2026-12-06T13:46:17.927778+00:00",
-  "self adhesive caster wheels": "2026-12-11T12:02:13.800881+00:00",
+  "self adhesive caster wheels": "2026-12-21T17:16:36.191472+00:00",
   "self cleaning reusable double": "2026-12-16T11:31:19.240554+00:00",
   "self-adhesive hook strong adhesive": "2026-12-09T15:32:44.117235+00:00",
   "self-squeezing desktop mops handheld": "2026-12-10T14:31:06.897748+00:00",
@@ -2589,7 +2589,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 685,
+ "giveaway_last_count": 686,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3161,7 +3161,8 @@
   "1655883019",
   "1872242758",
   "6310901321",
-  "8677009704"
+  "8677009704",
+  "8634501331"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -3181,7 +3182,7 @@
  "last_group_at": "2026-12-21T17:04:27.296339+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T16:19:58.258422+00:00",
- "last_post_at": "2026-12-21T17:04:27.295457+00:00",
+ "last_post_at": "2026-12-21T17:16:36.191226+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3268,7 +3269,7 @@
    "left": 3
   },
   "2026-12-21": {
-   "joined": 12,
+   "joined": 13,
    "left": 2
   }
  },
@@ -5353,6 +5354,7 @@
   "ali-1005007476830338": "2026-11-24T08:30:48.570633+00:00",
   "ali-1005007481796012": "2026-11-21T08:30:46.204977+00:00",
   "ali-1005007495084810": "2026-12-18T14:16:45.654378+00:00",
+  "ali-1005007523949102": "2026-12-21T17:16:36.124592+00:00",
   "ali-1005007531326627": "2026-12-18T13:02:32.369455+00:00",
   "ali-1005007539842734": "2026-11-28T20:45:51.966766+00:00",
   "ali-1005007539958713": "2026-11-25T17:16:48.693461+00:00",
@@ -5893,10 +5895,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "videogames/402053011",
   "aliexpress/jigsaw puzzle 1000 pieces",
-  "pick"
+  "pick",
+  "aliexpress/furniture wheels self adhesive"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5907,17 +5909,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "other",
   "pets",
   "other",
   "car",
   "fashion",
   "tech",
   "kids",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "Under Armour Men's Rival Fleece Hooded Sweatshirt",
   "Multi-Joint Movable Action Figure Transformable Robot Handheld Doll, Character & Dog Shape Model Toy, Kids Collectible Gift",
   "Calphalon Prime 7-Piece Silicone and Teak Wood Kitchen Tool Set, Stainless Steel Kitchen Utensil Set, Kitchen Spoon And Spatula Set, Heat Resistant Non-Slip Kitchen Gadgets Set - Taupe",
   "Lenovo 5MP WiFi Indoor Security Camera 2.4G 5G Dual Band PTZ Auto Tracking Two Way Audio Color Night Vision Baby Pet Monitor",
@@ -5928,7 +5929,8 @@
   "Columbia Men's Watertight II Rain Jacket",
   "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black",
   "Professional Puzzle Roll Mat Blanket Felt Mat up to 1500/2000/3000 Pieces Accessories Puzzle Portable Travel Storage Bag",
-  "Herschel Supply Co. Kaslo Backpack, Black Tonal, Mod - 24L"
+  "Herschel Supply Co. Kaslo Backpack, Black Tonal, Mod - 24L",
+  "4PCS Self Adhesive Caster Wheels Super Load-bearing 5 Beads Universal 360\u00b0 Rotating Wheels For Home Appliances Storage Boxes"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6261,8 +6263,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260137139,
+ "since_ali": 0,
+ "tg_offset": 260137140,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
