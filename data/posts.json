@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B008CDT4NG",
-  "title": "Columbia Women's Fast Trek II Jacket",
-  "title_he": "מעיל נשים Fast Trek II של קולומביה",
-  "price": "$65.00",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "8,807",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3180,
-  "image": "https://m.media-amazon.com/images/I/61FZHy9FPTL._AC_SL1500_.jpg",
-  "variant": 653,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3180,
-   3181
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d593d1d4-cc21-47e7-8fdd-26312afabcc9/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-21T06:32:11.001032+00:00"
- },
- {
   "asin": "B0B2RM68G2",
   "title": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea)",
   "title_he": "מסכה עמוקה אמיתית של BIODANCE ביו-קולגן להלבנת לחות וצמצום (4ea)",
@@ -1175,5 +1145,35 @@
   "category_en": "Home fixes",
   "category_he": "תיקונים לבית",
   "posted_at": "2026-12-21T17:16:36.188777+00:00"
+ },
+ {
+  "asin": "B0H6CYP13B",
+  "title": "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
+  "title_he": "קפוצ'ון פליסה Powerblend נשים אלוף, לוגו תסריט טונאלי",
+  "price": "$37.50",
+  "was": "",
+  "discount": "",
+  "rating": "4.5",
+  "reviews": "54",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3244,
+  "image": "https://m.media-amazon.com/images/I/71D7PiCX1fL._AC_SL1500_.jpg",
+  "variant": 932,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3244,
+   3245
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/3ce1371f-ebfa-4372-94de-82425138b61e.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-21T17:46:36.444802+00:00"
  }
 ]

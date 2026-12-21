@@ -241,7 +241,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 30
+  "2026-12-21": 31
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -613,7 +613,7 @@
   "B0HN75Z96Y": "2026-11-25T18:19:10.695927+00:00",
   "B0HN83WL57": "2026-11-26T07:20:35.112610+00:00",
   "B0HNT61H5S": "2026-11-30T09:32:07.206578+00:00",
-  "B0HNTMM1FZ": "2026-12-20T16:46:20.823305+00:00",
+  "B0HNTMM1FZ": "2026-12-21T17:46:36.447123+00:00",
   "B0HPTHLY7T": "2026-11-23T14:05:33.168602+00:00",
   "B0HQ78T5PC": "2026-12-21T16:46:52.868034+00:00",
   "B0HQ7FPZ5Z": "2026-12-08T20:31:56.301528+00:00",
@@ -793,7 +793,7 @@
   "celimax the vita a": "2026-11-22T15:19:53.179672+00:00",
   "cenrr pa car vacuum": "2026-12-20T13:16:40.245898+00:00",
   "champion graphic short sleeve": "2026-12-19T18:31:29.359327+00:00",
-  "champion powerblend fleece hoodie": "2026-12-20T16:46:20.823314+00:00",
+  "champion powerblend fleece hoodie": "2026-12-21T17:46:36.447128+00:00",
   "champion powerblend fleece pullover": "2026-12-17T13:16:26.662469+00:00",
   "champion powerblend hoodie": "2026-12-01T07:01:48.640797+00:00",
   "champion powerblend pullover hoodie": "2026-12-19T14:46:49.002237+00:00",
@@ -3182,7 +3182,7 @@
  "last_group_at": "2026-12-21T17:04:27.296339+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T16:19:58.258422+00:00",
- "last_post_at": "2026-12-21T17:16:36.191226+00:00",
+ "last_post_at": "2026-12-21T17:46:36.446789+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4463,14 +4463,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-21-17",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-21-18",
    "store": "amazon_focus",
    "url": "focus"
@@ -5114,7 +5106,7 @@
   "B0H5Q6ZYF6": "2026-12-09T19:31:34.821789+00:00",
   "B0H6CK52DX": "2026-12-17T13:16:26.587434+00:00",
   "B0H6CT6NQX": "2026-12-01T07:01:48.615460+00:00",
-  "B0H6CYP13B": "2026-12-14T10:31:22.126269+00:00",
+  "B0H6CYP13B": "2026-12-21T17:46:36.429438+00:00",
   "B0H71RGBQ3": "2026-11-15T17:09:36.677208+00:00",
   "B0H75RQRZD": "2026-11-15T18:45:41.650155+00:00",
   "B0H791TCFB": "2026-12-18T06:31:21.114506+00:00",
@@ -5895,10 +5887,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "videogames/402053011",
   "aliexpress/jigsaw puzzle 1000 pieces",
   "pick",
-  "aliexpress/furniture wheels self adhesive"
+  "aliexpress/furniture wheels self adhesive",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -5909,17 +5901,16 @@
   "videogames"
  ],
  "recent_themes": [
-  "pets",
   "other",
   "car",
   "fashion",
   "tech",
   "kids",
   "fashion",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "Multi-Joint Movable Action Figure Transformable Robot Handheld Doll, Character & Dog Shape Model Toy, Kids Collectible Gift",
   "Calphalon Prime 7-Piece Silicone and Teak Wood Kitchen Tool Set, Stainless Steel Kitchen Utensil Set, Kitchen Spoon And Spatula Set, Heat Resistant Non-Slip Kitchen Gadgets Set - Taupe",
   "Lenovo 5MP WiFi Indoor Security Camera 2.4G 5G Dual Band PTZ Auto Tracking Two Way Audio Color Night Vision Baby Pet Monitor",
   "Wrangler Authentics Men's Regular Fit Comfort Flex Waist Jean",
@@ -5930,7 +5921,8 @@
   "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black",
   "Professional Puzzle Roll Mat Blanket Felt Mat up to 1500/2000/3000 Pieces Accessories Puzzle Portable Travel Storage Bag",
   "Herschel Supply Co. Kaslo Backpack, Black Tonal, Mod - 24L",
-  "4PCS Self Adhesive Caster Wheels Super Load-bearing 5 Beads Universal 360\u00b0 Rotating Wheels For Home Appliances Storage Boxes"
+  "4PCS Self Adhesive Caster Wheels Super Load-bearing 5 Beads Universal 360\u00b0 Rotating Wheels For Home Appliances Storage Boxes",
+  "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6263,7 +6255,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137140,
  "user_msgs": [
   {
