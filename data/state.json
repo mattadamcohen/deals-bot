@@ -234,7 +234,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 4
+  "2026-12-21": 5
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -251,7 +251,7 @@
   "B07CD4W3YD": "2026-12-13T05:16:13.734523+00:00",
   "B07F6SYJCJ": "2026-11-29T07:01:33.782557+00:00",
   "B07GK94R17": "2026-12-01T18:01:47.174114+00:00",
-  "B07J41KP2B": "2026-12-15T05:16:32.889686+00:00",
+  "B07J41KP2B": "2026-12-21T06:32:11.003826+00:00",
   "B07Q1RN4J2": "2026-12-06T12:01:14.809135+00:00",
   "B07SGPJBZ6": "2026-12-15T08:34:28.701713+00:00",
   "B07TBJKQ87": "2026-12-18T13:16:34.888600+00:00",
@@ -822,7 +822,7 @@
   "columbia ascender softshell jacket": "2026-12-15T16:31:44.326973+00:00",
   "columbia benton spring ii": "2026-12-12T07:06:38.815993+00:00",
   "columbia benton springs full": "2026-11-23T07:46:01.761921+00:00",
-  "columbia fast trek ii": "2026-12-15T05:16:32.889690+00:00",
+  "columbia fast trek ii": "2026-12-21T06:32:11.003833+00:00",
   "columbia fire side ii": "2026-12-14T16:16:42.576620+00:00",
   "columbia fire side reignited": "2026-12-09T05:16:30.627198+00:00",
   "columbia heavenly hooded jacket": "2026-11-30T07:01:47.401980+00:00",
@@ -3169,7 +3169,7 @@
  "last_group_at": "2026-12-20T17:34:23.595197+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T05:06:29.148641+00:00",
- "last_post_at": "2026-12-21T06:16:31.483372+00:00",
+ "last_post_at": "2026-12-21T06:32:11.003380+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4438,14 +4438,6 @@
    "sid": "pick-1222x-B0DX79V91R",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0DX79V91R"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-21-8",
-   "store": "amazon_focus",
-   "url": "focus"
   }
  ],
  "posted": {
@@ -4468,6 +4460,7 @@
   "B0051QGCIW": "2026-11-30T09:01:02.032727+00:00",
   "B005JVP2NU": "2026-12-08T16:50:22.119203+00:00",
   "B008AXURAW": "2026-12-01T10:46:14.825585+00:00",
+  "B008CDT4NG": "2026-12-21T06:32:10.967158+00:00",
   "B008CDT6E8": "2026-12-15T05:16:32.816219+00:00",
   "B008G7AD6K": "2026-12-20T18:01:54.162145+00:00",
   "B008G7JAMS": "2026-12-15T18:17:12.152285+00:00",
@@ -5827,10 +5820,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/external ssd",
   "pick",
-  "aliexpress/waterproof sealing tape"
+  "aliexpress/waterproof sealing tape",
+  "pick"
  ],
  "recent_groups": [
   "pc",
@@ -5841,17 +5834,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "kitchen",
   "fashion",
   "kids",
   "fashion",
   "tech",
   "fashion",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "Carhartt Men's Iconic K288 Logo Sweatshirt",
   "4 Pack Mini Pop Tube Sensory Fidget Toy Colorful Heavy-Duty for Construction Building Educational Toys for Stress Autism ADHD",
   "Herschel Pop Quiz Backpack, Navy/Tan",
   "GL.iNet GL-SFT1200 (Opal) Secure Travel WiFi - AC1200 Dual Band Gigabit Ethernet Wireless Internet Router",
@@ -5862,7 +5854,8 @@
   "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
   "USB3.1 M.2 SSD Enclosure Mobile Case Supports NVME Protocol To Type-C Solid Metal External Hard Disk Case Laptop Phone SSD",
   "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
-  "Fiberglass Cloth Aluminum Foil Tape High Temperature Resistant Waterproof Tape Sun Protection Range Hood Flame Retardant"
+  "Fiberglass Cloth Aluminum Foil Tape High Temperature Resistant Waterproof Tape Sun Protection Range Hood Flame Retardant",
+  "Columbia Women's Fast Trek II Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6195,7 +6188,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137129,
  "user_msgs": [
   {

@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B06ZY68Q55",
-  "title": "Lee Men's Extreme Motion Straight Taper Jean",
-  "title_he": "Lee Men's Extreme Motion Straight Taper Jean",
-  "price": "$42.90",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "35,143",
-  "rank": 0,
-  "source": "group",
-  "message_id": 3108,
-  "image": "https://m.media-amazon.com/images/I/813vGiwzDiL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B06ZY68Q55?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   3106,
-   3107,
-   3108
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/dcd9e356-952d-48b2-9d8c-464b3e05bfa2.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Jeans",
-  "category_he": "3 ג'ינסים של מותגים",
-  "posted_at": "2026-12-20T10:18:58.325461+00:00"
- },
- {
   "asin": "ali-1005011654048119",
   "title": "Random Color Food Sealing Clips Keep Snacks Fresh And Dry Practical Helper For Daily Kitchen Storage Organization",
   "title_he": "אטבי איטום מזון בצבע אקראי שומרים על חטיפים טריים ויבשים עוזר מעשי לארגון אחסון מטבח יומי",
@@ -1173,5 +1142,35 @@
   "category_en": "Home fixes",
   "category_he": "תיקונים לבית",
   "posted_at": "2026-12-21T06:16:31.475372+00:00"
+ },
+ {
+  "asin": "B008CDT4NG",
+  "title": "Columbia Women's Fast Trek II Jacket",
+  "title_he": "מעיל נשים Fast Trek II של קולומביה",
+  "price": "$65.00",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "8,807",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3180,
+  "image": "https://m.media-amazon.com/images/I/61FZHy9FPTL._AC_SL1500_.jpg",
+  "variant": 653,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3180,
+   3181
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d593d1d4-cc21-47e7-8fdd-26312afabcc9/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-21T06:32:11.001032+00:00"
  }
 ]
