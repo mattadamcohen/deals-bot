@@ -236,7 +236,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 14
+  "2026-12-21": 15
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -264,7 +264,7 @@
   "B07YXMPW1M": "2026-12-17T11:01:27.890783+00:00",
   "B07YXN6WZF": "2026-12-20T09:31:23.362970+00:00",
   "B081JXF75T": "2026-12-09T07:01:25.333631+00:00",
-  "B0846KM4RB": "2026-12-14T06:31:41.619780+00:00",
+  "B0846KM4RB": "2026-12-21T11:01:37.734320+00:00",
   "B084TM98QR": "2026-12-14T12:16:44.297634+00:00",
   "B089FH359Q": "2026-12-02T18:16:53.947573+00:00",
   "B089GYBVSF": "2026-12-03T20:31:01.336686+00:00",
@@ -1279,7 +1279,7 @@
   "nautica bifold leather wallet": "2026-12-07T13:16:53.768410+00:00",
   "nautica golf windbreaker jacket": "2026-12-13T10:48:34.837111+00:00",
   "nautica lightweight sailing jacket": "2026-12-04T12:31:20.820540+00:00",
-  "nautica quarter-zip sweater": "2026-12-14T06:31:41.619788+00:00",
+  "nautica quarter-zip sweater": "2026-12-21T11:01:37.734326+00:00",
   "needoh cloud pleaser slow": "2026-11-22T16:16:26.968771+00:00",
   "needoh fuzz ball smile": "2026-12-07T10:06:34.344416+00:00",
   "needoh halloween christmas squeeze": "2026-11-24T08:02:05.266202+00:00",
@@ -3179,7 +3179,7 @@
  "last_group_at": "2026-12-21T10:33:57.403642+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T08:49:17.416324+00:00",
- "last_post_at": "2026-12-21T10:33:57.402896+00:00",
+ "last_post_at": "2026-12-21T11:01:37.733997+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4459,30 +4459,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-21-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-21-10",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-21-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-21-12",
@@ -4494,6 +4470,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-21-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-21-13",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4641,7 +4625,7 @@
   "B083XL5HHR": "2026-12-15T09:34:38.188634+00:00",
   "B083Z13BM6": "2026-12-17T05:01:52.000301+00:00",
   "B0846KKHK2": "2026-11-18T19:04:42.905275+00:00",
-  "B0846KLSD9": "2026-12-10T05:02:01.743038+00:00",
+  "B0846KLSD9": "2026-12-21T11:01:37.696457+00:00",
   "B0846L1432": "2026-12-05T20:01:22.871464+00:00",
   "B0846L1FFY": "2026-12-14T06:31:41.544312+00:00",
   "B084HL8G4T": "2026-12-18T13:16:34.833200+00:00",
@@ -5887,10 +5871,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/camping cookware set",
   "pick",
   "pick",
-  "aliexpress/gaming mouse wireless"
+  "aliexpress/gaming mouse wireless",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -5901,17 +5885,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "beauty",
   "home",
   "tech",
   "fashion",
   "sport",
   "kids",
   "fashion",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "USB3.1 M.2 SSD Enclosure Mobile Case Supports NVME Protocol To Type-C Solid Metal External Hard Disk Case Laptop Phone SSD",
   "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
   "Fiberglass Cloth Aluminum Foil Tape High Temperature Resistant Waterproof Tape Sun Protection Range Hood Flame Retardant",
   "Columbia Women's Fast Trek II Jacket",
@@ -5922,7 +5905,8 @@
   "Naturehike Camping Kitchen Seasoning Jar Portable Spice Container Cookware Set Supplies Liquid Powder Bbq Picnic Seasoning Can",
   "Schylling NeeDoh Mello Mallo - Sensory Toy with a Satisfying Dough Filling - Changes Color in the Sun - Color May Vary (1 Per Pack)",
   "Under Armour Men's Armour Fleece Big Logo Hoodie",
-  "[Merry Christmas] Attack Shark X11 Tri-Mode Wireless Gaming Mouse Comfortable Grip Ultra Responsive Long Standby Time Quiet"
+  "[Merry Christmas] Attack Shark X11 Tri-Mode Wireless Gaming Mouse Comfortable Grip Ultra Responsive Long Standby Time Quiet",
+  "Nautica Men's Quarter-Zip Sweater"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6255,7 +6239,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137133,
  "user_msgs": [
   {

@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0CLQZ3JPW",
-  "title": "Columbia Women's Kruser Ridge III Softshell Jacket",
-  "title_he": "מעיל רך של קרוזר רידג' III לנשים של קולומביה",
-  "price": "$68.17",
-  "was": "$110.00",
-  "discount": "38%",
-  "rating": "4.6",
-  "reviews": "355",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3139,
-  "image": "https://m.media-amazon.com/images/I/61p6G9ZDclL._AC_SL1500_.jpg",
-  "variant": 171,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3139,
-   3140
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/f57bd29c-3c63-4fc1-bf32-81fc701ebce5/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-20T16:02:24.758884+00:00"
- },
- {
   "asin": "ali-1005011843167825",
   "title": "DATA FROG High-Rise Thumb Grip Caps For PS4 Controller / For Xbox One Controller Analog Stick Joystick Cover FPS Gaming",
   "title_he": "DATA FROG כובעי אחיזה גבוהים עבור בקר PS4 / עבור בקר Xbox One אנלוגי מקל ג'ויסטיק כיסוי FPS Gaming",
@@ -1190,5 +1160,35 @@
   "category_en": "Men's jackets",
   "category_he": "3 ג'קטים של מותגים לגברים",
   "posted_at": "2026-12-21T10:33:57.401064+00:00"
+ },
+ {
+  "asin": "B0846KLSD9",
+  "title": "Nautica Men's Quarter-Zip Sweater",
+  "title_he": "סוודר עם רבע רוכסן לגברים של Nautica",
+  "price": "$38.31",
+  "was": "",
+  "discount": "",
+  "rating": "4.4",
+  "reviews": "5,371",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3207,
+  "image": "https://m.media-amazon.com/images/I/81JcMGIfcWL._AC_SL1500_.jpg",
+  "variant": 501,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3207,
+   3208
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/287bd16c-6709-4e5b-9fcf-110eecfeb6be.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-21T11:01:37.731933+00:00"
  }
 ]
