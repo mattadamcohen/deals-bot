@@ -3,7 +3,6 @@
   "Essager": "2026-12-20T14:46:01.339129+00:00",
   "GL.iNet": "2026-12-20T19:31:29.697135+00:00",
   "GaN charger 65W": "2026-12-18T08:16:11.438954+00:00",
-  "Magcubic": "2026-12-17T09:15:59.476848+00:00",
   "Netac": "2026-12-17T13:46:32.187965+00:00",
   "air dry clay kids": "2026-12-19T14:15:56.771234+00:00",
   "aroma diffuser": "2026-12-19T20:31:18.568298+00:00",
@@ -24,6 +23,7 @@
   "fridge organizer": "2026-12-19T10:46:05.125131+00:00",
   "gaming headset": "2026-12-18T14:16:40.812475+00:00",
   "gaming keyboard mechanical": "2026-12-18T06:16:37.073269+00:00",
+  "gaming mouse wireless": "2026-12-21T10:18:18.376181+00:00",
   "hiking backpack lightweight": "2026-12-18T19:31:28.842909+00:00",
   "kids gift toy": "2026-12-19T06:46:19.086602+00:00",
   "kids night light": "2026-12-19T08:16:53.451406+00:00",
@@ -236,7 +236,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 12
+  "2026-12-21": 13
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -674,6 +674,7 @@
   "atk f v v": "2026-12-13T19:46:00.731203+00:00",
   "attack shark l pro": "2026-12-14T06:01:04.795649+00:00",
   "attack shark x pro": "2026-11-22T14:46:21.775462+00:00",
+  "attack shark x tri-mode": "2026-12-21T10:18:24.978048+00:00",
   "automatic cat fountain stainless": "2026-11-22T13:15:44.563158+00:00",
   "away toy story carry-on": "2026-12-05T17:01:05.982118+00:00",
   "baby cloth book toy": "2026-12-11T13:46:47.617063+00:00",
@@ -1747,7 +1748,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-06-12",
   "focus-men-s-brand-fashion-2026-12-06-18",
   "focus-men-s-brand-fashion-2026-12-06-21",
   "focus-men-s-brand-fashion-2026-12-07-11",
@@ -1806,7 +1806,8 @@
   "focus-men-s-brand-fashion-2026-12-20-12",
   "focus-men-s-brand-fashion-2026-12-20-18",
   "focus-men-s-brand-fashion-2026-12-20-21",
-  "focus-men-s-brand-fashion-2026-12-21-11"
+  "focus-men-s-brand-fashion-2026-12-21-11",
+  "focus-men-s-brand-fashion-2026-12-21-12"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3157,12 +3158,12 @@
   "559780606",
   "567916205"
  ],
- "group_idx": 5,
+ "group_idx": 6,
  "group_sent": {
   "2026-12-20": 2
  },
  "group_tries": {
-  "2026-12-20": 1
+  "2026-12-21": 1
  },
  "ksp_cat_done": [
   "kspcat-13289-magnets",
@@ -3175,7 +3176,7 @@
  "last_group_at": "2026-12-20T17:34:23.595197+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T08:49:17.416324+00:00",
- "last_post_at": "2026-12-21T10:01:34.781763+00:00",
+ "last_post_at": "2026-12-21T10:18:24.977836+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4455,22 +4456,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-21-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-21-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-21-11",
@@ -4482,6 +4467,22 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-21-10",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-21-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-21-12",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5659,6 +5660,7 @@
   "ali-1005012011115539": "2026-11-30T06:15:47.157911+00:00",
   "ali-1005012011151438": "2026-11-29T20:31:02.544038+00:00",
   "ali-1005012011159315": "2026-11-26T11:17:11.482043+00:00",
+  "ali-1005012011293006": "2026-12-21T10:18:24.934090+00:00",
   "ali-1005012013972727": "2026-12-07T10:06:34.285337+00:00",
   "ali-1005012014108105": "2026-12-01T20:01:38.416260+00:00",
   "ali-1005012014144008": "2026-11-23T12:30:54.356825+00:00",
@@ -5871,10 +5873,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "fashion/1044646",
   "aliexpress/camping cookware set",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/gaming mouse wireless"
  ],
  "recent_groups": [
   "videogames",
@@ -5885,17 +5887,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "beauty",
   "home",
   "tech",
   "fashion",
   "sport",
   "kids",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
   "USB3.1 M.2 SSD Enclosure Mobile Case Supports NVME Protocol To Type-C Solid Metal External Hard Disk Case Laptop Phone SSD",
   "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
   "Fiberglass Cloth Aluminum Foil Tape High Temperature Resistant Waterproof Tape Sun Protection Range Hood Flame Retardant",
@@ -5906,7 +5907,8 @@
   "Hagon PRO Disposable Rain Ponchos for Adults, Hooded Poncho, Family 5 Pack",
   "Naturehike Camping Kitchen Seasoning Jar Portable Spice Container Cookware Set Supplies Liquid Powder Bbq Picnic Seasoning Can",
   "Schylling NeeDoh Mello Mallo - Sensory Toy with a Satisfying Dough Filling - Changes Color in the Sun - Color May Vary (1 Per Pack)",
-  "Under Armour Men's Armour Fleece Big Logo Hoodie"
+  "Under Armour Men's Armour Fleece Big Logo Hoodie",
+  "[Merry Christmas] Attack Shark X11 Tri-Mode Wireless Gaming Mouse Comfortable Grip Ultra Responsive Long Standby Time Quiet"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6239,7 +6241,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 0,
  "tg_offset": 260137132,
  "user_msgs": [
   {
