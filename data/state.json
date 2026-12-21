@@ -58,6 +58,7 @@
   "under bed storage": "2026-12-20T15:46:12.894575+00:00",
   "vegetable peeler": "2026-12-18T17:46:17.739411+00:00",
   "video doorbell": "2026-12-17T07:16:16.537975+00:00",
+  "waterproof sealing tape": "2026-12-21T06:16:23.849406+00:00",
   "wireless earbuds": "2026-12-20T11:46:05.802184+00:00"
  },
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
@@ -233,7 +234,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 3
+  "2026-12-21": 4
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -963,6 +964,7 @@
   "farberware bamboo cutting board": "2026-12-09T17:09:32.785842+00:00",
   "fashion mechanical watches business": "2026-11-28T17:31:02.454743+00:00",
   "fermented glass weights with": "2026-11-25T08:30:53.404446+00:00",
+  "fiberglass cloth aluminum foil": "2026-12-21T06:16:31.483762+00:00",
   "fidget pad retro classic": "2026-12-08T05:48:08.468008+00:00",
   "fifine dynamic rgb gaming": "2026-12-10T19:01:33.346494+00:00",
   "fifine rgb gaming headset": "2026-11-24T06:45:46.210184+00:00",
@@ -3167,7 +3169,7 @@
  "last_group_at": "2026-12-20T17:34:23.595197+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T05:06:29.148641+00:00",
- "last_post_at": "2026-12-21T06:01:14.479110+00:00",
+ "last_post_at": "2026-12-21T06:16:31.483372+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4436,6 +4438,14 @@
    "sid": "pick-1222x-B0DX79V91R",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0DX79V91R"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-21-8",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5358,6 +5368,7 @@
   "ali-1005008406046993": "2026-11-25T17:46:00.265979+00:00",
   "ali-1005008406502228": "2026-11-21T13:01:04.710827+00:00",
   "ali-1005008468364631": "2026-11-28T18:15:52.608058+00:00",
+  "ali-1005008492755853": "2026-12-21T06:16:31.368789+00:00",
   "ali-1005008539635172": "2026-12-20T05:01:38.929891+00:00",
   "ali-1005008557135956": "2026-11-19T09:30:56.820289+00:00",
   "ali-1005008569232127": "2026-12-14T09:46:17.891314+00:00",
@@ -5816,10 +5827,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/squishy set",
   "pick",
   "aliexpress/external ssd",
-  "pick"
+  "pick",
+  "aliexpress/waterproof sealing tape"
  ],
  "recent_groups": [
   "pc",
@@ -5831,16 +5842,15 @@
  ],
  "recent_themes": [
   "tech",
-  "tech",
   "kitchen",
   "fashion",
   "kids",
   "fashion",
   "tech",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "Portable Lint Remover Pet Hair Remover Brush Manual Lint Roller Sofa Clothes Cleaning Lint Brush Fuzz Fabric Shaver Brush Tool",
   "Carhartt Men's Iconic K288 Logo Sweatshirt",
   "4 Pack Mini Pop Tube Sensory Fidget Toy Colorful Heavy-Duty for Construction Building Educational Toys for Stress Autism ADHD",
   "Herschel Pop Quiz Backpack, Navy/Tan",
@@ -5851,7 +5861,8 @@
   "24 Day Christmas Dumpling Squishy Advent Calendar 2026 Fidget Sensory Countdown Surprise Gift Set for Stress Relief & Relaxation",
   "Tommy Hilfiger Men's Classic Zip Front Polar Fleece Jacket",
   "USB3.1 M.2 SSD Enclosure Mobile Case Supports NVME Protocol To Type-C Solid Metal External Hard Disk Case Laptop Phone SSD",
-  "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket"
+  "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
+  "Fiberglass Cloth Aluminum Foil Tape High Temperature Resistant Waterproof Tape Sun Protection Range Hood Flame Retardant"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6184,7 +6195,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137129,
  "user_msgs": [
   {
