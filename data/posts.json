@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0BQ3537SP",
-  "title": "Skechers Women's Summits Dazzling Haze",
-  "title_he": "Skechers Women's Summits Dazzling Haze",
-  "price": "$61.48",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "26,818",
-  "rank": 7,
-  "source": "bestsellers",
-  "message_id": 3112,
-  "image": "https://m.media-amazon.com/images/I/81zsERQmIIL._AC_SL1500_.jpg",
-  "variant": 305,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3112,
-   3113
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/37471953-0bae-4e7c-9f4e-9549a1fc7060/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "fashion/679394011",
-  "category_en": "Women's Sneakers",
-  "category_he": "סניקרס לנשים",
-  "posted_at": "2026-12-20T11:20:57.032382+00:00"
- },
- {
   "asin": "ali-1005010530034527",
   "title": "QCY T13 ANC Active Noise Cancelling Wireless Earbuds Bluetooth 5.3 Headphones 4 Mics ENC Clear Calls Earphones 30H Playtime IPX5",
   "title_he": "QCY T13 ANC Active Noise Canceling אוזניות אלחוטיות Bluetooth 5.3 אוזניות 4 מיקרופונים ENC Clear Calls אוזניות 30H זמן משחק IPX5",
@@ -1173,5 +1143,35 @@
   "category_en": "Solar lights",
   "category_he": "תאורה סולארית",
   "posted_at": "2026-12-21T07:15:56.890348+00:00"
+ },
+ {
+  "asin": "B0HCVX8XHV",
+  "title": "Miracase Magnetic for iPhone 18 Pro Max Case 6.9\", Glacier Blue",
+  "title_he": "Miracase Magnetic עבור iPhone 18 Pro Max Case 6.9\", Glacier Blue",
+  "price": "$22.99",
+  "was": "",
+  "discount": "",
+  "rating": "4.5",
+  "reviews": "41,508",
+  "rank": 1,
+  "source": "bestsellers",
+  "message_id": 3185,
+  "image": "https://m.media-amazon.com/images/I/61QBBf1CHiL._AC_SL1500_.jpg",
+  "variant": 777,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3185,
+   3186
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/0e5060b8-6521-446d-8ce5-00bb63e24736/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pc",
+  "category_en": "Computers",
+  "category_he": "מחשבים",
+  "posted_at": "2026-12-21T07:47:53.889853+00:00"
  }
 ]

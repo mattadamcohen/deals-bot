@@ -234,7 +234,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 7
+  "2026-12-21": 8
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -632,6 +632,7 @@
   "B0HV2Z7WSR": "2026-12-08T14:31:00.650800+00:00",
   "B0HW36WTL1": "2026-12-16T18:05:31.911590+00:00",
   "B0HWCWL7MF": "2026-12-17T16:31:40.670393+00:00",
+  "B0HWHJK5MK": "2026-12-21T07:47:53.892395+00:00",
   "a pair of plush": "2026-11-25T13:31:24.203850+00:00",
   "acer aspire go ai": "2026-11-23T08:31:07.196751+00:00",
   "acer hk wired headphones": "2026-12-14T13:01:46.174626+00:00",
@@ -1253,6 +1254,7 @@
   "mijia h se high": "2026-12-05T15:46:15.111522+00:00",
   "mijia mite remover for": "2026-12-05T16:30:57.000934+00:00",
   "military ww moc leopard": "2026-11-27T05:01:01.180459+00:00",
+  "miracase magnetic for iphone": "2026-12-21T07:47:53.892402+00:00",
   "mk new technical classic": "2026-11-24T13:16:21.252130+00:00",
   "model sweeping robot automatic": "2026-11-21T12:00:55.922068+00:00",
   "modern simple wall clock": "2026-12-04T06:01:05.249842+00:00",
@@ -3170,7 +3172,7 @@
  "last_group_at": "2026-12-20T17:34:23.595197+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T06:49:42.299246+00:00",
- "last_post_at": "2026-12-21T07:15:56.892156+00:00",
+ "last_post_at": "2026-12-21T07:47:53.892280+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4449,14 +4451,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-21-8",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-21-9",
    "store": "amazon_focus",
    "url": "focus"
@@ -5084,6 +5078,7 @@
   "B0HB4ZPDF4": "2026-12-02T18:46:20.724172+00:00",
   "B0HBCGRHX9": "2026-12-19T09:31:08.679511+00:00",
   "B0HBWCCJDN": "2026-12-08T18:46:22.021175+00:00",
+  "B0HCVX8XHV": "2026-12-21T07:47:53.870053+00:00",
   "B0HCYX8QBJ": "2026-11-17T17:01:01.934936+00:00",
   "B0HDB89F7C": "2026-12-18T13:46:09.249132+00:00",
   "B0HDST6F85": "2026-11-24T17:49:35.675502+00:00",
@@ -5843,31 +5838,30 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/waterproof sealing tape",
   "pick",
   "beauty",
-  "aliexpress/solar garden lights"
+  "aliexpress/solar garden lights",
+  "pc"
  ],
  "recent_groups": [
-  "toys-and-games",
   "fashion",
   "videogames",
   "toys-and-games",
   "fashion",
-  "beauty"
+  "beauty",
+  "pc"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "tech",
   "fashion",
   "home",
   "fashion",
   "beauty",
-  "home"
+  "home",
+  "tech"
  ],
  "recent_titles": [
-  "GL.iNet GL-SFT1200 (Opal) Secure Travel WiFi - AC1200 Dual Band Gigabit Ethernet Wireless Internet Router",
   "Solar Panel for Eufy Outdoor Camera, 5W Solar Panel Charger Compatible with Eufycam, Continuous Power Supply, 9.8ft Charging Cable, IP65 Waterproof, Adjustable Wall Mount, 2 Pack",
   "Motion Sensor Light Wireless LED Night Light Type C Rechargeable Light Cabinet Wardrobe Lamp Staircase Backlight For Kitchen LED",
   "Carhartt Men's Dearborn Loose Henley T-Shirt",
@@ -5878,7 +5872,8 @@
   "Fiberglass Cloth Aluminum Foil Tape High Temperature Resistant Waterproof Tape Sun Protection Range Hood Flame Retardant",
   "Columbia Women's Fast Trek II Jacket",
   "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea)",
-  "Solar LED Outdoor Light Solar Lighting Sensor Lamp Streetlights Exterior Garden Decoration Garland Waterproof Solar Wall Light"
+  "Solar LED Outdoor Light Solar Lighting Sensor Lamp Streetlights Exterior Garden Decoration Garland Waterproof Solar Wall Light",
+  "Miracase Magnetic for iPhone 18 Pro Max Case 6.9\", Glacier Blue"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6211,7 +6206,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137130,
  "user_msgs": [
   {
