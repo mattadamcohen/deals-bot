@@ -240,7 +240,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 20
+  "2026-12-21": 21
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -283,7 +283,7 @@
   "B098L2XJGH": "2026-11-27T11:01:26.144011+00:00",
   "B09B165ZPS": "2026-12-12T16:07:04.226285+00:00",
   "B09JFMBWJX": "2026-11-23T14:05:33.168573+00:00",
-  "B09QT4DRMB": "2026-11-26T15:01:28.855389+00:00",
+  "B09QT4DRMB": "2026-12-21T13:31:22.319386+00:00",
   "B09S19H7SP": "2026-12-04T07:05:39.881595+00:00",
   "B09SXLKFPH": "2026-12-21T05:17:10.201692+00:00",
   "B09V1V63NH": "2026-12-12T19:46:19.769031+00:00",
@@ -1704,7 +1704,7 @@
   "world premiere global version": "2026-12-04T06:30:52.422370+00:00",
   "worx v electric screwdriver": "2026-12-02T09:01:02.007777+00:00",
   "worx v electrical screwdriver": "2026-12-04T14:47:09.880105+00:00",
-  "wrangler authentics regular fit": "2026-11-26T15:01:28.855396+00:00",
+  "wrangler authentics regular fit": "2026-12-21T13:31:22.319390+00:00",
   "wrangler authentics stretch jacket": "2026-12-15T19:46:54.174105+00:00",
   "wrangler comfort flex waist": "2026-12-03T15:31:44.675690+00:00",
   "wrangler corduroy trucker jacket": "2026-12-13T10:48:34.946422+00:00",
@@ -3168,7 +3168,8 @@
   "138141464",
   "559780606",
   "567916205",
-  "8355418389"
+  "8355418389",
+  "1655883019"
  ],
  "group_idx": 1,
  "group_sent": {
@@ -3188,7 +3189,7 @@
  "last_group_at": "2026-12-21T10:33:57.403642+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T08:49:17.416324+00:00",
- "last_post_at": "2026-12-21T13:16:39.666774+00:00",
+ "last_post_at": "2026-12-21T13:31:22.319121+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3275,8 +3276,8 @@
    "left": 3
   },
   "2026-12-21": {
-   "joined": 8,
-   "left": 1
+   "joined": 9,
+   "left": 2
   }
  },
  "next_category": 12,
@@ -4461,14 +4462,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-21-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-21-15",
    "store": "amazon_focus",
    "url": "focus"
@@ -4480,6 +4473,14 @@
    "sid": "focus-brand-tech-2026-12-21-15",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-21-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -4577,7 +4578,7 @@
   "B07BHKQ8SM": "2026-11-29T19:31:08.029642+00:00",
   "B07BJKKD2T": "2026-12-13T16:49:41.037481+00:00",
   "B07BVK2FQW": "2026-12-18T09:50:09.881843+00:00",
-  "B07C83SPCP": "2026-11-26T15:01:28.821749+00:00",
+  "B07C83SPCP": "2026-12-21T13:31:22.282430+00:00",
   "B07C86Y9XL": "2026-11-17T05:04:10.960401+00:00",
   "B07CMS5Q6P": "2026-11-16T10:34:58.515803+00:00",
   "B07D4RN9NH": "2026-11-14T20:17:43.829792+00:00",
@@ -5875,10 +5876,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/dog toys",
   "pick",
-  "aliexpress/solar security camera outdoor"
+  "aliexpress/solar security camera outdoor",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -5889,17 +5890,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "fashion",
   "home",
   "other",
   "pets",
   "kitchen",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Miracase Magnetic for iPhone 18 Pro Max Case 6.9\", Glacier Blue",
   "Hagon PRO Disposable Rain Ponchos for Adults, Hooded Poncho, Family 5 Pack",
   "Naturehike Camping Kitchen Seasoning Jar Portable Spice Container Cookware Set Supplies Liquid Powder Bbq Picnic Seasoning Can",
   "Schylling NeeDoh Mello Mallo - Sensory Toy with a Satisfying Dough Filling - Changes Color in the Sun - Color May Vary (1 Per Pack)",
@@ -5910,7 +5910,8 @@
   "Under Armour Men's Rival Fleece Hooded Sweatshirt",
   "Multi-Joint Movable Action Figure Transformable Robot Handheld Doll, Character & Dog Shape Model Toy, Kids Collectible Gift",
   "Calphalon Prime 7-Piece Silicone and Teak Wood Kitchen Tool Set, Stainless Steel Kitchen Utensil Set, Kitchen Spoon And Spatula Set, Heat Resistant Non-Slip Kitchen Gadgets Set - Taupe",
-  "Lenovo 5MP WiFi Indoor Security Camera 2.4G 5G Dual Band PTZ Auto Tracking Two Way Audio Color Night Vision Baby Pet Monitor"
+  "Lenovo 5MP WiFi Indoor Security Camera 2.4G 5G Dual Band PTZ Auto Tracking Two Way Audio Color Night Vision Baby Pet Monitor",
+  "Wrangler Authentics Men's Regular Fit Comfort Flex Waist Jean"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6243,8 +6244,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260137134,
+ "since_ali": 1,
+ "tg_offset": 260137136,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
