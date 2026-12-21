@@ -239,7 +239,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 18
+  "2026-12-21": 19
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -611,6 +611,7 @@
   "B0HMSH5GKT": "2026-11-23T09:34:52.107215+00:00",
   "B0HMW45TLZ": "2026-11-26T12:45:48.413081+00:00",
   "B0HMWWX5ZK": "2026-11-21T18:31:42.636108+00:00",
+  "B0HMY8GGBB": "2026-12-21T12:47:02.640812+00:00",
   "B0HN54M6Y2": "2026-12-05T17:45:50.794594+00:00",
   "B0HN5V84F1": "2026-12-07T07:15:56.671938+00:00",
   "B0HN75Z96Y": "2026-11-25T18:19:10.695927+00:00",
@@ -748,6 +749,7 @@
   "c gb lossless bluetooth": "2026-11-29T09:46:04.591512+00:00",
   "calphalon brushed ply stainless": "2026-12-09T20:16:36.889642+00:00",
   "calphalon ceramic nonstick cookware": "2026-12-20T05:16:34.697169+00:00",
+  "calphalon prime piece silicone": "2026-12-21T12:47:02.640817+00:00",
   "calphalon titan cookie sheet": "2026-12-17T17:18:55.411431+00:00",
   "calphalon titan steel core": "2026-12-17T17:18:55.389375+00:00",
   "calphalon tri-ply stainless steel": "2026-12-17T17:18:55.369634+00:00",
@@ -3184,7 +3186,7 @@
  "last_group_at": "2026-12-21T10:33:57.403642+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T08:49:17.416324+00:00",
- "last_post_at": "2026-12-21T12:31:16.778591+00:00",
+ "last_post_at": "2026-12-21T12:47:02.640526+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4455,14 +4457,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-21-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-21-13",
@@ -5028,6 +5022,7 @@
   "B0G5S4Z7GX": "2026-11-27T14:01:09.249569+00:00",
   "B0G5WBGTWK": "2026-11-27T10:30:55.311012+00:00",
   "B0G67239QQ": "2026-12-15T08:34:28.680552+00:00",
+  "B0G6NZZX95": "2026-12-21T12:47:02.621757+00:00",
   "B0G6PLRCSK": "2026-12-13T19:16:10.830526+00:00",
   "B0G6RM5G15": "2026-12-06T17:33:01.026435+00:00",
   "B0G75W32MH": "2026-12-20T13:01:28.037525+00:00",
@@ -5877,10 +5872,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/adhesive hooks",
   "pick",
-  "aliexpress/dog toys"
+  "aliexpress/dog toys",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -5891,17 +5886,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "sport",
   "kids",
   "fashion",
   "tech",
   "fashion",
   "home",
   "other",
-  "pets"
+  "pets",
+  "kitchen"
  ],
  "recent_titles": [
-  "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea)",
   "Solar LED Outdoor Light Solar Lighting Sensor Lamp Streetlights Exterior Garden Decoration Garland Waterproof Solar Wall Light",
   "Miracase Magnetic for iPhone 18 Pro Max Case 6.9\", Glacier Blue",
   "Hagon PRO Disposable Rain Ponchos for Adults, Hooded Poncho, Family 5 Pack",
@@ -5912,7 +5906,8 @@
   "Nautica Men's Quarter-Zip Sweater",
   "Anti Fly Mosquito Net Diy Self-Adhesive Window Mesh Insect Bug Net Curtains for Windows",
   "Under Armour Men's Rival Fleece Hooded Sweatshirt",
-  "Multi-Joint Movable Action Figure Transformable Robot Handheld Doll, Character & Dog Shape Model Toy, Kids Collectible Gift"
+  "Multi-Joint Movable Action Figure Transformable Robot Handheld Doll, Character & Dog Shape Model Toy, Kids Collectible Gift",
+  "Calphalon Prime 7-Piece Silicone and Teak Wood Kitchen Tool Set, Stainless Steel Kitchen Utensil Set, Kitchen Spoon And Spatula Set, Heat Resistant Non-Slip Kitchen Gadgets Set - Taupe"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6245,7 +6240,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137134,
  "user_msgs": [
   {
