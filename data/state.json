@@ -4,6 +4,7 @@
   "GL.iNet": "2026-12-20T19:31:29.697135+00:00",
   "GaN charger 65W": "2026-12-18T08:16:11.438954+00:00",
   "Netac": "2026-12-17T13:46:32.187965+00:00",
+  "adhesive hooks": "2026-12-21T11:15:51.597427+00:00",
   "air dry clay kids": "2026-12-19T14:15:56.771234+00:00",
   "aroma diffuser": "2026-12-19T20:31:18.568298+00:00",
   "bag sealing clips": "2026-12-20T10:46:06.234099+00:00",
@@ -32,7 +33,6 @@
   "kids tablet case": "2026-12-19T17:31:52.140095+00:00",
   "kids thermal printer": "2026-12-19T05:31:18.512466+00:00",
   "kids toys": "2026-12-18T06:46:10.539677+00:00",
-  "kitchen gadgets": "2026-12-17T10:45:55.225569+00:00",
   "led drawing board kids": "2026-12-20T13:35:26.362815+00:00",
   "lint remover": "2026-12-20T17:09:16.098243+00:00",
   "magnetic car phone holder": "2026-12-20T08:15:55.215654+00:00",
@@ -236,7 +236,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 15
+  "2026-12-21": 16
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -665,6 +665,7 @@
   "ankle socks": "2026-12-17T12:31:19.603258+00:00",
   "anne klein leather strap": "2026-12-18T11:31:07.813502+00:00",
   "anne klein resin bracelet": "2026-12-07T16:05:40.638662+00:00",
+  "anti fly mosquito net": "2026-12-21T11:15:56.430621+00:00",
   "apexshift winter jacket warm": "2026-12-19T08:31:03.505061+00:00",
   "ariel": "2026-12-10T13:45:53.556036+00:00",
   "asics gel-contend running shoes": "2026-12-12T17:19:00.277648+00:00",
@@ -3179,7 +3180,7 @@
  "last_group_at": "2026-12-21T10:33:57.403642+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T08:49:17.416324+00:00",
- "last_post_at": "2026-12-21T11:01:37.733997+00:00",
+ "last_post_at": "2026-12-21T11:15:56.430401+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5779,6 +5780,7 @@
   "ali-1005013261781803": "2026-11-21T18:00:54.788125+00:00",
   "ali-1005013263515383": "2026-12-03T11:30:58.119948+00:00",
   "ali-1005013265794936": "2026-11-26T15:30:55.930355+00:00",
+  "ali-1005013266096135": "2026-12-21T11:15:55.314731+00:00",
   "ali-1005013266176665": "2026-12-10T05:31:05.252562+00:00",
   "ali-1005013266218211": "2026-12-08T20:16:20.579681+00:00",
   "ali-1005013266302236": "2026-11-29T08:16:12.959097+00:00",
@@ -5872,9 +5874,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/gaming mouse wireless",
-  "pick"
+  "pick",
+  "aliexpress/adhesive hooks"
  ],
  "recent_groups": [
   "videogames",
@@ -5885,17 +5887,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "home",
   "tech",
   "fashion",
   "sport",
   "kids",
   "fashion",
   "tech",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "Tommy Hilfiger Women's Puffer Jacket, Lightweight Packable Jacket",
   "Fiberglass Cloth Aluminum Foil Tape High Temperature Resistant Waterproof Tape Sun Protection Range Hood Flame Retardant",
   "Columbia Women's Fast Trek II Jacket",
   "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea)",
@@ -5906,7 +5907,8 @@
   "Schylling NeeDoh Mello Mallo - Sensory Toy with a Satisfying Dough Filling - Changes Color in the Sun - Color May Vary (1 Per Pack)",
   "Under Armour Men's Armour Fleece Big Logo Hoodie",
   "[Merry Christmas] Attack Shark X11 Tri-Mode Wireless Gaming Mouse Comfortable Grip Ultra Responsive Long Standby Time Quiet",
-  "Nautica Men's Quarter-Zip Sweater"
+  "Nautica Men's Quarter-Zip Sweater",
+  "Anti Fly Mosquito Net Diy Self-Adhesive Window Mesh Insect Bug Net Curtains for Windows"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6239,7 +6241,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137133,
  "user_msgs": [
   {
