@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B09TG8QP2Z",
-  "title": "Honeyera The Original Stuffed Animal Storage (Patented) - Over Door Organizer for Stuffies, Baby Ideas Holder, Toy Plush Hammock Hanging Net Big Girls Toddler Large Bag Animals Stuffy Behind",
-  "title_he": "Honeyera האחסון המקורי לפוחלץ (פטנט) - ארגונית מעל דלת למחניקים, מחזיק רעיונות לתינוקות, תליית ערסל קטיפה צעצוע...",
-  "price": "$28.95",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "7,066",
-  "rank": "",
-  "source": "campaign",
-  "message_id": 3162,
-  "image": "https://m.media-amazon.com/images/I/81vqq4PmWyL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B09TG8QP2Z?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2LVSBJLA1UI5V&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2LVSBJLA1UI5V_1797148454988",
-  "sold": "",
-  "album_ids": [
-   3163,
-   3164
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "",
-  "category_en": "",
-  "category_he": "",
-  "posted_at": "2026-12-20T20:01:30.693998+00:00"
- },
- {
   "asin": "ali-1005006994791021",
   "title": "Motion Sensor Light Wireless LED Night Light Type C Rechargeable Light Cabinet Wardrobe Lamp Staircase Backlight For Kitchen LED",
   "title_he": "חיישן תנועה אור אלחוטי LED לילה מנורת לילה סוג C אור נטענת ארון מנורת ארון בגדים תאורה אחורית למטבח LED",
@@ -1175,5 +1145,35 @@
   "category_en": "Car",
   "category_he": "לרכב",
   "posted_at": "2026-12-21T14:34:44.718037+00:00"
+ },
+ {
+  "asin": "B0CLRBYY2Y",
+  "title": "Columbia Men's Watertight II Rain Jacket",
+  "title_he": "מעיל גשם אטום למים של קולומביה II",
+  "price": "$60.00",
+  "was": "$100.00",
+  "discount": "40%",
+  "rating": "4.7",
+  "reviews": "3,491",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3231,
+  "image": "https://m.media-amazon.com/images/I/61gdjlmLmKL._AC_SL1500_.jpg",
+  "variant": 120,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3231,
+   3232
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/8a941121-d23d-444f-af50-dab5ad88fa5f/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-21T15:03:10.627995+00:00"
  }
 ]

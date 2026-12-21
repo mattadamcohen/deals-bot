@@ -241,7 +241,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 24
+  "2026-12-21": 25
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -269,6 +269,7 @@
   "B07YXMPW1M": "2026-12-17T11:01:27.890783+00:00",
   "B07YXN6WZF": "2026-12-20T09:31:23.362970+00:00",
   "B081JXF75T": "2026-12-09T07:01:25.333631+00:00",
+  "B081KM1D8T": "2026-12-21T15:03:10.630172+00:00",
   "B0846KM4RB": "2026-12-21T11:01:37.734320+00:00",
   "B084TM98QR": "2026-12-14T12:16:44.297634+00:00",
   "B089FH359Q": "2026-12-02T18:16:53.947573+00:00",
@@ -849,6 +850,7 @@
   "columbia sequoia grove ii": "2026-12-12T06:32:13.515146+00:00",
   "columbia thistletown hills short": "2026-11-26T06:01:06.279011+00:00",
   "columbia voodoo falls turbodown": "2026-11-27T07:01:19.516005+00:00",
+  "columbia watertight ii rain": "2026-12-21T15:03:10.630177+00:00",
   "comfier back massager with": "2026-11-26T13:01:07.488118+00:00",
   "compression packing cube set": "2026-12-05T16:04:42.089818+00:00",
   "contigo easy clean": "2026-12-06T07:30:52.366883+00:00",
@@ -2586,7 +2588,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 683,
+ "giveaway_last_count": 684,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3156,7 +3158,8 @@
   "567916205",
   "8355418389",
   "1655883019",
-  "1872242758"
+  "1872242758",
+  "6310901321"
  ],
  "group_idx": 1,
  "group_sent": {
@@ -3176,7 +3179,7 @@
  "last_group_at": "2026-12-21T10:33:57.403642+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T14:34:32.433644+00:00",
- "last_post_at": "2026-12-21T14:34:44.720225+00:00",
+ "last_post_at": "2026-12-21T15:03:10.629810+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3263,7 +3266,7 @@
    "left": 3
   },
   "2026-12-21": {
-   "joined": 10,
+   "joined": 11,
    "left": 2
   }
  },
@@ -4445,22 +4448,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-21-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-21-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-21-16",
@@ -4472,6 +4459,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-21-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-21-17",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4807,6 +4802,7 @@
   "B0CLR8C2PV": "2026-12-19T10:03:56.038211+00:00",
   "B0CLRB4QLM": "2026-12-11T06:46:14.576733+00:00",
   "B0CLRBNCG9": "2026-12-06T17:33:01.121150+00:00",
+  "B0CLRBYY2Y": "2026-12-21T15:03:10.591356+00:00",
   "B0CLRBZYZQ": "2026-12-14T13:16:48.194088+00:00",
   "B0CM5FL5DS": "2026-11-30T07:49:01.206718+00:00",
   "B0CMJWFJ1K": "2026-12-15T13:16:56.653680+00:00",
@@ -5872,10 +5868,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/cat toys",
   "pick",
-  "aliexpress/car vacuum cleaner"
+  "aliexpress/car vacuum cleaner",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -5886,17 +5882,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "other",
   "pets",
   "kitchen",
   "tech",
   "other",
   "pets",
   "other",
-  "car"
+  "car",
+  "fashion"
  ],
  "recent_titles": [
-  "Under Armour Men's Armour Fleece Big Logo Hoodie",
   "[Merry Christmas] Attack Shark X11 Tri-Mode Wireless Gaming Mouse Comfortable Grip Ultra Responsive Long Standby Time Quiet",
   "Nautica Men's Quarter-Zip Sweater",
   "Anti Fly Mosquito Net Diy Self-Adhesive Window Mesh Insect Bug Net Curtains for Windows",
@@ -5907,7 +5902,8 @@
   "Wrangler Authentics Men's Regular Fit Comfort Flex Waist Jean",
   "Hot Intelligent Pet Toy Ball Electronic Pet Interactive Toy Moving Ball USB Puppy Automatic Moving Bounce Gift Cat Products.",
   "Skechers Women's Summits Dazzling Haze",
-  "USB Rechargeable Mini Handheld Vacuum Cleaner Portable Cordless Vacuum with High Power Strong Suction Hand Vacuum for Car Sofa"
+  "USB Rechargeable Mini Handheld Vacuum Cleaner Portable Cordless Vacuum with High Power Strong Suction Hand Vacuum for Car Sofa",
+  "Columbia Men's Watertight II Rain Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6240,8 +6236,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260137137,
+ "since_ali": 1,
+ "tg_offset": 260137138,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
