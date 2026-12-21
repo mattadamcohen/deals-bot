@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T07:11:07.667099+00:00",
+ "generated_at": "2026-12-21T15:18:37.181290+00:00",
  "telegram": {
-  "subscribers": 680,
+  "subscribers": 684,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -85,7 +85,7 @@
    },
    {
     "date": "2026-12-21",
-    "subs": 680
+    "subs": 684
    }
   ],
   "giveaway_entries": 12,
@@ -119,7 +119,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1343,
+  "total": 1360,
   "by_day": [
    [
     "2026-11-14",
@@ -171,7 +171,7 @@
    ],
    [
     "2026-11-26",
-    43
+    42
    ],
    [
     "2026-11-27",
@@ -199,7 +199,7 @@
    ],
    [
     "2026-12-03",
-    42
+    41
    ],
    [
     "2026-12-04",
@@ -227,7 +227,7 @@
    ],
    [
     "2026-12-10",
-    38
+    37
    ],
    [
     "2026-12-11",
@@ -235,7 +235,7 @@
    ],
    [
     "2026-12-12",
-    40
+    39
    ],
    [
     "2026-12-13",
@@ -259,54 +259,54 @@
    ],
    [
     "2026-12-18",
-    44
+    43
    ],
    [
     "2026-12-19",
-    53
+    48
    ],
    [
     "2026-12-20",
-    53
+    50
    ],
    [
     "2026-12-21",
-    7
+    37
    ]
   ],
   "by_store": {
-   "amazon": 646,
-   "aliexpress": 659,
+   "amazon": 655,
+   "aliexpress": 667,
    "ksp": 38
   },
   "by_theme": {
-   "tech": 282,
-   "fashion": 268,
-   "other": 232,
-   "home": 195,
-   "kids": 161,
-   "kitchen": 88,
-   "sport": 42,
-   "car": 38,
+   "tech": 285,
+   "fashion": 272,
+   "other": 236,
+   "home": 197,
+   "kids": 162,
+   "kitchen": 89,
+   "sport": 43,
+   "car": 39,
    "beauty": 37
   },
   "ships_from_israel": 20,
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 288,
-  "posts": 159
+  "followers": 289,
+  "posts": 162
  },
  "aliexpress": {
-  "items": 103,
-  "sales": 872.46,
-  "commission": 52.18,
+  "items": 105,
+  "sales": 889.79,
+  "commission": 53.38,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 30,
    "Invalid": 2,
-   "Payment Completed": 73
+   "Payment Completed": 75
   },
   "by_day": [
    [
@@ -440,6 +440,12 @@
     6,
     15.09,
     1.04
+   ],
+   [
+    "2026-12-21",
+    2,
+    17.33,
+    1.2
    ]
   ],
   "orders": [
@@ -1177,6 +1183,20 @@
     "sale": 2.26,
     "commission": 0.15,
     "title": "Science Experiment Toy Early Learning Toy Technology Small P"
+   },
+   {
+    "date": "2026-12-21",
+    "status": "Payment Completed",
+    "sale": 14.55,
+    "commission": 1.01,
+    "title": "Foldable Fabric Shoe Box with Lid, Dustproof Organizer for C"
+   },
+   {
+    "date": "2026-12-21",
+    "status": "Payment Completed",
+    "sale": 2.78,
+    "commission": 0.19,
+    "title": "Metal Rust Protection Coating 40g Black Anti Corrosion Repai"
    }
   ]
  },
