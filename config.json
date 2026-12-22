@@ -409,16 +409,66 @@
       "he": "סלים וקופסאות אחסון",
       "weight": 1
     },
-    {"slug": "fashion/1045564", "en": "Men's Jeans", "he": "ג׳ינסים לגברים", "weight": 1},
-    {"slug": "fashion/1048188", "en": "Women's Jeans", "he": "ג׳ינסים לנשים", "weight": 1},
-    {"slug": "fashion/1045630", "en": "Men's Button-Down Shirts", "he": "חולצות מכופתרות לגברים", "weight": 1},
-    {"slug": "fashion/1045626", "en": "Men's Dress Shirts", "he": "חולצות מכופתרות מחויטות לגברים", "weight": 1},
-    {"slug": "fashion/1045640", "en": "Men's Polo Shirts", "he": "חולצות פולו לגברים", "weight": 1},
-    {"slug": "fashion/2368343011", "en": "Women's Tops & Blouses", "he": "חולצות וטופים לנשים", "weight": 1},
-    {"slug": "fashion/1048184", "en": "Women's Pants", "he": "מכנסיים לנשים", "weight": 1},
-    {"slug": "fashion/679394011", "en": "Women's Sneakers", "he": "סניקרס לנשים", "weight": 1},
-    {"slug": "fashion/679380011", "en": "Women's Boots", "he": "מגפיים לנשים", "weight": 1},
-    {"slug": "fashion/679307011", "en": "Men's Boots", "he": "מגפיים לגברים", "weight": 1}
+    {
+      "slug": "fashion/1045564",
+      "en": "Men's Jeans",
+      "he": "ג׳ינסים לגברים",
+      "weight": 1
+    },
+    {
+      "slug": "fashion/1048188",
+      "en": "Women's Jeans",
+      "he": "ג׳ינסים לנשים",
+      "weight": 1
+    },
+    {
+      "slug": "fashion/1045630",
+      "en": "Men's Button-Down Shirts",
+      "he": "חולצות מכופתרות לגברים",
+      "weight": 1
+    },
+    {
+      "slug": "fashion/1045626",
+      "en": "Men's Dress Shirts",
+      "he": "חולצות מכופתרות מחויטות לגברים",
+      "weight": 1
+    },
+    {
+      "slug": "fashion/1045640",
+      "en": "Men's Polo Shirts",
+      "he": "חולצות פולו לגברים",
+      "weight": 1
+    },
+    {
+      "slug": "fashion/2368343011",
+      "en": "Women's Tops & Blouses",
+      "he": "חולצות וטופים לנשים",
+      "weight": 1
+    },
+    {
+      "slug": "fashion/1048184",
+      "en": "Women's Pants",
+      "he": "מכנסיים לנשים",
+      "weight": 1
+    },
+    {
+      "slug": "fashion/679394011",
+      "en": "Women's Sneakers",
+      "he": "סניקרס לנשים",
+      "weight": 1
+    },
+    {
+      "slug": "fashion/679380011",
+      "en": "Women's Boots",
+      "he": "מגפיים לנשים",
+      "weight": 1
+    },
+    {
+      "slug": "fashion/679307011",
+      "en": "Men's Boots",
+      "he": "מגפיים לגברים",
+      "weight": 1
+    }
   ],
   "max_posts_per_run": 1,
   "repost_after_days": 7,
@@ -850,14 +900,54 @@
   "ali_min_sold": 1000,
   "ali_min_rating_pct": 93,
   "ali_queries": [
-    {"q": "kids smart watch gps", "en": "Kids smartwatches", "he": "שעונים חכמים לילדים", "weight": 2},
-    {"q": "portable monitor", "en": "Tech", "he": "גאדג'טים", "weight": 1},
-    {"q": "jigsaw puzzle 1000 pieces", "en": "Puzzles", "he": "פאזלים", "weight": 2},
-    {"q": "air dry clay kids", "en": "Arts & crafts", "he": "יצירה לילדים", "weight": 2},
-    {"q": "hiking backpack lightweight", "en": "Outdoor", "he": "טיולים ושטח", "weight": 2},
-    {"q": "waterproof hiking jacket", "en": "Outdoor", "he": "טיולים ושטח", "weight": 2},
-    {"q": "camping cookware set", "en": "Outdoor", "he": "טיולים ושטח", "weight": 1},
-    {"q": "outdoor windbreaker men", "en": "Outdoor", "he": "טיולים ושטח", "weight": 1},
+    {
+      "q": "kids smart watch gps",
+      "en": "Kids smartwatches",
+      "he": "שעונים חכמים לילדים",
+      "weight": 2
+    },
+    {
+      "q": "portable monitor",
+      "en": "Tech",
+      "he": "גאדג'טים",
+      "weight": 1
+    },
+    {
+      "q": "jigsaw puzzle 1000 pieces",
+      "en": "Puzzles",
+      "he": "פאזלים",
+      "weight": 2
+    },
+    {
+      "q": "air dry clay kids",
+      "en": "Arts & crafts",
+      "he": "יצירה לילדים",
+      "weight": 2
+    },
+    {
+      "q": "hiking backpack lightweight",
+      "en": "Outdoor",
+      "he": "טיולים ושטח",
+      "weight": 2
+    },
+    {
+      "q": "waterproof hiking jacket",
+      "en": "Outdoor",
+      "he": "טיולים ושטח",
+      "weight": 2
+    },
+    {
+      "q": "camping cookware set",
+      "en": "Outdoor",
+      "he": "טיולים ושטח",
+      "weight": 1
+    },
+    {
+      "q": "outdoor windbreaker men",
+      "en": "Outdoor",
+      "he": "טיולים ושטח",
+      "weight": 1
+    },
     {
       "q": "squishy toy",
       "en": "Squishies",
@@ -2245,52 +2335,421 @@
   "carousel_every_days": 3,
   "video_slots": [],
   "scheduled_picks": [
-    {"store": "aliexpress", "id": "1005008704548378", "url": "https://www.aliexpress.com/item/1005008704548378.html", "alt": [], "over_cap_ok": true, "sid": "pick-1219r-1005008704548378", "not_before": "2026-12-19T11:30:00+00:00"},
-    {"store": "amazon", "id": "B0HFNT3CV4", "url": "https://www.amazon.com/dp/B0HFNT3CV4", "alt": [], "over_cap_ok": true, "sid": "pick-1219x-B0HFNT3CV4", "not_before": "2026-12-19T15:30:00+00:00"},
-    {"store": "amazon", "id": "B07Q5WHSBD", "url": "https://www.amazon.com/dp/B07Q5WHSBD", "alt": [], "over_cap_ok": true, "sid": "pick-1220x-B07Q5WHSBD", "not_before": "2026-12-20T07:30:00+00:00"},
-    {"store": "amazon", "id": "B0F34MDJF2", "url": "https://www.amazon.com/dp/B0F34MDJF2", "alt": [], "over_cap_ok": true, "sid": "pick-1222x-B0F34MDJF2", "not_before": "2026-12-22T14:30:00+00:00"},
-    {"store": "amazon", "id": "B0FXNMRD9W", "url": "https://www.amazon.com/dp/B0FXNMRD9W", "alt": [], "over_cap_ok": true, "sid": "pick-1219x-B0FXNMRD9W", "not_before": "2026-12-19T13:30:00+00:00"},
-    {"store": "amazon", "id": "B0HBCGRHX9", "url": "https://www.amazon.com/dp/B0HBCGRHX9", "alt": [], "over_cap_ok": true, "sid": "pick-1219x-B0HBCGRHX9", "not_before": "2026-12-19T09:30:00+00:00"},
-    {"store": "amazon", "id": "B0HL8N82H6", "url": "https://www.amazon.com/dp/B0HL8N82H6", "alt": [], "over_cap_ok": true, "sid": "pick-1219x-B0HL8N82H6", "not_before": "2026-12-19T19:30:00+00:00"},
-    {"store": "amazon", "id": "B0FXNWSWQ6", "url": "https://www.amazon.com/dp/B0FXNWSWQ6", "alt": [], "over_cap_ok": true, "sid": "pick-1220x-B0FXNWSWQ6", "not_before": "2026-12-20T09:30:00+00:00"},
-    {"store": "amazon", "id": "B0FXNWRWTS", "url": "https://www.amazon.com/dp/B0FXNWRWTS", "alt": [], "over_cap_ok": true, "sid": "pick-1221x-B0FXNWRWTS", "not_before": "2026-12-21T09:30:00+00:00"},
-    {"store": "amazon", "id": "B097S7MYK2", "url": "https://www.amazon.com/dp/B097S7MYK2", "alt": [], "over_cap_ok": true, "sid": "pick-1220x-B097S7MYK2", "not_before": "2026-12-20T12:30:00+00:00"},
-    {"store": "amazon", "id": "B0DDTNJD9P", "url": "https://www.amazon.com/dp/B0DDTNJD9P", "alt": [], "over_cap_ok": true, "sid": "pick-1221x-B0DDTNJD9P", "not_before": "2026-12-21T12:30:00+00:00"},
-    {"store": "amazon", "id": "B0DX79V91R", "url": "https://www.amazon.com/dp/B0DX79V91R", "alt": [], "over_cap_ok": true, "sid": "pick-1222x-B0DX79V91R", "not_before": "2026-12-22T10:30:00+00:00"},
-    {"store": "amazon", "id": "B0HQZD8V3X", "url": "https://www.amazon.com/dp/B0HQZD8V3X", "alt": [], "over_cap_ok": true, "sid": "pick-1218x-B0HQZD8V3X", "not_before": "2026-12-18T07:30:00+00:00"},
-    {"store": "aliexpress", "id": "1005008144807699", "url": "https://www.aliexpress.com/item/1005008144807699.html", "alt": [], "over_cap_ok": true, "sid": "pick-1217x-1005008144807699", "not_before": "2026-12-17T13:30:00+00:00"},
-    {"store": "amazon", "id": "B0DDPBTWFN", "url": "https://www.amazon.com/dp/B0DDPBTWFN", "alt": [], "over_cap_ok": true, "sid": "pick-1217x-B0DDPBTWFN", "not_before": "2026-12-17T14:30:00+00:00"},
-    {"store": "amazon", "id": "B0H5J27MLN", "url": "https://www.amazon.com/dp/B0H5J27MLN", "alt": [], "over_cap_ok": true, "sid": "pick-1217x-B0H5J27MLN", "not_before": "2026-12-17T16:30:00+00:00"},
-    {"store": "aliexpress", "id": "1005005875379717", "url": "https://www.aliexpress.com/item/1005005875379717.html", "alt": [], "over_cap_ok": true, "sid": "pick-1217x-1005005875379717", "not_before": "2026-12-17T17:30:00+00:00"},
-    {"store": "aliexpress", "id": "1005012535236864", "url": "https://www.aliexpress.com/item/1005012535236864.html", "alt": [], "over_cap_ok": true, "sid": "pick-1217x-1005012535236864", "not_before": "2026-12-17T20:30:00+00:00"},
-    {"store": "amazon", "id": "B0DJ68S8QC", "url": "https://www.amazon.com/dp/B0DJ68S8QC", "alt": [], "over_cap_ok": true, "sid": "pick-1218x-B0DJ68S8QC", "not_before": "2026-12-18T05:30:00+00:00"},
-    {"store": "amazon", "id": "B0H5CFR1RD", "url": "https://www.amazon.com/dp/B0H5CFR1RD", "alt": [], "over_cap_ok": true, "sid": "pick-1219x-B0H5CFR1RD", "not_before": "2026-12-19T08:30:00+00:00"},
-    {"store": "aliexpress", "id": "1005006819943909", "url": "https://www.aliexpress.com/item/1005006819943909.html", "alt": [], "over_cap_ok": true, "sid": "pick-1218x-1005006819943909", "not_before": "2026-12-18T08:30:00+00:00"},
-    {"store": "amazon", "id": "B0CXP78TTW", "url": "https://www.amazon.com/dp/B0CXP78TTW", "alt": [], "over_cap_ok": true, "sid": "pick-1218x-B0CXP78TTW", "not_before": "2026-12-18T10:30:00+00:00"},
-    {"store": "amazon", "id": "B08WFS9448", "url": "https://www.amazon.com/dp/B08WFS9448", "alt": [], "over_cap_ok": true, "sid": "pick-1218x-B08WFS9448", "not_before": "2026-12-18T11:30:00+00:00"},
-    {"store": "amazon", "id": "B0HDB89F7C", "url": "https://www.amazon.com/dp/B0HDB89F7C", "alt": [], "over_cap_ok": true, "sid": "pick-1218x-B0HDB89F7C", "not_before": "2026-12-18T13:30:00+00:00"},
-    {"store": "aliexpress", "id": "1005005136665791", "url": "https://www.aliexpress.com/item/1005005136665791.html", "alt": [], "over_cap_ok": true, "sid": "pick-1218x-1005005136665791", "not_before": "2026-12-18T14:30:00+00:00"},
-    {"store": "aliexpress", "id": "1005004653139060", "url": "https://www.aliexpress.com/item/1005004653139060.html", "alt": [], "over_cap_ok": true, "sid": "pick-1218x-1005004653139060", "not_before": "2026-12-18T16:30:00+00:00", "note_he": "🚗 חובה בכל רכב!"},
-    {"store": "aliexpress", "id": "1005008704548378", "url": "https://www.aliexpress.com/item/1005008704548378.html", "alt": [], "over_cap_ok": true, "sid": "pick-1218x-1005008704548378", "not_before": "2026-12-18T17:30:00+00:00"},
-    {"store": "amazon", "id": "B0GRJQJ61B", "url": "https://www.amazon.com/dp/B0GRJQJ61B", "alt": [], "over_cap_ok": true, "sid": "pick-1218x-B0GRJQJ61B", "not_before": "2026-12-18T19:30:00+00:00"},
-    {"store": "aliexpress", "id": "1005009418411818", "url": "https://www.aliexpress.com/item/1005009418411818.html", "alt": [], "over_cap_ok": true, "sid": "pick-1218x-1005009418411818", "not_before": "2026-12-18T20:30:00+00:00"},
-    {"store": "amazon", "id": "B0D6YZZSXM", "url": "https://www.amazon.com/dp/B0D6YZZSXM", "alt": [], "over_cap_ok": true, "sid": "pick-1219x-B0D6YZZSXM", "not_before": "2026-12-19T06:30:00+00:00"},
-    {"store": "aliexpress", "id": "1005012360000909", "url": "https://www.aliexpress.com/item/1005012360000909.html", "alt": [], "over_cap_ok": true, "sid": "pick-1219-1005012360000909", "not_before": "2026-12-19T10:30:00+00:00"},
-    {"store": "amazon", "id": "B0GS73XX8M", "url": "https://www.amazon.com/dp/B0GS73XX8M", "alt": [], "over_cap_ok": true, "sid": "pick-1218m-B0GS73XX8M", "not_before": "2026-12-18T09:30:00+00:00"},
-    {"store": "aliexpress", "id": "1005008031715143", "url": "https://www.aliexpress.com/item/1005008031715143.html", "alt": [], "over_cap_ok": true, "sid": "pick-1218m-1005008031715143", "not_before": "2026-12-18T12:30:00+00:00"},
-    {"store": "amazon", "id": "B09B4HCTC1", "url": "https://www.amazon.com/dp/B09B4HCTC1", "alt": [], "over_cap_ok": true, "sid": "pick-1217m-B09B4HCTC1", "not_before": "2026-12-17T07:30:00+00:00"},
-    {"store": "aliexpress", "id": "1005009960242702", "url": "https://www.aliexpress.com/item/1005009960242702.html", "alt": [], "over_cap_ok": true, "sid": "pick-1217m-1005009960242702", "not_before": "2026-12-17T11:30:00+00:00"},
-    {"store": "aliexpress", "id": "1005005481357697", "url": "https://www.aliexpress.com/item/1005005481357697.html", "alt": [], "over_cap_ok": true, "sid": "pick-1216m-1005005481357697", "not_before": "2026-12-16T18:30:00+00:00"},
-    {"store": "aliexpress", "id": "1005006363354572", "url": "https://www.aliexpress.com/item/1005006363354572.html", "alt": [], "over_cap_ok": true, "sid": "pick-1216m-1005006363354572", "not_before": "2026-12-16T13:30:00+00:00"},
-    {"store": "amazon", "id": "B0DJ1BLDC4", "url": "https://www.amazon.com/dp/B0DJ1BLDC4", "alt": [], "over_cap_ok": true, "sid": "pick-1217m-B0DJ1BLDC4", "not_before": "2026-12-17T15:30:00+00:00"},
-    {"store": "aliexpress", "id": "1005006995024760", "url": "https://www.aliexpress.com/item/1005006995024760.html", "alt": [], "over_cap_ok": true, "sid": "pick-1217m-1005006995024760", "not_before": "2026-12-17T19:30:00+00:00"},
-    {"store": "aliexpress", "id": "1005007354557673", "url": "https://www.aliexpress.com/item/1005007354557673.html", "alt": [], "over_cap_ok": true, "sid": "pick-1218m-1005007354557673", "not_before": "2026-12-18T15:30:00+00:00"},
-    {"store": "amazon", "id": "B0971NTY4Q", "url": "https://www.amazon.com/dp/B0971NTY4Q", "alt": [], "over_cap_ok": true, "sid": "pick-1216-B0971NTY4Q", "not_before": "2026-12-16T10:30:00+00:00"},
-    {"store": "amazon", "id": "B0C9SS98LM", "url": "https://www.amazon.com/dp/B0C9SS98LM", "alt": [], "over_cap_ok": true, "sid": "pick-1216-B0C9SS98LM", "not_before": "2026-12-16T16:30:00+00:00"},
-    {"store": "amazon", "id": "B08358MTV5", "url": "https://www.amazon.com/dp/B08358MTV5", "alt": [], "over_cap_ok": true, "sid": "pick-1217-B08358MTV5", "not_before": "2026-12-17T08:30:00+00:00"},
-    {"store": "amazon", "id": "B0GHMKCNGZ", "url": "https://www.amazon.com/dp/B0GHMKCNGZ", "alt": [], "over_cap_ok": true, "sid": "pick-1217-B0GHMKCNGZ", "not_before": "2026-12-17T12:30:00+00:00"},
-    {"store": "amazon", "id": "B0B9X3P724", "url": "https://www.amazon.com/dp/B0B9X3P724", "alt": [], "over_cap_ok": true, "sid": "pick-1216-B0B9X3P724", "not_before": "2026-12-16T08:30:00+00:00"},
-    {"store": "amazon", "id": "B0DFVRRGVQ", "url": "https://www.amazon.com/dp/B0DFVRRGVQ", "alt": [], "over_cap_ok": true, "sid": "pick-1216-B0DFVRRGVQ", "not_before": "2026-12-16T14:30:00+00:00"},
+    {
+      "store": "aliexpress",
+      "id": "1005008704548378",
+      "url": "https://www.aliexpress.com/item/1005008704548378.html",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1219r-1005008704548378",
+      "not_before": "2026-12-19T11:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0HFNT3CV4",
+      "url": "https://www.amazon.com/dp/B0HFNT3CV4",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1219x-B0HFNT3CV4",
+      "not_before": "2026-12-19T15:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B07Q5WHSBD",
+      "url": "https://www.amazon.com/dp/B07Q5WHSBD",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1220x-B07Q5WHSBD",
+      "not_before": "2026-12-20T07:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0F34MDJF2",
+      "url": "https://www.amazon.com/dp/B0F34MDJF2",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1222x-B0F34MDJF2",
+      "not_before": "2026-12-22T14:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0FXNMRD9W",
+      "url": "https://www.amazon.com/dp/B0FXNMRD9W",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1219x-B0FXNMRD9W",
+      "not_before": "2026-12-19T13:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0HBCGRHX9",
+      "url": "https://www.amazon.com/dp/B0HBCGRHX9",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1219x-B0HBCGRHX9",
+      "not_before": "2026-12-19T09:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0HL8N82H6",
+      "url": "https://www.amazon.com/dp/B0HL8N82H6",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1219x-B0HL8N82H6",
+      "not_before": "2026-12-19T19:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0FXNWSWQ6",
+      "url": "https://www.amazon.com/dp/B0FXNWSWQ6",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1220x-B0FXNWSWQ6",
+      "not_before": "2026-12-20T09:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0FXNWRWTS",
+      "url": "https://www.amazon.com/dp/B0FXNWRWTS",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1221x-B0FXNWRWTS",
+      "not_before": "2026-12-21T09:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B097S7MYK2",
+      "url": "https://www.amazon.com/dp/B097S7MYK2",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1220x-B097S7MYK2",
+      "not_before": "2026-12-20T12:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0DDTNJD9P",
+      "url": "https://www.amazon.com/dp/B0DDTNJD9P",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1221x-B0DDTNJD9P",
+      "not_before": "2026-12-21T12:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0DX79V91R",
+      "url": "https://www.amazon.com/dp/B0DX79V91R",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1222x-B0DX79V91R",
+      "not_before": "2026-12-22T10:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0HQZD8V3X",
+      "url": "https://www.amazon.com/dp/B0HQZD8V3X",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1218x-B0HQZD8V3X",
+      "not_before": "2026-12-18T07:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005008144807699",
+      "url": "https://www.aliexpress.com/item/1005008144807699.html",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1217x-1005008144807699",
+      "not_before": "2026-12-17T13:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0DDPBTWFN",
+      "url": "https://www.amazon.com/dp/B0DDPBTWFN",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1217x-B0DDPBTWFN",
+      "not_before": "2026-12-17T14:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0H5J27MLN",
+      "url": "https://www.amazon.com/dp/B0H5J27MLN",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1217x-B0H5J27MLN",
+      "not_before": "2026-12-17T16:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005005875379717",
+      "url": "https://www.aliexpress.com/item/1005005875379717.html",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1217x-1005005875379717",
+      "not_before": "2026-12-17T17:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005012535236864",
+      "url": "https://www.aliexpress.com/item/1005012535236864.html",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1217x-1005012535236864",
+      "not_before": "2026-12-17T20:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0DJ68S8QC",
+      "url": "https://www.amazon.com/dp/B0DJ68S8QC",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1218x-B0DJ68S8QC",
+      "not_before": "2026-12-18T05:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0H5CFR1RD",
+      "url": "https://www.amazon.com/dp/B0H5CFR1RD",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1219x-B0H5CFR1RD",
+      "not_before": "2026-12-19T08:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005006819943909",
+      "url": "https://www.aliexpress.com/item/1005006819943909.html",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1218x-1005006819943909",
+      "not_before": "2026-12-18T08:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0CXP78TTW",
+      "url": "https://www.amazon.com/dp/B0CXP78TTW",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1218x-B0CXP78TTW",
+      "not_before": "2026-12-18T10:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B08WFS9448",
+      "url": "https://www.amazon.com/dp/B08WFS9448",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1218x-B08WFS9448",
+      "not_before": "2026-12-18T11:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0HDB89F7C",
+      "url": "https://www.amazon.com/dp/B0HDB89F7C",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1218x-B0HDB89F7C",
+      "not_before": "2026-12-18T13:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005005136665791",
+      "url": "https://www.aliexpress.com/item/1005005136665791.html",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1218x-1005005136665791",
+      "not_before": "2026-12-18T14:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005004653139060",
+      "url": "https://www.aliexpress.com/item/1005004653139060.html",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1218x-1005004653139060",
+      "not_before": "2026-12-18T16:30:00+00:00",
+      "note_he": "🚗 חובה בכל רכב!"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005008704548378",
+      "url": "https://www.aliexpress.com/item/1005008704548378.html",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1218x-1005008704548378",
+      "not_before": "2026-12-18T17:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0GRJQJ61B",
+      "url": "https://www.amazon.com/dp/B0GRJQJ61B",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1218x-B0GRJQJ61B",
+      "not_before": "2026-12-18T19:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005009418411818",
+      "url": "https://www.aliexpress.com/item/1005009418411818.html",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1218x-1005009418411818",
+      "not_before": "2026-12-18T20:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0D6YZZSXM",
+      "url": "https://www.amazon.com/dp/B0D6YZZSXM",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1219x-B0D6YZZSXM",
+      "not_before": "2026-12-19T06:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005012360000909",
+      "url": "https://www.aliexpress.com/item/1005012360000909.html",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1219-1005012360000909",
+      "not_before": "2026-12-19T10:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0GS73XX8M",
+      "url": "https://www.amazon.com/dp/B0GS73XX8M",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1218m-B0GS73XX8M",
+      "not_before": "2026-12-18T09:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005008031715143",
+      "url": "https://www.aliexpress.com/item/1005008031715143.html",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1218m-1005008031715143",
+      "not_before": "2026-12-18T12:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B09B4HCTC1",
+      "url": "https://www.amazon.com/dp/B09B4HCTC1",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1217m-B09B4HCTC1",
+      "not_before": "2026-12-17T07:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005009960242702",
+      "url": "https://www.aliexpress.com/item/1005009960242702.html",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1217m-1005009960242702",
+      "not_before": "2026-12-17T11:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005005481357697",
+      "url": "https://www.aliexpress.com/item/1005005481357697.html",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1216m-1005005481357697",
+      "not_before": "2026-12-16T18:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005006363354572",
+      "url": "https://www.aliexpress.com/item/1005006363354572.html",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1216m-1005006363354572",
+      "not_before": "2026-12-16T13:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0DJ1BLDC4",
+      "url": "https://www.amazon.com/dp/B0DJ1BLDC4",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1217m-B0DJ1BLDC4",
+      "not_before": "2026-12-17T15:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005006995024760",
+      "url": "https://www.aliexpress.com/item/1005006995024760.html",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1217m-1005006995024760",
+      "not_before": "2026-12-17T19:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005007354557673",
+      "url": "https://www.aliexpress.com/item/1005007354557673.html",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1218m-1005007354557673",
+      "not_before": "2026-12-18T15:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0971NTY4Q",
+      "url": "https://www.amazon.com/dp/B0971NTY4Q",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1216-B0971NTY4Q",
+      "not_before": "2026-12-16T10:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0C9SS98LM",
+      "url": "https://www.amazon.com/dp/B0C9SS98LM",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1216-B0C9SS98LM",
+      "not_before": "2026-12-16T16:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B08358MTV5",
+      "url": "https://www.amazon.com/dp/B08358MTV5",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1217-B08358MTV5",
+      "not_before": "2026-12-17T08:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0GHMKCNGZ",
+      "url": "https://www.amazon.com/dp/B0GHMKCNGZ",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1217-B0GHMKCNGZ",
+      "not_before": "2026-12-17T12:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0B9X3P724",
+      "url": "https://www.amazon.com/dp/B0B9X3P724",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1216-B0B9X3P724",
+      "not_before": "2026-12-16T08:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0DFVRRGVQ",
+      "url": "https://www.amazon.com/dp/B0DFVRRGVQ",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1216-B0DFVRRGVQ",
+      "not_before": "2026-12-16T14:30:00+00:00"
+    },
     {
       "store": "amazon_search",
       "id": "COOK WITH COLOR 12 piece mixing bowls with lids",
@@ -5258,12 +5717,150 @@
       "over_cap_ok": true,
       "sid": "pick-ksp-516018"
     },
-    {"store": "amazon", "id": "B0C9MWPKSG", "url": "https://www.amazon.com/dp/B0C9MWPKSG?tag=ilamazondeals-20", "alt": [], "over_cap_ok": true, "sid": "pick-1214-B0C9MWPKSG", "not_before": "2026-12-14T15:30:00+00:00"},
-    {"store": "aliexpress", "id": "1005013003731239", "url": "https://s.click.aliexpress.com/e/_c3xGuy8v", "alt": [], "over_cap_ok": true, "sid": "pick-1214-1005013003731239", "not_before": "2026-12-14T17:30:00+00:00"},
-    {"store": "amazon", "id": "B0BYNYWKC7", "url": "https://www.amazon.com/dp/B0BYNYWKC7?tag=ilamazondeals-20", "alt": [], "over_cap_ok": true, "sid": "pick-1214-B0BYNYWKC7", "not_before": "2026-12-15T08:30:00+00:00"},
-    {"store": "amazon", "id": "B0G26JBFNH", "url": "https://www.amazon.com/dp/B0G26JBFNH?tag=ilamazondeals-20", "alt": [], "over_cap_ok": true, "sid": "pick-1214-B0G26JBFNH", "not_before": "2026-12-15T10:00:00+00:00"},
-    {"store": "amazon", "id": "B0FR1G7446", "url": "https://www.amazon.com/dp/B0FR1G7446?tag=ilamazondeals-20", "alt": [], "over_cap_ok": true, "sid": "pick-1214-B0FR1G7446", "not_before": "2026-12-15T12:30:00+00:00"},
-    {"store": "aliexpress", "id": "1005013146710368", "url": "https://s.click.aliexpress.com/e/_c3dkc6qV", "alt": [], "over_cap_ok": true, "sid": "pick-1214-1005013146710368", "not_before": "2026-12-15T14:30:00+00:00"}
+    {
+      "store": "amazon",
+      "id": "B0C9MWPKSG",
+      "url": "https://www.amazon.com/dp/B0C9MWPKSG?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1214-B0C9MWPKSG",
+      "not_before": "2026-12-14T15:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005013003731239",
+      "url": "https://s.click.aliexpress.com/e/_c3xGuy8v",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1214-1005013003731239",
+      "not_before": "2026-12-14T17:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0BYNYWKC7",
+      "url": "https://www.amazon.com/dp/B0BYNYWKC7?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1214-B0BYNYWKC7",
+      "not_before": "2026-12-15T08:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0G26JBFNH",
+      "url": "https://www.amazon.com/dp/B0G26JBFNH?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1214-B0G26JBFNH",
+      "not_before": "2026-12-15T10:00:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0FR1G7446",
+      "url": "https://www.amazon.com/dp/B0FR1G7446?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1214-B0FR1G7446",
+      "not_before": "2026-12-15T12:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005013146710368",
+      "url": "https://s.click.aliexpress.com/e/_c3dkc6qV",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1214-1005013146710368",
+      "not_before": "2026-12-15T14:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0HBQ3K927",
+      "url": "https://www.amazon.com/dp/B0HBQ3K927?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": false,
+      "sid": "pick-1222-B0HBQ3K927",
+      "not_before": "2026-12-22T16:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005013479947620",
+      "url": "https://s.click.aliexpress.com/e/_c3kpdotc",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1222-1005013479947620",
+      "not_before": "2026-12-22T18:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0FDGD6KH2",
+      "url": "https://www.amazon.com/dp/B0FDGD6KH2?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": false,
+      "sid": "pick-1222-B0FDGD6KH2",
+      "not_before": "2026-12-23T06:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B09ZKKT15J",
+      "url": "https://www.amazon.com/dp/B09ZKKT15J?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": false,
+      "sid": "pick-1222-B09ZKKT15J",
+      "not_before": "2026-12-23T08:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0GWKRH4VZ",
+      "url": "https://www.amazon.com/dp/B0GWKRH4VZ?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": false,
+      "sid": "pick-1222-B0GWKRH4VZ",
+      "not_before": "2026-12-23T11:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005012364396679",
+      "url": "https://s.click.aliexpress.com/e/_c3wMY2WQ",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1222-1005012364396679",
+      "not_before": "2026-12-23T14:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B01G3LZ08G",
+      "url": "https://www.amazon.com/dp/B01G3LZ08G?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": false,
+      "sid": "pick-1222-B01G3LZ08G",
+      "not_before": "2026-12-23T17:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B07VP35GRR",
+      "url": "https://www.amazon.com/dp/B07VP35GRR?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": false,
+      "sid": "pick-1222-B07VP35GRR",
+      "not_before": "2026-12-24T07:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0DH9PW1PB",
+      "url": "https://www.amazon.com/dp/B0DH9PW1PB?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": false,
+      "sid": "pick-1222-B0DH9PW1PB",
+      "not_before": "2026-12-24T10:30:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0H79CHW36",
+      "url": "https://www.amazon.com/dp/B0H79CHW36?tag=ilamazondeals-20",
+      "alt": [],
+      "over_cap_ok": false,
+      "sid": "pick-1222-B0H79CHW36",
+      "not_before": "2026-12-24T13:30:00+00:00"
+    }
   ],
   "giftbox_alternate": true,
   "giftbox_secs_per_item": 2.2,
@@ -5315,7 +5912,18 @@
   "focus_extra": [
     {
       "name": "Brand fashion",
-      "hours": [8, 9, 11, 13, 14, 15, 17, 18, 20, 22],
+      "hours": [
+        8,
+        9,
+        11,
+        13,
+        14,
+        15,
+        17,
+        18,
+        20,
+        22
+      ],
       "repost_days": 7,
       "queries_per_run": 3,
       "queries": [
@@ -5744,7 +6352,114 @@
   ],
   "caption_style": "short",
   "clothing_regex": "\\b(jacket|coat|parka|vest|hoodie|sweatshirt|sweater|cardigan|t-?shirts?|tee|shirt|blouse|tank top|crop top|fleece jacket|fleece|pullover|polo|dress|skirt|jeans|pants|trousers|leggings|joggers|shorts|pajamas?|pyjamas?|robe|bra|underwear|panties|boxers?|briefs|lingerie|socks|swimsuit|bikini|jumpsuit|romper|outfit|clothing|apparel)\\b",
-  "clothing_brands": ["adidas", "amazon essentials", "arc'teryx", "armani", "asics", "athleta", "bali", "billabong", "boss", "brooks", "calvin klein", "carhartt", "casio", "champion", "cole haan", "columbia", "converse", "crocs", "dickies", "diesel", "dkny", "dr. martens", "eddie bauer", "ellesse", "fila", "fossil", "fruit of the loom", "g-star", "gap", "gildan", "goodthreads", "guess", "hanes", "helly hansen", "herschel", "hoka", "hugo boss", "jack & jones", "jockey", "kappa", "kate spade", "l.l.bean", "lacoste", "lee jeans", "levi", "lucky brand", "lululemon", "maidenform", "marmot", "michael kors", "nautica", "new balance", "nike", "north face", "oakley", "old navy", "patagonia", "pendleton", "polo", "puma", "quiksilver", "ralph lauren", "ray-ban", "reebok", "saucony", "skechers", "spanx", "speedo", "superdry", "the drop", "the north face", "timberland", "tommy", "tommy hilfiger", "ugg", "under armour", "vans", "wacoal", "woolrich", "wrangler", "true religion", "silver jeans", "american eagle", "abercrombie", "hollister", "banana republic", "j.crew", "madewell", "free people", "steve madden", "sam edelman", "clarks", "ecco", "merrell", "keen", "sorel", "birkenstock", "salomon", "mizuno", "jordan", "van heusen", "izod", "perry ellis", "dockers", "kenneth cole", "dr martens"],
+  "clothing_brands": [
+    "adidas",
+    "amazon essentials",
+    "arc'teryx",
+    "armani",
+    "asics",
+    "athleta",
+    "bali",
+    "billabong",
+    "boss",
+    "brooks",
+    "calvin klein",
+    "carhartt",
+    "casio",
+    "champion",
+    "cole haan",
+    "columbia",
+    "converse",
+    "crocs",
+    "dickies",
+    "diesel",
+    "dkny",
+    "dr. martens",
+    "eddie bauer",
+    "ellesse",
+    "fila",
+    "fossil",
+    "fruit of the loom",
+    "g-star",
+    "gap",
+    "gildan",
+    "goodthreads",
+    "guess",
+    "hanes",
+    "helly hansen",
+    "herschel",
+    "hoka",
+    "hugo boss",
+    "jack & jones",
+    "jockey",
+    "kappa",
+    "kate spade",
+    "l.l.bean",
+    "lacoste",
+    "lee jeans",
+    "levi",
+    "lucky brand",
+    "lululemon",
+    "maidenform",
+    "marmot",
+    "michael kors",
+    "nautica",
+    "new balance",
+    "nike",
+    "north face",
+    "oakley",
+    "old navy",
+    "patagonia",
+    "pendleton",
+    "polo",
+    "puma",
+    "quiksilver",
+    "ralph lauren",
+    "ray-ban",
+    "reebok",
+    "saucony",
+    "skechers",
+    "spanx",
+    "speedo",
+    "superdry",
+    "the drop",
+    "the north face",
+    "timberland",
+    "tommy",
+    "tommy hilfiger",
+    "ugg",
+    "under armour",
+    "vans",
+    "wacoal",
+    "woolrich",
+    "wrangler",
+    "true religion",
+    "silver jeans",
+    "american eagle",
+    "abercrombie",
+    "hollister",
+    "banana republic",
+    "j.crew",
+    "madewell",
+    "free people",
+    "steve madden",
+    "sam edelman",
+    "clarks",
+    "ecco",
+    "merrell",
+    "keen",
+    "sorel",
+    "birkenstock",
+    "salomon",
+    "mizuno",
+    "jordan",
+    "van heusen",
+    "izod",
+    "perry ellis",
+    "dockers",
+    "kenneth cole",
+    "dr martens"
+  ],
   "ali_only_block": "\\b(cream|serum|lotion|ointment|balm|gel|patch(es)?|plaster|essence|essential oil|whitening|anti[- ]?aging|wrinkle|acne|slime|putty|earrings?|necklaces?|bracelets?|jewelry|jewellery|rings? set|hair (gem|jewel)|wig|eyelash|nail (art|sticker|polish)|tattoo|sticker|solution|detergent|cleaning liquid|for [a-z]+ (series|models?)|all series)\\b",
   "pause_until": "2026-12-05T15:30:00+00:00",
   "ali_less_often": {
@@ -5886,14 +6601,143 @@
     ]
   },
   "finder_on": false,
-  "manual_reply": {"chat_id": "6464359626", "send": false, "intro_he": "🧥 היי! הנה 4 מעילי Columbia לגברים בסגנונות שונים, כולם עם משלוח חינם:", "items": [{"asin": "B0FB2ZRLZJ", "note_he": "פליז רך וחם, הכי פופולרי (מעל 53 אלף ביקורות)"}, {"asin": "B0FYHTD33N", "note_he": "מעיל גשם עמיד למים, 40% הנחה"}, {"asin": "B0FYHZQTWW", "note_he": "מעיל סופטשל חוסם רוח, 40% הנחה"}, {"asin": "B0CLR6M7G9", "note_he": "מעיל מבודד וחם לחורף"}], "outro_he": "🙏 רוצה מידה או צבע מסוים? כתוב לנו כאן ונעזור.\n\nועוד דילים כל יום בערוץ: t.me/ilamazondeals"},
+  "manual_reply": {
+    "chat_id": "6464359626",
+    "send": false,
+    "intro_he": "🧥 היי! הנה 4 מעילי Columbia לגברים בסגנונות שונים, כולם עם משלוח חינם:",
+    "items": [
+      {
+        "asin": "B0FB2ZRLZJ",
+        "note_he": "פליז רך וחם, הכי פופולרי (מעל 53 אלף ביקורות)"
+      },
+      {
+        "asin": "B0FYHTD33N",
+        "note_he": "מעיל גשם עמיד למים, 40% הנחה"
+      },
+      {
+        "asin": "B0FYHZQTWW",
+        "note_he": "מעיל סופטשל חוסם רוח, 40% הנחה"
+      },
+      {
+        "asin": "B0CLR6M7G9",
+        "note_he": "מעיל מבודד וחם לחורף"
+      }
+    ],
+    "outro_he": "🙏 רוצה מידה או צבע מסוים? כתוב לנו כאן ונעזור.\n\nועוד דילים כל יום בערוץ: t.me/ilamazondeals"
+  },
   "manual_groups": [
-    {"sid": "mgroup-1217-menskin", "name": "Men's skin care", "emoji": "🧴", "title_he": "טיפוח לגברים במחירים מעולים", "sub_he": "ערכות טיפוח לפנים ומדבקות לפצעונים. גם רעיון מעולה למתנה:", "asins": ["B097S7MYK2", "B0DDTNJD9P", "B0DX79V91R"], "names_he": {"B097S7MYK2": "Viking Revolution ערכת טיפוח פנים לגברים, 4 מוצרים", "B0DDTNJD9P": "ערכת טיפוח ולחות לפנים לגברים, מתאימה לכל סוגי העור", "B0DX79V91R": "מדבקות לפצעונים עם ניאצינמיד 5%, 134 יח׳ ב-3 גדלים"}, "not_before": "2026-12-18T18:30:00+00:00"},
-    {"sid": "mgroup-1216-brunomarc", "name": "Bruno Marc men's shoes", "emoji": "👞", "title_he": "Bruno Marc לגברים: סטייל לכל אחד", "sub_he": "סניקרס אלגנטיות, קז׳ואל ואוקספורד, עד 29% הנחה. בחרו את שלכם:", "asins": ["B0FD38JFPX", "B0CQ24M2VN", "B0D4Y9BRZ2", "B0DZBJ3CDW"], "names_he": {"B0FD38JFPX": "Bruno Marc סניקרס אלגנטיות KnitFlex Breeze", "B0CQ24M2VN": "Bruno Marc נעלי אוקספורד סניקרס KnitFlex מבד רשת", "B0D4Y9BRZ2": "Bruno Marc סניקרס אלגנטיות עם סוליית פלטפורמה", "B0DZBJ3CDW": "Bruno Marc סניקרס קז׳ואל עם סוליה נגד החלקה"}, "not_before": "2026-12-16T19:00:00+00:00"},
-    {"sid": "mgroup-1216-watches", "name": "Smartwatches", "emoji": "⌚", "title_he": "שעונים חכמים במחירים טובים", "sub_he": "Google, Xiaomi ו-HAYLOU. בחרו את שלכם:", "ali_ids": ["1005011887333754", "1005011947215122", "1005010470633671"], "names_he": {"1005011887333754": "Google Pixel Watch (דור ראשון) עם Fitbit, LTE", "1005011947215122": "Xiaomi Mi Band 11 גרסה גלובלית, מסך AMOLED 1.72 אינץ׳", "1005010470633671": "HAYLOU Solar Lite 2 שעון חכם, מסך AMOLED ושיחות"}, "not_before": "2026-12-17T18:30:00+00:00"},
-    {"sid": "mgroup-1215-karl-men", "name": "Karl Lagerfeld men", "emoji": "🖤", "title_he": "Karl Lagerfeld לגברים, עד 61% הנחה", "sub_he": "סניקרס, טי שירט וג׳קט בומבר. בחרו את שלכם:", "asins": ["B0GRJNG8PD", "B094S5TXLL", "B0HHBXZHNR"], "names_he": {"B0GRJNG8PD": "Karl Lagerfeld סניקרס Galvian לגברים", "B094S5TXLL": "Karl Lagerfeld טי שירט Kocktail Karl לגברים", "B0HHBXZHNR": "Karl Lagerfeld ג׳קט בומבר בטקסטורה לגברים"}, "not_before": "2026-12-15T17:00:00+00:00"},
-    {"sid": "mgroup-1215-sale-fashion", "name": "Limited time sale: fashion", "emoji": "🔥", "title_he": "מבצע גדול לזמן מוגבל: ביגוד והנעלה", "sub_he": "עד 47% הנחה על Columbia, Under Armour ועוד. בחרו את שלכם:", "asins": ["B0CLQY7B6D", "B0FXMXGRNK", "B0D53WJ81G"], "names_he": {"B0CLQY7B6D": "Columbia ג׳קט סופטשל לגברים", "B0FXMXGRNK": "Under Armour נעלי כדורסל Lockdown 8", "B0D53WJ81G": "WHITIN נעלי ברפוט גבוהות לגברים, חרטום רחב"}, "not_before": "2026-12-15T16:30:00+00:00"},
-    {"sid": "mgroup-1215-sale-home", "name": "Limited time sale: home", "emoji": "🔥", "title_he": "מבצע גדול לזמן מוגבל: לבית ולמשרד", "sub_he": "עד 40% הנחה, רק לזמן מוגבל. בחרו את שלכם:", "asins": ["B09WGGXY3H", "B09K3FWMPL", "B0DLK3G2Y1", "B0GD6R7CFJ"], "names_he": {"B09WGGXY3H": "בקבוק HydroJug Sport תרמי, 1.2 ליטר", "B09K3FWMPL": "InnoView מסך נייד 15.6 אינץ׳ Full HD", "B0DLK3G2Y1": "Empune סט קרשי חיתוך מבמבוק (3+1)", "B0GD6R7CFJ": "BIODANCE מדבקות הידרוג׳ל לעיניים עם קולגן (60 יח׳)"}, "not_before": "2026-12-15T18:30:00+00:00"},
+    {
+      "sid": "mgroup-1217-menskin",
+      "name": "Men's skin care",
+      "emoji": "🧴",
+      "title_he": "טיפוח לגברים במחירים מעולים",
+      "sub_he": "ערכות טיפוח לפנים ומדבקות לפצעונים. גם רעיון מעולה למתנה:",
+      "asins": [
+        "B097S7MYK2",
+        "B0DDTNJD9P",
+        "B0DX79V91R"
+      ],
+      "names_he": {
+        "B097S7MYK2": "Viking Revolution ערכת טיפוח פנים לגברים, 4 מוצרים",
+        "B0DDTNJD9P": "ערכת טיפוח ולחות לפנים לגברים, מתאימה לכל סוגי העור",
+        "B0DX79V91R": "מדבקות לפצעונים עם ניאצינמיד 5%, 134 יח׳ ב-3 גדלים"
+      },
+      "not_before": "2026-12-18T18:30:00+00:00"
+    },
+    {
+      "sid": "mgroup-1216-brunomarc",
+      "name": "Bruno Marc men's shoes",
+      "emoji": "👞",
+      "title_he": "Bruno Marc לגברים: סטייל לכל אחד",
+      "sub_he": "סניקרס אלגנטיות, קז׳ואל ואוקספורד, עד 29% הנחה. בחרו את שלכם:",
+      "asins": [
+        "B0FD38JFPX",
+        "B0CQ24M2VN",
+        "B0D4Y9BRZ2",
+        "B0DZBJ3CDW"
+      ],
+      "names_he": {
+        "B0FD38JFPX": "Bruno Marc סניקרס אלגנטיות KnitFlex Breeze",
+        "B0CQ24M2VN": "Bruno Marc נעלי אוקספורד סניקרס KnitFlex מבד רשת",
+        "B0D4Y9BRZ2": "Bruno Marc סניקרס אלגנטיות עם סוליית פלטפורמה",
+        "B0DZBJ3CDW": "Bruno Marc סניקרס קז׳ואל עם סוליה נגד החלקה"
+      },
+      "not_before": "2026-12-16T19:00:00+00:00"
+    },
+    {
+      "sid": "mgroup-1216-watches",
+      "name": "Smartwatches",
+      "emoji": "⌚",
+      "title_he": "שעונים חכמים במחירים טובים",
+      "sub_he": "Google, Xiaomi ו-HAYLOU. בחרו את שלכם:",
+      "ali_ids": [
+        "1005011887333754",
+        "1005011947215122",
+        "1005010470633671"
+      ],
+      "names_he": {
+        "1005011887333754": "Google Pixel Watch (דור ראשון) עם Fitbit, LTE",
+        "1005011947215122": "Xiaomi Mi Band 11 גרסה גלובלית, מסך AMOLED 1.72 אינץ׳",
+        "1005010470633671": "HAYLOU Solar Lite 2 שעון חכם, מסך AMOLED ושיחות"
+      },
+      "not_before": "2026-12-17T18:30:00+00:00"
+    },
+    {
+      "sid": "mgroup-1215-karl-men",
+      "name": "Karl Lagerfeld men",
+      "emoji": "🖤",
+      "title_he": "Karl Lagerfeld לגברים, עד 61% הנחה",
+      "sub_he": "סניקרס, טי שירט וג׳קט בומבר. בחרו את שלכם:",
+      "asins": [
+        "B0GRJNG8PD",
+        "B094S5TXLL",
+        "B0HHBXZHNR"
+      ],
+      "names_he": {
+        "B0GRJNG8PD": "Karl Lagerfeld סניקרס Galvian לגברים",
+        "B094S5TXLL": "Karl Lagerfeld טי שירט Kocktail Karl לגברים",
+        "B0HHBXZHNR": "Karl Lagerfeld ג׳קט בומבר בטקסטורה לגברים"
+      },
+      "not_before": "2026-12-15T17:00:00+00:00"
+    },
+    {
+      "sid": "mgroup-1215-sale-fashion",
+      "name": "Limited time sale: fashion",
+      "emoji": "🔥",
+      "title_he": "מבצע גדול לזמן מוגבל: ביגוד והנעלה",
+      "sub_he": "עד 47% הנחה על Columbia, Under Armour ועוד. בחרו את שלכם:",
+      "asins": [
+        "B0CLQY7B6D",
+        "B0FXMXGRNK",
+        "B0D53WJ81G"
+      ],
+      "names_he": {
+        "B0CLQY7B6D": "Columbia ג׳קט סופטשל לגברים",
+        "B0FXMXGRNK": "Under Armour נעלי כדורסל Lockdown 8",
+        "B0D53WJ81G": "WHITIN נעלי ברפוט גבוהות לגברים, חרטום רחב"
+      },
+      "not_before": "2026-12-15T16:30:00+00:00"
+    },
+    {
+      "sid": "mgroup-1215-sale-home",
+      "name": "Limited time sale: home",
+      "emoji": "🔥",
+      "title_he": "מבצע גדול לזמן מוגבל: לבית ולמשרד",
+      "sub_he": "עד 40% הנחה, רק לזמן מוגבל. בחרו את שלכם:",
+      "asins": [
+        "B09WGGXY3H",
+        "B09K3FWMPL",
+        "B0DLK3G2Y1",
+        "B0GD6R7CFJ"
+      ],
+      "names_he": {
+        "B09WGGXY3H": "בקבוק HydroJug Sport תרמי, 1.2 ליטר",
+        "B09K3FWMPL": "InnoView מסך נייד 15.6 אינץ׳ Full HD",
+        "B0DLK3G2Y1": "Empune סט קרשי חיתוך מבמבוק (3+1)",
+        "B0GD6R7CFJ": "BIODANCE מדבקות הידרוג׳ל לעיניים עם קולגן (60 יח׳)"
+      },
+      "not_before": "2026-12-15T18:30:00+00:00"
+    },
     {
       "sid": "mgroup-1207-watches",
       "name": "Watches",
@@ -6096,8 +6940,50 @@
       "footer_he": "🚚 משלוח לארץ, העלות לפי האתר",
       "not_before": "2026-12-15T11:00:00+00:00"
     },
-    {"sid": "mgroup-1214-animal-print", "name": "Animal print home", "emoji": "🐆", "title_he": "טרנד האנימל פרינט מגיע הביתה", "sub_he": "לאופרד וזברה לסלון, לחדר השינה ולשולחן. בחרו את שלכם:", "asins": ["B0FMRD4GSK", "B0FH6HYPL7", "B075WM9F47", "B0D1CFG15S", "B0FXYGCYK6"], "names_he": {"B0FMRD4GSK": "שמיכת פליז רכה בהדפס לאופרד (127x152 ס״מ)", "B0FH6HYPL7": "זוג ציפיות לכרית נוי בהדפס צ׳יטה", "B075WM9F47": "שטיח זברה שחור לבן (76x109 ס״מ)", "B0D1CFG15S": "טפט מדבקה בהדפס לאופרד, עמיד במים", "B0FXYGCYK6": "כוס HydroJug עם קש בהדפס לאופרד חום"}, "not_before": "2026-12-15T09:00:00+00:00"},
-    {"sid": "mgroup-1214-women-boots", "name": "Women's winter boots", "emoji": "👢", "title_he": "מגפיים ומגפונים לחורף, עד 36% הנחה", "sub_he": "מגפונים, מגפי ברך ומגפי אופנוען. בחרו את שלכם:", "asins": ["B097SYS21S", "B01G990SNE", "B098FZQX39", "B0CMJWFJ1K", "B0DWSZ35BG"], "names_he": {"B097SYS21S": "DREAM PAIRS מגפוני צ׳לסי", "B01G990SNE": "DREAM PAIRS מגפי ברך רכים לחורף", "B098FZQX39": "GLOBALWIN מגפי אופנוען עם אבזמים", "B0CMJWFJ1K": "CUSHIONAIRE מגפוני עקב קטן עם חרטום מחודד", "B0DWSZ35BG": "DREAM PAIRS מגפי רכיבה גבוהים עם עקב רחב"}, "not_before": "2026-12-15T13:00:00+00:00"}
+    {
+      "sid": "mgroup-1214-animal-print",
+      "name": "Animal print home",
+      "emoji": "🐆",
+      "title_he": "טרנד האנימל פרינט מגיע הביתה",
+      "sub_he": "לאופרד וזברה לסלון, לחדר השינה ולשולחן. בחרו את שלכם:",
+      "asins": [
+        "B0FMRD4GSK",
+        "B0FH6HYPL7",
+        "B075WM9F47",
+        "B0D1CFG15S",
+        "B0FXYGCYK6"
+      ],
+      "names_he": {
+        "B0FMRD4GSK": "שמיכת פליז רכה בהדפס לאופרד (127x152 ס״מ)",
+        "B0FH6HYPL7": "זוג ציפיות לכרית נוי בהדפס צ׳יטה",
+        "B075WM9F47": "שטיח זברה שחור לבן (76x109 ס״מ)",
+        "B0D1CFG15S": "טפט מדבקה בהדפס לאופרד, עמיד במים",
+        "B0FXYGCYK6": "כוס HydroJug עם קש בהדפס לאופרד חום"
+      },
+      "not_before": "2026-12-15T09:00:00+00:00"
+    },
+    {
+      "sid": "mgroup-1214-women-boots",
+      "name": "Women's winter boots",
+      "emoji": "👢",
+      "title_he": "מגפיים ומגפונים לחורף, עד 36% הנחה",
+      "sub_he": "מגפונים, מגפי ברך ומגפי אופנוען. בחרו את שלכם:",
+      "asins": [
+        "B097SYS21S",
+        "B01G990SNE",
+        "B098FZQX39",
+        "B0CMJWFJ1K",
+        "B0DWSZ35BG"
+      ],
+      "names_he": {
+        "B097SYS21S": "DREAM PAIRS מגפוני צ׳לסי",
+        "B01G990SNE": "DREAM PAIRS מגפי ברך רכים לחורף",
+        "B098FZQX39": "GLOBALWIN מגפי אופנוען עם אבזמים",
+        "B0CMJWFJ1K": "CUSHIONAIRE מגפוני עקב קטן עם חרטום מחודד",
+        "B0DWSZ35BG": "DREAM PAIRS מגפי רכיבה גבוהים עם עקב רחב"
+      },
+      "not_before": "2026-12-15T13:00:00+00:00"
+    }
   ],
   "boost": {
     "from": "2026-12-08T17:15:00+00:00",
@@ -6221,16 +7107,90 @@
       "ובערוץ כל יום: עשרות דילים מאמזון, אליאקספרס ו-KSP 👇"
     ]
   },
-  "manual_dm": {"chat_id": "6464359626", "name": "mig guy", "send": false, "text": "היי! 🙏 רק כדי להבהיר, זה בוט חיפוש ולא צ׳אט AI, אז התשובות לא תמיד מגיעות מיד.\nאנחנו כל הזמן מחפשים את הדילים הכי שווים שנשלחים לישראל, ובודקים שיש משלוח חינם, מחירים אמיתיים ודירוגים טובים.\nאפשר כמובן לחפש לבד, אנחנו פשוט מנסים לחסוך לך את הזמן 😊\nכל הדילים של Columbia מרוכזים כאן באתר שלנו: https://israelideals.com/b/columbia/"},
+  "manual_dm": {
+    "chat_id": "6464359626",
+    "name": "mig guy",
+    "send": false,
+    "text": "היי! 🙏 רק כדי להבהיר, זה בוט חיפוש ולא צ׳אט AI, אז התשובות לא תמיד מגיעות מיד.\nאנחנו כל הזמן מחפשים את הדילים הכי שווים שנשלחים לישראל, ובודקים שיש משלוח חינם, מחירים אמיתיים ודירוגים טובים.\nאפשר כמובן לחפש לבד, אנחנו פשוט מנסים לחסוך לך את הזמן 😊\nכל הדילים של Columbia מרוכזים כאן באתר שלנו: https://israelideals.com/b/columbia/"
+  },
   "boosts": [],
   "campaigns": [
-    {"sid": "camp-lovinpet", "asin": "lovinpet", "link": "", "hours": [16], "every_days": 3, "from": "2026-12-16T00:00:00+00:00", "until": "2027-01-09", "video": true, "items": [{"asin": "B0GV33HP5T", "link": "https://www.amazon.com/dp/B0GV33HP5T?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.H6JFZET21K1W&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.H6JFZET21K1W_1797427174499", "name_he": "👕 סט פיג׳מה ארוך, חולצה ומכנסיים (הרבה צבעים והדפסים)"}, {"asin": "B0GC663T1C", "link": "https://www.amazon.com/dp/B0GC663T1C?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.H6JFZET21K1W&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.H6JFZET21K1W_1797427174500", "name_he": "🦖 סט פיג׳מה ארוך עם הדפס דינוזאורים וכיסים"}, {"asin": "B0GV39P35N", "link": "https://www.amazon.com/dp/B0GV39P35N?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.H6JFZET21K1W&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.H6JFZET21K1W_1797427174501", "name_he": "🧡 סט פיג׳מה Dog Mom עם הדפס דינוזאורים, שוליים כתומים"}, {"asin": "B0GV2X76B2", "link": "https://www.amazon.com/dp/B0GV2X76B2?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.H6JFZET21K1W&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.H6JFZET21K1W_1797427174502", "name_he": "💙 סט פיג׳מה Dog Mom עם הדפס דינוזאורים, שוליים כחולים"}], "sets": [[0, 1, 2, 3], [0], [1], [2]], "set_captions": [["😍 <b>סטים של פיג׳מות סופר חמודות לנשים!</b>", "רכות, נעימות ומושלמות לערבי החורף בבית. רק {min_price} לסט!", "", "{items}", "🇮🇱 משלוח חינם"], ["😍 <b>פיג׳מה סופר חמודה לחורף!</b>", "רכה ונעימה לערבים בבית, רק {min_price} לסט", "", "{items}", "🇮🇱 משלוח חינם"]]},
+    {
+      "sid": "camp-lovinpet",
+      "asin": "lovinpet",
+      "link": "",
+      "hours": [
+        16
+      ],
+      "every_days": 3,
+      "from": "2026-12-16T00:00:00+00:00",
+      "until": "2027-01-09",
+      "video": true,
+      "items": [
+        {
+          "asin": "B0GV33HP5T",
+          "link": "https://www.amazon.com/dp/B0GV33HP5T?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.H6JFZET21K1W&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.H6JFZET21K1W_1797427174499",
+          "name_he": "👕 סט פיג׳מה ארוך, חולצה ומכנסיים (הרבה צבעים והדפסים)"
+        },
+        {
+          "asin": "B0GC663T1C",
+          "link": "https://www.amazon.com/dp/B0GC663T1C?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.H6JFZET21K1W&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.H6JFZET21K1W_1797427174500",
+          "name_he": "🦖 סט פיג׳מה ארוך עם הדפס דינוזאורים וכיסים"
+        },
+        {
+          "asin": "B0GV39P35N",
+          "link": "https://www.amazon.com/dp/B0GV39P35N?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.H6JFZET21K1W&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.H6JFZET21K1W_1797427174501",
+          "name_he": "🧡 סט פיג׳מה Dog Mom עם הדפס דינוזאורים, שוליים כתומים"
+        },
+        {
+          "asin": "B0GV2X76B2",
+          "link": "https://www.amazon.com/dp/B0GV2X76B2?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.H6JFZET21K1W&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.H6JFZET21K1W_1797427174502",
+          "name_he": "💙 סט פיג׳מה Dog Mom עם הדפס דינוזאורים, שוליים כחולים"
+        }
+      ],
+      "sets": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "set_captions": [
+        [
+          "😍 <b>סטים של פיג׳מות סופר חמודות לנשים!</b>",
+          "רכות, נעימות ומושלמות לערבי החורף בבית. רק {min_price} לסט!",
+          "",
+          "{items}",
+          "🇮🇱 משלוח חינם"
+        ],
+        [
+          "😍 <b>פיג׳מה סופר חמודה לחורף!</b>",
+          "רכה ונעימה לערבים בבית, רק {min_price} לסט",
+          "",
+          "{items}",
+          "🇮🇱 משלוח חינם"
+        ]
+      ]
+    },
     {
       "sid": "camp-B0FXMZBGH5",
       "asin": "B0FXMZBGH5",
       "link": "https://www.amazon.com/dp/B0FXMZBGH5?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2981PJ27P99O4&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2981PJ27P99O4_1797093510484",
-      "hours": [17],
-      "every_days": 2, "from": "2026-12-18T00:00:00+00:00",
+      "hours": [
+        17
+      ],
+      "every_days": 2,
+      "from": "2026-12-18T00:00:00+00:00",
       "until": "2027-01-06",
       "photos": 3,
       "caption_he": [
@@ -6257,7 +7217,9 @@
       "sid": "camp-B0DYF4ZKDH",
       "asin": "B0DYF4ZKDH",
       "link": "https://www.amazon.com/dp/B0DYF4ZKDH?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.3NQTMU7B0GYHO&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.3NQTMU7B0GYHO_1797093349417",
-      "hours": [19],
+      "hours": [
+        19
+      ],
       "from": "2026-12-12T17:21:36+00:00",
       "until": "2027-01-06",
       "photos": 2,
@@ -6312,7 +7274,9 @@
       "sid": "camp-ototo",
       "asin": "ototo",
       "link": "",
-      "hours": [10],
+      "hours": [
+        10
+      ],
       "from": "2026-12-13T08:08:35+00:00",
       "until": "2027-01-09",
       "items": [
@@ -6393,7 +7357,10 @@
       "sid": "camp-qrooper",
       "asin": "qrooper",
       "link": "",
-      "every_days": 3, "hours": [9],
+      "every_days": 3,
+      "hours": [
+        9
+      ],
       "from": "2026-12-13T08:20:05+00:00",
       "until": "2027-01-31",
       "video": true,
@@ -6429,8 +7396,11 @@
       "sid": "camp-B09TG8QP2Z",
       "asin": "B09TG8QP2Z",
       "link": "https://www.amazon.com/dp/B09TG8QP2Z?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2LVSBJLA1UI5V&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2LVSBJLA1UI5V_1797148454988",
-      "hours": [22],
-      "every_days": 2, "from": "2026-12-20T00:00:00+00:00",
+      "hours": [
+        22
+      ],
+      "every_days": 2,
+      "from": "2026-12-20T00:00:00+00:00",
       "until": "2027-04-04",
       "photos": 2,
       "caption_he": [
@@ -6453,7 +7423,8 @@
       "hours": [
         18
       ],
-      "every_days": 2, "from": "2026-12-17T00:00:00+00:00",
+      "every_days": 2,
+      "from": "2026-12-17T00:00:00+00:00",
       "until": "2027-01-31",
       "photos": 2,
       "caption_he": [
@@ -6499,7 +7470,8 @@
       "hours": [
         11
       ],
-      "every_days": 2, "from": "2026-12-17T00:00:00+00:00",
+      "every_days": 2,
+      "from": "2026-12-17T00:00:00+00:00",
       "until": "2027-12-08",
       "photos": 2,
       "caption_he": [
@@ -6522,7 +7494,8 @@
       "hours": [
         15
       ],
-      "every_days": 2, "from": "2026-12-17T00:00:00+00:00",
+      "every_days": 2,
+      "from": "2026-12-17T00:00:00+00:00",
       "until": "2027-01-07",
       "photos": 2,
       "caption_he": [
@@ -6568,7 +7541,8 @@
       "hours": [
         16
       ],
-      "every_days": 2, "from": "2026-12-18T00:00:00+00:00",
+      "every_days": 2,
+      "from": "2026-12-18T00:00:00+00:00",
       "until": "2027-03-31",
       "photos": 2,
       "caption_he": [
@@ -6584,13 +7558,194 @@
         ]
       ]
     },
-    {"sid": "camp-B0H4GM6BHM", "asin": "B0H4GM6BHM", "link": "https://www.amazon.com/dp/B0H4GM6BHM?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.16ERCHHVIO9FM&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.16ERCHHVIO9FM_1797284500000", "hours": [20], "every_days": 2, "from": "2026-12-15T00:00:00+00:00", "until": "2027-01-07", "photos": 2, "caption_he": [["🛋️ <b>סט פיג׳מה ולאונג׳ רך לנשים</b>", "Ekouaer סט סריג ריב עם שרוול ארוך ומכנס ארוך, נעים ומחמיא לבית, לשינה ולסופ״ש. במגוון צבעים ומידות", "", "{price}", "⭐ 4.6 מתוך 5", "🇮🇱 משלוח חינם", "", "{link}"]]},
-    {"sid": "camp-B0D2GGDV8J", "asin": "B0D2GGDV8J", "link": "https://www.amazon.com/dp/B0D2GGDV8J?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2HK8AA0O20AVS&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2HK8AA0O20AVS_1797285300000", "hours": [17], "every_days": 2, "from": "2026-12-16T00:00:00+00:00", "until": "2027-01-08", "photos": 2, "caption_he": [["🚀 <b>זוג חולצות Toy Story לבנים</b>", "Disney מארז 2 חולצות עם באז שנות אור, וודי ורקס. כותנה נעימה, בשרוול קצר או ארוך ובמידות לילדים", "", "{price}", "⭐ 4.8 מתוך 5", "🇮🇱 משלוח חינם", "", "{link}"]]},
-    {"sid": "camp-new-B0HKH67VD1", "asin": "B0HKH67VD1", "link": "https://www.amazon.com/dp/B0HKH67VD1?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2XEAIREZ6LICT&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2XEAIREZ6LICT_1797285900000", "hours": [12], "every_days": 3, "from": "2026-12-15T00:00:00+00:00", "until": "2027-05-31", "photos": 2, "caption_he": [["🏃‍♀️ <b>טייץ לחץ עם כיסים, מחמיא ונוח</b>", "IUGA טייץ PowerTight עם גזרה גבוהה שמחזיקה את הבטן וכיסים בצדדים לטלפון. מתאים לאימונים, להליכות וליום יום", "", "{price}", "⭐ 4.6 מתוך 5", "🇮🇱 משלוח חינם", "", "{link}"]]},
-    {"sid": "camp-new-B0HQ1DH2V6", "asin": "B0HQ1DH2V6", "link": "https://www.amazon.com/dp/B0HQ1DH2V6?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.19XGDDXCMH1OE&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.19XGDDXCMH1OE_1797285900000", "hours": [18], "every_days": 3, "from": "2026-12-16T00:00:00+00:00", "until": "2027-01-25", "photos": 2, "caption_he": [["🥊 <b>כדור תגובה לאגרוף עם אפליקציה</b>", "WiiMad כדור על רצועת ראש שמאמן מהירות תגובה וקואורדינציה, עם אפליקציה שסופרת את המכות. כיף לילדים ולמבוגרים, ומתנה מעולה", "", "{price}", "⭐ 4.5 מתוך 5", "🇮🇱 משלוח חינם", "", "{link}"]]},
-    {"sid": "camp-new-B0HNK7KFSV", "asin": "B0HNK7KFSV", "link": "https://www.amazon.com/dp/B0HNK7KFSV?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.K9FGNYJK2WEE&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.K9FGNYJK2WEE_1797285900000", "hours": [14], "every_days": 2, "from": "2026-12-15T00:00:00+00:00", "until": "2027-01-13", "photos": 2, "caption_he": [["👚 <b>חולצת פולו סרוגה לנשים</b>", "LILLUSORY חולצת פולו סריג עם שרוול קצר, מחמיאה ומתאימה לעבודה, לפגישות וליציאות. במגוון צבעים", "", "{price}", "🇮🇱 משלוח חינם", "", "{link}"]]},
-    {"sid": "camp-new-B0HNJWXKSF", "asin": "B0HNJWXKSF", "link": "https://www.amazon.com/dp/B0HNJWXKSF?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1FLDVVNVITAIM&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.1FLDVVNVITAIM_1797285900000", "hours": [13], "every_days": 2, "from": "2026-12-16T00:00:00+00:00", "until": "2027-01-04", "photos": 2, "caption_he": [["👗 <b>שמלת מיני עם כתפיים חשופות</b>", "Trendy Queen שמלה קלילה ומחמיאה, מתאימה לאירועים, ליציאות ולחופשה. במגוון צבעים", "", "{price}", "🇮🇱 משלוח חינם", "", "{link}"]]},
-    {"sid": "camp-new-B0GXTVDYB9", "asin": "B0GXTVDYB9", "link": "https://www.amazon.com/dp/B0GXTVDYB9?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1W271JUF0LF6J&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.1W271JUF0LF6J_1797285900000", "hours": [21], "every_days": 3, "from": "2026-12-15T00:00:00+00:00", "until": "2027-02-09", "photos": 2, "caption_he": [["💇‍♀️ <b>מחליק שיער באדים, פחות נזק לשיער</b>", "Wavytalk מחליק שמשחרר אדים בזמן ההחלקה, לשיער חלק ומבריק בחום נמוך יותר ובלי חשמל סטטי", "", "{price}", "⭐ 4.3 מתוך 5 · כמעט 3,000 ביקורות", "🇮🇱 משלוח חינם", "", "{link}"]]},
-    {"sid": "camp-hansleep", "asin": "B0CGVD3NYZ", "link": "https://www.amazon.com/dp/B0CGVD3NYZ?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.375FFXENLN4CV&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.375FFXENLN4CV_1797568300000", "hours": [21], "from": "2026-12-18T07:15:00+00:00", "until": "2027-01-18", "photos": 2, "caption_he": [["❄️ <b>שמיכת פליז רכה וחמימה לחורף</b>", "Hansleep שמיכת פלנל נעימה במיוחד, לספה ולמיטה בערבים הקרים", "", "{price}", "⭐ 4.4 מתוך 5 · מעל 5,500 ביקורות", "🇮🇱 משלוח חינם", "", "{link}"]]}
+    {
+      "sid": "camp-B0H4GM6BHM",
+      "asin": "B0H4GM6BHM",
+      "link": "https://www.amazon.com/dp/B0H4GM6BHM?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.16ERCHHVIO9FM&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.16ERCHHVIO9FM_1797284500000",
+      "hours": [
+        20
+      ],
+      "every_days": 2,
+      "from": "2026-12-15T00:00:00+00:00",
+      "until": "2027-01-07",
+      "photos": 2,
+      "caption_he": [
+        [
+          "🛋️ <b>סט פיג׳מה ולאונג׳ רך לנשים</b>",
+          "Ekouaer סט סריג ריב עם שרוול ארוך ומכנס ארוך, נעים ומחמיא לבית, לשינה ולסופ״ש. במגוון צבעים ומידות",
+          "",
+          "{price}",
+          "⭐ 4.6 מתוך 5",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}"
+        ]
+      ]
+    },
+    {
+      "sid": "camp-B0D2GGDV8J",
+      "asin": "B0D2GGDV8J",
+      "link": "https://www.amazon.com/dp/B0D2GGDV8J?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2HK8AA0O20AVS&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2HK8AA0O20AVS_1797285300000",
+      "hours": [
+        17
+      ],
+      "every_days": 2,
+      "from": "2026-12-16T00:00:00+00:00",
+      "until": "2027-01-08",
+      "photos": 2,
+      "caption_he": [
+        [
+          "🚀 <b>זוג חולצות Toy Story לבנים</b>",
+          "Disney מארז 2 חולצות עם באז שנות אור, וודי ורקס. כותנה נעימה, בשרוול קצר או ארוך ובמידות לילדים",
+          "",
+          "{price}",
+          "⭐ 4.8 מתוך 5",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}"
+        ]
+      ]
+    },
+    {
+      "sid": "camp-new-B0HKH67VD1",
+      "asin": "B0HKH67VD1",
+      "link": "https://www.amazon.com/dp/B0HKH67VD1?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2XEAIREZ6LICT&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2XEAIREZ6LICT_1797285900000",
+      "hours": [
+        12
+      ],
+      "every_days": 3,
+      "from": "2026-12-15T00:00:00+00:00",
+      "until": "2027-05-31",
+      "photos": 2,
+      "caption_he": [
+        [
+          "🏃‍♀️ <b>טייץ לחץ עם כיסים, מחמיא ונוח</b>",
+          "IUGA טייץ PowerTight עם גזרה גבוהה שמחזיקה את הבטן וכיסים בצדדים לטלפון. מתאים לאימונים, להליכות וליום יום",
+          "",
+          "{price}",
+          "⭐ 4.6 מתוך 5",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}"
+        ]
+      ]
+    },
+    {
+      "sid": "camp-new-B0HQ1DH2V6",
+      "asin": "B0HQ1DH2V6",
+      "link": "https://www.amazon.com/dp/B0HQ1DH2V6?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.19XGDDXCMH1OE&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.19XGDDXCMH1OE_1797285900000",
+      "hours": [
+        18
+      ],
+      "every_days": 3,
+      "from": "2026-12-16T00:00:00+00:00",
+      "until": "2027-01-25",
+      "photos": 2,
+      "caption_he": [
+        [
+          "🥊 <b>כדור תגובה לאגרוף עם אפליקציה</b>",
+          "WiiMad כדור על רצועת ראש שמאמן מהירות תגובה וקואורדינציה, עם אפליקציה שסופרת את המכות. כיף לילדים ולמבוגרים, ומתנה מעולה",
+          "",
+          "{price}",
+          "⭐ 4.5 מתוך 5",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}"
+        ]
+      ]
+    },
+    {
+      "sid": "camp-new-B0HNK7KFSV",
+      "asin": "B0HNK7KFSV",
+      "link": "https://www.amazon.com/dp/B0HNK7KFSV?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.K9FGNYJK2WEE&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.K9FGNYJK2WEE_1797285900000",
+      "hours": [
+        14
+      ],
+      "every_days": 2,
+      "from": "2026-12-15T00:00:00+00:00",
+      "until": "2027-01-13",
+      "photos": 2,
+      "caption_he": [
+        [
+          "👚 <b>חולצת פולו סרוגה לנשים</b>",
+          "LILLUSORY חולצת פולו סריג עם שרוול קצר, מחמיאה ומתאימה לעבודה, לפגישות וליציאות. במגוון צבעים",
+          "",
+          "{price}",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}"
+        ]
+      ]
+    },
+    {
+      "sid": "camp-new-B0HNJWXKSF",
+      "asin": "B0HNJWXKSF",
+      "link": "https://www.amazon.com/dp/B0HNJWXKSF?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1FLDVVNVITAIM&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.1FLDVVNVITAIM_1797285900000",
+      "hours": [
+        13
+      ],
+      "every_days": 2,
+      "from": "2026-12-16T00:00:00+00:00",
+      "until": "2027-01-04",
+      "photos": 2,
+      "caption_he": [
+        [
+          "👗 <b>שמלת מיני עם כתפיים חשופות</b>",
+          "Trendy Queen שמלה קלילה ומחמיאה, מתאימה לאירועים, ליציאות ולחופשה. במגוון צבעים",
+          "",
+          "{price}",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}"
+        ]
+      ]
+    },
+    {
+      "sid": "camp-new-B0GXTVDYB9",
+      "asin": "B0GXTVDYB9",
+      "link": "https://www.amazon.com/dp/B0GXTVDYB9?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1W271JUF0LF6J&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.1W271JUF0LF6J_1797285900000",
+      "hours": [
+        21
+      ],
+      "every_days": 3,
+      "from": "2026-12-15T00:00:00+00:00",
+      "until": "2027-02-09",
+      "photos": 2,
+      "caption_he": [
+        [
+          "💇‍♀️ <b>מחליק שיער באדים, פחות נזק לשיער</b>",
+          "Wavytalk מחליק שמשחרר אדים בזמן ההחלקה, לשיער חלק ומבריק בחום נמוך יותר ובלי חשמל סטטי",
+          "",
+          "{price}",
+          "⭐ 4.3 מתוך 5 · כמעט 3,000 ביקורות",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}"
+        ]
+      ]
+    },
+    {
+      "sid": "camp-hansleep",
+      "asin": "B0CGVD3NYZ",
+      "link": "https://www.amazon.com/dp/B0CGVD3NYZ?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.375FFXENLN4CV&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.375FFXENLN4CV_1797568300000",
+      "hours": [
+        21
+      ],
+      "from": "2026-12-18T07:15:00+00:00",
+      "until": "2027-01-18",
+      "photos": 2,
+      "caption_he": [
+        [
+          "❄️ <b>שמיכת פליז רכה וחמימה לחורף</b>",
+          "Hansleep שמיכת פלנל נעימה במיוחד, לספה ולמיטה בערבים הקרים",
+          "",
+          "{price}",
+          "⭐ 4.4 מתוך 5 · מעל 5,500 ביקורות",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}"
+        ]
+      ]
+    }
   ]
 }
