@@ -256,7 +256,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-22": 21
+  "2026-12-22": 22
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1637,7 +1637,7 @@
   "u s polo assn": "2026-12-20T12:16:48.203545+00:00",
   "u-shaped neck pillow neck": "2026-11-29T19:02:13.393703+00:00",
   "ugg tasman ii slipper": "2026-12-04T05:46:10.249851+00:00",
-  "ugreen clipbuds open-ear wireless": "2026-12-15T12:46:22.408248+00:00",
+  "ugreen clipbuds open-ear wireless": "2026-12-22T13:47:00.624937+00:00",
   "ugreen dual system compatibility": "2026-12-18T12:16:34.516399+00:00",
   "ugreen hdd case sata": "2026-12-16T07:15:52.593329+00:00",
   "ugreen k fhd p": "2026-12-22T12:31:35.780985+00:00",
@@ -2610,7 +2610,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 698,
+ "giveaway_last_count": 699,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3199,7 +3199,8 @@
   "1376148551",
   "436517195",
   "1231866898",
-  "8299505357"
+  "8299505357",
+  "6008258159"
  ],
  "group_idx": 3,
  "group_sent": {
@@ -3219,7 +3220,7 @@
  "last_group_at": "2026-12-22T10:08:42.421683+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-22T10:34:29.402857+00:00",
- "last_post_at": "2026-12-22T13:17:57.582800+00:00",
+ "last_post_at": "2026-12-22T13:47:00.624624+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3310,7 +3311,7 @@
    "left": 3
   },
   "2026-12-22": {
-   "joined": 9,
+   "joined": 10,
    "left": 2
   }
  },
@@ -4494,12 +4495,102 @@
    "url": "focus"
   },
   {
-   "focus": true,
-   "id": "coupon",
+   "alt": [],
+   "id": "B0HBQ3K927",
+   "not_before": "2026-12-22T16:30:00+00:00",
+   "over_cap_ok": false,
+   "sid": "pick-1222-B0HBQ3K927",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0HBQ3K927?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "1005013479947620",
+   "not_before": "2026-12-22T18:30:00+00:00",
    "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-22-14",
-   "store": "ali_coupon",
-   "url": "coupon"
+   "sid": "pick-1222-1005013479947620",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3kpdotc"
+  },
+  {
+   "alt": [],
+   "id": "B0FDGD6KH2",
+   "not_before": "2026-12-23T06:30:00+00:00",
+   "over_cap_ok": false,
+   "sid": "pick-1222-B0FDGD6KH2",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0FDGD6KH2?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "B09ZKKT15J",
+   "not_before": "2026-12-23T08:30:00+00:00",
+   "over_cap_ok": false,
+   "sid": "pick-1222-B09ZKKT15J",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B09ZKKT15J?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "B0GWKRH4VZ",
+   "not_before": "2026-12-23T11:30:00+00:00",
+   "over_cap_ok": false,
+   "sid": "pick-1222-B0GWKRH4VZ",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0GWKRH4VZ?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "1005012364396679",
+   "not_before": "2026-12-23T14:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1222-1005012364396679",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3wMY2WQ"
+  },
+  {
+   "alt": [],
+   "id": "B01G3LZ08G",
+   "not_before": "2026-12-23T17:30:00+00:00",
+   "over_cap_ok": false,
+   "sid": "pick-1222-B01G3LZ08G",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B01G3LZ08G?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "B07VP35GRR",
+   "not_before": "2026-12-24T07:30:00+00:00",
+   "over_cap_ok": false,
+   "sid": "pick-1222-B07VP35GRR",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B07VP35GRR?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "B0DH9PW1PB",
+   "not_before": "2026-12-24T10:30:00+00:00",
+   "over_cap_ok": false,
+   "sid": "pick-1222-B0DH9PW1PB",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0DH9PW1PB?tag=ilamazondeals-20"
+  },
+  {
+   "alt": [],
+   "id": "B0H79CHW36",
+   "not_before": "2026-12-24T13:30:00+00:00",
+   "over_cap_ok": false,
+   "sid": "pick-1222-B0H79CHW36",
+   "store": "amazon",
+   "url": "https://www.amazon.com/dp/B0H79CHW36?tag=ilamazondeals-20"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-22-14",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5166,7 +5257,7 @@
   "B0HPN5F98K": "2026-12-08T19:18:42.662825+00:00",
   "B0HQZD8V3X": "2026-12-18T07:31:12.818171+00:00",
   "ali-1005001604803924": "2026-12-03T18:01:01.296940+00:00",
-  "ali-1005003087368277": "2026-12-15T12:46:22.338995+00:00",
+  "ali-1005003087368277": "2026-12-22T13:47:00.580788+00:00",
   "ali-1005003118120456": "2026-12-06T15:45:57.186512+00:00",
   "ali-1005004276749125": "2026-12-22T09:46:15.263969+00:00",
   "ali-1005004370747413": "2026-11-20T15:31:03.427709+00:00",
@@ -5926,8 +6017,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/gift set for men",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -5939,17 +6030,16 @@
   "electronics"
  ],
  "recent_themes": [
-  "kitchen",
   "tech",
   "home",
   "kids",
   "fashion",
   "tech",
   "home",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Salange Mini Projector Wall Mount Stand Ceiling Bracket Holder for HY300 YG300 J15 HY320 Mini Projector DV Security Web Camera",
   "Calvin Klein Women's High Rise Straight Fit Jeans",
   "Cartoon Kids Projection Watch 24 Images Digital Electronic Wristwatch Multifunctional Toy Watch Fans Birthday Party Favors Gift",
   "Wrangler Women's Relaxed Fit Girlfriend Denim Jacket",
@@ -5960,7 +6050,8 @@
   "Tommy Hilfiger Men's Short Sleeve Cotton Pique Polo Shirt in Classic Fit",
   "UGREEN 4K FHD 1080P Webcam 8MP for PC, PDAF Auto Focus, Dual Noise-Cancelling Mics, Web cam Camera for Zoom/Teams/Google Meet",
   "10Pcs 2D Flat Wooden Decorations, German Style Natural Wood Santa & Gingerbread Man Doll Ornaments, Holiday Decor Set",
-  "Tommy Hilfiger Men's Active Soft Shell Jacket"
+  "Tommy Hilfiger Men's Active Soft Shell Jacket",
+  "UGREEN ClipBuds Open-Ear Wireless Headphones Bluetooth 6.0 with 4 Mic Clear Call, Earbuds Clip on Earphones 30H Playtime"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6207,6 +6298,16 @@
   "pick-1220x-B0FXNWSWQ6",
   "pick-1221x-B0DDTNJD9P",
   "pick-1221x-B0FXNWRWTS",
+  "pick-1222-1005012364396679",
+  "pick-1222-1005013479947620",
+  "pick-1222-B01G3LZ08G",
+  "pick-1222-B07VP35GRR",
+  "pick-1222-B09ZKKT15J",
+  "pick-1222-B0DH9PW1PB",
+  "pick-1222-B0FDGD6KH2",
+  "pick-1222-B0GWKRH4VZ",
+  "pick-1222-B0H79CHW36",
+  "pick-1222-B0HBQ3K927",
   "pick-1222x-B0DX79V91R",
   "pick-1222x-B0F34MDJF2",
   "pick-ilwh-1005010186009844",
@@ -6294,7 +6395,7 @@
   "shot-1121-8"
  ],
  "since_ali": 1,
- "tg_offset": 260137160,
+ "tg_offset": 260137161,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
