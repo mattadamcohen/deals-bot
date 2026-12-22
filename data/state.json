@@ -253,7 +253,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-22": 18
+  "2026-12-22": 19
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1636,7 +1636,7 @@
   "ugreen clipbuds open-ear wireless": "2026-12-15T12:46:22.408248+00:00",
   "ugreen dual system compatibility": "2026-12-18T12:16:34.516399+00:00",
   "ugreen hdd case sata": "2026-12-16T07:15:52.593329+00:00",
-  "ugreen k fhd p": "2026-12-07T13:46:26.379046+00:00",
+  "ugreen k fhd p": "2026-12-22T12:31:35.780985+00:00",
   "ugreen magflow pro qi": "2026-12-09T11:30:57.725162+00:00",
   "ugreen magnetic car phone": "2026-12-13T09:49:34.006750+00:00",
   "ugreen nexode pro w": "2026-12-03T08:17:23.953615+00:00",
@@ -3214,7 +3214,7 @@
  "last_group_at": "2026-12-22T10:08:42.421683+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-22T10:34:29.402857+00:00",
- "last_post_at": "2026-12-22T12:16:23.469060+00:00",
+ "last_post_at": "2026-12-22T12:31:35.780605+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4487,14 +4487,6 @@
    "sid": "focus-brand-fashion-2026-12-22-14",
    "store": "amazon_focus",
    "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-22-14",
-   "store": "ali_coupon",
-   "url": "coupon"
   }
  ],
  "posted": {
@@ -5495,7 +5487,7 @@
   "ali-1005009212557833": "2026-11-21T06:01:01.120479+00:00",
   "ali-1005009221947522": "2026-12-14T06:45:48.176931+00:00",
   "ali-1005009231092367": "2026-12-02T11:01:04.026165+00:00",
-  "ali-1005009234854371": "2026-12-07T13:46:26.345751+00:00",
+  "ali-1005009234854371": "2026-12-22T12:31:35.753331+00:00",
   "ali-1005009261328158": "2026-11-25T13:31:24.017529+00:00",
   "ali-1005009277866526": "2026-12-13T15:15:51.284827+00:00",
   "ali-1005009278114794": "2026-12-11T11:16:25.976784+00:00",
@@ -5919,8 +5911,8 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "electronics/6563140011",
   "aliexpress/gift for women",
+  "pick",
   "pick",
   "pick"
  ],
@@ -5933,17 +5925,16 @@
   "electronics"
  ],
  "recent_themes": [
-  "fashion",
   "kids",
   "fashion",
   "kitchen",
   "tech",
   "home",
   "kids",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Calvin Klein Women's Slim Fit Graphic Monogram Tee",
   "1:16 Scale 4\u00d74 RC Car K31 2.4G Alloy Remote-Controlled Climbing Truck Drifting Electric Toys Model Boy Childrens Christmas Gifts",
   "Columbia Womens Peak to Park\u2122 ii Insulated Hooded Jacket",
   "Salange Mini Projector Wall Mount Stand Ceiling Bracket Holder for HY300 YG300 J15 HY320 Mini Projector DV Security Web Camera",
@@ -5954,7 +5945,8 @@
   "Govee RGBIC Floor Lamp Basic, 1000lm LED Corner Lamp",
   "Luxury Passport Cover Luggage Tag Gift Box Set Custom Name Men Women Present Travel Accessories Suitcase Label Passport Holder",
   "NeeDoh-style Fuzz Ball Smile Soft Jellyfish Squish Squeeze Toy Stress Anxiety Relief Stress Sensory Waterproof Water Play Sensory Toy",
-  "Tommy Hilfiger Men's Short Sleeve Cotton Pique Polo Shirt in Classic Fit"
+  "Tommy Hilfiger Men's Short Sleeve Cotton Pique Polo Shirt in Classic Fit",
+  "UGREEN 4K FHD 1080P Webcam 8MP for PC, PDAF Auto Focus, Dual Noise-Cancelling Mics, Web cam Camera for Zoom/Teams/Google Meet"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
