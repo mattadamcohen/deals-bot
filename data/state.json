@@ -247,7 +247,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-22": 3
+  "2026-12-22": 4
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -523,7 +523,7 @@
   "B0GWRSTNMJ": "2026-11-24T05:31:38.805664+00:00",
   "B0GWRWC9YH": "2026-12-03T11:16:24.965123+00:00",
   "B0GX2WYTJL": "2026-11-22T17:16:16.095589+00:00",
-  "B0GXB6LLJQ": "2026-12-19T16:46:20.172775+00:00",
+  "B0GXB6LLJQ": "2026-12-22T06:16:17.444317+00:00",
   "B0GXN8NPQX": "2026-12-21T05:46:21.420244+00:00",
   "B0GXW2PZR8": "2026-12-06T18:15:55.406833+00:00",
   "B0GXX9VHRJ": "2026-12-09T20:16:36.889637+00:00",
@@ -1084,7 +1084,7 @@
   "ikape carrying bag": "2026-11-23T15:15:56.037110+00:00",
   "ikape v impact espresso": "2026-11-22T05:31:18.328577+00:00",
   "imarku magnetic knife holder": "2026-12-14T05:31:21.222348+00:00",
-  "imarku magnetic knife strip": "2026-12-19T16:46:20.172782+00:00",
+  "imarku magnetic knife strip": "2026-12-22T06:16:17.444323+00:00",
   "imarku non stick frying": "2026-12-15T16:47:16.079370+00:00",
   "imarku rolling knife sharpener": "2026-12-02T09:32:02.251374+00:00",
   "in precision screwdriver set": "2026-12-01T11:15:59.977549+00:00",
@@ -3199,7 +3199,7 @@
  "last_group_at": "2026-12-21T17:04:27.296339+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T20:34:37.136595+00:00",
- "last_post_at": "2026-12-22T06:01:15.226574+00:00",
+ "last_post_at": "2026-12-22T06:16:17.443838+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4486,9 +4486,9 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
+   "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-21-21",
+   "sid": "focus-brand-fashion-2026-12-21-22",
    "store": "amazon_focus",
    "url": "focus"
   },
@@ -4496,7 +4496,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-21-22",
+   "sid": "focus-brand-fashion-2026-12-22-8",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5077,7 +5077,7 @@
   "B0GN93PVYX": "2026-11-29T10:15:52.620945+00:00",
   "B0GNS9FK8K": "2026-12-16T19:46:21.342719+00:00",
   "B0GP9T37P2": "2026-12-16T11:16:37.240395+00:00",
-  "B0GQ4GHF2M": "2026-12-12T20:31:23.296458+00:00",
+  "B0GQ4GHF2M": "2026-12-22T06:16:17.263577+00:00",
   "B0GQ4GPC6M": "2026-12-19T16:46:20.145386+00:00",
   "B0GQH2QVG7": "2026-12-06T18:15:55.347405+00:00",
   "B0GQVL33CS": "2026-12-12T10:31:57.914336+00:00",
@@ -5910,10 +5910,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "hi/328182011",
   "aliexpress/air fryer accessories",
   "pick",
-  "aliexpress/dash cam"
+  "aliexpress/dash cam",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -5924,17 +5924,16 @@
   "hi"
  ],
  "recent_themes": [
-  "home",
   "other",
   "pets",
   "tech",
   "home",
   "kitchen",
   "fashion",
-  "car"
+  "car",
+  "kitchen"
  ],
  "recent_titles": [
-  "4PCS Self Adhesive Caster Wheels Super Load-bearing 5 Beads Universal 360\u00b0 Rotating Wheels For Home Appliances Storage Boxes",
   "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
   "10-40Lbs Resistance Bands Set 5 Different Levels Yoga Loop Bands Stretch Home Gym Exercise Fitness Equipment Pilates Training",
   "Reebok Mens Hooded Puffer Jacket - Lightweight Quilted Winter Coat",
@@ -5945,7 +5944,8 @@
   "RAK Magnetic Wristband for Tools, 10 Powerful Magnets, Holds Screws Nails Bolts and Drill Bits, Adjustable Mesh Strap, 1680 Ballistic Nylon, Gift for Dad, Men & Handyman, Black",
   "Air Fryer Grill Rack Equipped with Four Skewers, Carbon Steel Baking Grid for Outdoor Barbecue Oven Cooking Accessories",
   "Nautica Men's Golf Windbreaker Jacket",
-  "Original High Endurance micro Tf SD Card V30 U3 C10 Professional Memory card for dash cam or home monitoring 128GB"
+  "Original High Endurance micro Tf SD Card V30 U3 C10 Professional Memory card for dash cam or home monitoring 128GB",
+  "imarku 16\" Magnetic Knife Strip, Dark Wood Wall Mount Knife Holder"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6278,7 +6278,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137154,
  "user_msgs": [
   {

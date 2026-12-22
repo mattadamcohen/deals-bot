@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0C9MSDZVF",
-  "title": "Reebok Mens Heavyweight Puffer Jacket with Hood, Fleece Lined Winter Coat",
-  "title_he": "Reebok מעיל פופר לגברים במשקל כבד",
-  "price": "$37.99",
-  "was": "$59.99",
-  "discount": "37%",
-  "rating": "4.6",
-  "reviews": "596",
-  "rank": 0,
-  "source": "group",
-  "message_id": 3204,
-  "image": "https://m.media-amazon.com/images/I/71j2HXo9vtL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0C9MSDZVF?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   3204,
-   3205,
-   3206
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Men's jackets",
-  "category_he": "3 ג'קטים של מותגים לגברים",
-  "posted_at": "2026-12-21T10:33:57.300948+00:00"
- },
- {
   "asin": "B078BSYZBH",
   "title": "Under Armour Men's Forefront Rain Jacket",
   "title_he": "Under Armour מעיל גשם גברים בחזית",
@@ -1168,5 +1137,35 @@
   "category_en": "",
   "category_he": "",
   "posted_at": "2026-12-22T06:01:15.224266+00:00"
+ },
+ {
+  "asin": "B0GQ4GHF2M",
+  "title": "imarku 16\" Magnetic Knife Strip, Dark Wood Wall Mount Knife Holder",
+  "title_he": "imarku רצועת סכינים מגנטית בגודל 16 אינץ', מחזיק סכין לקיר מעץ כהה",
+  "price": "$39.99",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "107",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3274,
+  "image": "https://m.media-amazon.com/images/I/518A0g-jCGL._AC_SL1254_.jpg",
+  "variant": 273,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3274,
+   3275
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/ae1ae986-0300-4948-8067-3114f8bff2f2.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-22T06:16:17.293383+00:00"
  }
 ]
