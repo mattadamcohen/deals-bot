@@ -246,7 +246,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-22": 1
+  "2026-12-22": 2
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -433,6 +433,7 @@
   "B0F5SMW4L8": "2026-12-19T11:16:45.566660+00:00",
   "B0F7QRFKZ7": "2026-12-18T11:16:36.181377+00:00",
   "B0F864161X": "2026-12-11T07:30:59.126407+00:00",
+  "B0F92NTGYF": "2026-12-22T05:31:42.192067+00:00",
   "B0F99PXPH6": "2026-11-26T18:33:59.350514+00:00",
   "B0F9DY6GRQ": "2026-12-20T08:31:39.352582+00:00",
   "B0F9NFNSGJ": "2026-12-08T13:16:08.368610+00:00",
@@ -1278,7 +1279,7 @@
   "naturehike camping kitchen seasoning": "2026-12-21T08:49:29.779783+00:00",
   "nautica basic crew neck": "2026-11-29T07:01:33.782562+00:00",
   "nautica bifold leather wallet": "2026-12-07T13:16:53.768410+00:00",
-  "nautica golf windbreaker jacket": "2026-12-13T10:48:34.837111+00:00",
+  "nautica golf windbreaker jacket": "2026-12-22T05:31:42.192074+00:00",
   "nautica lightweight sailing jacket": "2026-12-04T12:31:20.820540+00:00",
   "nautica quarter-zip sweater": "2026-12-21T11:01:37.734326+00:00",
   "needoh cloud pleaser slow": "2026-11-22T16:16:26.968771+00:00",
@@ -3196,7 +3197,7 @@
  "last_group_at": "2026-12-21T17:04:27.296339+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T20:34:37.136595+00:00",
- "last_post_at": "2026-12-22T05:01:42.520573+00:00",
+ "last_post_at": "2026-12-22T05:31:42.191559+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4483,14 +4484,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-21-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-21-21",
@@ -4572,7 +4565,7 @@
   "B01MSSDEPK": "2026-11-18T05:34:41.583845+00:00",
   "B01N5IB20Q": "2026-12-19T17:18:50.209911+00:00",
   "B06W2JSJ4H": "2026-11-16T18:16:27.038328+00:00",
-  "B06XKM26TC": "2026-12-13T10:48:34.723779+00:00",
+  "B06XKM26TC": "2026-12-22T05:31:42.093958+00:00",
   "B06XWJ569S": "2026-12-18T10:19:01.586978+00:00",
   "B06XWJM2FV": "2026-12-21T17:04:27.199105+00:00",
   "B06ZY68Q55": "2026-12-20T10:18:58.289045+00:00",
@@ -5914,10 +5907,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/pet water fountain",
   "pick",
   "hi/328182011",
-  "aliexpress/air fryer accessories"
+  "aliexpress/air fryer accessories",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -5928,17 +5921,16 @@
   "hi"
  ],
  "recent_themes": [
-  "sport",
   "fashion",
   "home",
   "other",
   "pets",
   "tech",
   "home",
-  "kitchen"
+  "kitchen",
+  "fashion"
  ],
  "recent_titles": [
-  "Professional Puzzle Roll Mat Blanket Felt Mat up to 1500/2000/3000 Pieces Accessories Puzzle Portable Travel Storage Bag",
   "Herschel Supply Co. Kaslo Backpack, Black Tonal, Mod - 24L",
   "4PCS Self Adhesive Caster Wheels Super Load-bearing 5 Beads Universal 360\u00b0 Rotating Wheels For Home Appliances Storage Boxes",
   "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
@@ -5949,7 +5941,8 @@
   "1pc Water Pump For Pet Fountain Stainless Steel Water Feeder Water Pump SMA-800 Ultra-Quiet USB\uff08No Plug Only Water Pump \uff09",
   "UGREEN USB C Hub 5 in 1 Multiport USB Adapter 4K HDMI, 100W Power Delivery",
   "RAK Magnetic Wristband for Tools, 10 Powerful Magnets, Holds Screws Nails Bolts and Drill Bits, Adjustable Mesh Strap, 1680 Ballistic Nylon, Gift for Dad, Men & Handyman, Black",
-  "Air Fryer Grill Rack Equipped with Four Skewers, Carbon Steel Baking Grid for Outdoor Barbecue Oven Cooking Accessories"
+  "Air Fryer Grill Rack Equipped with Four Skewers, Carbon Steel Baking Grid for Outdoor Barbecue Oven Cooking Accessories",
+  "Nautica Men's Golf Windbreaker Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6282,7 +6275,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137154,
  "user_msgs": [
   {

@@ -1,32 +1,5 @@
 [
  {
-  "asin": "B0FXNWRWTS",
-  "title": "Under Armour Men's Armour Fleece Big Logo Hoodie",
-  "title_he": "קפוצ'ון לוגו גדול של Under Armour לגברים",
-  "price": "$39.00",
-  "was": "$65.00",
-  "discount": "40%",
-  "rating": "4.7",
-  "reviews": "2,207",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3198,
-  "image": "https://m.media-amazon.com/images/I/519OEu3+34L._AC_SL1000_.jpg",
-  "variant": 223,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-21T09:31:01.442524+00:00"
- },
- {
   "asin": "B0HKH67VD1",
   "title": "IUGA PowerTight Compression Tummy Control Leggings with Pockets for Women",
   "title_he": "חותלות IUGA PowerTight Compression Control בטן עם כיסים לנשים",
@@ -1168,5 +1141,35 @@
   "category_en": "Coffee & kitchen",
   "category_he": "קפה ומטבח",
   "posted_at": "2026-12-22T05:01:42.518135+00:00"
+ },
+ {
+  "asin": "B06XKM26TC",
+  "title": "Nautica Men's Golf Windbreaker Jacket",
+  "title_he": "מעיל מעיל רוח לגברים של Nautica גולף",
+  "price": "$37.50",
+  "was": "$45.00",
+  "discount": "17%",
+  "rating": "4.6",
+  "reviews": "1,306",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3268,
+  "image": "https://m.media-amazon.com/images/I/71uh50iiuWL._AC_SL1500_.jpg",
+  "variant": 881,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3268,
+   3269
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/418eeab2-d83d-41d2-b759-6f1cd6015d84.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-22T05:31:42.189107+00:00"
  }
 ]
