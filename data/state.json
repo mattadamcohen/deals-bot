@@ -5,6 +5,7 @@
   "GaN charger 65W": "2026-12-18T08:16:11.438954+00:00",
   "adhesive hooks": "2026-12-21T11:15:51.597427+00:00",
   "air dry clay kids": "2026-12-19T14:15:56.771234+00:00",
+  "air fryer accessories": "2026-12-22T05:01:39.293000+00:00",
   "aroma diffuser": "2026-12-19T20:31:18.568298+00:00",
   "bag sealing clips": "2026-12-20T10:46:06.234099+00:00",
   "building blocks set": "2026-12-18T10:46:11.189152+00:00",
@@ -17,7 +18,6 @@
   "cat toys": "2026-12-21T13:46:32.557303+00:00",
   "closet organizer": "2026-12-19T05:01:18.182775+00:00",
   "cordless drill brushless": "2026-12-21T19:31:11.420734+00:00",
-  "dash cam": "2026-12-17T20:31:28.279414+00:00",
   "desk organizer": "2026-12-18T16:01:29.548414+00:00",
   "dog toys": "2026-12-21T12:31:12.510671+00:00",
   "door draft stopper": "2026-12-19T15:01:02.263177+00:00",
@@ -246,7 +246,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-21": 38
+  "2026-12-22": 1
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -660,6 +660,7 @@
   "adidas spiritain sneakers shoes": "2026-12-10T10:04:23.222237+00:00",
   "adidas unisex- samba indoor": "2026-12-06T06:16:26.744030+00:00",
   "adjustable light up inline": "2026-11-22T09:45:59.095922+00:00",
+  "air fryer grill rack": "2026-12-22T05:01:42.520885+00:00",
   "air fryer oven": "2026-11-29T08:31:03.379247+00:00",
   "airaj multifunctional tool bags": "2026-12-12T06:01:02.490867+00:00",
   "ajazz ak and ak": "2026-11-27T05:45:47.115749+00:00",
@@ -2591,7 +2592,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 693,
+ "giveaway_last_count": 694,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3174,7 +3175,8 @@
   "7731899164",
   "2048873660",
   "386209024",
-  "636672456"
+  "636672456",
+  "6911582575"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -3194,7 +3196,7 @@
  "last_group_at": "2026-12-21T17:04:27.296339+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T20:34:37.136595+00:00",
- "last_post_at": "2026-12-21T20:34:42.462270+00:00",
+ "last_post_at": "2026-12-22T05:01:42.520573+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3285,7 +3287,7 @@
    "left": 3
   },
   "2026-12-22": {
-   "joined": 3,
+   "joined": 4,
    "left": 1
   }
  },
@@ -5435,6 +5437,7 @@
   "ali-1005008159200887": "2026-12-02T17:46:56.141065+00:00",
   "ali-1005008175176270": "2026-12-03T09:01:00.538707+00:00",
   "ali-1005008226452050": "2026-11-21T05:31:25.446745+00:00",
+  "ali-1005008248072598": "2026-12-22T05:01:42.465251+00:00",
   "ali-1005008248091532": "2026-12-19T07:31:39.030550+00:00",
   "ali-1005008248166146": "2026-12-11T14:31:08.972926+00:00",
   "ali-1005008285607100": "2026-12-05T15:30:50.165268+00:00",
@@ -5911,10 +5914,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/pet water fountain",
   "pick",
-  "hi/328182011"
+  "hi/328182011",
+  "aliexpress/air fryer accessories"
  ],
  "recent_groups": [
   "fashion",
@@ -5925,17 +5928,16 @@
   "hi"
  ],
  "recent_themes": [
-  "fashion",
   "sport",
   "fashion",
   "home",
   "other",
   "pets",
   "tech",
-  "home"
+  "home",
+  "kitchen"
  ],
  "recent_titles": [
-  "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black",
   "Professional Puzzle Roll Mat Blanket Felt Mat up to 1500/2000/3000 Pieces Accessories Puzzle Portable Travel Storage Bag",
   "Herschel Supply Co. Kaslo Backpack, Black Tonal, Mod - 24L",
   "4PCS Self Adhesive Caster Wheels Super Load-bearing 5 Beads Universal 360\u00b0 Rotating Wheels For Home Appliances Storage Boxes",
@@ -5946,7 +5948,8 @@
   "Calvin Klein Men's Cotton Classics 5-Pack Undershirts",
   "1pc Water Pump For Pet Fountain Stainless Steel Water Feeder Water Pump SMA-800 Ultra-Quiet USB\uff08No Plug Only Water Pump \uff09",
   "UGREEN USB C Hub 5 in 1 Multiport USB Adapter 4K HDMI, 100W Power Delivery",
-  "RAK Magnetic Wristband for Tools, 10 Powerful Magnets, Holds Screws Nails Bolts and Drill Bits, Adjustable Mesh Strap, 1680 Ballistic Nylon, Gift for Dad, Men & Handyman, Black"
+  "RAK Magnetic Wristband for Tools, 10 Powerful Magnets, Holds Screws Nails Bolts and Drill Bits, Adjustable Mesh Strap, 1680 Ballistic Nylon, Gift for Dad, Men & Handyman, Black",
+  "Air Fryer Grill Rack Equipped with Four Skewers, Carbon Steel Baking Grid for Outdoor Barbecue Oven Cooking Accessories"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6279,8 +6282,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
- "tg_offset": 260137153,
+ "since_ali": 0,
+ "tg_offset": 260137154,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
