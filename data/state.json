@@ -6,6 +6,7 @@
   "air dry clay kids": "2026-12-19T14:15:56.771234+00:00",
   "air fryer accessories": "2026-12-22T05:01:39.293000+00:00",
   "aroma diffuser": "2026-12-19T20:31:18.568298+00:00",
+  "automatic pet feeder": "2026-12-22T15:46:31.555697+00:00",
   "bag sealing clips": "2026-12-20T10:46:06.234099+00:00",
   "camping cookware set": "2026-12-21T08:49:25.444648+00:00",
   "camping lantern": "2026-12-20T06:31:10.182232+00:00",
@@ -259,7 +260,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-22": 25
+  "2026-12-22": 26
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1766,7 +1767,8 @@
   "zulay kitchen piece teak": "2026-12-06T06:01:29.504372+00:00",
   "zulay kitchen silicone utensil": "2026-12-12T05:46:20.688808+00:00",
   "zulay kitchen stainless steel": "2026-12-12T10:04:11.734409+00:00",
-  "zwilling slot in drawer": "2026-12-14T17:18:58.469189+00:00"
+  "zwilling slot in drawer": "2026-12-14T17:18:58.469189+00:00",
+  "zyfeeder automatic cat water": "2026-12-22T15:46:35.257514+00:00"
  },
  "finder_limits": {
   "8775276959:2026-12-14": 2
@@ -3224,7 +3226,7 @@
  "last_group_at": "2026-12-22T10:08:42.421683+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-22T10:34:29.402857+00:00",
- "last_post_at": "2026-12-22T15:31:48.720446+00:00",
+ "last_post_at": "2026-12-22T15:46:35.257331+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5660,6 +5662,7 @@
   "ali-1005008285607100": "2026-12-05T15:30:50.165268+00:00",
   "ali-1005008294996431": "2026-12-17T07:16:20.694764+00:00",
   "ali-1005008299487606": "2026-12-01T12:30:59.471051+00:00",
+  "ali-1005008317667305": "2026-12-22T15:46:35.217350+00:00",
   "ali-1005008352874066": "2026-11-27T14:31:00.338732+00:00",
   "ali-1005008372564723": "2026-11-22T18:01:10.891697+00:00",
   "ali-1005008406046993": "2026-11-25T17:46:00.265979+00:00",
@@ -6140,9 +6143,9 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/kids science experiment kit",
-  "pick"
+  "pick",
+  "aliexpress/automatic pet feeder"
  ],
  "recent_groups": [
   "beauty",
@@ -6153,17 +6156,16 @@
   "electronics"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "home",
   "fashion",
   "tech",
   "fashion",
   "kids",
-  "tech"
+  "tech",
+  "pets"
  ],
  "recent_titles": [
-  "Natural Rattan Bread Proofing Basket Handmade Rattan Wicker Baking Bowl Dough Fermentation Sourdough Banneton Bread Basket",
   "Govee RGBIC Floor Lamp Basic, 1000lm LED Corner Lamp",
   "Luxury Passport Cover Luggage Tag Gift Box Set Custom Name Men Women Present Travel Accessories Suitcase Label Passport Holder",
   "NeeDoh-style Fuzz Ball Smile Soft Jellyfish Squish Squeeze Toy Stress Anxiety Relief Stress Sensory Waterproof Water Play Sensory Toy",
@@ -6174,7 +6176,8 @@
   "UGREEN ClipBuds Open-Ear Wireless Headphones Bluetooth 6.0 with 4 Mic Clear Call, Earbuds Clip on Earphones 30H Playtime",
   "Under Armour Men's Charged+ Ascend Running Shoes",
   "DIY RC Car Model Assemble Kit Mini Teaching Learning STEM Project Science Education Aid Experiment Toys for Kids Children Gifts",
-  "JBL Tune 310C - Wired Hi-Res in-Ear Headphones, Tangle-Free Flat Cable, 3-Button Remote with Microphone (White)"
+  "JBL Tune 310C - Wired Hi-Res in-Ear Headphones, Tangle-Free Flat Cable, 3-Button Remote with Microphone (White)",
+  "ZYFeeder 2.2L Automatic Cat Water Fountain Square Stainless Steel Pet Water Feeder Dog Water Fountain with window\uff08No 5V 1A Plug\uff09"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6531,7 +6534,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137162,
  "user_msgs": [
   {
