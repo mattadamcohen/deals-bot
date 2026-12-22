@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B08VR9584D",
-  "title": "CARFIA Polarized Aviator Sunglasses for Women UV400 Protection CA3216",
-  "title_he": "CARFIA Polarized Aviator משקפי שמש לנשים UV400 הגנת CA3216",
-  "price": "$35.00",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "2,400",
-  "rank": "",
-  "source": "campaign",
-  "message_id": 3212,
-  "image": "https://m.media-amazon.com/images/I/61lw5utM4dL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B08VR9584D?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2NI5I2JHH7CO&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2NI5I2JHH7CO_1797096485651",
-  "sold": "",
-  "album_ids": [
-   3213,
-   3214
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "",
-  "category_en": "",
-  "category_he": "",
-  "posted_at": "2026-12-21T12:01:31.484673+00:00"
- },
- {
   "asin": "B0HNK7KFSV",
   "title": "LILLUSORY Women's Polo Shirts Short Sleeve Sweater Business Casual Tops",
   "title_he": "חולצות פולו נשים LILLUSORY סוודר שרוולים קצרים חולצות עסקיות קז'ואל",
@@ -1159,5 +1129,35 @@
   "category_en": "Kids toys",
   "category_he": "צעצועים לילדים",
   "posted_at": "2026-12-22T07:16:41.111661+00:00"
+ },
+ {
+  "asin": "B09KMF8C1W",
+  "title": "Columbia Womens Peak to Park™ ii Insulated Hooded Jacket",
+  "title_he": "מעיל קפוצ'ון מבודד של Columbia Womens Peak to Park™ ii",
+  "price": "$69.99",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "253",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3282,
+  "image": "https://m.media-amazon.com/images/I/71uLjL5ZKPL._AC_SL1500_.jpg",
+  "variant": 830,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3282,
+   3283
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/ab62a992-359d-4966-8b4c-c4e99796e28b.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-22T07:47:08.923177+00:00"
  }
 ]

@@ -248,7 +248,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-22": 7
+  "2026-12-22": 8
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -292,6 +292,7 @@
   "B098L2XJGH": "2026-11-27T11:01:26.144011+00:00",
   "B09B165ZPS": "2026-12-12T16:07:04.226285+00:00",
   "B09JFMBWJX": "2026-11-23T14:05:33.168573+00:00",
+  "B09KMS8WDH": "2026-12-22T07:47:08.926702+00:00",
   "B09QT4DRMB": "2026-12-21T13:31:22.319386+00:00",
   "B09S19H7SP": "2026-12-04T07:05:39.881595+00:00",
   "B09SXLKFPH": "2026-12-21T05:17:10.201692+00:00",
@@ -850,6 +851,7 @@
   "columbia men s hart": "2026-12-13T18:31:02.944785+00:00",
   "columbia northern utilizer ii": "2026-12-13T06:46:19.905873+00:00",
   "columbia park sherpa pullover": "2026-12-08T13:01:13.729834+00:00",
+  "columbia peak to park": "2026-12-22T07:47:08.926710+00:00",
   "columbia pfg bonehead lea": "2026-12-02T15:46:07.882543+00:00",
   "columbia pfg castback non": "2026-11-26T19:01:03.236953+00:00",
   "columbia phg ascender ii": "2026-12-14T13:16:48.250817+00:00",
@@ -3205,7 +3207,7 @@
  "last_group_at": "2026-12-21T17:04:27.296339+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T20:34:37.136595+00:00",
- "last_post_at": "2026-12-22T07:16:41.113490+00:00",
+ "last_post_at": "2026-12-22T07:47:08.926086+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4494,14 +4496,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-22-8",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-22-9",
    "store": "amazon_focus",
    "url": "focus"
@@ -4719,6 +4713,7 @@
   "B09H25VF96": "2026-12-04T09:30:56.631931+00:00",
   "B09JFV7HHY": "2026-11-23T14:05:33.168530+00:00",
   "B09K3FWMPL": "2026-12-15T18:31:45.948951+00:00",
+  "B09KMF8C1W": "2026-12-22T07:47:08.830082+00:00",
   "B09KSXF1GP": "2026-12-10T11:16:22.286235+00:00",
   "B09KT749KH": "2026-12-12T18:02:04.334719+00:00",
   "B09NCHWVKG": "2026-12-09T15:02:14.277292+00:00",
@@ -5919,10 +5914,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/magsafe stand",
   "pick",
-  "aliexpress/rc wall climbing car"
+  "aliexpress/rc wall climbing car",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -5933,17 +5928,16 @@
   "hi"
  ],
  "recent_themes": [
-  "home",
   "kitchen",
   "fashion",
   "car",
   "kitchen",
   "tech",
   "other",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "DEWALT DCD887 Wireless Brushless Electric Screwdriver Drill Tool Cordless Power Tool for Removing Screws And Drilling",
   "Calvin Klein Men's Cotton Classics 5-Pack Undershirts",
   "1pc Water Pump For Pet Fountain Stainless Steel Water Feeder Water Pump SMA-800 Ultra-Quiet USB\uff08No Plug Only Water Pump \uff09",
   "UGREEN USB C Hub 5 in 1 Multiport USB Adapter 4K HDMI, 100W Power Delivery",
@@ -5954,7 +5948,8 @@
   "imarku 16\" Magnetic Knife Strip, Dark Wood Wall Mount Knife Holder",
   "VRIG Magnetic Phone Holder Stand MagSafe Cold Shoe Tripod Mount w 1/4 Screw for iPhone Android Phone Desktop Live Streaming Vlog",
   "Calvin Klein Women's Slim Fit Graphic Monogram Tee",
-  "1:16 Scale 4\u00d74 RC Car K31 2.4G Alloy Remote-Controlled Climbing Truck Drifting Electric Toys Model Boy Childrens Christmas Gifts"
+  "1:16 Scale 4\u00d74 RC Car K31 2.4G Alloy Remote-Controlled Climbing Truck Drifting Electric Toys Model Boy Childrens Christmas Gifts",
+  "Columbia Womens Peak to Park\u2122 ii Insulated Hooded Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6287,7 +6282,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137156,
  "user_msgs": [
   {
