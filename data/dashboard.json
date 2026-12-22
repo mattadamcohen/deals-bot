@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T19:08:35.595185+00:00",
+ "generated_at": "2026-12-22T07:03:17.593767+00:00",
  "telegram": {
-  "subscribers": 686,
+  "subscribers": 694,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -86,6 +86,10 @@
    {
     "date": "2026-12-21",
     "subs": 686
+   },
+   {
+    "date": "2026-12-22",
+    "subs": 694
    }
   ],
   "giveaway_entries": 12,
@@ -119,7 +123,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1366,
+  "total": 1372,
   "by_day": [
    [
     "2026-11-14",
@@ -171,7 +175,7 @@
    ],
    [
     "2026-11-26",
-    42
+    41
    ],
    [
     "2026-11-27",
@@ -219,7 +223,7 @@
    ],
    [
     "2026-12-08",
-    36
+    35
    ],
    [
     "2026-12-09",
@@ -235,11 +239,11 @@
    ],
    [
     "2026-12-12",
-    38
+    37
    ],
    [
     "2026-12-13",
-    38
+    37
    ],
    [
     "2026-12-14",
@@ -263,7 +267,7 @@
    ],
    [
     "2026-12-19",
-    46
+    44
    ],
    [
     "2026-12-20",
@@ -271,31 +275,35 @@
    ],
    [
     "2026-12-21",
-    50
+    53
+   ],
+   [
+    "2026-12-22",
+    9
    ]
   ],
   "by_store": {
-   "amazon": 659,
-   "aliexpress": 669,
+   "amazon": 660,
+   "aliexpress": 674,
    "ksp": 38
   },
   "by_theme": {
-   "tech": 288,
+   "tech": 289,
    "fashion": 273,
-   "other": 236,
-   "home": 197,
+   "other": 238,
+   "home": 198,
    "kids": 163,
-   "kitchen": 89,
+   "kitchen": 90,
    "sport": 44,
-   "car": 39,
+   "car": 40,
    "beauty": 37
   },
   "ships_from_israel": 20,
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 289,
-  "posts": 164
+  "followers": 290,
+  "posts": 165
  },
  "aliexpress": {
   "items": 105,
@@ -304,9 +312,9 @@
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 30,
+   "Buyer Confirmed Receipt": 31,
    "Invalid": 2,
-   "Payment Completed": 75
+   "Payment Completed": 74
   },
   "by_day": [
    [
@@ -647,7 +655,7 @@
    },
    {
     "date": "2026-12-03",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 4.05,
     "commission": 0.36,
     "title": "Solar Ultrasonic Bird Repellent Deer Repellent Cat Repellent"
