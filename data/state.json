@@ -25,7 +25,6 @@
   "fidget toy": "2026-12-20T18:31:46.466157+00:00",
   "fridge organizer": "2026-12-19T10:46:05.125131+00:00",
   "furniture wheels self adhesive": "2026-12-21T17:16:33.074136+00:00",
-  "gaming headset": "2026-12-18T14:16:40.812475+00:00",
   "gaming mouse wireless": "2026-12-21T10:18:18.376181+00:00",
   "gift for women": "2026-12-22T11:15:46.744330+00:00",
   "gift set for men": "2026-12-22T13:02:01.358800+00:00",
@@ -33,6 +32,7 @@
   "jigsaw puzzle 1000 pieces": "2026-12-21T16:20:02.528552+00:00",
   "kids gift toy": "2026-12-19T06:46:19.086602+00:00",
   "kids night light": "2026-12-19T08:16:53.451406+00:00",
+  "kids science experiment kit": "2026-12-22T14:46:09.903348+00:00",
   "kids smart watch gps": "2026-12-18T20:16:08.051077+00:00",
   "kids tablet case": "2026-12-19T17:31:52.140095+00:00",
   "kids thermal printer": "2026-12-19T05:31:18.512466+00:00",
@@ -60,7 +60,6 @@
   "solar security camera outdoor": "2026-12-21T13:16:36.595239+00:00",
   "squishy blind box": "2026-12-20T05:31:04.684824+00:00",
   "squishy set": "2026-12-20T20:46:04.025254+00:00",
-  "tool set home": "2026-12-18T13:02:27.772896+00:00",
   "under bed storage": "2026-12-20T15:46:12.894575+00:00",
   "vegetable peeler": "2026-12-18T17:46:17.739411+00:00",
   "waterproof sealing tape": "2026-12-21T06:16:23.849406+00:00",
@@ -258,7 +257,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-22": 23
+  "2026-12-22": 24
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -927,7 +926,7 @@
   "diy balloon car racer": "2026-12-17T12:46:49.089013+00:00",
   "diy cartoon animal d": "2026-11-27T07:30:56.615418+00:00",
   "diy pen creator studio": "2026-12-15T11:20:35.186080+00:00",
-  "diy rc car model": "2026-12-13T06:31:15.792193+00:00",
+  "diy rc car model": "2026-12-22T14:46:13.406156+00:00",
   "diy retro electrical appliances": "2026-12-18T10:46:16.969335+00:00",
   "diy squishy making kit": "2026-12-05T17:45:50.794601+00:00",
   "dkny pants": "2026-12-04T11:31:01.987757+00:00",
@@ -2612,7 +2611,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 699,
+ "giveaway_last_count": 700,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3202,7 +3201,8 @@
   "436517195",
   "1231866898",
   "8299505357",
-  "6008258159"
+  "6008258159",
+  "1724417948"
  ],
  "group_idx": 3,
  "group_sent": {
@@ -3222,7 +3222,7 @@
  "last_group_at": "2026-12-22T10:08:42.421683+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-22T10:34:29.402857+00:00",
- "last_post_at": "2026-12-22T14:31:07.152681+00:00",
+ "last_post_at": "2026-12-22T14:46:13.405975+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3313,7 +3313,7 @@
    "left": 3
   },
   "2026-12-22": {
-   "joined": 10,
+   "joined": 11,
    "left": 2
   }
  },
@@ -5783,6 +5783,7 @@
   "ali-1005009982670101": "2026-11-27T06:45:51.087038+00:00",
   "ali-1005009984118747": "2026-11-23T10:01:23.227151+00:00",
   "ali-1005010037325307": "2026-11-22T13:15:44.525647+00:00",
+  "ali-1005010041401106": "2026-12-22T14:46:13.360508+00:00",
   "ali-1005010041961832": "2026-11-20T11:00:57.309222+00:00",
   "ali-1005010044059225": "2026-12-21T12:31:16.704332+00:00",
   "ali-1005010044078793": "2026-12-20T08:15:58.533110+00:00",
@@ -6144,10 +6145,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/gift set for men",
   "pick",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/kids science experiment kit"
  ],
  "recent_groups": [
   "beauty",
@@ -6158,17 +6159,16 @@
   "electronics"
  ],
  "recent_themes": [
-  "home",
   "kids",
   "fashion",
   "tech",
   "home",
   "fashion",
   "tech",
-  "fashion"
+  "fashion",
+  "kids"
  ],
  "recent_titles": [
-  "Cartoon Kids Projection Watch 24 Images Digital Electronic Wristwatch Multifunctional Toy Watch Fans Birthday Party Favors Gift",
   "Wrangler Women's Relaxed Fit Girlfriend Denim Jacket",
   "Natural Rattan Bread Proofing Basket Handmade Rattan Wicker Baking Bowl Dough Fermentation Sourdough Banneton Bread Basket",
   "Govee RGBIC Floor Lamp Basic, 1000lm LED Corner Lamp",
@@ -6179,7 +6179,8 @@
   "10Pcs 2D Flat Wooden Decorations, German Style Natural Wood Santa & Gingerbread Man Doll Ornaments, Holiday Decor Set",
   "Tommy Hilfiger Men's Active Soft Shell Jacket",
   "UGREEN ClipBuds Open-Ear Wireless Headphones Bluetooth 6.0 with 4 Mic Clear Call, Earbuds Clip on Earphones 30H Playtime",
-  "Under Armour Men's Charged+ Ascend Running Shoes"
+  "Under Armour Men's Charged+ Ascend Running Shoes",
+  "DIY RC Car Model Assemble Kit Mini Teaching Learning STEM Project Science Education Aid Experiment Toys for Kids Children Gifts"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6536,8 +6537,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
- "tg_offset": 260137161,
+ "since_ali": 0,
+ "tg_offset": 260137162,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
