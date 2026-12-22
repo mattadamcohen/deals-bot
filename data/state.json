@@ -36,6 +36,7 @@
   "kids tablet case": "2026-12-19T17:31:52.140095+00:00",
   "kids thermal printer": "2026-12-19T05:31:18.512466+00:00",
   "kids toys": "2026-12-22T09:01:15.531720+00:00",
+  "kitchen gadgets": "2026-12-22T09:46:09.303167+00:00",
   "led drawing board kids": "2026-12-20T13:35:26.362815+00:00",
   "lint remover": "2026-12-20T17:09:16.098243+00:00",
   "magnetic car phone holder": "2026-12-20T08:15:55.215654+00:00",
@@ -250,7 +251,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-22": 12
+  "2026-12-22": 13
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1281,6 +1282,7 @@
   "multifunction wireless charger stand": "2026-12-15T11:20:35.286771+00:00",
   "multifunctional digital travel packing": "2026-12-13T11:30:57.100642+00:00",
   "n m gears inch": "2026-11-23T09:05:43.844086+00:00",
+  "natural rattan bread proofing": "2026-12-22T09:46:15.324540+00:00",
   "naturehike camping kitchen seasoning": "2026-12-21T08:49:29.779783+00:00",
   "nautica basic crew neck": "2026-11-29T07:01:33.782562+00:00",
   "nautica bifold leather wallet": "2026-12-07T13:16:53.768410+00:00",
@@ -3207,7 +3209,7 @@
  "last_group_at": "2026-12-21T17:04:27.296339+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-22T08:19:41.380218+00:00",
- "last_post_at": "2026-12-22T09:31:34.700484+00:00",
+ "last_post_at": "2026-12-22T09:46:15.324373+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4463,14 +4465,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-22-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-22-11",
@@ -4482,6 +4476,22 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-22-10",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-22-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-22-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5148,6 +5158,7 @@
   "ali-1005001604803924": "2026-12-03T18:01:01.296940+00:00",
   "ali-1005003087368277": "2026-12-15T12:46:22.338995+00:00",
   "ali-1005003118120456": "2026-12-06T15:45:57.186512+00:00",
+  "ali-1005004276749125": "2026-12-22T09:46:15.263969+00:00",
   "ali-1005004370747413": "2026-11-20T15:31:03.427709+00:00",
   "ali-1005004653139060": "2026-12-18T16:46:06.226629+00:00",
   "ali-1005005040902790": "2026-12-01T06:01:04.587796+00:00",
@@ -5902,10 +5913,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/mini projector",
   "pick",
   "aliexpress/kids toys",
-  "pick"
+  "pick",
+  "aliexpress/kitchen gadgets"
  ],
  "recent_groups": [
   "fashion",
@@ -5916,17 +5927,16 @@
   "hi"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "kids",
   "fashion",
   "tech",
   "fashion",
   "kids",
-  "fashion"
+  "fashion",
+  "kitchen"
  ],
  "recent_titles": [
-  "Air Fryer Grill Rack Equipped with Four Skewers, Carbon Steel Baking Grid for Outdoor Barbecue Oven Cooking Accessories",
   "Nautica Men's Golf Windbreaker Jacket",
   "Original High Endurance micro Tf SD Card V30 U3 C10 Professional Memory card for dash cam or home monitoring 128GB",
   "imarku 16\" Magnetic Knife Strip, Dark Wood Wall Mount Knife Holder",
@@ -5937,7 +5947,8 @@
   "Salange Mini Projector Wall Mount Stand Ceiling Bracket Holder for HY300 YG300 J15 HY320 Mini Projector DV Security Web Camera",
   "Calvin Klein Women's High Rise Straight Fit Jeans",
   "Cartoon Kids Projection Watch 24 Images Digital Electronic Wristwatch Multifunctional Toy Watch Fans Birthday Party Favors Gift",
-  "Wrangler Women's Relaxed Fit Girlfriend Denim Jacket"
+  "Wrangler Women's Relaxed Fit Girlfriend Denim Jacket",
+  "Natural Rattan Bread Proofing Basket Handmade Rattan Wicker Baking Bowl Dough Fermentation Sourdough Banneton Bread Basket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6270,7 +6281,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137158,
  "user_msgs": [
   {
