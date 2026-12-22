@@ -28,12 +28,11 @@
   "gaming mouse wireless": "2026-12-21T10:18:18.376181+00:00",
   "gift for women": "2026-12-22T11:15:46.744330+00:00",
   "gift set for men": "2026-12-22T13:02:01.358800+00:00",
-  "hiking backpack lightweight": "2026-12-18T19:31:28.842909+00:00",
   "jigsaw puzzle 1000 pieces": "2026-12-21T16:20:02.528552+00:00",
   "kids gift toy": "2026-12-19T06:46:19.086602+00:00",
   "kids night light": "2026-12-19T08:16:53.451406+00:00",
+  "kids school backpack": "2026-12-22T20:16:34.415194+00:00",
   "kids science experiment kit": "2026-12-22T14:46:09.903348+00:00",
-  "kids smart watch gps": "2026-12-18T20:16:08.051077+00:00",
   "kids tablet case": "2026-12-19T17:31:52.140095+00:00",
   "kids thermal printer": "2026-12-19T05:31:18.512466+00:00",
   "kids toys": "2026-12-22T09:01:15.531720+00:00",
@@ -263,7 +262,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-22": 35
+  "2026-12-22": 36
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -886,7 +885,7 @@
   "custom acrylic plaque customizable": "2026-12-14T20:31:13.944011+00:00",
   "cusu memoria ram ddr": "2026-12-01T05:30:55.708826+00:00",
   "cute bubble blowing bun": "2026-12-14T07:46:02.366154+00:00",
-  "cute cartoon dinosaur baby": "2026-12-06T05:21:06.753085+00:00",
+  "cute cartoon dinosaur baby": "2026-12-22T20:16:38.475492+00:00",
   "cute expression alarm clock": "2026-11-23T05:30:55.624052+00:00",
   "cute little monkey pendant": "2026-12-11T06:30:56.899997+00:00",
   "cute little spider little": "2026-11-30T05:30:54.786929+00:00",
@@ -3215,7 +3214,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-22T18:09:54.891834+00:00",
- "last_post_at": "2026-12-22T20:01:38.604607+00:00",
+ "last_post_at": "2026-12-22T20:16:38.475290+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4690,6 +4689,14 @@
    "sid": "focus-kitchen-and-home-2026-12-22-21",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-22-22",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5784,6 +5791,7 @@
   "ali-1005010111453617": "2026-11-23T05:45:47.839435+00:00",
   "ali-1005010114104695": "2026-12-11T19:01:53.219962+00:00",
   "ali-1005010137645720": "2026-12-05T18:30:55.102776+00:00",
+  "ali-1005010148604660": "2026-12-22T20:16:38.451570+00:00",
   "ali-1005010152716801": "2026-12-01T10:30:58.984723+00:00",
   "ali-1005010154988579": "2026-11-27T08:02:08.039142+00:00",
   "ali-1005010155346114": "2026-12-01T19:30:57.479381+00:00",
@@ -6126,10 +6134,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "home-garden",
   "pick",
   "aliexpress/travel neck pillow",
-  "pick"
+  "pick",
+  "aliexpress/kids school backpack"
  ],
  "recent_groups": [
   "fashion",
@@ -6140,17 +6148,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "kitchen",
   "tech",
   "fashion",
   "fashion",
   "home",
   "tech",
   "fashion",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "Under Armour Men's Charged+ Ascend Running Shoes",
   "DIY RC Car Model Assemble Kit Mini Teaching Learning STEM Project Science Education Aid Experiment Toys for Kids Children Gifts",
   "JBL Tune 310C - Wired Hi-Res in-Ear Headphones, Tangle-Free Flat Cable, 3-Button Remote with Microphone (White)",
   "ZYFeeder 2.2L Automatic Cat Water Fountain Square Stainless Steel Pet Water Feeder Dog Water Fountain with window\uff08No 5V 1A Plug\uff09",
@@ -6161,7 +6168,8 @@
   "Owala SmoothSip Slider Insulated Travel Coffee Cup 12 oz Vanilla Bean",
   "Yanhama K100 \u05e9\u05d5\u05d0\u05d1 \u05d0\u05d1\u05e7 \u05d0\u05dc\u05d7\u05d5\u05d8\u05d9 Wet & Dry Vacuum Cleaner 15000Pa Powerful Suction 3-In-1 Self-Cleaning 55 Mins Runtime 180\u00b0 Lay-Flat 104,000 RPM, 170W, 99.99% Sterilization Smart LED Local Delivery in Israel 1-Year Warranty.",
   "Flocking Inflatable Square Pillow Inflatable Travel Pillow Airplane Car Folding Pillows Outdoor Camping Portable Storage Pillow",
-  "Champion Women's Fleece Hoodie With Satin Applique, Standard Fit, Midweight Fleece Fabric"
+  "Champion Women's Fleece Hoodie With Satin Applique, Standard Fit, Midweight Fleece Fabric",
+  "Cute Cartoon Dinosaur Baby Backpacks Kindergarten Schoolbag Children Boys Girls School Bags Adjustable Animals Kid Backpack"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6518,7 +6526,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137166,
  "user_msgs": [
   {
