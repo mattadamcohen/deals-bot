@@ -7,7 +7,6 @@
   "air fryer accessories": "2026-12-22T05:01:39.293000+00:00",
   "aroma diffuser": "2026-12-19T20:31:18.568298+00:00",
   "bag sealing clips": "2026-12-20T10:46:06.234099+00:00",
-  "building blocks set": "2026-12-18T10:46:11.189152+00:00",
   "camping cookware set": "2026-12-21T08:49:25.444648+00:00",
   "camping lantern": "2026-12-20T06:31:10.182232+00:00",
   "car jump starter": "2026-12-19T19:15:56.845762+00:00",
@@ -28,6 +27,7 @@
   "furniture wheels self adhesive": "2026-12-21T17:16:33.074136+00:00",
   "gaming headset": "2026-12-18T14:16:40.812475+00:00",
   "gaming mouse wireless": "2026-12-21T10:18:18.376181+00:00",
+  "gift for women": "2026-12-22T11:15:46.744330+00:00",
   "hiking backpack lightweight": "2026-12-18T19:31:28.842909+00:00",
   "jigsaw puzzle 1000 pieces": "2026-12-21T16:20:02.528552+00:00",
   "kids gift toy": "2026-12-19T06:46:19.086602+00:00",
@@ -252,7 +252,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-22": 15
+  "2026-12-22": 16
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1220,6 +1220,7 @@
   "luna storytime book projector": "2026-12-20T09:50:05.580154+00:00",
   "luncheon meat egg cutter": "2026-11-28T17:45:50.940133+00:00",
   "luxe color changing foundation": "2026-11-30T12:05:04.311102+00:00",
+  "luxury passport cover luggage": "2026-12-22T11:15:52.046818+00:00",
   "m led fairy string": "2026-11-28T19:00:56.429181+00:00",
   "m leds christmas lights": "2026-11-24T14:01:03.014986+00:00",
   "m m solar string": "2026-11-22T18:15:51.750745+00:00",
@@ -3209,7 +3210,7 @@
  "last_group_at": "2026-12-22T10:08:42.421683+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-22T10:34:29.402857+00:00",
- "last_post_at": "2026-12-22T11:02:14.072113+00:00",
+ "last_post_at": "2026-12-22T11:15:52.046694+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4469,14 +4470,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-22-10",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-22-11",
@@ -4496,6 +4489,14 @@
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-22-12",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-22-13",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5717,6 +5718,7 @@
   "ali-1005012126115972": "2026-11-27T10:05:43.829713+00:00",
   "ali-1005012150674127": "2026-12-16T12:31:33.520509+00:00",
   "ali-1005012163432487": "2026-12-08T18:16:55.024386+00:00",
+  "ali-1005012165958265": "2026-12-22T11:15:51.990279+00:00",
   "ali-1005012172793474": "2026-11-26T06:15:58.935965+00:00",
   "ali-1005012172855197": "2026-11-29T05:31:05.238341+00:00",
   "ali-1005012217464856": "2026-12-21T19:31:14.091596+00:00",
@@ -5920,10 +5922,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids toys",
   "pick",
   "aliexpress/kitchen gadgets",
-  "electronics/6563140011"
+  "electronics/6563140011",
+  "aliexpress/gift for women"
  ],
  "recent_groups": [
   "beauty",
@@ -5934,17 +5936,16 @@
   "electronics"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "tech",
   "fashion",
   "kids",
   "fashion",
   "kitchen",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "Original High Endurance micro Tf SD Card V30 U3 C10 Professional Memory card for dash cam or home monitoring 128GB",
   "imarku 16\" Magnetic Knife Strip, Dark Wood Wall Mount Knife Holder",
   "VRIG Magnetic Phone Holder Stand MagSafe Cold Shoe Tripod Mount w 1/4 Screw for iPhone Android Phone Desktop Live Streaming Vlog",
   "Calvin Klein Women's Slim Fit Graphic Monogram Tee",
@@ -5955,7 +5956,8 @@
   "Cartoon Kids Projection Watch 24 Images Digital Electronic Wristwatch Multifunctional Toy Watch Fans Birthday Party Favors Gift",
   "Wrangler Women's Relaxed Fit Girlfriend Denim Jacket",
   "Natural Rattan Bread Proofing Basket Handmade Rattan Wicker Baking Bowl Dough Fermentation Sourdough Banneton Bread Basket",
-  "Govee RGBIC Floor Lamp Basic, 1000lm LED Corner Lamp"
+  "Govee RGBIC Floor Lamp Basic, 1000lm LED Corner Lamp",
+  "Luxury Passport Cover Luggage Tag Gift Box Set Custom Name Men Women Present Travel Accessories Suitcase Label Passport Holder"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6288,7 +6290,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137158,
  "user_msgs": [
   {
