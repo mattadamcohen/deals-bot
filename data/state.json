@@ -28,7 +28,6 @@
   "fridge organizer": "2026-12-19T10:46:05.125131+00:00",
   "furniture wheels self adhesive": "2026-12-21T17:16:33.074136+00:00",
   "gaming headset": "2026-12-18T14:16:40.812475+00:00",
-  "gaming keyboard mechanical": "2026-12-18T06:16:37.073269+00:00",
   "gaming mouse wireless": "2026-12-21T10:18:18.376181+00:00",
   "hiking backpack lightweight": "2026-12-18T19:31:28.842909+00:00",
   "jigsaw puzzle 1000 pieces": "2026-12-21T16:20:02.528552+00:00",
@@ -41,6 +40,7 @@
   "led drawing board kids": "2026-12-20T13:35:26.362815+00:00",
   "lint remover": "2026-12-20T17:09:16.098243+00:00",
   "magnetic car phone holder": "2026-12-20T08:15:55.215654+00:00",
+  "magsafe stand": "2026-12-22T06:30:58.629980+00:00",
   "makeup organizer": "2026-12-19T18:15:57.822107+00:00",
   "motion sensor night light": "2026-12-20T20:16:51.574672+00:00",
   "pet water fountain": "2026-12-21T20:01:26.924197+00:00",
@@ -247,7 +247,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-22": 4
+  "2026-12-22": 5
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1679,6 +1679,7 @@
   "video baby monitor with": "2026-11-24T11:45:51.546585+00:00",
   "video walkie talkies usb": "2026-11-25T07:00:58.089064+00:00",
   "viking revolution facial skin": "2026-12-18T18:31:20.822523+00:00",
+  "vrig magnetic phone holder": "2026-12-22T06:31:02.479731+00:00",
   "vxe dragonfly r wireless": "2026-11-26T14:15:53.977345+00:00",
   "w turbo fast charger": "2026-12-04T13:01:03.881155+00:00",
   "wall mount for tp-link": "2026-12-10T16:47:52.584212+00:00",
@@ -2595,7 +2596,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 694,
+ "giveaway_last_count": 693,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3199,7 +3200,7 @@
  "last_group_at": "2026-12-21T17:04:27.296339+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-21T20:34:37.136595+00:00",
- "last_post_at": "2026-12-22T06:16:17.443838+00:00",
+ "last_post_at": "2026-12-22T06:31:02.479516+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3291,7 +3292,7 @@
   },
   "2026-12-22": {
    "joined": 4,
-   "left": 1
+   "left": 2
   }
  },
  "next_category": 12,
@@ -5471,6 +5472,7 @@
   "ali-1005008870372901": "2026-11-29T10:47:21.686468+00:00",
   "ali-1005008892761342": "2026-11-27T13:16:22.689394+00:00",
   "ali-1005008893241017": "2026-11-25T06:45:51.385556+00:00",
+  "ali-1005008906318140": "2026-12-22T06:31:02.415263+00:00",
   "ali-1005008979722815": "2026-11-18T13:01:51.316344+00:00",
   "ali-1005008993557730": "2026-11-24T14:30:56.320963+00:00",
   "ali-1005009012821000": "2026-11-26T07:45:46.413200+00:00",
@@ -5910,10 +5912,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/air fryer accessories",
   "pick",
   "aliexpress/dash cam",
-  "pick"
+  "pick",
+  "aliexpress/magsafe stand"
  ],
  "recent_groups": [
   "fashion",
@@ -5924,17 +5926,16 @@
   "hi"
  ],
  "recent_themes": [
-  "other",
   "pets",
   "tech",
   "home",
   "kitchen",
   "fashion",
   "car",
-  "kitchen"
+  "kitchen",
+  "tech"
  ],
  "recent_titles": [
-  "Champion Women's Powerblend Fleece Hoodie, Tonal Script Logo",
   "10-40Lbs Resistance Bands Set 5 Different Levels Yoga Loop Bands Stretch Home Gym Exercise Fitness Equipment Pilates Training",
   "Reebok Mens Hooded Puffer Jacket - Lightweight Quilted Winter Coat",
   "DEWALT DCD887 Wireless Brushless Electric Screwdriver Drill Tool Cordless Power Tool for Removing Screws And Drilling",
@@ -5945,7 +5946,8 @@
   "Air Fryer Grill Rack Equipped with Four Skewers, Carbon Steel Baking Grid for Outdoor Barbecue Oven Cooking Accessories",
   "Nautica Men's Golf Windbreaker Jacket",
   "Original High Endurance micro Tf SD Card V30 U3 C10 Professional Memory card for dash cam or home monitoring 128GB",
-  "imarku 16\" Magnetic Knife Strip, Dark Wood Wall Mount Knife Holder"
+  "imarku 16\" Magnetic Knife Strip, Dark Wood Wall Mount Knife Holder",
+  "VRIG Magnetic Phone Holder Stand MagSafe Cold Shoe Tripod Mount w 1/4 Screw for iPhone Android Phone Desktop Live Streaming Vlog"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6278,8 +6280,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260137154,
+ "since_ali": 0,
+ "tg_offset": 260137155,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
