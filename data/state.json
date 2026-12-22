@@ -35,6 +35,7 @@
   "kids smart watch gps": "2026-12-18T20:16:08.051077+00:00",
   "kids tablet case": "2026-12-19T17:31:52.140095+00:00",
   "kids thermal printer": "2026-12-19T05:31:18.512466+00:00",
+  "kids toys": "2026-12-22T09:01:15.531720+00:00",
   "led drawing board kids": "2026-12-20T13:35:26.362815+00:00",
   "lint remover": "2026-12-20T17:09:16.098243+00:00",
   "magnetic car phone holder": "2026-12-20T08:15:55.215654+00:00",
@@ -249,7 +250,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-22": 10
+  "2026-12-22": 11
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -793,6 +794,7 @@
   "carhartt iconic k logo": "2026-12-20T18:01:54.216849+00:00",
   "carhartt loose fit heavyweight": "2026-12-18T18:01:36.840762+00:00",
   "carote ceramic nonstick qt": "2026-11-26T10:45:57.114803+00:00",
+  "cartoon projection watch images": "2026-12-22T09:01:18.975656+00:00",
   "casio a wa series": "2026-12-08T16:50:22.162507+00:00",
   "casio g-shock gd b": "2026-12-03T19:46:00.012984+00:00",
   "casio la wh series": "2026-12-18T09:05:02.593675+00:00",
@@ -1755,7 +1757,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-07-11",
   "focus-men-s-brand-fashion-2026-12-07-12",
   "focus-men-s-brand-fashion-2026-12-07-18",
   "focus-men-s-brand-fashion-2026-12-07-21",
@@ -1814,7 +1815,8 @@
   "focus-men-s-brand-fashion-2026-12-21-11",
   "focus-men-s-brand-fashion-2026-12-21-12",
   "focus-men-s-brand-fashion-2026-12-21-18",
-  "focus-men-s-brand-fashion-2026-12-21-21"
+  "focus-men-s-brand-fashion-2026-12-21-21",
+  "focus-men-s-brand-fashion-2026-12-22-11"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3203,7 +3205,7 @@
  "last_group_at": "2026-12-21T17:04:27.296339+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-22T08:19:41.380218+00:00",
- "last_post_at": "2026-12-22T08:46:21.325032+00:00",
+ "last_post_at": "2026-12-22T09:01:18.975495+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4459,9 +4461,33 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-22-10",
+   "sid": "focus-2026-12-22-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-22-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-22-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-22-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5744,6 +5770,7 @@
   "ali-1005012918240718": "2026-11-22T19:00:55.421495+00:00",
   "ali-1005012925166688": "2026-11-23T19:00:57.004740+00:00",
   "ali-1005012943464471": "2026-11-25T15:04:35.569379+00:00",
+  "ali-1005012948271475": "2026-12-22T09:01:18.921304+00:00",
   "ali-1005012959367143": "2026-11-22T11:15:44.234592+00:00",
   "ali-1005012977857852": "2026-12-11T08:01:11.193401+00:00",
   "ali-1005012977941551": "2026-12-12T06:01:02.440696+00:00",
@@ -5880,10 +5907,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/rc wall climbing car",
   "pick",
   "aliexpress/mini projector",
-  "pick"
+  "pick",
+  "aliexpress/kids toys"
  ],
  "recent_groups": [
   "fashion",
@@ -5894,17 +5921,16 @@
   "hi"
  ],
  "recent_themes": [
-  "car",
   "kitchen",
   "tech",
   "other",
   "kids",
   "fashion",
   "tech",
-  "fashion"
+  "fashion",
+  "kids"
  ],
  "recent_titles": [
-  "UGREEN USB C Hub 5 in 1 Multiport USB Adapter 4K HDMI, 100W Power Delivery",
   "RAK Magnetic Wristband for Tools, 10 Powerful Magnets, Holds Screws Nails Bolts and Drill Bits, Adjustable Mesh Strap, 1680 Ballistic Nylon, Gift for Dad, Men & Handyman, Black",
   "Air Fryer Grill Rack Equipped with Four Skewers, Carbon Steel Baking Grid for Outdoor Barbecue Oven Cooking Accessories",
   "Nautica Men's Golf Windbreaker Jacket",
@@ -5915,7 +5941,8 @@
   "1:16 Scale 4\u00d74 RC Car K31 2.4G Alloy Remote-Controlled Climbing Truck Drifting Electric Toys Model Boy Childrens Christmas Gifts",
   "Columbia Womens Peak to Park\u2122 ii Insulated Hooded Jacket",
   "Salange Mini Projector Wall Mount Stand Ceiling Bracket Holder for HY300 YG300 J15 HY320 Mini Projector DV Security Web Camera",
-  "Calvin Klein Women's High Rise Straight Fit Jeans"
+  "Calvin Klein Women's High Rise Straight Fit Jeans",
+  "Cartoon Kids Projection Watch 24 Images Digital Electronic Wristwatch Multifunctional Toy Watch Fans Birthday Party Favors Gift"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6248,7 +6275,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137158,
  "user_msgs": [
   {
