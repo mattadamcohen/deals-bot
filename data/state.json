@@ -61,8 +61,8 @@
   "solar security camera outdoor": "2026-12-21T13:16:36.595239+00:00",
   "squishy blind box": "2026-12-20T05:31:04.684824+00:00",
   "squishy set": "2026-12-20T20:46:04.025254+00:00",
+  "travel neck pillow": "2026-12-22T19:31:11.715441+00:00",
   "under bed storage": "2026-12-20T15:46:12.894575+00:00",
-  "vegetable peeler": "2026-12-18T17:46:17.739411+00:00",
   "waterproof sealing tape": "2026-12-21T06:16:23.849406+00:00",
   "wireless earbuds": "2026-12-20T11:46:05.802184+00:00"
  },
@@ -262,7 +262,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-22": 33
+  "2026-12-22": 34
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -989,6 +989,7 @@
   "finish power all in": "2026-11-29T19:45:57.969102+00:00",
   "flannel jacket fleece lined": "2026-12-19T19:31:12.462367+00:00",
   "flextail x vollyc nano": "2026-12-15T17:46:02.030431+00:00",
+  "flocking inflatable square pillow": "2026-12-22T19:31:16.970723+00:00",
   "fntcase for iphone duo": "2026-11-24T17:49:35.767033+00:00",
   "fntcase for iphone pro": "2026-11-26T07:20:35.112618+00:00",
   "foam airplanes": "2026-12-01T12:46:25.527864+00:00",
@@ -1756,7 +1757,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-07-21",
   "focus-men-s-brand-fashion-2026-12-08-11",
   "focus-men-s-brand-fashion-2026-12-08-12",
   "focus-men-s-brand-fashion-2026-12-08-18",
@@ -1815,7 +1815,8 @@
   "focus-men-s-brand-fashion-2026-12-21-21",
   "focus-men-s-brand-fashion-2026-12-22-11",
   "focus-men-s-brand-fashion-2026-12-22-12",
-  "focus-men-s-brand-fashion-2026-12-22-18"
+  "focus-men-s-brand-fashion-2026-12-22-18",
+  "focus-men-s-brand-fashion-2026-12-22-21"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3211,7 +3212,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-22T18:09:54.891834+00:00",
- "last_post_at": "2026-12-22T19:07:48.061577+00:00",
+ "last_post_at": "2026-12-22T19:31:16.970520+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4665,22 +4666,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-22-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-22-19",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-22-20",
@@ -4692,6 +4677,22 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-22-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-22-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-22-21",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5740,6 +5741,7 @@
   "ali-1005009649261137": "2026-11-30T05:30:54.758963+00:00",
   "ali-1005009663596581": "2026-11-18T14:01:59.988171+00:00",
   "ali-1005009664647315": "2026-12-09T12:30:56.279234+00:00",
+  "ali-1005009695929288": "2026-12-22T19:31:16.754125+00:00",
   "ali-1005009695960250": "2026-12-12T10:46:17.881587+00:00",
   "ali-1005009738214436": "2026-12-06T14:19:43.721383+00:00",
   "ali-1005009738330168": "2026-11-28T15:34:18.586323+00:00",
@@ -6128,10 +6130,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "fashion/1045564",
   "home-garden",
-  "pick"
+  "pick",
+  "aliexpress/travel neck pillow"
  ],
  "recent_groups": [
   "fashion",
@@ -6142,17 +6144,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "tech",
   "pets",
   "kitchen",
   "tech",
   "fashion",
   "fashion",
   "home",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "Tommy Hilfiger Men's Active Soft Shell Jacket",
   "UGREEN ClipBuds Open-Ear Wireless Headphones Bluetooth 6.0 with 4 Mic Clear Call, Earbuds Clip on Earphones 30H Playtime",
   "Under Armour Men's Charged+ Ascend Running Shoes",
   "DIY RC Car Model Assemble Kit Mini Teaching Learning STEM Project Science Education Aid Experiment Toys for Kids Children Gifts",
@@ -6163,7 +6164,8 @@
   "Dickies Mens Loose Fit Double Knee Work Pants",
   "Levi's Men's 514 Straight Fit Jeans",
   "Owala SmoothSip Slider Insulated Travel Coffee Cup 12 oz Vanilla Bean",
-  "Yanhama K100 \u05e9\u05d5\u05d0\u05d1 \u05d0\u05d1\u05e7 \u05d0\u05dc\u05d7\u05d5\u05d8\u05d9 Wet & Dry Vacuum Cleaner 15000Pa Powerful Suction 3-In-1 Self-Cleaning 55 Mins Runtime 180\u00b0 Lay-Flat 104,000 RPM, 170W, 99.99% Sterilization Smart LED Local Delivery in Israel 1-Year Warranty."
+  "Yanhama K100 \u05e9\u05d5\u05d0\u05d1 \u05d0\u05d1\u05e7 \u05d0\u05dc\u05d7\u05d5\u05d8\u05d9 Wet & Dry Vacuum Cleaner 15000Pa Powerful Suction 3-In-1 Self-Cleaning 55 Mins Runtime 180\u00b0 Lay-Flat 104,000 RPM, 170W, 99.99% Sterilization Smart LED Local Delivery in Israel 1-Year Warranty.",
+  "Flocking Inflatable Square Pillow Inflatable Travel Pillow Airplane Car Folding Pillows Outdoor Camping Portable Storage Pillow"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6520,7 +6522,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 0,
  "tg_offset": 260137166,
  "user_msgs": [
   {
