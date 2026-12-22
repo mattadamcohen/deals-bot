@@ -566,6 +566,8 @@ def caption(item, category):
         heb = (lambda t: t) if item.get("store") == "ksp" else to_hebrew
         name_he = title_he.split(":")[0] + ": " + heb(short(name, 70)) if item.get("style_of") else heb(short(name, 70))
         desc_he = heb(short(item.get("desc_he") or rest, 110)) if (item.get("desc_he") or rest) else ""
+        if item.get("title_he_fixed"):
+            name_he, desc_he = item["title_he_fixed"], ""
         return caption_short(item, title, name_he, desc_he)
     v = item.setdefault("variant", random.randrange(1000))  # same variant for both languages; stable on re-edits
     he = block(item, category["he"], title_he, L["he"], seasonal_lines(category["slug"], "he") + ([item["note_he"]] if item.get("note_he") else []), v)
