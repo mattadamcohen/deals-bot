@@ -2932,6 +2932,21 @@ def main():
                 time.sleep(1)
         save_state(state)
         return
+    if arg("store") == "pick-preview":  # KEYWORD = a scheduled pick's sid: send its caption to Matt only (Dec 22)
+        pk = next((x for x in CONFIG.get("scheduled_picks", []) if x["sid"] == arg("keyword")), None)
+        found = pick_details(pk, lambda: None) if pk else "no pick with that sid"
+        if isinstance(found, tuple):
+            it, info, category = found
+            for k in ("title", "note_he", "note_en", "style_of"):
+                if pk.get(k):
+                    info[k] = pk[k]
+            item = dict(it, **info)
+            text = caption(item, category)
+            log("PREVIEW\n" + text)
+            tg_owner("👀 תצוגה מקדימה (לא פורסם):\n\n" + text)
+        else:
+            log(f"PREVIEW failed: {found}")
+        return
     if arg("store") == "asin-check":  # ship-to-Israel check for a list of ASINs (keyword = comma list)
         for a in [x.strip() for x in arg("keyword").split(",") if x.strip()]:
             if "/" in a:  # short link from Matt (link.amazon/...) -> ASIN (Dec 15)
