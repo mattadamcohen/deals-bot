@@ -261,7 +261,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-22": 29
+  "2026-12-22": 30
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -523,7 +523,7 @@
   "B0GQBZ67Z2": "2026-12-19T13:31:10.072164+00:00",
   "B0GR2L13SV": "2026-11-30T12:05:04.311093+00:00",
   "B0GR4GWXVW": "2026-12-12T10:31:57.962465+00:00",
-  "B0GR574X4L": "2026-12-08T07:06:18.233706+00:00",
+  "B0GR574X4L": "2026-12-22T17:31:44.841068+00:00",
   "B0GRQY2789": "2026-12-18T19:46:34.866854+00:00",
   "B0GS1X69LD": "2026-12-02T14:45:51.490985+00:00",
   "B0GTWFJM8M": "2026-12-08T10:01:30.523695+00:00",
@@ -914,7 +914,7 @@
   "deep-carbonized bamboo cutting board": "2026-12-22T16:31:45.130277+00:00",
   "dewalt dcd wireless brushless": "2026-12-21T19:31:14.145746+00:00",
   "dewalt wireless brushless high-power": "2026-11-29T20:31:02.589218+00:00",
-  "dickies loose fit double": "2026-12-08T07:06:18.233712+00:00",
+  "dickies loose fit double": "2026-12-22T17:31:44.841073+00:00",
   "dickies original work pants": "2026-12-19T07:16:56.115445+00:00",
   "dickies relaxed fit straight-leg": "2026-12-14T12:16:44.297640+00:00",
   "diesel double down silicone": "2026-11-30T09:01:02.054858+00:00",
@@ -3234,7 +3234,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-22T10:34:29.402857+00:00",
- "last_post_at": "2026-12-22T17:04:36.850325+00:00",
+ "last_post_at": "2026-12-22T17:31:44.840790+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4692,22 +4692,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-22-16",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-22-17",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-22-18",
@@ -5104,7 +5088,7 @@
   "B0D2TPRBSF": "2026-11-30T07:30:54.482432+00:00",
   "B0D2ZWXRT7": "2026-11-27T16:00:59.500528+00:00",
   "B0D32K3FKS": "2026-12-13T19:30:52.317864+00:00",
-  "B0D3692N4F": "2026-12-08T07:06:18.214723+00:00",
+  "B0D3692N4F": "2026-12-22T17:31:44.774715+00:00",
   "B0D36NXKTB": "2026-12-19T07:16:56.019263+00:00",
   "B0D3M316PC": "2026-12-09T07:46:01.993212+00:00",
   "B0D4215HCX": "2026-11-26T11:01:02.567115+00:00",
@@ -6162,10 +6146,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/automatic pet feeder",
   "pick",
-  "aliexpress/phone holder car"
+  "aliexpress/phone holder car",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -6176,17 +6160,16 @@
   "electronics"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "fashion",
   "kids",
   "tech",
   "pets",
   "kitchen",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "NeeDoh-style Fuzz Ball Smile Soft Jellyfish Squish Squeeze Toy Stress Anxiety Relief Stress Sensory Waterproof Water Play Sensory Toy",
   "Tommy Hilfiger Men's Short Sleeve Cotton Pique Polo Shirt in Classic Fit",
   "UGREEN 4K FHD 1080P Webcam 8MP for PC, PDAF Auto Focus, Dual Noise-Cancelling Mics, Web cam Camera for Zoom/Teams/Google Meet",
   "10Pcs 2D Flat Wooden Decorations, German Style Natural Wood Santa & Gingerbread Man Doll Ornaments, Holiday Decor Set",
@@ -6197,7 +6180,8 @@
   "JBL Tune 310C - Wired Hi-Res in-Ear Headphones, Tangle-Free Flat Cable, 3-Button Remote with Microphone (White)",
   "ZYFeeder 2.2L Automatic Cat Water Fountain Square Stainless Steel Pet Water Feeder Dog Water Fountain with window\uff08No 5V 1A Plug\uff09",
   "Deep-Carbonized Bamboo Cutting Board Set of 3 for Kitchen with Stand",
-  "Universal Strong Magnet Phone Stand Holder for Magsafe iPhone 12/13/14/15/16/17 iPad Car Wall Use Ring Holder Tablet Stand"
+  "Universal Strong Magnet Phone Stand Holder for Magsafe iPhone 12/13/14/15/16/17 iPad Car Wall Use Ring Holder Tablet Stand",
+  "Dickies Mens Loose Fit Double Knee Work Pants"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6554,7 +6538,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137163,
  "user_msgs": [
   {
