@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0B4T65TYG",
-  "title": "Skechers Women's Summits Dazzling Haze",
-  "title_he": "Skechers Women's Summits Dazzling Haze",
-  "price": "$64.17",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "26,852",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3228,
-  "image": "https://m.media-amazon.com/images/I/81S3c1EmylL._AC_SL1500_.jpg",
-  "variant": 225,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3228,
-   3229
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/37471953-0bae-4e7c-9f4e-9549a1fc7060/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-21T14:06:48.948453+00:00"
- },
- {
   "asin": "ali-1005011782970080",
   "title": "USB Rechargeable Mini Handheld Vacuum Cleaner Portable Cordless Vacuum with High Power Strong Suction Hand Vacuum for Car Sofa",
   "title_he": "שואב אבק כף יד מיני נטען USB נייד שואב אבק אלחוטי עם עוצמה גבוהה שאיבה ידנית חזקה לספה לרכב",
@@ -1170,5 +1140,35 @@
   "category_en": "Kids toys",
   "category_he": "צעצועים לילדים",
   "posted_at": "2026-12-22T09:01:18.972652+00:00"
+ },
+ {
+  "asin": "B0BMQP1572",
+  "title": "Wrangler Women's Relaxed Fit Girlfriend Denim Jacket",
+  "title_he": "מעיל ג'ינס של חברת Wrangler Relaxed Fit לנשים",
+  "price": "$63.99",
+  "was": "$69.00",
+  "discount": "7%",
+  "rating": "4.6",
+  "reviews": "468",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3293,
+  "image": "https://m.media-amazon.com/images/I/91cSZAc9RNL._AC_SL1500_.jpg",
+  "variant": 824,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3293,
+   3294
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/26d75ee7-a7e6-4e39-afa2-26459ca1333e/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-22T09:31:34.697955+00:00"
  }
 ]

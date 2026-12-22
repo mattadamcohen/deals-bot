@@ -250,7 +250,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-22": 11
+  "2026-12-22": 12
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -356,6 +356,7 @@
   "B0CZLLQN45": "2026-12-10T09:04:26.659150+00:00",
   "B0D11MQ8ZM": "2026-12-20T19:16:59.475432+00:00",
   "B0D1KZ6TDJ": "2026-12-07T14:05:50.535995+00:00",
+  "B0D3JQRHWN": "2026-12-22T09:31:34.700914+00:00",
   "B0D3Z563SY": "2026-12-02T14:20:38.753395+00:00",
   "B0D41STRSX": "2026-12-13T16:49:41.077384+00:00",
   "B0D43L83H1": "2026-11-28T15:01:17.892764+00:00",
@@ -1710,6 +1711,7 @@
   "wrangler cowboy cut slim": "2026-12-11T17:09:27.468146+00:00",
   "wrangler original fit active": "2026-12-20T10:18:58.289036+00:00",
   "wrangler quilted lined jacket": "2026-12-19T07:46:27.801741+00:00",
+  "wrangler relaxed fit girlfriend": "2026-12-22T09:31:34.700924+00:00",
   "wrangler relaxed fit stretch": "2026-11-25T14:45:47.411234+00:00",
   "wrangler retro slim fit": "2026-12-10T07:31:16.016401+00:00",
   "wurkkos cl lumens rechargeable": "2026-11-25T08:46:11.904580+00:00",
@@ -3205,7 +3207,7 @@
  "last_group_at": "2026-12-21T17:04:27.296339+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-22T08:19:41.380218+00:00",
- "last_post_at": "2026-12-22T09:01:18.975495+00:00",
+ "last_post_at": "2026-12-22T09:31:34.700484+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4461,22 +4463,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-22-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-22-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-22-11",
@@ -4488,6 +4474,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-22-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-22-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4755,6 +4749,7 @@
   "B0BGWYD9KC": "2026-11-14T12:25:03.919624+00:00",
   "B0BJ291V2G": "2026-12-19T05:16:21.308602+00:00",
   "B0BLSCY6PR": "2026-12-07T06:50:30.334982+00:00",
+  "B0BMQP1572": "2026-12-22T09:31:34.643953+00:00",
   "B0BNQTXY6C": "2026-12-09T17:09:32.785854+00:00",
   "B0BPLB81LX": "2026-12-06T18:30:57.948194+00:00",
   "B0BQ3537SP": "2026-12-20T11:20:57.008515+00:00",
@@ -5907,10 +5902,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/mini projector",
   "pick",
-  "aliexpress/kids toys"
+  "aliexpress/kids toys",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -5921,17 +5916,16 @@
   "hi"
  ],
  "recent_themes": [
-  "kitchen",
   "tech",
   "other",
   "kids",
   "fashion",
   "tech",
   "fashion",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "RAK Magnetic Wristband for Tools, 10 Powerful Magnets, Holds Screws Nails Bolts and Drill Bits, Adjustable Mesh Strap, 1680 Ballistic Nylon, Gift for Dad, Men & Handyman, Black",
   "Air Fryer Grill Rack Equipped with Four Skewers, Carbon Steel Baking Grid for Outdoor Barbecue Oven Cooking Accessories",
   "Nautica Men's Golf Windbreaker Jacket",
   "Original High Endurance micro Tf SD Card V30 U3 C10 Professional Memory card for dash cam or home monitoring 128GB",
@@ -5942,7 +5936,8 @@
   "Columbia Womens Peak to Park\u2122 ii Insulated Hooded Jacket",
   "Salange Mini Projector Wall Mount Stand Ceiling Bracket Holder for HY300 YG300 J15 HY320 Mini Projector DV Security Web Camera",
   "Calvin Klein Women's High Rise Straight Fit Jeans",
-  "Cartoon Kids Projection Watch 24 Images Digital Electronic Wristwatch Multifunctional Toy Watch Fans Birthday Party Favors Gift"
+  "Cartoon Kids Projection Watch 24 Images Digital Electronic Wristwatch Multifunctional Toy Watch Fans Birthday Party Favors Gift",
+  "Wrangler Women's Relaxed Fit Girlfriend Denim Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6275,7 +6270,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137158,
  "user_msgs": [
   {
