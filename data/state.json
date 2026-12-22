@@ -262,7 +262,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-22": 34
+  "2026-12-22": 35
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -564,6 +564,7 @@
   "B0H4HMC3BN": "2026-12-06T17:15:51.514682+00:00",
   "B0H4JNX1SB": "2026-12-04T09:30:56.660362+00:00",
   "B0H5CMPYMW": "2026-12-19T08:31:03.505055+00:00",
+  "B0H6CT54N3": "2026-12-22T19:46:48.104093+00:00",
   "B0H6WFTW7G": "2026-11-23T06:00:58.848495+00:00",
   "B0H6YCX627": "2026-12-07T20:01:09.670257+00:00",
   "B0H73CC1MD": "2026-11-25T17:01:07.519624+00:00",
@@ -804,6 +805,7 @@
   "casual belt": "2026-11-23T16:15:54.830998+00:00",
   "ceiling fan lamps speeds": "2026-11-23T19:30:56.109634+00:00",
   "cenrr pa car vacuum": "2026-12-20T13:16:40.245898+00:00",
+  "champion fleece hoodie with": "2026-12-22T19:46:48.104100+00:00",
   "champion graphic short sleeve": "2026-12-19T18:31:29.359327+00:00",
   "champion powerblend fleece hoodie": "2026-12-21T17:46:36.447128+00:00",
   "champion powerblend fleece pullover": "2026-12-17T13:16:26.662469+00:00",
@@ -3212,7 +3214,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-22T18:09:54.891834+00:00",
- "last_post_at": "2026-12-22T19:31:16.970520+00:00",
+ "last_post_at": "2026-12-22T19:46:48.103677+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4666,14 +4668,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-22-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-22-20",
@@ -5331,6 +5325,7 @@
   "B0H5J27MLN": "2026-12-17T16:31:40.641753+00:00",
   "B0H5Q6ZYF6": "2026-12-09T19:31:34.821789+00:00",
   "B0H6CK52DX": "2026-12-17T13:16:26.587434+00:00",
+  "B0H6CQVGNQ": "2026-12-22T19:46:48.054785+00:00",
   "B0H6CT6NQX": "2026-12-01T07:01:48.615460+00:00",
   "B0H6CYP13B": "2026-12-21T17:46:36.429438+00:00",
   "B0H71RGBQ3": "2026-11-15T17:09:36.677208+00:00",
@@ -6130,10 +6125,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "fashion/1045564",
   "home-garden",
   "pick",
-  "aliexpress/travel neck pillow"
+  "aliexpress/travel neck pillow",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -6144,17 +6139,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "pets",
   "kitchen",
   "tech",
   "fashion",
   "fashion",
   "home",
   "tech",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "UGREEN ClipBuds Open-Ear Wireless Headphones Bluetooth 6.0 with 4 Mic Clear Call, Earbuds Clip on Earphones 30H Playtime",
   "Under Armour Men's Charged+ Ascend Running Shoes",
   "DIY RC Car Model Assemble Kit Mini Teaching Learning STEM Project Science Education Aid Experiment Toys for Kids Children Gifts",
   "JBL Tune 310C - Wired Hi-Res in-Ear Headphones, Tangle-Free Flat Cable, 3-Button Remote with Microphone (White)",
@@ -6165,7 +6159,8 @@
   "Levi's Men's 514 Straight Fit Jeans",
   "Owala SmoothSip Slider Insulated Travel Coffee Cup 12 oz Vanilla Bean",
   "Yanhama K100 \u05e9\u05d5\u05d0\u05d1 \u05d0\u05d1\u05e7 \u05d0\u05dc\u05d7\u05d5\u05d8\u05d9 Wet & Dry Vacuum Cleaner 15000Pa Powerful Suction 3-In-1 Self-Cleaning 55 Mins Runtime 180\u00b0 Lay-Flat 104,000 RPM, 170W, 99.99% Sterilization Smart LED Local Delivery in Israel 1-Year Warranty.",
-  "Flocking Inflatable Square Pillow Inflatable Travel Pillow Airplane Car Folding Pillows Outdoor Camping Portable Storage Pillow"
+  "Flocking Inflatable Square Pillow Inflatable Travel Pillow Airplane Car Folding Pillows Outdoor Camping Portable Storage Pillow",
+  "Champion Women's Fleece Hoodie With Satin Applique, Standard Fit, Midweight Fleece Fabric"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6522,7 +6517,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137166,
  "user_msgs": [
   {
