@@ -254,7 +254,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-22": 20
+  "2026-12-22": 21
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -382,7 +382,7 @@
   "B0DBSJ1ZMT": "2026-12-09T16:21:57.243759+00:00",
   "B0DC637Z9L": "2026-11-29T15:30:53.155275+00:00",
   "B0DCBL7V6C": "2026-12-09T07:46:02.040265+00:00",
-  "B0DD97P1TX": "2026-12-14T18:16:51.668427+00:00",
+  "B0DD97P1TX": "2026-12-22T13:17:57.583115+00:00",
   "B0DDP6VF9P": "2026-12-17T14:31:02.434193+00:00",
   "B0DDT92PWJ": "2026-11-23T06:46:02.457860+00:00",
   "B0DF2KNRHC": "2026-11-23T18:04:28.430496+00:00",
@@ -1600,7 +1600,7 @@
   "timemore basic mirror pour": "2026-11-23T17:46:20.002492+00:00",
   "tnce tuya wifi zigbee": "2026-11-27T07:15:48.525966+00:00",
   "tom s of maine": "2026-12-06T12:15:56.138205+00:00",
-  "tommy hilfiger active soft": "2026-12-14T18:16:51.668434+00:00",
+  "tommy hilfiger active soft": "2026-12-22T13:17:57.583121+00:00",
   "tommy hilfiger cable knit": "2026-12-10T20:16:20.411566+00:00",
   "tommy hilfiger classic zip": "2026-12-21T05:17:10.201698+00:00",
   "tommy hilfiger down alternative": "2026-12-01T20:16:07.802317+00:00",
@@ -3217,7 +3217,7 @@
  "last_group_at": "2026-12-22T10:08:42.421683+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-22T10:34:29.402857+00:00",
- "last_post_at": "2026-12-22T13:02:05.551325+00:00",
+ "last_post_at": "2026-12-22T13:17:57.582800+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4479,14 +4479,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-22-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-22-15",
    "store": "amazon_focus",
    "url": "focus"
@@ -4498,6 +4490,14 @@
    "sid": "focus-brand-tech-2026-12-22-15",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-22-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -4547,7 +4547,7 @@
   "B015NBTAOW": "2026-12-09T16:21:57.208880+00:00",
   "B0160HYB8S": "2026-11-14T16:08:08.009745+00:00",
   "B0170TFNXM": "2026-12-01T14:16:50.220322+00:00",
-  "B01AWU2HS0": "2026-12-14T18:16:51.625252+00:00",
+  "B01AWU2HS0": "2026-12-22T13:17:57.542417+00:00",
   "B01C3LK3VE": "2026-12-13T20:16:21.040965+00:00",
   "B01C3LKC4W": "2026-12-10T10:04:23.273068+00:00",
   "B01CYZHGC8": "2026-11-20T15:00:56.986352+00:00",
@@ -5925,8 +5925,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/gift set for men"
+  "aliexpress/gift set for men",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -5937,17 +5937,16 @@
   "electronics"
  ],
  "recent_themes": [
-  "fashion",
   "kitchen",
   "tech",
   "home",
   "kids",
   "fashion",
   "tech",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "Columbia Womens Peak to Park\u2122 ii Insulated Hooded Jacket",
   "Salange Mini Projector Wall Mount Stand Ceiling Bracket Holder for HY300 YG300 J15 HY320 Mini Projector DV Security Web Camera",
   "Calvin Klein Women's High Rise Straight Fit Jeans",
   "Cartoon Kids Projection Watch 24 Images Digital Electronic Wristwatch Multifunctional Toy Watch Fans Birthday Party Favors Gift",
@@ -5958,7 +5957,8 @@
   "NeeDoh-style Fuzz Ball Smile Soft Jellyfish Squish Squeeze Toy Stress Anxiety Relief Stress Sensory Waterproof Water Play Sensory Toy",
   "Tommy Hilfiger Men's Short Sleeve Cotton Pique Polo Shirt in Classic Fit",
   "UGREEN 4K FHD 1080P Webcam 8MP for PC, PDAF Auto Focus, Dual Noise-Cancelling Mics, Web cam Camera for Zoom/Teams/Google Meet",
-  "10Pcs 2D Flat Wooden Decorations, German Style Natural Wood Santa & Gingerbread Man Doll Ornaments, Holiday Decor Set"
+  "10Pcs 2D Flat Wooden Decorations, German Style Natural Wood Santa & Gingerbread Man Doll Ornaments, Holiday Decor Set",
+  "Tommy Hilfiger Men's Active Soft Shell Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6291,7 +6291,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137160,
  "user_msgs": [
   {
