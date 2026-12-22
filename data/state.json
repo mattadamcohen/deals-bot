@@ -262,7 +262,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-22": 36
+  "2026-12-22": 37
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -445,6 +445,7 @@
   "B0F4KVRVZC": "2026-11-30T09:01:02.054850+00:00",
   "B0F59CYVPV": "2026-11-27T07:01:19.516001+00:00",
   "B0F5SMW4L8": "2026-12-19T11:16:45.566660+00:00",
+  "B0F6X8S4M2": "2026-12-22T20:32:10.185213+00:00",
   "B0F7QRFKZ7": "2026-12-18T11:16:36.181377+00:00",
   "B0F864161X": "2026-12-11T07:30:59.126407+00:00",
   "B0F92NTGYF": "2026-12-22T05:31:42.192067+00:00",
@@ -1109,7 +1110,7 @@
   "jakah professional electricians tool": "2026-11-25T15:01:09.626908+00:00",
   "japan yell gashapon toys": "2026-11-30T17:06:05.857395+00:00",
   "jbl tune c": "2026-12-22T15:31:48.720785+00:00",
-  "jbl tune c usb-c": "2026-12-18T17:19:21.703094+00:00",
+  "jbl tune c usb-c": "2026-12-22T20:32:10.185220+00:00",
   "jbl wave beam true": "2026-12-13T17:45:50.067668+00:00",
   "jellyfish lamp led color": "2026-12-17T13:31:15.201048+00:00",
   "jkuoo car jump starter": "2026-11-24T10:15:56.687739+00:00",
@@ -3214,7 +3215,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-22T18:09:54.891834+00:00",
- "last_post_at": "2026-12-22T20:16:38.475290+00:00",
+ "last_post_at": "2026-12-22T20:32:10.184781+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4668,14 +4669,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-22-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-22-21",
@@ -5152,6 +5145,7 @@
   "B0DX79V91R": "2026-12-18T18:31:20.877675+00:00",
   "B0DYTQ5GYQ": "2026-11-21T09:34:00.636336+00:00",
   "B0DZBJ3CDW": "2026-12-16T19:00:58.121397+00:00",
+  "B0DZD82GTF": "2026-12-22T20:32:10.134922+00:00",
   "B0F11L4J5J": "2026-12-17T09:31:38.822371+00:00",
   "B0F1HGL69D": "2026-12-06T13:46:17.886483+00:00",
   "B0F1WB2PVS": "2026-11-17T12:01:22.904322+00:00",
@@ -6134,10 +6128,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/travel neck pillow",
   "pick",
-  "aliexpress/kids school backpack"
+  "aliexpress/kids school backpack",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -6148,17 +6142,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "fashion",
   "home",
   "tech",
   "fashion",
   "fashion",
-  "home"
+  "home",
+  "tech"
  ],
  "recent_titles": [
-  "DIY RC Car Model Assemble Kit Mini Teaching Learning STEM Project Science Education Aid Experiment Toys for Kids Children Gifts",
   "JBL Tune 310C - Wired Hi-Res in-Ear Headphones, Tangle-Free Flat Cable, 3-Button Remote with Microphone (White)",
   "ZYFeeder 2.2L Automatic Cat Water Fountain Square Stainless Steel Pet Water Feeder Dog Water Fountain with window\uff08No 5V 1A Plug\uff09",
   "Deep-Carbonized Bamboo Cutting Board Set of 3 for Kitchen with Stand",
@@ -6169,7 +6162,8 @@
   "Yanhama K100 \u05e9\u05d5\u05d0\u05d1 \u05d0\u05d1\u05e7 \u05d0\u05dc\u05d7\u05d5\u05d8\u05d9 Wet & Dry Vacuum Cleaner 15000Pa Powerful Suction 3-In-1 Self-Cleaning 55 Mins Runtime 180\u00b0 Lay-Flat 104,000 RPM, 170W, 99.99% Sterilization Smart LED Local Delivery in Israel 1-Year Warranty.",
   "Flocking Inflatable Square Pillow Inflatable Travel Pillow Airplane Car Folding Pillows Outdoor Camping Portable Storage Pillow",
   "Champion Women's Fleece Hoodie With Satin Applique, Standard Fit, Midweight Fleece Fabric",
-  "Cute Cartoon Dinosaur Baby Backpacks Kindergarten Schoolbag Children Boys Girls School Bags Adjustable Animals Kid Backpack"
+  "Cute Cartoon Dinosaur Baby Backpacks Kindergarten Schoolbag Children Boys Girls School Bags Adjustable Animals Kid Backpack",
+  "JBL Tune 520C USB-C - Wired On-Ear Headphones - Black"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6526,7 +6520,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137166,
  "user_msgs": [
   {

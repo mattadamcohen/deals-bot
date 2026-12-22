@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0F3G4NXW7",
-  "title": "Calvin Klein Women's High Rise Straight Fit Jeans",
-  "title_he": "ג'ינס בגזרה ישרה של קלווין קליין לנשים",
-  "price": "$38.06",
-  "was": "$54.99",
-  "discount": "31%",
-  "rating": "4.0",
-  "reviews": "168",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3290,
-  "image": "https://m.media-amazon.com/images/I/51F-SFdLPVL._AC_SL1414_.jpg",
-  "variant": 268,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3290,
-   3291
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/494542a2-8c72-4960-b76f-ed0f5f72acc5.mov/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-22T08:46:21.322555+00:00"
- },
- {
   "asin": "ali-1005012948271475",
   "title": "Cartoon Kids Projection Watch 24 Images Digital Electronic Wristwatch Multifunctional Toy Watch Fans Birthday Party Favors Gift",
   "title_he": "קריקטורה לילדים שעון הקרנה 24 תמונות שעון יד אלקטרוני דיגיטלי שעון צעצוע רב תכליתי אוהדי מסיבת יום הולדת מתנות טובות",
@@ -1170,5 +1140,35 @@
   "category_en": "School & office",
   "category_he": "בית ספר ומשרד",
   "posted_at": "2026-12-22T20:16:38.471879+00:00"
+ },
+ {
+  "asin": "B0DZD82GTF",
+  "title": "JBL Tune 520C USB-C - Wired On-Ear Headphones - Black",
+  "title_he": "JBL Tune 520C USB-C - אוזניות On-Ear חוטיות - שחורות",
+  "price": "$32.99",
+  "was": "",
+  "discount": "",
+  "rating": "4.2",
+  "reviews": "586",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3357,
+  "image": "https://m.media-amazon.com/images/I/61nQPjl3I1L._AC_SL1500_.jpg",
+  "variant": 824,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3357,
+   3358
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/7fb69da3-6bfd-4df0-b35e-d3c0824496d1/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-22T20:32:10.182142+00:00"
  }
 ]
