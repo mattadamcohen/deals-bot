@@ -554,6 +554,8 @@ def caption(item, category):
         title = f"{brand}-style {rest}"
         item["title"] = title  # the log and the website show the honest name too
         title_he = f"בסגנון {brand}: " + to_hebrew(short(rest))
+    elif item.get("title_he_fixed"):  # Matt's own Hebrew title for a pick (Dec 22)
+        title_he = item["title_he_fixed"]
     elif item.get("store") == "ksp":
         title_he = short(title)
     else:
@@ -2940,6 +2942,8 @@ def main():
             for k in ("title", "note_he", "note_en", "style_of"):
                 if pk.get(k):
                     info[k] = pk[k]
+            if pk.get("title_he"):
+                info["title_he_fixed"] = pk["title_he"]
             item = dict(it, **info)
             text = caption(item, category)
             log("PREVIEW\n" + text)
@@ -3202,6 +3206,8 @@ def main():
             it, info, category = found
             if pk.get("title"):  # Matt-approved honest title (e.g. drop "4K"/brand claims the listing can't back up)
                 info["title"] = pk["title"]
+            if pk.get("title_he"):  # Matt's own Hebrew title
+                info["title_he_fixed"] = pk["title_he"]
             if pk.get("style_of"):  # unofficial brand-style item: label it "בסגנון X"
                 info["style_of"] = pk["style_of"]
             for k in ("note_he", "note_en"):  # a line Matt wants added (e.g. import charges)
