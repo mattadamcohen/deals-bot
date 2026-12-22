@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B07C83SPCP",
-  "title": "Wrangler Authentics Men's Regular Fit Comfort Flex Waist Jean",
-  "title_he": "Wrangler Authentics לגברים Regular Fit Comfort Flex Waist Jean",
-  "price": "$33.76",
-  "was": "",
-  "discount": "",
-  "rating": "4.5",
-  "reviews": "13,675",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3225,
-  "image": "https://m.media-amazon.com/images/I/51GkgJfInTL._AC_SL1080_.jpg",
-  "variant": 601,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3225,
-   3226
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/dabba0a2-d422-408d-9101-51d66c06bbef/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-21T13:31:22.317365+00:00"
- },
- {
   "asin": "ali-1005010089098893",
   "title": "Hot Intelligent Pet Toy Ball Electronic Pet Interactive Toy Moving Ball USB Puppy Automatic Moving Bounce Gift Cat Products.",
   "title_he": "חם אינטליגנטי חיות מחמד צעצוע כדור אלקטרוני לחיות מחמד אינטראקטיבי צעצוע נע כדור USB גור אוטומטי תנועה להקפיץ מתנה מוצרי חתול.",
@@ -1170,5 +1140,35 @@
   "category_en": "Tech",
   "category_he": "גאדג'טים",
   "posted_at": "2026-12-22T08:19:54.832590+00:00"
+ },
+ {
+  "asin": "B0F3G4NXW7",
+  "title": "Calvin Klein Women's High Rise Straight Fit Jeans",
+  "title_he": "ג'ינס בגזרה ישרה של קלווין קליין לנשים",
+  "price": "$38.06",
+  "was": "$54.99",
+  "discount": "31%",
+  "rating": "4.0",
+  "reviews": "168",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3290,
+  "image": "https://m.media-amazon.com/images/I/51F-SFdLPVL._AC_SL1414_.jpg",
+  "variant": 268,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3290,
+   3291
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/494542a2-8c72-4960-b76f-ed0f5f72acc5.mov/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-22T08:46:21.322555+00:00"
  }
 ]

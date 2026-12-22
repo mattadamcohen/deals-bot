@@ -249,7 +249,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-22": 9
+  "2026-12-22": 10
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -264,7 +264,7 @@
   "B0796B148H": "2026-12-03T11:01:44.482208+00:00",
   "B07CD4W3YD": "2026-12-13T05:16:13.734523+00:00",
   "B07F6SYJCJ": "2026-11-29T07:01:33.782557+00:00",
-  "B07GK94R17": "2026-12-01T18:01:47.174114+00:00",
+  "B07GK94R17": "2026-12-22T08:46:21.325396+00:00",
   "B07J41KP2B": "2026-12-21T06:32:11.003826+00:00",
   "B07Q1RN4J2": "2026-12-06T12:01:14.809135+00:00",
   "B07SGPJBZ6": "2026-12-15T08:34:28.701713+00:00",
@@ -763,7 +763,7 @@
   "calvin klein cotton classics": "2026-12-21T19:46:39.951940+00:00",
   "calvin klein fleece monogram": "2026-12-14T10:31:22.163621+00:00",
   "calvin klein floral knit": "2026-12-17T14:06:35.626365+00:00",
-  "calvin klein high rise": "2026-12-01T18:01:47.174122+00:00",
+  "calvin klein high rise": "2026-12-22T08:46:21.325404+00:00",
   "calvin klein icon sport": "2026-12-08T06:31:15.043044+00:00",
   "calvin klein lightweight water": "2026-12-08T17:08:36.346277+00:00",
   "calvin klein lucy triple": "2026-12-14T16:31:29.196494+00:00",
@@ -3203,7 +3203,7 @@
  "last_group_at": "2026-12-21T17:04:27.296339+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-22T08:19:41.380218+00:00",
- "last_post_at": "2026-12-22T08:19:54.834920+00:00",
+ "last_post_at": "2026-12-22T08:46:21.325032+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4459,14 +4459,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-22-9",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-22-10",
@@ -4931,7 +4923,7 @@
   "B0F34WYG88": "2026-12-13T10:48:34.837126+00:00",
   "B0F35GY71B": "2026-12-19T10:03:55.990366+00:00",
   "B0F3DR5YWF": "2026-12-16T07:32:38.113438+00:00",
-  "B0F3G4NXW7": "2026-12-01T18:01:47.128176+00:00",
+  "B0F3G4NXW7": "2026-12-22T08:46:21.300628+00:00",
   "B0F3ZT4ZZR": "2026-12-11T10:04:09.921658+00:00",
   "B0F4GSVSHL": "2026-12-15T10:19:25.787792+00:00",
   "B0F4GT1J6W": "2026-12-13T19:30:52.068645+00:00",
@@ -5888,10 +5880,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/rc wall climbing car",
   "pick",
-  "aliexpress/mini projector"
+  "aliexpress/mini projector",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -5902,17 +5894,16 @@
   "hi"
  ],
  "recent_themes": [
-  "fashion",
   "car",
   "kitchen",
   "tech",
   "other",
   "kids",
   "fashion",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "1pc Water Pump For Pet Fountain Stainless Steel Water Feeder Water Pump SMA-800 Ultra-Quiet USB\uff08No Plug Only Water Pump \uff09",
   "UGREEN USB C Hub 5 in 1 Multiport USB Adapter 4K HDMI, 100W Power Delivery",
   "RAK Magnetic Wristband for Tools, 10 Powerful Magnets, Holds Screws Nails Bolts and Drill Bits, Adjustable Mesh Strap, 1680 Ballistic Nylon, Gift for Dad, Men & Handyman, Black",
   "Air Fryer Grill Rack Equipped with Four Skewers, Carbon Steel Baking Grid for Outdoor Barbecue Oven Cooking Accessories",
@@ -5923,7 +5914,8 @@
   "Calvin Klein Women's Slim Fit Graphic Monogram Tee",
   "1:16 Scale 4\u00d74 RC Car K31 2.4G Alloy Remote-Controlled Climbing Truck Drifting Electric Toys Model Boy Childrens Christmas Gifts",
   "Columbia Womens Peak to Park\u2122 ii Insulated Hooded Jacket",
-  "Salange Mini Projector Wall Mount Stand Ceiling Bracket Holder for HY300 YG300 J15 HY320 Mini Projector DV Security Web Camera"
+  "Salange Mini Projector Wall Mount Stand Ceiling Bracket Holder for HY300 YG300 J15 HY320 Mini Projector DV Security Web Camera",
+  "Calvin Klein Women's High Rise Straight Fit Jeans"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6256,7 +6248,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137158,
  "user_msgs": [
   {
