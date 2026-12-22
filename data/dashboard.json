@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T09:57:02.310162+00:00",
+ "generated_at": "2026-12-22T12:38:35.445482+00:00",
  "telegram": {
-  "subscribers": 696,
+  "subscribers": 697,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -89,7 +89,7 @@
    },
    {
     "date": "2026-12-22",
-    "subs": 696
+    "subs": 697
    }
   ],
   "giveaway_entries": 12,
@@ -123,7 +123,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1378,
+  "total": 1383,
   "by_day": [
    [
     "2026-11-14",
@@ -215,11 +215,11 @@
    ],
    [
     "2026-12-06",
-    47
+    46
    ],
    [
     "2026-12-07",
-    39
+    37
    ],
    [
     "2026-12-08",
@@ -271,26 +271,26 @@
    ],
    [
     "2026-12-20",
-    47
+    46
    ],
    [
     "2026-12-21",
-    51
+    50
    ],
    [
     "2026-12-22",
-    20
+    30
    ]
   ],
   "by_store": {
-   "aliexpress": 678,
-   "amazon": 662,
+   "aliexpress": 679,
+   "amazon": 666,
    "ksp": 38
   },
   "by_theme": {
-   "tech": 290,
-   "fashion": 275,
-   "other": 238,
+   "tech": 291,
+   "fashion": 278,
+   "other": 239,
    "home": 198,
    "kids": 165,
    "kitchen": 91,
@@ -303,7 +303,7 @@
  },
  "instagram": {
   "followers": 290,
-  "posts": 166
+  "posts": 167
  },
  "aliexpress": {
   "items": 107,
@@ -312,9 +312,9 @@
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 31,
+   "Buyer Confirmed Receipt": 34,
    "Invalid": 2,
-   "Payment Completed": 76
+   "Payment Completed": 73
   },
   "by_day": [
    [
@@ -747,30 +747,30 @@
    {
     "date": "2026-12-06",
     "status": "Payment Completed",
+    "sale": 8.06,
+    "commission": 0.56,
+    "title": "Panasonic 3V Lithium Coin Cell Battery CR2032 CR2025 CR2016 "
+   },
+   {
+    "date": "2026-12-06",
+    "status": "Buyer Confirmed Receipt",
     "sale": 11.99,
     "commission": 0.83,
     "title": "Outdoor Christmas Light Solar LED Icicle String Lights 3.5M "
    },
    {
     "date": "2026-12-06",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 9.03,
     "commission": 0.63,
     "title": "Paste Universal Wheel No Noise Self Adhesive Universal Pulle"
    },
    {
     "date": "2026-12-06",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 5.9,
     "commission": 0.41,
     "title": "Motion Sickness Glasses – Ultra-Light Travel Comfort for Car"
-   },
-   {
-    "date": "2026-12-06",
-    "status": "Payment Completed",
-    "sale": 8.06,
-    "commission": 0.56,
-    "title": "Panasonic 3V Lithium Coin Cell Battery CR2032 CR2025 CR2016 "
    },
    {
     "date": "2026-12-07",
@@ -1224,18 +1224,18 @@
  },
  "amazon": {
   "connected": false,
-  "note": "All time (Nov 1 - Dec 22 report). 12 items ordered but not shipped yet ($399).",
-  "source": "Amazon Associates earnings report, custom range Nov 1 - Dec 22 2026 (all time, read from Matt's open tab Dec 22, last updated Dec 22 01:35 PST)",
-  "clicks": 2611,
-  "items_ordered": 70,
-  "items_shipped": 58,
+  "note": "All time (Nov 1 - Dec 22). 12 items ordered but not shipped yet ($439).",
+  "source": "Amazon Associates commissions report, Nov 1 - Dec 22 2026 (all time, Matt's tab Dec 22, last updated Dec 22 03:33 PST)",
+  "clicks": 2627,
+  "items_ordered": 71,
+  "items_shipped": 59,
   "items_returned": 0,
-  "revenue": 2543.01,
+  "revenue": 2603.0,
   "commission_rate": 0.0379,
-  "commission": 81.15,
-  "as_of": "2026-12-21",
-  "ordered_revenue": 2543.01,
-  "shipped_revenue": 2143.58,
+  "commission": 81.95,
+  "as_of": "2026-12-22",
+  "ordered_revenue": 2603.0,
+  "shipped_revenue": 2163.57,
   "clicks_by_category": {
    "Clothing & Accessories": 1440,
    "Shoes, Handbags": 442,
