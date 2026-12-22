@@ -18,7 +18,6 @@
   "closet organizer": "2026-12-19T05:01:18.182775+00:00",
   "cordless drill brushless": "2026-12-21T19:31:11.420734+00:00",
   "dash cam": "2026-12-22T05:45:54.887597+00:00",
-  "desk organizer": "2026-12-18T16:01:29.548414+00:00",
   "dog toys": "2026-12-21T12:31:12.510671+00:00",
   "door draft stopper": "2026-12-19T15:01:02.263177+00:00",
   "espresso accessories": "2026-12-20T12:31:04.810749+00:00",
@@ -47,6 +46,7 @@
   "mini projector": "2026-12-22T08:19:51.632441+00:00",
   "motion sensor night light": "2026-12-20T20:16:51.574672+00:00",
   "pet water fountain": "2026-12-21T20:01:26.924197+00:00",
+  "phone holder car": "2026-12-22T16:46:51.966654+00:00",
   "portable monitor": "2026-12-19T09:15:59.597322+00:00",
   "power bank": "2026-12-20T05:01:29.252269+00:00",
   "precision screwdriver set": "2026-12-19T12:31:35.892635+00:00",
@@ -261,7 +261,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-22": 27
+  "2026-12-22": 28
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1677,6 +1677,7 @@
   "under armour unisex lockdown": "2026-12-15T16:31:44.363920+00:00",
   "under cabinet lights led": "2026-12-16T09:15:50.130902+00:00",
   "universal car dashboard phone": "2026-12-17T15:01:09.764960+00:00",
+  "universal strong magnet phone": "2026-12-22T16:47:00.144688+00:00",
   "usb c to garmin": "2026-12-16T20:31:24.045064+00:00",
   "usb external hdd case": "2026-12-12T19:06:15.582591+00:00",
   "usb m ssd enclosure": "2026-12-21T05:31:15.721065+00:00",
@@ -3230,7 +3231,7 @@
  "last_group_at": "2026-12-22T10:08:42.421683+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-22T10:34:29.402857+00:00",
- "last_post_at": "2026-12-22T16:31:45.129885+00:00",
+ "last_post_at": "2026-12-22T16:47:00.144494+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -6062,6 +6063,7 @@
   "ali-1005013336234331": "2026-11-21T16:31:10.164992+00:00",
   "ali-1005013336246252": "2026-11-22T06:45:56.685489+00:00",
   "ali-1005013350295201": "2026-12-03T19:00:59.584291+00:00",
+  "ali-1005013357913490": "2026-12-22T16:47:00.099180+00:00",
   "ali-1005013380941252": "2026-12-12T06:46:04.929260+00:00",
   "ali-1005013387679616": "2026-11-28T14:44:00.980159+00:00",
   "ali-1005013393366431": "2026-12-14T18:46:06.170213+00:00",
@@ -6146,10 +6148,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids science experiment kit",
   "pick",
   "aliexpress/automatic pet feeder",
-  "pick"
+  "pick",
+  "aliexpress/phone holder car"
  ],
  "recent_groups": [
   "beauty",
@@ -6160,17 +6162,16 @@
   "electronics"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "tech",
   "fashion",
   "kids",
   "tech",
   "pets",
-  "kitchen"
+  "kitchen",
+  "tech"
  ],
  "recent_titles": [
-  "Luxury Passport Cover Luggage Tag Gift Box Set Custom Name Men Women Present Travel Accessories Suitcase Label Passport Holder",
   "NeeDoh-style Fuzz Ball Smile Soft Jellyfish Squish Squeeze Toy Stress Anxiety Relief Stress Sensory Waterproof Water Play Sensory Toy",
   "Tommy Hilfiger Men's Short Sleeve Cotton Pique Polo Shirt in Classic Fit",
   "UGREEN 4K FHD 1080P Webcam 8MP for PC, PDAF Auto Focus, Dual Noise-Cancelling Mics, Web cam Camera for Zoom/Teams/Google Meet",
@@ -6181,7 +6182,8 @@
   "DIY RC Car Model Assemble Kit Mini Teaching Learning STEM Project Science Education Aid Experiment Toys for Kids Children Gifts",
   "JBL Tune 310C - Wired Hi-Res in-Ear Headphones, Tangle-Free Flat Cable, 3-Button Remote with Microphone (White)",
   "ZYFeeder 2.2L Automatic Cat Water Fountain Square Stainless Steel Pet Water Feeder Dog Water Fountain with window\uff08No 5V 1A Plug\uff09",
-  "Deep-Carbonized Bamboo Cutting Board Set of 3 for Kitchen with Stand"
+  "Deep-Carbonized Bamboo Cutting Board Set of 3 for Kitchen with Stand",
+  "Universal Strong Magnet Phone Stand Holder for Magsafe iPhone 12/13/14/15/16/17 iPad Car Wall Use Ring Holder Tablet Stand"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6538,7 +6540,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137163,
  "user_msgs": [
   {
