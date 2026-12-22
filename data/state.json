@@ -253,7 +253,7 @@
   ]
  },
  "day_counts": {
-  "2026-12-22": 17
+  "2026-12-22": 18
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -307,6 +307,7 @@
   "B09XB4SHTB": "2026-11-26T06:01:06.279002+00:00",
   "B09XGKJV3R": "2026-12-10T05:16:11.017536+00:00",
   "B09YV1GQRB": "2026-12-17T07:46:00.157118+00:00",
+  "B0B2Z5MBK8": "2026-12-22T12:16:23.469413+00:00",
   "B0B9WN3PFY": "2026-11-24T09:19:41.368315+00:00",
   "B0B9XB3TQS": "2026-12-16T08:31:17.439347+00:00",
   "B0BDBJ69RG": "2026-12-07T09:46:32.400003+00:00",
@@ -1607,6 +1608,7 @@
   "tommy hilfiger lightweight waterproof": "2026-12-10T18:01:36.448020+00:00",
   "tommy hilfiger long sleeve": "2026-12-13T18:31:03.073315+00:00",
   "tommy hilfiger puffer jacket": "2026-12-21T05:46:21.420253+00:00",
+  "tommy hilfiger short sleeve": "2026-12-22T12:16:23.469418+00:00",
   "tommy hilfiger slim fit": "2026-12-07T17:33:15.599508+00:00",
   "tommy hilfiger solid cate": "2026-12-12T08:16:42.155113+00:00",
   "tommy hilfiger straight fit": "2026-12-22T10:08:42.292782+00:00",
@@ -3212,7 +3214,7 @@
  "last_group_at": "2026-12-22T10:08:42.421683+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-22T10:34:29.402857+00:00",
- "last_post_at": "2026-12-22T12:02:13.070863+00:00",
+ "last_post_at": "2026-12-22T12:16:23.469060+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4474,15 +4476,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-22-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-22-12",
+   "sid": "focus-brand-fashion-2026-12-22-13",
    "store": "amazon_focus",
    "url": "focus"
   },
@@ -4490,9 +4484,17 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-22-13",
+   "sid": "focus-brand-fashion-2026-12-22-14",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-22-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -4505,6 +4507,7 @@
   "B000OR2RNM": "2026-11-15T06:33:10.959018+00:00",
   "B0018QS4B2": "2026-12-20T10:18:58.224972+00:00",
   "B0018QTTG6": "2026-12-09T07:16:10.381759+00:00",
+  "B002AFSPT6": "2026-12-22T12:16:23.433541+00:00",
   "B002G9UD96": "2026-12-12T05:01:52.396406+00:00",
   "B002GHC19I": "2026-12-18T18:01:36.758043+00:00",
   "B0035LCFNQ": "2026-11-19T14:00:59.646325+00:00",
@@ -5916,9 +5919,9 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kitchen gadgets",
   "electronics/6563140011",
   "aliexpress/gift for women",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -5930,17 +5933,16 @@
   "electronics"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "kids",
   "fashion",
   "kitchen",
   "tech",
   "home",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "VRIG Magnetic Phone Holder Stand MagSafe Cold Shoe Tripod Mount w 1/4 Screw for iPhone Android Phone Desktop Live Streaming Vlog",
   "Calvin Klein Women's Slim Fit Graphic Monogram Tee",
   "1:16 Scale 4\u00d74 RC Car K31 2.4G Alloy Remote-Controlled Climbing Truck Drifting Electric Toys Model Boy Childrens Christmas Gifts",
   "Columbia Womens Peak to Park\u2122 ii Insulated Hooded Jacket",
@@ -5951,7 +5953,8 @@
   "Natural Rattan Bread Proofing Basket Handmade Rattan Wicker Baking Bowl Dough Fermentation Sourdough Banneton Bread Basket",
   "Govee RGBIC Floor Lamp Basic, 1000lm LED Corner Lamp",
   "Luxury Passport Cover Luggage Tag Gift Box Set Custom Name Men Women Present Travel Accessories Suitcase Label Passport Holder",
-  "NeeDoh-style Fuzz Ball Smile Soft Jellyfish Squish Squeeze Toy Stress Anxiety Relief Stress Sensory Waterproof Water Play Sensory Toy"
+  "NeeDoh-style Fuzz Ball Smile Soft Jellyfish Squish Squeeze Toy Stress Anxiety Relief Stress Sensory Waterproof Water Play Sensory Toy",
+  "Tommy Hilfiger Men's Short Sleeve Cotton Pique Polo Shirt in Classic Fit"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6284,7 +6287,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137159,
  "user_msgs": [
   {
