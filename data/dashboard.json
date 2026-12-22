@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T07:03:17.593767+00:00",
+ "generated_at": "2026-12-22T09:57:02.310162+00:00",
  "telegram": {
-  "subscribers": 694,
+  "subscribers": 696,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -89,7 +89,7 @@
    },
    {
     "date": "2026-12-22",
-    "subs": 694
+    "subs": 696
    }
   ],
   "giveaway_entries": 12,
@@ -123,7 +123,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1372,
+  "total": 1378,
   "by_day": [
    [
     "2026-11-14",
@@ -195,7 +195,7 @@
    ],
    [
     "2026-12-01",
-    35
+    34
    ],
    [
     "2026-12-02",
@@ -271,29 +271,29 @@
    ],
    [
     "2026-12-20",
-    49
+    47
    ],
    [
     "2026-12-21",
-    53
+    51
    ],
    [
     "2026-12-22",
-    9
+    20
    ]
   ],
   "by_store": {
-   "amazon": 660,
-   "aliexpress": 674,
+   "aliexpress": 678,
+   "amazon": 662,
    "ksp": 38
   },
   "by_theme": {
-   "tech": 289,
-   "fashion": 273,
+   "tech": 290,
+   "fashion": 275,
    "other": 238,
    "home": 198,
-   "kids": 163,
-   "kitchen": 90,
+   "kids": 165,
+   "kitchen": 91,
    "sport": 44,
    "car": 40,
    "beauty": 37
@@ -303,18 +303,18 @@
  },
  "instagram": {
   "followers": 290,
-  "posts": 165
+  "posts": 166
  },
  "aliexpress": {
-  "items": 105,
-  "sales": 889.79,
-  "commission": 53.38,
+  "items": 107,
+  "sales": 926.05,
+  "commission": 55.91,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 31,
    "Invalid": 2,
-   "Payment Completed": 74
+   "Payment Completed": 76
   },
   "by_day": [
    [
@@ -451,9 +451,9 @@
    ],
    [
     "2026-12-21",
-    2,
-    17.33,
-    1.2
+    4,
+    53.59,
+    3.73
    ]
   ],
   "orders": [
@@ -1195,6 +1195,20 @@
    {
     "date": "2026-12-21",
     "status": "Payment Completed",
+    "sale": 24.69,
+    "commission": 1.72,
+    "title": "Dentistry LED Curing Lamp Wireless Rechargeable Resin Cure L"
+   },
+   {
+    "date": "2026-12-21",
+    "status": "Payment Completed",
+    "sale": 11.57,
+    "commission": 0.81,
+    "title": "Dental Ultrasonic Endo Activator Root Canal Irrigator 2 Mode"
+   },
+   {
+    "date": "2026-12-21",
+    "status": "Payment Completed",
     "sale": 14.55,
     "commission": 1.01,
     "title": "Foldable Fabric Shoe Box with Lid, Dustproof Organizer for C"
@@ -1210,28 +1224,34 @@
  },
  "amazon": {
   "connected": false,
-  "note": "All time (Nov 1 - Dec 19). 11 items ordered but not shipped yet ($330).",
-  "source": "Amazon Associates earnings report, custom range Nov 1 - Dec 19 2026 (all time, read from Matt's open tab Dec 20, last updated Dec 19 22:39 PST)",
-  "clicks": 2279,
-  "items_ordered": 63,
-  "items_shipped": 52,
+  "note": "All time (Nov 1 - Dec 22 report). 12 items ordered but not shipped yet ($399).",
+  "source": "Amazon Associates earnings report, custom range Nov 1 - Dec 22 2026 (all time, read from Matt's open tab Dec 22, last updated Dec 22 01:35 PST)",
+  "clicks": 2611,
+  "items_ordered": 70,
+  "items_shipped": 58,
   "items_returned": 0,
-  "revenue": 2351.76,
-  "commission_rate": 0.0384,
-  "commission": 77.61,
-  "as_of": "2026-12-19",
-  "ordered_revenue": 2351.76,
-  "shipped_revenue": 2021.66,
+  "revenue": 2543.01,
+  "commission_rate": 0.0379,
+  "commission": 81.15,
+  "as_of": "2026-12-21",
+  "ordered_revenue": 2543.01,
+  "shipped_revenue": 2143.58,
   "clicks_by_category": {
-   "Clothing & Accessories": 1228,
-   "Other": 426,
-   "Shoes, Handbags": 398,
-   "Kitchen & Dining": 76,
-   "Home": 49,
+   "Clothing & Accessories": 1440,
+   "Shoes, Handbags": 442,
+   "Other": 272,
+   "Kitchen & Dining": 110,
+   "Home": 80,
+   "Computers": 61,
    "None": 44,
-   "Computers": 34,
-   "Beauty & Grooming": 13,
-   "Toys & Games": 11
+   "Home Improvement": 26,
+   "Sports & Fitness": 25,
+   "Electronics/Audio": 23,
+   "Toys & Games": 23,
+   "Beauty & Grooming": 22,
+   "Luggage": 17,
+   "Camera": 14,
+   "Outdoor": 12
   }
  }
 }
