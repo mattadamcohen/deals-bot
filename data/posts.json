@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0BMQP1572",
-  "title": "Wrangler Women's Relaxed Fit Girlfriend Denim Jacket",
-  "title_he": "מעיל ג'ינס של חברת Wrangler Relaxed Fit לנשים",
-  "price": "$63.99",
-  "was": "$69.00",
-  "discount": "7%",
-  "rating": "4.6",
-  "reviews": "468",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3293,
-  "image": "https://m.media-amazon.com/images/I/91cSZAc9RNL._AC_SL1500_.jpg",
-  "variant": 824,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3293,
-   3294
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/26d75ee7-a7e6-4e39-afa2-26459ca1333e/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-22T09:31:34.697955+00:00"
- },
- {
   "asin": "ali-1005004276749125",
   "title": "Natural Rattan Bread Proofing Basket Handmade Rattan Wicker Baking Bowl Dough Fermentation Sourdough Banneton Bread Basket",
   "title_he": "סלסלת הגהה ללחם קש טבעי בעבודת יד סלסלת לחם באנטון תסיסת בצק תסיסת בצק.",
@@ -1170,5 +1140,35 @@
   "category_en": "Watches & jewelry",
   "category_he": "שעונים ותכשיטים",
   "posted_at": "2026-12-22T20:50:36.540708+00:00"
+ },
+ {
+  "asin": "B0D5N9K63N",
+  "title": "Tommy Hilfiger Men's Cable Knit Crewneck Sweater Lightweight Pullover",
+  "title_he": "סוודר קל משקל סוודר סריג בכבלים טומי הילפיגר לגברים",
+  "price": "$59.99",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "300",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3360,
+  "image": "https://m.media-amazon.com/images/I/81LSONQ1sEL._AC_SL1500_.jpg",
+  "variant": 315,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3360,
+   3361
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/10de8391-283d-49ca-b5af-f8b974b2f3b4/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-23T05:01:44.319056+00:00"
  }
 ]

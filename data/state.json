@@ -263,7 +263,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-22": 38
+  "2026-12-23": 1
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -374,7 +374,7 @@
   "B0D45MX3P9": "2026-12-17T07:02:07.693175+00:00",
   "B0D49LBNGW": "2026-12-13T10:19:57.818723+00:00",
   "B0D51GNFXV": "2026-12-21T20:34:42.462839+00:00",
-  "B0D5N3T9C7": "2026-12-10T20:16:20.411558+00:00",
+  "B0D5N3T9C7": "2026-12-23T05:01:44.321665+00:00",
   "B0D66BZRYN": "2026-12-18T09:50:09.904656+00:00",
   "B0D73SNTLK": "2026-12-19T06:31:09.869661+00:00",
   "B0D7QD8MTR": "2026-12-13T11:16:54.974710+00:00",
@@ -1587,7 +1587,7 @@
   "tnce tuya wifi zigbee": "2026-11-27T07:15:48.525966+00:00",
   "tom s of maine": "2026-12-06T12:15:56.138205+00:00",
   "tommy hilfiger active soft": "2026-12-22T13:17:57.583121+00:00",
-  "tommy hilfiger cable knit": "2026-12-10T20:16:20.411566+00:00",
+  "tommy hilfiger cable knit": "2026-12-23T05:01:44.321673+00:00",
   "tommy hilfiger classic zip": "2026-12-21T05:17:10.201698+00:00",
   "tommy hilfiger down alternative": "2026-12-01T20:16:07.802317+00:00",
   "tommy hilfiger hooded performance": "2026-12-17T07:02:07.693182+00:00",
@@ -3207,7 +3207,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-22T20:50:13.444704+00:00",
- "last_post_at": "2026-12-22T20:50:36.543673+00:00",
+ "last_post_at": "2026-12-23T05:01:44.321272+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4664,14 +4664,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-22-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-22-21",
@@ -5069,7 +5061,7 @@
   "B0D4F71WQC": "2026-12-16T20:31:23.989554+00:00",
   "B0D4Y9BRZ2": "2026-12-16T19:00:58.083461+00:00",
   "B0D53WJ81G": "2026-12-15T16:31:44.363931+00:00",
-  "B0D5N9K63N": "2026-12-10T20:16:20.364755+00:00",
+  "B0D5N9K63N": "2026-12-23T05:01:44.290832+00:00",
   "B0D5ZN2YL8": "2026-11-29T14:31:08.774981+00:00",
   "B0D6BH6RXN": "2026-11-29T13:01:29.042453+00:00",
   "B0D6YZZSXM": "2026-12-19T06:31:09.848640+00:00",
@@ -6124,10 +6116,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/kids school backpack",
   "pick",
-  "aliexpress/minimalist watch"
+  "aliexpress/minimalist watch",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -6138,17 +6130,16 @@
   "home-garden"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "tech",
   "fashion",
   "fashion",
   "home",
   "tech",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "ZYFeeder 2.2L Automatic Cat Water Fountain Square Stainless Steel Pet Water Feeder Dog Water Fountain with window\uff08No 5V 1A Plug\uff09",
   "Deep-Carbonized Bamboo Cutting Board Set of 3 for Kitchen with Stand",
   "Universal Strong Magnet Phone Stand Holder for Magsafe iPhone 12/13/14/15/16/17 iPad Car Wall Use Ring Holder Tablet Stand",
   "Dickies Mens Loose Fit Double Knee Work Pants",
@@ -6159,7 +6150,8 @@
   "Champion Women's Fleece Hoodie With Satin Applique, Standard Fit, Midweight Fleece Fabric",
   "Cute Cartoon Dinosaur Baby Backpacks Kindergarten Schoolbag Children Boys Girls School Bags Adjustable Animals Kid Backpack",
   "JBL Tune 520C USB-C - Wired On-Ear Headphones - Black",
-  "Fashion Square Minimalist Men's Quartz Watch Casual Leather Strap Wristwatch Reloj Hombre\uff08Without Box\uff09"
+  "Fashion Square Minimalist Men's Quartz Watch Casual Leather Strap Wristwatch Reloj Hombre\uff08Without Box\uff09",
+  "Tommy Hilfiger Men's Cable Knit Crewneck Sweater Lightweight Pullover"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6516,7 +6508,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137167,
  "user_msgs": [
   {
