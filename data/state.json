@@ -271,7 +271,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-23": 16
+  "2026-12-23": 17
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -993,6 +993,7 @@
   "expandable divider punch-free retractable": "2026-11-27T11:31:02.377974+00:00",
   "extendable magnetic flashlight magnet": "2026-12-15T13:35:10.358889+00:00",
   "ezviz rs pro": "2026-12-03T16:31:01.299638+00:00",
+  "f bicycle helmet s": "2026-12-23T13:01:19.021085+00:00",
   "fabric stain remover spray": "2026-12-10T18:31:02.065244+00:00",
   "fantech nova ii wgp": "2026-11-25T06:30:59.286417+00:00",
   "fantech nova iid wgp": "2026-12-02T10:46:04.532387+00:00",
@@ -3231,7 +3232,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-23T12:46:37.280327+00:00",
+ "last_post_at": "2026-12-23T13:01:19.020663+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4552,15 +4553,6 @@
   },
   {
    "alt": [],
-   "id": "1005013559605531",
-   "not_before": "2026-12-23T13:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1222b-1005013559605531",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3yR52Ga"
-  },
-  {
-   "alt": [],
    "id": "1005013826985744",
    "not_before": "2026-12-23T16:00:00+00:00",
    "over_cap_ok": true,
@@ -4666,22 +4658,6 @@
    "sid": "pick-1222b-1005013463996179",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c4r2UNd0"
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-23-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-23-13",
-   "store": "amazon_focus",
-   "url": "focus"
   },
   {
    "alt": [],
@@ -4807,6 +4783,30 @@
    "sid": "focus-brand-fashion-2026-12-23-14",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-23-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-23-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-23-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -6205,6 +6205,7 @@
   "ali-1005013525500084": "2026-11-19T17:30:51.321754+00:00",
   "ali-1005013531580352": "2026-12-08T17:46:22.746697+00:00",
   "ali-1005013547461208": "2026-11-21T17:30:54.319219+00:00",
+  "ali-1005013559605531": "2026-12-23T13:01:18.989464+00:00",
   "ali-1005013562273432": "2026-12-06T07:04:06.625395+00:00",
   "ali-1005013574194572": "2026-12-05T18:45:55.587429+00:00",
   "ali-1005013580073078": "2026-12-03T18:30:58.788428+00:00",
@@ -6258,9 +6259,9 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/switch controller",
   "aliexpress/fridge organizer",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6273,16 +6274,15 @@
  ],
  "recent_themes": [
   "other",
-  "other",
   "tech",
   "other",
   "home",
   "tech",
   "kitchen",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "WUAWE 14\" Portable Monitor FHD 1080P, Ultra Slim Built-in 180\u00b0 Adjustable Stand, Second Screen for Laptop, Desktop, Tablet, Phone, Xbox, PS4/PS5, GEEKOM.",
   "12 Colors Popcorn Pens 3D Art Kits Heat-Activated Puffy Art Pens For Kids Journals School Projects Christmas Crafts Gifts",
   "Champion Women's Powerblend Full-zip Hoodie",
   "1PC Stainless Steel Vegetable Peeler Potato Peeler Multi-function Carrot Grater Fruit Tools Kitchen Accessories Cuisine Pelador",
@@ -6293,7 +6293,8 @@
   "Mornwell Water Flosser Teeth Picks 6 Jets 3 Modes Portable Cordless D52 Water Floss For Teeth Cleaner IPX7 Waterproof Oral Picks",
   "Gamepad Wireless Gaming Controller Machenike G5 Pro Elite Hall Trigger Joystick Mecha-Tactile Buttons For Switch PC Android IOS",
   "5 10 15 20PCS Sturdy Clear Refrigerator Organizer Dividers Adjustable Fridge Storage Kitchen Cabinets Space Saving Compartments",
-  "Essager Power Bank 20000mAh Portable PD 65W Fast Charging Mobile Phone External Battery Powerbank For IPhone18 17 16 Laptop Mac"
+  "Essager Power Bank 20000mAh Portable PD 65W Fast Charging Mobile Phone External Battery Powerbank For IPhone18 17 16 Laptop Mac",
+  "F501 Black Bicycle Helmet \u2014 S, M and L Options"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
