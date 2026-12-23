@@ -24,13 +24,13 @@
   "fidget toy": "2026-12-20T18:31:46.466157+00:00",
   "fridge organizer": "2026-12-19T10:46:05.125131+00:00",
   "furniture wheels self adhesive": "2026-12-21T17:16:33.074136+00:00",
+  "gaming headset": "2026-12-23T09:15:54.893909+00:00",
   "gaming keyboard mechanical": "2026-12-23T06:16:15.344036+00:00",
   "gaming mouse wireless": "2026-12-21T10:18:18.376181+00:00",
   "gift for women": "2026-12-22T11:15:46.744330+00:00",
   "gift set for men": "2026-12-22T13:02:01.358800+00:00",
   "jigsaw puzzle 1000 pieces": "2026-12-21T16:20:02.528552+00:00",
   "kids art craft kit": "2026-12-23T06:46:39.562430+00:00",
-  "kids night light": "2026-12-19T08:16:53.451406+00:00",
   "kids school backpack": "2026-12-22T20:16:34.415194+00:00",
   "kids science experiment kit": "2026-12-22T14:46:09.903348+00:00",
   "kids tablet case": "2026-12-19T17:31:52.140095+00:00",
@@ -271,7 +271,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-23": 10
+  "2026-12-23": 11
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1265,6 +1265,7 @@
   "mathematical intelligence math toys": "2026-12-01T14:46:22.793407+00:00",
   "matte cocktail shaker set": "2026-12-05T16:45:57.822748+00:00",
   "mayjam set essential oils": "2026-11-24T15:45:53.336470+00:00",
+  "mchose v pro e-sports": "2026-12-23T09:15:57.750067+00:00",
   "mchose v pro headset": "2026-11-27T16:45:50.397401+00:00",
   "medics care mc-": "2026-12-10T10:31:35.422569+00:00",
   "medicube nad egf firming": "2026-11-30T16:11:24.514195+00:00",
@@ -1767,7 +1768,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-08-11",
   "focus-men-s-brand-fashion-2026-12-08-12",
   "focus-men-s-brand-fashion-2026-12-08-18",
   "focus-men-s-brand-fashion-2026-12-08-21",
@@ -1826,7 +1826,8 @@
   "focus-men-s-brand-fashion-2026-12-22-11",
   "focus-men-s-brand-fashion-2026-12-22-12",
   "focus-men-s-brand-fashion-2026-12-22-18",
-  "focus-men-s-brand-fashion-2026-12-22-21"
+  "focus-men-s-brand-fashion-2026-12-22-21",
+  "focus-men-s-brand-fashion-2026-12-23-11"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3225,7 +3226,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-23T09:01:25.071349+00:00",
+ "last_post_at": "2026-12-23T09:15:57.749740+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4672,17 +4673,33 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-23-9",
+   "sid": "focus-2026-12-23-11",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-23-10",
+   "sid": "focus-brand-fashion-2026-12-23-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-23-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-23-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5993,6 +6010,7 @@
   "ali-1005012943464471": "2026-11-25T15:04:35.569379+00:00",
   "ali-1005012948271475": "2026-12-22T09:01:18.921304+00:00",
   "ali-1005012959367143": "2026-11-22T11:15:44.234592+00:00",
+  "ali-1005012962466182": "2026-12-23T09:15:57.617189+00:00",
   "ali-1005012977857852": "2026-12-11T08:01:11.193401+00:00",
   "ali-1005012977941551": "2026-12-12T06:01:02.440696+00:00",
   "ali-1005012977953504": "2026-12-19T19:46:13.991247+00:00",
@@ -6131,10 +6149,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/vegetable peeler",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/gaming headset"
  ],
  "recent_groups": [
   "videogames",
@@ -6145,17 +6163,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kids",
   "tech",
   "tech",
   "kids",
   "fashion",
   "kitchen",
   "other",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "JBL Tune 520C USB-C - Wired On-Ear Headphones - Black",
   "Fashion Square Minimalist Men's Quartz Watch Casual Leather Strap Wristwatch Reloj Hombre\uff08Without Box\uff09",
   "Tommy Hilfiger Men's Cable Knit Crewneck Sweater Lightweight Pullover",
   "Aluminum Alloy Car Safety Rescue Hammer Automatic Seat Belt Cutter Window Breaker Emergency Rescue Tool",
@@ -6166,7 +6183,8 @@
   "Champion Women's Powerblend Full-zip Hoodie",
   "1PC Stainless Steel Vegetable Peeler Potato Peeler Multi-function Carrot Grater Fruit Tools Kitchen Accessories Cuisine Pelador",
   "Columbia womens Fire Side II Sherpa Full Zip",
-  "Mens T Shirts Soft Cotton Crew Neck Athletic Fit Casual Tees S-4XL"
+  "Mens T Shirts Soft Cotton Crew Neck Athletic Fit Casual Tees S-4XL",
+  "MCHOSE V9 Pro 2 E-sports Wireless Gaming Headset 4-Mode THX Spatial Audio 53mm Driver Over-Ear 300h Battery EDG Co-Tuned"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6523,7 +6541,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 0,
  "tg_offset": 260137171,
  "user_msgs": [
   {
