@@ -271,7 +271,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-23": 12
+  "2026-12-23": 13
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1286,6 +1286,7 @@
   "monopoly junior unicorn edition": "2026-12-03T20:31:01.336693+00:00",
   "monster ultra sugar-free energy": "2026-11-30T13:02:07.029642+00:00",
   "morf worm d sensory": "2026-11-27T16:00:59.582372+00:00",
+  "mornwell water flosser teeth": "2026-12-23T10:01:11.821166+00:00",
   "motion sensor light led": "2026-12-12T07:46:28.459028+00:00",
   "motion sensor light wireless": "2026-12-20T20:16:58.536955+00:00",
   "mr multifunctional nail clippers": "2026-12-04T13:45:46.618747+00:00",
@@ -1770,7 +1771,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-08-12",
   "focus-men-s-brand-fashion-2026-12-08-18",
   "focus-men-s-brand-fashion-2026-12-08-21",
   "focus-men-s-brand-fashion-2026-12-09-11",
@@ -1829,7 +1829,8 @@
   "focus-men-s-brand-fashion-2026-12-22-12",
   "focus-men-s-brand-fashion-2026-12-22-18",
   "focus-men-s-brand-fashion-2026-12-22-21",
-  "focus-men-s-brand-fashion-2026-12-23-11"
+  "focus-men-s-brand-fashion-2026-12-23-11",
+  "focus-men-s-brand-fashion-2026-12-23-12"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3228,7 +3229,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-23T09:31:36.116490+00:00",
+ "last_post_at": "2026-12-23T10:01:11.820727+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4549,15 +4550,6 @@
   },
   {
    "alt": [],
-   "id": "32891519001",
-   "not_before": "2026-12-23T10:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1222b-32891519001",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3EeoYhk"
-  },
-  {
-   "alt": [],
    "id": "1005013559605531",
    "not_before": "2026-12-23T13:00:00+00:00",
    "over_cap_ok": true,
@@ -4675,25 +4667,33 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-23-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-23-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-23-10",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-23-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-23-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-23-12",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -6101,6 +6101,7 @@
   "ali-32835019753": "2026-11-17T14:01:29.414213+00:00",
   "ali-32863704575": "2026-11-17T07:31:35.264773+00:00",
   "ali-32878557142": "2026-11-18T11:01:29.110017+00:00",
+  "ali-32891519001": "2026-12-23T10:01:11.787488+00:00",
   "ali-32934943614": "2026-11-16T15:31:30.606871+00:00",
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00",
   "ksp-283076": "2026-12-06T08:00:58.437462+00:00",
@@ -6145,8 +6146,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/gaming headset",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6158,17 +6159,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "kids",
   "fashion",
   "kitchen",
   "other",
   "other",
   "tech",
-  "other"
+  "other",
+  "home"
  ],
  "recent_titles": [
-  "Tommy Hilfiger Men's Cable Knit Crewneck Sweater Lightweight Pullover",
   "Aluminum Alloy Car Safety Rescue Hammer Automatic Seat Belt Cutter Window Breaker Emergency Rescue Tool",
   "LEGO Star Wars Gingerbread AT-AT Walker 40806",
   "AKKO TAC75 HE Magnetic Switch Keyboard 75% Gaming Keyboards Rapid Trigger 0.005mm 8K RGB Wired Esports Custom Keyboard for Gamer",
@@ -6179,7 +6179,8 @@
   "Columbia womens Fire Side II Sherpa Full Zip",
   "Mens T Shirts Soft Cotton Crew Neck Athletic Fit Casual Tees S-4XL",
   "MCHOSE V9 Pro 2 E-sports Wireless Gaming Headset 4-Mode THX Spatial Audio 53mm Driver Over-Ear 300h Battery EDG Co-Tuned",
-  "Calvin Klein Performance Short Sleeve Tee"
+  "Calvin Klein Performance Short Sleeve Tee",
+  "Mornwell Water Flosser Teeth Picks 6 Jets 3 Modes Portable Cordless D52 Water Floss For Teeth Cleaner IPX7 Waterproof Oral Picks"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
