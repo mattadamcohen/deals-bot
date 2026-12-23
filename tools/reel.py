@@ -383,6 +383,8 @@ def publish_instagram(video, posts, n=0, cap=None, thumb_ms=None):
     import time
     api = "https://graph.facebook.com/v23.0"
     cap = cap or ig_caption(posts, n)
+    if CONFIG.get("disclosure_he") and CONFIG["disclosure_he"] not in cap:
+        cap = cap.rstrip() + "\n\n" + CONFIG["disclosure_he"]
     r = requests.post(f"{api}/{ig}/media", data={"media_type": "REELS", "upload_type": "resumable",
                                                   "caption": cap, "share_to_feed": "true",
                                                   # cover = first product, fully on screen (intro is 2.0s, deal slide 2.4s)
@@ -494,6 +496,8 @@ def pick_best(log, since, k):
 def main():
     log = json.loads((REPO / "data" / "posts.json").read_text())
     log = [p for p in log if p.get("store") != "aliexpress" and not is_battery(p) and (IMG / f"{p['asin']}.jpg").exists()]
+    if CONFIG.get("amazon_paused"):  # Associates account under review (Dec 23)
+        log = [p for p in log if (p.get("store") or "amazon") != "amazon"]
     state_f = REPO / "data" / "reels.json"
     st = json.loads(state_f.read_text()) if state_f.exists() else {}
     global LINKS_IN_CAPTION

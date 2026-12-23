@@ -155,6 +155,8 @@ def publish(urls, cap):
     """Publish one image, or a carousel when given several image urls. Returns the media id or None."""
     token = os.getenv("IG_ACCESS_TOKEN", "").strip()
     ig = str(CONFIG.get("ig_user_id") or "")
+    if CONFIG.get("disclosure_he") and CONFIG["disclosure_he"] not in cap:  # affiliate disclosure (Dec 23)
+        cap = cap.rstrip() + "\n\n" + CONFIG["disclosure_he"]
     if len(urls) == 1:
         r = requests.post(f"{API}/{ig}/media", data={"image_url": urls[0], "caption": cap, "access_token": token}, timeout=60)
     else:
@@ -294,6 +296,8 @@ def post_carousel(items, st):
 def main():
     log_f = REPO / "data" / "posts.json"
     posts = json.loads(log_f.read_text())
+    if CONFIG.get("amazon_paused"):  # Associates account under review (Dec 23): no Amazon items on Instagram either
+        posts = [p for p in posts if (p.get("store") or "amazon") != "amazon"]
     by_asin = {p["asin"]: p for p in posts}
     st_f = REPO / "data" / "reels.json"
     st = json.loads(st_f.read_text()) if st_f.exists() else {}
