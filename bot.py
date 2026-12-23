@@ -3000,7 +3000,7 @@ def main():
         log("DESC BEFORE: " + cur)
         line = CONFIG.get("disclosure_desc_he") or CONFIG.get("disclosure_he", "")
         if line and line not in cur:
-            new = (cur + "\n\n" + line).strip()
+            new = cur.replace("*קישורי שותפים", line) if "*קישורי שותפים" in cur else (cur + "\n\n" + line).strip()
             if len(new) > 255:
                 log(f"DESC too long ({len(new)} chars), not changed")
                 return
