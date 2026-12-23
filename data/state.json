@@ -22,6 +22,7 @@
   "espresso accessories": "2026-12-20T12:31:04.810749+00:00",
   "external ssd": "2026-12-21T05:31:11.120203+00:00",
   "fidget toy": "2026-12-20T18:31:46.466157+00:00",
+  "fridge organizer": "2026-12-23T11:46:04.500228+00:00",
   "furniture wheels self adhesive": "2026-12-21T17:16:33.074136+00:00",
   "gaming headset": "2026-12-23T09:15:54.893909+00:00",
   "gaming keyboard mechanical": "2026-12-23T06:16:15.344036+00:00",
@@ -270,7 +271,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-23": 14
+  "2026-12-23": 15
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1570,6 +1571,7 @@
   "stanley quencher h flow": "2026-12-11T10:34:48.308489+00:00",
   "stereo p wireless headphone": "2026-12-04T13:17:03.811648+00:00",
   "stress relief squishy ball": "2026-12-18T06:46:15.580623+00:00",
+  "sturdy refrigerator organizer dividers": "2026-12-23T11:46:08.091283+00:00",
   "stylish pu leather belt": "2026-11-23T10:45:57.548567+00:00",
   "suction cup toy": "2026-11-29T07:15:47.813905+00:00",
   "summer fridays lip butter": "2026-12-12T19:46:19.769038+00:00",
@@ -3229,7 +3231,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-23T11:02:02.828240+00:00",
+ "last_post_at": "2026-12-23T11:46:08.091099+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4696,6 +4698,123 @@
    "sid": "focus-brand-fashion-2026-12-23-13",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "1005013278001135",
+   "not_before": "2026-12-23T14:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1223-1005013278001135",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c2yVVJpo"
+  },
+  {
+   "alt": [],
+   "id": "1005006715591851",
+   "not_before": "2026-12-23T17:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1223-1005006715591851",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3rdmuFY"
+  },
+  {
+   "alt": [],
+   "id": "1005007539748952",
+   "not_before": "2026-12-24T07:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1223-1005007539748952",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4PsaBe2"
+  },
+  {
+   "alt": [],
+   "id": "1005009889105186",
+   "not_before": "2026-12-24T10:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1223-1005009889105186",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4KtXtm2"
+  },
+  {
+   "alt": [],
+   "id": "1005012767820004",
+   "not_before": "2026-12-24T13:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1223-1005012767820004",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3siLkwA"
+  },
+  {
+   "alt": [],
+   "id": "1005006854633497",
+   "not_before": "2026-12-24T16:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1223-1005006854633497",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3H0nSmQ"
+  },
+  {
+   "alt": [],
+   "id": "1005013293347992",
+   "not_before": "2026-12-24T18:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1223-1005013293347992",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3XqlSDU"
+  },
+  {
+   "alt": [],
+   "id": "1005007540171061",
+   "not_before": "2026-12-25T06:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1223-1005007540171061",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3njwARs"
+  },
+  {
+   "alt": [],
+   "id": "1005009960353255",
+   "not_before": "2026-12-25T09:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1223-1005009960353255",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4mw7OGK"
+  },
+  {
+   "alt": [],
+   "id": "1005010128570415",
+   "not_before": "2026-12-25T12:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1223-1005010128570415",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3UpPvXU"
+  },
+  {
+   "alt": [],
+   "id": "1005009812005944",
+   "not_before": "2026-12-25T15:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1223-1005009812005944",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3eZHyD8"
+  },
+  {
+   "alt": [],
+   "id": "1005013410749475",
+   "not_before": "2026-12-25T18:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1223-1005013410749475",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c2xlnvse"
+  },
+  {
+   "alt": [],
+   "id": "1005013739350222",
+   "not_before": "2026-12-26T07:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1223-1005013739350222",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4b7XA4E"
   }
  ],
  "posted": {
@@ -6050,6 +6169,7 @@
   "ali-1005013263515383": "2026-12-03T11:30:58.119948+00:00",
   "ali-1005013265794936": "2026-11-26T15:30:55.930355+00:00",
   "ali-1005013266096135": "2026-12-21T11:15:55.314731+00:00",
+  "ali-1005013266128006": "2026-12-23T11:46:08.059829+00:00",
   "ali-1005013266176665": "2026-12-10T05:31:05.252562+00:00",
   "ali-1005013266218211": "2026-12-08T20:16:20.579681+00:00",
   "ali-1005013266302236": "2026-11-29T08:16:12.959097+00:00",
@@ -6146,10 +6266,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/gaming headset",
   "pick",
   "pick",
-  "aliexpress/switch controller"
+  "aliexpress/switch controller",
+  "aliexpress/fridge organizer"
  ],
  "recent_groups": [
   "videogames",
@@ -6160,17 +6280,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "kitchen",
   "other",
   "other",
   "tech",
   "other",
   "home",
-  "tech"
+  "tech",
+  "kitchen"
  ],
  "recent_titles": [
-  "LEGO Star Wars Gingerbread AT-AT Walker 40806",
   "AKKO TAC75 HE Magnetic Switch Keyboard 75% Gaming Keyboards Rapid Trigger 0.005mm 8K RGB Wired Esports Custom Keyboard for Gamer",
   "WUAWE 14\" Portable Monitor FHD 1080P, Ultra Slim Built-in 180\u00b0 Adjustable Stand, Second Screen for Laptop, Desktop, Tablet, Phone, Xbox, PS4/PS5, GEEKOM.",
   "12 Colors Popcorn Pens 3D Art Kits Heat-Activated Puffy Art Pens For Kids Journals School Projects Christmas Crafts Gifts",
@@ -6181,7 +6300,8 @@
   "MCHOSE V9 Pro 2 E-sports Wireless Gaming Headset 4-Mode THX Spatial Audio 53mm Driver Over-Ear 300h Battery EDG Co-Tuned",
   "Calvin Klein Performance Short Sleeve Tee",
   "Mornwell Water Flosser Teeth Picks 6 Jets 3 Modes Portable Cordless D52 Water Floss For Teeth Cleaner IPX7 Waterproof Oral Picks",
-  "Gamepad Wireless Gaming Controller Machenike G5 Pro Elite Hall Trigger Joystick Mecha-Tactile Buttons For Switch PC Android IOS"
+  "Gamepad Wireless Gaming Controller Machenike G5 Pro Elite Hall Trigger Joystick Mecha-Tactile Buttons For Switch PC Android IOS",
+  "5 10 15 20PCS Sturdy Clear Refrigerator Organizer Dividers Adjustable Fridge Storage Kitchen Cabinets Space Saving Compartments"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6454,6 +6574,19 @@
   "pick-1222b-32891519001",
   "pick-1222x-B0DX79V91R",
   "pick-1222x-B0F34MDJF2",
+  "pick-1223-1005006715591851",
+  "pick-1223-1005006854633497",
+  "pick-1223-1005007539748952",
+  "pick-1223-1005007540171061",
+  "pick-1223-1005009812005944",
+  "pick-1223-1005009889105186",
+  "pick-1223-1005009960353255",
+  "pick-1223-1005010128570415",
+  "pick-1223-1005012767820004",
+  "pick-1223-1005013278001135",
+  "pick-1223-1005013293347992",
+  "pick-1223-1005013410749475",
+  "pick-1223-1005013739350222",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -6539,7 +6672,7 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260137175,
+ "tg_offset": 260137176,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
@@ -6589,6 +6722,13 @@
    "name": "Pilaa P",
    "text": "\u05de\u05d4 \u05e0\u05e9\u05de\u05e2\u05e2 \u05d9\u05e9 \u05dc\u05d9 \u05d1\u05e7\u05e9\u05d5\u05ea \u05dc\u05de\u05d5\u05e6\u05e8\u05d9\u05dd \u05e9\u05d0\u05e9\u05de\u05d7 \u05e9\u05e6\u05dc\u05d9\u05d7\u05d5 \u05dc\u05d0\u05e8\u05d2\u05df \u05d0\u05d5\u05ea\u05e0\u05d5",
    "username": "Turbosatla"
+  },
+  {
+   "at": "2026-12-23T11:45:54.395985+00:00",
+   "chat_id": -2074374120304,
+   "name": "Channel",
+   "text": "\u05e0\u05e0\u05e1\u05d4 \u05dc\u05de\u05e6\u05d5\u05d0 \u05dc\u05da",
+   "username": "Channel_Bot"
   }
  ]
 }
