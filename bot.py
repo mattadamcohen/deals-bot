@@ -3006,7 +3006,7 @@ def main():
             if pk.get("title_he"):
                 info["title_he_fixed"] = pk["title_he"]
             item = dict(it, **info)
-            text = caption(item, category)
+            text = disclose(caption(item, category))
             log("PREVIEW\n" + text)
             tg_owner("👀 תצוגה מקדימה (לא פורסם):\n\n" + text)
         else:
