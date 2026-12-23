@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B09N5SB14W",
-  "title": "Levi's Women's 94 Baggy Jeans",
-  "title_he": "Levi's נשים 94 Baggy Jean",
-  "price": "$59.78",
-  "was": "$84.95",
-  "discount": "30%",
-  "rating": "4.2",
-  "reviews": "1,361",
-  "rank": 0,
-  "source": "group",
-  "message_id": 3298,
-  "image": "https://m.media-amazon.com/images/I/51u0Z3g0THL._AC_SL1000_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B09N5SB14W?tag=ilamazondeals-20",
-  "sold": "",
-  "album_ids": [
-   3297,
-   3298,
-   3299
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d4c2c42d-f8a7-4509-a9f4-793917107057/default.vertical.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Jeans",
-  "category_he": "3 ג'ינסים של מותגים",
-  "posted_at": "2026-12-22T10:08:42.340828+00:00"
- },
- {
   "asin": "B0BZGKHCN4",
   "title": "Wrangler Men's Free to Stretch Relaxed Fit Bootcut Jean",
   "title_he": "Wrangler ג'ין ג'ין בכושר נינוח חופשי למתיחה חופשי לגברים",
@@ -1166,5 +1135,35 @@
   "category_en": "Building Toys",
   "category_he": "צעצועי הרכבה",
   "posted_at": "2026-12-23T05:36:49.290825+00:00"
+ },
+ {
+  "asin": "B0GXT9CXT1",
+  "title": "Acer A640 4K Webcam with AI Noise Canceling Mic for Streaming Meetings",
+  "title_he": "מצלמת אינטרנט Acer A640 4K עם מיקרופון לביטול רעשים בינה מלאכותית לסטרימינג של פגישות",
+  "price": "$39.98",
+  "was": "$49.99",
+  "discount": "20%",
+  "rating": "4.5",
+  "reviews": "908",
+  "rank": "",
+  "source": "campaign",
+  "message_id": 3365,
+  "image": "https://m.media-amazon.com/images/I/61uLRnPVjPL._AC_SL1500_.jpg",
+  "variant": "",
+  "store": "amazon",
+  "link": "https://www.amazon.com/dp/B0GXT9CXT1?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2NP3TJL2UDXS0&linkCode=tr1&tag=ilamazondeals-20&linkId=amzn1.campaign.2NP3TJL2UDXS0_1797236714909",
+  "sold": "",
+  "album_ids": [
+   3366,
+   3367
+  ],
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "",
+  "category_en": "",
+  "category_he": "",
+  "posted_at": "2026-12-23T06:01:37.333239+00:00"
  }
 ]
