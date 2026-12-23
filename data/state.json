@@ -3,7 +3,6 @@
   "Essager": "2026-12-20T14:46:01.339129+00:00",
   "GL.iNet": "2026-12-20T19:31:29.697135+00:00",
   "adhesive hooks": "2026-12-21T11:15:51.597427+00:00",
-  "air dry clay kids": "2026-12-19T14:15:56.771234+00:00",
   "air fryer accessories": "2026-12-22T05:01:39.293000+00:00",
   "aroma diffuser": "2026-12-19T20:31:18.568298+00:00",
   "automatic pet feeder": "2026-12-22T15:46:31.555697+00:00",
@@ -11,14 +10,12 @@
   "camping cookware set": "2026-12-21T08:49:25.444648+00:00",
   "camping lantern": "2026-12-20T06:31:10.182232+00:00",
   "car jump starter": "2026-12-19T19:15:56.845762+00:00",
-  "car seat gap organizer": "2026-12-19T16:31:58.194096+00:00",
   "car vacuum cleaner": "2026-12-21T14:34:42.320349+00:00",
   "carry on backpack": "2026-12-20T07:05:54.459601+00:00",
   "cat toys": "2026-12-21T13:46:32.557303+00:00",
   "cordless drill brushless": "2026-12-21T19:31:11.420734+00:00",
   "dash cam": "2026-12-22T05:45:54.887597+00:00",
   "dog toys": "2026-12-21T12:31:12.510671+00:00",
-  "door draft stopper": "2026-12-19T15:01:02.263177+00:00",
   "espresso accessories": "2026-12-20T12:31:04.810749+00:00",
   "external ssd": "2026-12-21T05:31:11.120203+00:00",
   "fidget toy": "2026-12-20T18:31:46.466157+00:00",
@@ -47,11 +44,10 @@
   "pet water fountain": "2026-12-21T20:01:26.924197+00:00",
   "phone holder car": "2026-12-22T16:46:51.966654+00:00",
   "power bank": "2026-12-20T05:01:29.252269+00:00",
-  "precision screwdriver set": "2026-12-19T12:31:35.892635+00:00",
   "ps5 accessories": "2026-12-20T16:15:58.930402+00:00",
   "rc wall climbing car": "2026-12-22T07:16:37.479845+00:00",
   "resistance bands set": "2026-12-21T18:31:49.345018+00:00",
-  "retro handheld game console": "2026-12-19T13:16:32.493598+00:00",
+  "retro handheld game console": "2026-12-23T16:46:05.783619+00:00",
   "shower head high pressure": "2026-12-19T19:46:09.993593+00:00",
   "smart watch": "2026-12-20T09:01:07.100321+00:00",
   "solar garden lights": "2026-12-21T07:15:52.145321+00:00",
@@ -271,7 +267,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-23": 22
+  "2026-12-23": 23
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1445,6 +1441,7 @@
   "qoovi magnetic car phone": "2026-12-14T08:30:54.972746+00:00",
   "quartz watch luxury women": "2026-11-23T13:01:33.084305+00:00",
   "queen size sheet set": "2026-11-26T17:05:06.681739+00:00",
+  "r s retro handheld": "2026-12-23T16:46:10.799056+00:00",
   "racing car building blocks": "2026-11-27T13:16:22.857072+00:00",
   "rak magnetic wristband for": "2026-12-21T20:34:42.462845+00:00",
   "random color food sealing": "2026-12-20T10:46:10.263080+00:00",
@@ -2618,7 +2615,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 703,
+ "giveaway_last_count": 704,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3217,7 +3214,8 @@
   "8020749619",
   "1827210982",
   "889687156",
-  "847207660"
+  "847207660",
+  "8351366075"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -3237,7 +3235,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-23T16:01:22.360313+00:00",
+ "last_post_at": "2026-12-23T16:46:10.798821+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3332,7 +3330,7 @@
    "left": 4
   },
   "2026-12-23": {
-   "joined": 5,
+   "joined": 6,
    "left": 2
   }
  },
@@ -5608,6 +5606,7 @@
   "ali-1005007010462402": "2026-11-29T13:49:06.749992+00:00",
   "ali-1005007010515173": "2026-12-18T06:16:39.744606+00:00",
   "ali-1005007010579208": "2026-11-15T19:15:42.273142+00:00",
+  "ali-1005007010637229": "2026-12-23T16:46:10.766669+00:00",
   "ali-1005007011535785": "2026-11-19T11:01:21.077597+00:00",
   "ali-1005007011721529": "2026-12-17T19:47:26.543798+00:00",
   "ali-1005007012010264": "2026-12-16T16:45:58.234568+00:00",
@@ -6244,7 +6243,7 @@
   "pick",
   "pick",
   "pick",
-  "pick"
+  "aliexpress/retro handheld game console"
  ],
  "recent_groups": [
   "videogames",
@@ -6255,17 +6254,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kitchen",
   "tech",
   "other",
   "other",
   "tech",
   "fashion",
   "kids",
-  "car"
+  "car",
+  "tech"
  ],
  "recent_titles": [
-  "MCHOSE V9 Pro 2 E-sports Wireless Gaming Headset 4-Mode THX Spatial Audio 53mm Driver Over-Ear 300h Battery EDG Co-Tuned",
   "Calvin Klein Performance Short Sleeve Tee",
   "Mornwell Water Flosser Teeth Picks 6 Jets 3 Modes Portable Cordless D52 Water Floss For Teeth Cleaner IPX7 Waterproof Oral Picks",
   "Gamepad Wireless Gaming Controller Machenike G5 Pro Elite Hall Trigger Joystick Mecha-Tactile Buttons For Switch PC Android IOS",
@@ -6276,7 +6274,8 @@
   "Logitech Original PEBBLE 2 COMBO Wireless Keyboard Mouse Combo K380 Bluetooth Ultra-thin Portable Office Set",
   "Men's V-Neck Knit Cardigan Sweater Casual Button Down Long Sleeve Warm Coat Jacket Loose Fit Winter Sweatshirts with Pockets",
   "LEGO City 60506 \u05d7\u05e9\u05de\u05dc\u05d9\u05ea \u05e8\u05d7\u05d5\u05d1 \u05e7\u05dc\u05d0\u05e1\u05d9\u05ea \u05dc\u05d7\u05d5\u05e3 \u05d4\u05d9\u05dd",
-  "Bad Parking Stickers You Park Like a Dick Funny Car Window Prank Decal Gift Self Adhesive Novelty Labels Hidden Surprise Shapes"
+  "Bad Parking Stickers You Park Like a Dick Funny Car Window Prank Decal Gift Self Adhesive Novelty Labels Hidden Surprise Shapes",
+  "R36S Retro Handheld Game Player 100% Original Arkos System 3.5\" IPS Screen Portable Pocket Emulator Handheld Game Console Gift"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6647,8 +6646,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260137178,
+ "since_ali": 0,
+ "tg_offset": 260137179,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
