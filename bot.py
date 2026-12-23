@@ -665,16 +665,21 @@ def send_telegram(item, category):
                 files["v0"] = ("v0.mp4", video, "video/mp4")
                 media.insert(1, {"type": "video", "media": "attach://v0", "supports_streaming": True})
             media[0].update(caption=text, parse_mode="HTML")
-            r = requests.post(f"{api}/sendMediaGroup", data={
-                "chat_id": TG_CHAT, "media": json.dumps(media),
-                "disable_notification": "false" if is_big_deal(item) else "true"},
-                files=files, timeout=180)
-            if r.ok:
+            try:
+                r = requests.post(f"{api}/sendMediaGroup", data={
+                    "chat_id": TG_CHAT, "media": json.dumps(media),
+                    "disable_notification": "false" if is_big_deal(item) else "true"},
+                    files=files, timeout=180)
+            except requests.exceptions.RequestException as e:  # upload timed out (big video): fall back to one photo (Dec 23)
+                log(f"  album upload failed ({e}), sending a single photo")
+                r = None
+            if r is not None and r.ok:
                 msgs = r.json()["result"]
                 item["album_ids"] = [m["message_id"] for m in msgs]
                 log(f"  sent as an album of {len(msgs)} items" + (" (with video)" if video else ""))
                 return msgs[0]["message_id"]
-            log(f"  album post failed ({r.text[:150]}), sending a single photo")
+            if r is not None:
+                log(f"  album post failed ({r.text[:150]}), sending a single photo")
     if item.get("image"):
         photo = square_photo(item["image"])
         data = {"chat_id": TG_CHAT, "caption": text, "parse_mode": "HTML",
