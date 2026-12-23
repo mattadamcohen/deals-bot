@@ -7339,7 +7339,11 @@
         "https://m.media-amazon.com/images/I/51u01hO5PXL._AC_SL1000_.jpg",
         "https://m.media-amazon.com/images/I/61AcSALZatL._AC_SL1000_.jpg"
       ],
-      "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d7e28521-515e-44a0-bcba-8d8c7a41c930/default.jobtemplate.mp4.480.mp4"
+      "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/d7e28521-515e-44a0-bcba-8d8c7a41c930/default.jobtemplate.mp4.480.mp4",
+      "rotate_asins": [
+        "B0FXN14NB1",
+        "B0FXMZBGH5"
+      ]
     },
     {
       "sid": "camp-B0DYF4ZKDH",

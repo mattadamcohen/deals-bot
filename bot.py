@@ -2796,6 +2796,10 @@ def campaign_post(state, mode=None):
                     state["last_post_at"] = now().isoformat()
                     return True
             continue
+        if c.get("rotate_asins"):  # alternate colours as the main image (Matt, Dec 23)
+            rot = c["rotate_asins"]
+            ra = rot[state.get("campaign_rot", {}).get(c["sid"], 0) % len(rot)]
+            c = dict(c, asin=ra, link=c["link"].replace(c["asin"], ra))
         info = campaign_product(state, c)
         if not info or not info.get("price"):
             log(f"campaign {c['sid']}: no product data (Amazon unreachable?)")
@@ -2814,6 +2818,8 @@ def campaign_post(state, mode=None):
             continue
         if (ids := campaign_send(c, info, text, TG_CHAT)):
             campaign_remember(c, {"asin": c.get("asin"), "link": c.get("link")}, info, ids)
+            if c.get("rotate_asins"):
+                state.setdefault("campaign_rot", {})[c["sid"]] = state.get("campaign_rot", {}).get(c["sid"], 0) + 1
             sent.extend(k for k in [f"{slot[:10]}-{h}" for h in c.get("hours", []) if h <= int(slot[11:])] + [slot] if k not in sent)  # earlier missed slots that day count as done
             state["campaign_sent"][c["sid"]] = sent[-60:]
             state.setdefault("campaign_last", {})[c["sid"]] = now().isoformat()
