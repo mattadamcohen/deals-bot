@@ -29,7 +29,7 @@
   "gift for women": "2026-12-22T11:15:46.744330+00:00",
   "gift set for men": "2026-12-22T13:02:01.358800+00:00",
   "jigsaw puzzle 1000 pieces": "2026-12-21T16:20:02.528552+00:00",
-  "kids gift toy": "2026-12-19T06:46:19.086602+00:00",
+  "kids art craft kit": "2026-12-23T06:46:39.562430+00:00",
   "kids night light": "2026-12-19T08:16:53.451406+00:00",
   "kids school backpack": "2026-12-22T20:16:34.415194+00:00",
   "kids science experiment kit": "2026-12-22T14:46:09.903348+00:00",
@@ -264,7 +264,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-23": 5
+  "2026-12-23": 6
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -840,6 +840,7 @@
   "colorful liquid glass crystal": "2026-11-29T11:15:54.776178+00:00",
   "colors air dry clay": "2026-12-18T12:31:03.093665+00:00",
   "colors dual tip brush": "2026-12-05T18:30:55.313884+00:00",
+  "colors popcorn pens d": "2026-12-23T06:46:42.553170+00:00",
   "colors water ripple projector": "2026-12-02T06:31:09.601803+00:00",
   "coltura shabbat wall light": "2026-12-03T19:00:59.633934+00:00",
   "columbia ascender ii hooded": "2026-11-27T06:31:14.418163+00:00",
@@ -3209,7 +3210,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-23T06:31:18.456341+00:00",
+ "last_post_at": "2026-12-23T06:46:42.552953+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5992,6 +5993,7 @@
   "ali-1005013048457023": "2026-12-06T18:01:20.696541+00:00",
   "ali-1005013059954786": "2026-12-12T15:23:14.204374+00:00",
   "ali-1005013067433161": "2026-11-22T20:01:26.753313+00:00",
+  "ali-1005013100923368": "2026-12-23T06:46:42.498660+00:00",
   "ali-1005013108764315": "2026-12-05T19:01:28.607496+00:00",
   "ali-1005013110916906": "2026-12-16T15:31:32.694482+00:00",
   "ali-1005013110942778": "2026-11-23T12:02:06.237017+00:00",
@@ -6116,10 +6118,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/tool bag",
   "toys-and-games/166092011",
   "aliexpress/gaming keyboard mechanical",
-  "pick"
+  "pick",
+  "aliexpress/kids art craft kit"
  ],
  "recent_groups": [
   "videogames",
@@ -6130,17 +6132,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "tech",
   "fashion",
   "tech",
   "home",
   "kids",
   "tech",
-  "tech"
+  "tech",
+  "kids"
  ],
  "recent_titles": [
-  "Owala SmoothSip Slider Insulated Travel Coffee Cup 12 oz Vanilla Bean",
   "Yanhama K100 \u05e9\u05d5\u05d0\u05d1 \u05d0\u05d1\u05e7 \u05d0\u05dc\u05d7\u05d5\u05d8\u05d9 Wet & Dry Vacuum Cleaner 15000Pa Powerful Suction 3-In-1 Self-Cleaning 55 Mins Runtime 180\u00b0 Lay-Flat 104,000 RPM, 170W, 99.99% Sterilization Smart LED Local Delivery in Israel 1-Year Warranty.",
   "Flocking Inflatable Square Pillow Inflatable Travel Pillow Airplane Car Folding Pillows Outdoor Camping Portable Storage Pillow",
   "Champion Women's Fleece Hoodie With Satin Applique, Standard Fit, Midweight Fleece Fabric",
@@ -6151,7 +6152,8 @@
   "Aluminum Alloy Car Safety Rescue Hammer Automatic Seat Belt Cutter Window Breaker Emergency Rescue Tool",
   "LEGO Star Wars Gingerbread AT-AT Walker 40806",
   "AKKO TAC75 HE Magnetic Switch Keyboard 75% Gaming Keyboards Rapid Trigger 0.005mm 8K RGB Wired Esports Custom Keyboard for Gamer",
-  "WUAWE 14\" Portable Monitor FHD 1080P, Ultra Slim Built-in 180\u00b0 Adjustable Stand, Second Screen for Laptop, Desktop, Tablet, Phone, Xbox, PS4/PS5, GEEKOM."
+  "WUAWE 14\" Portable Monitor FHD 1080P, Ultra Slim Built-in 180\u00b0 Adjustable Stand, Second Screen for Laptop, Desktop, Tablet, Phone, Xbox, PS4/PS5, GEEKOM.",
+  "12 Colors Popcorn Pens 3D Art Kits Heat-Activated Puffy Art Pens For Kids Journals School Projects Christmas Crafts Gifts"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6508,7 +6510,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137167,
  "user_msgs": [
   {
