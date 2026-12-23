@@ -2082,6 +2082,8 @@ def group_due(cfg, state, local):
 def group_post(state, test=False, force=False):
     """Twice a day (config "hours", Matt, Dec 8): 3 items from one category (men's jackets, jeans, sneakers, tech...) in one album, numbered photos,
     one caption with a link per item (Matt, Dec 6). The category rotates every post. test=True sends to Matt only."""
+    if CONFIG.get("amazon_paused") and not test:
+        return False
     cfg = CONFIG.get("group_posts") or {}
     rot = cfg.get("rotation") or []
     if not rot or (not cfg.get("enabled", True) and not test):
@@ -2312,6 +2314,8 @@ def manual_group_post(state, test=False):
     for g in CONFIG.get("manual_groups", []):
         if g["sid"] in done or (not test and g.get("not_before", "") > now().isoformat()):
             continue
+        if CONFIG.get("amazon_paused") and not test and not g.get("ali_ids"):  # Amazon groups wait while Amazon is paused
+            continue
         if test and arg("keyword") and arg("keyword") not in g["sid"]:  # preview one group by sid
             continue
         found = []
@@ -2404,6 +2408,8 @@ def ksp_cat_post(state, test=False):
 
 def bundle_post(state):
     """Every few days: 3 cheap, top-rated Amazon add-ons in one post (to fill a $49 free-shipping cart)."""
+    if CONFIG.get("amazon_paused"):
+        return False
     today = israel_now().date()
     last = state.get("last_bundle_day")
     every = CONFIG.get("bundle_every_days", 3)
@@ -2470,6 +2476,8 @@ def bundle_post(state):
 def coupon_post(state, test=False):
     """At most one coupon post a day, only while codes from config 'coupons' are valid. Returns True if posted.
     test=True: send to Matt only, ignore the once-a-day and hour rules. Codes may be in shekels ("cur": "₪")."""
+    if CONFIG.get("amazon_paused") and not test:
+        return False
     today = israel_now().date().isoformat()
     active = [c for c in CONFIG.get("coupons", []) if c.get("from", "") <= today <= c.get("until", "")]
     if not test and CONFIG.get("coupon_hold"):  # waiting for Matt's OK on the preview
@@ -2746,6 +2754,8 @@ def campaign_set_send(c, items, text, chat):
 def campaign_post(state, mode=None):
     """Paid campaigns (config "campaigns"): post at each of c["hours"] (Israel time) until c["until"].
     mode "info": log product details; "test": preview to Matt."""
+    if CONFIG.get("amazon_paused") and mode not in ("info", "test"):  # Associates account under review (Dec 23): no Amazon posts
+        return False
     for c in CONFIG.get("campaigns", []):
         if mode in ("info", "test") and arg("keyword") and arg("keyword") not in c["sid"]:
             continue
@@ -3177,6 +3187,8 @@ def main():
         for x in auto[:-CONFIG.get("max_auto_slots", 4)]:
             q.remove(x)
         ready = [x for x in q if x.get("not_before", "") <= now().isoformat()]
+        if CONFIG.get("amazon_paused"):  # Amazon picks stay queued until Amazon is back (Dec 23)
+            ready = [x for x in ready if x.get("store") not in ("amazon", "amazon_focus")]
         ready = [x for x in ready if mine(x)] + [x for x in ready if not mine(x)]
         # Never more than 6 Amazon posts in a row, even if Matt's picks wait a little (Matt, Dec 6)
         streak = 0
@@ -3258,6 +3270,11 @@ def main():
     if OWNER_TEST:
         for i in range(int(arg("max-posts", 2) or 2)):
             post_ali(f"Owner test {i + 1}")
+        return
+
+    if CONFIG.get("amazon_paused") and not targeted:  # Amazon paused: every regular post comes from AliExpress, no Amazon fallback
+        post_ali("Amazon paused")
+        save_state(state)
         return
 
     # Mix: every Nth post comes from AliExpress (falls back to Amazon if nothing suitable is found)
