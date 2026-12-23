@@ -6232,6 +6232,26 @@
       "over_cap_ok": true,
       "sid": "pick-1223d-1005008379086825",
       "not_before": "2026-12-26T17:30:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005013497412037",
+      "url": "https://s.click.aliexpress.com/e/_c324oak2",
+      "alt": [],
+      "over_cap_ok": true,
+      "style_of": "Stanley",
+      "sid": "pick-1223e-1005013497412037",
+      "not_before": "2026-12-26T07:45:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005013056741958",
+      "url": "https://s.click.aliexpress.com/e/_c3vTw9b4",
+      "alt": [],
+      "over_cap_ok": true,
+      "style_of": "Buzz Lightyear",
+      "sid": "pick-1223e-1005013056741958",
+      "not_before": "2026-12-26T16:00:00+00:00"
     }
   ],
   "giftbox_alternate": true,
