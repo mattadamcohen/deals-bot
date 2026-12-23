@@ -54,7 +54,6 @@
   "resistance bands set": "2026-12-21T18:31:49.345018+00:00",
   "retro handheld game console": "2026-12-19T13:16:32.493598+00:00",
   "shower head high pressure": "2026-12-19T19:46:09.993593+00:00",
-  "smart door lock fingerprint": "2026-12-19T07:31:36.969531+00:00",
   "smart watch": "2026-12-20T09:01:07.100321+00:00",
   "solar garden lights": "2026-12-21T07:15:52.145321+00:00",
   "solar security camera outdoor": "2026-12-21T13:16:36.595239+00:00",
@@ -63,6 +62,7 @@
   "tool bag": "2026-12-23T05:16:09.846056+00:00",
   "travel neck pillow": "2026-12-22T19:31:11.715441+00:00",
   "under bed storage": "2026-12-20T15:46:12.894575+00:00",
+  "vegetable peeler": "2026-12-23T07:45:57.750035+00:00",
   "waterproof sealing tape": "2026-12-21T06:16:23.849406+00:00",
   "wireless earbuds": "2026-12-20T11:46:05.802184+00:00"
  },
@@ -264,7 +264,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-23": 7
+  "2026-12-23": 8
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1370,6 +1370,7 @@
   "pc disney toy story": "2026-12-12T15:23:14.009750+00:00",
   "pc disney winnie the": "2026-12-12T15:23:14.109525+00:00",
   "pc felt pet toy": "2026-12-10T16:16:16.743949+00:00",
+  "pc stainless steel vegetable": "2026-12-23T07:46:01.715927+00:00",
   "pc water pump for": "2026-12-21T20:01:33.985315+00:00",
   "pcs peeler oak three-in-one": "2026-12-18T17:46:25.494584+00:00",
   "pefei tweezers set": "2026-11-27T09:49:12.053524+00:00",
@@ -2598,7 +2599,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 702,
+ "giveaway_last_count": 701,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3213,7 +3214,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-23T07:16:40.520863+00:00",
+ "last_post_at": "2026-12-23T07:46:01.715741+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3309,7 +3310,7 @@
   },
   "2026-12-23": {
    "joined": 1,
-   "left": 0
+   "left": 1
   }
  },
  "next_category": 12,
@@ -5524,6 +5525,7 @@
   "ali-1005007168676410": "2026-11-20T12:31:27.441484+00:00",
   "ali-1005007168889184": "2026-11-27T05:45:47.027335+00:00",
   "ali-1005007169642822": "2026-12-20T17:09:21.433183+00:00",
+  "ali-1005007170024192": "2026-12-23T07:46:01.557762+00:00",
   "ali-1005007170232910": "2026-12-18T19:31:32.922844+00:00",
   "ali-1005007170234886": "2026-12-15T14:16:30.144073+00:00",
   "ali-1005007170531432": "2026-11-25T07:45:43.707493+00:00",
@@ -6126,10 +6128,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/gaming keyboard mechanical",
   "pick",
   "aliexpress/kids art craft kit",
-  "pick"
+  "pick",
+  "aliexpress/vegetable peeler"
  ],
  "recent_groups": [
   "videogames",
@@ -6140,17 +6142,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "home",
   "kids",
   "tech",
   "tech",
   "kids",
-  "fashion"
+  "fashion",
+  "kitchen"
  ],
  "recent_titles": [
-  "Flocking Inflatable Square Pillow Inflatable Travel Pillow Airplane Car Folding Pillows Outdoor Camping Portable Storage Pillow",
   "Champion Women's Fleece Hoodie With Satin Applique, Standard Fit, Midweight Fleece Fabric",
   "Cute Cartoon Dinosaur Baby Backpacks Kindergarten Schoolbag Children Boys Girls School Bags Adjustable Animals Kid Backpack",
   "JBL Tune 520C USB-C - Wired On-Ear Headphones - Black",
@@ -6161,7 +6162,8 @@
   "AKKO TAC75 HE Magnetic Switch Keyboard 75% Gaming Keyboards Rapid Trigger 0.005mm 8K RGB Wired Esports Custom Keyboard for Gamer",
   "WUAWE 14\" Portable Monitor FHD 1080P, Ultra Slim Built-in 180\u00b0 Adjustable Stand, Second Screen for Laptop, Desktop, Tablet, Phone, Xbox, PS4/PS5, GEEKOM.",
   "12 Colors Popcorn Pens 3D Art Kits Heat-Activated Puffy Art Pens For Kids Journals School Projects Christmas Crafts Gifts",
-  "Champion Women's Powerblend Full-zip Hoodie"
+  "Champion Women's Powerblend Full-zip Hoodie",
+  "1PC Stainless Steel Vegetable Peeler Potato Peeler Multi-function Carrot Grater Fruit Tools Kitchen Accessories Cuisine Pelador"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6518,8 +6520,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260137168,
+ "since_ali": 0,
+ "tg_offset": 260137169,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
