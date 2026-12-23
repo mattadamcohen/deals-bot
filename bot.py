@@ -2998,7 +2998,7 @@ def main():
     if arg("store") == "channel-desc":  # add the disclosure line to the channel description (Matt, Dec 23)
         cur = (tg("getChat", chat_id=TG_CHAT) or {}).get("result", {}).get("description", "")
         log("DESC BEFORE: " + cur)
-        line = CONFIG.get("disclosure_he", "")
+        line = CONFIG.get("disclosure_desc_he") or CONFIG.get("disclosure_he", "")
         if line and line not in cur:
             new = (cur + "\n\n" + line).strip()
             if len(new) > 255:
