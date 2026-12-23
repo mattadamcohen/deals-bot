@@ -265,7 +265,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-23": 8
+  "2026-12-23": 9
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -300,7 +300,7 @@
   "B08KG14KCT": "2026-12-14T11:16:24.499712+00:00",
   "B08QTXNWZ1": "2026-12-17T11:20:00.412946+00:00",
   "B08R8B1GDH": "2026-12-20T12:16:48.203538+00:00",
-  "B08RLRVXRN": "2026-12-14T16:16:42.576617+00:00",
+  "B08RLRVXRN": "2026-12-23T08:18:34.276675+00:00",
   "B08VNJMFBB": "2026-12-17T05:01:52.025129+00:00",
   "B096WSYDZM": "2026-12-12T08:16:42.155106+00:00",
   "B098L2XJGH": "2026-11-27T11:01:26.144011+00:00",
@@ -851,7 +851,7 @@
   "columbia benton spring ii": "2026-12-12T07:06:38.815993+00:00",
   "columbia benton springs full": "2026-11-23T07:46:01.761921+00:00",
   "columbia fast trek ii": "2026-12-21T06:32:11.003833+00:00",
-  "columbia fire side ii": "2026-12-14T16:16:42.576620+00:00",
+  "columbia fire side ii": "2026-12-23T08:18:34.276683+00:00",
   "columbia fire side reignited": "2026-12-09T05:16:30.627198+00:00",
   "columbia hazen pines lined": "2026-12-21T10:33:57.402888+00:00",
   "columbia heavenly hooded jacket": "2026-11-30T07:01:47.401980+00:00",
@@ -3216,7 +3216,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-23T08:02:48.386367+00:00",
+ "last_post_at": "2026-12-23T08:18:34.276228+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4674,15 +4674,15 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-23-8",
+   "sid": "focus-brand-fashion-2026-12-23-9",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Brand fashion",
+   "id": "Brand tech",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-23-9",
+   "sid": "focus-brand-tech-2026-12-23-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5236,7 +5236,7 @@
   "B0FYHWZCS2": "2026-12-20T06:16:50.701373+00:00",
   "B0FYHXW4VM": "2026-12-09T05:16:30.515630+00:00",
   "B0FYJ1FJF6": "2026-12-04T14:48:58.179819+00:00",
-  "B0FYK3JQ9G": "2026-12-14T16:16:42.521868+00:00",
+  "B0FYK3JQ9G": "2026-12-23T08:18:34.251239+00:00",
   "B0FYMN9QWG": "2026-11-23T06:15:47.029993+00:00",
   "B0FZNT4HM1": "2026-12-23T07:16:40.459194+00:00",
   "B0FZP7KWNY": "2026-12-19T14:46:48.883931+00:00",
@@ -6130,10 +6130,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/kids art craft kit",
   "pick",
-  "aliexpress/vegetable peeler"
+  "aliexpress/vegetable peeler",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -6144,17 +6144,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "kids",
   "tech",
   "tech",
   "kids",
   "fashion",
-  "kitchen"
+  "kitchen",
+  "other"
  ],
  "recent_titles": [
-  "Champion Women's Fleece Hoodie With Satin Applique, Standard Fit, Midweight Fleece Fabric",
   "Cute Cartoon Dinosaur Baby Backpacks Kindergarten Schoolbag Children Boys Girls School Bags Adjustable Animals Kid Backpack",
   "JBL Tune 520C USB-C - Wired On-Ear Headphones - Black",
   "Fashion Square Minimalist Men's Quartz Watch Casual Leather Strap Wristwatch Reloj Hombre\uff08Without Box\uff09",
@@ -6165,7 +6164,8 @@
   "WUAWE 14\" Portable Monitor FHD 1080P, Ultra Slim Built-in 180\u00b0 Adjustable Stand, Second Screen for Laptop, Desktop, Tablet, Phone, Xbox, PS4/PS5, GEEKOM.",
   "12 Colors Popcorn Pens 3D Art Kits Heat-Activated Puffy Art Pens For Kids Journals School Projects Christmas Crafts Gifts",
   "Champion Women's Powerblend Full-zip Hoodie",
-  "1PC Stainless Steel Vegetable Peeler Potato Peeler Multi-function Carrot Grater Fruit Tools Kitchen Accessories Cuisine Pelador"
+  "1PC Stainless Steel Vegetable Peeler Potato Peeler Multi-function Carrot Grater Fruit Tools Kitchen Accessories Cuisine Pelador",
+  "Columbia womens Fire Side II Sherpa Full Zip"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6522,7 +6522,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137170,
  "user_msgs": [
   {

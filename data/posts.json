@@ -1,32 +1,5 @@
 [
  {
-  "asin": "B01AWU2HS0",
-  "title": "Tommy Hilfiger Men's Active Soft Shell Jacket",
-  "title_he": "מעיל אקטיבי Soft Shell לגברים של Tommy Hilfiger",
-  "price": "$70.92",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "1,188",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3313,
-  "image": "https://m.media-amazon.com/images/I/71-FXdz+hOL._AC_SL1500_.jpg",
-  "variant": 238,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": "",
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-22T13:17:57.581104+00:00"
- },
- {
   "asin": "ali-1005003087368277",
   "title": "UGREEN ClipBuds Open-Ear Wireless Headphones Bluetooth 6.0 with 4 Mic Clear Call, Earbuds Clip on Earphones 30H Playtime",
   "title_he": "UGREEN ClipBuds אוזניות אלחוטיות עם אוזן פתוחה Bluetooth 6.0 עם 4 מיקרופונים ברורים, אוזניות קליפס על אוזניות זמן משחק 30 שעות",
@@ -1171,5 +1144,35 @@
   "category_en": "",
   "category_he": "",
   "posted_at": "2026-12-23T08:02:48.385042+00:00"
+ },
+ {
+  "asin": "B0FYK3JQ9G",
+  "title": "Columbia womens Fire Side II Sherpa Full Zip",
+  "title_he": "Columbia Womens Fire Side II Sherpa Full Zip",
+  "price": "$57.00",
+  "was": "$95.00",
+  "discount": "40%",
+  "rating": "4.7",
+  "reviews": "4,752",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3380,
+  "image": "https://m.media-amazon.com/images/I/81dNWUwaSPL._AC_SL1500_.jpg",
+  "variant": 450,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3380,
+   3381
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/3b4e0c40-09fb-4df4-921c-702b728944a8.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-23T08:18:34.273907+00:00"
  }
 ]
