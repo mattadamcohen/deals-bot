@@ -270,7 +270,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-23": 9
+  "2026-12-23": 10
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -395,6 +395,7 @@
   "B0DC637Z9L": "2026-11-29T15:30:53.155275+00:00",
   "B0DCBL7V6C": "2026-12-09T07:46:02.040265+00:00",
   "B0DD97P1TX": "2026-12-22T13:17:57.583115+00:00",
+  "B0DD9X44HM": "2026-12-23T08:31:55.443220+00:00",
   "B0DDP6VF9P": "2026-12-17T14:31:02.434193+00:00",
   "B0DDT92PWJ": "2026-11-23T06:46:02.457860+00:00",
   "B0DF2KNRHC": "2026-11-23T18:04:28.430496+00:00",
@@ -1572,6 +1573,7 @@
   "supfine magnetic for iphone": "2026-11-23T09:34:52.107223+00:00",
   "svbony sv plus spotting": "2026-12-05T18:16:00.659868+00:00",
   "swiss voyager berlin": "2026-12-06T07:01:09.203919+00:00",
+  "t shirts soft cotton": "2026-12-23T08:31:55.443228+00:00",
   "t-fal inspire ceramic nonstick": "2026-12-14T17:18:58.583291+00:00",
   "t-fal ultimate hard anodized": "2026-12-14T20:47:21.034622+00:00",
   "taba squishy cheese cube": "2026-11-25T18:01:06.925470+00:00",
@@ -3221,7 +3223,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-23T08:18:34.276228+00:00",
+ "last_post_at": "2026-12-23T08:31:55.442775+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4488,15 +4490,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B09ZKKT15J",
-   "not_before": "2026-12-23T08:30:00+00:00",
-   "over_cap_ok": false,
-   "sid": "pick-1222-B09ZKKT15J",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B09ZKKT15J?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "B0GWKRH4VZ",
    "not_before": "2026-12-23T11:30:00+00:00",
    "over_cap_ok": false,
@@ -4931,6 +4924,7 @@
   "B09ZCDYPR6": "2026-12-03T11:16:24.943571+00:00",
   "B09ZJDPFWT": "2026-11-26T07:01:06.737470+00:00",
   "B09ZK8MSBG": "2026-12-20T17:34:23.546211+00:00",
+  "B09ZKKT15J": "2026-12-23T08:31:55.368487+00:00",
   "B09ZV2TX28": "2026-11-29T14:06:02.016122+00:00",
   "B0B1RWJ4QJ": "2026-11-23T18:04:28.402742+00:00",
   "B0B1SXW7LB": "2026-12-17T20:17:07.760535+00:00",
@@ -6135,9 +6129,9 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/kids art craft kit",
   "pick",
   "aliexpress/vegetable peeler",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6149,17 +6143,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "kids",
   "tech",
   "tech",
   "kids",
   "fashion",
   "kitchen",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "Cute Cartoon Dinosaur Baby Backpacks Kindergarten Schoolbag Children Boys Girls School Bags Adjustable Animals Kid Backpack",
   "JBL Tune 520C USB-C - Wired On-Ear Headphones - Black",
   "Fashion Square Minimalist Men's Quartz Watch Casual Leather Strap Wristwatch Reloj Hombre\uff08Without Box\uff09",
   "Tommy Hilfiger Men's Cable Knit Crewneck Sweater Lightweight Pullover",
@@ -6170,7 +6163,8 @@
   "12 Colors Popcorn Pens 3D Art Kits Heat-Activated Puffy Art Pens For Kids Journals School Projects Christmas Crafts Gifts",
   "Champion Women's Powerblend Full-zip Hoodie",
   "1PC Stainless Steel Vegetable Peeler Potato Peeler Multi-function Carrot Grater Fruit Tools Kitchen Accessories Cuisine Pelador",
-  "Columbia womens Fire Side II Sherpa Full Zip"
+  "Columbia womens Fire Side II Sherpa Full Zip",
+  "Mens T Shirts Soft Cotton Crew Neck Athletic Fit Casual Tees S-4XL"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6527,7 +6521,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260137170,
  "user_msgs": [
   {
