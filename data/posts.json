@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B099WTN2TR",
-  "title": "Govee RGBIC Floor Lamp Basic, 1000lm LED Corner Lamp",
-  "title_he": "מנורת רצפה Govee RGBIC Basic, מנורת LED פינתית 1000 lm",
-  "price": "$72.99",
-  "was": "$99.99",
-  "discount": "27%",
-  "rating": "4.4",
-  "reviews": "12,572",
-  "rank": 13,
-  "source": "bestsellers",
-  "message_id": 3300,
-  "image": "https://m.media-amazon.com/images/I/61Scft3U3TL._AC_SL1500_.jpg",
-  "variant": 533,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3300,
-   3301
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/46d33ab4-c081-488c-9b9c-5a72cea1b08b/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "electronics/6563140011",
-  "category_en": "Smart Home",
-  "category_he": "בית חכם",
-  "posted_at": "2026-12-22T10:34:38.652143+00:00"
- },
- {
   "asin": "B0HNJWXKSF",
   "title": "Trendy Queen Mini Dress for Women Spring Summer Short Vacation Dresses",
   "title_he": "שמלת מיני מלכה אופנתית לנשים אביב קיץ שמלות חופשה קצרות",
@@ -1161,5 +1131,35 @@
   "category_en": "Gaming",
   "category_he": "גיימינג",
   "posted_at": "2026-12-23T06:16:20.359548+00:00"
+ },
+ {
+  "asin": "B0FDGD6KH2",
+  "title": "WUAWE 14\" Portable Monitor FHD 1080P, Ultra Slim Built-in 180° Adjustable Stand, Second Screen for Laptop, Desktop, Tablet, Phone, Xbox, PS4/PS5, GEEKOM.",
+  "title_he": "צג נייד WUAWE 14 אינץ' FHD 1080P, מעמד דק מובנה במיוחד ב-180°, מסך שני למחשב נייד, שולחני, טאבלט, טלפון, Xbox,…",
+  "price": "$49.99",
+  "was": "$69.99",
+  "discount": "29%",
+  "rating": "4.4",
+  "reviews": "103",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3369,
+  "image": "https://m.media-amazon.com/images/I/71iOk43CuaL._AC_SL1500_.jpg",
+  "variant": 381,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3369,
+   3370
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/830ecd4c-f225-451b-bb13-ad8ae241d226/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-23T06:31:18.430507+00:00"
  }
 ]

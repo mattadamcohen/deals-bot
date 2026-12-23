@@ -264,7 +264,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-23": 4
+  "2026-12-23": 5
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -565,6 +565,7 @@
   "B0H487S4HK": "2026-12-06T06:16:26.744024+00:00",
   "B0H4HMC3BN": "2026-12-06T17:15:51.514682+00:00",
   "B0H4JNX1SB": "2026-12-04T09:30:56.660362+00:00",
+  "B0H4Y7H1D8": "2026-12-23T06:31:18.456701+00:00",
   "B0H5CMPYMW": "2026-12-19T08:31:03.505055+00:00",
   "B0H6CT54N3": "2026-12-22T19:46:48.104093+00:00",
   "B0H6WFTW7G": "2026-11-23T06:00:58.848495+00:00",
@@ -1707,6 +1708,7 @@
   "wrangler relaxed fit girlfriend": "2026-12-22T09:31:34.700924+00:00",
   "wrangler relaxed fit stretch": "2026-11-25T14:45:47.411234+00:00",
   "wrangler retro slim fit": "2026-12-10T07:31:16.016401+00:00",
+  "wuawe portable monitor fhd": "2026-12-23T06:31:18.456706+00:00",
   "wurkkos cl lumens rechargeable": "2026-11-25T08:46:11.904580+00:00",
   "wurkkos hd rechargeable headlamp": "2026-12-20T05:01:38.967005+00:00",
   "x big foot hst": "2026-12-10T16:01:04.376202+00:00",
@@ -3207,7 +3209,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-23T06:16:20.361807+00:00",
+ "last_post_at": "2026-12-23T06:31:18.456341+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4470,15 +4472,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B0FDGD6KH2",
-   "not_before": "2026-12-23T06:30:00+00:00",
-   "over_cap_ok": false,
-   "sid": "pick-1222-B0FDGD6KH2",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0FDGD6KH2?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "B09ZKKT15J",
    "not_before": "2026-12-23T08:30:00+00:00",
    "over_cap_ok": false,
@@ -5170,6 +5163,7 @@
   "B0FCHQ65TK": "2026-11-26T20:45:51.183367+00:00",
   "B0FCY7L7SZ": "2026-11-26T13:30:55.946273+00:00",
   "B0FD38JFPX": "2026-12-16T19:00:58.022579+00:00",
+  "B0FDGD6KH2": "2026-12-23T06:31:18.360363+00:00",
   "B0FDH82B2B": "2026-12-03T10:16:35.506836+00:00",
   "B0FDQ3PWCX": "2026-11-26T07:20:35.027759+00:00",
   "B0FDQDCM3F": "2026-12-08T09:35:03.683432+00:00",
@@ -6122,10 +6116,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/tool bag",
   "toys-and-games/166092011",
-  "aliexpress/gaming keyboard mechanical"
+  "aliexpress/gaming keyboard mechanical",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -6136,17 +6130,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "tech",
   "fashion",
   "tech",
   "home",
   "kids",
+  "tech",
   "tech"
  ],
  "recent_titles": [
-  "Levi's Men's 514 Straight Fit Jeans",
   "Owala SmoothSip Slider Insulated Travel Coffee Cup 12 oz Vanilla Bean",
   "Yanhama K100 \u05e9\u05d5\u05d0\u05d1 \u05d0\u05d1\u05e7 \u05d0\u05dc\u05d7\u05d5\u05d8\u05d9 Wet & Dry Vacuum Cleaner 15000Pa Powerful Suction 3-In-1 Self-Cleaning 55 Mins Runtime 180\u00b0 Lay-Flat 104,000 RPM, 170W, 99.99% Sterilization Smart LED Local Delivery in Israel 1-Year Warranty.",
   "Flocking Inflatable Square Pillow Inflatable Travel Pillow Airplane Car Folding Pillows Outdoor Camping Portable Storage Pillow",
@@ -6157,7 +6150,8 @@
   "Tommy Hilfiger Men's Cable Knit Crewneck Sweater Lightweight Pullover",
   "Aluminum Alloy Car Safety Rescue Hammer Automatic Seat Belt Cutter Window Breaker Emergency Rescue Tool",
   "LEGO Star Wars Gingerbread AT-AT Walker 40806",
-  "AKKO TAC75 HE Magnetic Switch Keyboard 75% Gaming Keyboards Rapid Trigger 0.005mm 8K RGB Wired Esports Custom Keyboard for Gamer"
+  "AKKO TAC75 HE Magnetic Switch Keyboard 75% Gaming Keyboards Rapid Trigger 0.005mm 8K RGB Wired Esports Custom Keyboard for Gamer",
+  "WUAWE 14\" Portable Monitor FHD 1080P, Ultra Slim Built-in 180\u00b0 Adjustable Stand, Second Screen for Laptop, Desktop, Tablet, Phone, Xbox, PS4/PS5, GEEKOM."
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6514,7 +6508,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137167,
  "user_msgs": [
   {
