@@ -20,6 +20,8 @@ files = {
           "amz_clicks": d.get("amazon", {}).get("clicks"), "amz_items": d.get("amazon", {}).get("items_ordered"),
           "amz_revenue": d.get("amazon", {}).get("revenue"), "amz_commission": d.get("amazon", {}).get("commission"),
           "amz_as_of": d.get("amazon", {}).get("as_of"),
+          "amz_cc_commission": amz.get("commission_creator_connections", 0),
+          "amz_std_commission": amz.get("commission_standard", amz.get("commission")),
           "amz_shipped_items": amz.get("items_shipped"), "amz_shipped_revenue": amz.get("shipped_revenue"),
           "ksp_orders": ksp.get("orders"), "ksp_sales": ksp.get("sales"), "ksp_commission": ksp.get("commission"),
           "ksp_as_of": ksp.get("as_of"), "updated": d["generated_at"][:16].replace("T", " ") + " UTC"}],
