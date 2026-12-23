@@ -271,7 +271,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-23": 17
+  "2026-12-23": 18
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1756,7 +1756,7 @@
   "ymi izmir magnetic travel": "2026-12-16T08:31:17.439353+00:00",
   "yofidra bar brushless high": "2026-12-09T16:01:22.077811+00:00",
   "yofidra bar high pressure": "2026-12-04T08:30:59.009873+00:00",
-  "yofidra brushless electric hammer": "2026-12-12T13:16:50.843164+00:00",
+  "yofidra brushless electric hammer": "2026-12-23T13:46:37.444626+00:00",
   "yoga building blocks cubes": "2026-12-02T11:45:54.372681+00:00",
   "yoga kneeling mat thickened": "2026-12-11T08:01:11.253611+00:00",
   "zebra print rug": "2026-12-15T09:16:20.290291+00:00",
@@ -3232,7 +3232,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-23T13:01:19.020663+00:00",
+ "last_post_at": "2026-12-23T13:46:37.444180+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4801,12 +4801,22 @@
    "url": "focus"
   },
   {
-   "focus": true,
-   "id": "coupon",
+   "desc_he": "\u05e1\u05d8 \u05d1\u05e0\u05d9\u05d9\u05d4 \u05e9\u05dc \u05d7\u05e9\u05de\u05dc\u05d9\u05ea \u05d7\u05d5\u05e3 \u05d9\u05dd \u05e7\u05dc\u05d0\u05e1\u05d9\u05ea \u05de\u05e1\u05d3\u05e8\u05ea LEGO City, \u05de\u05ea\u05e0\u05d4 \u05e0\u05d4\u05d3\u05e8\u05ea \u05dc\u05d9\u05dc\u05d3\u05d9\u05dd \u05d5\u05d7\u05d5\u05d1\u05d1\u05d9 \u05e8\u05db\u05d1\u05d5\u05ea \u05d1\u05d2\u05d9\u05dc\u05d0\u05d9 7 \u05d5\u05de\u05e2\u05dc\u05d4",
+   "id": "463388",
+   "image": "https://img.ksp.co.il/item/463388/l_1.jpg",
+   "images": [
+    "https://img.ksp.co.il/item/463388/l_1.jpg",
+    "https://img.ksp.co.il/item/463388/l_2.jpg",
+    "https://img.ksp.co.il/item/463388/l_3.jpg"
+   ],
+   "not_before": "2026-12-23T15:15:00+00:00",
+   "note_he": "\ud83c\udf81 \u05de\u05d1\u05e6\u05e2 \u05e1\u05d5\u05e3 \u05e9\u05e0\u05d4 \u05d1\u05beKSP: \u05de\u05d2\u05d5\u05d5\u05df \u05e2\u05e8\u05db\u05d5\u05ea LEGO, \u05d4\u05e9\u05e0\u05d9\u05d9\u05d4 \u05d1\u05be40% \u05d4\u05e0\u05d7\u05d4",
    "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-23-14",
-   "store": "ali_coupon",
-   "url": "coupon"
+   "price": 239,
+   "sid": "pick-ksp-463388",
+   "store": "ksp",
+   "title": "LEGO City 60506 \u05d7\u05e9\u05de\u05dc\u05d9\u05ea \u05e8\u05d7\u05d5\u05d1 \u05e7\u05dc\u05d0\u05e1\u05d9\u05ea \u05dc\u05d7\u05d5\u05e3 \u05d4\u05d9\u05dd",
+   "url": "https://ksp.co.il/web/item/463388"
   }
  ],
  "posted": {
@@ -5497,7 +5507,7 @@
   "ali-1005005124857670": "2026-11-29T07:15:47.752250+00:00",
   "ali-1005005136665791": "2026-12-18T14:31:28.601492+00:00",
   "ali-1005005192895845": "2026-12-17T16:46:04.952043+00:00",
-  "ali-1005005200574065": "2026-12-12T13:16:50.770815+00:00",
+  "ali-1005005200574065": "2026-12-23T13:46:37.352701+00:00",
   "ali-1005005210163156": "2026-11-22T18:45:55.684321+00:00",
   "ali-1005005230220915": "2026-12-20T18:31:54.651063+00:00",
   "ali-1005005266133348": "2026-11-26T13:16:58.791579+00:00",
@@ -6259,8 +6269,8 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/switch controller",
   "aliexpress/fridge organizer",
+  "pick",
   "pick",
   "pick"
  ],
@@ -6273,17 +6283,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "other",
   "home",
   "tech",
   "kitchen",
   "tech",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "12 Colors Popcorn Pens 3D Art Kits Heat-Activated Puffy Art Pens For Kids Journals School Projects Christmas Crafts Gifts",
   "Champion Women's Powerblend Full-zip Hoodie",
   "1PC Stainless Steel Vegetable Peeler Potato Peeler Multi-function Carrot Grater Fruit Tools Kitchen Accessories Cuisine Pelador",
   "Columbia womens Fire Side II Sherpa Full Zip",
@@ -6294,7 +6303,8 @@
   "Gamepad Wireless Gaming Controller Machenike G5 Pro Elite Hall Trigger Joystick Mecha-Tactile Buttons For Switch PC Android IOS",
   "5 10 15 20PCS Sturdy Clear Refrigerator Organizer Dividers Adjustable Fridge Storage Kitchen Cabinets Space Saving Compartments",
   "Essager Power Bank 20000mAh Portable PD 65W Fast Charging Mobile Phone External Battery Powerbank For IPhone18 17 16 Laptop Mac",
-  "F501 Black Bicycle Helmet \u2014 S, M and L Options"
+  "F501 Black Bicycle Helmet \u2014 S, M and L Options",
+  "YOFIDRA 26MM Brushless Electric Hammer Drill Multifunctional Rotary Cordless Rechargeable Power Tools For Makita Battery Pin"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6616,6 +6626,7 @@
   "pick-ksp-447511",
   "pick-ksp-453663",
   "pick-ksp-460439",
+  "pick-ksp-463388",
   "pick-ksp-469783",
   "pick-ksp-472903",
   "pick-ksp-478349",
