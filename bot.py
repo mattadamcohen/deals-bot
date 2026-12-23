@@ -2969,6 +2969,8 @@ def main():
             info = campaign_product(state, {"asin": a}) or {}
             keep = {k: info.get(k) for k in ("title", "price", "was", "discount", "rating", "reviews", "shipping", "delivery_text", "bought")}
             keep["n_img"], keep["n_vid"] = len(info.get("gallery") or []), len(info.get("videos") or [])
+            keep["img0"] = (info.get("gallery") or [info.get("image") or ""])[0]
+            keep["color"] = info.get("color") or info.get("variant_name") or ""
             log(f"ASIN {a} " + json.dumps(keep, ensure_ascii=False)[:900])
         save_state(state)
         return
