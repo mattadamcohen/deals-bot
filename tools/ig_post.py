@@ -155,7 +155,7 @@ def publish(urls, cap):
     """Publish one image, or a carousel when given several image urls. Returns the media id or None."""
     token = os.getenv("IG_ACCESS_TOKEN", "").strip()
     ig = str(CONFIG.get("ig_user_id") or "")
-    if CONFIG.get("disclosure_he") and CONFIG["disclosure_he"] not in cap:  # affiliate disclosure (Dec 23)
+    if CONFIG.get("disclosure_he") and not CONFIG.get("amazon_paused") and CONFIG["disclosure_he"] not in cap:  # affiliate disclosure (Dec 23)
         cap = cap.rstrip() + "\n\n" + CONFIG["disclosure_he"]
     if len(urls) == 1:
         r = requests.post(f"{API}/{ig}/media", data={"image_url": urls[0], "caption": cap, "access_token": token}, timeout=60)

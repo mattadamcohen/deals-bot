@@ -383,7 +383,7 @@ def publish_instagram(video, posts, n=0, cap=None, thumb_ms=None):
     import time
     api = "https://graph.facebook.com/v23.0"
     cap = cap or ig_caption(posts, n)
-    if CONFIG.get("disclosure_he") and CONFIG["disclosure_he"] not in cap:
+    if CONFIG.get("disclosure_he") and not CONFIG.get("amazon_paused") and CONFIG["disclosure_he"] not in cap:
         cap = cap.rstrip() + "\n\n" + CONFIG["disclosure_he"]
     r = requests.post(f"{api}/{ig}/media", data={"media_type": "REELS", "upload_type": "resumable",
                                                   "caption": cap, "share_to_feed": "true",
