@@ -2799,7 +2799,7 @@ def campaign_post(state, mode=None):
         if c.get("rotate_asins"):  # alternate colours as the main image (Matt, Dec 23)
             rot = c["rotate_asins"]
             ra = rot[state.get("campaign_rot", {}).get(c["sid"], 0) % len(rot)]
-            c = dict(c, asin=ra, link=c["link"].replace(c["asin"], ra))
+            c = dict(c, asin=ra, link=c["link"].replace(c["asin"], ra), images=None if ra != c["asin"] else c.get("images"))
         info = campaign_product(state, c)
         if not info or not info.get("price"):
             log(f"campaign {c['sid']}: no product data (Amazon unreachable?)")
