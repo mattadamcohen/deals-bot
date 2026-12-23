@@ -271,7 +271,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-23": 21
+  "2026-12-23": 22
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -712,6 +712,7 @@
   "baby noise machine portable": "2026-12-19T09:16:05.990037+00:00",
   "baby wearable blanket": "2026-12-17T08:31:03.535853+00:00",
   "backpack school bag girl": "2026-11-24T20:31:35.812339+00:00",
+  "bad parking stickers you": "2026-12-23T16:01:22.360677+00:00",
   "balance stacking board games": "2026-11-23T15:01:13.989479+00:00",
   "banana holder stand keep": "2026-12-03T14:17:30.270925+00:00",
   "bange expandable backpack waterproof": "2026-12-20T07:06:00.477060+00:00",
@@ -1776,7 +1777,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-08-18",
   "focus-men-s-brand-fashion-2026-12-08-21",
   "focus-men-s-brand-fashion-2026-12-09-11",
   "focus-men-s-brand-fashion-2026-12-09-12",
@@ -1835,7 +1835,8 @@
   "focus-men-s-brand-fashion-2026-12-22-18",
   "focus-men-s-brand-fashion-2026-12-22-21",
   "focus-men-s-brand-fashion-2026-12-23-11",
-  "focus-men-s-brand-fashion-2026-12-23-12"
+  "focus-men-s-brand-fashion-2026-12-23-12",
+  "focus-men-s-brand-fashion-2026-12-23-18"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3236,7 +3237,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-23T15:16:04.336286+00:00",
+ "last_post_at": "2026-12-23T16:01:22.360313+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4548,15 +4549,6 @@
   },
   {
    "alt": [],
-   "id": "1005013826985744",
-   "not_before": "2026-12-23T16:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1222b-1005013826985744",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3bwGT9s"
-  },
-  {
-   "alt": [],
    "id": "1005005570781785",
    "not_before": "2026-12-23T19:00:00+00:00",
    "over_cap_ok": true,
@@ -4764,22 +4756,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-23-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-23-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-23-16",
@@ -4791,6 +4767,22 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-23-17",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-23-18",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-23-18",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -6198,6 +6190,7 @@
   "ali-1005013574194572": "2026-12-05T18:45:55.587429+00:00",
   "ali-1005013580073078": "2026-12-03T18:30:58.788428+00:00",
   "ali-1005013668472481": "2026-12-08T11:30:59.931622+00:00",
+  "ali-1005013826985744": "2026-12-23T16:01:22.308510+00:00",
   "ali-32815404045": "2026-12-16T07:15:52.549113+00:00",
   "ali-32822174868": "2026-12-05T18:16:00.574364+00:00",
   "ali-32835019753": "2026-11-17T14:01:29.414213+00:00",
@@ -6262,17 +6255,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "kitchen",
   "tech",
   "other",
   "other",
   "tech",
   "fashion",
-  "kids"
+  "kids",
+  "car"
  ],
  "recent_titles": [
-  "Mens T Shirts Soft Cotton Crew Neck Athletic Fit Casual Tees S-4XL",
   "MCHOSE V9 Pro 2 E-sports Wireless Gaming Headset 4-Mode THX Spatial Audio 53mm Driver Over-Ear 300h Battery EDG Co-Tuned",
   "Calvin Klein Performance Short Sleeve Tee",
   "Mornwell Water Flosser Teeth Picks 6 Jets 3 Modes Portable Cordless D52 Water Floss For Teeth Cleaner IPX7 Waterproof Oral Picks",
@@ -6283,7 +6275,8 @@
   "YOFIDRA 26MM Brushless Electric Hammer Drill Multifunctional Rotary Cordless Rechargeable Power Tools For Makita Battery Pin",
   "Logitech Original PEBBLE 2 COMBO Wireless Keyboard Mouse Combo K380 Bluetooth Ultra-thin Portable Office Set",
   "Men's V-Neck Knit Cardigan Sweater Casual Button Down Long Sleeve Warm Coat Jacket Loose Fit Winter Sweatshirts with Pockets",
-  "LEGO City 60506 \u05d7\u05e9\u05de\u05dc\u05d9\u05ea \u05e8\u05d7\u05d5\u05d1 \u05e7\u05dc\u05d0\u05e1\u05d9\u05ea \u05dc\u05d7\u05d5\u05e3 \u05d4\u05d9\u05dd"
+  "LEGO City 60506 \u05d7\u05e9\u05de\u05dc\u05d9\u05ea \u05e8\u05d7\u05d5\u05d1 \u05e7\u05dc\u05d0\u05e1\u05d9\u05ea \u05dc\u05d7\u05d5\u05e3 \u05d4\u05d9\u05dd",
+  "Bad Parking Stickers You Park Like a Dick Funny Car Window Prank Decal Gift Self Adhesive Novelty Labels Hidden Surprise Shapes"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
