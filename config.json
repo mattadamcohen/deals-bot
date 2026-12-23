@@ -6105,6 +6105,24 @@
       "over_cap_ok": true,
       "sid": "pick-1223-1005013739350222",
       "not_before": "2026-12-26T07:30:00+00:00"
+    },
+    {
+      "store": "ksp",
+      "id": "463388",
+      "url": "https://ksp.co.il/web/item/463388",
+      "title": "LEGO City 60506 חשמלית רחוב קלאסית לחוף הים",
+      "price": 239,
+      "desc_he": "סט בנייה של חשמלית חוף ים קלאסית מסדרת LEGO City, מתנה נהדרת לילדים וחובבי רכבות בגילאי 7 ומעלה",
+      "note_he": "🎁 מבצע סוף שנה ב־KSP: מגוון ערכות LEGO, השנייה ב־40% הנחה",
+      "image": "https://img.ksp.co.il/item/463388/l_1.jpg",
+      "images": [
+        "https://img.ksp.co.il/item/463388/l_1.jpg",
+        "https://img.ksp.co.il/item/463388/l_2.jpg",
+        "https://img.ksp.co.il/item/463388/l_3.jpg"
+      ],
+      "not_before": "2026-12-23T15:15:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ksp-463388"
     }
   ],
   "giftbox_alternate": true,
