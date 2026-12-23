@@ -2995,6 +2995,18 @@ def main():
                 time.sleep(1)
         save_state(state)
         return
+    if arg("store") == "channel-desc":  # add the disclosure line to the channel description (Matt, Dec 23)
+        cur = (tg("getChat", chat_id=TG_CHAT) or {}).get("result", {}).get("description", "")
+        log("DESC BEFORE: " + cur)
+        line = CONFIG.get("disclosure_he", "")
+        if line and line not in cur:
+            new = (cur + "\n\n" + line).strip()
+            if len(new) > 255:
+                log(f"DESC too long ({len(new)} chars), not changed")
+                return
+            r = tg("setChatDescription", chat_id=TG_CHAT, description=new)
+            log(f"DESC AFTER: {new} -> {r}")
+        return
     if arg("store") == "pick-preview":  # KEYWORD = a scheduled pick's sid: send its caption to Matt only (Dec 22)
         pk = next((x for x in CONFIG.get("scheduled_picks", []) if x["sid"] == arg("keyword")), None)
         found = pick_details(pk, lambda: None) if pk else "no pick with that sid"
