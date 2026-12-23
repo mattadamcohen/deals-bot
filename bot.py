@@ -644,9 +644,21 @@ def fetch_video(url):
         return None
 
 
+def disclose(text):
+    """Affiliate disclosure on every channel post (Matt, Dec 23: Amazon requires it on social posts)."""
+    line = CONFIG.get("disclosure_he", "")
+    if not line or line in text:
+        return text
+    visible = len(re.sub(r"<[^>]+>", "", text))
+    if visible + len(line) + 3 > 1024:  # Telegram's caption limit: keep the post rather than fail it
+        log("  (caption too long for the disclosure line)")
+        return text
+    return text + "\n\n" + RLM + esc(line)
+
+
 def send_telegram(item, category):
     """Post to the channel. Returns the Telegram message id (or True on a dry run), None on failure."""
-    text = caption(item, category)
+    text = disclose(caption(item, category))
     if DRY_RUN:
         log("---- DRY RUN post ----\n" + text + f"\n[image] {item.get('image')}\n")
         return True
@@ -2195,7 +2207,7 @@ def send_group(state, g, found, test=False):
             return False
         files[f"p{n}"] = (f"p{n}.jpg", numbered_photo(ph, n), "image/jpeg")
         media.append({"type": "photo", "media": f"attach://p{n}"})
-    media[0].update(caption=text, parse_mode="HTML")
+    media[0].update(caption=disclose(text), parse_mode="HTML")
     chat = str(CONFIG.get("owner_chat_id")) if test else TG_CHAT
     r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendMediaGroup",
                       data={"chat_id": chat, "media": json.dumps(media), "disable_notification": "true"}, files=files, timeout=180)
@@ -2393,7 +2405,7 @@ def ksp_cat_post(state, test=False):
             media.append({"type": "photo", "media": f"attach://p{n}"})
         if not media:
             return False
-        media[0].update(caption=text, parse_mode="HTML")
+        media[0].update(caption=disclose(text), parse_mode="HTML")
         chat = str(CONFIG.get("owner_chat_id")) if test else TG_CHAT
         r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendMediaGroup",
                           data={"chat_id": chat, "media": json.dumps(media), "disable_notification": "true"}, files=files, timeout=120)
@@ -2458,7 +2470,7 @@ def bundle_post(state):
         log("---- DRY RUN bundle post ----\n" + text)
         return True
     media = [{"type": "photo", "media": v["info"]["image"]} for v in picks]
-    media[0].update({"caption": text, "parse_mode": "HTML"})
+    media[0].update({"caption": disclose(text), "parse_mode": "HTML"})
     r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendMediaGroup",
                       data={"chat_id": TG_CHAT, "media": json.dumps(media), "disable_notification": "true"}, timeout=60)
     log(f"Bundle post: {r.status_code} {r.text[:120]}")
@@ -2508,7 +2520,7 @@ def coupon_post(state, test=False):
         url = next(c["link"] for c in active if c.get("link"))
         he.append(f'👉 <a href="{esc(url)}">{esc(head.get("link_he", "לכל המבצעים"))}</a>')
         en.append(f'👉 <a href="{esc(url)}">{esc(head.get("link_en", "See the sale"))}</a>')
-    text = "\n".join(he) + "\n\n〰️〰️〰️〰️〰️\n\n" + "\n".join(en)
+    text = disclose("\n".join(he) + "\n\n〰️〰️〰️〰️〰️\n\n" + "\n".join(en))
     if DRY_RUN:
         log("---- DRY RUN coupon post ----\n" + text)
         return True
@@ -2671,6 +2683,7 @@ def campaign_caption(c, info, n):
 
 
 def campaign_send(c, info, text, chat):
+    text = disclose(text)
     api = f"https://api.telegram.org/bot{TG_TOKEN}"
     imgs = c.get("images") or info.get("gallery") or info.get("images") or []
     photos = [ph for ph in (square_photo(u) for u in imgs[:c.get("photos", 2)]) if ph]
@@ -2746,6 +2759,7 @@ def campaign_remember(c, it, info, ids):
 
 
 def campaign_set_send(c, items, text, chat):
+    text = disclose(text)
     api = f"https://api.telegram.org/bot{TG_TOKEN}"
     photos = [ph for ph in (square_photo((info.get("gallery") or info.get("images") or [None])[0]) for _, info in items) if ph]
     video = None
