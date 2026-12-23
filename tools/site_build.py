@@ -380,19 +380,24 @@ def main():
             if d["link"]:
                 store[p["asin"]] = d
     cutoff = (datetime.now(timezone.utc) - timedelta(days=SITE_DAYS)).isoformat()
+    keep = (datetime.now(timezone.utc) - timedelta(days=bot.CONFIG.get("site_history_days", 120))).isoformat()
     removed = set(str(x) for x in load(REMOVED, []))
-    deals = [d for d in store.values()
-             if d["posted_at"] >= cutoff and not removed & {str(m) for m in d["msg"] if m} and d["id"] not in removed]
+    history = [d for d in store.values()  # the store keeps the full history (dashboard); the site shows SITE_DAYS
+               if d["posted_at"] >= keep and not removed & {str(m) for m in d["msg"] if m} and d["id"] not in removed]
+    deals = [d for d in history if d["posted_at"] >= cutoff]
     try:
         gone = gone_posts(deals)
         deals = [d for d in deals if not gone & {str(m) for m in d["msg"] if m}]
+        history = [d for d in history if not gone & {str(m) for m in d["msg"] if m}]
     except Exception as e:
         print("telegram check failed:", e)
-    for d in deals:  # older stored Amazon entries too: no stored prices, discounts or ratings (Dec 23)
+    history.sort(key=lambda d: d["posted_at"], reverse=True)
+    STORE.write_text(json.dumps(history, ensure_ascii=False, indent=0))
+    deals = [dict(d) for d in deals]
+    for d in deals:  # Amazon cards on the site: no stored prices, discounts or ratings (Dec 23)
         if d["store"] == "amazon":
             d.update(price="", was="", discount="", rating="", reviews="", sold="", pop=0)
     deals.sort(key=lambda d: d["posted_at"], reverse=True)
-    STORE.write_text(json.dumps(deals, ensure_ascii=False, indent=0))
 
     rate = bot.usd_ils() or load(ROOT / "data" / "fx.json", {}).get("rate") or 3.65
     pub = [{k: v for k, v in d.items() if k != "msg"} for d in deals]
