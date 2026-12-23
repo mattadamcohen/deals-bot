@@ -22,7 +22,6 @@
   "espresso accessories": "2026-12-20T12:31:04.810749+00:00",
   "external ssd": "2026-12-21T05:31:11.120203+00:00",
   "fidget toy": "2026-12-20T18:31:46.466157+00:00",
-  "fridge organizer": "2026-12-19T10:46:05.125131+00:00",
   "furniture wheels self adhesive": "2026-12-21T17:16:33.074136+00:00",
   "gaming headset": "2026-12-23T09:15:54.893909+00:00",
   "gaming keyboard mechanical": "2026-12-23T06:16:15.344036+00:00",
@@ -46,7 +45,6 @@
   "motion sensor night light": "2026-12-20T20:16:51.574672+00:00",
   "pet water fountain": "2026-12-21T20:01:26.924197+00:00",
   "phone holder car": "2026-12-22T16:46:51.966654+00:00",
-  "portable monitor": "2026-12-19T09:15:59.597322+00:00",
   "power bank": "2026-12-20T05:01:29.252269+00:00",
   "precision screwdriver set": "2026-12-19T12:31:35.892635+00:00",
   "ps5 accessories": "2026-12-20T16:15:58.930402+00:00",
@@ -59,6 +57,7 @@
   "solar security camera outdoor": "2026-12-21T13:16:36.595239+00:00",
   "squishy blind box": "2026-12-20T05:31:04.684824+00:00",
   "squishy set": "2026-12-20T20:46:04.025254+00:00",
+  "switch controller": "2026-12-23T11:01:56.732688+00:00",
   "tool bag": "2026-12-23T05:16:09.846056+00:00",
   "travel neck pillow": "2026-12-22T19:31:11.715441+00:00",
   "under bed storage": "2026-12-20T15:46:12.894575+00:00",
@@ -271,7 +270,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-23": 13
+  "2026-12-23": 14
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1032,7 +1031,7 @@
   "g kidiwatch": "2026-12-02T15:16:05.657621+00:00",
   "g thumb camera": "2026-12-04T12:01:00.433572+00:00",
   "gaiatop usb desktop fan": "2026-12-17T16:46:05.092936+00:00",
-  "gamepad wireless gaming controller": "2026-11-30T17:46:41.948301+00:00",
+  "gamepad wireless gaming controller": "2026-12-23T11:02:02.828433+00:00",
   "games handheld game players": "2026-12-19T13:16:36.546318+00:00",
   "gamesir nova lite wireless": "2026-12-11T07:05:45.752137+00:00",
   "garmin quick release bracelet": "2026-12-13T14:46:33.771497+00:00",
@@ -3209,7 +3208,8 @@
   "274539540",
   "795827290",
   "8020749619",
-  "1827210982"
+  "1827210982",
+  "889687156"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -3229,7 +3229,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-23T10:01:11.820727+00:00",
+ "last_post_at": "2026-12-23T11:02:02.828240+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3324,7 +3324,7 @@
    "left": 4
   },
   "2026-12-23": {
-   "joined": 3,
+   "joined": 4,
    "left": 1
   }
  },
@@ -4667,14 +4667,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-23-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-23-11",
@@ -4694,6 +4686,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-23-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-23-13",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5425,6 +5425,7 @@
   "ali-1005006212936185": "2026-11-25T07:30:49.469284+00:00",
   "ali-1005006223752761": "2026-12-16T20:46:33.777605+00:00",
   "ali-1005006243762076": "2026-12-21T16:20:07.384829+00:00",
+  "ali-1005006251735487": "2026-12-23T11:02:02.777532+00:00",
   "ali-1005006291767331": "2026-11-22T07:45:46.193302+00:00",
   "ali-1005006304425302": "2026-11-16T09:01:42.249767+00:00",
   "ali-1005006312891859": "2026-12-10T10:45:56.417204+00:00",
@@ -6145,10 +6146,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/gaming headset",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/switch controller"
  ],
  "recent_groups": [
   "videogames",
@@ -6159,17 +6160,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "kitchen",
   "other",
   "other",
   "tech",
   "other",
-  "home"
+  "home",
+  "tech"
  ],
  "recent_titles": [
-  "Aluminum Alloy Car Safety Rescue Hammer Automatic Seat Belt Cutter Window Breaker Emergency Rescue Tool",
   "LEGO Star Wars Gingerbread AT-AT Walker 40806",
   "AKKO TAC75 HE Magnetic Switch Keyboard 75% Gaming Keyboards Rapid Trigger 0.005mm 8K RGB Wired Esports Custom Keyboard for Gamer",
   "WUAWE 14\" Portable Monitor FHD 1080P, Ultra Slim Built-in 180\u00b0 Adjustable Stand, Second Screen for Laptop, Desktop, Tablet, Phone, Xbox, PS4/PS5, GEEKOM.",
@@ -6180,7 +6180,8 @@
   "Mens T Shirts Soft Cotton Crew Neck Athletic Fit Casual Tees S-4XL",
   "MCHOSE V9 Pro 2 E-sports Wireless Gaming Headset 4-Mode THX Spatial Audio 53mm Driver Over-Ear 300h Battery EDG Co-Tuned",
   "Calvin Klein Performance Short Sleeve Tee",
-  "Mornwell Water Flosser Teeth Picks 6 Jets 3 Modes Portable Cordless D52 Water Floss For Teeth Cleaner IPX7 Waterproof Oral Picks"
+  "Mornwell Water Flosser Teeth Picks 6 Jets 3 Modes Portable Cordless D52 Water Floss For Teeth Cleaner IPX7 Waterproof Oral Picks",
+  "Gamepad Wireless Gaming Controller Machenike G5 Pro Elite Hall Trigger Joystick Mecha-Tactile Buttons For Switch PC Android IOS"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6537,8 +6538,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260137171,
+ "since_ali": 0,
+ "tg_offset": 260137175,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
@@ -6581,6 +6582,13 @@
    "name": "Nahum",
    "text": "\u05d4\u05d9\u05d9, \u05d0\u05e0\u05d9 \u05e0\u05d7\u05d5\u05dd \u05de\"\u05de\u05e6\u05d9\u05d0\u05d5\u05ea \u05de\u05e2\u05dc\u05d9\" (@tech_dils_il). \u05d2\u05dd \u05d0\u05e0\u05d9 \u05e2\u05e8\u05d5\u05e5 \u05d3\u05d9\u05dc\u05d9\u05dd \u05d7\u05d3\u05e9 \u05d1\u05e2\u05d1\u05e8\u05d9\u05ea \u2014 10 \u05d3\u05d9\u05dc\u05d9\u05dd \u05d1\u05d9\u05d5\u05dd \u05de\u05e2\u05dc\u05d9\u05be\u05d0\u05e7\u05e1\u05e4\u05e8\u05e1, \u05de\u05d7\u05d9\u05e8 \u05e1\u05d5\u05e4\u05d9 \u05d1\u05e9\u05e7\u05dc\u05d9\u05dd \u05db\u05d5\u05dc\u05dc \u05de\u05e9\u05dc\u05d5\u05d7, \u05d5\u05d2\u05dd \u05d0\u05d6\u05d4\u05e8\u05d5\u05ea \u05e2\u05dc \u05de\u05d5\u05e6\u05e8\u05d9\u05dd \u05e9\u05dc\u05d0 \u05e9\u05d5\u05d5\u05d9\u05dd \u05d0\u05ea \u05d4\u05db\u05e1\u05e3. \u05d0\u05d4\u05d1\u05ea\u05d9 \u05d0\u05ea \u05d4\u05de\u05d9\u05e7\u05d5\u05d3 \u05e2\u05d3 $75 \u2014 \u05d1\u05dc\u05d9 \u05d4\u05e4\u05ea\u05e2\u05d5\u05ea \u05de\u05e1. \u05de\u05d4 \u05d3\u05e2\u05ea\u05da \u05e2\u05dc \u05e7\u05e8\u05d5\u05e1\u05be\u05e4\u05e8\u05d5\u05de\u05d5 \u05e4\u05e9\u05d5\u05d8: \u05d0\u05e0\u05d9 \u05de\u05e4\u05e8\u05e1\u05dd \u05e4\u05d5\u05e1\u05d8 \u05e2\u05dc\u05d9\u05db\u05dd \u05d0\u05e6\u05dc\u05d9, \u05d0\u05ea\u05dd \u05de\u05e4\u05e8\u05e1\u05de\u05d9\u05dd \u05e4\u05d5\u05e1\u05d8 \u05e2\u05dc\u05d9\u05d9 \u05d0\u05e6\u05dc\u05db\u05dd, \u05d1\u05d0\u05d5\u05ea\u05d5 \u05d9\u05d5\u05dd? \u05d1\u05dc\u05d9 \u05db\u05e1\u05e3, \u05e8\u05e7 \u05dc\u05d2\u05d3\u05d5\u05dc \u05d9\u05d7\u05d3. \u05d0\u05dd \u05de\u05ea\u05d0\u05d9\u05dd \u05d0\u05e9\u05dc\u05d7 \u05e0\u05d5\u05e1\u05d7 \u05de\u05d5\u05db\u05df \u05d5\u05ea\u05de\u05d5\u05e0\u05d4, \u05d5\u05d0\u05e4\u05e8\u05e1\u05dd \u05d0\u05ea \u05e9\u05dc\u05db\u05dd \u05e8\u05d0\u05e9\u05d5\u05df.",
    "username": ""
+  },
+  {
+   "at": "2026-12-23T11:01:47.922467+00:00",
+   "chat_id": -2074374120304,
+   "name": "Pilaa P",
+   "text": "\u05de\u05d4 \u05e0\u05e9\u05de\u05e2\u05e2 \u05d9\u05e9 \u05dc\u05d9 \u05d1\u05e7\u05e9\u05d5\u05ea \u05dc\u05de\u05d5\u05e6\u05e8\u05d9\u05dd \u05e9\u05d0\u05e9\u05de\u05d7 \u05e9\u05e6\u05dc\u05d9\u05d7\u05d5 \u05dc\u05d0\u05e8\u05d2\u05df \u05d0\u05d5\u05ea\u05e0\u05d5",
+   "username": "Turbosatla"
   }
  ]
 }
