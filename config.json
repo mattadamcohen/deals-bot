@@ -8048,5 +8048,6 @@
       ]
     }
   ],
-  "amazon_paused": true
+  "amazon_paused": true,
+  "paused_posts_per_day": 20
 }

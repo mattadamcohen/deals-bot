@@ -2541,6 +2541,30 @@ def post_due(state):
     if not (start <= local.hour < end):
         log(f"Outside posting hours ({start}:00-{end}:00 Israel), nothing to do")
         return False
+    if CONFIG.get("amazon_paused"):  # Matt, Dec 23: while Amazon is paused, ~20 AliExpress posts a day (+ his KSP/Ali picks)
+        per_day = CONFIG.get("paused_posts_per_day", 20)
+        day0 = local.replace(hour=0, minute=0, second=0, microsecond=0).astimezone(timezone.utc).isoformat()
+        n = sum(1 for p in load_json(ROOT / "data" / "posts.json", [])
+                if (p.get("posted_at") or "") >= day0 and (p.get("store") or "amazon") != "amazon")
+        last = state.get("last_post_at")
+        since = (now() - datetime.fromisoformat(last)).total_seconds() / 60 if last else 1e9
+        nowi = now().isoformat()
+        done = set(state.get("scheduled_picks_done", []))
+        mine = [x for x in state.get("pick_queue", []) + [x for x in CONFIG.get("scheduled_picks", []) if x["sid"] not in done]
+                if str(x.get("sid", "")).startswith("pick-") and x.get("store") not in ("amazon", "amazon_focus")
+                and x.get("not_before", "") <= nowi]
+        if mine and since >= 10:
+            log(f"Amazon paused: {len(mine)} of Matt's non-Amazon picks waiting, posting one")
+            return True
+        if n >= per_day:
+            log(f"Amazon paused: {n} non-Amazon posts today, daily number ({per_day}) reached")
+            return False
+        left = max(1, (end * 60) - (local.hour * 60 + local.minute))
+        gap = max(15, left / max(1, per_day - n))  # spread what's left of today's number over the rest of the day
+        if since < gap - 7:
+            log(f"Amazon paused: {n}/{per_day} today, next in ~{gap - since:.0f} min")
+            return False
+        return True
     # pace windows: "boosts" list (or the older single "boost"); gap_minutes can be faster or slower than usual
     nowiso = now().isoformat()
     boost = next((b for b in (CONFIG.get("boosts") or []) + [CONFIG.get("boost") or {}]
