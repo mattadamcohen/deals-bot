@@ -263,7 +263,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-23": 2
+  "2026-12-23": 3
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -486,7 +486,7 @@
   "B0G1VGJ6PG": "2026-12-16T16:31:37.098898+00:00",
   "B0G1VJ1537": "2026-12-14T20:16:08.890071+00:00",
   "B0G26TJLWV": "2026-11-29T14:31:08.774996+00:00",
-  "B0G2STSGW3": "2026-12-12T12:01:56.072287+00:00",
+  "B0G2STSGW3": "2026-12-23T05:36:49.293047+00:00",
   "B0G2Y5PH7K": "2026-12-15T11:45:50.567500+00:00",
   "B0G32M3BS9": "2026-12-15T12:31:23.509399+00:00",
   "B0G347G9TL": "2026-12-11T06:01:35.841616+00:00",
@@ -887,7 +887,6 @@
   "cusu memoria ram ddr": "2026-12-01T05:30:55.708826+00:00",
   "cute bubble blowing bun": "2026-12-14T07:46:02.366154+00:00",
   "cute cartoon dinosaur baby": "2026-12-22T20:16:38.475492+00:00",
-  "cute expression alarm clock": "2026-11-23T05:30:55.624052+00:00",
   "cute little monkey pendant": "2026-12-11T06:30:56.899997+00:00",
   "cute little spider little": "2026-11-30T05:30:54.786929+00:00",
   "cybex mios": "2026-12-06T15:30:46.734278+00:00",
@@ -1178,7 +1177,7 @@
   "lego pok mon": "2026-12-07T05:01:02.872491+00:00",
   "lego pok mon eevee": "2026-11-26T14:01:14.240166+00:00",
   "lego speed champions mclaren": "2026-12-02T16:01:08.210723+00:00",
-  "lego star wars gingerbread": "2026-12-12T12:01:56.072292+00:00",
+  "lego star wars gingerbread": "2026-12-23T05:36:49.293055+00:00",
   "lego travel suitcase": "2026-11-26T17:31:03.764209+00:00",
   "leiboo wireless car air": "2026-12-06T09:01:10.132786+00:00",
   "lenovo gm pro gaming": "2026-12-18T14:16:45.790876+00:00",
@@ -1288,7 +1287,6 @@
   "nautica quarter-zip sweater": "2026-12-21T11:01:37.734326+00:00",
   "needoh fuzz ball smile": "2026-12-22T11:31:47.368045+00:00",
   "needoh halloween christmas squeeze": "2026-11-24T08:02:05.266202+00:00",
-  "needoh holographic ribbon squeeze": "2026-11-23T05:15:43.489626+00:00",
   "neovix nv-a c": "2026-12-06T08:31:23.084294+00:00",
   "nerf elite shockwave": "2026-12-13T09:15:54.386286+00:00",
   "netac ddr memory shadow": "2026-12-17T13:46:34.641453+00:00",
@@ -1561,7 +1559,6 @@
   "supfine magnetic for iphone": "2026-11-23T09:34:52.107223+00:00",
   "svbony sv plus spotting": "2026-12-05T18:16:00.659868+00:00",
   "swiss voyager berlin": "2026-12-06T07:01:09.203919+00:00",
-  "szuk cordless handheld car": "2026-11-23T05:00:55.556931+00:00",
   "t-fal inspire ceramic nonstick": "2026-12-14T17:18:58.583291+00:00",
   "t-fal ultimate hard anodized": "2026-12-14T20:47:21.034622+00:00",
   "taba squishy cheese cube": "2026-11-25T18:01:06.925470+00:00",
@@ -3207,8 +3204,8 @@
  "last_coupon_day": "2026-12-13",
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
- "last_harvest_at": "2026-12-22T20:50:13.444704+00:00",
- "last_post_at": "2026-12-23T05:16:14.834075+00:00",
+ "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
+ "last_post_at": "2026-12-23T05:36:49.292567+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3320,7 +3317,7 @@
   "B0009X29WK": "2026-11-30T07:16:29.758407+00:00",
   "B0009YWKUA": "2026-11-30T07:17:23.541615+00:00",
   "B000B68V6I": "2026-11-25T18:18:39.418033+00:00",
-  "B000FGECAI": "2026-12-15T19:18:17.301429+00:00",
+  "B000FGECAI": "2026-12-23T05:36:13.995784+00:00",
   "B000JJHNAW": "2026-11-29T18:34:36.812839+00:00",
   "B000JOIRFC": "2026-12-20T11:18:47.364954+00:00",
   "B000LFG274": "2026-11-24T13:31:32.568334+00:00",
@@ -3347,6 +3344,7 @@
   "B002W7JKDW": "2026-11-27T05:16:13.451269+00:00",
   "B00365DABC": "2026-11-30T12:04:20.656982+00:00",
   "B0039LMTAQ": "2026-12-18T09:48:08.427731+00:00",
+  "B003I64OT6": "2026-12-23T05:36:45.725937+00:00",
   "B003NX8CKG": "2026-12-21T08:16:20.337452+00:00",
   "B003NX8D4G": "2026-12-21T08:18:52.732633+00:00",
   "B003OAJGJO": "2026-12-21T08:47:24.394241+00:00",
@@ -3507,7 +3505,7 @@
   "B077GQCLGX": "2026-12-22T17:50:03.338168+00:00",
   "B077M5Q6FG": "2026-12-01T11:49:02.296449+00:00",
   "B077XRHGWQ": "2026-12-16T05:02:34.645522+00:00",
-  "B077Z1R28P": "2026-12-17T10:32:19.675929+00:00",
+  "B077Z1R28P": "2026-12-23T05:36:03.863632+00:00",
   "B077ZMKWVM": "2026-12-13T16:49:17.046367+00:00",
   "B0785FGJPB": "2026-12-16T05:02:51.419401+00:00",
   "B0786NN39L": "2026-12-15T09:33:15.659353+00:00",
@@ -3673,6 +3671,7 @@
   "B08F4XTDDG": "2026-12-15T20:48:19.924883+00:00",
   "B08F51Z8TM": "2026-12-12T15:19:00.076198+00:00",
   "B08FCGH2RL": "2026-11-23T18:03:14.901535+00:00",
+  "B08FL61CKL": "2026-12-23T05:36:25.441041+00:00",
   "B08FSY8SYG": "2026-12-12T05:17:54.453259+00:00",
   "B08G1XQ99P": "2026-12-18T09:02:39.225508+00:00",
   "B08GHNRG5Q": "2026-11-30T16:07:18.802004+00:00",
@@ -4141,6 +4140,7 @@
   "B0DPM5NZ1S": "2026-12-01T05:03:53.129286+00:00",
   "B0DQ6C171P": "2026-12-16T05:23:24.864383+00:00",
   "B0DQGQ9Z4X": "2026-12-15T08:33:42.292127+00:00",
+  "B0DQJRSZL1": "2026-12-23T05:36:32.261214+00:00",
   "B0DQLLPYGM": "2026-11-27T14:48:27.060381+00:00",
   "B0DQNFSW4Q": "2026-12-16T05:02:28.542169+00:00",
   "B0DQP9K8CD": "2026-12-15T08:33:18.107136+00:00",
@@ -4159,7 +4159,7 @@
   "B0DSQQ1P8D": "2026-12-09T06:34:51.692112+00:00",
   "B0DSVKLNQR": "2026-12-21T20:31:54.703004+00:00",
   "B0DT2344N3": "2026-11-23T18:03:26.512293+00:00",
-  "B0DTB2N2D9": "2026-12-15T19:19:33.514127+00:00",
+  "B0DTB2N2D9": "2026-12-23T05:36:18.382908+00:00",
   "B0DTKCN3Z4": "2026-12-12T08:33:28.493836+00:00",
   "B0DTQ34TKQ": "2026-12-22T08:17:08.039742+00:00",
   "B0DVBP5L6Y": "2026-12-17T11:19:03.559093+00:00",
@@ -4171,7 +4171,7 @@
   "B0DWBMW3LD": "2026-12-11T20:18:43.252145+00:00",
   "B0DWFLY18Y": "2026-11-30T12:02:38.645851+00:00",
   "B0DWG1K24K": "2026-12-11T20:18:23.358048+00:00",
-  "B0DWGVM7RY": "2026-12-15T19:17:22.510894+00:00",
+  "B0DWGVM7RY": "2026-12-23T05:36:38.768086+00:00",
   "B0DWJXGM7Q": "2026-12-21T05:05:36.648989+00:00",
   "B0DWQ2RN3W": "2026-11-27T05:17:37.334897+00:00",
   "B0DWQK25DW": "2026-12-17T11:18:05.579598+00:00",
@@ -4287,6 +4287,7 @@
   "B0FMGJSSXT": "2026-12-17T19:04:45.688436+00:00",
   "B0FMS7YJFM": "2026-12-22T20:47:43.692828+00:00",
   "B0FMTSRKYL": "2026-12-16T18:03:27.798907+00:00",
+  "B0FMYYGFQF": "2026-12-23T05:34:04.264238+00:00",
   "B0FN4NH4K8": "2026-12-01T05:02:38.120185+00:00",
   "B0FNCSYN2W": "2026-12-18T09:04:10.760027+00:00",
   "B0FNNCKC3J": "2026-12-21T16:18:04.139285+00:00",
@@ -4662,14 +4663,6 @@
    "sid": "pick-1222b-1005013463996179",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c4r2UNd0"
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-22-21",
-   "store": "amazon_focus",
-   "url": "focus"
   },
   {
    "focus": true,
@@ -5236,7 +5229,7 @@
   "B0G1ZGW9PV": "2026-12-10T18:01:36.424816+00:00",
   "B0G26JBFNH": "2026-12-15T11:45:50.543388+00:00",
   "B0G2QPHF9Z": "2026-12-05T17:30:56.293269+00:00",
-  "B0G2STSGW3": "2026-12-12T12:01:55.945438+00:00",
+  "B0G2STSGW3": "2026-12-23T05:36:49.271279+00:00",
   "B0G545MLV3": "2026-11-23T10:15:54.971116+00:00",
   "B0G5S4Z7GX": "2026-11-27T14:01:09.249569+00:00",
   "B0G5WBGTWK": "2026-11-27T10:30:55.311012+00:00",
@@ -6118,31 +6111,30 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "pick",
   "aliexpress/minimalist watch",
   "pick",
-  "aliexpress/tool bag"
+  "aliexpress/tool bag",
+  "toys-and-games/166092011"
  ],
  "recent_groups": [
-  "fashion",
   "videogames",
   "hi",
   "electronics",
   "fashion",
-  "home-garden"
+  "home-garden",
+  "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "fashion",
   "home",
   "tech",
   "fashion",
   "tech",
-  "home"
+  "home",
+  "kids"
  ],
  "recent_titles": [
-  "Universal Strong Magnet Phone Stand Holder for Magsafe iPhone 12/13/14/15/16/17 iPad Car Wall Use Ring Holder Tablet Stand",
   "Dickies Mens Loose Fit Double Knee Work Pants",
   "Levi's Men's 514 Straight Fit Jeans",
   "Owala SmoothSip Slider Insulated Travel Coffee Cup 12 oz Vanilla Bean",
@@ -6153,7 +6145,8 @@
   "JBL Tune 520C USB-C - Wired On-Ear Headphones - Black",
   "Fashion Square Minimalist Men's Quartz Watch Casual Leather Strap Wristwatch Reloj Hombre\uff08Without Box\uff09",
   "Tommy Hilfiger Men's Cable Knit Crewneck Sweater Lightweight Pullover",
-  "Aluminum Alloy Car Safety Rescue Hammer Automatic Seat Belt Cutter Window Breaker Emergency Rescue Tool"
+  "Aluminum Alloy Car Safety Rescue Hammer Automatic Seat Belt Cutter Window Breaker Emergency Rescue Tool",
+  "LEGO Star Wars Gingerbread AT-AT Walker 40806"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6510,7 +6503,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137167,
  "user_msgs": [
   {
