@@ -344,7 +344,7 @@ function card(p){
     </a>
     <div class="body">
       <div class="t">${esc(title)}</div>
-      <div class="price"><span class="now" dir="ltr">₪${ils(p.price)}</span>${p.was&&usd(p.was)>usd(p.price)?`<span class="was" dir="ltr">₪${ils(p.was)}</span>`:""}${isILS(p.price)?"":`<span class="usd" dir="ltr">${esc(p.price)}</span>`}</div>
+      ${p.price?`<div class="price"><span class="now" dir="ltr">₪${ils(p.price)}</span>${p.was&&usd(p.was)>usd(p.price)?`<span class="was" dir="ltr">₪${ils(p.was)}</span>`:""}${isILS(p.price)?"":`<span class="usd" dir="ltr">${esc(p.price)}</span>`}</div>`:`<div class="price"><span class="now">${state.lang==="en"?"See today's price on Amazon":"למחיר העדכני באמזון"}</span></div>`}
       <div class="meta">${meta.join("")}</div>
       <div class="ship">${t.ship}</div>
       <a class="buy" data-gc="${esc(p.store)}-${esc(p.id)}" data-gt="${esc(p.title_en||p.title_he||"")}" href="${esc(p.link)}" target="_blank" rel="noopener sponsored">${t.buy}</a>

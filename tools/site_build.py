@@ -50,6 +50,20 @@ def slim(p):
         "img": p.get("site_image") or p.get("image", ""), "link": p.get("link") or (f"https://www.amazon.com/dp/{p['asin']}?tag={bot.AMAZON_TAG}" if store == "amazon" else ""), "posted_at": p.get("posted_at", ""),
         "il": bool(p.get("ships_il")),
         "msg": [p.get("message_id")] + list(p.get("album_ids") or []),
+    } if store != "amazon" else amazon_safe(p, store, th, sold, reviews)
+
+
+def amazon_safe(p, store, th, sold, reviews):
+    """Amazon (Dec 23, after the Associates review): no stored prices, discounts, ratings or review counts on the site.
+    They go stale, and Amazon's policy wants live data, so the card sends people to Amazon for the current price."""
+    return {
+        "id": p["asin"], "store": store, "theme": th if th in THEMES else "other",
+        "title_he": p.get("title_he") or p.get("title", ""), "title_en": p.get("title", ""),
+        "price": "", "was": "", "discount": "", "rating": "", "reviews": "", "sold": "", "pop": 0,
+        "img": p.get("site_image") or p.get("image", ""),
+        "link": p.get("link") or f"https://www.amazon.com/dp/{p['asin']}?tag={bot.AMAZON_TAG}",
+        "posted_at": p.get("posted_at", ""), "il": bool(p.get("ships_il")),
+        "msg": [p.get("message_id")] + list(p.get("album_ids") or []),
     }
 
 
@@ -152,9 +166,10 @@ def static_card(d, rate):
             f'<span class="badge b-store {h(d["store"])}">{store}</span>'
             + (f'<span class="badge b-off" dir="ltr">-{off}%</span>' if off >= 10 else "") +
             f'</a><div class="body"><h3 class="t">{h(title)}</h3>'
-            f'<div class="price"><span class="now" dir="ltr">₪{now:,}</span>'
-            + (f'<span class="was" dir="ltr">₪{was:,}</span>' if was > now else "") +
-            f'</div><div class="meta">{meta}</div><div class="ship">🇮🇱 משלוח לארץ</div>'
+            + (f'<div class="price"><span class="now" dir="ltr">₪{now:,}</span>'
+               + (f'<span class="was" dir="ltr">₪{was:,}</span>' if was > now else "") + '</div>'
+               if now else '<div class="price"><span class="now">למחיר העדכני באמזון</span></div>') +
+            f'<div class="meta">{meta}</div><div class="ship">🇮🇱 משלוח לארץ</div>'
             f'<a class="buy" href="{h(d["link"])}" target="_blank" rel="noopener sponsored">לצפייה בדיל ←</a></div></article>')
 
 
@@ -166,9 +181,10 @@ def seo_blocks(deals, rate, built):
     for n, d in enumerate(top, 1):
         items.append({"@type": "ListItem", "position": n, "item": {
             "@type": "Product", **product_extra(d), "name": (d.get("title_he") or d.get("title_en") or "")[:150], "image": d["img"],
-            "offers": {"@type": "Offer", "price": str(shekel(d["price"], rate)), "priceCurrency": "ILS",
+            **({"offers": {"@type": "Offer", "price": str(shekel(d["price"], rate)), "priceCurrency": "ILS",
                        "availability": "https://schema.org/InStock", "url": d["link"],
-                       "seller": {"@type": "Organization", "name": {"amazon": "Amazon", "ksp": "KSP"}.get(d["store"], "AliExpress")}}}})
+                       "seller": {"@type": "Organization", "name": {"amazon": "Amazon", "ksp": "KSP"}.get(d["store"], "AliExpress")}}}
+               if shekel(d["price"], rate) else {})}})
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "IL Deals", "url": f"https://{DOMAIN}/", "inLanguage": "he"},
           {"@context": "https://schema.org", "@type": "Organization", "name": "IL Deals", "url": f"https://{DOMAIN}/",
            "logo": f"https://{DOMAIN}/logo.png", "sameAs": ["https://t.me/ilamazondeals", "https://www.instagram.com/ilamazondeals/"]},
@@ -215,12 +231,12 @@ def cat_nav(current=None, prefix="/"):
 def list_page(path, name, title, intro, ds, rate, css, nav):
     """One static listing page (category / brand / guide) at /<path>/."""
     url = f"https://{DOMAIN}/{path}/"
-    prices = sorted(shekel(d["price"], rate) for d in ds)
-    desc = f"{len(ds)} דילים פעילים: {name}, החל מ-₪{prices[0]:,}. {intro}"[:300]
+    prices = sorted(v for v in (shekel(d["price"], rate) for d in ds) if v)
+    desc = (f"{len(ds)} דילים פעילים: {name}" + (f", החל מ-₪{prices[0]:,}" if prices else "") + f". {intro}")[:300]
     items = [{"@type": "ListItem", "position": n, "item": {
         "@type": "Product", **product_extra(d), "name": (d.get("title_he") or d.get("title_en") or "")[:150], "image": d["img"],
-        "offers": {"@type": "Offer", "price": str(shekel(d["price"], rate)), "priceCurrency": "ILS",
-                   "availability": "https://schema.org/InStock", "url": d["link"]}}} for n, d in enumerate(ds[:60], 1)]
+        **({"offers": {"@type": "Offer", "price": str(shekel(d["price"], rate)), "priceCurrency": "ILS",
+                   "availability": "https://schema.org/InStock", "url": d["link"]}} if shekel(d["price"], rate) else {})}} for n, d in enumerate(ds[:60], 1)]
     ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": title, "url": url, "itemListElement": items},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "IL Deals", "item": f"https://{DOMAIN}/"},
