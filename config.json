@@ -6132,6 +6132,15 @@
       "over_cap_ok": true,
       "sid": "pick-1223b-1005012567161030",
       "not_before": "2026-12-24T08:15:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005007950692757",
+      "url": "https://s.click.aliexpress.com/e/_c3HOjmEI",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1223b-1005007950692757",
+      "not_before": "2026-12-24T11:15:00+00:00"
     }
   ],
   "giftbox_alternate": true,
