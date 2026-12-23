@@ -24,6 +24,7 @@
   "fidget toy": "2026-12-20T18:31:46.466157+00:00",
   "fridge organizer": "2026-12-19T10:46:05.125131+00:00",
   "furniture wheels self adhesive": "2026-12-21T17:16:33.074136+00:00",
+  "gaming keyboard mechanical": "2026-12-23T06:16:15.344036+00:00",
   "gaming mouse wireless": "2026-12-21T10:18:18.376181+00:00",
   "gift for women": "2026-12-22T11:15:46.744330+00:00",
   "gift set for men": "2026-12-22T13:02:01.358800+00:00",
@@ -33,7 +34,6 @@
   "kids school backpack": "2026-12-22T20:16:34.415194+00:00",
   "kids science experiment kit": "2026-12-22T14:46:09.903348+00:00",
   "kids tablet case": "2026-12-19T17:31:52.140095+00:00",
-  "kids thermal printer": "2026-12-19T05:31:18.512466+00:00",
   "kids toys": "2026-12-22T09:01:15.531720+00:00",
   "kitchen gadgets": "2026-12-22T09:46:09.303167+00:00",
   "led drawing board kids": "2026-12-20T13:35:26.362815+00:00",
@@ -264,7 +264,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-23": 3
+  "2026-12-23": 4
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -678,6 +678,7 @@
   "airaj multifunctional tool bags": "2026-12-12T06:01:02.490867+00:00",
   "ajazz ak and ak": "2026-11-27T05:45:47.115749+00:00",
   "ajazz ak mechanical gaming": "2026-11-25T17:16:48.728349+00:00",
+  "akko tac he magnetic": "2026-12-23T06:16:20.362028+00:00",
   "all-clad ha nonstick": "2026-12-01T14:16:50.279105+00:00",
   "alloy car model set": "2026-12-09T13:45:55.208358+00:00",
   "aluminum alloy car safety": "2026-12-23T05:16:14.834210+00:00",
@@ -3206,7 +3207,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-23T06:01:37.335201+00:00",
+ "last_post_at": "2026-12-23T06:16:20.361807+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4672,6 +4673,14 @@
    "sid": "focus-brand-fashion-2026-12-22-22",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-23-8",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -6049,6 +6058,7 @@
   "ali-1005013466299104": "2026-11-23T05:15:43.432134+00:00",
   "ali-1005013466972216": "2026-12-02T15:00:44.944659+00:00",
   "ali-1005013468934424": "2026-12-03T19:16:24.497860+00:00",
+  "ali-1005013469686301": "2026-12-23T06:16:20.289902+00:00",
   "ali-1005013470798592": "2026-12-14T18:31:14.811565+00:00",
   "ali-1005013470856438": "2026-12-06T07:03:15.932254+00:00",
   "ali-1005013477462727": "2026-12-03T13:16:13.881470+00:00",
@@ -6112,10 +6122,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/minimalist watch",
   "pick",
   "aliexpress/tool bag",
-  "toys-and-games/166092011"
+  "toys-and-games/166092011",
+  "aliexpress/gaming keyboard mechanical"
  ],
  "recent_groups": [
   "videogames",
@@ -6127,16 +6137,15 @@
  ],
  "recent_themes": [
   "fashion",
-  "fashion",
   "home",
   "tech",
   "fashion",
   "tech",
   "home",
-  "kids"
+  "kids",
+  "tech"
  ],
  "recent_titles": [
-  "Dickies Mens Loose Fit Double Knee Work Pants",
   "Levi's Men's 514 Straight Fit Jeans",
   "Owala SmoothSip Slider Insulated Travel Coffee Cup 12 oz Vanilla Bean",
   "Yanhama K100 \u05e9\u05d5\u05d0\u05d1 \u05d0\u05d1\u05e7 \u05d0\u05dc\u05d7\u05d5\u05d8\u05d9 Wet & Dry Vacuum Cleaner 15000Pa Powerful Suction 3-In-1 Self-Cleaning 55 Mins Runtime 180\u00b0 Lay-Flat 104,000 RPM, 170W, 99.99% Sterilization Smart LED Local Delivery in Israel 1-Year Warranty.",
@@ -6147,7 +6156,8 @@
   "Fashion Square Minimalist Men's Quartz Watch Casual Leather Strap Wristwatch Reloj Hombre\uff08Without Box\uff09",
   "Tommy Hilfiger Men's Cable Knit Crewneck Sweater Lightweight Pullover",
   "Aluminum Alloy Car Safety Rescue Hammer Automatic Seat Belt Cutter Window Breaker Emergency Rescue Tool",
-  "LEGO Star Wars Gingerbread AT-AT Walker 40806"
+  "LEGO Star Wars Gingerbread AT-AT Walker 40806",
+  "AKKO TAC75 HE Magnetic Switch Keyboard 75% Gaming Keyboards Rapid Trigger 0.005mm 8K RGB Wired Esports Custom Keyboard for Gamer"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6504,7 +6514,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137167,
  "user_msgs": [
   {
