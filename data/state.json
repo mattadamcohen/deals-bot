@@ -264,7 +264,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-23": 6
+  "2026-12-23": 7
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -482,6 +482,7 @@
   "B0FYFDD1WW": "2026-12-03T08:17:23.953609+00:00",
   "B0FYJ59XWN": "2026-12-12T06:32:13.515136+00:00",
   "B0FYJ5NKQQ": "2026-12-09T05:16:30.627189+00:00",
+  "B0G123LT67": "2026-12-23T07:16:40.521210+00:00",
   "B0G1279DC2": "2026-12-17T13:16:26.662461+00:00",
   "B0G1C9R6J6": "2026-12-10T06:31:19.562125+00:00",
   "B0G1VGJ6PG": "2026-12-16T16:31:37.098898+00:00",
@@ -813,6 +814,7 @@
   "champion graphic short sleeve": "2026-12-19T18:31:29.359327+00:00",
   "champion powerblend fleece hoodie": "2026-12-21T17:46:36.447128+00:00",
   "champion powerblend fleece pullover": "2026-12-17T13:16:26.662469+00:00",
+  "champion powerblend full-zip hoodie": "2026-12-23T07:16:40.521217+00:00",
   "champion powerblend hoodie": "2026-12-01T07:01:48.640797+00:00",
   "champion powerblend pullover hoodie": "2026-12-19T14:46:49.002237+00:00",
   "champion reverse weave arena": "2026-11-30T11:16:30.663656+00:00",
@@ -3210,7 +3212,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-23T06:46:42.552953+00:00",
+ "last_post_at": "2026-12-23T07:16:40.520863+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4664,7 +4666,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-22-22",
+   "sid": "focus-brand-fashion-2026-12-23-8",
    "store": "amazon_focus",
    "url": "focus"
   },
@@ -4672,7 +4674,7 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-23-8",
+   "sid": "focus-brand-fashion-2026-12-23-9",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5228,6 +5230,7 @@
   "B0FYJ1FJF6": "2026-12-04T14:48:58.179819+00:00",
   "B0FYK3JQ9G": "2026-12-14T16:16:42.521868+00:00",
   "B0FYMN9QWG": "2026-11-23T06:15:47.029993+00:00",
+  "B0FZNT4HM1": "2026-12-23T07:16:40.459194+00:00",
   "B0FZP7KWNY": "2026-12-19T14:46:48.883931+00:00",
   "B0FZP925SD": "2026-12-20T16:46:20.761571+00:00",
   "B0G1VBDXYF": "2026-11-30T12:05:04.265542+00:00",
@@ -6118,10 +6121,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "toys-and-games/166092011",
   "aliexpress/gaming keyboard mechanical",
   "pick",
-  "aliexpress/kids art craft kit"
+  "aliexpress/kids art craft kit",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -6132,17 +6135,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "tech",
   "home",
   "kids",
   "tech",
   "tech",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "Yanhama K100 \u05e9\u05d5\u05d0\u05d1 \u05d0\u05d1\u05e7 \u05d0\u05dc\u05d7\u05d5\u05d8\u05d9 Wet & Dry Vacuum Cleaner 15000Pa Powerful Suction 3-In-1 Self-Cleaning 55 Mins Runtime 180\u00b0 Lay-Flat 104,000 RPM, 170W, 99.99% Sterilization Smart LED Local Delivery in Israel 1-Year Warranty.",
   "Flocking Inflatable Square Pillow Inflatable Travel Pillow Airplane Car Folding Pillows Outdoor Camping Portable Storage Pillow",
   "Champion Women's Fleece Hoodie With Satin Applique, Standard Fit, Midweight Fleece Fabric",
   "Cute Cartoon Dinosaur Baby Backpacks Kindergarten Schoolbag Children Boys Girls School Bags Adjustable Animals Kid Backpack",
@@ -6153,7 +6155,8 @@
   "LEGO Star Wars Gingerbread AT-AT Walker 40806",
   "AKKO TAC75 HE Magnetic Switch Keyboard 75% Gaming Keyboards Rapid Trigger 0.005mm 8K RGB Wired Esports Custom Keyboard for Gamer",
   "WUAWE 14\" Portable Monitor FHD 1080P, Ultra Slim Built-in 180\u00b0 Adjustable Stand, Second Screen for Laptop, Desktop, Tablet, Phone, Xbox, PS4/PS5, GEEKOM.",
-  "12 Colors Popcorn Pens 3D Art Kits Heat-Activated Puffy Art Pens For Kids Journals School Projects Christmas Crafts Gifts"
+  "12 Colors Popcorn Pens 3D Art Kits Heat-Activated Puffy Art Pens For Kids Journals School Projects Christmas Crafts Gifts",
+  "Champion Women's Powerblend Full-zip Hoodie"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6510,7 +6513,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137167,
  "user_msgs": [
   {
