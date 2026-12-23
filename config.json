@@ -6141,6 +6141,61 @@
       "over_cap_ok": true,
       "sid": "pick-1223b-1005007950692757",
       "not_before": "2026-12-24T11:15:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005006966352578",
+      "url": "https://s.click.aliexpress.com/e/_c4rqcuFs",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1223c-1005006966352578",
+      "not_before": "2026-12-24T14:15:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005013490552933",
+      "url": "https://s.click.aliexpress.com/e/_c4owfkJu",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1223c-1005013490552933",
+      "not_before": "2026-12-24T16:00:00+00:00",
+      "style_of": "Starbucks"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005008832760144",
+      "url": "https://s.click.aliexpress.com/e/_c3vESGt4",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1223c-1005008832760144",
+      "not_before": "2026-12-24T19:00:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005010302901724",
+      "url": "https://s.click.aliexpress.com/e/_c3NI9EOQ",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1223c-1005010302901724",
+      "not_before": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005009239543331",
+      "url": "https://s.click.aliexpress.com/e/_c35aWQXY",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1223c-1005009239543331",
+      "not_before": "2026-12-25T11:00:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005013413332990",
+      "url": "https://s.click.aliexpress.com/e/_c3SFLWYa",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1223c-1005013413332990",
+      "not_before": "2026-12-25T14:00:00+00:00"
     }
   ],
   "giftbox_alternate": true,
