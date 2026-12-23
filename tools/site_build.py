@@ -194,7 +194,7 @@ def seo_blocks(deals, rate, built):
     themes = sorted({d["theme"] for d in deals}, key=lambda t: list(CATS_HE).index(t) if t in CATS_HE else 99)
     seo_text = ('<section class="seo-about wrap"><h2>דילים מאמזון, אליאקספרס ו-KSP עם משלוח לישראל</h2>'
                 '<p>IL Deals מוצאים כל יום את רבי המכר והמבצעים הכי משתלמים מאמזון, אליאקספרס ו-KSP, '
-                'רק מוצרים שנשלחים לישראל, עם מחירים בשקלים. בדף יש ' + str(len(deals)) + ' דילים פעילים מ-14 הימים האחרונים בקטגוריות: '
+                'רק מוצרים שנשלחים לישראל, עם מחירים בשקלים. בדף יש ' + str(len(deals)) + ' דילים פעילים מ-' + str(SITE_DAYS) + ' הימים האחרונים בקטגוריות: '
                 + ", ".join(CATS_HE[t] for t in themes if t in CATS_HE) + '. '
                 'הדילים החדשים מתפרסמים קודם בערוץ הטלגרם שלנו: <a href="https://t.me/ilamazondeals">t.me/ilamazondeals</a>.</p>'
                 + cat_nav() + '</section>')
@@ -266,7 +266,7 @@ def list_page(path, name, title, intro, ds, rate, css, nav):
   <a class="tg-btn" href="https://t.me/ilamazondeals" target="_blank" rel="noopener">{TG_SVG}<span>הצטרפו לערוץ</span></a>
 </div></header>
 <div class="crumbs"><a href="/">IL Deals</a> › {h(name)}</div>
-<section class="cat-hero"><h1>{h(title)}</h1><p>{h(intro)} {len(ds)} דילים פעילים מ-14 הימים האחרונים, מעודכן כל יום.</p></section>
+<section class="cat-hero"><h1>{h(title)}</h1><p>{h(intro)} {len(ds)} דילים פעילים מ-{SITE_DAYS} הימים האחרונים, מעודכן כל יום.</p></section>
 {nav}
 <!--QUICKNAV-->
 <div class="tgband"><span>🎁 הדילים החדשים עולים קודם בערוץ הטלגרם</span><a href="https://t.me/ilamazondeals" target="_blank" rel="noopener">להצטרפות</a></div>
@@ -388,6 +388,9 @@ def main():
         deals = [d for d in deals if not gone & {str(m) for m in d["msg"] if m}]
     except Exception as e:
         print("telegram check failed:", e)
+    for d in deals:  # older stored Amazon entries too: no stored prices, discounts or ratings (Dec 23)
+        if d["store"] == "amazon":
+            d.update(price="", was="", discount="", rating="", reviews="", sold="", pop=0)
     deals.sort(key=lambda d: d["posted_at"], reverse=True)
     STORE.write_text(json.dumps(deals, ensure_ascii=False, indent=0))
 
