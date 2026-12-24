@@ -261,7 +261,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-24": 7
+  "2026-12-24": 8
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -978,6 +978,7 @@
   "etenwolf t digital tire": "2026-11-29T18:35:40.496141+00:00",
   "eudele adhesive shower caddy": "2026-12-07T06:50:30.401028+00:00",
   "eufy security indoor cam": "2026-12-02T14:01:11.104824+00:00",
+  "eufy video doorbell c": "2026-12-24T11:15:53.949659+00:00",
   "eurpmask rotating headphone stand": "2026-12-18T09:50:09.904665+00:00",
   "everfoams fuzzy open-toe slippers": "2026-12-02T09:49:13.367016+00:00",
   "everfoams fuzzy slippers warm": "2026-12-10T09:04:26.659158+00:00",
@@ -3242,7 +3243,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-24T10:31:10.396777+00:00",
+ "last_post_at": "2026-12-24T11:15:53.949390+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4711,15 +4712,6 @@
   },
   {
    "alt": [],
-   "id": "1005007950692757",
-   "not_before": "2026-12-24T11:15:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1223b-1005007950692757",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3HOjmEI"
-  },
-  {
-   "alt": [],
    "id": "1005006966352578",
    "not_before": "2026-12-24T14:15:00+00:00",
    "over_cap_ok": true,
@@ -4831,14 +4823,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-24-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-24-10",
@@ -4858,6 +4842,14 @@
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-24-12",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-24-13",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5802,6 +5794,7 @@
   "ali-1005007904830534": "2026-11-24T08:45:57.104028+00:00",
   "ali-1005007937943782": "2026-12-05T16:04:42.016571+00:00",
   "ali-1005007938071478": "2026-11-25T14:30:58.338140+00:00",
+  "ali-1005007950692757": "2026-12-24T11:15:53.913063+00:00",
   "ali-1005007987706793": "2026-11-21T10:01:04.429315+00:00",
   "ali-1005007987710373": "2026-11-25T10:01:28.657555+00:00",
   "ali-1005008031715143": "2026-12-18T12:31:03.023933+00:00",
@@ -6329,8 +6322,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/Sonoff",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6342,17 +6335,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "home",
   "fashion",
   "other",
   "home",
   "tech",
-  "kitchen"
+  "kitchen",
+  "other"
  ],
  "recent_titles": [
-  "R36S Retro Handheld Game Player 100% Original Arkos System 3.5\" IPS Screen Portable Pocket Emulator Handheld Game Console Gift",
   "LEIBOO Wireless Car Air Compressor Air Pump Electric Tire Inflator Pump for Motorcycle Bicycle AUTO Tyre with Digital Display",
   "8Pcs Multi Size Drawer Storage Box Student Desk Stationery Storage Rack Household Cabinet Tableware Storage and Organizing Box",
   "Microfiber Car Washer Sponge Cleaning Car Care Detailing Brushes Washing Towel Auto Gloves Styling Accessories",
@@ -6363,7 +6355,8 @@
   "HERO P208 Magnetic Fountain Pen Mini Spaceship Galaxy Explore Cute Aesthetic Replaceable Ink Cartridges Student Calligraphy Pen",
   "6 PCS Glass Scale Magic Cleaning Brush, Powerful Water Scale Water Stain Remover, Multifunctional Window Glass Cleaning Tool",
   "SONOFF ZB Dongle-P Zigbee 3.0 USB Dongle Plus Universal Zigbee Gateway Support via ZHA or Zigbee2MQTT Sonoff Zigbee Series",
-  "470 ML Oil Sprayer for Cooking, 2-in-1 Olive Oil Dispenser and Oil Bottle with Stickers, Thick Glass Spray Bottle"
+  "470 ML Oil Sprayer for Cooking, 2-in-1 Olive Oil Dispenser and Oil Bottle with Stickers, Thick Glass Spray Bottle",
+  "eufy Video Doorbell C30 Battery Powered 2K FHD16:9 Expanded View Easy Installation Live Video Call"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
