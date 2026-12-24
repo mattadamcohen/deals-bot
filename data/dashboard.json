@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T19:05:34.318481+00:00",
+ "generated_at": "2026-12-24T06:35:30.464929+00:00",
  "telegram": {
-  "subscribers": 704,
+  "subscribers": 705,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -94,6 +94,10 @@
    {
     "date": "2026-12-23",
     "subs": 704
+   },
+   {
+    "date": "2026-12-24",
+    "subs": 705
    }
   ],
   "giveaway_entries": 12,
@@ -127,7 +131,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1418,
+  "total": 1420,
   "by_day": [
    [
     "2026-11-14",
@@ -287,17 +291,21 @@
    ],
    [
     "2026-12-23",
-    32
+    33
+   ],
+   [
+    "2026-12-24",
+    1
    ]
   ],
   "by_store": {
-   "aliexpress": 701,
+   "aliexpress": 703,
    "ksp": 39,
    "amazon": 678
   },
   "by_theme": {
-   "tech": 300,
-   "fashion": 285,
+   "tech": 301,
+   "fashion": 286,
    "other": 243,
    "home": 204,
    "kids": 168,
@@ -310,19 +318,19 @@
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 289,
+  "followers": 290,
   "posts": 173
  },
  "aliexpress": {
-  "items": 107,
-  "sales": 926.05,
-  "commission": 55.91,
+  "items": 115,
+  "sales": 970.64,
+  "commission": 58.84,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 34,
    "Invalid": 2,
-   "Payment Completed": 73
+   "Payment Completed": 81
   },
   "by_day": [
    [
@@ -462,6 +470,12 @@
     4,
     53.59,
     3.73
+   ],
+   [
+    "2026-12-23",
+    8,
+    44.59,
+    2.93
    ]
   ],
   "orders": [
@@ -1227,6 +1241,62 @@
     "sale": 2.78,
     "commission": 0.19,
     "title": "Metal Rust Protection Coating 40g Black Anti Corrosion Repai"
+   },
+   {
+    "date": "2026-12-23",
+    "status": "Payment Completed",
+    "sale": 3.39,
+    "commission": 0.23,
+    "title": "Washing Machine Drain Tray Universal Drain Funnel Proof Tray"
+   },
+   {
+    "date": "2026-12-23",
+    "status": "Payment Completed",
+    "sale": 2.61,
+    "commission": 0.18,
+    "title": "2-in-1 Car Safety Hammer Emergency Window Breaker Seat Belt "
+   },
+   {
+    "date": "2026-12-23",
+    "status": "Payment Completed",
+    "sale": 11.7,
+    "commission": 0.81,
+    "title": "Compatible for Roborock F25 / F25 ACE / F25 ACE Combo / F25 "
+   },
+   {
+    "date": "2026-12-23",
+    "status": "Payment Completed",
+    "sale": 2.37,
+    "commission": 0.02,
+    "title": "10 50 100PCS/LOT N35 Block NdFeB Magnet 10*3*2 15*3*2 20*3*2"
+   },
+   {
+    "date": "2026-12-23",
+    "status": "Payment Completed",
+    "sale": 6.96,
+    "commission": 0.48,
+    "title": "270 Degrees Wide Angle Car Rear Magnet Mirror Car Auxiliary "
+   },
+   {
+    "date": "2026-12-23",
+    "status": "Payment Completed",
+    "sale": 7.5,
+    "commission": 0.52,
+    "title": "Air Fryer Grill Rack Equipped with Four Skewers, Carbon Stee"
+   },
+   {
+    "date": "2026-12-23",
+    "status": "Payment Completed",
+    "sale": 4.41,
+    "commission": 0.3,
+    "title": "Travel USB Cable Earphone Organizer HDD Storage Bag Digital "
+   },
+   {
+    "date": "2026-12-23",
+    "status": "Payment Completed",
+    "sale": 5.65,
+    "commission": 0.39,
+    "title": "Car Wheel Punctures Screws Car Tire Repair Kit Car Tire Univ"
    }
   ]
  },
