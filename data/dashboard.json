@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T13:37:05.883940+00:00",
+ "generated_at": "2026-12-24T17:52:49.567579+00:00",
  "telegram": {
-  "subscribers": 706,
+  "subscribers": 705,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -97,7 +97,7 @@
    },
    {
     "date": "2026-12-24",
-    "subs": 706
+    "subs": 705
    }
   ],
   "giveaway_entries": 12,
@@ -131,7 +131,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1430,
+  "total": 1435,
   "by_day": [
    [
     "2026-11-14",
@@ -255,7 +255,7 @@
    ],
    [
     "2026-12-14",
-    52
+    51
    ],
    [
     "2026-12-15",
@@ -295,23 +295,23 @@
    ],
    [
     "2026-12-24",
-    11
+    17
    ]
   ],
   "by_store": {
-   "aliexpress": 713,
+   "aliexpress": 718,
    "ksp": 39,
    "amazon": 678
   },
   "by_theme": {
    "tech": 302,
-   "fashion": 289,
-   "other": 245,
+   "fashion": 290,
+   "other": 246,
    "home": 206,
    "kids": 168,
-   "kitchen": 96,
+   "kitchen": 98,
+   "car": 44,
    "sport": 44,
-   "car": 43,
    "beauty": 37
   },
   "ships_from_israel": 20,
@@ -322,15 +322,15 @@
   "posts": 175
  },
  "aliexpress": {
-  "items": 116,
-  "sales": 1008.77,
-  "commission": 61.5,
+  "items": 120,
+  "sales": 1057.34,
+  "commission": 63.6,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 34,
    "Invalid": 2,
-   "Payment Completed": 82
+   "Payment Completed": 86
   },
   "by_day": [
    [
@@ -479,9 +479,9 @@
    ],
    [
     "2026-12-24",
-    1,
-    38.13,
-    2.66
+    5,
+    86.7,
+    4.76
    ]
   ],
   "orders": [
@@ -1303,6 +1303,34 @@
     "sale": 5.65,
     "commission": 0.39,
     "title": "Car Wheel Punctures Screws Car Tire Repair Kit Car Tire Univ"
+   },
+   {
+    "date": "2026-12-24",
+    "status": "Payment Completed",
+    "sale": 21.41,
+    "commission": 0.21,
+    "title": "Under-Eye Design EMS Pulse Vibration Eye Massager Hot Compre"
+   },
+   {
+    "date": "2026-12-24",
+    "status": "Payment Completed",
+    "sale": 2.18,
+    "commission": 0.15,
+    "title": "6 PCS Glass Scale Magic Cleaning Brush, Powerful Water Scale"
+   },
+   {
+    "date": "2026-12-24",
+    "status": "Payment Completed",
+    "sale": 9.66,
+    "commission": 0.67,
+    "title": "30pcs Leather Care Wipes Mend Cracked Leather, Restore Softn"
+   },
+   {
+    "date": "2026-12-24",
+    "status": "Payment Completed",
+    "sale": 15.32,
+    "commission": 1.07,
+    "title": "Digital Alarm Clock with Temp Humidity Date Weekday Desktop/"
    },
    {
     "date": "2026-12-24",
