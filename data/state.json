@@ -6,7 +6,7 @@
   "adhesive hooks": "2026-12-21T11:15:51.597427+00:00",
   "air fryer accessories": "2026-12-22T05:01:39.293000+00:00",
   "automatic pet feeder": "2026-12-22T15:46:31.555697+00:00",
-  "bag sealing clips": "2026-12-20T10:46:06.234099+00:00",
+  "backpack": "2026-12-24T13:16:50.333239+00:00",
   "camping cookware set": "2026-12-21T08:49:25.444648+00:00",
   "car seat gap organizer": "2026-12-24T05:31:15.424184+00:00",
   "car vacuum cleaner": "2026-12-21T14:34:42.320349+00:00",
@@ -15,7 +15,6 @@
   "dash cam": "2026-12-22T05:45:54.887597+00:00",
   "dog toys": "2026-12-21T12:31:12.510671+00:00",
   "drawer organizer": "2026-12-23T18:46:38.957250+00:00",
-  "espresso accessories": "2026-12-20T12:31:04.810749+00:00",
   "external ssd": "2026-12-21T05:31:11.120203+00:00",
   "fidget toy": "2026-12-20T18:31:46.466157+00:00",
   "fridge organizer": "2026-12-23T11:46:04.500228+00:00",
@@ -53,8 +52,7 @@
   "travel neck pillow": "2026-12-22T19:31:11.715441+00:00",
   "under bed storage": "2026-12-20T15:46:12.894575+00:00",
   "vegetable peeler": "2026-12-23T07:45:57.750035+00:00",
-  "waterproof sealing tape": "2026-12-21T06:16:23.849406+00:00",
-  "wireless earbuds": "2026-12-20T11:46:05.802184+00:00"
+  "waterproof sealing tape": "2026-12-21T06:16:23.849406+00:00"
  },
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
@@ -261,7 +259,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-24": 9
+  "2026-12-24": 10
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -707,6 +705,7 @@
   "banana holder stand keep": "2026-12-03T14:17:30.270925+00:00",
   "bange expandable backpack waterproof": "2026-12-20T07:06:00.477060+00:00",
   "bange lightweight laptop backpack": "2026-12-18T19:31:32.952219+00:00",
+  "bange travel backpack men": "2026-12-24T13:16:57.164441+00:00",
   "barbie dreamhouse mattel": "2026-12-07T18:30:55.673291+00:00",
   "baseus bass bs lite": "2026-12-01T16:01:08.835956+00:00",
   "baseus bass ep ultra": "2026-11-23T10:31:23.565832+00:00",
@@ -3245,7 +3244,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-24T12:01:28.864745+00:00",
+ "last_post_at": "2026-12-24T13:16:57.164180+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5673,6 +5672,7 @@
   "ali-1005007016064809": "2026-12-11T13:46:47.538516+00:00",
   "ali-1005007031883259": "2026-12-01T13:31:02.492738+00:00",
   "ali-1005007038070319": "2026-12-09T06:35:18.425151+00:00",
+  "ali-1005007038384547": "2026-12-24T13:16:57.124215+00:00",
   "ali-1005007038898033": "2026-11-30T17:06:05.830501+00:00",
   "ali-1005007039765295": "2026-11-20T09:01:03.629317+00:00",
   "ali-1005007043908778": "2026-11-23T16:01:20.777237+00:00",
@@ -6307,10 +6307,10 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/Sonoff",
   "pick",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/backpack"
  ],
  "recent_groups": [
   "videogames",
@@ -6321,17 +6321,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "other",
   "home",
   "tech",
   "kitchen",
   "other",
-  "kitchen"
+  "kitchen",
+  "fashion"
  ],
  "recent_titles": [
-  "8Pcs Multi Size Drawer Storage Box Student Desk Stationery Storage Rack Household Cabinet Tableware Storage and Organizing Box",
   "Microfiber Car Washer Sponge Cleaning Car Care Detailing Brushes Washing Towel Auto Gloves Styling Accessories",
   "3.5 Inch LCD Digital Door Peephole Camera 120\u00b0 Wide Angle HD Electronic Viewer with Doorbell Home Security Monitor",
   "HTMCK Yanace Car Seat Gap Organizer with Cup Holde PU Leather Armrest Console Storage Bag, Universal Auto for Phones and Keys",
@@ -6342,7 +6341,8 @@
   "SONOFF ZB Dongle-P Zigbee 3.0 USB Dongle Plus Universal Zigbee Gateway Support via ZHA or Zigbee2MQTT Sonoff Zigbee Series",
   "470 ML Oil Sprayer for Cooking, 2-in-1 Olive Oil Dispenser and Oil Bottle with Stickers, Thick Glass Spray Bottle",
   "eufy Video Doorbell C30 Battery Powered 2K FHD16:9 Expanded View Easy Installation Live Video Call",
-  "Kitchen 7pcs Food Containers Set BPA Free Plastic Airtight Storage Box With 10stickers and Pen"
+  "Kitchen 7pcs Food Containers Set BPA Free Plastic Airtight Storage Box With 10stickers and Pen",
+  "BANGE Travel Backpack Men Business Backpack School Expandable USB Bag Large Capacity 17.3 Laptop Waterproof Fashion Backpack"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",

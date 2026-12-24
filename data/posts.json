@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0G2STSGW3",
-  "title": "LEGO Star Wars Gingerbread AT-AT Walker 40806",
-  "title_he": "LEGO Star Wars Gingerbread AT-AT Walker 40806",
-  "price": "$56.58",
-  "was": "$59.99",
-  "discount": "6%",
-  "rating": "4.8",
-  "reviews": "413",
-  "rank": 17,
-  "source": "bestsellers",
-  "message_id": 3363,
-  "image": "https://m.media-amazon.com/images/I/81pRDUIfO-L._AC_SL1500_.jpg",
-  "variant": 660,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3363,
-   3364
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/1cb70552-5310-4ad3-a50c-24452be67690.mp4/productVideoOptimized.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "toys-and-games/166092011",
-  "category_en": "Building Toys",
-  "category_he": "צעצועי הרכבה",
-  "posted_at": "2026-12-23T05:36:49.290825+00:00"
- },
- {
   "asin": "B0GXT9CXT1",
   "title": "Acer A640 4K Webcam with AI Noise Canceling Mic for Streaming Meetings",
   "title_he": "מצלמת אינטרנט Acer A640 4K עם מיקרופון לביטול רעשים בינה מלאכותית לסטרימינג של פגישות",
@@ -1141,5 +1111,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-24T12:01:28.862979+00:00"
+ },
+ {
+  "asin": "ali-1005007038384547",
+  "title": "BANGE Travel Backpack Men Business Backpack School Expandable USB Bag Large Capacity 17.3 Laptop Waterproof Fashion Backpack",
+  "title_he": "BANGE תרמיל נסיעות גברים תרמיל עסקים בית ספר תיק USB מתרחב קיבולת גדולה 17.3 מחשב נייד תרמיל אופנה עמיד למים",
+  "price": "$57.19",
+  "was": "$119.15",
+  "discount": "52%",
+  "rating": "98.0%",
+  "reviews": "",
+  "rank": 0,
+  "source": "aliexpress",
+  "message_id": 3417,
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd035e3c57e894003910ede0879f9117af.jpg",
+  "variant": 483,
+  "store": "aliexpress",
+  "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mSIpEQtULVpQdboPgBedMNdtsFZ6zo6HWuJkyXfugiOewaXnnpHI9kyrKhQ0CLjDb1HqLUU5v4HSDX124Lp8aoWnFrJIVhMgyQ48cGxuwqjXWwYgJpvNJszJ6SNieEdW0JLXjKyuGIcbB6u9ufBIq2gNBm2fJHdjqHEn6DJgyuoAVxM6oOOEs2YauX8AP9zdX1vOePLtVXAaG2K6HDWnsyB8LjtKkMGxVIyq07h4OJu4AdCxi0nHmZcFHYokxogNA907owuvWAiLBR2WNUlY75aTwcPuZ0ysQ0gnLOLoPgMsnjmuwEIbVchGWuwGxtHysr5sWIp4Va60hUlw738w92DO3YWAlPSiIZuv9GH3AZyEMjIr5hdHsLNokw1YhXjZlLJnLnWjJUxrxjoUNSQ3feEYlWRyVkH4L4E1qlSA5E6N37BhOaxmWpQIxB2R7Hsa4SujuxSBOi39eLIt48aBSx5wEMCjM2uVd3YB0OyPVFFQReuE1daushMeaRTcXnJ6uYPb8Ivdy5KfELzXOMIWGDuFK4UxLtQKEmCZLtojJDFXqF92VwF8szQAKjwAzXN4LsFeverVU9FS7TYiTCAFmJUVlpuyqkn2Wxr0lKae3XIWqoafw4gwd6NlkXLM7EW2k1rW7SrSh8lLOL95DTY1UvHC2NjUD0SKAbNVEtg3H9SrFzpldnFAurkZrPf3IVssW1g2NsWbuHq0r",
+  "sold": "5,000",
+  "album_ids": [
+   3417,
+   3418
+  ],
+  "coupon": "",
+  "video": "https://video.aliexpress-media.com/play/u/ae_sg_item/2672449101/p/1/e/6/t/10301/1100139138399.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "aliexpress/backpack",
+  "category_en": "Bags",
+  "category_he": "תיקים",
+  "posted_at": "2026-12-24T13:16:57.161467+00:00"
  }
 ]
