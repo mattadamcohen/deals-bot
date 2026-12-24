@@ -263,7 +263,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-24": 3
+  "2026-12-24": 4
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1072,6 +1072,7 @@
   "haylou watch s gps": "2026-11-26T06:15:58.985706+00:00",
   "heart shaped charcuterie board": "2026-12-18T07:31:12.916583+00:00",
   "herd mentality board game": "2026-11-25T15:30:57.727908+00:00",
+  "hero p magnetic fountain": "2026-12-24T08:15:56.316573+00:00",
   "herschel pop quiz backpack": "2026-12-20T19:16:59.475437+00:00",
   "herschel supply co kaslo": "2026-12-21T16:46:52.868038+00:00",
   "herschel unisex city backpack": "2026-12-08T20:31:56.301536+00:00",
@@ -3240,7 +3241,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-24T07:31:03.251302+00:00",
+ "last_post_at": "2026-12-24T08:15:56.316142+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4727,15 +4728,6 @@
   },
   {
    "alt": [],
-   "id": "1005012567161030",
-   "not_before": "2026-12-24T08:15:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1223b-1005012567161030",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c4CFg6c2"
-  },
-  {
-   "alt": [],
    "id": "1005007950692757",
    "not_before": "2026-12-24T11:15:00+00:00",
    "over_cap_ok": true,
@@ -4797,14 +4789,6 @@
    "sid": "pick-1223c-1005013413332990",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c3SFLWYa"
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-23-21",
-   "store": "amazon_focus",
-   "url": "focus"
   },
   {
    "focus": true,
@@ -4883,6 +4867,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-24-9",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-24-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -6175,6 +6167,7 @@
   "ali-1005012538540226": "2026-12-12T15:23:13.911432+00:00",
   "ali-1005012558485781": "2026-12-09T08:31:01.824744+00:00",
   "ali-1005012565584718": "2026-11-30T16:05:11.800312+00:00",
+  "ali-1005012567161030": "2026-12-24T08:15:56.261744+00:00",
   "ali-1005012584016845": "2026-12-04T13:01:03.771342+00:00",
   "ali-1005012590531601": "2026-12-03T08:01:00.956426+00:00",
   "ali-1005012594430190": "2026-11-30T11:46:03.082361+00:00",
@@ -6349,9 +6342,9 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/indoor security camera",
   "aliexpress/car seat gap organizer",
   "aliexpress/kids gift toy",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6363,17 +6356,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "car",
   "home",
   "car",
   "tech",
   "fashion",
   "home",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "Logitech Original PEBBLE 2 COMBO Wireless Keyboard Mouse Combo K380 Bluetooth Ultra-thin Portable Office Set",
   "Men's V-Neck Knit Cardigan Sweater Casual Button Down Long Sleeve Warm Coat Jacket Loose Fit Winter Sweatshirts with Pockets",
   "LEGO City 60506 \u05d7\u05e9\u05de\u05dc\u05d9\u05ea \u05e8\u05d7\u05d5\u05d1 \u05e7\u05dc\u05d0\u05e1\u05d9\u05ea \u05dc\u05d7\u05d5\u05e3 \u05d4\u05d9\u05dd",
   "Bad Parking Stickers You Park Like a Dick Funny Car Window Prank Decal Gift Self Adhesive Novelty Labels Hidden Surprise Shapes",
@@ -6384,7 +6376,8 @@
   "3.5 Inch LCD Digital Door Peephole Camera 120\u00b0 Wide Angle HD Electronic Viewer with Doorbell Home Security Monitor",
   "HTMCK Yanace Car Seat Gap Organizer with Cup Holde PU Leather Armrest Console Storage Bag, Universal Auto for Phones and Keys",
   "6.5/8.5/10/12/16 Inch LCD Writing Tablet Electronic Drawing Board Doodle Sketchpad Handwriting Pad Toys for Kids Birthday Gifts",
-  "Spring Men's Light Blue Slim Jeans Stylish Casual Stretch Fabric Denim Pants Classic Trousers Smoke Gray"
+  "Spring Men's Light Blue Slim Jeans Stylish Casual Stretch Fabric Denim Pants Classic Trousers Smoke Gray",
+  "HERO P208 Magnetic Fountain Pen Mini Spaceship Galaxy Explore Cute Aesthetic Replaceable Ink Cartridges Student Calligraphy Pen"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
