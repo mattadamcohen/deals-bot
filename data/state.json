@@ -254,7 +254,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-24": 19
+  "2026-12-24": 20
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1281,6 +1281,7 @@
   "mighty patch hero cosmetics": "2026-12-07T07:15:56.671943+00:00",
   "mijia h se high": "2026-12-05T15:46:15.111522+00:00",
   "mijia mite remover for": "2026-12-05T16:30:57.000934+00:00",
+  "mijia multifunctional portable flashlight": "2026-12-24T19:01:21.706851+00:00",
   "military ww moc leopard": "2026-11-27T05:01:01.180459+00:00",
   "miracase magnetic for iphone": "2026-12-21T07:47:53.892402+00:00",
   "mk new technical classic": "2026-11-24T13:16:21.252130+00:00",
@@ -1782,7 +1783,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-09-21",
   "focus-men-s-brand-fashion-2026-12-10-11",
   "focus-men-s-brand-fashion-2026-12-10-12",
   "focus-men-s-brand-fashion-2026-12-10-18",
@@ -1841,7 +1841,8 @@
   "focus-men-s-brand-fashion-2026-12-23-21",
   "focus-men-s-brand-fashion-2026-12-24-11",
   "focus-men-s-brand-fashion-2026-12-24-12",
-  "focus-men-s-brand-fashion-2026-12-24-18"
+  "focus-men-s-brand-fashion-2026-12-24-18",
+  "focus-men-s-brand-fashion-2026-12-24-21"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3248,7 +3249,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-24T18:46:00.023439+00:00",
+ "last_post_at": "2026-12-24T19:01:21.706408+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4663,15 +4664,6 @@
   },
   {
    "alt": [],
-   "id": "1005008832760144",
-   "not_before": "2026-12-24T19:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1223c-1005008832760144",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3vESGt4"
-  },
-  {
-   "alt": [],
    "id": "1005010302901724",
    "not_before": "2026-12-25T08:00:00+00:00",
    "over_cap_ok": true,
@@ -4818,22 +4810,6 @@
    "url": "https://s.click.aliexpress.com/e/_c4TbgIdG"
   },
   {
-   "id": "1005012779109580",
-   "not_before": "2026-12-24T19:03:03.787064+00:00",
-   "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
-   "over_cap_ok": true,
-   "sid": "proven-1005012779109580-2026-12-24",
-   "store": "aliexpress"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-24-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
@@ -4846,6 +4822,22 @@
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-24-19",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-24-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-24-21",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5854,6 +5846,7 @@
   "ali-1005008821131809": "2026-11-25T13:15:48.773340+00:00",
   "ali-1005008830665735": "2026-12-24T05:31:18.982612+00:00",
   "ali-1005008830778035": "2026-12-13T07:05:41.184203+00:00",
+  "ali-1005008832760144": "2026-12-24T19:01:21.636438+00:00",
   "ali-1005008870372901": "2026-11-29T10:47:21.686468+00:00",
   "ali-1005008892761342": "2026-11-27T13:16:22.689394+00:00",
   "ali-1005008893241017": "2026-11-25T06:45:51.385556+00:00",
@@ -6330,8 +6323,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/toy storage organizer"
+  "aliexpress/toy storage organizer",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -6342,17 +6335,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "car",
   "kitchen",
   "tech",
   "kitchen",
   "other",
   "fashion",
   "other",
+  "home",
   "home"
  ],
  "recent_titles": [
-  "eufy Video Doorbell C30 Battery Powered 2K FHD16:9 Expanded View Easy Installation Live Video Call",
   "Kitchen 7pcs Food Containers Set BPA Free Plastic Airtight Storage Box With 10stickers and Pen",
   "BANGE Travel Backpack Men Business Backpack School Expandable USB Bag Large Capacity 17.3 Laptop Waterproof Fashion Backpack",
   "Luxury Men Long-Sleeved Knitted Sweater Half-Zip Horse embroidery Mock Neck Winter New Pullover Warm Stylish Thickened Men's Wea",
@@ -6363,7 +6355,8 @@
   "3pcs 100% cotton bedding set Double Duvet Cover Set 220x240 Solid Twist Cotton King Size Bedding Set Quilt Cover Set",
   "5-30pcs Colorful Sealing Clips Moisture-Proof Fresh-Keeping Snack Bag Sealer Clamp for Plastic Bags Reusable Kitchen Accessory",
   "Women Halter Off Shoulder Jumpsuit, V Neck Ruched Waist Long Sleeve Wide Leg Romper",
-  "Acrylic Badge Storage Box Display Rack Stepped Display Desktop Storage Organizer for 75MM Badges Standing Signs and Peripherals"
+  "Acrylic Badge Storage Box Display Rack Stepped Display Desktop Storage Organizer for 75MM Badges Standing Signs and Peripherals",
+  "MIJIA Multifunctional Portable Flashlight\uff0cLightweight And Portable\uff0c30h Ultra-long Battery Life\uff0c1000 Lumens Strong Light"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
