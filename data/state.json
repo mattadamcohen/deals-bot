@@ -259,7 +259,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-24": 17
+  "2026-12-24": 18
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1724,6 +1724,7 @@
   "wireless milk foamer coffee": "2026-12-12T15:46:10.220306+00:00",
   "wireless peak car jump": "2026-11-23T20:01:08.097656+00:00",
   "wireless usb rechargeable electric": "2026-12-01T15:46:11.943226+00:00",
+  "women halter off shoulder": "2026-12-24T18:31:03.398595+00:00",
   "women s luxury long": "2026-11-27T17:02:38.933423+00:00",
   "world premiere global version": "2026-12-04T06:30:52.422370+00:00",
   "worx v electric screwdriver": "2026-12-02T09:01:02.007777+00:00",
@@ -2626,7 +2627,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 705,
+ "giveaway_last_count": 706,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3230,7 +3231,8 @@
   "1121466227",
   "5768834630",
   "1552226771",
-  "580107224"
+  "580107224",
+  "5482804686"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -3250,7 +3252,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-24T17:31:12.723159+00:00",
+ "last_post_at": "2026-12-24T18:31:03.398309+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3349,7 +3351,7 @@
    "left": 4
   },
   "2026-12-24": {
-   "joined": 5,
+   "joined": 6,
    "left": 2
   }
  },
@@ -4611,15 +4613,6 @@
   },
   {
    "alt": [],
-   "id": "1005013293347992",
-   "not_before": "2026-12-24T18:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1223-1005013293347992",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3XqlSDU"
-  },
-  {
-   "alt": [],
    "id": "1005007540171061",
    "not_before": "2026-12-25T06:30:00+00:00",
    "over_cap_ok": true,
@@ -4765,30 +4758,6 @@
    "url": "https://s.click.aliexpress.com/e/_c3vTw9b4"
   },
   {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-24-17",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-24-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-24-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "alt": [],
    "id": "1005013497000294",
    "not_before": "2026-12-27T07:00:00+00:00",
@@ -4853,22 +4822,6 @@
    "url": "https://s.click.aliexpress.com/e/_c4TbgIdG"
   },
   {
-   "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-24-19",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "id": "1005012594224622",
-   "not_before": "2026-12-24T18:23:03.787064+00:00",
-   "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
-   "over_cap_ok": true,
-   "sid": "proven-1005012594224622-2026-12-24",
-   "store": "aliexpress"
-  },
-  {
    "id": "1005013675898291",
    "not_before": "2026-12-24T18:43:03.787064+00:00",
    "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
@@ -4883,6 +4836,22 @@
    "over_cap_ok": true,
    "sid": "proven-1005012779109580-2026-12-24",
    "store": "aliexpress"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-24-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-24-20",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -6265,6 +6234,7 @@
   "ali-1005013277989107": "2026-11-24T14:01:02.990771+00:00",
   "ali-1005013278001135": "2026-12-23T15:01:58.445702+00:00",
   "ali-1005013278003048": "2026-12-13T13:16:26.153865+00:00",
+  "ali-1005013293347992": "2026-12-24T18:31:03.302156+00:00",
   "ali-1005013336234331": "2026-11-21T16:31:10.164992+00:00",
   "ali-1005013336246252": "2026-11-22T06:45:56.685489+00:00",
   "ali-1005013350295201": "2026-12-03T19:00:59.584291+00:00",
@@ -6376,16 +6346,15 @@
  ],
  "recent_themes": [
   "fashion",
-  "fashion",
   "car",
   "kitchen",
   "tech",
   "kitchen",
   "other",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "SONOFF ZB Dongle-P Zigbee 3.0 USB Dongle Plus Universal Zigbee Gateway Support via ZHA or Zigbee2MQTT Sonoff Zigbee Series",
   "470 ML Oil Sprayer for Cooking, 2-in-1 Olive Oil Dispenser and Oil Bottle with Stickers, Thick Glass Spray Bottle",
   "eufy Video Doorbell C30 Battery Powered 2K FHD16:9 Expanded View Easy Installation Live Video Call",
   "Kitchen 7pcs Food Containers Set BPA Free Plastic Airtight Storage Box With 10stickers and Pen",
@@ -6396,7 +6365,8 @@
   "2K 5MP Wifi Home Security Camera Wireless Outdoor Magnetic Battery Powered Camera Surveillance AI Motion Detection Indoor HD Cam",
   "Starbucks-style Starbucks Korea City Series Drinkware Set, Ceramic Mug & Vacuum Insulated Stainless Steel Tumbler, Landmark Illustration Cup",
   "3pcs 100% cotton bedding set Double Duvet Cover Set 220x240 Solid Twist Cotton King Size Bedding Set Quilt Cover Set",
-  "5-30pcs Colorful Sealing Clips Moisture-Proof Fresh-Keeping Snack Bag Sealer Clamp for Plastic Bags Reusable Kitchen Accessory"
+  "5-30pcs Colorful Sealing Clips Moisture-Proof Fresh-Keeping Snack Bag Sealer Clamp for Plastic Bags Reusable Kitchen Accessory",
+  "Women Halter Off Shoulder Jumpsuit, V Neck Ruched Waist Long Sleeve Wide Leg Romper"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6789,7 +6759,7 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260137189,
+ "tg_offset": 260137190,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
