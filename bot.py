@@ -2541,6 +2541,68 @@ def israel_now():
     return datetime.now(ZoneInfo("Asia/Jerusalem"))
 
 
+PROVEN_SKIP = re.compile(r"dental|dentist|endo |curing lamp|ndfeb|magnet|christmas|xmas|halloween|compatible (for|with)|replacement|spare part", re.I)
+
+
+def proven_plan(state):
+    """Matt, Dec 24: once a day, queue up to 3 AliExpress products our followers already bought (direct or
+    indirect), each reposted at most every ~12 days, with a "bought by channel members" line."""
+    cfg = CONFIG.get("proven") or {}
+    local = israel_now()
+    today = local.date().isoformat()
+    if not cfg.get("on") or state.get("proven_day") == today or local.hour < 6:
+        return
+    sys.path.insert(0, str(ROOT / "tools"))
+    import aliexpress
+    bought = {}
+    end = datetime.utcnow() + timedelta(hours=8)
+    for st in ("Payment Completed", "Buyer Confirmed Receipt", "Completed Settlement"):
+        t = end - timedelta(days=cfg.get("lookback_days", 45))
+        while t < end:
+            t2 = min(t + timedelta(days=7), end)
+            try:
+                r = aliexpress.call("aliexpress.affiliate.order.list", start_time=t.strftime("%Y-%m-%d %H:%M:%S"),
+                                    end_time=t2.strftime("%Y-%m-%d %H:%M:%S"), status=st, page_no=1, page_size=50,
+                                    fields="product_id,product_title,paid_time")
+                res = (r or {}).get("result") or r or {}
+                for o in ((res.get("orders") or {}).get("order")) or []:
+                    pid = str(o.get("product_id") or "")
+                    if pid:
+                        b = bought.setdefault(pid, {"title": o.get("product_title", ""), "n": 0, "last": ""})
+                        b["n"] += 1
+                        b["last"] = max(b["last"], o.get("paid_time", ""))
+            except Exception as e:
+                if "empty" not in str(e).lower():
+                    log(f"proven: order list failed ({str(e)[:80]})")
+            t = t2
+            time.sleep(1.2)
+    if not bought:
+        log("proven: no orders found")
+        return
+    (ROOT / "data" / "ali_bought.json").write_text(json.dumps(bought, ensure_ascii=False, indent=0))
+    cut = (now() - timedelta(days=cfg.get("repost_days", 12))).isoformat()
+    recent = {str(p.get("asin", "")).replace("ali-", "") for p in load_json(ROOT / "data" / "posts.json", [])
+              if (p.get("posted_at") or "") >= cut}
+    queued = {str(x.get("id")) for x in state.get("pick_queue", []) + CONFIG.get("scheduled_picks", [])}
+    cands = [(pid, b) for pid, b in bought.items()
+             if pid not in recent and pid not in queued and not PROVEN_SKIP.search(b["title"]) and not ALI_BLOCK.search(b["title"].lower())]
+    cands.sort(key=lambda x: (x[1]["n"], x[1]["last"]), reverse=True)
+    times = [t for t in cfg.get("times", ["10:30", "15:30", "20:00"])]
+    added = 0
+    for (pid, b), hm in zip(cands, times):
+        h, m = map(int, hm.split(":"))
+        at = local.replace(hour=h, minute=m, second=0, microsecond=0)
+        if at < local:
+            at = local + timedelta(minutes=20 * (added + 1))
+        state.setdefault("pick_queue", []).append({
+            "store": "aliexpress", "id": pid, "sid": f"proven-{pid}-{today}", "over_cap_ok": True,
+            "note_he": cfg.get("note_he", "🔥 נקנה ע״י חברי הערוץ"),
+            "not_before": at.astimezone(timezone.utc).isoformat()})
+        added += 1
+        log(f"proven: queued {pid} ({b['n']}x bought) for {at.strftime('%H:%M')}: {b['title'][:50]}")
+    state["proven_day"] = today
+
+
 def post_due(state):
     """Spread ~posts_per_day posts evenly across the posting window. The trigger fires every 15 minutes."""
     if arg("category") or arg("force") or DRY_RUN or OWNER_TEST:
@@ -2565,7 +2627,7 @@ def post_due(state):
         nowi = now().isoformat()
         done = set(state.get("scheduled_picks_done", []))
         mine = [x for x in state.get("pick_queue", []) + [x for x in CONFIG.get("scheduled_picks", []) if x["sid"] not in done]
-                if str(x.get("sid", "")).startswith("pick-") and x.get("store") not in ("amazon", "amazon_focus")
+                if str(x.get("sid", "")).startswith(("pick-", "proven-")) and x.get("store") not in ("amazon", "amazon_focus")
                 and x.get("not_before", "") <= nowi]
         if mine and since >= 10:
             log(f"Amazon paused: {len(mine)} of Matt's non-Amazon picks waiting, posting one")
@@ -3057,6 +3119,11 @@ def main():
     if not OWNER_TEST and not arg("category") and campaign_post(state):  # paid campaigns go out at their hours, before the usual pacing
         save_state(state)
         return
+    if not OWNER_TEST and not arg("store") and not arg("category"):
+        try:
+            proven_plan(state)
+        except Exception as e:
+            log(f"proven: failed ({str(e)[:100]})")
     due = post_due(state)
     if not due and not arg("store") and not arg("category") and \
             any(g["sid"] not in state.get("manual_groups_done", []) and g.get("not_before", "") <= now().isoformat()

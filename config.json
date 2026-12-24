@@ -8379,5 +8379,16 @@
   "amazon_paused": true,
   "paused_posts_per_day": 20,
   "disclosure_he": "#קישורי_שותפים · ייתכן שנקבל עמלה על רכישות דרך הקישורים",
-  "disclosure_desc_he": "#קישורי_שותפים: ייתכן שנקבל עמלה על רכישות"
+  "disclosure_desc_he": "#קישורי_שותפים: ייתכן שנקבל עמלה על רכישות",
+  "proven": {
+    "on": true,
+    "times": [
+      "10:30",
+      "15:30",
+      "20:00"
+    ],
+    "repost_days": 12,
+    "lookback_days": 45,
+    "note_he": "🔥 נקנה ע״י חברי הערוץ"
+  }
 }
