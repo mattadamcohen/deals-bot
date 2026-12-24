@@ -2616,7 +2616,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 704,
+ "giveaway_last_count": 705,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3217,7 +3217,8 @@
   "889687156",
   "847207660",
   "8351366075",
-  "1121466227"
+  "1121466227",
+  "5768834630"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -3336,7 +3337,7 @@
    "left": 4
   },
   "2026-12-24": {
-   "joined": 2,
+   "joined": 3,
    "left": 0
   }
  },
@@ -4553,15 +4554,6 @@
   },
   {
    "alt": [],
-   "id": "1005006974245321",
-   "not_before": "2026-12-24T06:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1222b-1005006974245321",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3K0exGq"
-  },
-  {
-   "alt": [],
    "id": "1005012847614465",
    "not_before": "2026-12-24T09:00:00+00:00",
    "over_cap_ok": true,
@@ -4815,14 +4807,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-23-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-23-21",
@@ -4900,6 +4884,14 @@
    "store": "aliexpress",
    "style_of": "Buzz Lightyear",
    "url": "https://s.click.aliexpress.com/e/_c3vTw9b4"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-24-8",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -6783,7 +6775,7 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260137183,
+ "tg_offset": 260137184,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
