@@ -259,7 +259,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-24": 16
+  "2026-12-24": 17
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -841,6 +841,7 @@
   "colmi p voice calling": "2026-12-18T20:16:11.850922+00:00",
   "color and shape matching": "2026-12-03T13:50:06.831997+00:00",
   "colorful liquid glass crystal": "2026-11-29T11:15:54.776178+00:00",
+  "colorful sealing clips moisture-proof": "2026-12-24T17:31:12.723456+00:00",
   "colors air dry clay": "2026-12-18T12:31:03.093665+00:00",
   "colors dual tip brush": "2026-12-05T18:30:55.313884+00:00",
   "colors popcorn pens d": "2026-12-23T06:46:42.553170+00:00",
@@ -3249,7 +3250,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-24T16:31:22.772018+00:00",
+ "last_post_at": "2026-12-24T17:31:12.723159+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4565,15 +4566,6 @@
   },
   {
    "alt": [],
-   "id": "1005007264126492",
-   "not_before": "2026-12-24T17:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1222b-1005007264126492",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3TvREg6"
-  },
-  {
-   "alt": [],
    "id": "1005008131793304",
    "not_before": "2026-12-24T19:30:00+00:00",
    "over_cap_ok": true,
@@ -4774,14 +4766,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-24-16",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-24-17",
@@ -4801,6 +4785,78 @@
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-24-18",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "1005013497000294",
+   "not_before": "2026-12-27T07:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1224-1005013497000294",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4leDsyi"
+  },
+  {
+   "alt": [],
+   "id": "1005013386692745",
+   "not_before": "2026-12-27T09:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1224-1005013386692745",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4kDtq0i"
+  },
+  {
+   "alt": [],
+   "id": "1005013114803528",
+   "not_before": "2026-12-27T11:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1224-1005013114803528",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3VR12Jo"
+  },
+  {
+   "alt": [],
+   "id": "1005013281685676",
+   "not_before": "2026-12-27T13:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1224-1005013281685676",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3KEYavy"
+  },
+  {
+   "alt": [],
+   "id": "1005013415754026",
+   "not_before": "2026-12-27T15:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1224-1005013415754026",
+   "store": "aliexpress",
+   "style_of": "Reebok",
+   "url": "https://s.click.aliexpress.com/e/_c3ZQW0ga"
+  },
+  {
+   "alt": [],
+   "id": "1005006693118398",
+   "not_before": "2026-12-27T17:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1224-1005006693118398",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3hLWzDg"
+  },
+  {
+   "alt": [],
+   "id": "1005008858664753",
+   "not_before": "2026-12-27T19:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1224-1005008858664753",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4TbgIdG"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-24-19",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5672,6 +5728,7 @@
   "ali-1005007189832730": "2026-11-30T13:45:48.461367+00:00",
   "ali-1005007247038480": "2026-11-26T14:15:53.917667+00:00",
   "ali-1005007252721742": "2026-11-29T09:46:04.572670+00:00",
+  "ali-1005007264126492": "2026-12-24T17:31:12.681111+00:00",
   "ali-1005007265978938": "2026-12-03T20:02:10.767765+00:00",
   "ali-1005007274254758": "2026-11-18T06:31:33.871670+00:00",
   "ali-1005007316581315": "2026-11-30T09:16:42.796494+00:00",
@@ -6293,17 +6350,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kitchen",
   "fashion",
   "fashion",
   "car",
   "kitchen",
   "tech",
   "kitchen",
-  "other"
+  "other",
+  "fashion"
  ],
  "recent_titles": [
-  "6 PCS Glass Scale Magic Cleaning Brush, Powerful Water Scale Water Stain Remover, Multifunctional Window Glass Cleaning Tool",
   "SONOFF ZB Dongle-P Zigbee 3.0 USB Dongle Plus Universal Zigbee Gateway Support via ZHA or Zigbee2MQTT Sonoff Zigbee Series",
   "470 ML Oil Sprayer for Cooking, 2-in-1 Olive Oil Dispenser and Oil Bottle with Stickers, Thick Glass Spray Bottle",
   "eufy Video Doorbell C30 Battery Powered 2K FHD16:9 Expanded View Easy Installation Live Video Call",
@@ -6314,7 +6370,8 @@
   "Electro MAX Digital Kitchen Food Scale 5kg/10kg 1g/0.1g High Precision Stainless Steel Electronic Cooking Baking Scale with Bowl LCD Display",
   "2K 5MP Wifi Home Security Camera Wireless Outdoor Magnetic Battery Powered Camera Surveillance AI Motion Detection Indoor HD Cam",
   "Starbucks-style Starbucks Korea City Series Drinkware Set, Ceramic Mug & Vacuum Insulated Stainless Steel Tumbler, Landmark Illustration Cup",
-  "3pcs 100% cotton bedding set Double Duvet Cover Set 220x240 Solid Twist Cotton King Size Bedding Set Quilt Cover Set"
+  "3pcs 100% cotton bedding set Double Duvet Cover Set 220x240 Solid Twist Cotton King Size Bedding Set Quilt Cover Set",
+  "5-30pcs Colorful Sealing Clips Moisture-Proof Fresh-Keeping Snack Bag Sealer Clamp for Plastic Bags Reusable Kitchen Accessory"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6614,6 +6671,13 @@
   "pick-1223d-1005012736805304",
   "pick-1223e-1005013056741958",
   "pick-1223e-1005013497412037",
+  "pick-1224-1005006693118398",
+  "pick-1224-1005008858664753",
+  "pick-1224-1005013114803528",
+  "pick-1224-1005013281685676",
+  "pick-1224-1005013386692745",
+  "pick-1224-1005013415754026",
+  "pick-1224-1005013497000294",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
