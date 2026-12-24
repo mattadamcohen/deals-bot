@@ -259,7 +259,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-24": 11
+  "2026-12-24": 12
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -707,6 +707,7 @@
   "bange lightweight laptop backpack": "2026-12-18T19:31:32.952219+00:00",
   "bange travel backpack men": "2026-12-24T13:16:57.164441+00:00",
   "barbie dreamhouse mattel": "2026-12-07T18:30:55.673291+00:00",
+  "baseus a air car": "2026-12-24T14:15:58.637651+00:00",
   "baseus bass bs lite": "2026-12-01T16:01:08.835956+00:00",
   "baseus bass ep ultra": "2026-11-23T10:31:23.565832+00:00",
   "baseus car jump starter": "2026-12-18T16:46:06.281646+00:00",
@@ -3245,7 +3246,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-24T13:31:04.412828+00:00",
+ "last_post_at": "2026-12-24T14:15:58.637342+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4696,15 +4697,6 @@
   },
   {
    "alt": [],
-   "id": "1005006966352578",
-   "not_before": "2026-12-24T14:15:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1223c-1005006966352578",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c4rqcuFs"
-  },
-  {
-   "alt": [],
    "id": "1005013490552933",
    "not_before": "2026-12-24T16:00:00+00:00",
    "over_cap_ok": true,
@@ -4809,14 +4801,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-24-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-24-15",
    "store": "amazon_focus",
    "url": "focus"
@@ -4836,6 +4820,14 @@
    "sid": "coupon-deal-2026-12-24-14",
    "store": "ali_coupon",
    "url": "coupon"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-24-16",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5632,6 +5624,7 @@
   "ali-1005006966100985": "2026-11-27T06:01:05.385208+00:00",
   "ali-1005006966123998": "2026-11-18T08:01:06.593615+00:00",
   "ali-1005006966176751": "2026-12-08T11:02:20.302524+00:00",
+  "ali-1005006966352578": "2026-12-24T14:15:58.548093+00:00",
   "ali-1005006966484188": "2026-12-01T11:49:15.738785+00:00",
   "ali-1005006967218963": "2026-11-27T12:46:24.514504+00:00",
   "ali-1005006967315803": "2026-11-18T12:31:51.206916+00:00",
@@ -6309,8 +6302,8 @@
  },
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/backpack",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6322,17 +6315,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "other",
   "home",
   "tech",
   "kitchen",
   "other",
   "kitchen",
   "fashion",
-  "fashion"
+  "fashion",
+  "car"
  ],
  "recent_titles": [
-  "3.5 Inch LCD Digital Door Peephole Camera 120\u00b0 Wide Angle HD Electronic Viewer with Doorbell Home Security Monitor",
   "HTMCK Yanace Car Seat Gap Organizer with Cup Holde PU Leather Armrest Console Storage Bag, Universal Auto for Phones and Keys",
   "6.5/8.5/10/12/16 Inch LCD Writing Tablet Electronic Drawing Board Doodle Sketchpad Handwriting Pad Toys for Kids Birthday Gifts",
   "Spring Men's Light Blue Slim Jeans Stylish Casual Stretch Fabric Denim Pants Classic Trousers Smoke Gray",
@@ -6343,7 +6335,8 @@
   "eufy Video Doorbell C30 Battery Powered 2K FHD16:9 Expanded View Easy Installation Live Video Call",
   "Kitchen 7pcs Food Containers Set BPA Free Plastic Airtight Storage Box With 10stickers and Pen",
   "BANGE Travel Backpack Men Business Backpack School Expandable USB Bag Large Capacity 17.3 Laptop Waterproof Fashion Backpack",
-  "Luxury Men Long-Sleeved Knitted Sweater Half-Zip Horse embroidery Mock Neck Winter New Pullover Warm Stylish Thickened Men's Wea"
+  "Luxury Men Long-Sleeved Knitted Sweater Half-Zip Horse embroidery Mock Neck Winter New Pullover Warm Stylish Thickened Men's Wea",
+  "Baseus A5 Air Car Vacuum Cleaner 2-in-1 Powerful Wireless Cleaner Strong Suction Handheld Car Cleaning Portable Home Appliance"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
