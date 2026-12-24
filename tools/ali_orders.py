@@ -38,3 +38,7 @@ for s, b in by.items(): print(f"STATUS {s}: {b[0]} items, sales ${b[1]:.2f}, com
 print("TOTAL sales $%.2f commission $%.2f" % (sum(b[1] for b in by.values()), sum(b[2] for b in by.values())))
 for o in sorted(rows.values(), key=lambda o: o.get("paid_time", "")):
     print("ROW", o.get("paid_time", "")[:10], o.get("order_status"), o.get("paid_amount"), o.get("estimated_paid_commission"), (o.get("product_title") or "")[:50])
+if rows:
+    print("KEYS", sorted(next(iter(rows.values())).keys()))
+for o in sorted(rows.values(), key=lambda o: o.get("paid_time", "")):
+    print("PID", o.get("paid_time", "")[:10], o.get("product_id"), o.get("order_status"), o.get("paid_amount"), o.get("estimated_paid_commission"), (o.get("product_title") or "")[:60])
