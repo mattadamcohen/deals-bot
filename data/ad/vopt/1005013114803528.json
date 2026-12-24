@@ -1,7 +1,7 @@
 {
- "app_sale_price": "60.82",
- "original_price": "118.13",
- "product_detail_url": "https://www.aliexpress.com/item/1005013114803528.html?pdp_npi=6%40dis%21USD%21118.13%2160.82%21%21%21118.13%2160.82%21%402140f89017963281154951530e10c6%2112000060331866950%21affd%21%21%21%211%210%21",
+ "app_sale_price": "73.40",
+ "original_price": "105.91",
+ "product_detail_url": "https://www.aliexpress.com/item/1005013114803528.html?pdp_npi=6%40dis%21USD%21105.91%2173.40%21%21%21105.91%2173.40%21%402102f1cd17981319126288315e0ddb%2112000060331866949%21affd%21IL%21%21%211%210%21",
  "product_small_image_urls": {
   "string": [
    "https://ae-pic-a1.aliexpress-media.com/kf/S0f4135ba3a16419296e510db2c2fc6f89.png",
@@ -13,9 +13,9 @@
   ]
  },
  "second_level_category_name": "Walkie Talkie",
- "target_sale_price": "60.82",
+ "target_sale_price": "73.40",
  "second_level_category_id": 50906,
- "discount": "48%",
+ "discount": "30%",
  "product_main_image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S0f4135ba3a16419296e510db2c2fc6f89.png",
  "first_level_category_id": 509,
  "target_sale_price_currency": "USD",
@@ -25,22 +25,22 @@
  "shop_url": "https://www.aliexpress.com/store/341812",
  "target_original_price_currency": "USD",
  "product_id": 1005013114803528,
- "target_original_price": "118.13",
+ "target_original_price": "105.91",
  "product_video_url": "",
  "first_level_category_name": "Phones & Telecommunications",
- "promotion_link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmzRz7jiAdx8ZIFMWZ1xWGFgOt38nEKyD8pxVDY0LxS0dQi3dsCCJ0WJzILegEzfpSs38GN7sjzEKOjGXVmuyhc1lzZOT6dvbmUThvMtid2GGUtaYPPlZ9WLuA1pvt0Wk53qD6f0enNli8AvGw2e8tBjvENvPe0jdMwn8jjPqPR2zdU16naUcIB1rMGjLai2YMloQqLEq1NFfNpL0G0Dgl25UAG74HAwS5VjywdpuvQyoUQdpiURDC17jEwotFQHJnRbiiDQC9R7hZYsuf40J3HUYmYExyBnOh8dd2gypUTiilK3jPxB5L7iEULYfQb3whUrM69xG3paPeirsuJP1WRvhVHJOfBlkzcQWZpT8XtsGJj6d51b6HNVHUnb0NvnRXtJ1zDxAWwKUxvwN0nnbqd72k1nH772CvlThzK9Fhqrkf2hvmHIwdelSstVixF7YPkuuuR3CfTSlj2dYrS2MSt52YOXZOwzLHQSmSNwxszL2TrHRcmKW9nivuABntffbbBfzaRQeYcj47iqMO6RMmmmtvB2qeG1hpRJQuLEXNVJY2Aoaq2s5TNkNwkfpUgKJTybk4Zl2gLJQ1HPECGkLh2SU3Mo26vdxQ3ft0RYer8Mss2gmqxmRugBCtqky6Qd4GENsHh14jmFjEefVFbiZXVN2wZCM6CvOu94NlDUpKDKxeztCnxReijEy9nLRjpWiFzt7w6xQ4jQyX",
- "sku_id": 12000060331866950,
+ "promotion_link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmzRz7jiAdx8ZIFMWZ1xWGFgOt38nEKyD8pxVDY0LxS0dQi3dsCCJ0WJzILegEzfpSs38GN7sjzEKOjGXVmuyhc1lzZOT6dvbmUThvMtid2GGUtaYPPlZ9WLuA1pvt0Wk53qD6f0enNli8AvGw2e8tBjvENvPe0jdMwn8jjPqPR2zdU16naUcIB1rMGjLai2YMloQqLEq1NFfNpL0G0Dgl25UAG74HAwS5VjywEgjfDPRtbVYVO7tCWROnhFoF1BUtRP9mC1d0I5c9EFFX41llvwU2huLmGogdkWy7iBj3B4TWnCSmOSPEgpvYx7D54ofjBIHAdTsRMYwTf7hlRlqiJBhY7IdOssKDFoWErw88x66t6yUXJyyUY4IfTiBM7hBFxLZNfBkiVmkLi166VrzcBbrYoSCqjJQT7hkOnbij6dKT2ZpxXSPwuvTIuUPSEFgA363PDRgDrdeo1VsquLiLM7a2o0Qqn4PjhhHVm5rWydQrR5LYAGyqZNdLCNFxMMvBtedLlgZALsY6uS67jy6sQtUGlVcEcrNtutEKE8tql0fG4UOX7qUnZKU7HQk6NNBWrY9sMiQjm65arr1pjU5cKUNPIz7p1zSoeBO3LChSYOZoU4GtglKW4wn1rp9OjmbT50rsgzZGQGSZ3CfpvwnGDezRSrR0FGOykBKQD4rfxlO677d1kHz3oUoZ4ZNu3AE8XnBbMix6zpZL",
+ "sku_id": 12000060331866949,
  "evaluate_rate": "100.0%",
  "shop_name": "RETEVIS Official Store",
- "sale_price": "60.82",
+ "sale_price": "73.40",
  "product_title": "Retevis 3pcs Walkie Talkie PMR446 License-free Type-C LCD VOX Portable Two Way Radio Long Range For Family Camping Trip Hiking",
  "hot_product_commission_rate": "0.0%",
  "shop_id": 341812,
  "app_sale_price_currency": "USD",
  "sale_price_currency": "USD",
- "lastest_volume": 48,
- "target_app_sale_price": "60.82",
+ "lastest_volume": 53,
+ "target_app_sale_price": "73.40",
  "commission_rate": "7.0%",
- "short_link": "https://s.click.aliexpress.com/e/_c4UZQdhf",
- "source_url": "https://s.click.aliexpress.com/e/_c3QLGmXB"
+ "short_link": "https://s.click.aliexpress.com/e/_c3vwSZLG",
+ "source_url": "https://s.click.aliexpress.com/e/_c3VR12Jo"
 }
