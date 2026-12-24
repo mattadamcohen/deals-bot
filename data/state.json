@@ -259,7 +259,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-24": 13
+  "2026-12-24": 14
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1125,7 +1125,7 @@
   "jbl wave beam true": "2026-12-13T17:45:50.067668+00:00",
   "jellyfish lamp led color": "2026-12-17T13:31:15.201048+00:00",
   "jkuoo car jump starter": "2026-11-24T10:15:56.687739+00:00",
-  "k mp wifi home": "2026-12-14T12:31:42.740107+00:00",
+  "k mp wifi home": "2026-12-24T15:46:37.069712+00:00",
   "k mp wifi surveillance": "2026-12-10T09:31:13.216569+00:00",
   "k solar security camera": "2026-12-02T11:01:04.050375+00:00",
   "k webcam ptz web": "2026-11-26T05:15:41.197931+00:00",
@@ -3247,7 +3247,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-24T15:01:18.303884+00:00",
+ "last_post_at": "2026-12-24T15:46:37.069434+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4799,14 +4799,6 @@
   },
   {
    "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-24-14",
-   "store": "ali_coupon",
-   "url": "coupon"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-24-16",
@@ -5900,7 +5892,7 @@
   "ali-1005009870602905": "2026-11-25T06:30:59.209764+00:00",
   "ali-1005009874248401": "2026-12-14T11:31:06.196822+00:00",
   "ali-1005009880927454": "2026-12-19T06:46:23.133005+00:00",
-  "ali-1005009888110787": "2026-12-14T12:31:42.664125+00:00",
+  "ali-1005009888110787": "2026-12-24T15:46:36.990898+00:00",
   "ali-1005009888234857": "2026-12-03T12:46:39.624944+00:00",
   "ali-1005009889105186": "2026-12-24T10:31:10.372439+00:00",
   "ali-1005009916227563": "2026-12-19T16:32:02.285961+00:00",
@@ -6294,7 +6286,7 @@
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
  "recent_categories": [
-  "aliexpress/backpack",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -6308,17 +6300,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "kitchen",
   "other",
   "kitchen",
   "fashion",
   "fashion",
   "car",
-  "kitchen"
+  "kitchen",
+  "tech"
  ],
  "recent_titles": [
-  "6.5/8.5/10/12/16 Inch LCD Writing Tablet Electronic Drawing Board Doodle Sketchpad Handwriting Pad Toys for Kids Birthday Gifts",
   "Spring Men's Light Blue Slim Jeans Stylish Casual Stretch Fabric Denim Pants Classic Trousers Smoke Gray",
   "HERO P208 Magnetic Fountain Pen Mini Spaceship Galaxy Explore Cute Aesthetic Replaceable Ink Cartridges Student Calligraphy Pen",
   "6 PCS Glass Scale Magic Cleaning Brush, Powerful Water Scale Water Stain Remover, Multifunctional Window Glass Cleaning Tool",
@@ -6329,7 +6320,8 @@
   "BANGE Travel Backpack Men Business Backpack School Expandable USB Bag Large Capacity 17.3 Laptop Waterproof Fashion Backpack",
   "Luxury Men Long-Sleeved Knitted Sweater Half-Zip Horse embroidery Mock Neck Winter New Pullover Warm Stylish Thickened Men's Wea",
   "Baseus A5 Air Car Vacuum Cleaner 2-in-1 Powerful Wireless Cleaner Strong Suction Handheld Car Cleaning Portable Home Appliance",
-  "Electro MAX Digital Kitchen Food Scale 5kg/10kg 1g/0.1g High Precision Stainless Steel Electronic Cooking Baking Scale with Bowl LCD Display"
+  "Electro MAX Digital Kitchen Food Scale 5kg/10kg 1g/0.1g High Precision Stainless Steel Electronic Cooking Baking Scale with Bowl LCD Display",
+  "2K 5MP Wifi Home Security Camera Wireless Outdoor Magnetic Battery Powered Camera Surveillance AI Motion Detection Indoor HD Cam"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
