@@ -252,7 +252,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-25": 3
+  "2026-12-25": 4
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1317,6 +1317,7 @@
   "new balance unisex sneaker": "2026-12-10T10:04:23.273059+00:00",
   "new balance v cross": "2026-12-17T18:16:29.215090+00:00",
   "new balance v sneakers": "2026-12-19T20:46:18.475894+00:00",
+  "new baseus in- gan": "2026-12-25T08:01:13.078631+00:00",
   "new classic smart watch": "2026-12-02T07:46:02.669568+00:00",
   "new cotton linen shirts": "2026-12-11T19:46:00.801640+00:00",
   "new diy camera mirror": "2026-12-12T10:46:17.948834+00:00",
@@ -3252,7 +3253,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-25T07:31:10.442502+00:00",
+ "last_post_at": "2026-12-25T08:01:13.077928+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4644,15 +4645,6 @@
   },
   {
    "alt": [],
-   "id": "1005010302901724",
-   "not_before": "2026-12-25T08:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1223c-1005010302901724",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3NI9EOQ"
-  },
-  {
-   "alt": [],
    "id": "1005009239543331",
    "not_before": "2026-12-25T11:00:00+00:00",
    "over_cap_ok": true,
@@ -4790,14 +4782,6 @@
    "url": "https://s.click.aliexpress.com/e/_c4TbgIdG"
   },
   {
-   "id": "1005012339990865",
-   "not_before": "2026-12-25T13:30:00+00:00",
-   "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
-   "over_cap_ok": true,
-   "sid": "proven-1005012339990865-2026-12-25",
-   "store": "aliexpress"
-  },
-  {
    "id": "1005006140851565",
    "not_before": "2026-12-25T18:00:00+00:00",
    "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
@@ -4818,6 +4802,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-25-9",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-25-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5956,6 +5948,7 @@
   "ali-1005010285159659": "2026-12-22T13:02:05.525332+00:00",
   "ali-1005010285585107": "2026-12-02T06:45:54.076112+00:00",
   "ali-1005010285587177": "2026-12-03T14:17:30.234155+00:00",
+  "ali-1005010302901724": "2026-12-25T08:01:13.012464+00:00",
   "ali-1005010323750589": "2026-11-19T06:01:02.107095+00:00",
   "ali-1005010323880088": "2026-11-18T17:30:57.396925+00:00",
   "ali-1005010330073102": "2026-11-20T06:00:51.600574+00:00",
@@ -6303,8 +6296,8 @@
  },
  "proven_day": "2026-12-25",
  "recent_categories": [
-  "pick",
   "aliexpress/wireless earbuds",
+  "pick",
   "pick",
   "pick"
  ],
@@ -6317,17 +6310,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "home",
   "home",
   "car",
   "tech",
   "other",
-  "kitchen"
+  "kitchen",
+  "tech"
  ],
  "recent_titles": [
-  "Electro MAX Digital Kitchen Food Scale 5kg/10kg 1g/0.1g High Precision Stainless Steel Electronic Cooking Baking Scale with Bowl LCD Display",
   "2K 5MP Wifi Home Security Camera Wireless Outdoor Magnetic Battery Powered Camera Surveillance AI Motion Detection Indoor HD Cam",
   "Starbucks-style Starbucks Korea City Series Drinkware Set, Ceramic Mug & Vacuum Insulated Stainless Steel Tumbler, Landmark Illustration Cup",
   "3pcs 100% cotton bedding set Double Duvet Cover Set 220x240 Solid Twist Cotton King Size Bedding Set Quilt Cover Set",
@@ -6338,7 +6330,8 @@
   "YOFIDRA 220Bar Brushless High Pressure Car Washer Gun 3 Gear Electric Washing Water Wash Spray Gun For Makita 21V Battery Pin",
   "QCY MeloBuds N60 HT19 Wireless Bluetooth 6.0 Earphones 56dB Hybrid ANC LDAC Hi-Res Audio with Coaxial Dual Driver Earbuds 45Hrs",
   "Sandwich Cutter and Sealer Bear Shape Sandwich Mold Cutter Cartoon Bread Sandwich Shaper DIY Biscuit Cookie Cake Mould",
-  "Xiaomi Air Fryer Essential 6L 1550W Hot Air Fryer 360 Degree Convection Adjustable Temperature and Timer Non Stick Basket Oil Free Healthy Cooking Auto Shut Off White"
+  "Xiaomi Air Fryer Essential 6L 1550W Hot Air Fryer 360 Degree Convection Adjustable Temperature and Timer Non Stick Basket Oil Free Healthy Cooking Auto Shut Off White",
+  "\u3010NEW\u3011Baseus 6-IN-1 GaN Phone Charger Universal Travel Adapter 45W/70W Retractable Cable 2AC Socket EU/UK/US Plug USB Charger"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
