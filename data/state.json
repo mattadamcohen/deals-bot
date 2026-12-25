@@ -247,7 +247,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-25": 17
+  "2026-12-25": 18
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1725,6 +1725,7 @@
   "wifi diy interruptor smart": "2026-12-15T10:49:33.129039+00:00",
   "wifi micro usb adaptor": "2026-12-15T06:30:59.659886+00:00",
   "wifi zigbee noise decibel": "2026-12-15T14:31:17.289713+00:00",
+  "winter fleece thicken lightweight": "2026-12-25T15:01:07.500867+00:00",
   "wireless milk foamer coffee": "2026-12-12T15:46:10.220306+00:00",
   "wireless peak car jump": "2026-11-23T20:01:08.097656+00:00",
   "wireless usb rechargeable electric": "2026-12-01T15:46:11.943226+00:00",
@@ -3260,7 +3261,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-25T14:46:55.014637+00:00",
+ "last_post_at": "2026-12-25T15:01:07.500472+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4589,15 +4590,6 @@
   },
   {
    "alt": [],
-   "id": "1005009812005944",
-   "not_before": "2026-12-25T15:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1223-1005009812005944",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3eZHyD8"
-  },
-  {
-   "alt": [],
    "id": "1005013410749475",
    "not_before": "2026-12-25T18:00:00+00:00",
    "over_cap_ok": true,
@@ -4808,6 +4800,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-25-16",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-25-17",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5894,6 +5894,7 @@
   "ali-1005009806700014": "2026-12-25T08:46:49.455057+00:00",
   "ali-1005009806808435": "2026-11-30T16:01:09.226882+00:00",
   "ali-1005009807009009": "2026-12-14T08:30:54.914828+00:00",
+  "ali-1005009812005944": "2026-12-25T15:01:07.422213+00:00",
   "ali-1005009812128178": "2026-11-22T12:15:46.736054+00:00",
   "ali-1005009812219099": "2026-12-01T07:34:05.182504+00:00",
   "ali-1005009870602905": "2026-11-25T06:30:59.209764+00:00",
@@ -6308,8 +6309,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/camping cookware set"
+  "aliexpress/camping cookware set",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -6320,17 +6321,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kids",
   "other",
   "tech",
   "home",
   "tech",
   "beauty",
   "tech",
-  "sport"
+  "sport",
+  "fashion"
  ],
  "recent_titles": [
-  "Men's Autumn Long Sleeve Knit Pullover Solid Color Crewneck Warm Sweater Men Casual Loose Sweatshirt Street Sportswear",
   "1-5M Self-Adhesive Pants Hem Paste Tape Trouser Edge Paste Iron-on Pant Shorten Repair Jean Hemming Tape For DIY Sewing Fabric",
   "COLTURA Zomet Approved Shabbat Wall Light, Mechanical Shutter LED Sconce, Fixed 3000K Warm White, Flexible Gooseneck Aluminum Bedside Reading Lamp",
   "LEE New Korea Style Flip Leather Backpack Women Men Large Capacity Business Commuter Travel Rucksack Buy Laptop School Book Bag",
@@ -6341,7 +6341,8 @@
   "Xiaomi Smart Camera C302 2K Wireless Security Camera 3MP 360 Degree Pan Tilt AI Human and Pet Tracking IR Night Vision Two Way Audio Privacy Mode WiFi 6 IP Camera",
   "15/30/50/100ML Airless Pump Bottles Pump Dispenser Refillable Cosmetic Cream Jar Vacuum Makeup Lotion Empty Containers Plastic",
   "TORRAS 60W GaN Fast Charger Digital Display Dual Port Quick Charge Adapter For IPhone 18 Pro Max IPad Smart Phone AVS Certified",
-  "Tiartisan Outdoor Titanium Lightweight Portable Tea Coffee Cup Folding Handle Camping Water Mug for Hiking Travelling"
+  "Tiartisan Outdoor Titanium Lightweight Portable Tea Coffee Cup Folding Handle Camping Water Mug for Hiking Travelling",
+  "Men's Winter Fleece Thicken Lightweight Business Straight Leg Jeans Solid Color Versatile Slight Elastic Long Pants"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
