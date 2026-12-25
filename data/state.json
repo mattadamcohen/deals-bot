@@ -250,7 +250,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-25": 6
+  "2026-12-25": 7
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1238,6 +1238,7 @@
   "luxury passport cover luggage": "2026-12-22T11:15:52.046818+00:00",
   "m led fairy string": "2026-11-28T19:00:56.429181+00:00",
   "m leds christmas lights": "2026-11-24T14:01:03.014986+00:00",
+  "m self-adhesive pants hem": "2026-12-25T10:01:17.047645+00:00",
   "machina": "2026-12-02T16:15:55.093721+00:00",
   "mack s ultra soft": "2026-12-09T09:31:07.227129+00:00",
   "magcubic k android hy": "2026-12-17T09:16:03.558796+00:00",
@@ -1784,7 +1785,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-10-12",
   "focus-men-s-brand-fashion-2026-12-10-18",
   "focus-men-s-brand-fashion-2026-12-10-21",
   "focus-men-s-brand-fashion-2026-12-11-11",
@@ -1843,7 +1843,8 @@
   "focus-men-s-brand-fashion-2026-12-24-12",
   "focus-men-s-brand-fashion-2026-12-24-18",
   "focus-men-s-brand-fashion-2026-12-24-21",
-  "focus-men-s-brand-fashion-2026-12-25-11"
+  "focus-men-s-brand-fashion-2026-12-25-11",
+  "focus-men-s-brand-fashion-2026-12-25-12"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2625,7 +2626,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 710,
+ "giveaway_last_count": 709,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3254,7 +3255,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-25T09:01:18.879194+00:00",
+ "last_post_at": "2026-12-25T10:01:17.047220+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3358,7 +3359,7 @@
   },
   "2026-12-25": {
    "joined": 3,
-   "left": 0
+   "left": 2
   }
  },
  "next_category": 12,
@@ -4775,35 +4776,11 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-25-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-25-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-25-11",
    "store": "amazon_focus",
    "url": "focus"
-  },
-  {
-   "id": "1005005048127489",
-   "not_before": "2026-12-25T09:47:01.227813+00:00",
-   "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
-   "over_cap_ok": true,
-   "sid": "proven-1005005048127489-2026-12-25",
-   "store": "aliexpress"
   },
   {
    "id": "1005012339990865",
@@ -4826,6 +4803,22 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-25-10",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-25-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-25-12",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5514,6 +5507,7 @@
   "ali-1005004653139060": "2026-12-18T16:46:06.226629+00:00",
   "ali-1005005040902790": "2026-12-01T06:01:04.587796+00:00",
   "ali-1005005045543230": "2026-12-15T19:20:05.331350+00:00",
+  "ali-1005005048127489": "2026-12-25T10:01:17.019837+00:00",
   "ali-1005005058062191": "2026-11-27T11:16:14.512926+00:00",
   "ali-1005005108782490": "2026-12-01T06:15:49.201725+00:00",
   "ali-1005005124857670": "2026-11-29T07:15:47.752250+00:00",
@@ -6316,8 +6310,8 @@
  "proven_reset": "2026-12-25a",
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/portable fan",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6329,17 +6323,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "car",
   "tech",
   "other",
   "kitchen",
   "tech",
   "home",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "3pcs 100% cotton bedding set Double Duvet Cover Set 220x240 Solid Twist Cotton King Size Bedding Set Quilt Cover Set",
   "5-30pcs Colorful Sealing Clips Moisture-Proof Fresh-Keeping Snack Bag Sealer Clamp for Plastic Bags Reusable Kitchen Accessory",
   "Women Halter Off Shoulder Jumpsuit, V Neck Ruched Waist Long Sleeve Wide Leg Romper",
   "Acrylic Badge Storage Box Display Rack Stepped Display Desktop Storage Organizer for 75MM Badges Standing Signs and Peripherals",
@@ -6350,7 +6343,8 @@
   "Xiaomi Air Fryer Essential 6L 1550W Hot Air Fryer 360 Degree Convection Adjustable Temperature and Timer Non Stick Basket Oil Free Healthy Cooking Auto Shut Off White",
   "\u3010NEW\u3011Baseus 6-IN-1 GaN Phone Charger Universal Travel Adapter 45W/70W Retractable Cable 2AC Socket EU/UK/US Plug USB Charger",
   "Brushless Wireless Jet Fan Turbo 110000rpm Air Blower For Car Cleaning With LED Light Digital Display Portable Outdoor BBQ Use",
-  "Men's Autumn Long Sleeve Knit Pullover Solid Color Crewneck Warm Sweater Men Casual Loose Sweatshirt Street Sportswear"
+  "Men's Autumn Long Sleeve Knit Pullover Solid Color Crewneck Warm Sweater Men Casual Loose Sweatshirt Street Sportswear",
+  "1-5M Self-Adhesive Pants Hem Paste Tape Trouser Edge Paste Iron-on Pant Shorten Repair Jean Hemming Tape For DIY Sewing Fabric"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6743,7 +6737,7 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260137195,
+ "tg_offset": 260137197,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
