@@ -1795,7 +1795,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-10-21",
   "focus-men-s-brand-fashion-2026-12-11-11",
   "focus-men-s-brand-fashion-2026-12-11-12",
   "focus-men-s-brand-fashion-2026-12-11-18",
@@ -1854,7 +1853,8 @@
   "focus-men-s-brand-fashion-2026-12-24-21",
   "focus-men-s-brand-fashion-2026-12-25-11",
   "focus-men-s-brand-fashion-2026-12-25-12",
-  "focus-men-s-brand-fashion-2026-12-25-18"
+  "focus-men-s-brand-fashion-2026-12-25-18",
+  "focus-men-s-brand-fashion-2026-12-25-21"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -4713,14 +4713,6 @@
    "url": "https://s.click.aliexpress.com/e/_c4TbgIdG"
   },
   {
-   "id": "1005006140851565",
-   "not_before": "2026-12-25T18:00:00+00:00",
-   "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
-   "over_cap_ok": true,
-   "sid": "proven-1005006140851565-2026-12-25",
-   "store": "aliexpress"
-  },
-  {
    "alt": [],
    "id": "1005007798972684",
    "not_before": "2026-12-26T08:15:00+00:00",
@@ -4767,22 +4759,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-25-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-25-19",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-25-20",
@@ -4794,6 +4770,22 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-25-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-25-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-25-21",
    "store": "amazon_focus",
    "url": "focus"
   }
