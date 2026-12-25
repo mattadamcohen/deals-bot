@@ -153,6 +153,9 @@ def wait_ready(cid, token):
 
 def publish(urls, cap):
     """Publish one image, or a carousel when given several image urls. Returns the media id or None."""
+    import ig_quota
+    if not ig_quota.allowed(CONFIG):
+        return None
     token = os.getenv("IG_ACCESS_TOKEN", "").strip()
     ig = str(CONFIG.get("ig_user_id") or "")
     if CONFIG.get("disclosure_he") and not CONFIG.get("amazon_paused") and CONFIG["disclosure_he"] not in cap:  # affiliate disclosure (Dec 23)
@@ -176,6 +179,8 @@ def publish(urls, cap):
     if not r.ok or not wait_ready(r.json()["id"], token):
         return None
     pub = requests.post(f"{API}/{ig}/media_publish", data={"creation_id": r.json()["id"], "access_token": token}, timeout=60)
+    if pub.ok:
+        ig_quota.used()
     print("IG publish:", pub.status_code, pub.text[:200])
     return pub.json().get("id") if pub.ok else None
 

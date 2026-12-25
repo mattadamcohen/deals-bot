@@ -380,6 +380,9 @@ def publish_instagram(video, posts, n=0, cap=None, thumb_ms=None):
     if not (token and ig and CONFIG.get("ig_autopublish", True)):
         print("Instagram: not configured, skipping")
         return None
+    import ig_quota
+    if not ig_quota.allowed(CONFIG):
+        return None
     import time
     api = "https://graph.facebook.com/v23.0"
     cap = cap or ig_caption(posts, n)
@@ -411,6 +414,8 @@ def publish_instagram(video, posts, n=0, cap=None, thumb_ms=None):
             return None
         time.sleep(8)
     pub = requests.post(f"{api}/{ig}/media_publish", data={"creation_id": cid, "access_token": token}, timeout=60)
+    if pub.ok:
+        ig_quota.used()
     print("IG publish:", pub.status_code, pub.text[:200])
     if not pub.ok:
         return None
