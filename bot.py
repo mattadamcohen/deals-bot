@@ -3381,7 +3381,8 @@ def main():
             state["pick_queue"].remove(pk)
             log(f"Matt's pick {pk.get('id')} dropped: {found}")
             if not pk.get("focus"):
-                tg_owner(f"⚠️ Couldn't post your pick ({pk['url'][:80]}): {found}")
+                if not str(pk.get("sid", "")).startswith("proven-"):  # proven reposts just move on (Dec 25)
+                    tg_owner(f"⚠️ Couldn't post your pick ({(pk.get('url') or pk.get('id') or '')[:80]}): {found}")
         else:
             log("Matt's pick (Amazon) waiting: Amazon isn't reachable right now")
 
