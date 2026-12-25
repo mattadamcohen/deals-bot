@@ -248,7 +248,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-25": 10
+  "2026-12-25": 11
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1214,6 +1214,7 @@
   "levi's superlow loose jeans": "2026-12-10T15:01:33.476172+00:00",
   "lifewit clothes storage bins": "2026-11-29T14:06:02.043638+00:00",
   "lige smart watch women": "2026-12-01T13:31:02.599524+00:00",
+  "lightweight solid-color backpacks": "2026-12-25T12:01:04.447042+00:00",
   "lint catcher for washing": "2026-12-11T16:02:08.846674+00:00",
   "lisen retractable car charger": "2026-11-26T11:01:02.608207+00:00",
   "lithium electric drill electric": "2026-12-02T13:16:54.116880+00:00",
@@ -3256,7 +3257,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-25T11:45:59.134888+00:00",
+ "last_post_at": "2026-12-25T12:01:04.446591+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4594,15 +4595,6 @@
   },
   {
    "alt": [],
-   "id": "1005010128570415",
-   "not_before": "2026-12-25T12:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1223-1005010128570415",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3UpPvXU"
-  },
-  {
-   "alt": [],
    "id": "1005009812005944",
    "not_before": "2026-12-25T15:00:00+00:00",
    "over_cap_ok": true,
@@ -4775,22 +4767,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-25-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-25-12",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-25-11",
@@ -4804,6 +4780,22 @@
    "sid": "focus-brand-fashion-2026-12-25-13",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-25-14",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-25-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -5927,6 +5919,7 @@
   "ali-1005010109614553": "2026-11-22T18:15:51.568598+00:00",
   "ali-1005010111453617": "2026-11-23T05:45:47.839435+00:00",
   "ali-1005010114104695": "2026-12-11T19:01:53.219962+00:00",
+  "ali-1005010128570415": "2026-12-25T12:01:04.252744+00:00",
   "ali-1005010137645720": "2026-12-05T18:30:55.102776+00:00",
   "ali-1005010148604660": "2026-12-22T20:16:38.451570+00:00",
   "ali-1005010152716801": "2026-12-01T10:30:58.984723+00:00",
@@ -6296,8 +6289,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/squishy toy"
+  "aliexpress/squishy toy",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -6308,17 +6301,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kitchen",
   "tech",
   "home",
   "fashion",
   "fashion",
   "home",
   "tech",
-  "kids"
+  "kids",
+  "other"
  ],
  "recent_titles": [
-  "MIJIA Multifunctional Portable Flashlight\uff0cLightweight And Portable\uff0c30h Ultra-long Battery Life\uff0c1000 Lumens Strong Light",
   "YOFIDRA 220Bar Brushless High Pressure Car Washer Gun 3 Gear Electric Washing Water Wash Spray Gun For Makita 21V Battery Pin",
   "QCY MeloBuds N60 HT19 Wireless Bluetooth 6.0 Earphones 56dB Hybrid ANC LDAC Hi-Res Audio with Coaxial Dual Driver Earbuds 45Hrs",
   "Sandwich Cutter and Sealer Bear Shape Sandwich Mold Cutter Cartoon Bread Sandwich Shaper DIY Biscuit Cookie Cake Mould",
@@ -6329,7 +6321,8 @@
   "1-5M Self-Adhesive Pants Hem Paste Tape Trouser Edge Paste Iron-on Pant Shorten Repair Jean Hemming Tape For DIY Sewing Fabric",
   "COLTURA Zomet Approved Shabbat Wall Light, Mechanical Shutter LED Sconce, Fixed 3000K Warm White, Flexible Gooseneck Aluminum Bedside Reading Lamp",
   "LEE New Korea Style Flip Leather Backpack Women Men Large Capacity Business Commuter Travel Rucksack Buy Laptop School Book Bag",
-  "12pcs Mini Squeeze Toys, School and Birthday Gift Pack with Various Food &Fries Slow-Rising Squishy Toys,Random Styles Christmas"
+  "12pcs Mini Squeeze Toys, School and Birthday Gift Pack with Various Food &Fries Slow-Rising Squishy Toys,Random Styles Christmas",
+  "Lightweight Solid-Color Backpacks, Outdoor Sports Backpacks, Casual Travel Bags, Student Schoolbags"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
