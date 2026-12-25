@@ -27,12 +27,12 @@
   "makeup organizer": "2026-12-25T19:42:32.689418+00:00",
   "mini projector": "2026-12-22T08:19:51.632441+00:00",
   "minimalist watch": "2026-12-22T20:50:32.138421+00:00",
-  "pet water fountain": "2026-12-21T20:01:26.924197+00:00",
   "phone holder car": "2026-12-22T16:46:51.966654+00:00",
   "portable fan": "2026-12-25T08:46:45.511015+00:00",
   "power bank": "2026-12-25T12:31:37.039380+00:00",
   "rc wall climbing car": "2026-12-22T07:16:37.479845+00:00",
   "retro handheld game console": "2026-12-23T16:46:05.783619+00:00",
+  "squishy set": "2026-12-25T20:31:13.153088+00:00",
   "squishy toy": "2026-12-25T11:45:56.558664+00:00",
   "switch controller": "2026-12-23T11:01:56.732688+00:00",
   "tool bag": "2026-12-23T05:16:09.846056+00:00",
@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-25": 23
+  "2026-12-25": 24
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1323,6 +1323,7 @@
   "new classic smart watch": "2026-12-02T07:46:02.669568+00:00",
   "new cotton linen shirts": "2026-12-11T19:46:00.801640+00:00",
   "new diy camera mirror": "2026-12-12T10:46:17.948834+00:00",
+  "new dumpling squishy theme": "2026-12-25T20:31:18.966239+00:00",
   "new induction laser target": "2026-12-06T12:30:58.834146+00:00",
   "new led keyboard keychain": "2026-12-03T05:16:22.180732+00:00",
   "new magnetic building blocks": "2026-11-30T06:15:47.191152+00:00",
@@ -3264,7 +3265,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-25T19:42:36.061580+00:00",
+ "last_post_at": "2026-12-25T20:31:18.966004+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -6141,6 +6142,7 @@
   "ali-1005012986804011": "2026-12-16T11:31:19.200524+00:00",
   "ali-1005012987036887": "2026-11-20T20:16:04.316538+00:00",
   "ali-1005012993963343": "2026-12-25T19:42:36.032536+00:00",
+  "ali-1005012995067877": "2026-12-25T20:31:18.919562+00:00",
   "ali-1005013003731239": "2026-12-14T17:45:58.209362+00:00",
   "ali-1005013011426948": "2026-11-20T07:00:54.719891+00:00",
   "ali-1005013031310901": "2026-11-19T11:30:48.582494+00:00",
@@ -6288,10 +6290,10 @@
  "proven_day": "2026-12-25",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/external ssd",
   "pick",
-  "aliexpress/makeup organizer"
+  "aliexpress/makeup organizer",
+  "aliexpress/squishy set"
  ],
  "recent_groups": [
   "videogames",
@@ -6302,17 +6304,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "sport",
   "fashion",
   "home",
   "other",
   "tech",
   "fashion",
-  "home"
+  "home",
+  "kids"
  ],
  "recent_titles": [
-  "Baseus 45W Power Bank 10000mAh 20000mAh Built-In Dual USB-C Cable Fast Charging for iPhone 17 16 Pro Max Samsung S25 Xiaomi Poco",
   "Portable Pet Hair Remover Roller Reusable Lint Roller Mini Travel Size for Clothes Furniture Car Seat Cat Dog Hair Cleaning",
   "Xiaomi Smart Camera C302 2K Wireless Security Camera 3MP 360 Degree Pan Tilt AI Human and Pet Tracking IR Night Vision Two Way Audio Privacy Mode WiFi 6 IP Camera",
   "15/30/50/100ML Airless Pump Bottles Pump Dispenser Refillable Cosmetic Cream Jar Vacuum Makeup Lotion Empty Containers Plastic",
@@ -6323,7 +6324,8 @@
   "Electro Max 900W Carbon Tube Radiant Heater Oscillating Tower Warmer 450W/900W Fast Heat Stove Home Living Room Bedroom Foot Warmer Tip-Over Safe Winter Radiator",
   "USB 2.0 External Hard Drive Enclosure 2.5 inch SATA to USB2.0 UASP Clear Portable Hard Drive Case 2T HDD Tool-Free Transparent",
   "American College Style Polo Sweater with Blue White Red Stripes Collar 2026 Fashion Classic Colors for Stylish Look",
-  "360\u00b0 Rotating Makeup Organizer - 1pc Plastic Cosmetic Storage with 5 Compartments - Multi-Functional Holder for Brushes"
+  "360\u00b0 Rotating Makeup Organizer - 1pc Plastic Cosmetic Storage with 5 Compartments - Multi-Functional Holder for Brushes",
+  "New Dumpling Squishy Theme Kids Birthday Party Decorations Cups Plates Napkins Flags Balloons Set Birthday Party Supplies Toy"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
