@@ -2550,6 +2550,9 @@ def proven_plan(state):
     cfg = CONFIG.get("proven") or {}
     local = israel_now()
     today = local.date().isoformat()
+    if cfg.get("reset") and state.get("proven_reset") != cfg["reset"]:  # one-off re-plan (Dec 25 fix)
+        state["proven_reset"] = cfg["reset"]
+        state.pop("proven_day", None)
     if not cfg.get("on") or state.get("proven_day") == today or local.hour < 6:
         return
     sys.path.insert(0, str(ROOT / "tools"))
@@ -3301,7 +3304,7 @@ def main():
         # Matt's own picks (sid "pick-...") go before the automatic focus/coupon slots, and only the
         # newest few automatic slots are kept so they can't pile up (Matt, Dec 6)
         q = state["pick_queue"]
-        mine = lambda x: str(x.get("sid", "")).startswith("pick-")
+        mine = lambda x: str(x.get("sid", "")).startswith(("pick-", "proven-"))  # proven reposts are kept too (Dec 25)
         auto = [x for x in q if not mine(x)]
         for x in auto[:-CONFIG.get("max_auto_slots", 4)]:
             q.remove(x)
