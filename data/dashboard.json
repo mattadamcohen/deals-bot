@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T17:52:49.567579+00:00",
+ "generated_at": "2026-12-25T04:22:26.103579+00:00",
  "telegram": {
-  "subscribers": 705,
+  "subscribers": 709,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -98,6 +98,10 @@
    {
     "date": "2026-12-24",
     "subs": 705
+   },
+   {
+    "date": "2026-12-25",
+    "subs": 709
    }
   ],
   "giveaway_entries": 12,
@@ -131,7 +135,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1435,
+  "total": 1438,
   "by_day": [
    [
     "2026-11-14",
@@ -235,7 +239,7 @@
    ],
    [
     "2026-12-09",
-    33
+    32
    ],
    [
     "2026-12-10",
@@ -295,19 +299,19 @@
    ],
    [
     "2026-12-24",
-    17
+    21
    ]
   ],
   "by_store": {
-   "aliexpress": 718,
+   "aliexpress": 721,
    "ksp": 39,
    "amazon": 678
   },
   "by_theme": {
    "tech": 302,
    "fashion": 290,
-   "other": 246,
-   "home": 206,
+   "other": 247,
+   "home": 208,
    "kids": 168,
    "kitchen": 98,
    "car": 44,
@@ -318,19 +322,19 @@
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 290,
-  "posts": 175
+  "followers": 289,
+  "posts": 176
  },
  "aliexpress": {
-  "items": 120,
-  "sales": 1057.34,
-  "commission": 63.6,
+  "items": 128,
+  "sales": 1111.76,
+  "commission": 67.11,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 34,
    "Invalid": 2,
-   "Payment Completed": 86
+   "Payment Completed": 94
   },
   "by_day": [
    [
@@ -479,9 +483,9 @@
    ],
    [
     "2026-12-24",
-    5,
-    86.7,
-    4.76
+    13,
+    141.12,
+    8.27
    ]
   ],
   "orders": [
@@ -1303,6 +1307,62 @@
     "sale": 5.65,
     "commission": 0.39,
     "title": "Car Wheel Punctures Screws Car Tire Repair Kit Car Tire Univ"
+   },
+   {
+    "date": "2026-12-24",
+    "status": "Payment Completed",
+    "sale": 12.46,
+    "commission": 0.87,
+    "title": "Mini Portable Handheld Fan Small Whisper-Quiet Rechargeable "
+   },
+   {
+    "date": "2026-12-24",
+    "status": "Payment Completed",
+    "sale": 6.45,
+    "commission": 0.45,
+    "title": "15/30/50/100ml Vacuum Spray Lotion Bottle Travel Cosmetic Co"
+   },
+   {
+    "date": "2026-12-24",
+    "status": "Payment Completed",
+    "sale": 1.63,
+    "commission": 0.11,
+    "title": "1-5M Self-Adhesive Pants Hem Paste Tape Trouser Edge Paste I"
+   },
+   {
+    "date": "2026-12-24",
+    "status": "Payment Completed",
+    "sale": 4.56,
+    "commission": 0.04,
+    "title": "15ml 30ml 50ml Clear Airless Cosmetic Cream Pump Bottle Trav"
+   },
+   {
+    "date": "2026-12-24",
+    "status": "Payment Completed",
+    "sale": 5.57,
+    "commission": 0.39,
+    "title": "Flocking Inflatable Square Pillow Inflatable Travel Pillow A"
+   },
+   {
+    "date": "2026-12-24",
+    "status": "Payment Completed",
+    "sale": 13.01,
+    "commission": 0.91,
+    "title": "5 Pairs Cycling Socks Men Letter Breathable Bicycle Sport Ru"
+   },
+   {
+    "date": "2026-12-24",
+    "status": "Payment Completed",
+    "sale": 6.33,
+    "commission": 0.44,
+    "title": "15/30/50/100ML Airless Pump Bottles Pump Dispenser Refillabl"
+   },
+   {
+    "date": "2026-12-24",
+    "status": "Payment Completed",
+    "sale": 4.41,
+    "commission": 0.3,
+    "title": "Waterproof Fleece-lined Cleaning Gloves with Fleece Thicked "
    },
    {
     "date": "2026-12-24",
