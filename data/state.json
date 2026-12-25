@@ -19,6 +19,7 @@
   "jigsaw puzzle 1000 pieces": "2026-12-21T16:20:02.528552+00:00",
   "kids art craft kit": "2026-12-23T06:46:39.562430+00:00",
   "kids gift toy": "2026-12-24T06:45:55.465753+00:00",
+  "kids night light": "2026-12-25T15:46:09.117646+00:00",
   "kids school backpack": "2026-12-22T20:16:34.415194+00:00",
   "kids science experiment kit": "2026-12-22T14:46:09.903348+00:00",
   "kids toys": "2026-12-22T09:01:15.531720+00:00",
@@ -247,7 +248,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-25": 18
+  "2026-12-25": 19
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1431,6 +1432,7 @@
   "professional puzzle roll mat": "2026-12-21T16:20:07.451102+00:00",
   "project cloud genuine leather": "2026-11-26T16:31:05.011328+00:00",
   "project cloud sandals genuine": "2026-11-25T17:01:07.519629+00:00",
+  "projection flashlight early education": "2026-12-25T15:46:13.963624+00:00",
   "projector flashlight for cards": "2026-12-10T13:02:06.961230+00:00",
   "projector p fhd support": "2026-11-26T19:57:25.541478+00:00",
   "pudolla softshell jacket hooded": "2026-12-17T14:31:02.434197+00:00",
@@ -3261,7 +3263,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-25T15:01:07.500472+00:00",
+ "last_post_at": "2026-12-25T15:46:13.963365+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5779,6 +5781,7 @@
   "ali-1005008158147569": "2026-12-12T11:30:59.690034+00:00",
   "ali-1005008159200887": "2026-12-02T17:46:56.141065+00:00",
   "ali-1005008175176270": "2026-12-03T09:01:00.538707+00:00",
+  "ali-1005008194114255": "2026-12-25T15:46:13.877145+00:00",
   "ali-1005008226452050": "2026-11-21T05:31:25.446745+00:00",
   "ali-1005008248072598": "2026-12-22T05:01:42.465251+00:00",
   "ali-1005008248091532": "2026-12-19T07:31:39.030550+00:00",
@@ -6308,9 +6311,9 @@
  "proven_reset": "2026-12-25a",
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/camping cookware set",
-  "pick"
+  "pick",
+  "aliexpress/kids night light"
  ],
  "recent_groups": [
   "videogames",
@@ -6321,17 +6324,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "home",
   "tech",
   "beauty",
   "tech",
   "sport",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "1-5M Self-Adhesive Pants Hem Paste Tape Trouser Edge Paste Iron-on Pant Shorten Repair Jean Hemming Tape For DIY Sewing Fabric",
   "COLTURA Zomet Approved Shabbat Wall Light, Mechanical Shutter LED Sconce, Fixed 3000K Warm White, Flexible Gooseneck Aluminum Bedside Reading Lamp",
   "LEE New Korea Style Flip Leather Backpack Women Men Large Capacity Business Commuter Travel Rucksack Buy Laptop School Book Bag",
   "12pcs Mini Squeeze Toys, School and Birthday Gift Pack with Various Food &Fries Slow-Rising Squishy Toys,Random Styles Christmas",
@@ -6342,7 +6344,8 @@
   "15/30/50/100ML Airless Pump Bottles Pump Dispenser Refillable Cosmetic Cream Jar Vacuum Makeup Lotion Empty Containers Plastic",
   "TORRAS 60W GaN Fast Charger Digital Display Dual Port Quick Charge Adapter For IPhone 18 Pro Max IPad Smart Phone AVS Certified",
   "Tiartisan Outdoor Titanium Lightweight Portable Tea Coffee Cup Folding Handle Camping Water Mug for Hiking Travelling",
-  "Men's Winter Fleece Thicken Lightweight Business Straight Leg Jeans Solid Color Versatile Slight Elastic Long Pants"
+  "Men's Winter Fleece Thicken Lightweight Business Straight Leg Jeans Solid Color Versatile Slight Elastic Long Pants",
+  "Projection Flashlight Early Education Puzzle Development Toy 80 Patterns Cartoon Projector Torch Baby Toy Children Enlightenment"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
