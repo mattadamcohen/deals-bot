@@ -24,6 +24,7 @@
   "kids science experiment kit": "2026-12-22T14:46:09.903348+00:00",
   "kids toys": "2026-12-22T09:01:15.531720+00:00",
   "kitchen gadgets": "2026-12-22T09:46:09.303167+00:00",
+  "lint remover": "2026-12-25T13:16:42.459598+00:00",
   "magsafe stand": "2026-12-22T06:30:58.629980+00:00",
   "mini projector": "2026-12-22T08:19:51.632441+00:00",
   "minimalist watch": "2026-12-22T20:50:32.138421+00:00",
@@ -248,7 +249,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-25": 12
+  "2026-12-25": 13
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1418,6 +1419,7 @@
   "portable lint remover pet": "2026-12-20T17:09:21.472322+00:00",
   "portable monitor hdmi-compatible laptop": "2026-11-30T05:46:04.509792+00:00",
   "portable monitor inch fhd": "2026-11-26T20:15:51.955050+00:00",
+  "portable pet hair remover": "2026-12-25T13:16:46.955211+00:00",
   "potdemiel fun series marshmallow": "2026-12-11T09:45:49.012381+00:00",
   "power extension cable for": "2026-12-19T17:18:50.301418+00:00",
   "powerful led sensor headlamp": "2026-12-13T14:17:08.374937+00:00",
@@ -3257,7 +3259,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-25T12:31:41.201854+00:00",
+ "last_post_at": "2026-12-25T13:16:46.955030+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4769,22 +4771,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-25-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-25-13",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-25-14",
    "store": "amazon_focus",
    "url": "focus"
@@ -4833,6 +4819,22 @@
    "sid": "pick-1225-1005007609780959",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c3tERYlc"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-25-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-25-15",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -6081,6 +6083,7 @@
   "ali-1005011991969247": "2026-11-21T12:00:55.872707+00:00",
   "ali-1005011993743447": "2026-11-20T10:01:05.738903+00:00",
   "ali-1005012010969806": "2026-12-01T13:15:49.119993+00:00",
+  "ali-1005012011073594": "2026-12-25T13:16:46.888678+00:00",
   "ali-1005012011115539": "2026-11-30T06:15:47.157911+00:00",
   "ali-1005012011151438": "2026-11-29T20:31:02.544038+00:00",
   "ali-1005012011159315": "2026-11-26T11:17:11.482043+00:00",
@@ -6325,10 +6328,10 @@
  "proven_day": "2026-12-25",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/squishy toy",
   "pick",
-  "aliexpress/power bank"
+  "aliexpress/power bank",
+  "aliexpress/lint remover"
  ],
  "recent_groups": [
   "videogames",
@@ -6339,17 +6342,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "fashion",
   "home",
   "tech",
   "kids",
   "other",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "QCY MeloBuds N60 HT19 Wireless Bluetooth 6.0 Earphones 56dB Hybrid ANC LDAC Hi-Res Audio with Coaxial Dual Driver Earbuds 45Hrs",
   "Sandwich Cutter and Sealer Bear Shape Sandwich Mold Cutter Cartoon Bread Sandwich Shaper DIY Biscuit Cookie Cake Mould",
   "Xiaomi Air Fryer Essential 6L 1550W Hot Air Fryer 360 Degree Convection Adjustable Temperature and Timer Non Stick Basket Oil Free Healthy Cooking Auto Shut Off White",
   "\u3010NEW\u3011Baseus 6-IN-1 GaN Phone Charger Universal Travel Adapter 45W/70W Retractable Cable 2AC Socket EU/UK/US Plug USB Charger",
@@ -6360,7 +6362,8 @@
   "LEE New Korea Style Flip Leather Backpack Women Men Large Capacity Business Commuter Travel Rucksack Buy Laptop School Book Bag",
   "12pcs Mini Squeeze Toys, School and Birthday Gift Pack with Various Food &Fries Slow-Rising Squishy Toys,Random Styles Christmas",
   "Lightweight Solid-Color Backpacks, Outdoor Sports Backpacks, Casual Travel Bags, Student Schoolbags",
-  "Baseus 45W Power Bank 10000mAh 20000mAh Built-In Dual USB-C Cable Fast Charging for iPhone 17 16 Pro Max Samsung S25 Xiaomi Poco"
+  "Baseus 45W Power Bank 10000mAh 20000mAh Built-In Dual USB-C Cable Fast Charging for iPhone 17 16 Pro Max Samsung S25 Xiaomi Poco",
+  "Portable Pet Hair Remover Roller Reusable Lint Roller Mini Travel Size for Clothes Furniture Car Seat Cat Dog Hair Cleaning"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
