@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:03:12.909242+00:00",
+ "generated_at": "2026-12-25T19:33:12.688977+00:00",
  "telegram": {
   "subscribers": 709,
   "subs_history": [
@@ -135,7 +135,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1451,
+  "total": 1456,
   "by_day": [
    [
     "2026-11-14",
@@ -259,7 +259,7 @@
    ],
    [
     "2026-12-14",
-    50
+    49
    ],
    [
     "2026-12-15",
@@ -303,23 +303,23 @@
    ],
    [
     "2026-12-25",
-    16
+    22
    ]
   ],
   "by_store": {
-   "aliexpress": 734,
+   "aliexpress": 739,
    "ksp": 39,
    "amazon": 678
   },
   "by_theme": {
-   "tech": 308,
-   "fashion": 292,
-   "other": 249,
+   "tech": 309,
+   "fashion": 294,
+   "other": 250,
    "home": 209,
    "kids": 169,
    "kitchen": 98,
+   "sport": 45,
    "car": 44,
-   "sport": 44,
    "beauty": 38
   },
   "ships_from_israel": 18,
@@ -327,18 +327,18 @@
  },
  "instagram": {
   "followers": 288,
-  "posts": 177
+  "posts": 178
  },
  "aliexpress": {
-  "items": 128,
-  "sales": 1111.76,
-  "commission": 67.11,
+  "items": 133,
+  "sales": 1193.16,
+  "commission": 69.36,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 34,
+   "Buyer Confirmed Receipt": 37,
    "Invalid": 2,
-   "Payment Completed": 94
+   "Payment Completed": 96
   },
   "by_day": [
    [
@@ -490,6 +490,12 @@
     13,
     141.12,
     8.27
+   ],
+   [
+    "2026-12-25",
+    5,
+    81.4,
+    2.25
    ]
   ],
   "orders": [
@@ -733,7 +739,7 @@
    },
    {
     "date": "2026-12-04",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 11.63,
     "commission": 0.93,
     "title": "Invisible Privacy Coating Spray For Glass Privacy Protection"
@@ -929,7 +935,7 @@
    },
    {
     "date": "2026-12-12",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 11.73,
     "commission": 0.82,
     "title": "Electric Automatic Smart Cat Toy Ball USB Rechargeable Inter"
@@ -1062,7 +1068,7 @@
    },
    {
     "date": "2026-12-15",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 33.55,
     "commission": 2.34,
     "title": "Lenovo N3 Massage Device with Deep Muscle Relief, LED Touch "
@@ -1402,6 +1408,41 @@
     "sale": 38.13,
     "commission": 2.66,
     "title": "NOEBY-Braided Fishing Line, PE, X8 Strand, Super Tension, We"
+   },
+   {
+    "date": "2026-12-25",
+    "status": "Payment Completed",
+    "sale": 2.31,
+    "commission": 0.16,
+    "title": "Multifunctional Electrician Test Screwdriver AC Non-contact "
+   },
+   {
+    "date": "2026-12-25",
+    "status": "Payment Completed",
+    "sale": 7.44,
+    "commission": 0.52,
+    "title": "ANENG Digital Multimeter Professional Tester SZ303 AC/DC Vol"
+   },
+   {
+    "date": "2026-12-25",
+    "status": "Payment Completed",
+    "sale": 7.55,
+    "commission": 0.52,
+    "title": "Multifunctional 13in-23inch Tool Bag Thicken Big Capacity Wa"
+   },
+   {
+    "date": "2026-12-25",
+    "status": "Payment Completed",
+    "sale": 6.9,
+    "commission": 0.48,
+    "title": "Deli Adjustable Wrench Car Bicycle Wrenchs Dip Plastic Carbo"
+   },
+   {
+    "date": "2026-12-25",
+    "status": "Payment Completed",
+    "sale": 57.2,
+    "commission": 0.57,
+    "title": "Global Version Xiaomi Mi Band 11 Bracelet 1.72\" AMOLED Heart"
    }
   ]
  },
