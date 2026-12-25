@@ -1941,6 +1941,66 @@
       "he": "גאדג'טים לבית",
       "weight": 3,
       "cheap": true
+    },
+    {
+      "q": "men sweater quarter zip",
+      "en": "Fashion men",
+      "he": "אופנה לגברים",
+      "weight": 3
+    },
+    {
+      "q": "men slim jeans stretch",
+      "en": "Fashion men",
+      "he": "אופנה לגברים",
+      "weight": 3
+    },
+    {
+      "q": "men winter jacket",
+      "en": "Fashion men",
+      "he": "אופנה לגברים",
+      "weight": 3
+    },
+    {
+      "q": "men hoodie",
+      "en": "Fashion men",
+      "he": "אופנה לגברים",
+      "weight": 2
+    },
+    {
+      "q": "men casual sneakers",
+      "en": "Fashion shoes",
+      "he": "נעליים",
+      "weight": 3
+    },
+    {
+      "q": "women knit sweater",
+      "en": "Fashion women",
+      "he": "אופנה לנשים",
+      "weight": 3
+    },
+    {
+      "q": "women tracksuit set hoodie",
+      "en": "Fashion women",
+      "he": "אופנה לנשים",
+      "weight": 3
+    },
+    {
+      "q": "women winter coat",
+      "en": "Fashion women",
+      "he": "אופנה לנשים",
+      "weight": 3
+    },
+    {
+      "q": "women sneakers casual",
+      "en": "Fashion shoes",
+      "he": "נעליים",
+      "weight": 2
+    },
+    {
+      "q": "kids winter clothes set",
+      "en": "Fashion kids",
+      "he": "אופנה לילדים",
+      "weight": 2
     }
   ],
   "ali_min_price_usd": 2,
@@ -6316,6 +6376,51 @@
       "over_cap_ok": true,
       "sid": "pick-1224-1005008858664753",
       "not_before": "2026-12-27T19:00:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005007798972684",
+      "url": "https://s.click.aliexpress.com/e/_c4aKrq4w",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1225-1005007798972684",
+      "not_before": "2026-12-26T08:15:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005011793420658",
+      "url": "https://s.click.aliexpress.com/e/_c4SIzEfo",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1225-1005011793420658",
+      "not_before": "2026-12-26T10:15:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005008858702687",
+      "url": "https://s.click.aliexpress.com/e/_c2z4sU4E",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1225-1005008858702687",
+      "not_before": "2026-12-26T12:45:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005007315203918",
+      "url": "https://s.click.aliexpress.com/e/_c3cojVym",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1225-1005007315203918",
+      "not_before": "2026-12-26T15:15:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005007609780959",
+      "url": "https://s.click.aliexpress.com/e/_c3tERYlc",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1225-1005007609780959",
+      "not_before": "2026-12-26T18:45:00+00:00"
     }
   ],
   "giftbox_alternate": true,
@@ -8377,7 +8482,7 @@
     }
   ],
   "amazon_paused": true,
-  "paused_posts_per_day": 20,
+  "paused_posts_per_day": 25,
   "disclosure_he": "#קישורי_שותפים · ייתכן שנקבל עמלה על רכישות דרך הקישורים",
   "disclosure_desc_he": "#קישורי_שותפים: ייתכן שנקבל עמלה על רכישות",
   "proven": {
