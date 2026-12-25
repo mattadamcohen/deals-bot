@@ -9,6 +9,7 @@
   "cordless drill brushless": "2026-12-21T19:31:11.420734+00:00",
   "dash cam": "2026-12-22T05:45:54.887597+00:00",
   "drawer organizer": "2026-12-23T18:46:38.957250+00:00",
+  "external ssd": "2026-12-25T17:15:58.426727+00:00",
   "fridge organizer": "2026-12-23T11:46:04.500228+00:00",
   "furniture wheels self adhesive": "2026-12-21T17:16:33.074136+00:00",
   "gaming headset": "2026-12-23T09:15:54.893909+00:00",
@@ -16,7 +17,6 @@
   "gift for women": "2026-12-22T11:15:46.744330+00:00",
   "gift set for men": "2026-12-22T13:02:01.358800+00:00",
   "indoor security camera": "2026-12-23T20:15:48.190305+00:00",
-  "jigsaw puzzle 1000 pieces": "2026-12-21T16:20:02.528552+00:00",
   "kids art craft kit": "2026-12-23T06:46:39.562430+00:00",
   "kids gift toy": "2026-12-24T06:45:55.465753+00:00",
   "kids night light": "2026-12-25T15:46:09.117646+00:00",
@@ -248,7 +248,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-25": 20
+  "2026-12-25": 21
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1692,6 +1692,7 @@
   "universal car dashboard phone": "2026-12-17T15:01:09.764960+00:00",
   "universal strong magnet phone": "2026-12-22T16:47:00.144688+00:00",
   "usb c to garmin": "2026-12-16T20:31:24.045064+00:00",
+  "usb external hard drive": "2026-12-25T17:16:02.437138+00:00",
   "usb external hdd case": "2026-12-12T19:06:15.582591+00:00",
   "usb m ssd enclosure": "2026-12-21T05:31:15.721065+00:00",
   "usb pc led strip": "2026-12-11T18:46:04.009028+00:00",
@@ -3263,7 +3264,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-25T16:31:30.164207+00:00",
+ "last_post_at": "2026-12-25T17:16:02.436894+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4774,14 +4775,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-25-16",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-25-17",
@@ -4801,6 +4794,14 @@
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-25-18",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-25-19",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5571,6 +5572,7 @@
   "ali-1005006753899340": "2026-12-17T12:46:49.021147+00:00",
   "ali-1005006754146514": "2026-12-10T08:01:29.576850+00:00",
   "ali-1005006782963501": "2026-12-19T19:16:01.430162+00:00",
+  "ali-1005006783240044": "2026-12-25T17:16:02.360335+00:00",
   "ali-1005006784598194": "2026-12-13T14:17:08.341236+00:00",
   "ali-1005006789393404": "2026-11-26T17:45:56.779833+00:00",
   "ali-1005006817161380": "2026-11-23T15:01:13.932210+00:00",
@@ -6301,10 +6303,10 @@
  "proven_day": "2026-12-25",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/camping cookware set",
   "pick",
   "aliexpress/kids night light",
-  "pick"
+  "pick",
+  "aliexpress/external ssd"
  ],
  "recent_groups": [
   "videogames",
@@ -6315,17 +6317,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "tech",
   "beauty",
   "tech",
   "sport",
   "fashion",
   "home",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "LEE New Korea Style Flip Leather Backpack Women Men Large Capacity Business Commuter Travel Rucksack Buy Laptop School Book Bag",
   "12pcs Mini Squeeze Toys, School and Birthday Gift Pack with Various Food &Fries Slow-Rising Squishy Toys,Random Styles Christmas",
   "Lightweight Solid-Color Backpacks, Outdoor Sports Backpacks, Casual Travel Bags, Student Schoolbags",
   "Baseus 45W Power Bank 10000mAh 20000mAh Built-In Dual USB-C Cable Fast Charging for iPhone 17 16 Pro Max Samsung S25 Xiaomi Poco",
@@ -6336,7 +6337,8 @@
   "Tiartisan Outdoor Titanium Lightweight Portable Tea Coffee Cup Folding Handle Camping Water Mug for Hiking Travelling",
   "Men's Winter Fleece Thicken Lightweight Business Straight Leg Jeans Solid Color Versatile Slight Elastic Long Pants",
   "Projection Flashlight Early Education Puzzle Development Toy 80 Patterns Cartoon Projector Torch Baby Toy Children Enlightenment",
-  "Electro Max 900W Carbon Tube Radiant Heater Oscillating Tower Warmer 450W/900W Fast Heat Stove Home Living Room Bedroom Foot Warmer Tip-Over Safe Winter Radiator"
+  "Electro Max 900W Carbon Tube Radiant Heater Oscillating Tower Warmer 450W/900W Fast Heat Stove Home Living Room Bedroom Foot Warmer Tip-Over Safe Winter Radiator",
+  "USB 2.0 External Hard Drive Enclosure 2.5 inch SATA to USB2.0 UASP Clear Portable Hard Drive Case 2T HDD Tool-Free Transparent"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
