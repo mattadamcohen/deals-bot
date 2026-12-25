@@ -250,7 +250,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-25": 8
+  "2026-12-25": 9
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1183,6 +1183,7 @@
   "lee legendary slim straight": "2026-12-09T10:04:21.503868+00:00",
   "lee legendary workwear carpenter": "2026-12-11T17:09:27.517923+00:00",
   "lee men s extreme": "2026-12-11T17:09:27.562151+00:00",
+  "lee new korea style": "2026-12-25T11:01:41.871119+00:00",
   "lee relaxed fit straight": "2026-12-14T10:18:54.020652+00:00",
   "lee x soft regular": "2026-12-17T10:04:06.908598+00:00",
   "lego city": "2026-12-23T15:16:04.336816+00:00",
@@ -3256,7 +3257,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-25T10:31:12.766829+00:00",
+ "last_post_at": "2026-12-25T11:01:41.870770+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4630,15 +4631,6 @@
   },
   {
    "alt": [],
-   "id": "1005009239543331",
-   "not_before": "2026-12-25T11:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1223c-1005009239543331",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c35aWQXY"
-  },
-  {
-   "alt": [],
    "id": "1005013413332990",
    "not_before": "2026-12-25T14:00:00+00:00",
    "over_cap_ok": true,
@@ -4784,14 +4776,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-25-10",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-25-11",
@@ -4811,6 +4795,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-25-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-25-13",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5847,6 +5839,7 @@
   "ali-1005009221947522": "2026-12-14T06:45:48.176931+00:00",
   "ali-1005009231092367": "2026-12-02T11:01:04.026165+00:00",
   "ali-1005009234854371": "2026-12-22T12:31:35.753331+00:00",
+  "ali-1005009239543331": "2026-12-25T11:01:41.819211+00:00",
   "ali-1005009261328158": "2026-11-25T13:31:24.017529+00:00",
   "ali-1005009277866526": "2026-12-13T15:15:51.284827+00:00",
   "ali-1005009278114794": "2026-12-11T11:16:25.976784+00:00",
@@ -6301,7 +6294,7 @@
  "proven_day": "2026-12-25",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/portable fan",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -6315,17 +6308,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "kitchen",
   "tech",
   "home",
   "fashion",
   "fashion",
-  "home"
+  "home",
+  "tech"
  ],
  "recent_titles": [
-  "Women Halter Off Shoulder Jumpsuit, V Neck Ruched Waist Long Sleeve Wide Leg Romper",
   "Acrylic Badge Storage Box Display Rack Stepped Display Desktop Storage Organizer for 75MM Badges Standing Signs and Peripherals",
   "MIJIA Multifunctional Portable Flashlight\uff0cLightweight And Portable\uff0c30h Ultra-long Battery Life\uff0c1000 Lumens Strong Light",
   "YOFIDRA 220Bar Brushless High Pressure Car Washer Gun 3 Gear Electric Washing Water Wash Spray Gun For Makita 21V Battery Pin",
@@ -6336,7 +6328,8 @@
   "Brushless Wireless Jet Fan Turbo 110000rpm Air Blower For Car Cleaning With LED Light Digital Display Portable Outdoor BBQ Use",
   "Men's Autumn Long Sleeve Knit Pullover Solid Color Crewneck Warm Sweater Men Casual Loose Sweatshirt Street Sportswear",
   "1-5M Self-Adhesive Pants Hem Paste Tape Trouser Edge Paste Iron-on Pant Shorten Repair Jean Hemming Tape For DIY Sewing Fabric",
-  "COLTURA Zomet Approved Shabbat Wall Light, Mechanical Shutter LED Sconce, Fixed 3000K Warm White, Flexible Gooseneck Aluminum Bedside Reading Lamp"
+  "COLTURA Zomet Approved Shabbat Wall Light, Mechanical Shutter LED Sconce, Fixed 3000K Warm White, Flexible Gooseneck Aluminum Bedside Reading Lamp",
+  "LEE New Korea Style Flip Leather Backpack Women Men Large Capacity Business Commuter Travel Rucksack Buy Laptop School Book Bag"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
