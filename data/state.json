@@ -13,7 +13,6 @@
   "dash cam": "2026-12-22T05:45:54.887597+00:00",
   "dog toys": "2026-12-21T12:31:12.510671+00:00",
   "drawer organizer": "2026-12-23T18:46:38.957250+00:00",
-  "external ssd": "2026-12-21T05:31:11.120203+00:00",
   "fridge organizer": "2026-12-23T11:46:04.500228+00:00",
   "furniture wheels self adhesive": "2026-12-21T17:16:33.074136+00:00",
   "gaming headset": "2026-12-23T09:15:54.893909+00:00",
@@ -34,17 +33,16 @@
   "minimalist watch": "2026-12-22T20:50:32.138421+00:00",
   "pet water fountain": "2026-12-21T20:01:26.924197+00:00",
   "phone holder car": "2026-12-22T16:46:51.966654+00:00",
+  "portable fan": "2026-12-25T08:46:45.511015+00:00",
   "rc wall climbing car": "2026-12-22T07:16:37.479845+00:00",
   "resistance bands set": "2026-12-21T18:31:49.345018+00:00",
   "retro handheld game console": "2026-12-23T16:46:05.783619+00:00",
-  "solar garden lights": "2026-12-21T07:15:52.145321+00:00",
   "solar security camera outdoor": "2026-12-21T13:16:36.595239+00:00",
   "switch controller": "2026-12-23T11:01:56.732688+00:00",
   "tool bag": "2026-12-23T05:16:09.846056+00:00",
   "toy storage organizer": "2026-12-24T18:45:56.584252+00:00",
   "travel neck pillow": "2026-12-22T19:31:11.715441+00:00",
   "vegetable peeler": "2026-12-23T07:45:57.750035+00:00",
-  "waterproof sealing tape": "2026-12-21T06:16:23.849406+00:00",
   "wireless earbuds": "2026-12-25T05:16:27.152017+00:00"
  },
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
@@ -252,7 +250,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-25": 4
+  "2026-12-25": 5
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -752,6 +750,7 @@
   "bruno marc dress sneakers": "2026-12-16T19:00:58.121389+00:00",
   "bruno marc knitflex breeze": "2026-12-16T19:00:58.054453+00:00",
   "bruno marc knitflex craft": "2026-12-16T19:00:58.083452+00:00",
+  "brushless wireless jet fan": "2026-12-25T08:46:49.509079+00:00",
   "bullcaptain genuine leather chest": "2026-12-18T08:31:04.619127+00:00",
   "c gb lossless bluetooth": "2026-11-29T09:46:04.591512+00:00",
   "calphalon brushed ply stainless": "2026-12-09T20:16:36.889642+00:00",
@@ -3253,7 +3252,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-25T08:01:13.077928+00:00",
+ "last_post_at": "2026-12-25T08:46:49.508891+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5890,6 +5889,7 @@
   "ali-1005009759780480": "2026-11-25T05:45:58.722928+00:00",
   "ali-1005009802745608": "2026-12-03T17:05:38.184136+00:00",
   "ali-1005009804837536": "2026-12-04T10:01:01.307843+00:00",
+  "ali-1005009806700014": "2026-12-25T08:46:49.455057+00:00",
   "ali-1005009806808435": "2026-11-30T16:01:09.226882+00:00",
   "ali-1005009807009009": "2026-12-14T08:30:54.914828+00:00",
   "ali-1005009812128178": "2026-11-22T12:15:46.736054+00:00",
@@ -6296,10 +6296,10 @@
  },
  "proven_day": "2026-12-25",
  "recent_categories": [
-  "aliexpress/wireless earbuds",
   "pick",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/portable fan"
  ],
  "recent_groups": [
   "videogames",
@@ -6310,17 +6310,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "other",
   "home",
   "home",
   "car",
   "tech",
   "other",
   "kitchen",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "2K 5MP Wifi Home Security Camera Wireless Outdoor Magnetic Battery Powered Camera Surveillance AI Motion Detection Indoor HD Cam",
   "Starbucks-style Starbucks Korea City Series Drinkware Set, Ceramic Mug & Vacuum Insulated Stainless Steel Tumbler, Landmark Illustration Cup",
   "3pcs 100% cotton bedding set Double Duvet Cover Set 220x240 Solid Twist Cotton King Size Bedding Set Quilt Cover Set",
   "5-30pcs Colorful Sealing Clips Moisture-Proof Fresh-Keeping Snack Bag Sealer Clamp for Plastic Bags Reusable Kitchen Accessory",
@@ -6331,7 +6330,8 @@
   "QCY MeloBuds N60 HT19 Wireless Bluetooth 6.0 Earphones 56dB Hybrid ANC LDAC Hi-Res Audio with Coaxial Dual Driver Earbuds 45Hrs",
   "Sandwich Cutter and Sealer Bear Shape Sandwich Mold Cutter Cartoon Bread Sandwich Shaper DIY Biscuit Cookie Cake Mould",
   "Xiaomi Air Fryer Essential 6L 1550W Hot Air Fryer 360 Degree Convection Adjustable Temperature and Timer Non Stick Basket Oil Free Healthy Cooking Auto Shut Off White",
-  "\u3010NEW\u3011Baseus 6-IN-1 GaN Phone Charger Universal Travel Adapter 45W/70W Retractable Cable 2AC Socket EU/UK/US Plug USB Charger"
+  "\u3010NEW\u3011Baseus 6-IN-1 GaN Phone Charger Universal Travel Adapter 45W/70W Retractable Cable 2AC Socket EU/UK/US Plug USB Charger",
+  "Brushless Wireless Jet Fan Turbo 110000rpm Air Blower For Car Cleaning With LED Light Digital Display Portable Outdoor BBQ Use"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
