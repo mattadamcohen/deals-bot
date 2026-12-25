@@ -249,7 +249,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-25": 14
+  "2026-12-25": 15
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -666,6 +666,7 @@
   "air fryer grill rack": "2026-12-22T05:01:42.520885+00:00",
   "air fryer oven": "2026-11-29T08:31:03.379247+00:00",
   "airaj multifunctional tool bags": "2026-12-12T06:01:02.490867+00:00",
+  "airless pump bottles pump": "2026-12-25T13:46:25.457262+00:00",
   "ajazz ak and ak": "2026-11-27T05:45:47.115749+00:00",
   "ajazz ak mechanical gaming": "2026-11-25T17:16:48.728349+00:00",
   "akko tac he magnetic": "2026-12-23T06:16:20.362028+00:00",
@@ -3259,7 +3260,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-25T13:30:57.493533+00:00",
+ "last_post_at": "2026-12-25T13:46:25.456836+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4743,14 +4744,6 @@
    "url": "https://s.click.aliexpress.com/e/_c4TbgIdG"
   },
   {
-   "id": "1005012339990865",
-   "not_before": "2026-12-25T13:30:00+00:00",
-   "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
-   "over_cap_ok": true,
-   "sid": "proven-1005012339990865-2026-12-25",
-   "store": "aliexpress"
-  },
-  {
    "id": "1005006140851565",
    "not_before": "2026-12-25T18:00:00+00:00",
    "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
@@ -6121,6 +6114,7 @@
   "ali-1005012308696033": "2026-12-19T08:16:58.652093+00:00",
   "ali-1005012326833838": "2026-12-12T09:45:56.736327+00:00",
   "ali-1005012328446845": "2026-12-14T20:31:13.751549+00:00",
+  "ali-1005012339990865": "2026-12-25T13:46:25.414902+00:00",
   "ali-1005012356700292": "2026-11-17T12:30:56.536813+00:00",
   "ali-1005012360000909": "2026-12-19T10:30:57.996051+00:00",
   "ali-1005012364396679": "2026-12-23T14:31:12.077426+00:00",
@@ -6327,9 +6321,9 @@
  "proven_day": "2026-12-25",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/power bank",
   "aliexpress/lint remover",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6341,17 +6335,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "tech",
   "kids",
   "other",
   "tech",
   "home",
-  "tech"
+  "tech",
+  "beauty"
  ],
  "recent_titles": [
-  "Xiaomi Air Fryer Essential 6L 1550W Hot Air Fryer 360 Degree Convection Adjustable Temperature and Timer Non Stick Basket Oil Free Healthy Cooking Auto Shut Off White",
   "\u3010NEW\u3011Baseus 6-IN-1 GaN Phone Charger Universal Travel Adapter 45W/70W Retractable Cable 2AC Socket EU/UK/US Plug USB Charger",
   "Brushless Wireless Jet Fan Turbo 110000rpm Air Blower For Car Cleaning With LED Light Digital Display Portable Outdoor BBQ Use",
   "Men's Autumn Long Sleeve Knit Pullover Solid Color Crewneck Warm Sweater Men Casual Loose Sweatshirt Street Sportswear",
@@ -6362,7 +6355,8 @@
   "Lightweight Solid-Color Backpacks, Outdoor Sports Backpacks, Casual Travel Bags, Student Schoolbags",
   "Baseus 45W Power Bank 10000mAh 20000mAh Built-In Dual USB-C Cable Fast Charging for iPhone 17 16 Pro Max Samsung S25 Xiaomi Poco",
   "Portable Pet Hair Remover Roller Reusable Lint Roller Mini Travel Size for Clothes Furniture Car Seat Cat Dog Hair Cleaning",
-  "Xiaomi Smart Camera C302 2K Wireless Security Camera 3MP 360 Degree Pan Tilt AI Human and Pet Tracking IR Night Vision Two Way Audio Privacy Mode WiFi 6 IP Camera"
+  "Xiaomi Smart Camera C302 2K Wireless Security Camera 3MP 360 Degree Pan Tilt AI Human and Pet Tracking IR Night Vision Two Way Audio Privacy Mode WiFi 6 IP Camera",
+  "15/30/50/100ML Airless Pump Bottles Pump Dispenser Refillable Cosmetic Cream Jar Vacuum Makeup Lotion Empty Containers Plastic"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
