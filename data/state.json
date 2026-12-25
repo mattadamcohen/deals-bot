@@ -2625,7 +2625,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 709,
+ "giveaway_last_count": 710,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3233,7 +3233,8 @@
   "5482804686",
   "390342733",
   "2094654372",
-  "9125441421"
+  "9125441421",
+  "8393384586"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -3356,7 +3357,7 @@
    "left": 2
   },
   "2026-12-25": {
-   "joined": 1,
+   "joined": 3,
    "left": 0
   }
  },
@@ -4774,14 +4775,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-25-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-25-11",
@@ -4827,6 +4820,14 @@
    "over_cap_ok": true,
    "sid": "proven-1005006140851565-2026-12-25",
    "store": "aliexpress"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-25-10",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -6742,7 +6743,7 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260137193,
+ "tg_offset": 260137195,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
