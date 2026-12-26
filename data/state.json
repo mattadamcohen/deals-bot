@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-26": 6
+  "2026-12-26": 7
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -672,6 +672,7 @@
   "aluminum alloy car safety": "2026-12-23T05:16:14.834210+00:00",
   "amazon essentials cotton flannel": "2026-12-13T16:49:41.077393+00:00",
   "american college style polo": "2026-12-25T18:01:21.016071+00:00",
+  "aneng digital multimeter professional": "2026-12-26T08:45:59.002687+00:00",
   "ankle socks": "2026-12-17T12:31:19.603258+00:00",
   "anne klein leather strap": "2026-12-18T11:31:07.813502+00:00",
   "anne klein resin bracelet": "2026-12-07T16:05:40.638662+00:00",
@@ -3271,7 +3272,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-26T08:15:54.003587+00:00",
+ "last_post_at": "2026-12-26T08:45:59.002351+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4782,14 +4783,6 @@
    "sid": "focus-brand-tech-2026-12-26-10",
    "store": "amazon_focus",
    "url": "focus"
-  },
-  {
-   "id": "1005008248169176",
-   "not_before": "2026-12-26T08:31:05.828208+00:00",
-   "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
-   "over_cap_ok": true,
-   "sid": "proven-1005008248169176-2026-12-26",
-   "store": "aliexpress"
   }
  ],
  "posted": {
@@ -5766,6 +5759,7 @@
   "ali-1005008248072598": "2026-12-22T05:01:42.465251+00:00",
   "ali-1005008248091532": "2026-12-19T07:31:39.030550+00:00",
   "ali-1005008248166146": "2026-12-11T14:31:08.972926+00:00",
+  "ali-1005008248169176": "2026-12-26T08:45:58.956075+00:00",
   "ali-1005008285607100": "2026-12-05T15:30:50.165268+00:00",
   "ali-1005008294996431": "2026-12-17T07:16:20.694764+00:00",
   "ali-1005008299487606": "2026-12-01T12:30:59.471051+00:00",
@@ -6301,7 +6295,7 @@
  "proven_day": "2026-12-26",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/cat toys",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -6315,17 +6309,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "kids",
   "tech",
   "home",
   "pets",
   "fashion",
   "kitchen",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "Projection Flashlight Early Education Puzzle Development Toy 80 Patterns Cartoon Projector Torch Baby Toy Children Enlightenment",
   "Electro Max 900W Carbon Tube Radiant Heater Oscillating Tower Warmer 450W/900W Fast Heat Stove Home Living Room Bedroom Foot Warmer Tip-Over Safe Winter Radiator",
   "USB 2.0 External Hard Drive Enclosure 2.5 inch SATA to USB2.0 UASP Clear Portable Hard Drive Case 2T HDD Tool-Free Transparent",
   "American College Style Polo Sweater with Blue White Red Stripes Collar 2026 Fashion Classic Colors for Stylish Look",
@@ -6336,7 +6329,8 @@
   "iLMH 1/2 PCS Cat Interactive Ball Toy Automatic Rolling Ball Faux Tail Rechargeable Smart Pet Electric Toy Pet Toy Imitate Mouse",
   "Men's Autumn Winter Stand Collar Knit Pullover Sweater Solid Color Half Zip Loose Fit Fashionable Knitting Top",
   "Stanley-style Stanley Insulated Tumbler Multi-Style Collection, 18/8 Stainless Steel Vacuum Travel Cup With Handle & Straw, BPA Free Drinkware",
-  "Men's Quarter Zip Up Sweaters Slim Fit Lightweight Mock Neck Pullover Casual Sweaters Half Turtleneck Knitted Outdoor Streetwear"
+  "Men's Quarter Zip Up Sweaters Slim Fit Lightweight Mock Neck Pullover Casual Sweaters Half Turtleneck Knitted Outdoor Streetwear",
+  "ANENG Digital Multimeter Professional Tester SZ303 AC/DC Voltage Resistance High Precision Professional Electrical Detection Too"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
