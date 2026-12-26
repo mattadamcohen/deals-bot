@@ -244,7 +244,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-26": 11
+  "2026-12-26": 12
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -696,6 +696,7 @@
   "banana holder stand keep": "2026-12-03T14:17:30.270925+00:00",
   "bange expandable backpack waterproof": "2026-12-20T07:06:00.477060+00:00",
   "bange lightweight laptop backpack": "2026-12-18T19:31:32.952219+00:00",
+  "bange new laptop sleeve": "2026-12-26T11:31:08.823870+00:00",
   "bange travel backpack men": "2026-12-24T13:16:57.164441+00:00",
   "barbie dreamhouse mattel": "2026-12-07T18:30:55.673291+00:00",
   "baseus a air car": "2026-12-24T14:15:58.637651+00:00",
@@ -3274,7 +3275,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-26T11:01:40.342663+00:00",
+ "last_post_at": "2026-12-26T11:31:08.823591+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4591,15 +4592,6 @@
    "sid": "pick-1222-B0H79CHW36",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B0H79CHW36?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
-   "id": "1005012736805304",
-   "not_before": "2026-12-26T11:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1223d-1005012736805304",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3MqQfx8"
   },
   {
    "alt": [],
@@ -6103,6 +6095,7 @@
   "ali-1005012650059522": "2026-11-28T18:02:08.532370+00:00",
   "ali-1005012655800023": "2026-11-21T14:30:53.629622+00:00",
   "ali-1005012736775484": "2026-11-18T10:31:15.994859+00:00",
+  "ali-1005012736805304": "2026-12-26T11:31:08.729677+00:00",
   "ali-1005012756822033": "2026-11-21T19:30:55.863912+00:00",
   "ali-1005012767820004": "2026-12-24T13:31:04.327173+00:00",
   "ali-1005012774641418": "2026-11-29T14:45:47.445824+00:00",
@@ -6283,10 +6276,10 @@
  "proven_day": "2026-12-26",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/adhesive hooks",
   "pick",
-  "aliexpress/ps5 accessories"
+  "aliexpress/ps5 accessories",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -6297,17 +6290,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "kitchen",
   "other",
   "other",
   "tech",
   "home",
   "fashion",
+  "tech",
   "tech"
  ],
  "recent_titles": [
-  "New Dumpling Squishy Theme Kids Birthday Party Decorations Cups Plates Napkins Flags Balloons Set Birthday Party Supplies Toy",
   "Smart Watch Sport Wristband Fitness Monitoring Track Heart Rate Call and Message Remind Men Smartwatch Woman 116 Plus Clock D13",
   "Nano Double sided Adhesive Tape Extra Strong Waterproof Transparent Traceless Tape Thickened Reusable Decorative Tape Home Tools",
   "iLMH 1/2 PCS Cat Interactive Ball Toy Automatic Rolling Ball Faux Tail Rechargeable Smart Pet Electric Toy Pet Toy Imitate Mouse",
@@ -6318,7 +6310,8 @@
   "Baseus BH1 Air Wireless Headphones Bluetooth 6.0 ENC Noise Cancellation Lightweight 90g Over Ear Headset 80H Earphone",
   "4Pcs Easy-Install Wall-Mounted Mop & Broom Holder - Strong Adhesive, No-Drill Storage Rack for Home Organization, Utility Hooks",
   "2026 Womens Print Hooded Sweatshirts Suit High Quality Hot Sales Outfits Clothing Fashion Casual Jogging Pants Sets",
-  "Clear PC Case for PS5 Controller Transparent Skin Cover Shockproof Protective Shell for Playstation 5 Gamepad Gaming Accessories"
+  "Clear PC Case for PS5 Controller Transparent Skin Cover Shockproof Protective Shell for Playstation 5 Gamepad Gaming Accessories",
+  "BANGE New 14-15.6 inch Laptop Sleeve Bag Notebook Cover Pouch for Xiaomi Air HP Dell Laptop Bag Tablet Case For Macbook HP DELL"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
