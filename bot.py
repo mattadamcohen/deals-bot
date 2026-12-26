@@ -2544,6 +2544,31 @@ def israel_now():
 PROVEN_SKIP = re.compile(r"dental|dentist|endo |curing lamp|ndfeb|magnet|christmas|xmas|halloween|compatible (for|with)|replacement|spare part", re.I)
 
 
+def proven_candidates(state, bought):
+    cfg = CONFIG.get("proven") or {}
+    cut = (now() - timedelta(days=cfg.get("repost_days", 12))).isoformat()
+    recent = {str(p.get("asin", "")).replace("ali-", "") for p in load_json(ROOT / "data" / "posts.json", [])
+              if (p.get("posted_at") or "") >= cut}
+    queued = {str(x.get("id")) for x in state.get("pick_queue", []) + CONFIG.get("scheduled_picks", [])}
+    bad = set(state.get("proven_bad", [])) | {str(x) for x in cfg.get("exclude", [])}
+    c = [(pid, b) for pid, b in bought.items()
+         if pid not in recent and pid not in queued and pid not in bad
+         and not PROVEN_SKIP.search(b["title"]) and not ALI_BLOCK.search(b["title"].lower())]
+    c.sort(key=lambda x: (x[1]["n"], x[1]["last"]), reverse=True)
+    return c
+
+
+def proven_next(state):
+    """A proven repost couldn't be posted (not in the affiliate program any more): queue the next one now."""
+    cands = proven_candidates(state, load_json(ROOT / "data" / "ali_bought.json", {}))
+    if cands:
+        pid, b = cands[0]
+        state.setdefault("pick_queue", []).append({
+            "store": "aliexpress", "id": pid, "sid": f"proven-{pid}-{israel_now().date().isoformat()}", "over_cap_ok": True,
+            "note_he": (CONFIG.get("proven") or {}).get("note_he", "🔥 נקנה ע״י חברי הערוץ"), "not_before": now().isoformat()})
+        log(f"proven: replaced with {pid}: {b['title'][:50]}")
+
+
 def proven_plan(state):
     """Matt, Dec 24: once a day, queue up to 3 AliExpress products our followers already bought (direct or
     indirect), each reposted at most every ~12 days, with a "bought by channel members" line."""
@@ -2583,13 +2608,7 @@ def proven_plan(state):
         log("proven: no orders found")
         return
     (ROOT / "data" / "ali_bought.json").write_text(json.dumps(bought, ensure_ascii=False, indent=0))
-    cut = (now() - timedelta(days=cfg.get("repost_days", 12))).isoformat()
-    recent = {str(p.get("asin", "")).replace("ali-", "") for p in load_json(ROOT / "data" / "posts.json", [])
-              if (p.get("posted_at") or "") >= cut}
-    queued = {str(x.get("id")) for x in state.get("pick_queue", []) + CONFIG.get("scheduled_picks", [])}
-    cands = [(pid, b) for pid, b in bought.items()
-             if pid not in recent and pid not in queued and not PROVEN_SKIP.search(b["title"]) and not ALI_BLOCK.search(b["title"].lower())]
-    cands.sort(key=lambda x: (x[1]["n"], x[1]["last"]), reverse=True)
+    cands = proven_candidates(state, bought)
     times = [t for t in cfg.get("times", ["10:30", "15:30", "20:00"])]
     added = 0
     for (pid, b), hm in zip(cands, times):
@@ -3381,6 +3400,9 @@ def main():
             state["pick_queue"].remove(pk)
             log(f"Matt's pick {pk.get('id')} dropped: {found}")
             if not pk.get("focus"):
+                if str(pk.get("sid", "")).startswith("proven-"):  # remember it and queue the next proven item instead
+                    state.setdefault("proven_bad", []).append(str(pk.get("id")))
+                    proven_next(state)
                 if not str(pk.get("sid", "")).startswith("proven-"):  # proven reposts just move on (Dec 25)
                     tg_owner(f"⚠️ Couldn't post your pick ({(pk.get('url') or pk.get('id') or '')[:80]}): {found}")
         else:
