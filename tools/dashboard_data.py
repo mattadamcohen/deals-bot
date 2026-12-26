@@ -64,15 +64,23 @@ try:
         t = start
         while t < end:
             t2 = min(t + dt.timedelta(days=7), end)
-            try:
-                r = a.call("aliexpress.affiliate.order.list", start_time=t.strftime("%Y-%m-%d %H:%M:%S"), end_time=t2.strftime("%Y-%m-%d %H:%M:%S"),
-                           status=stt, page_no=1, page_size=50,
-                           fields="order_id,paid_time,paid_amount,estimated_paid_commission,product_title,order_status")
-                res = (r or {}).get("result") or r or {}
-                for o in ((res.get("orders") or {}).get("order")) or []:
-                    rows[o["order_id"]] = o
-            except Exception:
-                pass
+            page = 1
+            for attempt in range(6):  # retries a failed call (a partial fetch once dropped 16 orders, Dec 26) and pages past 50
+                try:
+                    r = a.call("aliexpress.affiliate.order.list", start_time=t.strftime("%Y-%m-%d %H:%M:%S"), end_time=t2.strftime("%Y-%m-%d %H:%M:%S"),
+                               status=stt, page_no=page, page_size=50,
+                               fields="order_id,paid_time,paid_amount,estimated_paid_commission,product_title,order_status")
+                    res = (r or {}).get("result") or r or {}
+                    got = ((res.get("orders") or {}).get("order")) or []
+                    for o in got:
+                        rows[o["order_id"]] = o
+                    if len(got) < 50:
+                        break
+                    page += 1
+                except Exception as e:
+                    if "empty" in str(e).lower() or "no result" in str(e).lower():
+                        break
+                    time.sleep(3)
             t = t2
             time.sleep(1.2)
 except Exception as e:
