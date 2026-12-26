@@ -244,7 +244,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-26": 16
+  "2026-12-26": 17
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -874,6 +874,7 @@
   "controller gaming accessories for": "2026-11-24T08:30:48.600340+00:00",
   "converse standard fit core": "2026-12-20T17:34:23.546203+00:00",
   "coofandy t shirt short": "2026-11-23T10:15:55.012446+00:00",
+  "coospo hw hrm sensor": "2026-12-26T14:31:03.561174+00:00",
   "cotton bedding set double": "2026-12-24T16:31:22.772536+00:00",
   "cotton king cotton oxford": "2026-12-09T07:46:02.040271+00:00",
   "creative meowl omg cute": "2026-11-24T16:15:57.235868+00:00",
@@ -3278,7 +3279,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-26T14:01:13.720856+00:00",
+ "last_post_at": "2026-12-26T14:31:03.560812+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4598,15 +4599,6 @@
   },
   {
    "alt": [],
-   "id": "1005009761818737",
-   "not_before": "2026-12-26T14:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1223d-1005009761818737",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3rD8yaW"
-  },
-  {
-   "alt": [],
    "id": "1005008379086825",
    "not_before": "2026-12-26T17:30:00+00:00",
    "over_cap_ok": true,
@@ -5843,6 +5835,7 @@
   "ali-1005009738214436": "2026-12-06T14:19:43.721383+00:00",
   "ali-1005009738330168": "2026-11-28T15:34:18.586323+00:00",
   "ali-1005009759780480": "2026-11-25T05:45:58.722928+00:00",
+  "ali-1005009761818737": "2026-12-26T14:31:03.427544+00:00",
   "ali-1005009802745608": "2026-12-03T17:05:38.184136+00:00",
   "ali-1005009804837536": "2026-12-04T10:01:01.307843+00:00",
   "ali-1005009806700014": "2026-12-25T08:46:49.455057+00:00",
@@ -6275,7 +6268,7 @@
  "proven_day": "2026-12-26",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/hiking backpack lightweight",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -6289,17 +6282,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "tech",
   "tech",
   "sport",
   "fashion",
   "other",
-  "kids"
+  "kids",
+  "tech"
  ],
  "recent_titles": [
-  "Stanley-style Stanley Insulated Tumbler Multi-Style Collection, 18/8 Stainless Steel Vacuum Travel Cup With Handle & Straw, BPA Free Drinkware",
   "Men's Quarter Zip Up Sweaters Slim Fit Lightweight Mock Neck Pullover Casual Sweaters Half Turtleneck Knitted Outdoor Streetwear",
   "ANENG Digital Multimeter Professional Tester SZ303 AC/DC Voltage Resistance High Precision Professional Electrical Detection Too",
   "Baseus BH1 Air Wireless Headphones Bluetooth 6.0 ENC Noise Cancellation Lightweight 90g Over Ear Headset 80H Earphone",
@@ -6310,7 +6302,8 @@
   "Colorful Aluminum Alloy D Carabiner Spring Snap Clip Water Bottle Hook Keychain Backpack Buckle Outdoor Camping Hiking Climbing",
   "Men's Lightweight Knitted Shoes Comfortable All Day Long Have Excellent Fit Walking Shoes Suitable for Daily Wear Hiking Shoes",
   "Lenovo N3 Massage Device with Deep Muscle Relief, LED Touch Screen, Portable Design for Exercise and Relaxation, Relieve Sorenes",
-  "RC Bumper Cars 2-Pack,2.4G Kids Battle Cars with Water Spray LED Lights and Music, Dual Player Racing Toy Gifts for Kids"
+  "RC Bumper Cars 2-Pack,2.4G Kids Battle Cars with Water Spray LED Lights and Music, Dual Player Racing Toy Gifts for Kids",
+  "COOSPO HW9 HRM Sensor Armband Heart Rate Monitor with HR Zones/Calories for Fitness Running BLE5.0 ANT+ for Peloton,Zwift,Wahoo"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
