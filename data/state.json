@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-26": 7
+  "2026-12-26": 8
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -703,6 +703,7 @@
   "baseus a air car": "2026-12-24T14:15:58.637651+00:00",
   "baseus bass bs lite": "2026-12-01T16:01:08.835956+00:00",
   "baseus bass ep ultra": "2026-11-23T10:31:23.565832+00:00",
+  "baseus bh air wireless": "2026-12-26T09:01:22.699473+00:00",
   "baseus car jump starter": "2026-12-18T16:46:06.281646+00:00",
   "baseus enerfill w usb": "2026-12-13T17:18:41.534383+00:00",
   "baseus ep pro anc": "2026-11-29T10:47:21.722659+00:00",
@@ -1802,7 +1803,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-11-11",
   "focus-men-s-brand-fashion-2026-12-11-12",
   "focus-men-s-brand-fashion-2026-12-11-18",
   "focus-men-s-brand-fashion-2026-12-11-21",
@@ -1861,7 +1861,8 @@
   "focus-men-s-brand-fashion-2026-12-25-11",
   "focus-men-s-brand-fashion-2026-12-25-12",
   "focus-men-s-brand-fashion-2026-12-25-18",
-  "focus-men-s-brand-fashion-2026-12-25-21"
+  "focus-men-s-brand-fashion-2026-12-25-21",
+  "focus-men-s-brand-fashion-2026-12-26-11"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3272,7 +3273,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-26T08:45:59.002351+00:00",
+ "last_post_at": "2026-12-26T09:01:22.699201+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4592,15 +4593,6 @@
   },
   {
    "alt": [],
-   "id": "1005010724626605",
-   "not_before": "2026-12-26T09:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1223d-1005010724626605",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3Iekpjc"
-  },
-  {
-   "alt": [],
    "id": "1005012736805304",
    "not_before": "2026-12-26T11:30:00+00:00",
    "over_cap_ok": true,
@@ -4737,14 +4729,6 @@
    "url": "https://s.click.aliexpress.com/e/_c3tERYlc"
   },
   {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-25-22",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "id": "1005012594224622",
    "not_before": "2026-12-26T13:30:00+00:00",
    "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
@@ -4762,9 +4746,9 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-26-8",
+   "sid": "focus-2026-12-26-11",
    "store": "amazon_focus",
    "url": "focus"
   },
@@ -4772,15 +4756,23 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-26-9",
+   "sid": "focus-brand-fashion-2026-12-26-11",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "Men's brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-26-10",
+   "sid": "focus-men-s-brand-fashion-2026-12-26-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-26-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5987,6 +5979,7 @@
   "ali-1005010706584898": "2026-11-25T08:46:11.841160+00:00",
   "ali-1005010706887346": "2026-11-25T08:30:53.339330+00:00",
   "ali-1005010724501614": "2026-11-24T16:01:32.465190+00:00",
+  "ali-1005010724626605": "2026-12-26T09:01:22.634404+00:00",
   "ali-1005010729128979": "2026-11-19T13:30:59.486337+00:00",
   "ali-1005010729788746": "2026-12-03T10:01:14.181880+00:00",
   "ali-1005010739277474": "2026-12-15T11:20:35.115587+00:00",
@@ -6309,17 +6302,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kids",
   "tech",
   "home",
   "pets",
   "fashion",
   "kitchen",
   "other",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "Electro Max 900W Carbon Tube Radiant Heater Oscillating Tower Warmer 450W/900W Fast Heat Stove Home Living Room Bedroom Foot Warmer Tip-Over Safe Winter Radiator",
   "USB 2.0 External Hard Drive Enclosure 2.5 inch SATA to USB2.0 UASP Clear Portable Hard Drive Case 2T HDD Tool-Free Transparent",
   "American College Style Polo Sweater with Blue White Red Stripes Collar 2026 Fashion Classic Colors for Stylish Look",
   "360\u00b0 Rotating Makeup Organizer - 1pc Plastic Cosmetic Storage with 5 Compartments - Multi-Functional Holder for Brushes",
@@ -6330,7 +6322,8 @@
   "Men's Autumn Winter Stand Collar Knit Pullover Sweater Solid Color Half Zip Loose Fit Fashionable Knitting Top",
   "Stanley-style Stanley Insulated Tumbler Multi-Style Collection, 18/8 Stainless Steel Vacuum Travel Cup With Handle & Straw, BPA Free Drinkware",
   "Men's Quarter Zip Up Sweaters Slim Fit Lightweight Mock Neck Pullover Casual Sweaters Half Turtleneck Knitted Outdoor Streetwear",
-  "ANENG Digital Multimeter Professional Tester SZ303 AC/DC Voltage Resistance High Precision Professional Electrical Detection Too"
+  "ANENG Digital Multimeter Professional Tester SZ303 AC/DC Voltage Resistance High Precision Professional Electrical Detection Too",
+  "Baseus BH1 Air Wireless Headphones Bluetooth 6.0 ENC Noise Cancellation Lightweight 90g Over Ear Headset 80H Earphone"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
