@@ -5,6 +5,7 @@
   "backpack": "2026-12-24T13:16:50.333239+00:00",
   "camping cookware set": "2026-12-25T14:46:50.418909+00:00",
   "car seat gap organizer": "2026-12-24T05:31:15.424184+00:00",
+  "cat toys": "2026-12-26T06:46:27.570139+00:00",
   "drawer organizer": "2026-12-23T18:46:38.957250+00:00",
   "external ssd": "2026-12-25T17:15:58.426727+00:00",
   "fridge organizer": "2026-12-23T11:46:04.500228+00:00",
@@ -21,7 +22,6 @@
   "kids toys": "2026-12-22T09:01:15.531720+00:00",
   "kitchen gadgets": "2026-12-22T09:46:09.303167+00:00",
   "lint remover": "2026-12-25T13:16:42.459598+00:00",
-  "magsafe stand": "2026-12-22T06:30:58.629980+00:00",
   "makeup organizer": "2026-12-25T19:42:32.689418+00:00",
   "mini projector": "2026-12-22T08:19:51.632441+00:00",
   "minimalist watch": "2026-12-22T20:50:32.138421+00:00",
@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-26": 2
+  "2026-12-26": 3
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1092,6 +1092,7 @@
   "hydrojug traveler water bottle": "2026-12-04T14:05:41.156759+00:00",
   "hyperx cloud ii wired": "2026-12-17T06:19:39.500696+00:00",
   "ikape carrying bag": "2026-11-23T15:15:56.037110+00:00",
+  "ilmh cat interactive ball": "2026-12-26T06:46:30.156140+00:00",
   "imarku magnetic knife holder": "2026-12-14T05:31:21.222348+00:00",
   "imarku magnetic knife strip": "2026-12-22T06:16:17.444323+00:00",
   "imarku non stick frying": "2026-12-15T16:47:16.079370+00:00",
@@ -3267,7 +3268,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-26T06:01:22.354100+00:00",
+ "last_post_at": "2026-12-26T06:46:30.155943+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5894,6 +5895,7 @@
   "ali-1005009664647315": "2026-12-09T12:30:56.279234+00:00",
   "ali-1005009695929288": "2026-12-22T19:31:16.754125+00:00",
   "ali-1005009695960250": "2026-12-12T10:46:17.881587+00:00",
+  "ali-1005009695992185": "2026-12-26T06:46:30.132744+00:00",
   "ali-1005009738214436": "2026-12-06T14:19:43.721383+00:00",
   "ali-1005009738330168": "2026-11-28T15:34:18.586323+00:00",
   "ali-1005009759780480": "2026-11-25T05:45:58.722928+00:00",
@@ -6318,10 +6320,10 @@
  "proven_day": "2026-12-26",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/makeup organizer",
   "aliexpress/squishy set",
   "aliexpress/smart watch",
-  "aliexpress/waterproof sealing tape"
+  "aliexpress/waterproof sealing tape",
+  "aliexpress/cat toys"
  ],
  "recent_groups": [
   "videogames",
@@ -6332,17 +6334,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "other",
   "tech",
   "fashion",
   "home",
   "kids",
   "tech",
-  "home"
+  "home",
+  "pets"
  ],
  "recent_titles": [
-  "15/30/50/100ML Airless Pump Bottles Pump Dispenser Refillable Cosmetic Cream Jar Vacuum Makeup Lotion Empty Containers Plastic",
   "TORRAS 60W GaN Fast Charger Digital Display Dual Port Quick Charge Adapter For IPhone 18 Pro Max IPad Smart Phone AVS Certified",
   "Tiartisan Outdoor Titanium Lightweight Portable Tea Coffee Cup Folding Handle Camping Water Mug for Hiking Travelling",
   "Men's Winter Fleece Thicken Lightweight Business Straight Leg Jeans Solid Color Versatile Slight Elastic Long Pants",
@@ -6353,7 +6354,8 @@
   "360\u00b0 Rotating Makeup Organizer - 1pc Plastic Cosmetic Storage with 5 Compartments - Multi-Functional Holder for Brushes",
   "New Dumpling Squishy Theme Kids Birthday Party Decorations Cups Plates Napkins Flags Balloons Set Birthday Party Supplies Toy",
   "Smart Watch Sport Wristband Fitness Monitoring Track Heart Rate Call and Message Remind Men Smartwatch Woman 116 Plus Clock D13",
-  "Nano Double sided Adhesive Tape Extra Strong Waterproof Transparent Traceless Tape Thickened Reusable Decorative Tape Home Tools"
+  "Nano Double sided Adhesive Tape Extra Strong Waterproof Transparent Traceless Tape Thickened Reusable Decorative Tape Home Tools",
+  "iLMH 1/2 PCS Cat Interactive Ball Toy Automatic Rolling Ball Faux Tail Rechargeable Smart Pet Electric Toy Pet Toy Imitate Mouse"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
