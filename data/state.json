@@ -244,7 +244,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-26": 13
+  "2026-12-26": 14
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1219,6 +1219,7 @@
   "levi's superlow loose jeans": "2026-12-10T15:01:33.476172+00:00",
   "lifewit clothes storage bins": "2026-11-29T14:06:02.043638+00:00",
   "lige smart watch women": "2026-12-01T13:31:02.599524+00:00",
+  "lightweight knitted shoes comfortable": "2026-12-26T12:46:00.118779+00:00",
   "lightweight solid-color backpacks": "2026-12-25T12:01:04.447042+00:00",
   "lint catcher for washing": "2026-12-11T16:02:08.846674+00:00",
   "lisen retractable car charger": "2026-11-26T11:01:02.608207+00:00",
@@ -3276,7 +3277,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-26T12:06:26.947161+00:00",
+ "last_post_at": "2026-12-26T12:46:00.118352+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4688,15 +4689,6 @@
   },
   {
    "alt": [],
-   "id": "1005008858702687",
-   "not_before": "2026-12-26T12:45:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1225-1005008858702687",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c2z4sU4E"
-  },
-  {
-   "alt": [],
    "id": "1005007315203918",
    "not_before": "2026-12-26T15:15:00+00:00",
    "over_cap_ok": true,
@@ -4752,6 +4744,23 @@
    "sid": "focus-brand-fashion-2026-12-26-14",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "1005012891602183",
+   "not_before": "2026-12-26T14:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1226-1005012891602183",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3UX4kwI"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-26-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -5770,6 +5779,7 @@
   "ali-1005008830665735": "2026-12-24T05:31:18.982612+00:00",
   "ali-1005008830778035": "2026-12-13T07:05:41.184203+00:00",
   "ali-1005008832760144": "2026-12-24T19:01:21.636438+00:00",
+  "ali-1005008858702687": "2026-12-26T12:46:00.085761+00:00",
   "ali-1005008870372901": "2026-11-29T10:47:21.686468+00:00",
   "ali-1005008892761342": "2026-11-27T13:16:22.689394+00:00",
   "ali-1005008893241017": "2026-11-25T06:45:51.385556+00:00",
@@ -6270,10 +6280,10 @@
  "proven_day": "2026-12-26",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/ps5 accessories",
   "pick",
-  "aliexpress/hiking backpack lightweight"
+  "aliexpress/hiking backpack lightweight",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -6285,16 +6295,15 @@
  ],
  "recent_themes": [
   "other",
-  "other",
   "tech",
   "home",
   "fashion",
   "tech",
   "tech",
-  "sport"
+  "sport",
+  "fashion"
  ],
  "recent_titles": [
-  "Nano Double sided Adhesive Tape Extra Strong Waterproof Transparent Traceless Tape Thickened Reusable Decorative Tape Home Tools",
   "iLMH 1/2 PCS Cat Interactive Ball Toy Automatic Rolling Ball Faux Tail Rechargeable Smart Pet Electric Toy Pet Toy Imitate Mouse",
   "Men's Autumn Winter Stand Collar Knit Pullover Sweater Solid Color Half Zip Loose Fit Fashionable Knitting Top",
   "Stanley-style Stanley Insulated Tumbler Multi-Style Collection, 18/8 Stainless Steel Vacuum Travel Cup With Handle & Straw, BPA Free Drinkware",
@@ -6305,7 +6314,8 @@
   "2026 Womens Print Hooded Sweatshirts Suit High Quality Hot Sales Outfits Clothing Fashion Casual Jogging Pants Sets",
   "Clear PC Case for PS5 Controller Transparent Skin Cover Shockproof Protective Shell for Playstation 5 Gamepad Gaming Accessories",
   "BANGE New 14-15.6 inch Laptop Sleeve Bag Notebook Cover Pouch for Xiaomi Air HP Dell Laptop Bag Tablet Case For Macbook HP DELL",
-  "Colorful Aluminum Alloy D Carabiner Spring Snap Clip Water Bottle Hook Keychain Backpack Buckle Outdoor Camping Hiking Climbing"
+  "Colorful Aluminum Alloy D Carabiner Spring Snap Clip Water Bottle Hook Keychain Backpack Buckle Outdoor Camping Hiking Climbing",
+  "Men's Lightweight Knitted Shoes Comfortable All Day Long Have Excellent Fit Walking Shoes Suitable for Daily Wear Hiking Shoes"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6617,6 +6627,7 @@
   "pick-1225-1005007798972684",
   "pick-1225-1005008858702687",
   "pick-1225-1005011793420658",
+  "pick-1226-1005012891602183",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
