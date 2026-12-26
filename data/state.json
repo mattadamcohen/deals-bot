@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-26": 5
+  "2026-12-26": 6
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1452,6 +1452,7 @@
   "qcy melobuds n ht": "2026-12-25T05:16:33.183997+00:00",
   "qcy t anc active": "2026-12-20T11:46:12.722724+00:00",
   "qoovi magnetic car phone": "2026-12-14T08:30:54.972746+00:00",
+  "quarter zip up sweaters": "2026-12-26T08:15:54.004032+00:00",
   "quartz watch luxury women": "2026-11-23T13:01:33.084305+00:00",
   "queen size sheet set": "2026-11-26T17:05:06.681739+00:00",
   "r s retro handheld": "2026-12-23T16:46:10.799056+00:00",
@@ -3270,7 +3271,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-26T07:46:03.993457+00:00",
+ "last_post_at": "2026-12-26T08:15:54.003587+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4700,15 +4701,6 @@
   },
   {
    "alt": [],
-   "id": "1005007798972684",
-   "not_before": "2026-12-26T08:15:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1225-1005007798972684",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c4aKrq4w"
-  },
-  {
-   "alt": [],
    "id": "1005011793420658",
    "not_before": "2026-12-26T10:15:00+00:00",
    "over_cap_ok": true,
@@ -4742,14 +4734,6 @@
    "sid": "pick-1225-1005007609780959",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c3tERYlc"
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-25-21",
-   "store": "amazon_focus",
-   "url": "focus"
   },
   {
    "focus": true,
@@ -4796,6 +4780,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-26-9",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-26-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5730,6 +5722,7 @@
   "ali-1005007781344048": "2026-11-28T20:19:41.780433+00:00",
   "ali-1005007791605630": "2026-12-02T11:45:54.285164+00:00",
   "ali-1005007792098176": "2026-12-06T05:01:48.200210+00:00",
+  "ali-1005007798972684": "2026-12-26T08:15:53.960190+00:00",
   "ali-1005007805425983": "2026-12-06T11:01:41.514880+00:00",
   "ali-1005007805516838": "2026-11-19T15:31:12.173190+00:00",
   "ali-1005007805563822": "2026-11-18T16:01:31.926969+00:00",
@@ -6305,8 +6298,8 @@
  "proven_day": "2026-12-26",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/waterproof sealing tape",
   "aliexpress/cat toys",
+  "pick",
   "pick",
   "pick"
  ],
@@ -6319,17 +6312,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "kids",
   "tech",
   "home",
   "pets",
   "fashion",
-  "kitchen"
+  "kitchen",
+  "other"
  ],
  "recent_titles": [
-  "Men's Winter Fleece Thicken Lightweight Business Straight Leg Jeans Solid Color Versatile Slight Elastic Long Pants",
   "Projection Flashlight Early Education Puzzle Development Toy 80 Patterns Cartoon Projector Torch Baby Toy Children Enlightenment",
   "Electro Max 900W Carbon Tube Radiant Heater Oscillating Tower Warmer 450W/900W Fast Heat Stove Home Living Room Bedroom Foot Warmer Tip-Over Safe Winter Radiator",
   "USB 2.0 External Hard Drive Enclosure 2.5 inch SATA to USB2.0 UASP Clear Portable Hard Drive Case 2T HDD Tool-Free Transparent",
@@ -6340,7 +6332,8 @@
   "Nano Double sided Adhesive Tape Extra Strong Waterproof Transparent Traceless Tape Thickened Reusable Decorative Tape Home Tools",
   "iLMH 1/2 PCS Cat Interactive Ball Toy Automatic Rolling Ball Faux Tail Rechargeable Smart Pet Electric Toy Pet Toy Imitate Mouse",
   "Men's Autumn Winter Stand Collar Knit Pullover Sweater Solid Color Half Zip Loose Fit Fashionable Knitting Top",
-  "Stanley-style Stanley Insulated Tumbler Multi-Style Collection, 18/8 Stainless Steel Vacuum Travel Cup With Handle & Straw, BPA Free Drinkware"
+  "Stanley-style Stanley Insulated Tumbler Multi-Style Collection, 18/8 Stainless Steel Vacuum Travel Cup With Handle & Straw, BPA Free Drinkware",
+  "Men's Quarter Zip Up Sweaters Slim Fit Lightweight Mock Neck Pullover Casual Sweaters Half Turtleneck Knitted Outdoor Streetwear"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
