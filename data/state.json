@@ -244,7 +244,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-26": 21
+  "2026-12-26": 22
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1308,6 +1308,7 @@
   "multi-joint movable action figure": "2026-12-21T12:31:16.778891+00:00",
   "multifunction wireless charger stand": "2026-12-15T11:20:35.286771+00:00",
   "multifunctional digital travel packing": "2026-12-13T11:30:57.100642+00:00",
+  "multifunctional electrician test screwdriver": "2026-12-26T18:01:19.346193+00:00",
   "n m gears inch": "2026-11-23T09:05:43.844086+00:00",
   "nano double sided adhesive": "2026-12-26T06:01:22.354258+00:00",
   "natural rattan bread proofing": "2026-12-22T09:46:15.324540+00:00",
@@ -3284,7 +3285,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-26T17:31:08.095947+00:00",
+ "last_post_at": "2026-12-26T18:01:19.345753+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4680,30 +4681,6 @@
    "url": "https://s.click.aliexpress.com/e/_c3tERYlc"
   },
   {
-   "id": "1005006861212030",
-   "not_before": "2026-12-26T18:00:00+00:00",
-   "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
-   "over_cap_ok": true,
-   "sid": "proven-1005006861212030-2026-12-26",
-   "store": "aliexpress"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-26-17",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-26-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
@@ -4716,6 +4693,22 @@
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-26-19",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-26-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-26-20",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5503,6 +5496,7 @@
   "ali-1005006860959251": "2026-11-24T06:45:46.165980+00:00",
   "ali-1005006860965680": "2026-12-09T14:31:03.877265+00:00",
   "ali-1005006861178072": "2026-12-20T12:31:09.267148+00:00",
+  "ali-1005006861212030": "2026-12-26T18:01:19.322159+00:00",
   "ali-1005006863722805": "2026-11-30T05:46:04.415075+00:00",
   "ali-1005006863785746": "2026-12-10T19:01:33.307611+00:00",
   "ali-1005006863788773": "2026-11-30T15:30:56.833506+00:00",
@@ -6258,17 +6252,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "kids",
   "tech",
   "fashion",
   "home",
   "tech",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "2026 Womens Print Hooded Sweatshirts Suit High Quality Hot Sales Outfits Clothing Fashion Casual Jogging Pants Sets",
   "Clear PC Case for PS5 Controller Transparent Skin Cover Shockproof Protective Shell for Playstation 5 Gamepad Gaming Accessories",
   "BANGE New 14-15.6 inch Laptop Sleeve Bag Notebook Cover Pouch for Xiaomi Air HP Dell Laptop Bag Tablet Case For Macbook HP DELL",
   "Colorful Aluminum Alloy D Carabiner Spring Snap Clip Water Bottle Hook Keychain Backpack Buckle Outdoor Camping Hiking Climbing",
@@ -6279,7 +6272,8 @@
   "Summer Brand Men's Fit Straight Lightweight Cotton Stretch Jeans Business Casual High Waist Thin Light Grey Jeans mens pants",
   "Buzz Lightyear-style Cartoon Buzz Lightyear Dinner Plate High Temperature Resistance Easy To Clean Thicken Three-dimensional Patch Cute Household Use",
   "Shoe Dryer Portable Electric Shoe and Boot Dryer 180\u00b0 Folding Design Smart Display for Shoes Gloves Hats Socks Ski Boots",
-  "Lenovo LS105 Gaming Wireless Headphone with Mic 30H Over-Ear Headphones Bluetooth 6.0 Foldable HIFI Sound Sport Earphones Choice"
+  "Lenovo LS105 Gaming Wireless Headphone with Mic 30H Over-Ear Headphones Bluetooth 6.0 Foldable HIFI Sound Sport Earphones Choice",
+  "Multifunctional Electrician Test Screwdriver AC Non-contact Induction Test Pen Voltage Tester 70-600V Red Green Induction Lights"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
