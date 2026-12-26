@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-26": 3
+  "2026-12-26": 4
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -686,6 +686,7 @@
   "attack shark l pro": "2026-12-14T06:01:04.795649+00:00",
   "attack shark x tri-mode": "2026-12-21T10:18:24.978048+00:00",
   "autumn long sleeve knit": "2026-12-25T09:01:18.879552+00:00",
+  "autumn winter stand collar": "2026-12-26T07:31:11.991991+00:00",
   "away toy story carry-on": "2026-12-05T17:01:05.982118+00:00",
   "baby cloth book toy": "2026-12-11T13:46:47.617063+00:00",
   "baby noise machine portable": "2026-12-19T09:16:05.990037+00:00",
@@ -3268,7 +3269,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-26T06:46:30.155943+00:00",
+ "last_post_at": "2026-12-26T07:31:11.991583+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4588,15 +4589,6 @@
   },
   {
    "alt": [],
-   "id": "1005013739350222",
-   "not_before": "2026-12-26T07:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1223-1005013739350222",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c4b7XA4E"
-  },
-  {
-   "alt": [],
    "id": "1005010724626605",
    "not_before": "2026-12-26T09:00:00+00:00",
    "over_cap_ok": true,
@@ -4762,14 +4754,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-25-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-25-21",
@@ -4813,6 +4797,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-26-8",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-26-9",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -6267,6 +6259,7 @@
   "ali-1005013580073078": "2026-12-03T18:30:58.788428+00:00",
   "ali-1005013636077923": "2026-12-24T15:01:18.229899+00:00",
   "ali-1005013668472481": "2026-12-08T11:30:59.931622+00:00",
+  "ali-1005013739350222": "2026-12-26T07:31:11.822304+00:00",
   "ali-1005013826985744": "2026-12-23T16:01:22.308510+00:00",
   "ali-32815404045": "2026-12-16T07:15:52.549113+00:00",
   "ali-32822174868": "2026-12-05T18:16:00.574364+00:00",
@@ -6320,10 +6313,10 @@
  "proven_day": "2026-12-26",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/squishy set",
   "aliexpress/smart watch",
   "aliexpress/waterproof sealing tape",
-  "aliexpress/cat toys"
+  "aliexpress/cat toys",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -6334,17 +6327,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "fashion",
   "home",
   "kids",
   "tech",
   "home",
-  "pets"
+  "pets",
+  "fashion"
  ],
  "recent_titles": [
-  "TORRAS 60W GaN Fast Charger Digital Display Dual Port Quick Charge Adapter For IPhone 18 Pro Max IPad Smart Phone AVS Certified",
   "Tiartisan Outdoor Titanium Lightweight Portable Tea Coffee Cup Folding Handle Camping Water Mug for Hiking Travelling",
   "Men's Winter Fleece Thicken Lightweight Business Straight Leg Jeans Solid Color Versatile Slight Elastic Long Pants",
   "Projection Flashlight Early Education Puzzle Development Toy 80 Patterns Cartoon Projector Torch Baby Toy Children Enlightenment",
@@ -6355,7 +6347,8 @@
   "New Dumpling Squishy Theme Kids Birthday Party Decorations Cups Plates Napkins Flags Balloons Set Birthday Party Supplies Toy",
   "Smart Watch Sport Wristband Fitness Monitoring Track Heart Rate Call and Message Remind Men Smartwatch Woman 116 Plus Clock D13",
   "Nano Double sided Adhesive Tape Extra Strong Waterproof Transparent Traceless Tape Thickened Reusable Decorative Tape Home Tools",
-  "iLMH 1/2 PCS Cat Interactive Ball Toy Automatic Rolling Ball Faux Tail Rechargeable Smart Pet Electric Toy Pet Toy Imitate Mouse"
+  "iLMH 1/2 PCS Cat Interactive Ball Toy Automatic Rolling Ball Faux Tail Rechargeable Smart Pet Electric Toy Pet Toy Imitate Mouse",
+  "Men's Autumn Winter Stand Collar Knit Pullover Sweater Solid Color Half Zip Loose Fit Fashionable Knitting Top"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
