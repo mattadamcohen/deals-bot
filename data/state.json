@@ -1,6 +1,7 @@
 {
  "ali_query_used": {
   "Sonoff": "2026-12-24T09:46:07.961648+00:00",
+  "adhesive hooks": "2026-12-26T10:02:02.112723+00:00",
   "automatic pet feeder": "2026-12-22T15:46:31.555697+00:00",
   "backpack": "2026-12-24T13:16:50.333239+00:00",
   "camping cookware set": "2026-12-25T14:46:50.418909+00:00",
@@ -19,16 +20,12 @@
   "kids night light": "2026-12-25T15:46:09.117646+00:00",
   "kids school backpack": "2026-12-22T20:16:34.415194+00:00",
   "kids science experiment kit": "2026-12-22T14:46:09.903348+00:00",
-  "kids toys": "2026-12-22T09:01:15.531720+00:00",
-  "kitchen gadgets": "2026-12-22T09:46:09.303167+00:00",
   "lint remover": "2026-12-25T13:16:42.459598+00:00",
   "makeup organizer": "2026-12-25T19:42:32.689418+00:00",
-  "mini projector": "2026-12-22T08:19:51.632441+00:00",
   "minimalist watch": "2026-12-22T20:50:32.138421+00:00",
   "phone holder car": "2026-12-22T16:46:51.966654+00:00",
   "portable fan": "2026-12-25T08:46:45.511015+00:00",
   "power bank": "2026-12-25T12:31:37.039380+00:00",
-  "rc wall climbing car": "2026-12-22T07:16:37.479845+00:00",
   "retro handheld game console": "2026-12-23T16:46:05.783619+00:00",
   "smart watch": "2026-12-26T05:16:14.238642+00:00",
   "squishy set": "2026-12-25T20:31:13.153088+00:00",
@@ -246,7 +243,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-26": 8
+  "2026-12-26": 9
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -939,6 +936,7 @@
   "dust proof cover for": "2026-12-13T15:15:51.325011+00:00",
   "eadem tinted lip balm": "2026-12-17T05:36:20.317808+00:00",
   "ear and nose hair": "2026-11-26T12:04:31.996575+00:00",
+  "easy-install wall-mounted mop broom": "2026-12-26T10:02:09.084584+00:00",
   "edifier g ii bluetooth": "2026-12-09T19:31:34.851937+00:00",
   "edifier mg computer sound": "2026-12-10T05:16:11.017541+00:00",
   "electop mbps ethernet adapter": "2026-12-12T11:17:47.411187+00:00",
@@ -1803,7 +1801,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-11-12",
   "focus-men-s-brand-fashion-2026-12-11-18",
   "focus-men-s-brand-fashion-2026-12-11-21",
   "focus-men-s-brand-fashion-2026-12-12-11",
@@ -1862,7 +1859,8 @@
   "focus-men-s-brand-fashion-2026-12-25-12",
   "focus-men-s-brand-fashion-2026-12-25-18",
   "focus-men-s-brand-fashion-2026-12-25-21",
-  "focus-men-s-brand-fashion-2026-12-26-11"
+  "focus-men-s-brand-fashion-2026-12-26-11",
+  "focus-men-s-brand-fashion-2026-12-26-12"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3273,7 +3271,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-26T09:01:22.699201+00:00",
+ "last_post_at": "2026-12-26T10:02:09.084320+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4746,22 +4744,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-26-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-26-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-26-11",
@@ -4773,6 +4755,22 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-26-10",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-26-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-26-12",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5563,6 +5561,7 @@
   "ali-1005006863722805": "2026-11-30T05:46:04.415075+00:00",
   "ali-1005006863785746": "2026-12-10T19:01:33.307611+00:00",
   "ali-1005006863788773": "2026-11-30T15:30:56.833506+00:00",
+  "ali-1005006863888127": "2026-12-26T10:02:09.012772+00:00",
   "ali-1005006863903100": "2026-11-16T08:01:44.254640+00:00",
   "ali-1005006904438915": "2026-11-18T08:31:39.200481+00:00",
   "ali-1005006904565659": "2026-12-15T05:01:36.173518+00:00",
@@ -6291,7 +6290,7 @@
   "pick",
   "pick",
   "pick",
-  "pick"
+  "aliexpress/adhesive hooks"
  ],
  "recent_groups": [
   "videogames",
@@ -6302,17 +6301,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "pets",
   "fashion",
   "kitchen",
   "other",
   "other",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "USB 2.0 External Hard Drive Enclosure 2.5 inch SATA to USB2.0 UASP Clear Portable Hard Drive Case 2T HDD Tool-Free Transparent",
   "American College Style Polo Sweater with Blue White Red Stripes Collar 2026 Fashion Classic Colors for Stylish Look",
   "360\u00b0 Rotating Makeup Organizer - 1pc Plastic Cosmetic Storage with 5 Compartments - Multi-Functional Holder for Brushes",
   "New Dumpling Squishy Theme Kids Birthday Party Decorations Cups Plates Napkins Flags Balloons Set Birthday Party Supplies Toy",
@@ -6323,7 +6321,8 @@
   "Stanley-style Stanley Insulated Tumbler Multi-Style Collection, 18/8 Stainless Steel Vacuum Travel Cup With Handle & Straw, BPA Free Drinkware",
   "Men's Quarter Zip Up Sweaters Slim Fit Lightweight Mock Neck Pullover Casual Sweaters Half Turtleneck Knitted Outdoor Streetwear",
   "ANENG Digital Multimeter Professional Tester SZ303 AC/DC Voltage Resistance High Precision Professional Electrical Detection Too",
-  "Baseus BH1 Air Wireless Headphones Bluetooth 6.0 ENC Noise Cancellation Lightweight 90g Over Ear Headset 80H Earphone"
+  "Baseus BH1 Air Wireless Headphones Bluetooth 6.0 ENC Noise Cancellation Lightweight 90g Over Ear Headset 80H Earphone",
+  "4Pcs Easy-Install Wall-Mounted Mop & Broom Holder - Strong Adhesive, No-Drill Storage Rack for Home Organization, Utility Hooks"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
