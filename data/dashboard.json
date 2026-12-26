@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T11:11:46.331829+00:00",
+ "generated_at": "2026-12-26T12:08:15.272460+00:00",
  "telegram": {
   "subscribers": 709,
   "subs_history": [
@@ -139,7 +139,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1468,
+  "total": 1470,
   "by_day": [
    [
     "2026-11-14",
@@ -311,22 +311,22 @@
    ],
    [
     "2026-12-26",
-    11
+    13
    ]
   ],
   "by_store": {
-   "aliexpress": 751,
+   "aliexpress": 753,
    "ksp": 39,
    "amazon": 678
   },
   "by_theme": {
-   "tech": 312,
+   "tech": 313,
    "fashion": 296,
    "other": 253,
    "home": 212,
    "kids": 169,
    "kitchen": 99,
-   "sport": 45,
+   "sport": 46,
    "car": 44,
    "beauty": 38
   },
@@ -338,15 +338,15 @@
   "posts": 180
  },
  "aliexpress": {
-  "items": 133,
-  "sales": 1193.16,
-  "commission": 69.36,
+  "items": 137,
+  "sales": 1250.44,
+  "commission": 72.58,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 38,
    "Invalid": 2,
-   "Payment Completed": 95
+   "Payment Completed": 99
   },
   "by_day": [
    [
@@ -504,6 +504,12 @@
     5,
     81.4,
     2.25
+   ],
+   [
+    "2026-12-26",
+    4,
+    57.28,
+    3.22
    ]
   ],
   "orders": [
@@ -1451,6 +1457,34 @@
     "sale": 57.2,
     "commission": 0.57,
     "title": "Global Version Xiaomi Mi Band 11 Bracelet 1.72\" AMOLED Heart"
+   },
+   {
+    "date": "2026-12-26",
+    "status": "Payment Completed",
+    "sale": 5.99,
+    "commission": 0.47,
+    "title": "SONOFF SNZB-04PR2 SenseGuard DW Gen2 Zigbee Door/Window Sens"
+   },
+   {
+    "date": "2026-12-26",
+    "status": "Payment Completed",
+    "sale": 11.15,
+    "commission": 0.78,
+    "title": "1-10PCS SONOFF Extreme Zigbee IntelligenSwitch ZBMINIR2 Deta"
+   },
+   {
+    "date": "2026-12-26",
+    "status": "Payment Completed",
+    "sale": 13.83,
+    "commission": 0.13,
+    "title": "SONOFF ZBMicro SONOFF Micro Zigbee USB Smart Adaptor Smart H"
+   },
+   {
+    "date": "2026-12-26",
+    "status": "Payment Completed",
+    "sale": 26.31,
+    "commission": 1.84,
+    "title": "SONOFF MINI-ZBD MINI Dry Zigbee Dry Contact Smart Switch AC "
    }
   ]
  },
