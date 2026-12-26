@@ -244,7 +244,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-26": 22
+  "2026-12-26": 23
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1590,6 +1590,7 @@
   "splash place swim goggles": "2026-12-07T09:46:32.400010+00:00",
   "spray abs portable shower": "2026-12-13T07:05:41.278194+00:00",
   "spray filtered shower heads": "2026-12-19T19:46:14.038678+00:00",
+  "spring autumn casual sneakers": "2026-12-26T18:46:02.766846+00:00",
   "spring light slim jeans": "2026-12-24T07:31:03.251726+00:00",
   "springrain wool blend pea": "2026-11-24T12:02:22.390821+00:00",
   "squeeze stress relief dumplings": "2026-11-23T19:00:57.069250+00:00",
@@ -3286,7 +3287,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-26T18:01:19.345753+00:00",
+ "last_post_at": "2026-12-26T18:46:02.766369+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4673,15 +4674,6 @@
    "url": "https://s.click.aliexpress.com/e/_c4TbgIdG"
   },
   {
-   "alt": [],
-   "id": "1005007609780959",
-   "not_before": "2026-12-26T18:45:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1225-1005007609780959",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3tERYlc"
-  },
-  {
    "focus": true,
    "id": "Men's brand fashion",
    "over_cap_ok": true,
@@ -5634,6 +5626,7 @@
   "ali-1005007600399738": "2026-12-20T13:16:40.192589+00:00",
   "ali-1005007604361403": "2026-11-28T19:00:56.366313+00:00",
   "ali-1005007605939585": "2026-11-22T08:45:48.430699+00:00",
+  "ali-1005007609780959": "2026-12-26T18:46:02.723611+00:00",
   "ali-1005007628433434": "2026-11-23T19:30:56.080876+00:00",
   "ali-1005007635097008": "2026-11-28T19:31:07.233247+00:00",
   "ali-1005007636147815": "2026-11-28T16:45:48.342551+00:00",
@@ -6253,17 +6246,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "other",
   "kids",
   "tech",
   "fashion",
   "home",
   "tech",
   "tech",
-  "other"
+  "other",
+  "fashion"
  ],
  "recent_titles": [
-  "Clear PC Case for PS5 Controller Transparent Skin Cover Shockproof Protective Shell for Playstation 5 Gamepad Gaming Accessories",
   "BANGE New 14-15.6 inch Laptop Sleeve Bag Notebook Cover Pouch for Xiaomi Air HP Dell Laptop Bag Tablet Case For Macbook HP DELL",
   "Colorful Aluminum Alloy D Carabiner Spring Snap Clip Water Bottle Hook Keychain Backpack Buckle Outdoor Camping Hiking Climbing",
   "Men's Lightweight Knitted Shoes Comfortable All Day Long Have Excellent Fit Walking Shoes Suitable for Daily Wear Hiking Shoes",
@@ -6274,7 +6266,8 @@
   "Buzz Lightyear-style Cartoon Buzz Lightyear Dinner Plate High Temperature Resistance Easy To Clean Thicken Three-dimensional Patch Cute Household Use",
   "Shoe Dryer Portable Electric Shoe and Boot Dryer 180\u00b0 Folding Design Smart Display for Shoes Gloves Hats Socks Ski Boots",
   "Lenovo LS105 Gaming Wireless Headphone with Mic 30H Over-Ear Headphones Bluetooth 6.0 Foldable HIFI Sound Sport Earphones Choice",
-  "Multifunctional Electrician Test Screwdriver AC Non-contact Induction Test Pen Voltage Tester 70-600V Red Green Induction Lights"
+  "Multifunctional Electrician Test Screwdriver AC Non-contact Induction Test Pen Voltage Tester 70-600V Red Green Induction Lights",
+  "Spring Autumn Men's Casual Sneakers Waterproof Vulcanized Shoes 2024 Men Comforthable Sneakers Men Casual Shoes Plus Size 39-44"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
