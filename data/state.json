@@ -4788,6 +4788,30 @@
    "sid": "focus-brand-fashion-2026-12-25-22",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "id": "1005006140851565",
+   "not_before": "2026-12-26T08:30:00+00:00",
+   "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
+   "over_cap_ok": true,
+   "sid": "proven-1005006140851565-2026-12-26",
+   "store": "aliexpress"
+  },
+  {
+   "id": "1005012594224622",
+   "not_before": "2026-12-26T13:30:00+00:00",
+   "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
+   "over_cap_ok": true,
+   "sid": "proven-1005012594224622-2026-12-26",
+   "store": "aliexpress"
+  },
+  {
+   "id": "1005006861212030",
+   "not_before": "2026-12-26T18:00:00+00:00",
+   "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
+   "over_cap_ok": true,
+   "sid": "proven-1005006861212030-2026-12-26",
+   "store": "aliexpress"
   }
  ],
  "posted": {
@@ -6287,7 +6311,7 @@
   "ksp-519027": "2026-12-11T16:45:52.299452+00:00",
   "ksp-519465": "2026-12-11T15:30:56.903672+00:00"
  },
- "proven_day": "2026-12-25",
+ "proven_day": "2026-12-26",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
   "aliexpress/external ssd",
