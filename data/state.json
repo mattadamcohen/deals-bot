@@ -1,7 +1,6 @@
 {
  "ali_query_used": {
   "Sonoff": "2026-12-24T09:46:07.961648+00:00",
-  "air fryer accessories": "2026-12-22T05:01:39.293000+00:00",
   "automatic pet feeder": "2026-12-22T15:46:31.555697+00:00",
   "backpack": "2026-12-24T13:16:50.333239+00:00",
   "camping cookware set": "2026-12-25T14:46:50.418909+00:00",
@@ -32,6 +31,7 @@
   "power bank": "2026-12-25T12:31:37.039380+00:00",
   "rc wall climbing car": "2026-12-22T07:16:37.479845+00:00",
   "retro handheld game console": "2026-12-23T16:46:05.783619+00:00",
+  "smart watch": "2026-12-26T05:16:14.238642+00:00",
   "squishy set": "2026-12-25T20:31:13.153088+00:00",
   "squishy toy": "2026-12-25T11:45:56.558664+00:00",
   "switch controller": "2026-12-23T11:01:56.732688+00:00",
@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-25": 24
+  "2026-12-26": 1
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1545,6 +1545,7 @@
   "slip on elastic chelsea": "2026-12-07T06:01:08.222156+00:00",
   "smart cat water fountain": "2026-11-27T08:02:08.073726+00:00",
   "smart hd video doorbell": "2026-12-17T11:46:21.851224+00:00",
+  "smart watch sport wristband": "2026-12-26T05:16:19.763567+00:00",
   "smart wireless doorbell door": "2026-12-17T07:16:20.740173+00:00",
   "smartai v cordless stick": "2026-11-27T18:00:57.077807+00:00",
   "smartrike breeze s": "2026-12-09T14:06:01.874194+00:00",
@@ -3265,7 +3266,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-25T20:31:18.966004+00:00",
+ "last_post_at": "2026-12-26T05:16:19.763288+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5799,6 +5800,7 @@
   "ali-1005008492755853": "2026-12-21T06:16:31.368789+00:00",
   "ali-1005008539635172": "2026-12-20T05:01:38.929891+00:00",
   "ali-1005008557135956": "2026-11-19T09:30:56.820289+00:00",
+  "ali-1005008557835849": "2026-12-26T05:16:19.667010+00:00",
   "ali-1005008569232127": "2026-12-14T09:46:17.891314+00:00",
   "ali-1005008570592245": "2026-11-30T12:45:59.677719+00:00",
   "ali-1005008586076773": "2026-12-11T05:01:26.120075+00:00",
@@ -6314,10 +6316,10 @@
  "proven_day": "2026-12-26",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/external ssd",
   "pick",
   "aliexpress/makeup organizer",
-  "aliexpress/squishy set"
+  "aliexpress/squishy set",
+  "aliexpress/smart watch"
  ],
  "recent_groups": [
   "videogames",
@@ -6328,17 +6330,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "sport",
   "fashion",
   "home",
   "other",
   "tech",
   "fashion",
   "home",
-  "kids"
+  "kids",
+  "tech"
  ],
  "recent_titles": [
-  "Portable Pet Hair Remover Roller Reusable Lint Roller Mini Travel Size for Clothes Furniture Car Seat Cat Dog Hair Cleaning",
   "Xiaomi Smart Camera C302 2K Wireless Security Camera 3MP 360 Degree Pan Tilt AI Human and Pet Tracking IR Night Vision Two Way Audio Privacy Mode WiFi 6 IP Camera",
   "15/30/50/100ML Airless Pump Bottles Pump Dispenser Refillable Cosmetic Cream Jar Vacuum Makeup Lotion Empty Containers Plastic",
   "TORRAS 60W GaN Fast Charger Digital Display Dual Port Quick Charge Adapter For IPhone 18 Pro Max IPad Smart Phone AVS Certified",
@@ -6349,7 +6350,8 @@
   "USB 2.0 External Hard Drive Enclosure 2.5 inch SATA to USB2.0 UASP Clear Portable Hard Drive Case 2T HDD Tool-Free Transparent",
   "American College Style Polo Sweater with Blue White Red Stripes Collar 2026 Fashion Classic Colors for Stylish Look",
   "360\u00b0 Rotating Makeup Organizer - 1pc Plastic Cosmetic Storage with 5 Compartments - Multi-Functional Holder for Brushes",
-  "New Dumpling Squishy Theme Kids Birthday Party Decorations Cups Plates Napkins Flags Balloons Set Birthday Party Supplies Toy"
+  "New Dumpling Squishy Theme Kids Birthday Party Decorations Cups Plates Napkins Flags Balloons Set Birthday Party Supplies Toy",
+  "Smart Watch Sport Wristband Fitness Monitoring Track Heart Rate Call and Message Remind Men Smartwatch Woman 116 Plus Clock D13"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
