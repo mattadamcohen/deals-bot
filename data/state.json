@@ -26,6 +26,7 @@
   "phone holder car": "2026-12-22T16:46:51.966654+00:00",
   "portable fan": "2026-12-25T08:46:45.511015+00:00",
   "power bank": "2026-12-25T12:31:37.039380+00:00",
+  "ps5 accessories": "2026-12-26T11:01:36.535106+00:00",
   "retro handheld game console": "2026-12-23T16:46:05.783619+00:00",
   "smart watch": "2026-12-26T05:16:14.238642+00:00",
   "squishy set": "2026-12-25T20:31:13.153088+00:00",
@@ -243,7 +244,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-26": 10
+  "2026-12-26": 11
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1384,6 +1385,7 @@
   "password cracking board game": "2026-11-29T12:45:53.540532+00:00",
   "pasta storage box transparent": "2026-11-30T08:31:04.467743+00:00",
   "pc car storage felt": "2026-12-12T18:20:20.516627+00:00",
+  "pc case for ps": "2026-12-26T11:01:40.342842+00:00",
   "pc coffee beans vacuum": "2026-11-29T06:15:46.838590+00:00",
   "pc curve swerve soccer": "2026-12-08T11:30:59.985263+00:00",
   "pc degree cute rotating": "2026-12-18T16:01:34.220926+00:00",
@@ -3272,7 +3274,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-26T10:15:59.743314+00:00",
+ "last_post_at": "2026-12-26T11:01:40.342663+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4736,14 +4738,6 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-26-10",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-26-11",
@@ -4763,6 +4757,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-26-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-26-13",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5600,6 +5602,7 @@
   "ali-1005007010637229": "2026-12-23T16:46:10.766669+00:00",
   "ali-1005007011535785": "2026-11-19T11:01:21.077597+00:00",
   "ali-1005007011721529": "2026-12-17T19:47:26.543798+00:00",
+  "ali-1005007011820131": "2026-12-26T11:01:40.275332+00:00",
   "ali-1005007012010264": "2026-12-16T16:45:58.234568+00:00",
   "ali-1005007013974125": "2026-11-28T18:45:49.719728+00:00",
   "ali-1005007016024919": "2026-11-21T07:30:51.873176+00:00",
@@ -6281,9 +6284,9 @@
  "proven_reset": "2026-12-25a",
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/adhesive hooks",
-  "pick"
+  "pick",
+  "aliexpress/ps5 accessories"
  ],
  "recent_groups": [
   "videogames",
@@ -6294,17 +6297,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "pets",
   "fashion",
   "kitchen",
   "other",
   "other",
   "tech",
   "home",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "360\u00b0 Rotating Makeup Organizer - 1pc Plastic Cosmetic Storage with 5 Compartments - Multi-Functional Holder for Brushes",
   "New Dumpling Squishy Theme Kids Birthday Party Decorations Cups Plates Napkins Flags Balloons Set Birthday Party Supplies Toy",
   "Smart Watch Sport Wristband Fitness Monitoring Track Heart Rate Call and Message Remind Men Smartwatch Woman 116 Plus Clock D13",
   "Nano Double sided Adhesive Tape Extra Strong Waterproof Transparent Traceless Tape Thickened Reusable Decorative Tape Home Tools",
@@ -6315,7 +6317,8 @@
   "ANENG Digital Multimeter Professional Tester SZ303 AC/DC Voltage Resistance High Precision Professional Electrical Detection Too",
   "Baseus BH1 Air Wireless Headphones Bluetooth 6.0 ENC Noise Cancellation Lightweight 90g Over Ear Headset 80H Earphone",
   "4Pcs Easy-Install Wall-Mounted Mop & Broom Holder - Strong Adhesive, No-Drill Storage Rack for Home Organization, Utility Hooks",
-  "2026 Womens Print Hooded Sweatshirts Suit High Quality Hot Sales Outfits Clothing Fashion Casual Jogging Pants Sets"
+  "2026 Womens Print Hooded Sweatshirts Suit High Quality Hot Sales Outfits Clothing Fashion Casual Jogging Pants Sets",
+  "Clear PC Case for PS5 Controller Transparent Skin Cover Shockproof Protective Shell for Playstation 5 Gamepad Gaming Accessories"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
