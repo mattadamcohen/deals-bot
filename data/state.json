@@ -244,7 +244,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-26": 15
+  "2026-12-26": 16
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1471,6 +1471,7 @@
   "raykube m tuya ble": "2026-11-26T16:01:15.845539+00:00",
   "razer blackshark v x": "2026-12-21T15:35:21.366142+00:00",
   "razor holder bathroom storage": "2026-12-12T11:30:59.760655+00:00",
+  "rc bumper cars pack": "2026-12-26T14:01:13.721479+00:00",
   "rc robot dog with": "2026-12-04T10:15:45.445485+00:00",
   "rc stunt car children": "2026-12-14T15:16:42.842085+00:00",
   "rc wall-climbing gecko lizard": "2026-12-16T06:31:10.014686+00:00",
@@ -3277,7 +3278,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-26T13:40:46.932026+00:00",
+ "last_post_at": "2026-12-26T14:01:13.720856+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4715,23 +4716,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-26-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "alt": [],
-   "id": "1005012891602183",
-   "not_before": "2026-12-26T14:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1226-1005012891602183",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3UX4kwI"
-  },
-  {
-   "focus": true,
    "id": "coupon",
    "over_cap_ok": true,
    "sid": "coupon-deal-2026-12-26-14",
@@ -4751,6 +4735,23 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-26-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "1005007934591262",
+   "not_before": "2026-12-26T16:45:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1226-1005007934591262",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3aKTi5k"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-26-16",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -6106,6 +6107,7 @@
   "ali-1005012880721722": "2026-12-04T06:30:52.305091+00:00",
   "ali-1005012884025129": "2026-12-15T07:15:53.022479+00:00",
   "ali-1005012890022315": "2026-11-20T05:30:55.529521+00:00",
+  "ali-1005012891602183": "2026-12-26T14:01:13.599390+00:00",
   "ali-1005012904240001": "2026-12-01T15:31:13.332510+00:00",
   "ali-1005012910443615": "2026-11-28T17:01:05.325482+00:00",
   "ali-1005012918240718": "2026-11-22T19:00:55.421495+00:00",
@@ -6273,8 +6275,8 @@
  "proven_day": "2026-12-26",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/hiking backpack lightweight",
+  "pick",
   "pick",
   "pick"
  ],
@@ -6287,17 +6289,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "fashion",
   "tech",
   "tech",
   "sport",
   "fashion",
-  "other"
+  "other",
+  "kids"
  ],
  "recent_titles": [
-  "Men's Autumn Winter Stand Collar Knit Pullover Sweater Solid Color Half Zip Loose Fit Fashionable Knitting Top",
   "Stanley-style Stanley Insulated Tumbler Multi-Style Collection, 18/8 Stainless Steel Vacuum Travel Cup With Handle & Straw, BPA Free Drinkware",
   "Men's Quarter Zip Up Sweaters Slim Fit Lightweight Mock Neck Pullover Casual Sweaters Half Turtleneck Knitted Outdoor Streetwear",
   "ANENG Digital Multimeter Professional Tester SZ303 AC/DC Voltage Resistance High Precision Professional Electrical Detection Too",
@@ -6308,7 +6309,8 @@
   "BANGE New 14-15.6 inch Laptop Sleeve Bag Notebook Cover Pouch for Xiaomi Air HP Dell Laptop Bag Tablet Case For Macbook HP DELL",
   "Colorful Aluminum Alloy D Carabiner Spring Snap Clip Water Bottle Hook Keychain Backpack Buckle Outdoor Camping Hiking Climbing",
   "Men's Lightweight Knitted Shoes Comfortable All Day Long Have Excellent Fit Walking Shoes Suitable for Daily Wear Hiking Shoes",
-  "Lenovo N3 Massage Device with Deep Muscle Relief, LED Touch Screen, Portable Design for Exercise and Relaxation, Relieve Sorenes"
+  "Lenovo N3 Massage Device with Deep Muscle Relief, LED Touch Screen, Portable Design for Exercise and Relaxation, Relieve Sorenes",
+  "RC Bumper Cars 2-Pack,2.4G Kids Battle Cars with Water Spray LED Lights and Music, Dual Player Racing Toy Gifts for Kids"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6620,6 +6622,7 @@
   "pick-1225-1005007798972684",
   "pick-1225-1005008858702687",
   "pick-1225-1005011793420658",
+  "pick-1226-1005007934591262",
   "pick-1226-1005012891602183",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
