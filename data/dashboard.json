@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:33:12.688977+00:00",
+ "generated_at": "2026-12-26T04:45:49.930504+00:00",
  "telegram": {
   "subscribers": 709,
   "subs_history": [
@@ -102,6 +102,10 @@
    {
     "date": "2026-12-25",
     "subs": 709
+   },
+   {
+    "date": "2026-12-26",
+    "subs": 709
    }
   ],
   "giveaway_entries": 12,
@@ -135,7 +139,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1456,
+  "total": 1458,
   "by_day": [
    [
     "2026-11-14",
@@ -303,11 +307,11 @@
    ],
    [
     "2026-12-25",
-    22
+    24
    ]
   ],
   "by_store": {
-   "aliexpress": 739,
+   "aliexpress": 741,
    "ksp": 39,
    "amazon": 678
   },
@@ -315,8 +319,8 @@
    "tech": 309,
    "fashion": 294,
    "other": 250,
-   "home": 209,
-   "kids": 169,
+   "home": 210,
+   "kids": 170,
    "kitchen": 98,
    "sport": 45,
    "car": 44,
@@ -326,7 +330,7 @@
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 288,
+  "followers": 289,
   "posts": 178
  },
  "aliexpress": {
@@ -336,9 +340,9 @@
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 37,
+   "Buyer Confirmed Receipt": 38,
    "Invalid": 2,
-   "Payment Completed": 96
+   "Payment Completed": 95
   },
   "by_day": [
    [
@@ -788,13 +792,6 @@
    },
    {
     "date": "2026-12-06",
-    "status": "Payment Completed",
-    "sale": 8.06,
-    "commission": 0.56,
-    "title": "Panasonic 3V Lithium Coin Cell Battery CR2032 CR2025 CR2016 "
-   },
-   {
-    "date": "2026-12-06",
     "status": "Buyer Confirmed Receipt",
     "sale": 11.99,
     "commission": 0.83,
@@ -813,6 +810,13 @@
     "sale": 5.9,
     "commission": 0.41,
     "title": "Motion Sickness Glasses – Ultra-Light Travel Comfort for Car"
+   },
+   {
+    "date": "2026-12-06",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 8.06,
+    "commission": 0.56,
+    "title": "Panasonic 3V Lithium Coin Cell Battery CR2032 CR2025 CR2016 "
    },
    {
     "date": "2026-12-07",
