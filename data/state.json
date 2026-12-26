@@ -244,7 +244,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-26": 20
+  "2026-12-26": 21
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1201,6 +1201,7 @@
   "lego travel suitcase": "2026-11-26T17:31:03.764209+00:00",
   "leiboo wireless car air": "2026-12-23T17:31:57.155432+00:00",
   "lenovo gm pro gaming": "2026-12-18T14:16:45.790876+00:00",
+  "lenovo ls gaming wireless": "2026-12-26T17:31:08.096373+00:00",
   "lenovo mp wifi indoor": "2026-12-21T13:16:39.666988+00:00",
   "lenovo n massage device": "2026-12-26T13:40:46.932431+00:00",
   "leopard print peel and": "2026-12-15T09:16:20.385152+00:00",
@@ -2653,7 +2654,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 709,
+ "giveaway_last_count": 710,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3262,7 +3263,8 @@
   "390342733",
   "2094654372",
   "9125441421",
-  "8393384586"
+  "8393384586",
+  "7860219534"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -3282,7 +3284,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-26T16:46:09.005275+00:00",
+ "last_post_at": "2026-12-26T17:31:08.095947+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3387,6 +3389,10 @@
   "2026-12-25": {
    "joined": 3,
    "left": 2
+  },
+  "2026-12-26": {
+   "joined": 1,
+   "left": 0
   }
  },
  "next_category": 12,
@@ -4602,15 +4608,6 @@
   },
   {
    "alt": [],
-   "id": "1005008379086825",
-   "not_before": "2026-12-26T17:30:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1223d-1005008379086825",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c4L6Sx4A"
-  },
-  {
-   "alt": [],
    "id": "1005013497000294",
    "not_before": "2026-12-27T07:00:00+00:00",
    "over_cap_ok": true,
@@ -4692,14 +4689,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-26-16",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-26-17",
@@ -4719,6 +4708,14 @@
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-26-18",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-26-19",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5708,6 +5705,7 @@
   "ali-1005008317667305": "2026-12-22T15:46:35.217350+00:00",
   "ali-1005008352874066": "2026-11-27T14:31:00.338732+00:00",
   "ali-1005008372564723": "2026-11-22T18:01:10.891697+00:00",
+  "ali-1005008379086825": "2026-12-26T17:31:07.558153+00:00",
   "ali-1005008384803828": "2026-12-26T06:01:22.286922+00:00",
   "ali-1005008406046993": "2026-11-25T17:46:00.265979+00:00",
   "ali-1005008406502228": "2026-11-21T13:01:04.710827+00:00",
@@ -6260,17 +6258,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "sport",
   "fashion",
   "other",
   "kids",
   "tech",
   "fashion",
   "home",
+  "tech",
   "tech"
  ],
  "recent_titles": [
-  "4Pcs Easy-Install Wall-Mounted Mop & Broom Holder - Strong Adhesive, No-Drill Storage Rack for Home Organization, Utility Hooks",
   "2026 Womens Print Hooded Sweatshirts Suit High Quality Hot Sales Outfits Clothing Fashion Casual Jogging Pants Sets",
   "Clear PC Case for PS5 Controller Transparent Skin Cover Shockproof Protective Shell for Playstation 5 Gamepad Gaming Accessories",
   "BANGE New 14-15.6 inch Laptop Sleeve Bag Notebook Cover Pouch for Xiaomi Air HP Dell Laptop Bag Tablet Case For Macbook HP DELL",
@@ -6281,7 +6278,8 @@
   "COOSPO HW9 HRM Sensor Armband Heart Rate Monitor with HR Zones/Calories for Fitness Running BLE5.0 ANT+ for Peloton,Zwift,Wahoo",
   "Summer Brand Men's Fit Straight Lightweight Cotton Stretch Jeans Business Casual High Waist Thin Light Grey Jeans mens pants",
   "Buzz Lightyear-style Cartoon Buzz Lightyear Dinner Plate High Temperature Resistance Easy To Clean Thicken Three-dimensional Patch Cute Household Use",
-  "Shoe Dryer Portable Electric Shoe and Boot Dryer 180\u00b0 Folding Design Smart Display for Shoes Gloves Hats Socks Ski Boots"
+  "Shoe Dryer Portable Electric Shoe and Boot Dryer 180\u00b0 Folding Design Smart Display for Shoes Gloves Hats Socks Ski Boots",
+  "Lenovo LS105 Gaming Wireless Headphone with Mic 30H Over-Ear Headphones Bluetooth 6.0 Foldable HIFI Sound Sport Earphones Choice"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6681,7 +6679,7 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260137197,
+ "tg_offset": 260137198,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
