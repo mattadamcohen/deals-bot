@@ -243,7 +243,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-26": 9
+  "2026-12-26": 10
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1430,6 +1430,7 @@
   "powerful outdoor solar led": "2026-12-14T11:31:06.270122+00:00",
   "precision screwdriver set with": "2026-11-24T11:15:53.887482+00:00",
   "prettygarden fall oversized holiday": "2026-12-08T09:35:03.707036+00:00",
+  "print hooded sweatshirts suit": "2026-12-26T10:15:59.743672+00:00",
   "pritom tablet for android": "2026-12-17T08:15:58.928539+00:00",
   "professional aroma diffuser electric": "2026-11-25T18:45:55.594790+00:00",
   "professional puzzle roll mat": "2026-12-21T16:20:07.451102+00:00",
@@ -3271,7 +3272,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-26T10:02:09.084320+00:00",
+ "last_post_at": "2026-12-26T10:15:59.743314+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4692,15 +4693,6 @@
   },
   {
    "alt": [],
-   "id": "1005011793420658",
-   "not_before": "2026-12-26T10:15:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1225-1005011793420658",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c4SIzEfo"
-  },
-  {
-   "alt": [],
    "id": "1005008858702687",
    "not_before": "2026-12-26T12:45:00+00:00",
    "over_cap_ok": true,
@@ -4744,14 +4736,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-26-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-26-10",
@@ -4771,6 +4755,14 @@
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-26-12",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-26-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -6007,6 +5999,7 @@
   "ali-1005011752099805": "2026-11-24T07:45:43.637643+00:00",
   "ali-1005011760800389": "2026-11-29T07:30:54.088290+00:00",
   "ali-1005011782970080": "2026-12-21T14:34:44.693941+00:00",
+  "ali-1005011793420658": "2026-12-26T10:15:59.557270+00:00",
   "ali-1005011806531370": "2026-12-02T13:30:55.142963+00:00",
   "ali-1005011807734790": "2026-11-17T08:31:50.462150+00:00",
   "ali-1005011822737841": "2026-11-25T06:01:00.714647+00:00",
@@ -6289,8 +6282,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/adhesive hooks"
+  "aliexpress/adhesive hooks",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -6301,17 +6294,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "home",
   "pets",
   "fashion",
   "kitchen",
   "other",
   "other",
   "tech",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "American College Style Polo Sweater with Blue White Red Stripes Collar 2026 Fashion Classic Colors for Stylish Look",
   "360\u00b0 Rotating Makeup Organizer - 1pc Plastic Cosmetic Storage with 5 Compartments - Multi-Functional Holder for Brushes",
   "New Dumpling Squishy Theme Kids Birthday Party Decorations Cups Plates Napkins Flags Balloons Set Birthday Party Supplies Toy",
   "Smart Watch Sport Wristband Fitness Monitoring Track Heart Rate Call and Message Remind Men Smartwatch Woman 116 Plus Clock D13",
@@ -6322,7 +6314,8 @@
   "Men's Quarter Zip Up Sweaters Slim Fit Lightweight Mock Neck Pullover Casual Sweaters Half Turtleneck Knitted Outdoor Streetwear",
   "ANENG Digital Multimeter Professional Tester SZ303 AC/DC Voltage Resistance High Precision Professional Electrical Detection Too",
   "Baseus BH1 Air Wireless Headphones Bluetooth 6.0 ENC Noise Cancellation Lightweight 90g Over Ear Headset 80H Earphone",
-  "4Pcs Easy-Install Wall-Mounted Mop & Broom Holder - Strong Adhesive, No-Drill Storage Rack for Home Organization, Utility Hooks"
+  "4Pcs Easy-Install Wall-Mounted Mop & Broom Holder - Strong Adhesive, No-Drill Storage Rack for Home Organization, Utility Hooks",
+  "2026 Womens Print Hooded Sweatshirts Suit High Quality Hot Sales Outfits Clothing Fashion Casual Jogging Pants Sets"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
