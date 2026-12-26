@@ -244,7 +244,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-26": 14
+  "2026-12-26": 15
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1200,7 +1200,7 @@
   "leiboo wireless car air": "2026-12-23T17:31:57.155432+00:00",
   "lenovo gm pro gaming": "2026-12-18T14:16:45.790876+00:00",
   "lenovo mp wifi indoor": "2026-12-21T13:16:39.666988+00:00",
-  "lenovo n massage device": "2026-12-19T10:30:58.054120+00:00",
+  "lenovo n massage device": "2026-12-26T13:40:46.932431+00:00",
   "leopard print peel and": "2026-12-15T09:16:20.385152+00:00",
   "level massage gun fascia": "2026-11-23T05:45:47.881494+00:00",
   "levi's baggy jeans": "2026-12-22T10:08:42.342736+00:00",
@@ -3277,7 +3277,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-26T12:46:00.118352+00:00",
+ "last_post_at": "2026-12-26T13:40:46.932026+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4706,36 +4706,12 @@
    "url": "https://s.click.aliexpress.com/e/_c3tERYlc"
   },
   {
-   "id": "1005012594224622",
-   "not_before": "2026-12-26T13:30:00+00:00",
-   "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
-   "over_cap_ok": true,
-   "sid": "proven-1005012594224622-2026-12-26",
-   "store": "aliexpress"
-  },
-  {
    "id": "1005006861212030",
    "not_before": "2026-12-26T18:00:00+00:00",
    "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
    "over_cap_ok": true,
    "sid": "proven-1005006861212030-2026-12-26",
    "store": "aliexpress"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-26-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-26-13",
-   "store": "amazon_focus",
-   "url": "focus"
   },
   {
    "focus": true,
@@ -4761,6 +4737,22 @@
    "sid": "coupon-deal-2026-12-26-14",
    "store": "ali_coupon",
    "url": "coupon"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-26-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-26-15",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -6091,6 +6083,7 @@
   "ali-1005012567161030": "2026-12-24T08:15:56.261744+00:00",
   "ali-1005012584016845": "2026-12-04T13:01:03.771342+00:00",
   "ali-1005012590531601": "2026-12-03T08:01:00.956426+00:00",
+  "ali-1005012594224622": "2026-12-26T13:40:46.854490+00:00",
   "ali-1005012594430190": "2026-11-30T11:46:03.082361+00:00",
   "ali-1005012601272584": "2026-11-20T13:30:48.329162+00:00",
   "ali-1005012615557777": "2026-12-20T15:46:17.107776+00:00",
@@ -6280,9 +6273,9 @@
  "proven_day": "2026-12-26",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/ps5 accessories",
   "pick",
   "aliexpress/hiking backpack lightweight",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6294,17 +6287,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "home",
   "fashion",
   "tech",
   "tech",
   "sport",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "iLMH 1/2 PCS Cat Interactive Ball Toy Automatic Rolling Ball Faux Tail Rechargeable Smart Pet Electric Toy Pet Toy Imitate Mouse",
   "Men's Autumn Winter Stand Collar Knit Pullover Sweater Solid Color Half Zip Loose Fit Fashionable Knitting Top",
   "Stanley-style Stanley Insulated Tumbler Multi-Style Collection, 18/8 Stainless Steel Vacuum Travel Cup With Handle & Straw, BPA Free Drinkware",
   "Men's Quarter Zip Up Sweaters Slim Fit Lightweight Mock Neck Pullover Casual Sweaters Half Turtleneck Knitted Outdoor Streetwear",
@@ -6315,7 +6307,8 @@
   "Clear PC Case for PS5 Controller Transparent Skin Cover Shockproof Protective Shell for Playstation 5 Gamepad Gaming Accessories",
   "BANGE New 14-15.6 inch Laptop Sleeve Bag Notebook Cover Pouch for Xiaomi Air HP Dell Laptop Bag Tablet Case For Macbook HP DELL",
   "Colorful Aluminum Alloy D Carabiner Spring Snap Clip Water Bottle Hook Keychain Backpack Buckle Outdoor Camping Hiking Climbing",
-  "Men's Lightweight Knitted Shoes Comfortable All Day Long Have Excellent Fit Walking Shoes Suitable for Daily Wear Hiking Shoes"
+  "Men's Lightweight Knitted Shoes Comfortable All Day Long Have Excellent Fit Walking Shoes Suitable for Daily Wear Hiking Shoes",
+  "Lenovo N3 Massage Device with Deep Muscle Relief, LED Touch Screen, Portable Design for Exercise and Relaxation, Relieve Sorenes"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
