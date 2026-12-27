@@ -725,7 +725,27 @@
     "Magna-Tiles",
     "Tonies",
     "Lofans",
-    "Cook with Color"
+    "Cook with Color",
+    "Lee",
+    "Spyder",
+    "Rockport",
+    "Reef",
+    "U.S. Polo Assn.",
+    "OXO",
+    "Turtle Wax",
+    "Dremel",
+    "Yankee Candle",
+    "Royal Craft Wood",
+    "Veken",
+    "LISEN",
+    "BAMBOO COOL",
+    "GRACE KARIN",
+    "Dokotoo",
+    "PRETTYGARDEN",
+    "COOFANDY",
+    "JOYIN",
+    "INKBIRD",
+    "Dickies"
   ],
   "seasons": [
     {
@@ -7322,7 +7342,17 @@
     "perry ellis",
     "dockers",
     "kenneth cole",
-    "dr martens"
+    "dr martens",
+    "lee",
+    "spyder",
+    "rockport",
+    "reef",
+    "u.s. polo assn.",
+    "grace karin",
+    "dokotoo",
+    "prettygarden",
+    "coofandy",
+    "bamboo cool"
   ],
   "ali_only_block": "\\b(cream|serum|lotion|ointment|balm|gel|patch(es)?|plaster|essence|essential oil|whitening|anti[- ]?aging|wrinkle|acne|slime|putty|earrings?|necklaces?|bracelets?|jewelry|jewellery|rings? set|hair (gem|jewel)|wig|eyelash|nail (art|sticker|polish)|tattoo|sticker|solution|detergent|cleaning liquid|for [a-z]+ (series|models?)|all series)\\b",
   "pause_until": "2026-12-05T15:30:00+00:00",
@@ -7369,7 +7399,11 @@
           "Nautica men's jacket",
           "Under Armour men's jacket",
           "Columbia men's puffer jacket",
-          "Calvin Klein men's jacket"
+          "Calvin Klein men's jacket",
+          "Spyder men's fleece jacket",
+          "Dickies men's puffer jacket",
+          "Columbia men's softshell jacket",
+          "Eddie Bauer men's jacket"
         ],
         "focus": "Men's brand fashion",
         "need": "jacket|coat|parka|puffer|anorak|windbreaker",
@@ -7392,7 +7426,15 @@
         "focus": "Brand jeans",
         "need": "jean",
         "queries_per_run": 5,
-        "lookups": 24
+        "lookups": 24,
+        "queries": [
+          "Lee men's extreme motion jeans",
+          "Lee men's slim straight jeans",
+          "Levi's men's 505 jeans",
+          "Levi's men's 514 jeans",
+          "Wrangler men's jeans",
+          "Dokotoo women's flare jeans"
+        ]
       },
       {
         "name": "Kitchen and home",
@@ -7416,7 +7458,12 @@
           "Converse Chuck Taylor",
           "Vans Old Skool",
           "ASICS men's running shoes",
-          "Reebok Club C"
+          "Reebok Club C",
+          "Skechers men's slip-on shoes",
+          "Clarks men's shoes",
+          "Rockport men's oxford",
+          "Nautica men's sneakers",
+          "Columbia men's hiking shoes"
         ],
         "require_any": [
           "new balance",
@@ -7427,9 +7474,13 @@
           "converse",
           "vans",
           "asics",
-          "reebok"
+          "reebok",
+          "clarks",
+          "rockport",
+          "nautica",
+          "columbia"
         ],
-        "need": "sneaker|shoe|trainer|runner|chuck|old skool|club c|574|530",
+        "need": "sneaker|shoe|trainer|runner|chuck|old skool|club c|574|530|oxford|loafer|boot|hiking|slip-on",
         "avoid": "\\b(kids?|boys?|girls?|toddler|baby|infant|little kid|big kid|youth|socks?|insoles?|laces?|slides?|sandals?)\\b",
         "queries_per_run": 5,
         "lookups": 24
