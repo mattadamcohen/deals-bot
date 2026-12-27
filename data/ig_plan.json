@@ -206,7 +206,7 @@
     "data/ig_drafts/car-1227-4.jpg"
    ],
    "caption": "קישור שותף, אם תקנו דרכו אקבל עמלה קטנה, בלי תוספת מחיר עבורכם 🙏\n3 מותגים אופנה מאמזון 👇\n1) תיק צד Calvin Klein ₪209 במקום ₪522\n2) קפוצ׳ון Champion ₪76 במקום ₪182\n3) נעלי Rockport Eureka ₪231 במקום ₪429\nהחליקו לפרטים, קישורים בביו ובסטורי\nהמחירים נבדקו 27/12 ועשויים להשתנות.\n\n#דילים #אמזון #אליאקספרס #קניותאונליין #ישראל #מבצעים #אופנה",
-   "status": "approved",
+   "status": "posted",
    "links": [
     "https://www.amazon.com/dp/B0C4G1S7H3?tag=israelideals-20",
     "https://www.amazon.com/dp/B078GLNW6P?tag=israelideals-20",
@@ -224,10 +224,23 @@
     "B000W8WVUW": 69.99
    },
    "decided": "2026-12-27T17:11:28.090014+00:00",
-   "decided_by": "Matt in chat 19:11"
+   "decided_by": "Matt in chat 19:11",
+   "posted": "2026-12-27T20:31:13.659705+02:00",
+   "media": "18087675998713527"
   }
  },
- "feed": [],
+ "feed": [
+  {
+   "at": "2026-12-27T20:31:13.659705+02:00",
+   "items": [
+    "B0C4G1S7H3",
+    "B078GLNW6P",
+    "B000W8WVUW"
+   ],
+   "kind": "carousel",
+   "media": "18087675998713527"
+  }
+ ],
  "stories": {
   "2026-12-27": [
    "ali-1005007344783753",

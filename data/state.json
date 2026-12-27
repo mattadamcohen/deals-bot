@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 32
+  "2026-12-27": 33
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -577,6 +577,7 @@
   "B0HTQP4YVN": "2026-12-21T15:35:21.366135+00:00",
   "B0HTTTX5CL": "2026-12-27T16:01:20.859599+00:00",
   "B0HV2Z7WSR": "2026-12-08T14:31:00.650800+00:00",
+  "B0HVCXYVX4": "2026-12-27T18:31:09.496589+00:00",
   "B0HW36WTL1": "2026-12-16T18:05:31.911590+00:00",
   "B0HWCWL7MF": "2026-12-17T16:31:40.670393+00:00",
   "B0HWHJK5MK": "2026-12-21T07:47:53.892395+00:00",
@@ -669,6 +670,7 @@
   "bitdo ultimate c wired": "2026-11-29T13:01:29.062794+00:00",
   "bluetooth jbl go": "2026-12-09T10:45:47.442557+00:00",
   "bm pro dual car": "2026-12-03T07:15:54.675621+00:00",
+  "body restore shower steamers": "2026-12-27T18:31:09.496593+00:00",
   "bodyguard inverted umbrella": "2026-12-03T12:31:11.371714+00:00",
   "boka toothpaste": "2026-12-01T05:04:33.534062+00:00",
   "book cutting board set": "2026-12-06T17:15:51.514688+00:00",
@@ -3076,7 +3078,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-27T18:16:12.741019+00:00",
+ "last_post_at": "2026-12-27T18:31:09.496449+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4230,17 +4232,6 @@
   },
   {
    "alt": [],
-   "at": "2026-12-27T17:45:00+00:00",
-   "id": "B0H79CHW36",
-   "not_before": "2026-12-27T17:45:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B0H79CHW36",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0H79CHW36"
-  },
-  {
-   "alt": [],
    "at": "2026-12-27T18:30:00+00:00",
    "id": "B0B3LWGP36",
    "not_before": "2026-12-27T18:30:00+00:00",
@@ -4678,6 +4669,7 @@
   "B088899NY2": "2026-11-25T14:45:47.263033+00:00",
   "B0888D24PM": "2026-11-15T07:17:56.462192+00:00",
   "B089GYBVSF": "2026-12-03T20:31:01.235310+00:00",
+  "B08BC88KG1": "2026-12-27T18:31:09.438165+00:00",
   "B08C7K99WW": "2026-11-25T19:30:54.730482+00:00",
   "B08C7YS3YW": "2026-11-24T20:01:43.111320+00:00",
   "B08CRPWQHB": "2026-11-17T18:01:00.387521+00:00",
@@ -6074,29 +6066,28 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/kids science experiment kit"
+  "aliexpress/kids science experiment kit",
+  "beauty"
  ],
  "recent_groups": [
-  "electronics",
   "fashion",
   "home-garden",
   "toys-and-games",
   "kitchen",
-  "pc"
+  "pc",
+  "beauty"
  ],
  "recent_themes": [
-  "other",
   "kids",
   "home",
   "tech",
   "kitchen",
   "other",
   "other",
-  "kids"
+  "kids",
+  "beauty"
  ],
  "recent_titles": [
-  "New LED Modern Desktop Vanity Mirror, Portable 3 Color Light LED Makeup Mirror Touching Mirror Women Bedroom Dressing Mirror",
   "SONOFF SNZB-04PR2 SenseGuard DW Gen2 Zigbee Door/Window Sensor Active Security with Tamper Alerts App Monitoring via ZBBridge-P",
   "ForTCL Dedicated 3.5mm Jack Plug RCA Cable 3.5 Aux Male To 3 RCA Female Adapter Mini Aux Stereo Audio Video AV Adapter Cables",
   "PROJECT CLOUD Memory Foam Fashion Sneakers for Women Casual Womens Shoes",
@@ -6107,7 +6098,8 @@
   "Adjustable Pot Rack Organizer, Kitchen Stainless Steel Pot Storage Rack ,Multi-Layer Household Pot and Pan Organzier for Kitchen",
   "Shower Steamers Aromatherapy Gifts for Women, Relief 8 Pack",
   "1-10PCS SONOFF Extreme Zigbee IntelligenSwitch ZBMINIR2 Detach Relay Remote Group Control via eWeLink Support Zigbee 3.0 Gateway",
-  "Hand-cranked Generator Student Science and Technology Children's Handmade Diy Material Random Color"
+  "Hand-cranked Generator Student Science and Technology Children's Handmade Diy Material Random Color",
+  "Body Restore Shower Steamers Aromatherapy, Self Care Gifts, Relief 15 Pack"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6537,7 +6529,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137218,
  "user_msgs": [
   {
