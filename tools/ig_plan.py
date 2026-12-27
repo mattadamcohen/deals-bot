@@ -164,6 +164,13 @@ def refresh(it):
         print("product gone", it["id"])
         return False
     q = prods[0]
+    try:
+        time.sleep(1.2)
+        short = aliexpress.link(f"https://www.aliexpress.com/item/{pid}.html")
+        if short and short.startswith("http"):
+            it["link"] = short
+    except Exception as e:
+        print("short link failed", it["id"], e)
     now_ = usd(str(q.get("target_sale_price") or q.get("sale_price") or ""))
     was = usd(str(q.get("target_original_price") or q.get("original_price") or ""))
     if now_:
@@ -497,7 +504,7 @@ def update_today(st):
         if f["at"] >= cut:
             ids += [i for i in f["items"] if i not in ids]
     day = now().date().isoformat()
-    TODAY_FILE.write_text(json.dumps({"updated": now().isoformat(), "ids": ids,
+    TODAY_FILE.write_text(json.dumps({"updated": now().isoformat(), "ids": ids, "links": st.get("links", {}),
                                       "stories": st.get("story_nums", {}).get(day, [])}, ensure_ascii=False))
 
 
@@ -555,7 +562,7 @@ def stories_due(st):
     cands = []
     for p in posts:
         pid = p.get("asin")
-        if pid in done or pid not in site or (p.get("posted_at", "") < (datetime.now(timezone.utc) - timedelta(hours=30)).isoformat()):
+        if pid in done or pid not in site or re.search(r"(?i)-style|style ", site[pid].get("title_en") or "") or (p.get("posted_at", "") < (datetime.now(timezone.utc) - timedelta(hours=30)).isoformat()):
             continue
         cands.append(site[pid])
     cands.sort(key=score, reverse=True)
@@ -569,6 +576,7 @@ def stories_due(st):
             continue
         OUT.mkdir(parents=True, exist_ok=True)
         numbered = st.setdefault("story_nums", {}).setdefault(day, [])
+        st.setdefault("links", {})[it["id"]] = it["link"]
         num = len(numbered) + 1
         f = OUT / f"story-{t.strftime('%m%d')}-{it['id']}.jpg"
         S.story(it, RATE, ddmm(t), num=num).save(f, quality=90)

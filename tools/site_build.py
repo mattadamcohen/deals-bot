@@ -467,6 +467,10 @@ def today_page(history, rate):
         stories = []
     by = {d["id"]: d for d in history}
     nums = {i: n for n, i in enumerate(stories, 1)}
+    try:
+        tlinks = json.loads((ROOT / "data" / "ig_today.json").read_text()).get("links", {})
+    except Exception:
+        tlinks = {}
     items = [by[i] for i in stories if i in by][::-1] + [by[i] for i in ids if i in by and i not in nums]
     if len(items) < 3:  # fall back to the newest deals so the page is never empty
         items += [d for d in sorted(history, key=lambda d: d.get("posted_at", ""), reverse=True) if d not in items][:6 - len(items)]
@@ -483,7 +487,7 @@ def today_page(history, rate):
             except ValueError:
                 usd = 0
             price = f'<b>₪{round(usd * rate)}</b>' if usd else ""
-        link = d.get("link") or ""
+        link = (tlinks.get(d["id"]) or d.get("link") or "")
         if not link.startswith("http"):
             continue
         num = f'<em>#{nums[d["id"]]}</em> ' if d["id"] in nums else ""
