@@ -240,7 +240,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 7
+  "2026-12-27": 8
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1334,6 +1334,7 @@
   "new cotton linen shirts": "2026-12-11T19:46:00.801640+00:00",
   "new diy camera mirror": "2026-12-12T10:46:17.948834+00:00",
   "new dumpling squishy theme": "2026-12-25T20:31:18.966239+00:00",
+  "new fashion fluffy platform": "2026-12-27T09:01:11.638833+00:00",
   "new induction laser target": "2026-12-06T12:30:58.834146+00:00",
   "new led keyboard keychain": "2026-12-03T05:16:22.180732+00:00",
   "new magnetic building blocks": "2026-11-30T06:15:47.191152+00:00",
@@ -1817,7 +1818,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-12-11",
   "focus-men-s-brand-fashion-2026-12-12-12",
   "focus-men-s-brand-fashion-2026-12-12-18",
   "focus-men-s-brand-fashion-2026-12-12-21",
@@ -1876,7 +1876,8 @@
   "focus-men-s-brand-fashion-2026-12-26-11",
   "focus-men-s-brand-fashion-2026-12-26-12",
   "focus-men-s-brand-fashion-2026-12-26-18",
-  "focus-men-s-brand-fashion-2026-12-26-21"
+  "focus-men-s-brand-fashion-2026-12-26-21",
+  "focus-men-s-brand-fashion-2026-12-27-11"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3289,7 +3290,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-27T08:31:11.153745+00:00",
+ "last_post_at": "2026-12-27T09:01:11.638465+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4613,15 +4614,6 @@
   },
   {
    "alt": [],
-   "id": "1005013386692745",
-   "not_before": "2026-12-27T09:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1224-1005013386692745",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c4kDtq0i"
-  },
-  {
-   "alt": [],
    "id": "1005013114803528",
    "not_before": "2026-12-27T11:00:00+00:00",
    "over_cap_ok": true,
@@ -4667,14 +4659,6 @@
    "url": "https://s.click.aliexpress.com/e/_c4TbgIdG"
   },
   {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-26-22",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "id": "1005011618338650",
    "not_before": "2026-12-27T13:30:00+00:00",
    "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
@@ -4692,9 +4676,9 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-27-8",
+   "sid": "focus-2026-12-27-11",
    "store": "amazon_focus",
    "url": "focus"
   },
@@ -4702,15 +4686,23 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-27-9",
+   "sid": "focus-brand-fashion-2026-12-27-11",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "Men's brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-27-10",
+   "sid": "focus-men-s-brand-fashion-2026-12-27-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-27-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -6149,6 +6141,7 @@
   "ali-1005013350295201": "2026-12-25T10:31:12.709538+00:00",
   "ali-1005013357913490": "2026-12-22T16:47:00.099180+00:00",
   "ali-1005013380941252": "2026-12-12T06:46:04.929260+00:00",
+  "ali-1005013386692745": "2026-12-27T09:01:11.571577+00:00",
   "ali-1005013387679616": "2026-11-28T14:44:00.980159+00:00",
   "ali-1005013393366431": "2026-12-14T18:46:06.170213+00:00",
   "ali-1005013408734362": "2026-12-05T16:30:56.897979+00:00",
@@ -6251,9 +6244,9 @@
  "proven_reset": "2026-12-25a",
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/tool set home",
-  "aliexpress/vegetable peeler"
+  "aliexpress/vegetable peeler",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -6264,17 +6257,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "car",
   "kitchen",
   "kids",
   "tech",
   "kids",
   "home",
-  "kitchen"
+  "kitchen",
+  "kids"
  ],
  "recent_titles": [
-  "Lenovo LS105 Gaming Wireless Headphone with Mic 30H Over-Ear Headphones Bluetooth 6.0 Foldable HIFI Sound Sport Earphones Choice",
   "Multifunctional Electrician Test Screwdriver AC Non-contact Induction Test Pen Voltage Tester 70-600V Red Green Induction Lights",
   "Spring Autumn Men's Casual Sneakers Waterproof Vulcanized Shoes 2024 Men Comforthable Sneakers Men Casual Shoes Plus Size 39-44",
   "5 Modes Shower Head High Pressure Showerhead Portable Filter Rainfall Faucet Tap Bathroom Bath Home Innovative Accessories",
@@ -6285,7 +6277,8 @@
   "Xiaomi Smart Camera C100 2K Wireless Security Camera 3MP 128 Degree Wide Angle Color Night Vision AI Human Detection Privacy Shutter Two Way Audio Indoor IP Camera",
   "Harry Potter-style Haries Penggemar Nimbus 2000 Floating Broom Pen Magnetic Levitating Ballpoint Pen Desk Toy Gift",
   "3pcs/set Multifunctional Vegetable Slicer Stainless Steel with Washing Basin &Drain Basket,Kitchen Food Chopper for Home Cooking",
-  "Kitchen Potato Peeler Fruits Vegetables Planer Professional Carrots Melon Chopper Grater Scraper Planing Tool Home"
+  "Kitchen Potato Peeler Fruits Vegetables Planer Professional Carrots Melon Chopper Grater Scraper Planing Tool Home",
+  "New Fashion Fluffy Platform Slippers for Women 2025 Winter Plush Warm Cotton Shoes Woman Comfort Non Slip Unisex Home Slippers"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
