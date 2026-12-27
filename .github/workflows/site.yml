@@ -6,7 +6,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ["site/template.html", "tools/site_build.py", "data/site_removed.json"]
+    paths: ["site/template.html", "tools/site_build.py", "data/site_removed.json", "data/ig_today.json"]
   workflow_dispatch:
 permissions:
   contents: write

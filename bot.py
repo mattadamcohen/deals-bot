@@ -1429,6 +1429,37 @@ def finder_request(state, m, test=False):
     log(f"  finder: {who} '{text}' -> {len(top)} results")
 
 
+def ig_plan_tap(cb, owner):
+    data = cb.get("data") or ""
+    tg("answerCallbackQuery", callback_query_id=cb.get("id"))
+    if str((cb.get("from") or {}).get("id")) != owner or not data.startswith("igp:"):
+        return
+    _, act, did = data.split(":", 2)
+    if act not in ("ok", "no"):
+        return
+    f = ROOT / "data" / "ig_plan.json"
+    try:
+        st = json.loads(f.read_text())
+    except Exception:
+        return
+    d = st.get("drafts", {}).get(did)
+    if not d:
+        tg_owner(f"לא מצאתי את הטיוטה {did}")
+        return
+    if d.get("status") == "posted":
+        tg_owner("הפוסט הזה כבר פורסם.")
+        return
+    d["status"] = "approved" if act == "ok" else "skipped"
+    d["decided"] = now().isoformat()
+    f.write_text(json.dumps(st, ensure_ascii=False, indent=1))
+    when = d.get("slot", "")[:16].replace("T", " ")
+    tg_owner(f"✅ אושר. יעלה לאינסטגרם ב-{when}." if act == "ok" else "⏭️ דילגתי, הפוסט לא יעלה.")
+    m = cb.get("message") or {}
+    if m.get("message_id"):
+        tg("editMessageReplyMarkup", chat_id=owner, message_id=m["message_id"],
+           reply_markup=json.dumps({"inline_keyboard": [[{"text": "✅ אושר" if act == "ok" else "⏭️ דולג", "callback_data": "igp:noop:x"}]]}))
+
+
 def inbox(state):
     """Read messages Matt sent to the bot; product links go into the queue."""
     if not TG_TOKEN or DRY_RUN:
@@ -1437,12 +1468,15 @@ def inbox(state):
     try:
         r = requests.get(f"https://api.telegram.org/bot{TG_TOKEN}/getUpdates",
                          params={"offset": state.get("tg_offset", 0), "timeout": 0,
-                                 "allowed_updates": json.dumps(["message", "chat_member"])}, timeout=30).json()
+                                 "allowed_updates": json.dumps(["message", "chat_member", "callback_query"])}, timeout=30).json()
     except Exception as e:
         log(f"  (inbox failed: {e})")
         return
     for u in r.get("result", []):
         state["tg_offset"] = u["update_id"] + 1
+        if u.get("callback_query"):  # Approve / Skip taps on Instagram drafts (tools/ig_plan.py, Dec 27)
+            ig_plan_tap(u["callback_query"], owner)
+            continue
         if u.get("chat_member"):
             track_members(state, u["chat_member"])
             giveaway_join(state, u["chat_member"])

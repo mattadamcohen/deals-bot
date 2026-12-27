@@ -142,6 +142,16 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: python tools/video_post.py
 
+      - name: Instagram plan (drafts for Matt's approval, approved feed posts, stories)
+        if: ${{ !inputs.dry_run && !inputs.test_telegram && !inputs.backfill }}
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
+          ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
+        run: python tools/ig_plan.py tick
+
       - name: Keep Amazon session and product cache
         if: always()
         uses: actions/cache/save@v4

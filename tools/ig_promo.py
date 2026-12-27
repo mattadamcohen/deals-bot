@@ -455,5 +455,8 @@ def main():
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1))
 
 
+if __name__ == "__main__" and json.loads((Path(__file__).resolve().parent.parent / "config.json").read_text()).get("ig_plan", {}).get("on") and not any(a in sys.argv for a in ("--preview", "--now")):
+    print("Instagram feed now runs through tools/ig_plan.py (Dec 27)")
+    sys.exit(0)
 if __name__ == "__main__":
     main()

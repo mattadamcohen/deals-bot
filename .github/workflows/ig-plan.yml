@@ -1,0 +1,44 @@
+name: Instagram drafts
+# Make the Instagram drafts for given days now and send them to Matt for approval (tools/ig_plan.py).
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Dates, space separated (YYYY-MM-DD)"
+        required: true
+      cmd:
+        description: "draft or plan"
+        default: draft
+permissions:
+  contents: write
+concurrency:
+  group: ig-plan
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: amazon-${{ github.run_id }}
+          restore-keys: amazon-
+      - name: Drafts
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
+          ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
+        run: python tools/ig_plan.py ${{ inputs.cmd }} ${{ inputs.days }}
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "deals-bot"
+          git config user.email "deals-bot@users.noreply.github.com"
+          git add data/ig_plan.json data/ig_drafts || true
+          git diff --staged --quiet || (git commit -m "Instagram drafts" && (git push || (git pull --rebase -X theirs && git push)))
