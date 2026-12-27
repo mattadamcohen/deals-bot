@@ -12,7 +12,6 @@
   "external ssd": "2026-12-25T17:15:58.426727+00:00",
   "fridge organizer": "2026-12-23T11:46:04.500228+00:00",
   "gaming headset": "2026-12-23T09:15:54.893909+00:00",
-  "gaming keyboard mechanical": "2026-12-23T06:16:15.344036+00:00",
   "hiking backpack lightweight": "2026-12-26T12:06:22.056959+00:00",
   "indoor security camera": "2026-12-23T20:15:48.190305+00:00",
   "kids art craft kit": "2026-12-23T06:46:39.562430+00:00",
@@ -24,6 +23,7 @@
   "portable fan": "2026-12-25T08:46:45.511015+00:00",
   "power bank": "2026-12-25T12:31:37.039380+00:00",
   "ps5 accessories": "2026-12-26T11:01:36.535106+00:00",
+  "rc wall climbing car": "2026-12-27T06:45:50.811424+00:00",
   "retro handheld game console": "2026-12-23T16:46:05.783619+00:00",
   "shower head high pressure": "2026-12-26T19:31:15.063847+00:00",
   "smart watch": "2026-12-26T05:16:14.238642+00:00",
@@ -240,7 +240,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 2
+  "2026-12-27": 3
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1514,6 +1514,7 @@
   "sandisk ultra microsd gb": "2026-12-21T17:04:27.199094+00:00",
   "sandwich cutter and sealer": "2026-12-25T06:31:02.086028+00:00",
   "scale rc car k": "2026-12-22T07:16:41.113767+00:00",
+  "scale remote control monster": "2026-12-27T06:45:54.963248+00:00",
   "scentsicles winter fir scented": "2026-11-23T14:05:33.168625+00:00",
   "schylling nee doh soft": "2026-11-28T16:31:08.179290+00:00",
   "schylling needoh fuzz ball": "2026-12-19T11:16:45.566665+00:00",
@@ -3285,7 +3286,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-27T06:01:12.827981+00:00",
+ "last_post_at": "2026-12-27T06:45:54.963080+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -6197,6 +6198,7 @@
   "ali-1005013547461208": "2026-11-21T17:30:54.319219+00:00",
   "ali-1005013559605531": "2026-12-23T13:01:18.989464+00:00",
   "ali-1005013562273432": "2026-12-06T07:04:06.625395+00:00",
+  "ali-1005013565686677": "2026-12-27T06:45:54.853793+00:00",
   "ali-1005013574194572": "2026-12-05T18:45:55.587429+00:00",
   "ali-1005013580073078": "2026-12-03T18:30:58.788428+00:00",
   "ali-1005013636077923": "2026-12-24T15:01:18.229899+00:00",
@@ -6258,10 +6260,10 @@
  "proven_day": "2026-12-27",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/shower head high pressure",
   "aliexpress/magsafe stand",
   "aliexpress/car vacuum cleaner",
-  "aliexpress/espresso accessories"
+  "aliexpress/espresso accessories",
+  "aliexpress/rc wall climbing car"
  ],
  "recent_groups": [
   "videogames",
@@ -6273,16 +6275,15 @@
  ],
  "recent_themes": [
   "tech",
-  "tech",
   "other",
   "fashion",
   "other",
   "tech",
   "car",
-  "kitchen"
+  "kitchen",
+  "kids"
  ],
  "recent_titles": [
-  "RC Bumper Cars 2-Pack,2.4G Kids Battle Cars with Water Spray LED Lights and Music, Dual Player Racing Toy Gifts for Kids",
   "COOSPO HW9 HRM Sensor Armband Heart Rate Monitor with HR Zones/Calories for Fitness Running BLE5.0 ANT+ for Peloton,Zwift,Wahoo",
   "Summer Brand Men's Fit Straight Lightweight Cotton Stretch Jeans Business Casual High Waist Thin Light Grey Jeans mens pants",
   "Buzz Lightyear-style Cartoon Buzz Lightyear Dinner Plate High Temperature Resistance Easy To Clean Thicken Three-dimensional Patch Cute Household Use",
@@ -6293,7 +6294,8 @@
   "5 Modes Shower Head High Pressure Showerhead Portable Filter Rainfall Faucet Tap Bathroom Bath Home Innovative Accessories",
   "TOPK Magnetic Car Phone Holder Air Vent Car Phone Stand For Magsafe iPhone 15 14 13 ProMax Xiaomi Samsung Strong Magnet Holder",
   "SZUK C012MAX Car Vacuum Cleaner Strong Suction Cleaning Mini Machine Wireless Portable Handhled Blower Machine Home Appliances",
-  "Coffee Knock Box Espresso Grounds Container Anti Slip Dump Bin Barista Accessories Cafe Grind Tools"
+  "Coffee Knock Box Espresso Grounds Container Anti Slip Dump Bin Barista Accessories Cafe Grind Tools",
+  "1:16 Scale Remote Control Monster Truck High Speeds 20KM/H Off-Road RC Car with LED Lights for Adults Kids Durable Birthday Gift"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
