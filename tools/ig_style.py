@@ -442,7 +442,9 @@ def reel_layers(it, rate):
     p_r = product(it["img_path"], 440, 430)
     # price tags
     il = it.get("il_price")
-    if it["store"] == "amazon":
+    if it["store"] == "amazon" and it.get("amz_live"):
+        right_lines = ("באמזון", f"₪{ils(it['usd'], rate)}", "")
+    elif it["store"] == "amazon":
         pct = it.get("il_pct")
         right_lines = ("באמזון", f"זול ב-{pct}%" if pct else "למחיר", "מבארץ" if pct else "העדכני")
     else:
@@ -452,7 +454,7 @@ def reel_layers(it, rate):
     bd = ImageDraw.Draw(burst)
     three = bool(right_lines[2])
     text(bd, (235, 120 if three else 140), right_lines[0], font(900, 62), NAVY)
-    f2 = fit(bd, right_lines[1], 140 if it["store"] != "amazon" else 84, 330, weight=900)
+    f2 = fit(bd, right_lines[1], 140 if (it["store"] != "amazon" or it.get("amz_live")) else 84, 330, weight=900)
     text(bd, (235, 205 if three else 245), right_lines[1], f2, NAVY)
     if three:
         text(bd, (235, 290), right_lines[2], font(900, 56), NAVY)
@@ -606,7 +608,7 @@ def product_card(it, w, h, rate, date_txt=None):
     if it.get("sub"):
         text(d, (w / 2, ph + 94), it["sub"], fit(d, it["sub"], 27, w - 28, min_s=14, weight=700), (90, 96, 110))
     yp = ph + 176
-    if it["store"] == "amazon":
+    if it["store"] == "amazon" and not it.get("amz_live"):
         text(d, (w / 2, yp - 20), "למחיר העדכני", font(900, 38), ORANGE2)
         text(d, (w / 2, yp + 22), "באמזון", font(900, 38), ORANGE2)
     else:
@@ -746,7 +748,7 @@ def carousel_slide(it, rate, n, date_txt):
     text(d, (W / 2, 948), it["name"], fit(d, it["name"], 72, W - 100, weight=900), WHITE)
     if it.get("sub"):
         text(d, (W / 2, 1018), it["sub"], fit(d, it["sub"], 40, W - 120, weight=700), (190, 200, 225))
-    if it["store"] == "amazon":
+    if it["store"] == "amazon" and not it.get("amz_live"):
         text(d, (W / 2, 1110), "למחיר העדכני באמזון", font(900, 74), ORANGE)
     else:
         now = f"₪{ils(it['usd'], rate)}"
@@ -791,7 +793,7 @@ def story(it, rate, date_txt):
     cat_chip(im, (W / 2 - 110, 260), it.get("theme", "other"))
     card = boxed(it["img_path"], 900, 860, pad=30, radius=40)
     shadow(im, card, ((W - 900) // 2, 370), blur=22, off=(0, 14), alpha=150)
-    if it.get("pct") and it["store"] != "amazon":
+    if it.get("pct"):
         bb = Image.new("RGBA", (200, 200), (0, 0, 0, 0))
         bd = ImageDraw.Draw(bb)
         bd.ellipse([0, 0, 199, 199], fill=(240, 50, 40), outline=(255, 140, 110), width=6)
@@ -799,7 +801,7 @@ def story(it, rate, date_txt):
         im.alpha_composite(bb, (50, 320))
     d = ImageDraw.Draw(im)
     text(d, (W / 2, 1320), it["name"], fit(d, it["name"], 80, W - 100, weight=900), WHITE)
-    if it["store"] == "amazon":
+    if it["store"] == "amazon" and not it.get("amz_live"):
         text(d, (W / 2, 1450), "למחיר העדכני באמזון", font(900, 84), ORANGE)
     else:
         now = f"₪{ils(it['usd'], rate)}"

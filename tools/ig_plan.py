@@ -6,7 +6,7 @@ Sat no feed. Hero alternates Amazon / AliExpress by day.
 Nothing goes to the feed without Matt's tap: drafts go to his bot chat with Approve / Skip buttons
 (bot.py's inbox records the tap in data/ig_plan.json). Stories post on their own (Matt, Dec 27), up to
 config ig_plan.stories_per_day, from the day's Telegram deals, with the site address instead of a link sticker.
-Amazon: never a stored Amazon price; "למחיר העדכני באמזון", or "זול ב-X%" vs a checked Israeli price.
+Amazon: the live Amazon price at draft time, re-checked before posting (Matt, Dec 27).
 
   python tools/ig_plan.py tick              # every bot run: make due drafts, publish approved posts, stories
   python tools/ig_plan.py draft 2026-12-28  # make (and send) the drafts for one day now
@@ -114,8 +114,40 @@ def item(p, date_txt=""):
     return it
 
 
+_AMZ = {}
+
+
+def refresh_amazon(it):
+    """Current Amazon price shipped to Israel (Matt, Dec 27: show the Amazon price). Keeps the post without a
+    price when Amazon can't be read."""
+    try:
+        sys.path.insert(0, str(REPO))
+        import bot
+        if "s" not in _AMZ:
+            _AMZ["s"] = bot.amazon_israel(bot.load_state())
+        amz = _AMZ["s"]
+        info = amz._product(it["id"]) if amz else None
+    except Exception as e:
+        print("amazon price check failed", it["id"], e)
+        info = None
+    if info and info.get("price"):
+        it["usd"] = usd(info["price"])
+        it["was"] = usd(info.get("was") or "")
+        it["amz_live"] = bool(it["usd"])
+        it["pct"] = round(100 * (1 - it["usd"] / it["was"])) if it["was"] > it["usd"] > 0 else 0
+        if it.get("il_price") and it["usd"]:
+            it["il_pct"] = max(0, round(100 * (1 - it["usd"] * RATE / it["il_price"])))
+        print("amazon price", it["id"], it["usd"], it["was"])
+    else:
+        it["amz_live"] = False
+        print("amazon price unknown", it["id"])
+    return True
+
+
 def refresh(it):
     """Live AliExpress price for an item (never post a stale deal). Returns False if the product is gone."""
+    if it["store"] == "amazon":
+        return refresh_amazon(it)
     if it["store"] != "aliexpress":
         return True
     try:
@@ -221,9 +253,11 @@ def ddmm(d):
 
 def reel_caption(it, d):
     lines = [DISCLOSURE, f"🔥 הדיל של הבוקר: {it['name']}"]
-    if it["store"] == "amazon":
-        if it.get("il_price") and it.get("il_pct"):
-            lines.append(f"בארץ ₪{it['il_price']}, באמזון זול בכ-{it['il_pct']}% (נבדק {ddmm(d)})")
+    if it["store"] == "amazon" and it.get("amz_live"):
+        p = f"₪{S.ils(it['usd'], RATE)}"
+        lines.append((f"בארץ ₪{it['il_price']}, באמזון {p}" if it.get("il_price") else f"באמזון {p}") +
+                     f" (המחיר נבדק {ddmm(d)}, עשוי להשתנות)")
+    elif it["store"] == "amazon":
         lines.append("למחיר העדכני באמזון 👆")
     elif it.get("il_price"):
         lines.append(f"בארץ ₪{it['il_price']}, אצלנו ₪{S.ils(it['usd'], RATE)} (נבדק {ddmm(d)})")
@@ -237,7 +271,7 @@ def reel_caption(it, d):
 def carousel_caption(items, title, d, theme):
     lines = [DISCLOSURE, f"{title[0]} {title[1]} 👇"]
     for i, it in enumerate(items, 1):
-        if it["store"] == "amazon":
+        if it["store"] == "amazon" and not it.get("amz_live"):
             lines.append(f"{i}) {it['name']}: למחיר העדכני באמזון")
         else:
             was = f" במקום ₪{S.ils(it['was'], RATE)}" if it.get("was") and it["was"] > it["usd"] else ""
@@ -323,7 +357,9 @@ def make_drafts(day, st, send=True):
     OUT.mkdir(parents=True, exist_ok=True)
     made = []
     tag = day.strftime("%m%d")
-    if hero:
+    only = [a.split("=", 1)[1] for a in sys.argv if a.startswith("--only=")]
+    prev = dict(st["drafts"])
+    if hero and (not only or "reel" in only):
         it = item(hero)
         it["img_path"] = fetch_img(it) if refresh(it) else None
         if it["img_path"]:
@@ -335,9 +371,9 @@ def make_drafts(day, st, send=True):
             st["drafts"][did] = dict(id=did, kind="reel", slot=slot(day, "reel", 8, 30),
                                      items=[it["id"]], files=[str(v.relative_to(REPO)), str(c.relative_to(REPO))],
                                      caption=reel_caption(it, day), status="pending", link=it["link"], theme=it["theme"],
-                                     names=[it["name"]], il=it.get("il_src"))
+                                     names=[it["name"]], il=it.get("il_src"), prices={it["id"]: it["usd"] if it.get("amz_live") or it["store"] != "amazon" else 0})
             made.append(did)
-    if len(car) == 3:
+    if len(car) == 3 and (not only or "carousel" in only):
         its = [item(p) for p in car]
         for it in its:
             it["img_path"] = fetch_img(it) if refresh(it) else None
@@ -352,8 +388,13 @@ def make_drafts(day, st, send=True):
             st["drafts"][did] = dict(id=did, kind="carousel", slot=slot(day, "carousel", 13, 0),
                                      items=[i["id"] for i in its], files=[str(f.relative_to(REPO)) for f in files],
                                      caption=carousel_caption(its, title, day, its[0]["theme"]), status="pending",
-                                     links=[i["link"] for i in its], names=[i["name"] for i in its], theme=kind)
+                                     links=[i["link"] for i in its], names=[i["name"] for i in its], theme=kind,
+                                     prices={i["id"]: i["usd"] if i.get("amz_live") or i["store"] != "amazon" else 0 for i in its})
             made.append(did)
+    if "--keep-status" in sys.argv:  # re-render keeps Matt's earlier approval
+        for did in made:
+            if prev.get(did, {}).get("status") in ("approved", "skipped"):
+                st["drafts"][did]["status"] = prev[did]["status"]
     save(st)
     if send:
         for did in made:
@@ -464,11 +505,17 @@ def publish_due(st):
         slot = datetime.fromisoformat(d["slot"])
         if t < slot or t > slot + timedelta(hours=6):
             continue
-        gone = [i for i in d["items"] if i.startswith("ali-") and not refresh({"id": i, "store": "aliexpress", "usd": 0})]
+        gone = []
+        for i in d["items"]:
+            chk = {"id": i, "store": "aliexpress" if i.startswith("ali-") else "amazon", "usd": 0, "was": 0}
+            if not refresh(chk):
+                gone.append(i)
+            elif (d.get("prices") or {}).get(i) and chk["usd"] > d["prices"][i] * 1.05:
+                gone.append(f"{i} (המחיר עלה ל-${chk['usd']:g})")
         if gone:
             d["status"] = "skipped"
             save(st)
-            tg("sendMessage", chat_id=OWNER, text=f"⚠️ לא פרסמתי את {d['id']}: מוצר כבר לא זמין באלי ({', '.join(gone)}).")
+            tg("sendMessage", chat_id=OWNER, text=f"⚠️ לא פרסמתי את {d['id']}: מוצר לא זמין או שהמחיר עלה ({', '.join(gone)}).")
             continue
         mid = publish_reel(d) if d["kind"] == "reel" else publish_carousel(d)
         if mid:
@@ -563,7 +610,7 @@ if __name__ == "__main__":
         tick()
     elif cmd in ("draft", "plan"):
         st = load()
-        days = [date.fromisoformat(x) for x in sys.argv[2:]] or [now().date() + timedelta(days=1)]
+        days = [date.fromisoformat(x) for x in sys.argv[2:] if not x.startswith("--")] or [now().date() + timedelta(days=1)]
         for day in days:
             if cmd == "plan":
                 hero, car = pick_day(day, st)
