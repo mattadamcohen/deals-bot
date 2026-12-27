@@ -243,7 +243,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 20
+  "2026-12-27": 21
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1391,6 +1391,7 @@
   "solar panel for eufy": "2026-12-20T19:46:53.411130+00:00",
   "solar string light artificial": "2026-11-30T12:31:19.179263+00:00",
   "soltam clipper": "2026-12-03T06:31:01.634296+00:00",
+  "sonoff snzb- pr senseguard": "2026-12-27T14:46:00.189962+00:00",
   "sonoff trvzb zigbee thermostatic": "2026-11-29T07:30:54.157944+00:00",
   "sonoff zb dongle-p zigbee": "2026-12-24T09:46:14.303511+00:00",
   "sony deep bass wired": "2026-12-18T17:19:21.628459+00:00",
@@ -3073,7 +3074,7 @@
  "last_group_at": "2026-12-27T12:18:03.413112+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T13:04:43.553891+00:00",
- "last_post_at": "2026-12-27T14:31:04.366662+00:00",
+ "last_post_at": "2026-12-27T14:46:00.189624+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4261,14 +4262,6 @@
    "sid": "pick-1224-1005008858664753",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c4TbgIdG"
-  },
-  {
-   "id": "1005011618338650",
-   "not_before": "2026-12-27T13:30:00+00:00",
-   "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
-   "over_cap_ok": true,
-   "sid": "proven-1005011618338650-2026-12-27",
-   "store": "aliexpress"
   },
   {
    "id": "1005010170122921",
@@ -5845,6 +5838,7 @@
   "ali-1005011594844647": "2026-12-03T16:01:57.050839+00:00",
   "ali-1005011607383928": "2026-11-26T11:45:48.553696+00:00",
   "ali-1005011608627646": "2026-11-20T06:30:51.349599+00:00",
+  "ali-1005011618338650": "2026-12-27T14:46:00.129833+00:00",
   "ali-1005011624497609": "2026-11-30T12:31:19.154178+00:00",
   "ali-1005011632977549": "2026-11-20T10:30:48.778629+00:00",
   "ali-1005011654048119": "2026-12-20T10:46:10.186335+00:00",
@@ -6160,17 +6154,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "tech",
   "kids",
   "kitchen",
   "fashion",
   "kids",
   "fashion",
   "tech",
-  "beauty"
+  "beauty",
+  "other"
  ],
  "recent_titles": [
-  "New Fashion Fluffy Platform Slippers for Women 2025 Winter Plush Warm Cotton Shoes Woman Comfort Non Slip Unisex Home Slippers",
   "4-IN-1 Car Jump Starter with Air Compressor Peak 4000A Auto Battery Booster 200PSI Air Pump Portable Power Bank Tire Inflator",
   "Gravity Sensor Timer Cube for Study, Visual Flip Timer with LED Screen, Focus Time Management Tool for Work Fitness Yoga Cooking",
   "Retevis 3pcs Walkie Talkie PMR446 License-free Type-C LCD VOX Portable Two Way Radio Long Range For Family Camping Trip Hiking",
@@ -6181,7 +6174,8 @@
   "Shuttle Art 80 Colored Pencils for Adults, Soft Core Color Pencil, Drawing Supplies for Adults Kids Artists Beginners Drawing Coloring Sketching",
   "U.S. POLO ASSN. Men's Cotton Blend 1/4 Zip Pullover Sweater with Rib Yoke",
   "Computer Speakers, USB Powered Soundbar with Bluetooth 5.3, USB-C, Stereo Sound, Plug-n-Play Setup & 3 RGB Modes for Desktop PC, Mac, Laptop,& Monitor",
-  "New LED Modern Desktop Vanity Mirror, Portable 3 Color Light LED Makeup Mirror Touching Mirror Women Bedroom Dressing Mirror"
+  "New LED Modern Desktop Vanity Mirror, Portable 3 Color Light LED Makeup Mirror Touching Mirror Women Bedroom Dressing Mirror",
+  "SONOFF SNZB-04PR2 SenseGuard DW Gen2 Zigbee Door/Window Sensor Active Security with Tamper Alerts App Monitoring via ZBBridge-P"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
