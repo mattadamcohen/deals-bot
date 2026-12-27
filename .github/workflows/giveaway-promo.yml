@@ -16,4 +16,4 @@ jobs:
       - run: python tools/giveaway_promo.py ${{ inputs.action }} ${{ inputs.arg }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHAT_ID: "-1004374120304"  # channel id (the @username changed Dec 27)
