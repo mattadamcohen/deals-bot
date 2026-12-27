@@ -47,7 +47,7 @@ def slim(p):
         "rating": p.get("rating", ""), "reviews": p.get("reviews", ""), "sold": p.get("sold", ""),
         # "most purchased": AliExpress gives units sold; Amazon gives no sales count, so its review count stands in
         "pop": sold if store == "aliexpress" else reviews,
-        "img": p.get("site_image") or p.get("image", ""), "link": p.get("link") or (f"https://www.amazon.com/dp/{p['asin']}?tag={bot.AMAZON_TAG}" if store == "amazon" else ""), "posted_at": p.get("posted_at", ""),
+        "img": p.get("site_image") or p.get("image", ""), "link": (f"https://www.amazon.com/dp/{p['asin']}?tag={bot.AMAZON_TAG}" if store == "amazon" and p.get("asin") else p.get("link") or ""), "posted_at": p.get("posted_at", ""),
         "il": bool(p.get("ships_il")),
         "msg": [p.get("message_id")] + list(p.get("album_ids") or []),
     } if store != "amazon" else amazon_safe(p, store, th, sold, reviews)
@@ -61,7 +61,7 @@ def amazon_safe(p, store, th, sold, reviews):
         "title_he": p.get("title_he") or p.get("title", ""), "title_en": p.get("title", ""),
         "price": "", "was": "", "discount": "", "rating": "", "reviews": "", "sold": "", "pop": 0,
         "img": p.get("site_image") or p.get("image", ""),
-        "link": p.get("link") or f"https://www.amazon.com/dp/{p['asin']}?tag={bot.AMAZON_TAG}",
+        "link": f"https://www.amazon.com/dp/{p['asin']}?tag={bot.AMAZON_TAG}",
         "posted_at": p.get("posted_at", ""), "il": bool(p.get("ships_il")),
         "msg": [p.get("message_id")] + list(p.get("album_ids") or []),
     }
@@ -385,6 +385,10 @@ def main():
     history = [d for d in store.values()  # the store keeps the full history (dashboard); the site shows SITE_DAYS
                if d["posted_at"] >= keep and not removed & {str(m) for m in d["msg"] if m} and d["id"] not in removed]
     deals = [d for d in history if d["posted_at"] >= cutoff]
+    for d in history:  # older Amazon links carried the closed store's tag or its campaign ids: point them all at the current store (Dec 27)
+        m = re.search(r"amazon\.com/dp/([A-Z0-9]{10})", d.get("link") or "")
+        if m and bot.AMAZON_TAG:
+            d["link"] = f"https://www.amazon.com/dp/{m.group(1)}?tag={bot.AMAZON_TAG}"
     try:
         gone = gone_posts(deals)
         deals = [d for d in deals if not gone & {str(m) for m in d["msg"] if m}]
