@@ -81,7 +81,7 @@ jobs:
           STORE: ${{ inputs.store }}
           APPROVED: ${{ inputs.approved && '1' || '' }}
           OWNER_TEST: ${{ inputs.store == 'owner-test' && '1' || '' }}
-          AMAZON_TAG: ${{ vars.AMAZON_TAG }}
+          AMAZON_TAG: "israelideals-20"  # new Associates store (Dec 27); old ilamazondeals-20 was rejected
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
           CATEGORY: ${{ inputs.category }}
           MIN_DISCOUNT: ${{ inputs.min_discount }}
