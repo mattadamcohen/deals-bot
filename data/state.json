@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 35
+  "2026-12-27": 36
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -329,7 +329,7 @@
   "B0CQCY1L4N": "2026-12-15T15:31:43.006236+00:00",
   "B0CQR963W4": "2026-11-30T07:49:01.229428+00:00",
   "B0CRD19J1K": "2026-12-12T11:17:47.411183+00:00",
-  "B0CS2N6XTG": "2026-12-09T09:31:07.227123+00:00",
+  "B0CS2N6XTG": "2026-12-27T19:19:08.350940+00:00",
   "B0CT2BSWZC": "2026-12-12T07:06:38.815986+00:00",
   "B0CTMVF911": "2026-12-17T06:19:39.500687+00:00",
   "B0CV232LPZ": "2026-11-30T18:06:26.634477+00:00",
@@ -1118,7 +1118,7 @@
   "m led fairy string": "2026-11-28T19:00:56.429181+00:00",
   "m self-adhesive pants hem": "2026-12-25T10:01:17.047645+00:00",
   "machina": "2026-12-02T16:15:55.093721+00:00",
-  "mack s ultra soft": "2026-12-09T09:31:07.227129+00:00",
+  "mack s ultra soft": "2026-12-27T19:19:08.350945+00:00",
   "magcubic k android hy": "2026-12-17T09:16:03.558796+00:00",
   "magcubic projector hy pro": "2026-11-30T13:45:48.504194+00:00",
   "magic air dry clay": "2026-12-19T14:15:59.284807+00:00",
@@ -3082,7 +3082,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-27T19:01:22.227278+00:00",
+ "last_post_at": "2026-12-27T19:19:08.350647+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4227,17 +4227,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-27T19:15:00+00:00",
-   "id": "B0B785VC19",
-   "not_before": "2026-12-27T19:15:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B0B785VC19",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0B785VC19"
-  },
-  {
-   "alt": [],
    "at": "2026-12-27T20:00:00+00:00",
    "id": "B0CLRK1J2J",
    "not_before": "2026-12-27T20:00:00+00:00",
@@ -4772,7 +4761,7 @@
   "B0B6B6GD4G": "2026-12-08T20:46:06.538351+00:00",
   "B0B73XM8ZB": "2026-11-24T12:31:01.844488+00:00",
   "B0B7535QC3": "2026-11-16T11:31:03.776706+00:00",
-  "B0B785VC19": "2026-12-09T09:31:07.204648+00:00",
+  "B0B785VC19": "2026-12-27T19:19:08.265658+00:00",
   "B0B786QJZJ": "2026-12-19T10:03:55.940204+00:00",
   "B0B7BRXM63": "2026-12-20T08:31:39.238655+00:00",
   "B0B8B64PGC": "2026-12-04T07:31:07.748811+00:00",
@@ -6072,8 +6061,8 @@
  "proven_day": "2026-12-27",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/kids science experiment kit",
   "beauty",
+  "pick",
   "pick",
   "pick"
  ],
@@ -6086,17 +6075,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "tech",
   "kitchen",
   "other",
   "other",
   "kids",
   "beauty",
   "other",
-  "beauty"
+  "beauty",
+  "other"
  ],
  "recent_titles": [
-  "PROJECT CLOUD Memory Foam Fashion Sneakers for Women Casual Womens Shoes",
   "Bedsure Pillows Queen Size Set of 2, Bed Pillows for Sleeping",
   "Acer 2\u2011Pack Kids Headphones for School, 3.5mm Jack, w/Mic HK03\u20112P",
   "Multi Functional Tools Bag Waist Pouch Belt Storage Holder Organizer Garden Tool Kits Waist Packs Oxford Cloth Pocket Tool Pouch",
@@ -6107,7 +6095,8 @@
   "Hand-cranked Generator Student Science and Technology Children's Handmade Diy Material Random Color",
   "Body Restore Shower Steamers Aromatherapy, Self Care Gifts, Relief 15 Pack",
   "BAMBOO COOL Men's Cooling Underwear Ultra Soft Breathable Boxer Briefs Pack",
-  "Hiena 212 Professional Hair Cutter Mans Hair Clipper Set Metal Electric Cordless Hair Trimmer for Barber LCD Display Hair Cutt"
+  "Hiena 212 Professional Hair Cutter Mans Hair Clipper Set Metal Electric Cordless Hair Trimmer for Barber LCD Display Hair Cutt",
+  "Mack\u2019s Ultra Soft Foam Earplugs, 100 Pair - 33dB Highest NRR | Made in USA"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6539,7 +6528,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260137219,
  "user_msgs": [
   {
