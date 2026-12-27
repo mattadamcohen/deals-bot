@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:53:42.494416+00:00",
+ "generated_at": "2026-12-27T20:52:06.318547+00:00",
  "telegram": {
   "subscribers": 713,
   "subs_history": [
@@ -143,7 +143,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1515,
+  "total": 1519,
   "by_day": [
    [
     "2026-11-14",
@@ -223,7 +223,7 @@
    ],
    [
     "2026-12-03",
-    40
+    39
    ],
    [
     "2026-12-04",
@@ -247,7 +247,7 @@
    ],
    [
     "2026-12-09",
-    31
+    30
    ],
    [
     "2026-12-10",
@@ -319,24 +319,24 @@
    ],
    [
     "2026-12-27",
-    41
+    47
    ]
   ],
   "by_store": {
-   "amazon": 693,
+   "amazon": 697,
    "aliexpress": 783,
    "ksp": 39
   },
   "by_theme": {
-   "tech": 322,
-   "fashion": 303,
+   "tech": 323,
+   "fashion": 305,
    "other": 262,
    "home": 215,
    "kids": 177,
    "kitchen": 104,
    "sport": 46,
    "car": 46,
-   "beauty": 40
+   "beauty": 41
   },
   "ships_from_israel": 18,
   "first": "2026-11-14"
@@ -346,15 +346,15 @@
   "posts": 184
  },
  "aliexpress": {
-  "items": 139,
-  "sales": 1282.01,
-  "commission": 74.78,
+  "items": 140,
+  "sales": 1283.41,
+  "commission": 74.87,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 42,
+   "Buyer Confirmed Receipt": 48,
    "Invalid": 2,
-   "Payment Completed": 97
+   "Payment Completed": 92
   },
   "by_day": [
    [
@@ -521,9 +521,9 @@
    ],
    [
     "2026-12-27",
-    1,
-    13.36,
-    0.93
+    2,
+    14.76,
+    1.02
    ]
   ],
   "orders": [
@@ -670,48 +670,48 @@
    {
     "date": "2026-12-01",
     "status": "Payment Completed",
-    "sale": 3.48,
-    "commission": 0.03,
-    "title": "1/5 PCS Self Locking Fluorescent Steel Tape Measure High-Pre"
-   },
-   {
-    "date": "2026-12-01",
-    "status": "Payment Completed",
-    "sale": 4.4,
-    "commission": 0.3,
-    "title": "Sexy Lingerie Women Crotchless Sleepwear Pajamas Lace Night "
-   },
-   {
-    "date": "2026-12-01",
-    "status": "Payment Completed",
-    "sale": 9.31,
-    "commission": 0.65,
-    "title": "Tuya WiFi Switch Garage Door Controller Smart Door Opener Wo"
-   },
-   {
-    "date": "2026-12-01",
-    "status": "Payment Completed",
-    "sale": 4.23,
-    "commission": 0.29,
-    "title": "Barbecue Grill BBQ Brush Clean Tool Grill Accessories Stainl"
-   },
-   {
-    "date": "2026-12-01",
-    "status": "Payment Completed",
-    "sale": 21.15,
-    "commission": 1.48,
-    "title": "LED PIR Motion Sensor Floodlight Outdoor Wall Light AC220V 5"
-   },
-   {
-    "date": "2026-12-01",
-    "status": "Payment Completed",
     "sale": 17.41,
     "commission": 1.21,
     "title": "Genuine Makita LXT Lithium-Ion Battery BL1850 BL1860B 18V 5."
    },
    {
     "date": "2026-12-01",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 3.48,
+    "commission": 0.03,
+    "title": "1/5 PCS Self Locking Fluorescent Steel Tape Measure High-Pre"
+   },
+   {
+    "date": "2026-12-01",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 4.4,
+    "commission": 0.3,
+    "title": "Sexy Lingerie Women Crotchless Sleepwear Pajamas Lace Night "
+   },
+   {
+    "date": "2026-12-01",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 9.31,
+    "commission": 0.65,
+    "title": "Tuya WiFi Switch Garage Door Controller Smart Door Opener Wo"
+   },
+   {
+    "date": "2026-12-01",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 4.23,
+    "commission": 0.29,
+    "title": "Barbecue Grill BBQ Brush Clean Tool Grill Accessories Stainl"
+   },
+   {
+    "date": "2026-12-01",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 21.15,
+    "commission": 1.48,
+    "title": "LED PIR Motion Sensor Floodlight Outdoor Wall Light AC220V 5"
+   },
+   {
+    "date": "2026-12-01",
+    "status": "Buyer Confirmed Receipt",
     "sale": 6.09,
     "commission": 0.42,
     "title": "Women Lingerie Set Lace Embroidery Push Up Bra Panties Sets "
@@ -1506,6 +1506,13 @@
     "sale": 26.31,
     "commission": 1.84,
     "title": "SONOFF MINI-ZBD MINI Dry Zigbee Dry Contact Smart Switch AC "
+   },
+   {
+    "date": "2026-12-27",
+    "status": "Payment Completed",
+    "sale": 1.4,
+    "commission": 0.09,
+    "title": "5pcs USB TYPE-C conversion board 2.54MM DIP CC1 CC2 5.1K pul"
    },
    {
     "date": "2026-12-27",
