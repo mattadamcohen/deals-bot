@@ -500,6 +500,9 @@ def stories_due(st):
     cands.sort(key=score, reverse=True)
     for p in cands[:3]:
         it = item(p)
+        if not refresh(it):  # live price; skip items that are gone
+            done.append(it["id"])
+            continue
         it["img_path"] = fetch_img(it)
         if not it["img_path"]:
             continue
