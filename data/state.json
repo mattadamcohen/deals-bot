@@ -31,6 +31,7 @@
   "switch controller": "2026-12-23T11:01:56.732688+00:00",
   "tool set home": "2026-12-27T07:46:42.201118+00:00",
   "toy storage organizer": "2026-12-24T18:45:56.584252+00:00",
+  "vegetable peeler": "2026-12-27T08:31:05.894518+00:00",
   "waterproof sealing tape": "2026-12-26T06:01:18.672841+00:00",
   "wireless earbuds": "2026-12-25T05:16:27.152017+00:00"
  },
@@ -239,7 +240,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 6
+  "2026-12-27": 7
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1147,6 +1148,7 @@
   "kitchen faucet splash pad": "2026-11-26T16:45:45.998440+00:00",
   "kitchen foldable food mesh": "2026-12-17T10:45:59.495593+00:00",
   "kitchen food containers set": "2026-12-24T12:01:28.865107+00:00",
+  "kitchen potato peeler fruits": "2026-12-27T08:31:11.153887+00:00",
   "kitchenaid classic multifunction can": "2026-11-30T11:30:50.569977+00:00",
   "kitchenaid classic pizza wheel": "2026-12-22T17:04:36.794746+00:00",
   "kitchenaid maple wood tool": "2026-12-22T17:04:36.850318+00:00",
@@ -3287,7 +3289,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-27T07:46:46.622248+00:00",
+ "last_post_at": "2026-12-27T08:31:11.153745+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4666,27 +4668,11 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-26-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-26-22",
    "store": "amazon_focus",
    "url": "focus"
-  },
-  {
-   "id": "1005005048127489",
-   "not_before": "2026-12-27T08:30:00+00:00",
-   "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
-   "over_cap_ok": true,
-   "sid": "proven-1005005048127489-2026-12-27",
-   "store": "aliexpress"
   },
   {
    "id": "1005011618338650",
@@ -4717,6 +4703,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-27-9",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-27-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5645,6 +5639,7 @@
   "ali-1005007609780959": "2026-12-26T18:46:02.723611+00:00",
   "ali-1005007628433434": "2026-11-23T19:30:56.080876+00:00",
   "ali-1005007635097008": "2026-11-28T19:31:07.233247+00:00",
+  "ali-1005007635541423": "2026-12-27T08:31:11.105558+00:00",
   "ali-1005007636147815": "2026-11-28T16:45:48.342551+00:00",
   "ali-1005007636277321": "2026-12-10T14:06:31.038748+00:00",
   "ali-1005007650509472": "2026-11-24T07:00:57.011408+00:00",
@@ -6255,10 +6250,10 @@
  "proven_day": "2026-12-27",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/rc wall climbing car",
   "pick",
   "pick",
-  "aliexpress/tool set home"
+  "aliexpress/tool set home",
+  "aliexpress/vegetable peeler"
  ],
  "recent_groups": [
   "videogames",
@@ -6269,17 +6264,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "car",
   "kitchen",
   "kids",
   "tech",
   "kids",
-  "home"
+  "home",
+  "kitchen"
  ],
  "recent_titles": [
-  "Shoe Dryer Portable Electric Shoe and Boot Dryer 180\u00b0 Folding Design Smart Display for Shoes Gloves Hats Socks Ski Boots",
   "Lenovo LS105 Gaming Wireless Headphone with Mic 30H Over-Ear Headphones Bluetooth 6.0 Foldable HIFI Sound Sport Earphones Choice",
   "Multifunctional Electrician Test Screwdriver AC Non-contact Induction Test Pen Voltage Tester 70-600V Red Green Induction Lights",
   "Spring Autumn Men's Casual Sneakers Waterproof Vulcanized Shoes 2024 Men Comforthable Sneakers Men Casual Shoes Plus Size 39-44",
@@ -6290,7 +6284,8 @@
   "1:16 Scale Remote Control Monster Truck High Speeds 20KM/H Off-Road RC Car with LED Lights for Adults Kids Durable Birthday Gift",
   "Xiaomi Smart Camera C100 2K Wireless Security Camera 3MP 128 Degree Wide Angle Color Night Vision AI Human Detection Privacy Shutter Two Way Audio Indoor IP Camera",
   "Harry Potter-style Haries Penggemar Nimbus 2000 Floating Broom Pen Magnetic Levitating Ballpoint Pen Desk Toy Gift",
-  "3pcs/set Multifunctional Vegetable Slicer Stainless Steel with Washing Basin &Drain Basket,Kitchen Food Chopper for Home Cooking"
+  "3pcs/set Multifunctional Vegetable Slicer Stainless Steel with Washing Basin &Drain Basket,Kitchen Food Chopper for Home Cooking",
+  "Kitchen Potato Peeler Fruits Vegetables Planer Professional Carrots Melon Chopper Grater Scraper Planing Tool Home"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
