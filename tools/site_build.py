@@ -461,14 +461,19 @@ def today_page(history, rate):
         ids = json.loads((ROOT / "data" / "ig_today.json").read_text()).get("ids", [])
     except Exception:
         ids = []
+    try:
+        stories = json.loads((ROOT / "data" / "ig_today.json").read_text()).get("stories", [])
+    except Exception:
+        stories = []
     by = {d["id"]: d for d in history}
-    items = [by[i] for i in ids if i in by]
+    nums = {i: n for n, i in enumerate(stories, 1)}
+    items = [by[i] for i in stories if i in by][::-1] + [by[i] for i in ids if i in by and i not in nums]
     if len(items) < 3:  # fall back to the newest deals so the page is never empty
         items += [d for d in sorted(history, key=lambda d: d.get("posted_at", ""), reverse=True) if d not in items][:6 - len(items)]
     names = (json.loads((ROOT / "config.json").read_text()).get("ig_names") or {})
     from html import escape as h
     cards = []
-    for d in items[:9]:
+    for d in items[:20]:
         nm = (names.get(d["id"]) or {}).get("name") or d.get("title_he") or d.get("title_en") or ""
         if d.get("store") == "amazon":
             price = '<b class="amz">למחיר העדכני באמזון</b>'
@@ -481,8 +486,9 @@ def today_page(history, rate):
         link = d.get("link") or ""
         if not link.startswith("http"):
             continue
+        num = f'<em>#{nums[d["id"]]}</em> ' if d["id"] in nums else ""
         cards.append(f'<a class="c" href="{h(link)}" target="_blank" rel="noopener sponsored"><img src="{h(d.get("img") or "")}" alt="" loading="lazy">'
-                     f'<span class="n">{h(nm[:70])}</span>{price}<span class="go">לדיל ←</span></a>')
+                     f'<span class="n">{num}{h(nm[:70])}</span>{price}<span class="go">לדיל ←</span></a>')
     page = f"""<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>הדילים של היום | TopILDeals</title><meta name="robots" content="noindex">
 <style>body{{margin:0;font-family:Heebo,Arial,sans-serif;background:#0B1B2E;color:#fff}}.w{{max-width:520px;margin:0 auto;padding:18px}}
@@ -490,8 +496,8 @@ h1{{font-size:30px;margin:8px 0 2px;text-align:center}}h1 i{{color:#ff7a00;font-
 .tg{{display:block;text-align:center;background:linear-gradient(#ffc41e,#ff5800);color:#0B1B2E;font-weight:900;font-size:20px;padding:14px;border-radius:40px;text-decoration:none;margin:10px 0 18px}}
 .c{{display:grid;grid-template-columns:96px 1fr;grid-template-rows:auto auto auto;gap:2px 12px;background:#fff;color:#10182c;border-radius:16px;padding:10px;margin:10px 0;text-decoration:none}}
 .c img{{grid-row:1/4;width:96px;height:96px;object-fit:contain;border-radius:10px;background:#f4f5f8}}.n{{font-weight:800;font-size:16px}}
-.c b{{color:#ff5800;font-size:22px}}.c b.amz{{font-size:16px}}.go{{color:#1846be;font-weight:800}}small{{display:block;color:#8b97b5;text-align:center;margin-top:18px}}</style></head>
-<body><div class="w"><h1>Top<i>IL</i>Deals</h1><p class="s">למה לשלם כפול? הדילים מהאינסטגרם של היום 👇</p>
+.c em{{font-style:normal;background:#ff5800;color:#fff;border-radius:10px;padding:0 6px}}.c b{{color:#ff5800;font-size:22px}}.c b.amz{{font-size:16px}}.go{{color:#1846be;font-weight:800}}small{{display:block;color:#8b97b5;text-align:center;margin-top:18px}}</style></head>
+<body><div class="w"><h1>Top<i>IL</i>Deals</h1><p class="s">למה לשלם כפול? הדילים מהאינסטגרם של היום 👇<br>ראיתם דיל בסטורי? חפשו את המספר שלו</p>
 <a class="tg" href="https://t.me/topildeals">✈️ כל הדילים בטלגרם: t.me/topildeals</a>{''.join(cards)}
 <a class="tg" href="https://israelideals.com/">🌐 עוד מאות דילים באתר</a>
 <small>קישורי שותפים: אם תקנו דרכם נקבל עמלה קטנה, בלי תוספת מחיר עבורכם. המחירים באלי נבדקים בזמן הפרסום ועשויים להשתנות.</small></div></body></html>"""

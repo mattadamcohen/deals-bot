@@ -784,7 +784,7 @@ def telegram_slide(subs=700):
     return im.convert("RGB")
 
 
-def story(it, rate, date_txt):
+def story(it, rate, date_txt, num=None):
     W, H = 1080, 1920
     im = navy_bg(W, H, seed=4)
     confetti(im, 50, seed=51, region=(0, 0, W, 520))
@@ -813,7 +813,18 @@ def story(it, rate, date_txt):
         if has_was:
             strike_text(d, (x_now - nw / 2 - 120, 1475), f"₪{ils(it['was'], rate)}", font(700, 62), (170, 178, 200))
         text(d, (W / 2, 1560), f"המחיר נבדק ב-{date_txt}, עשוי להשתנות", font(700, 34), (160, 170, 200))
-    s = text_pill("לקישור: israelideals.com", font(900, 58), NAVY, grad=(YELLOW, ORANGE2), padx=50, h=116)
-    shadow(im, s, (W // 2 - s.width // 2, 1630), blur=12, off=(0, 8), alpha=130)
-    text(d, (W / 2, 1830), "@topildeals", font(800, 48), (200, 212, 240))
+    if num:
+        s = text_pill(f"דיל #{num} · הקישור בביו", font(900, 60), NAVY, grad=(YELLOW, ORANGE2), padx=50, h=118)
+        shadow(im, s, (W // 2 - s.width // 2, 1630), blur=12, off=(0, 8), alpha=130)
+        text(d, (W / 2, 1800), "israelideals.com/today", font(800, 44), WHITE)
+        text(d, (W / 2, 1862), "@topildeals", font(800, 40), (200, 212, 240))
+        b = Image.new("RGBA", (190, 190), (0, 0, 0, 0))
+        bd = ImageDraw.Draw(b)
+        bd.ellipse([0, 0, 189, 189], fill=ORANGE2, outline=WHITE, width=6)
+        text(bd, (95, 97), f"#{num}", font(900, 84), WHITE)
+        shadow(im, b, (W - 250, 300), blur=10, off=(0, 6), alpha=120)
+    else:
+        s = text_pill("לקישור: israelideals.com", font(900, 58), NAVY, grad=(YELLOW, ORANGE2), padx=50, h=116)
+        shadow(im, s, (W // 2 - s.width // 2, 1630), blur=12, off=(0, 8), alpha=130)
+        text(d, (W / 2, 1830), "@topildeals", font(800, 48), (200, 212, 240))
     return im.convert("RGB")

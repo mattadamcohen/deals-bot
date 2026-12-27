@@ -496,7 +496,9 @@ def update_today(st):
     for f in sorted(st.get("feed", []), key=lambda f: f["at"], reverse=True):
         if f["at"] >= cut:
             ids += [i for i in f["items"] if i not in ids]
-    TODAY_FILE.write_text(json.dumps({"updated": now().isoformat(), "ids": ids}, ensure_ascii=False))
+    day = now().date().isoformat()
+    TODAY_FILE.write_text(json.dumps({"updated": now().isoformat(), "ids": ids,
+                                      "stories": st.get("story_nums", {}).get(day, [])}, ensure_ascii=False))
 
 
 def publish_due(st):
@@ -566,14 +568,34 @@ def stories_due(st):
         if not it["img_path"]:
             continue
         OUT.mkdir(parents=True, exist_ok=True)
+        numbered = st.setdefault("story_nums", {}).setdefault(day, [])
+        num = len(numbered) + 1
         f = OUT / f"story-{t.strftime('%m%d')}-{it['id']}.jpg"
-        S.story(it, RATE, ddmm(t)).save(f, quality=90)
+        S.story(it, RATE, ddmm(t), num=num).save(f, quality=90)
+        manual = st.setdefault("manual_stories", {}).setdefault(day, [])
+        hour_ok = t.hour >= int(P.get("manual_story_from", 11))
+        if len(manual) < int(P.get("manual_stories_per_day", 2)) and hour_ok and score(p) >= P.get("manual_story_min_score", 60):
+            # best deals: Matt posts these himself so he can add the link sticker (the API can't)
+            numbered.append(it["id"])
+            manual.append(it["id"])
+            done.append(it["id"])
+            st["last_story"] = t.isoformat()
+            update_today(st)
+            save(st)
+            with open(f, "rb") as fh:
+                tg("sendPhoto", files={"photo": fh}, chat_id=OWNER,
+                   caption=(f"📲 סטורי #{num} לפרסום ידני עם סטיקר קישור\n\n1. שמרו את התמונה ופרסמו כסטורי באינסטגרם\n"
+                            f"2. הוסיפו סטיקר קישור עם הלינק הזה:\n{it['link']}")[:1024])
+            log_row("story-manual", {}, [it["id"]], [it["name"]], [it["link"]], "")
+            return
         url = host([f])[0]
         mid = publish_story(url)
         done.append(it["id"])
         st["last_story"] = t.isoformat()
         if mid:
+            numbered.append(it["id"])
             log_row("story", {}, [it["id"]], [it["name"]], [it["link"]], mid)
+            update_today(st)
         save(st)
         return
 
@@ -585,7 +607,8 @@ def cleanup(st):
         if rel not in keep and f.stat().st_mtime < time.time() - 3 * 86400:
             f.unlink()
     st["drafts"] = {k: v for k, v in st["drafts"].items() if v.get("slot", "") >= (now() - timedelta(days=14)).isoformat()}
-    st["stories"] = {k: v for k, v in st.get("stories", {}).items() if k >= (now() - timedelta(days=7)).date().isoformat()}
+    for key in ("stories", "story_nums", "manual_stories"):
+        st[key] = {k: v for k, v in st.get(key, {}).items() if k >= (now() - timedelta(days=7)).date().isoformat()}
 
 
 def tick():
