@@ -243,7 +243,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 18
+  "2026-12-27": 19
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -557,6 +557,7 @@
   "B0HLKFXY24": "2026-12-03T07:15:54.675617+00:00",
   "B0HM7T99TV": "2026-11-28T14:31:39.099621+00:00",
   "B0HMCQKSNP": "2026-12-14T20:47:21.034617+00:00",
+  "B0HMH9HPYN": "2026-12-27T14:16:53.814972+00:00",
   "B0HMY8GGBB": "2026-12-21T12:47:02.640812+00:00",
   "B0HN54M6Y2": "2026-12-05T17:45:50.794594+00:00",
   "B0HN5V84F1": "2026-12-07T07:15:56.671938+00:00",
@@ -784,6 +785,7 @@
   "columbia sequoia grove ii": "2026-12-12T06:32:13.515146+00:00",
   "columbia watertight ii rain": "2026-12-21T15:03:10.630177+00:00",
   "compression packing cube set": "2026-12-05T16:04:42.089818+00:00",
+  "computer speakers": "2026-12-27T14:16:53.814979+00:00",
   "contigo easy clean": "2026-12-06T07:30:52.366883+00:00",
   "converse standard fit core": "2026-12-20T17:34:23.546203+00:00",
   "coospo hw hrm sensor": "2026-12-26T14:31:03.561174+00:00",
@@ -3070,7 +3072,7 @@
  "last_group_at": "2026-12-27T12:18:03.413112+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T13:04:43.553891+00:00",
- "last_post_at": "2026-12-27T14:01:20.416107+00:00",
+ "last_post_at": "2026-12-27T14:16:53.814579+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4233,15 +4235,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B0H79CHW36",
-   "not_before": "2026-12-24T13:30:00+00:00",
-   "over_cap_ok": false,
-   "sid": "pick-1222-B0H79CHW36",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0H79CHW36?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "1005013281685676",
    "not_before": "2026-12-27T13:00:00+00:00",
    "over_cap_ok": true,
@@ -5265,6 +5258,7 @@
   "B0H75RQRZD": "2026-11-15T18:45:41.650155+00:00",
   "B0H791TCFB": "2026-12-18T06:31:21.114506+00:00",
   "B0H793GLP9": "2026-12-16T15:46:12.590391+00:00",
+  "B0H79CHW36": "2026-12-27T14:16:53.768093+00:00",
   "B0H85JSPWJ": "2026-11-23T08:01:13.160982+00:00",
   "B0H87K51V4": "2026-11-21T18:31:42.592257+00:00",
   "B0H9VKQLBT": "2026-12-13T18:31:03.009143+00:00",
@@ -6159,7 +6153,7 @@
  "proven_day": "2026-12-27",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "kitchen/510136",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -6173,17 +6167,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "kitchen",
   "sport",
   "tech",
   "kids",
   "kitchen",
   "fashion",
   "kids",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "3pcs/set Multifunctional Vegetable Slicer Stainless Steel with Washing Basin &Drain Basket,Kitchen Food Chopper for Home Cooking",
   "Kitchen Potato Peeler Fruits Vegetables Planer Professional Carrots Melon Chopper Grater Scraper Planing Tool Home",
   "New Fashion Fluffy Platform Slippers for Women 2025 Winter Plush Warm Cotton Shoes Woman Comfort Non Slip Unisex Home Slippers",
   "4-IN-1 Car Jump Starter with Air Compressor Peak 4000A Auto Battery Booster 200PSI Air Pump Portable Power Bank Tire Inflator",
@@ -6194,7 +6187,8 @@
   "Owala FreeSip Sway Stainless Steel Water Bottle 40 oz Black Cherry",
   "PUMA Men's Tazon 6 Cross Training Shoes",
   "Shuttle Art 80 Colored Pencils for Adults, Soft Core Color Pencil, Drawing Supplies for Adults Kids Artists Beginners Drawing Coloring Sketching",
-  "U.S. POLO ASSN. Men's Cotton Blend 1/4 Zip Pullover Sweater with Rib Yoke"
+  "U.S. POLO ASSN. Men's Cotton Blend 1/4 Zip Pullover Sweater with Rib Yoke",
+  "Computer Speakers, USB Powered Soundbar with Bluetooth 5.3, USB-C, Stereo Sound, Plug-n-Play Setup & 3 RGB Modes for Desktop PC, Mac, Laptop,& Monitor"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6620,7 +6614,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 4,
+ "since_ali": 5,
  "tg_offset": 260137211,
  "user_msgs": [
   {
