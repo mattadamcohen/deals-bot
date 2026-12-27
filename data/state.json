@@ -16,6 +16,7 @@
   "indoor security camera": "2026-12-23T20:15:48.190305+00:00",
   "kids gift toy": "2026-12-24T06:45:55.465753+00:00",
   "kids night light": "2026-12-25T15:46:09.117646+00:00",
+  "kids science experiment kit": "2026-12-27T18:16:08.069752+00:00",
   "kids thermal printer": "2026-12-27T11:46:07.506819+00:00",
   "kitchen gadgets": "2026-12-27T10:31:12.777748+00:00",
   "lint remover": "2026-12-25T13:16:42.459598+00:00",
@@ -26,7 +27,6 @@
   "power bank": "2026-12-25T12:31:37.039380+00:00",
   "ps5 accessories": "2026-12-26T11:01:36.535106+00:00",
   "rc wall climbing car": "2026-12-27T06:45:50.811424+00:00",
-  "retro handheld game console": "2026-12-23T16:46:05.783619+00:00",
   "shower head high pressure": "2026-12-26T19:31:15.063847+00:00",
   "smart watch": "2026-12-26T05:16:14.238642+00:00",
   "squishy set": "2026-12-25T20:31:13.153088+00:00",
@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 31
+  "2026-12-27": 32
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -950,6 +950,7 @@
   "hagon pro disposable rain": "2026-12-21T08:19:35.705725+00:00",
   "hair gem stamper kit": "2026-11-29T10:01:03.483728+00:00",
   "hand pressure foam sprayer": "2026-12-11T13:01:08.551050+00:00",
+  "hand-cranked generator student science": "2026-12-27T18:16:12.741173+00:00",
   "handmade rattan bread proofing": "2026-12-10T17:17:30.585340+00:00",
   "hanes undershirt crewneck pack": "2026-12-12T10:31:57.962469+00:00",
   "haries penggemar nimbus floating": "2026-12-27T07:12:24.474697+00:00",
@@ -2440,7 +2441,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 712,
+ "giveaway_last_count": 713,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3054,7 +3055,8 @@
   "1035644074",
   "988593562",
   "2132856956",
-  "1410805356"
+  "1410805356",
+  "1467667466"
  ],
  "group_idx": 6,
  "group_sent": {
@@ -3074,7 +3076,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-27T18:01:24.490450+00:00",
+ "last_post_at": "2026-12-27T18:16:12.741019+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3185,7 +3187,7 @@
    "left": 0
   },
   "2026-12-27": {
-   "joined": 3,
+   "joined": 4,
    "left": 2
   }
  },
@@ -4225,17 +4227,6 @@
    "sid": "pick-1224-1005008858664753",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c4TbgIdG"
-  },
-  {
-   "alt": [],
-   "at": "2026-12-27T17:00:00+00:00",
-   "id": "B08P54Q39J",
-   "not_before": "2026-12-27T17:00:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B08P54Q39J",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B08P54Q39J"
   },
   {
    "alt": [],
@@ -5651,6 +5642,7 @@
   "ali-1005009926440797": "2026-12-09T15:32:44.090831+00:00",
   "ali-1005009937260935": "2026-11-20T11:31:01.224284+00:00",
   "ali-1005009943157236": "2026-12-25T05:16:33.091372+00:00",
+  "ali-1005009952358983": "2026-12-27T18:16:12.705839+00:00",
   "ali-1005009959986967": "2026-11-24T05:45:49.349217+00:00",
   "ali-1005009960242702": "2026-12-17T11:46:21.784730+00:00",
   "ali-1005009960353255": "2026-12-25T09:01:18.812553+00:00",
@@ -6080,10 +6072,10 @@
  "proven_day": "2026-12-27",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pc/300189",
   "pick",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/kids science experiment kit"
  ],
  "recent_groups": [
   "electronics",
@@ -6094,17 +6086,16 @@
   "pc"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "kids",
   "home",
   "tech",
   "kitchen",
   "other",
-  "other"
+  "other",
+  "kids"
  ],
  "recent_titles": [
-  "Computer Speakers, USB Powered Soundbar with Bluetooth 5.3, USB-C, Stereo Sound, Plug-n-Play Setup & 3 RGB Modes for Desktop PC, Mac, Laptop,& Monitor",
   "New LED Modern Desktop Vanity Mirror, Portable 3 Color Light LED Makeup Mirror Touching Mirror Women Bedroom Dressing Mirror",
   "SONOFF SNZB-04PR2 SenseGuard DW Gen2 Zigbee Door/Window Sensor Active Security with Tamper Alerts App Monitoring via ZBBridge-P",
   "ForTCL Dedicated 3.5mm Jack Plug RCA Cable 3.5 Aux Male To 3 RCA Female Adapter Mini Aux Stereo Audio Video AV Adapter Cables",
@@ -6115,7 +6106,8 @@
   "TP-Link ER605, Wired Gigabit VPN Router",
   "Adjustable Pot Rack Organizer, Kitchen Stainless Steel Pot Storage Rack ,Multi-Layer Household Pot and Pan Organzier for Kitchen",
   "Shower Steamers Aromatherapy Gifts for Women, Relief 8 Pack",
-  "1-10PCS SONOFF Extreme Zigbee IntelligenSwitch ZBMINIR2 Detach Relay Remote Group Control via eWeLink Support Zigbee 3.0 Gateway"
+  "1-10PCS SONOFF Extreme Zigbee IntelligenSwitch ZBMINIR2 Detach Relay Remote Group Control via eWeLink Support Zigbee 3.0 Gateway",
+  "Hand-cranked Generator Student Science and Technology Children's Handmade Diy Material Random Color"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6545,8 +6537,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
- "tg_offset": 260137217,
+ "since_ali": 0,
+ "tg_offset": 260137218,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
