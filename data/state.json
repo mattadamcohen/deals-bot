@@ -244,7 +244,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 24
+  "2026-12-27": 25
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -579,12 +579,14 @@
   "B0HTMMKF37": "2026-12-07T15:31:27.096610+00:00",
   "B0HTPXQSMQ": "2026-12-18T09:31:21.973419+00:00",
   "B0HTQP4YVN": "2026-12-21T15:35:21.366135+00:00",
+  "B0HTTTX5CL": "2026-12-27T16:01:20.859599+00:00",
   "B0HV2Z7WSR": "2026-12-08T14:31:00.650800+00:00",
   "B0HW36WTL1": "2026-12-16T18:05:31.911590+00:00",
   "B0HWCWL7MF": "2026-12-17T16:31:40.670393+00:00",
   "B0HWHJK5MK": "2026-12-21T07:47:53.892395+00:00",
   "acer hk wired headphones": "2026-12-14T13:01:46.174626+00:00",
   "acer iconia tab a": "2026-12-06T15:01:19.706366+00:00",
+  "acer pack headphones for": "2026-12-27T16:01:20.859604+00:00",
   "acrylic badge storage box": "2026-12-24T18:46:00.023583+00:00",
   "acrylic display storage box": "2026-11-28T18:15:52.646377+00:00",
   "acrylic magnetic bracket case": "2026-12-19T17:31:54.881378+00:00",
@@ -1605,7 +1607,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-12-18",
   "focus-men-s-brand-fashion-2026-12-12-21",
   "focus-men-s-brand-fashion-2026-12-13-11",
   "focus-men-s-brand-fashion-2026-12-13-12",
@@ -1664,7 +1665,8 @@
   "focus-men-s-brand-fashion-2026-12-26-18",
   "focus-men-s-brand-fashion-2026-12-26-21",
   "focus-men-s-brand-fashion-2026-12-27-11",
-  "focus-men-s-brand-fashion-2026-12-27-12"
+  "focus-men-s-brand-fashion-2026-12-27-12",
+  "focus-men-s-brand-fashion-2026-12-27-18"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3078,7 +3080,7 @@
  "last_group_at": "2026-12-27T12:18:03.413112+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T13:04:43.553891+00:00",
- "last_post_at": "2026-12-27T15:46:46.923825+00:00",
+ "last_post_at": "2026-12-27T16:01:20.859298+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4267,17 +4269,6 @@
   },
   {
    "alt": [],
-   "at": "2026-12-27T14:00:00+00:00",
-   "id": "B0GQBH9K8M",
-   "not_before": "2026-12-27T14:00:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B0GQBH9K8M",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0GQBH9K8M"
-  },
-  {
-   "alt": [],
    "at": "2026-12-27T14:45:00+00:00",
    "id": "B0815HV2TR",
    "not_before": "2026-12-27T14:45:00+00:00",
@@ -4519,22 +4510,6 @@
    "url": "https://www.amazon.com/dp/B07GR99RFV"
   },
   {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-27-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-27-14",
-   "store": "ali_coupon",
-   "url": "coupon"
-  },
-  {
    "alt": [],
    "at": "2026-12-27T13:15:00+00:00",
    "id": "B09H3NR4NG",
@@ -4558,6 +4533,64 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-27-17",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-27T16:15:00+00:00",
+   "id": "B0H73PWNMR",
+   "not_before": "2026-12-27T16:15:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1227b-B0H73PWNMR",
+   "store": "amazon",
+   "url": "https://link.amazon/B01i3GZCz"
+  },
+  {
+   "alt": [],
+   "id": "1005013457363886",
+   "not_before": "2026-12-27T16:45:00+00:00",
+   "over_cap_ok": true,
+   "ships_il": true,
+   "sid": "pick-1227b-1005013457363886",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4NwrMiM"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-27T17:15:00+00:00",
+   "id": "B0HDQX34KK",
+   "not_before": "2026-12-27T17:15:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1227b-B0HDQX34KK",
+   "store": "amazon",
+   "url": "https://link.amazon/B0ddJ6DSf"
+  },
+  {
+   "alt": [],
+   "id": "1005013522495896",
+   "not_before": "2026-12-27T17:45:00+00:00",
+   "over_cap_ok": true,
+   "ships_il": true,
+   "sid": "pick-1227b-1005013522495896",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c2xcZxWu"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-27-18",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-27-18",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5164,6 +5197,7 @@
   "B0GP9T37P2": "2026-12-16T11:16:37.240395+00:00",
   "B0GQ4GHF2M": "2026-12-22T06:16:17.263577+00:00",
   "B0GQ4GPC6M": "2026-12-19T16:46:20.145386+00:00",
+  "B0GQBH9K8M": "2026-12-27T16:01:20.841310+00:00",
   "B0GQH2QVG7": "2026-12-06T18:15:55.347405+00:00",
   "B0GQVL33CS": "2026-12-12T10:31:57.914336+00:00",
   "B0GQZFCYVY": "2026-12-11T16:16:37.762598+00:00",
@@ -6114,8 +6148,8 @@
  "proven_day": "2026-12-27",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/mini projector",
+  "pick",
   "pick",
   "pick"
  ],
@@ -6128,17 +6162,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "kids",
   "fashion",
   "tech",
   "beauty",
   "other",
   "tech",
   "fashion",
-  "other"
+  "other",
+  "kids"
  ],
  "recent_titles": [
-  "Marklife P15 Mini Label Printer Portable Thermal Bluetooth Adhesive Paper Printer Stickers Maker Inkless Tag Labeling Machine",
   "26 Key Chiikawa LED Keyboard Keychain Fidget Toys Clicker Sensory Toy for Stress Relief Keyboard Keychain Fidget Toy for Fans",
   "Owala FreeSip Sway Stainless Steel Water Bottle 40 oz Black Cherry",
   "PUMA Men's Tazon 6 Cross Training Shoes",
@@ -6149,7 +6182,8 @@
   "SONOFF SNZB-04PR2 SenseGuard DW Gen2 Zigbee Door/Window Sensor Active Security with Tamper Alerts App Monitoring via ZBBridge-P",
   "ForTCL Dedicated 3.5mm Jack Plug RCA Cable 3.5 Aux Male To 3 RCA Female Adapter Mini Aux Stereo Audio Video AV Adapter Cables",
   "PROJECT CLOUD Memory Foam Fashion Sneakers for Women Casual Womens Shoes",
-  "Bedsure Pillows Queen Size Set of 2, Bed Pillows for Sleeping"
+  "Bedsure Pillows Queen Size Set of 2, Bed Pillows for Sleeping",
+  "Acer 2\u2011Pack Kids Headphones for School, 3.5mm Jack, w/Mic HK03\u20112P"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6490,6 +6524,10 @@
   "pick-1227-B0GQBH9K8M",
   "pick-1227-B0H79CHW36",
   "pick-1227-B0H8Z14572",
+  "pick-1227b-1005013457363886",
+  "pick-1227b-1005013522495896",
+  "pick-1227b-B0H73PWNMR",
+  "pick-1227b-B0HDQX34KK",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -6575,7 +6613,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260137211,
  "user_msgs": [
   {
