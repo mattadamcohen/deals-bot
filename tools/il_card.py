@@ -92,7 +92,7 @@ def cover(items, title=None):
     d = ImageDraw.Draw(im)
     d.rectangle([0, 1205, W, 1295], fill=NAVY)
     T(d, (W // 2, 1250), "החליקו לכל הדילים", heb(800, 44), GOLD)
-    T(d, (W // 2, 1322), "לינק בביו / \u200e@ilamazondeals\u200e", heb(700, 32), (40, 40, 40))
+    T(d, (W // 2, 1322), "לינק בביו / \u200e@topildeals\u200e", heb(700, 32), (40, 40, 40))
     return im
 
 
@@ -175,7 +175,7 @@ def card(post, name="", img=None):
             continue
         T(d, (xr, 1250), t, f, c, anchor="rm")
         xr -= d.textlength(t, font=f)
-    T(d, (W // 2, 1322), "לינק בביו / \u200e@ilamazondeals\u200e", heb(700, 32), (40, 40, 40))
+    T(d, (W // 2, 1322), "לינק בביו / \u200e@topildeals\u200e", heb(700, 32), (40, 40, 40))
     return im
 
 

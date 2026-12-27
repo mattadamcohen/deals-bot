@@ -83,7 +83,7 @@ def ad2():
     for i, (k, x, y, r) in enumerate([("reebok", 40, 30, -4), ("baseus", 390, 45, 3), ("owala", 60, 375, 3), ("fossil", 390, 385, -3)]):
         tile(im, k, x, y, 290, 280, R, rot=r)
     cta(im, 1000, 560, "הצטרפו בחינם", R, (255, 255, 255), 54)
-    T(d, (1000, 655), "@ilamazondeals", heb(800, 38), (255, 214, 60))
+    T(d, (1000, 655), "@topildeals", heb(800, 38), (255, 214, 60))
     return im
 
 
@@ -119,7 +119,7 @@ def ad4():
     T(d, (330, 270), "הפיד שלך", heb(900, 92), Y)
     T(d, (330, 360), "כשאתה בערוץ 🔥".replace(" 🔥", ""), heb(900, 56), (255, 255, 255))
     cta(im, 330, 500, "הצטרפו לערוץ", Y, (20, 10, 40), 58)
-    T(d, (330, 600), "@ilamazondeals", heb(800, 40), (255, 255, 255))
+    T(d, (330, 600), "@topildeals", heb(800, 40), (255, 255, 255))
     rows = [("adidas", "נעלי ריצה Adidas"), ("logitech", "עכבר Logitech"), ("cerave", "ג׳ל ניקוי CeraVe"), ("stanley", "ספל Stanley")]
     for i, (k, txt) in enumerate(rows):
         x, y, w, h = 650 + (i % 2) * 30, 40 + i * 168, 580, 150

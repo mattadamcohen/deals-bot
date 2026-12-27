@@ -4,8 +4,8 @@ Paste or attach this file at the start of a new chat. It covers what exists, how
 
 ## 1. What this is
 Matt (Ra'anana, Israel) runs a fully automated deals business called **IL Deals**.
-- **Telegram channel:** @ilamazondeals (t.me/ilamazondeals), titled "Top Amazon & AliExpress". Posts go out through the bot **@ILAmazonbot**. About 11 subscribers so far.
-- **Instagram:** @ilamazondeals (IG user id 17841425400607402, Graph API v23.0).
+- **Telegram channel:** @topildeals (t.me/topildeals, renamed from @ilamazondeals on Dec 27 2026), titled "Top Amazon & AliExpress". Posts go out through the bot **@ILAmazonbot**. About 11 subscribers so far.
+- **Instagram:** @ilamazondeals (to be renamed) (IG user id 17841425400607402, Graph API v23.0).
 - **Amazon Associates tag:** `ilamazondeals-20`. **AliExpress affiliate tracking ID:** `ilamazondeals` (AliExpress Open Platform app is approved; product.query, productdetail, featuredpromo, link.generate and order.list all work. hotproduct needs separate approval).
 - **Post language:** Hebrew first, then English. Prices are shown in shekels (~₪, from a daily FX rate cached in data/fx.json; it was 3.3428 on Nov 21).
 - **Code:** public GitHub repo **mattadamcohen/deals-bot** (Python). It runs on GitHub Actions, triggered by cron-job.org (deals runs, plus an ig-dm job every 15 minutes that also kicks off deals.yml).
@@ -38,7 +38,7 @@ Matt (Ra'anana, Israel) runs a fully automated deals business called **IL Deals*
 - **Product-video posts** at 14:00 and 21:00 (title banner and price overlay, from deals posted with a video in the last 36 hours).
 - **Carousel** every 3 days in the 14:00 slot (it replaces the video post that day).
 - IG pickers exclude AliExpress items for reels and carousels.
-- **Every IG post gets a links comment.** Comments must be short: **use short AliExpress links** (aliexpress.link() gives s.click.aliexpress.com/e/_xxx) and **one comment per product**, because IG rejects long comments. Fallback: links in the caption (ig_links_in_caption). Captions also send people to t.me/ilamazondeals and the bio link. The "comment לינק" DM flow runs in ig_dm.py.
+- **Every IG post gets a links comment.** Comments must be short: **use short AliExpress links** (aliexpress.link() gives s.click.aliexpress.com/e/_xxx) and **one comment per product**, because IG rejects long comments. Fallback: links in the caption (ig_links_in_caption). Captions also send people to t.me/topildeals and the bio link. The "comment לינק" DM flow runs in ig_dm.py.
 - The API can't pin posts; Matt pins manually.
 - **Posted Nov 21:**
   - A 3-tile "WELCOME TO THE HOTTEST DEALS" grid banner (grid_3, grid_2, grid_1; 4:5 with a 34px overlap so the 3:4 grid crop lines up). Matt needs to unpin the 2 giveaway posts and pin right, middle, left. He may wait until the giveaway ends.
@@ -92,7 +92,7 @@ $50 Amazon gift card. Runs Nov 18 to 30, drawn automatically Dec 1 at 12:00. Ent
 - **Classic reel:** tools/reel.py.
 - **Fonts:** Heebo for Hebrew (raqm RTL). Use the logo at assets/ilamazondeals-logo.png. Brand colors are blue and yellow, with pink and orange accents.
 - **Print:**
-  - tools/flyer.py: black-and-white A4 tear-off poster and sticker sheet, using Matt's exact QR (cropped from his image) that points to t.me/ilamazondeals.
+  - tools/flyer.py: black-and-white A4 tear-off poster and sticker sheet, using Matt's exact QR (cropped from his image) that points to t.me/topildeals.
   - tools/flyer_color.py: color party and blue-confetti flyers, A4 and A5.
   - Text on both: "Hottest Amazon & AliExpress Deals" / "Free shipping deals to Israel" / "Join our Telegram community now!".
   - Verify QR codes with the OpenCV WeChat decoder.

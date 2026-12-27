@@ -175,7 +175,7 @@ def neon(tag="אירוע הדילים הכי גדול של השנה!", l1="BLACK
     d.rounded_rectangle(bx, radius=90, fill=(12, 10, 40), outline=LIME, width=7)
     T(d, (W / 2, 1560), cta1, heb(900, 60), (255, 255, 255))
     T(d, (W / 2, 1632), cta2, heb(700, 38), (180, 255, 240))
-    pill(im, W / 2, 1790, "@ilamazondeals  ·  israelideals.com", heb(800, 44), (255, 255, 255), (255, 96, 32), padx=44)
+    pill(im, W / 2, 1790, "@topildeals  ·  israelideals.com", heb(800, 44), (255, 255, 255), (255, 96, 32), padx=44)
     return im
 
 
@@ -192,7 +192,7 @@ def collage():
     m = Image.new("L", (110, 110), 0)
     ImageDraw.Draw(m).ellipse([0, 0, 109, 109], fill=255)
     im.paste(logo, (W - 70 - 110, 110), m)
-    T(g, (W - 210, 165), "ilamazondeals", heb(800, 50), (255, 255, 255), anchor="rm")
+    T(g, (W - 210, 165), "topildeals", heb(800, 50), (255, 255, 255), anchor="rm")
     T(g, (W / 2, 330), "BLACK FRIDAY", anton(150), (255, 255, 255))
     T(g, (W / 2, 450), "הלהיטים של השבוע בערוץ", heb(900, 64), (255, 214, 90))
     keys = ["projector", "f1", "lights", "controller", "headset", "dumpling"]
@@ -291,7 +291,7 @@ def banner(l1="BLACK", l2="FRIDAY", strip="כבר הגיע לערוץ הדילי
     bar = brush(1000, 170, DK, 11, jag=16)
     bdd = ImageDraw.Draw(bar)
     T(bdd, (500, 60), "הצטרפו לערוץ בטלגרם", heb(900, 60), (255, 255, 255))
-    T(bdd, (500, 125), "@ilamazondeals  ·  israelideals.com", heb(800, 40), pal["gold"])
+    T(bdd, (500, 125), "@topildeals  ·  israelideals.com", heb(800, 40), pal["gold"])
     shadow_paste(im, bar, (40, 1700), alpha=140)
     return im
 

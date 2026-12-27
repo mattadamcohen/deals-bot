@@ -110,7 +110,7 @@ def number_badge(im, n):
 
 def handle_tag(im):
     d = ImageDraw.Draw(im)
-    d.text((W - 40, H - 60), "@ilamazondeals", font=F(800, 38), fill=(255, 255, 255, 230), anchor="rs",
+    d.text((W - 40, H - 60), "@topildeals", font=F(800, 38), fill=(255, 255, 255, 230), anchor="rs",
            stroke_width=4, stroke_fill=BLACK)
 
 

@@ -35,7 +35,7 @@ elif action in ("giveaway", "giveaway-preview"):
     r = requests.post(f"{api}/sendMessage", data={"chat_id": target, "text": (base / "rules.txt").read_text(),
                                                   "disable_notification": "true"}).json()
     rid = r["result"]["message_id"]
-    uname = requests.get(f"{api}/getChat", params={"chat_id": chat}).json()["result"].get("username", "ilamazondeals")
+    uname = requests.get(f"{api}/getChat", params={"chat_id": chat}).json()["result"].get("username", "topildeals")
     rules_url = f"https://t.me/{uname}/{rid}" if target == chat else "https://t.me/" + uname
     kb = {"inline_keyboard": [[{"text": "🎁 אני משתתף/ת", "url": f"https://t.me/{me}?start=giveaway"}]]}
     r = requests.post(f"{api}/sendMessage", data={"chat_id": target, "parse_mode": "HTML",

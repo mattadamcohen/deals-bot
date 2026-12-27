@@ -37,7 +37,7 @@ def banner(p):
     if off:
         text_c(d, W / 2, H - 250, f"{off} הנחה", F(900, 56), (235, 30, 60))
     text_c(d, W / 2, H - 165, "כתבו \"לינק\" ונשלח לכם בפרטי", F(800, 48), (20, 20, 30))
-    text_c(d, W / 2, H - 95, "t.me/ilamazondeals", F(800, 36), (8, 30, 110))
+    text_c(d, W / 2, H - 95, "t.me/topildeals", F(800, 36), (8, 30, 110))
     return im
 
 

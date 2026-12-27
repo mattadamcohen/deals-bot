@@ -93,11 +93,11 @@ def build():
 
     # bottom bar
     d.rectangle([0, 1205, W, 1295], fill=NAVY)
-    T(d, (540, 1250), "‎t.me/ilamazondeals‎", heb(800, 42), GOLD)
+    T(d, (540, 1250), "‎t.me/topildeals‎", heb(800, 42), GOLD)
     T(d, (1620, 1250), "משלוח לישראל  •  מחירים בשקלים", heb(800, 42), WHITE)
     T(d, (2700, 1250), "הדילים בטלגרם, הלינק בביו", heb(800, 42), GOLD)
     for i in range(3):
-        T(d, (i * 1080 + 540, 1322), "‎@ilamazondeals‎  •  israelideals.com", heb(700, 32), (40, 40, 40))
+        T(d, (i * 1080 + 540, 1322), "‎@topildeals‎  •  israelideals.com", heb(700, 32), (40, 40, 40))
     return im
 
 

@@ -79,7 +79,7 @@ def card(p, n):
     reel.text_c(d, 1052, reel.short_he(p.get("title_he") or p.get("title"), 70, 980), reel.F(900, 70))
     if p.get("price"):
         reel.pill(d, W / 2, 1185, bot.shekels(p["price"]), reel.F(900, 70), reel.YEL, reel.NAVY, pad=(50, 12))
-    reel.pill(d, W / 2, 1290, "משלוח חינם לארץ מעל $49 · \u200e@ilamazondeals\u200e", reel.F(800, 36), reel.BLACK, reel.WHITE)
+    reel.pill(d, W / 2, 1290, "משלוח חינם לארץ מעל $49 · \u200e@topildeals\u200e", reel.F(800, 36), reel.BLACK, reel.WHITE)
     return img
 
 
@@ -320,7 +320,7 @@ def main():
         return
 
     if "--front" in sys.argv:  # the 3 pinned profile posts (data/ig/front_3 first, so front_1 ends up leftmost)
-        tail = "\n\n📲 כל הדילים והקישורים בערוץ הטלגרם: t.me/ilamazondeals\n🌐 israelideals.com\n\n#דילים #אמזון #אליאקספרס #KSP #קניותאונליין #ישראל"
+        tail = "\n\n📲 כל הדילים והקישורים בערוץ הטלגרם: t.me/topildeals\n🌐 israelideals.com\n\n#דילים #אמזון #אליאקספרס #KSP #קניותאונליין #ישראל"
         caps = {3: "👋 ברוכים הבאים ל-IL DEALS, ערוץ הדילים של ישראל!\nמוצרים שווים במחירים של דיל, כל יום.",
                 2: "🔥 הדילים הכי שווים מאמזון, אליאקספרס ו-KSP\nדילים חדשים עולים כל יום, עם משלוח לישראל.",
                 1: "📲 איך זה עובד?\n1. מצטרפים לערוץ בטלגרם (הלינק בביו)\n2. מקבלים דילים חדשים כל יום\n3. מחפשים משהו מסוים? כתבו לבוט שלנו ונמצא לכם"}

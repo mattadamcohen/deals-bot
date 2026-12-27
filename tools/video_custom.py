@@ -15,7 +15,7 @@ import video_post as vp
 from ad import F, size, text_c, TG
 
 reel, W, H = vp.reel, vp.W, vp.H
-HANDLE = "@ilamazondeals"
+HANDLE = "@topildeals"
 
 
 def plane(d, cx, cy, r):

@@ -63,7 +63,7 @@ def party():
     text_c(d, W / 2, 2965, "סרקו והצטרפו לערוץ הטלגרם בחינם!", F(900, 112), YEL)
     text_c(d, W / 2, 3130, "הכי נמכרים · משלוח לארץ · מחירים בשקלים", F(800, 78), WHITE)
     text_c(d, W / 2, 3255, "Free shipping deals to Israel · Join our Telegram community now!", F(800, 62), WHITE)
-    text_c(d, W / 2, 3370, "t.me/ilamazondeals", F(900, 80), WHITE)
+    text_c(d, W / 2, 3370, "t.me/topildeals", F(900, 80), WHITE)
     return im
 
 

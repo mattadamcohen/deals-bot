@@ -12,8 +12,8 @@ CONFIG = json.loads((REPO / "config.json").read_text())
 ST = REPO / "data" / "scheduled.json"
 
 
-LINK_COMMENT = ("📲 הצטרפו לערוץ הטלגרם שלנו ואתם בהגרלה על $50 לאמזון 🎁\n👉 t.me/ilamazondeals\n"
-                "(הקישור הלחיץ נמצא בביו)\n\n🇬🇧 Join our Telegram channel: t.me/ilamazondeals")
+LINK_COMMENT = ("📲 הצטרפו לערוץ הטלגרם שלנו ואתם בהגרלה על $50 לאמזון 🎁\n👉 t.me/topildeals\n"
+                "(הקישור הלחיץ נמצא בביו)\n\n🇬🇧 Join our Telegram channel: t.me/topildeals")
 
 
 def item_links(asins):

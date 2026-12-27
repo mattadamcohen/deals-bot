@@ -76,7 +76,7 @@ def main():
     bar = brush(1000, 140, pal.get("cta", DK), 11, jag=14)
     bd = ImageDraw.Draw(bar)
     T(bd, (500, 50), "אתם כבר בפנים? תתחילו להזמין", heb(900, 52), pal.get("cta1", (255, 255, 255)))
-    T(bd, (500, 105), "@ilamazondeals  ·  israelideals.com", heb(800, 38), pal.get("cta2", pal["gold"]))
+    T(bd, (500, 105), "@topildeals  ·  israelideals.com", heb(800, 38), pal.get("cta2", pal["gold"]))
     shadow_paste(im, bar, (40, 1185), alpha=140)
     OUT.mkdir(exist_ok=True)
     p = OUT / "giveaway_banner.png"

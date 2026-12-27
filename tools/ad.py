@@ -158,7 +158,7 @@ def story(asins, labels):
     d = ImageDraw.Draw(im)
     benefits(d, W, 1490, F(800, 42))
     cta(im, W / 2, 1620, 860, 116)
-    text_c(d, W / 2, 1700, "t.me/ilamazondeals", F(800, 40), NAVY)
+    text_c(d, W / 2, 1700, "t.me/topildeals", F(800, 40), NAVY)
     return im
 
 
@@ -203,7 +203,7 @@ def giveaway(fmt):
     steps(d, W, sy, F(800, 46), F(900, 44))
     cy = sy + 380 if fmt == "feed" else sy + 420
     cta(im, W / 2, cy, 820, 108)
-    text_c(d, W / 2, cy + 78, "t.me/ilamazondeals", F(800, 38), NAVY)
+    text_c(d, W / 2, cy + 78, "t.me/topildeals", F(800, 38), NAVY)
     return im
 
 

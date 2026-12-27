@@ -252,7 +252,7 @@ def build(items, out_path, music=None):
             import ad
             text_c(ImageDraw.Draw(im), W / 2, 1690, "כתבו \"לינק\" ונשלח לכם את הקישורים", F(800, 44), WHITE, stroke=3, sfill=NAVY)
             ad.cta(im, W / 2, 1800, 860, 116)
-            text_c(ImageDraw.Draw(im), W / 2, 1872, "t.me/ilamazondeals", F(800, 34), WHITE)
+            text_c(ImageDraw.Draw(im), W / 2, 1872, "t.me/topildeals", F(800, 34), WHITE)
         return im
 
     for cd in cards:

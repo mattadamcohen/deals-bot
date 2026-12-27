@@ -104,7 +104,7 @@ def bottom(im, he, en, dark=False):
     pill(d, W / 2, 1085, he, F(900, 42), WHITE if not dark else YEL, INK, h=74)
     text_c(d, W / 2, 1138, en, F(800, 34), INK if not dark else (215, 225, 255))
     ad.cta(im, W / 2, 1252, 820, 100)
-    text_c(ImageDraw.Draw(im), W / 2, 1306, "t.me/ilamazondeals", F(800, 28), NAVY if not dark else (215, 225, 255))
+    text_c(ImageDraw.Draw(im), W / 2, 1306, "t.me/topildeals", F(800, 28), NAVY if not dark else (215, 225, 255))
 
 
 # ---------------------------------------------------------------- A: bright burst, 4 products on stage

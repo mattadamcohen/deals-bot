@@ -139,7 +139,7 @@ def compose(W, H, panels, cta_h):
     while size(d, line, F(800, fs))[0] > W - 280:
         fs -= 2
     text_c(d, cx, y + cta_h * .5, line, F(800, fs), WHITE)
-    text_c(d, cx, y + cta_h * .74, "t.me/ilamazondeals", BEBAS(int(cta_h * .2)), TEAL)
+    text_c(d, cx, y + cta_h * .74, "t.me/topildeals", BEBAS(int(cta_h * .2)), TEAL)
     return im
 
 

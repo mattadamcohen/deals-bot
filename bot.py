@@ -1338,7 +1338,7 @@ def finder_request(state, m, test=False):
     lim[key] = lim.get(key, 0) + 1
     state["finder_limits"] = {k: v for k, v in lim.items() if k.endswith(day)}
     if lim[key] > CONFIG.get("finder_per_day", 5) and not test:
-        tg("sendMessage", chat_id=chat, text="הגעתם למכסת החיפושים להיום 🙏 נסו שוב מחר, ובינתיים יש המון דילים בערוץ: t.me/ilamazondeals")
+        tg("sendMessage", chat_id=chat, text="הגעתם למכסת החיפושים להיום 🙏 נסו שוב מחר, ובינתיים יש המון דילים בערוץ: t.me/topildeals")
         return
     rate = usd_ils() or 3.7
     mx = re.search(r"(?:עד|מתחת\s*ל-?|under|below|max)\s*(\d{2,5})", text, re.I)
@@ -1423,7 +1423,7 @@ def finder_request(state, m, test=False):
         if not r.get("ok"):
             tg("sendMessage", chat_id=chat, text=cap, parse_mode="HTML", disable_web_page_preview="true")
         lines.append(f"{i}. [{store}] {info['title'][:60]} {info['price']} " + (p[0] if store == "amazon" else f"ali-{p['product_id']}"))
-    tg("sendMessage", chat_id=chat, text="🛍️ רוצים עוד? פשוט כתבו חיפוש נוסף. ועוד דילים כל יום בערוץ: t.me/ilamazondeals",
+    tg("sendMessage", chat_id=chat, text="🛍️ רוצים עוד? פשוט כתבו חיפוש נוסף. ועוד דילים כל יום בערוץ: t.me/topildeals",
        disable_web_page_preview="true")
     tg_owner(f"🔎 Finder: {who} asked \"{text}\" (searched: {query})\n" + "\n".join(lines))
     log(f"  finder: {who} '{text}' -> {len(top)} results")
@@ -1649,10 +1649,10 @@ def giveaway_start(state, m):
     if not g:
         return
     if not giveaway_open():
-        tg("sendMessage", chat_id=chat, text="ההגרלה לא פעילה כרגע. עקבו אחרי הערוץ לדילים והגרלות הבאות 🙏\nt.me/ilamazondeals")
+        tg("sendMessage", chat_id=chat, text="ההגרלה לא פעילה כרגע. עקבו אחרי הערוץ לדילים והגרלות הבאות 🙏\nt.me/topildeals")
         return
     if not is_member(user.get("id")):
-        tg("sendMessage", chat_id=chat, text="כמעט! 🙌 כדי להשתתף צריך להצטרף לערוץ קודם:\n👉 t.me/ilamazondeals\n\n"
+        tg("sendMessage", chat_id=chat, text="כמעט! 🙌 כדי להשתתף צריך להצטרף לערוץ קודם:\n👉 t.me/topildeals\n\n"
                                              "אחרי שהצטרפתם, שלחו כאן \"הגרלה\" ונבדוק שוב.")
         return
     new = add_entrant(state, user, "bot")
@@ -2314,7 +2314,7 @@ def manual_reply(state):
         r = tg("sendPhoto", chat_id=chat, photo=info["image"], caption=cap, parse_mode="HTML")
         if not r.get("ok"):
             tg("sendMessage", chat_id=chat, text=cap, parse_mode="HTML", disable_web_page_preview="true")
-    tg("sendMessage", chat_id=chat, text=m.get("outro_he", "🛍️ רוצים עוד? פשוט כתבו חיפוש נוסף. ועוד דילים כל יום בערוץ: t.me/ilamazondeals"),
+    tg("sendMessage", chat_id=chat, text=m.get("outro_he", "🛍️ רוצים עוד? פשוט כתבו חיפוש נוסף. ועוד דילים כל יום בערוץ: t.me/topildeals"),
        disable_web_page_preview="true")
     if m.get("send"):
         tg_owner(f"✅ Sent {len(out)} options to {chat}:\n" + "\n".join(report))

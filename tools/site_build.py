@@ -75,7 +75,7 @@ def gone_posts(deals):
     Rechecks each live post every few hours (newer posts more often), at most ~250 lookups a run."""
     import requests
     from concurrent.futures import ThreadPoolExecutor
-    chan = (bot.CONFIG.get("channel_username") or "ilamazondeals").lstrip("@")
+    chan = (bot.CONFIG.get("channel_username") or "topildeals").lstrip("@")
     seen = load(ALIVE, {})
     now = datetime.now(timezone.utc)
     todo = []
@@ -187,7 +187,7 @@ def seo_blocks(deals, rate, built):
                if shekel(d["price"], rate) else {})}})
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "IL Deals", "url": f"https://{DOMAIN}/", "inLanguage": "he"},
           {"@context": "https://schema.org", "@type": "Organization", "name": "IL Deals", "url": f"https://{DOMAIN}/",
-           "logo": f"https://{DOMAIN}/logo.png", "sameAs": ["https://t.me/ilamazondeals", "https://www.instagram.com/ilamazondeals/"]},
+           "logo": f"https://{DOMAIN}/logo.png", "sameAs": ["https://t.me/topildeals", "https://www.instagram.com/ilamazondeals/"]},
           {"@context": "https://schema.org", "@type": "ItemList", "name": "הדילים החמים של היום", "itemListElement": items}]
     head = (f'<link rel="canonical" href="https://{DOMAIN}/">\n<meta name="robots" content="index, follow, max-image-preview:large">\n'
             + "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in ld))
@@ -196,7 +196,7 @@ def seo_blocks(deals, rate, built):
                 '<p>IL Deals מוצאים כל יום את רבי המכר והמבצעים הכי משתלמים מאמזון, אליאקספרס ו-KSP, '
                 'רק מוצרים שנשלחים לישראל, עם מחירים בשקלים. בדף יש ' + str(len(deals)) + ' דילים פעילים מ-' + str(SITE_DAYS) + ' הימים האחרונים בקטגוריות: '
                 + ", ".join(CATS_HE[t] for t in themes if t in CATS_HE) + '. '
-                'הדילים החדשים מתפרסמים קודם בערוץ הטלגרם שלנו: <a href="https://t.me/ilamazondeals">t.me/ilamazondeals</a>.</p>'
+                'הדילים החדשים מתפרסמים קודם בערוץ הטלגרם שלנו: <a href="https://t.me/topildeals">t.me/topildeals</a>.</p>'
                 + cat_nav() + '</section>')
     return head, cards, seo_text
 
@@ -263,24 +263,24 @@ def list_page(path, name, title, intro, ds, rate, css, nav):
 </style></head><body>
 <header class="top"><div class="top-in">
   <a class="brand" href="/"><img src="/logo.png" alt="IL Deals"><div>IL Deals<small>דילים עם משלוח לישראל</small></div></a>
-  <a class="tg-btn" href="https://t.me/ilamazondeals" target="_blank" rel="noopener">{TG_SVG}<span>הצטרפו לערוץ</span></a>
+  <a class="tg-btn" href="https://t.me/topildeals" target="_blank" rel="noopener">{TG_SVG}<span>הצטרפו לערוץ</span></a>
 </div></header>
 <div class="crumbs"><a href="/">IL Deals</a> › {h(name)}</div>
 <section class="cat-hero"><h1>{h(title)}</h1><p>{h(intro)} {len(ds)} דילים פעילים מ-{SITE_DAYS} הימים האחרונים, מעודכן כל יום.</p></section>
 {nav}
 <!--QUICKNAV-->
-<div class="tgband"><span>🎁 הדילים החדשים עולים קודם בערוץ הטלגרם</span><a href="https://t.me/ilamazondeals" target="_blank" rel="noopener">להצטרפות</a></div>
+<div class="tgband"><span>🎁 הדילים החדשים עולים קודם בערוץ הטלגרם</span><a href="https://t.me/topildeals" target="_blank" rel="noopener">להצטרפות</a></div>
 <main class="wrap"><div class="grid">{"".join(static_card(d, rate) for d in ds)}</div>
 <p style="text-align:center;margin:20px 0"><a class="buy" style="display:inline-block;padding:12px 22px" href="/">לכל הדילים באתר ←</a></p></main>
 <section class="seo-about wrap"><h2>שאלות נפוצות</h2>
 <p><b>המחירים בשקלים מדויקים?</b> המחיר בשקלים הוא הערכה לפי שער הדולר היום. המחיר הסופי, המשלוח והמיסים מוצגים באתר החנות לפני התשלום.</p>
 <p><b>המוצרים נשלחים לישראל?</b> אנחנו מפרסמים רק מוצרים שנשלחים לישראל. באמזון, משלוח חינם לישראל ניתן בדרך כלל בהזמנה מעל $49 ממוצרים משתתפים.</p>
-<p><b>איפה רואים דילים חדשים קודם?</b> בערוץ הטלגרם שלנו, <a href="https://t.me/ilamazondeals">t.me/ilamazondeals</a>, שמתעדכן לאורך כל היום.</p>
+<p><b>איפה רואים דילים חדשים קודם?</b> בערוץ הטלגרם שלנו, <a href="https://t.me/topildeals">t.me/topildeals</a>, שמתעדכן לאורך כל היום.</p>
 {BRAND_NAV_HOLDER}</section>
 <footer><div class="wrap"><b>IL Deals</b> · דילים מאמזון ואליאקספרס עם משלוח לישראל.<br>
 גילוי נאות: הקישורים באתר הם קישורי שותפים. כשקונים דרכם אנחנו עשויים לקבל עמלה, בלי עלות נוספת לכם.<br>
 As an Amazon Associate I earn from qualifying purchases. AliExpress links are affiliate links.<br>
-📲 <a href="https://t.me/ilamazondeals" target="_blank" rel="noopener"><b>t.me/ilamazondeals</b></a></div></footer>
+📲 <a href="https://t.me/topildeals" target="_blank" rel="noopener"><b>t.me/topildeals</b></a></div></footer>
 </body></html>"""
     (DIST / path).mkdir(parents=True, exist_ok=True)
     (DIST / path / "index.html").write_text(page)

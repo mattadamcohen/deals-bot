@@ -45,7 +45,7 @@ for i, (pid, lab) in enumerate(ITEMS):
 bar = brush(1010, 150, GOLD, 11, jag=14)
 bd = ImageDraw.Draw(bar)
 T(bd, (505, 52), "מבצעים כל יום · משלוח לישראל", heb(900, 50), DK)
-T(bd, (505, 110), "@ilamazondeals  ·  israelideals.com", heb(800, 38), HOT)
+T(bd, (505, 110), "@topildeals  ·  israelideals.com", heb(800, 38), HOT)
 shadow_paste(im, bar, (35, 1180), alpha=140)
 OUT.mkdir(exist_ok=True)
 im.convert("RGB").save(OUT / "intro_banner.png")

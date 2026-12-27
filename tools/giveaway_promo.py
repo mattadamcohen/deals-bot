@@ -21,7 +21,7 @@ def call(method, **d):
 
 
 me = requests.get(f"{API}/getMe").json()["result"]["username"]
-uname = requests.get(f"{API}/getChat", params={"chat_id": CHAT}).json()["result"].get("username", "ilamazondeals")
+uname = requests.get(f"{API}/getChat", params={"chat_id": CHAT}).json()["result"].get("username", "topildeals")
 rules_url = f"https://t.me/{uname}/{RULES_ID}"
 join_btn = json.dumps({"inline_keyboard": [[{"text": "🎁 אני משתתף/ת + קישור אישי", "url": f"https://t.me/{me}?start=giveaway"}]]})
 bc_btn = json.dumps({"inline_keyboard": [[{"text": "🎟️ קבלו קישור אישי", "url": f"https://t.me/{me}?start=giveaway"}]]})

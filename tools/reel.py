@@ -234,7 +234,7 @@ def scene_outro(t, dur):
     b = ease((t - 0.5) / 0.4)
     if b > 0:
         layer = Image.new("RGBA", (W, 240), (0, 0, 0, 0))
-        pill(ImageDraw.Draw(layer), W / 2, 120, "@ilamazondeals", F(900, 84), WHITE, BLUE, pad=(60, 24))
+        pill(ImageDraw.Draw(layer), W / 2, 120, "@topildeals", F(900, 84), WHITE, BLUE, pad=(60, 24))
         paste_scaled(im, layer, W / 2, 1480, b)
     return im
 

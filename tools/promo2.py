@@ -164,7 +164,7 @@ def party():
     d.rectangle([0, 1090, W, 1102], fill=YEL)
     text_c(d, W / 2, 1125, "🎁 הגרלה! הצטרפו לערוץ וזכו ב-$50 לאמזון".replace("🎁 ", ""), F(900, 52), YEL)
     text_c(d, W / 2, 1200, "הדילים הכי שווים כל יום · מחירים בשקלים · עד $75", F(800, 38), WHITE)
-    text_c(d, W / 2, 1265, "t.me/ilamazondeals", F(900, 46), WHITE)
+    text_c(d, W / 2, 1265, "t.me/topildeals", F(900, 46), WHITE)
     return im
 
 
@@ -198,7 +198,7 @@ def blue_confetti():
     d = ImageDraw.Draw(im)
     # white pill
     d.rounded_rectangle([W / 2 - 330, 950, W / 2 + 330, 1035], radius=42, fill=WHITE)
-    text_c(d, W / 2, 968, "הצטרפו: t.me/ilamazondeals", F(900, 46), NAVY)
+    text_c(d, W / 2, 968, "הצטרפו: t.me/topildeals", F(900, 46), NAVY)
     d.rounded_rectangle([W / 2 - 230, 1070, W / 2 + 230, 1140], radius=35, outline=WHITE, width=4)
     text_c(d, W / 2, 1083, "לערוץ הדילים >>", F(900, 42), WHITE)
     # badge
@@ -255,7 +255,7 @@ def neon_night():
     im.paste(bgl, (0, 0), bgl)
     im.paste(btn, (0, 0), btn)
     text_c(ImageDraw.Draw(im), W / 2, 1140, "לערוץ הדילים >>", F(900, 48), WHITE)
-    text_c(ImageDraw.Draw(im), W / 2, 1260, "t.me/ilamazondeals", F(800, 40), (200, 190, 255))
+    text_c(ImageDraw.Draw(im), W / 2, 1260, "t.me/topildeals", F(800, 40), (200, 190, 255))
     return im
 
 

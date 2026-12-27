@@ -79,7 +79,7 @@ def footer(im):
     y = PH - 150
     d.rectangle([0, y, W, y + 8], fill=D.PINK)
     d.rectangle([0, y + 8, W, PH], fill=(20, 5, 35))
-    line = "JOIN THE CREW  ·  t.me/ilamazondeals  ·  israelideals.com"
+    line = "JOIN THE CREW  ·  t.me/topildeals  ·  israelideals.com"
     text_c(d, W / 2 + 60, y + 34, line, D.ANTON(84), D.ORANGE)
 
 

@@ -64,7 +64,7 @@ def main():
     d.rectangle([0, 840, W, 852], fill=YEL)
     text_c(d, W / 2, 875, "הצטרפו לערוץ ואתם בהגרלה", F(900, 56), YEL)
     text_c(d, W / 2, 950, "דילים יומיים מאמזון ואליאקספרס · משלוח לארץ", F(800, 36), WHITE)
-    text_c(d, W / 2, 1005, "ההגרלה ב-1.12 · t.me/ilamazondeals", F(800, 34), WHITE)
+    text_c(d, W / 2, 1005, "ההגרלה ב-1.12 · t.me/topildeals", F(800, 34), WHITE)
     out = P.REPO / "out" / "tg_ad_giveaway.png"
     out.parent.mkdir(exist_ok=True)
     im.save(out)

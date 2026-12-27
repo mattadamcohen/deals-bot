@@ -83,7 +83,7 @@ def poster():
         d.line([(xx, top), (xx + 20, top)], fill=BLACK, width=4)
     tab = Image.new("RGB", (560, int(tw_) - 30), WHITE)
     td = ImageDraw.Draw(tab)
-    text_c(td, 280, 20, "t.me/ilamazondeals", F(800, 46), BLACK)
+    text_c(td, 280, 20, "t.me/topildeals", F(800, 46), BLACK)
     text_c(td, 280, 110, "דילים מאמזון ואלי", F(900, 54), BLACK)
     tab = tab.rotate(90, expand=True)
     for i in range(n):

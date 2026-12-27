@@ -62,7 +62,7 @@ def dm_text(items):
     ship = ("📦 משלוח לארץ" if all(a.startswith("ali-") for a, _ in items)
             else "📦 משלוח חינם לארץ בהזמנה מעל $49 (אפשר לשלב כמה מוצרים)")
     return ("היי! 👋 " + body + "\n\n" + ship +
-            "\n🔥 עוד דילים כל יום בערוץ הטלגרם שלנו: t.me/ilamazondeals")
+            "\n🔥 עוד דילים כל יום בערוץ הטלגרם שלנו: t.me/topildeals")
 
 
 def main():

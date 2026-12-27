@@ -269,7 +269,7 @@ def render(theme, items, pal, h):
     bar = brush(1000, ch, DK, 11, jag=16)
     bd = ImageDraw.Draw(bar)
     T(bd, (500, ch * 0.36), "הצטרפו לערוץ בטלגרם", heb(900, int(60 * ch / 170)), (255, 255, 255))
-    T(bd, (500, ch * 0.74), "@ilamazondeals  ·  israelideals.com", heb(800, int(40 * ch / 170)), pal["gold"])
+    T(bd, (500, ch * 0.74), "@topildeals  ·  israelideals.com", heb(800, int(40 * ch / 170)), pal["gold"])
     shadow_paste(im, bar, (40, L["cy"]), alpha=140)
     return im.convert("RGB")
 
@@ -294,7 +294,7 @@ def recap_cover(items, pal):
         pill(im, x + cw / 2, y + chh - 10, f"₪{ils(p)}", heb(900, 50), (255, 255, 255), pal["hot"], padx=24,
              outline=(255, 255, 255))
     bar = brush(1000, 130, pal["dark"], 11, jag=14)
-    T(ImageDraw.Draw(bar), (500, 65), "@ilamazondeals  ·  israelideals.com", heb(800, 46), pal["gold"])
+    T(ImageDraw.Draw(bar), (500, 65), "@topildeals  ·  israelideals.com", heb(800, 46), pal["gold"])
     shadow_paste(im, bar, (40, 1170), alpha=140)
     return im.convert("RGB")
 
@@ -319,7 +319,7 @@ def caption(theme, items):
     lines = [THEMES[theme]["cap"], ""]
     for i, p in enumerate(items, 1):
         lines.append(f"{i}. {name_he(p)} · ₪{ils(p)}")
-    lines += ["", "🔗 הקישורים למוצרים בתגובות", "📲 עוד מאות דילים כל יום בערוץ הטלגרם: t.me/ilamazondeals",
+    lines += ["", "🔗 הקישורים למוצרים בתגובות", "📲 עוד מאות דילים כל יום בערוץ הטלגרם: t.me/topildeals",
               "🌐 israelideals.com", "", "#דילים #אמזון #אליאקספרס #קניות #ישראל #deals #amazonfinds #aliexpress"]
     return "\n".join(lines)
 
@@ -392,7 +392,7 @@ def main():
         slides = [urls[name]] + [ig_post.RAW.format(h_["image"]) for h_ in last]
         cap = "🏆 הלהיטים של השבוע בערוץ הדילים\nהחליקו לכל הדילים 👉\n\n" + "\n".join(
             f"• {name_he(p)} · ₪{ils(p)}" for p in items) + \
-            "\n\n📲 t.me/ilamazondeals\n🌐 israelideals.com\n\n#דילים #אמזון #אליאקספרס #deals"
+            "\n\n📲 t.me/topildeals\n🌐 israelideals.com\n\n#דילים #אמזון #אליאקספרס #deals"
         media = ig_post.publish(slides, cap)
         print("recap", media)
         if media:
