@@ -6744,6 +6744,17 @@
       "not_before": "2026-12-28T14:00:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-1227-B07GR99RFV"
+    },
+    {
+      "store": "amazon",
+      "id": "B09H3NR4NG",
+      "require": [],
+      "alt": [],
+      "url": "https://www.amazon.com/dp/B09H3NR4NG",
+      "at": "2026-12-27T13:15:00+00:00",
+      "not_before": "2026-12-27T13:15:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1227-B09H3NR4NG"
     }
   ],
   "giftbox_alternate": true,
