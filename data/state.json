@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 36
+  "2026-12-27": 37
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -325,6 +325,7 @@
   "B0CKDJSCCR": "2026-12-07T09:31:20.280399+00:00",
   "B0CLGS21T3": "2026-12-02T09:49:13.367010+00:00",
   "B0CLP7HXJ2": "2026-11-29T13:01:29.062788+00:00",
+  "B0CLVR2J3M": "2026-12-27T19:46:12.948919+00:00",
   "B0CPNRVGLV": "2026-12-10T15:01:33.476166+00:00",
   "B0CQCY1L4N": "2026-12-15T15:31:43.006236+00:00",
   "B0CQR963W4": "2026-11-30T07:49:01.229428+00:00",
@@ -1179,7 +1180,7 @@
   "netac ddr memory shadow": "2026-12-17T13:46:34.641453+00:00",
   "new balance": "2026-12-13T19:30:52.166860+00:00",
   "new balance core sneaker": "2026-12-16T09:31:16.351688+00:00",
-  "new balance fresh foam": "2026-12-18T10:19:01.586968+00:00",
+  "new balance fresh foam": "2026-12-27T19:46:12.948927+00:00",
   "new balance sneaker": "2026-12-15T10:19:26.136079+00:00",
   "new balance unisex sneaker": "2026-12-10T10:04:23.273059+00:00",
   "new balance v cross": "2026-12-17T18:16:29.215090+00:00",
@@ -3082,7 +3083,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-27T19:19:08.350647+00:00",
+ "last_post_at": "2026-12-27T19:46:12.948483+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4392,17 +4393,6 @@
   },
   {
    "alt": [],
-   "at": "2026-12-27T13:15:00+00:00",
-   "id": "B09H3NR4NG",
-   "not_before": "2026-12-27T13:15:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B09H3NR4NG",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B09H3NR4NG"
-  },
-  {
-   "alt": [],
    "at": "2026-12-27T16:15:00+00:00",
    "id": "B0H73PWNMR",
    "not_before": "2026-12-27T16:15:00+00:00",
@@ -4718,6 +4708,7 @@
   "B09BDG5RP3": "2026-11-18T10:05:20.176356+00:00",
   "B09BDGQYW5": "2026-12-13T11:16:54.917320+00:00",
   "B09H25VF96": "2026-12-04T09:30:56.631931+00:00",
+  "B09H3NR4NG": "2026-12-27T19:46:12.872037+00:00",
   "B09JFV7HHY": "2026-11-23T14:05:33.168530+00:00",
   "B09K3FWMPL": "2026-12-15T18:31:45.948951+00:00",
   "B09KMF8C1W": "2026-12-22T07:47:08.830082+00:00",
@@ -6061,7 +6052,7 @@
  "proven_day": "2026-12-27",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "beauty",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -6075,17 +6066,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "kitchen",
   "other",
   "other",
   "kids",
   "beauty",
   "other",
   "beauty",
+  "other",
   "other"
  ],
  "recent_titles": [
-  "Bedsure Pillows Queen Size Set of 2, Bed Pillows for Sleeping",
   "Acer 2\u2011Pack Kids Headphones for School, 3.5mm Jack, w/Mic HK03\u20112P",
   "Multi Functional Tools Bag Waist Pouch Belt Storage Holder Organizer Garden Tool Kits Waist Packs Oxford Cloth Pocket Tool Pouch",
   "TP-Link ER605, Wired Gigabit VPN Router",
@@ -6096,7 +6086,8 @@
   "Body Restore Shower Steamers Aromatherapy, Self Care Gifts, Relief 15 Pack",
   "BAMBOO COOL Men's Cooling Underwear Ultra Soft Breathable Boxer Briefs Pack",
   "Hiena 212 Professional Hair Cutter Mans Hair Clipper Set Metal Electric Cordless Hair Trimmer for Barber LCD Display Hair Cutt",
-  "Mack\u2019s Ultra Soft Foam Earplugs, 100 Pair - 33dB Highest NRR | Made in USA"
+  "Mack\u2019s Ultra Soft Foam Earplugs, 100 Pair - 33dB Highest NRR | Made in USA",
+  "New Balance Women's Fresh Foam Arishi V4"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6528,7 +6519,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 4,
  "tg_offset": 260137219,
  "user_msgs": [
   {
