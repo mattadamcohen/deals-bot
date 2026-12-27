@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 34
+  "2026-12-27": 35
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -968,6 +968,7 @@
   "herschel pop quiz backpack": "2026-12-20T19:16:59.475437+00:00",
   "herschel supply co kaslo": "2026-12-21T16:46:52.868038+00:00",
   "herschel unisex city backpack": "2026-12-08T20:31:56.301536+00:00",
+  "hiena professional hair cutter": "2026-12-27T19:01:22.227592+00:00",
   "high quality magnetic ott-box": "2026-12-04T10:01:01.351402+00:00",
   "homefish outdoor lightweight sports": "2026-12-17T19:31:25.185581+00:00",
   "horizon group usa slimygloop": "2026-11-29T15:46:11.526488+00:00",
@@ -1604,7 +1605,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-12-21",
   "focus-men-s-brand-fashion-2026-12-13-11",
   "focus-men-s-brand-fashion-2026-12-13-12",
   "focus-men-s-brand-fashion-2026-12-13-18",
@@ -1663,7 +1663,8 @@
   "focus-men-s-brand-fashion-2026-12-26-21",
   "focus-men-s-brand-fashion-2026-12-27-11",
   "focus-men-s-brand-fashion-2026-12-27-12",
-  "focus-men-s-brand-fashion-2026-12-27-18"
+  "focus-men-s-brand-fashion-2026-12-27-18",
+  "focus-men-s-brand-fashion-2026-12-27-21"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3081,7 +3082,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-27T18:47:31.875565+00:00",
+ "last_post_at": "2026-12-27T19:01:22.227278+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4226,15 +4227,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005008858664753",
-   "not_before": "2026-12-27T19:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1224-1005008858664753",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c4TbgIdG"
-  },
-  {
-   "alt": [],
    "at": "2026-12-27T19:15:00+00:00",
    "id": "B0B785VC19",
    "not_before": "2026-12-27T19:15:00+00:00",
@@ -4464,22 +4456,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-27-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-27-19",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-27-20",
@@ -4491,6 +4467,44 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-27-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-27T19:15:00+00:00",
+   "id": "B0FJ1RB1D9",
+   "not_before": "2026-12-27T19:15:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1227c-B0FJ1RB1D9",
+   "store": "amazon",
+   "url": "https://link.amazon/B0bo8oxjG"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-27T19:45:00+00:00",
+   "id": "B07GBV9RF9",
+   "not_before": "2026-12-27T19:45:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1227c-B07GBV9RF9",
+   "store": "amazon",
+   "url": "https://link.amazon/B06Hyjpei"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-27-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-27-21",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5536,6 +5550,7 @@
   "ali-1005008830665735": "2026-12-24T05:31:18.982612+00:00",
   "ali-1005008830778035": "2026-12-13T07:05:41.184203+00:00",
   "ali-1005008832760144": "2026-12-24T19:01:21.636438+00:00",
+  "ali-1005008858664753": "2026-12-27T19:01:22.161147+00:00",
   "ali-1005008858702687": "2026-12-26T12:46:00.085761+00:00",
   "ali-1005008870372901": "2026-11-29T10:47:21.686468+00:00",
   "ali-1005008892761342": "2026-11-27T13:16:22.689394+00:00",
@@ -6057,9 +6072,9 @@
  "proven_day": "2026-12-27",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/kids science experiment kit",
   "beauty",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6071,17 +6086,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "home",
   "tech",
   "kitchen",
   "other",
   "other",
   "kids",
   "beauty",
-  "other"
+  "other",
+  "beauty"
  ],
  "recent_titles": [
-  "ForTCL Dedicated 3.5mm Jack Plug RCA Cable 3.5 Aux Male To 3 RCA Female Adapter Mini Aux Stereo Audio Video AV Adapter Cables",
   "PROJECT CLOUD Memory Foam Fashion Sneakers for Women Casual Womens Shoes",
   "Bedsure Pillows Queen Size Set of 2, Bed Pillows for Sleeping",
   "Acer 2\u2011Pack Kids Headphones for School, 3.5mm Jack, w/Mic HK03\u20112P",
@@ -6092,7 +6106,8 @@
   "1-10PCS SONOFF Extreme Zigbee IntelligenSwitch ZBMINIR2 Detach Relay Remote Group Control via eWeLink Support Zigbee 3.0 Gateway",
   "Hand-cranked Generator Student Science and Technology Children's Handmade Diy Material Random Color",
   "Body Restore Shower Steamers Aromatherapy, Self Care Gifts, Relief 15 Pack",
-  "BAMBOO COOL Men's Cooling Underwear Ultra Soft Breathable Boxer Briefs Pack"
+  "BAMBOO COOL Men's Cooling Underwear Ultra Soft Breathable Boxer Briefs Pack",
+  "Hiena 212 Professional Hair Cutter Mans Hair Clipper Set Metal Electric Cordless Hair Trimmer for Barber LCD Display Hair Cutt"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6437,6 +6452,8 @@
   "pick-1227b-1005013522495896",
   "pick-1227b-B0H73PWNMR",
   "pick-1227b-B0HDQX34KK",
+  "pick-1227c-B07GBV9RF9",
+  "pick-1227c-B0FJ1RB1D9",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
