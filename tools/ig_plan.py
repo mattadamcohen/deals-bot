@@ -198,17 +198,19 @@ def score(p):
     return off + min(40, pop) + brand
 
 
-def recent_feed(st, days=7):
+def recent_feed(st, days=7, day=None):
     cut = (now() - timedelta(days=days)).isoformat()
+    tag = day.strftime("%m%d") if day else None
     return {i for f in st.get("feed", []) if f.get("at", "") >= cut for i in f.get("items", [])} | \
-           {i for d in st["drafts"].values() if d.get("status") != "skipped" and d.get("slot", "") >= cut for i in d.get("items", [])}
+           {i for d in st["drafts"].values() if d.get("status") != "skipped" and d.get("slot", "") >= cut
+            and not (tag and d["id"].endswith(tag)) for i in d.get("items", [])}  # a re-draft may reuse its own day's items
 
 
 def pick_day(day, st):
     kind, themes = DAY[day.weekday()]
     if not kind:
         return None, None
-    used = recent_feed(st)
+    used = recent_feed(st, day=day)
     ps = [p for p in pool() if p["id"] not in used and not re.search(r"(?i)-style|style ", p.get("title_en") or "")]
     if themes:
         ps_t = [p for p in ps if p.get("theme") in themes]
