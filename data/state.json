@@ -16,6 +16,7 @@
   "indoor security camera": "2026-12-23T20:15:48.190305+00:00",
   "kids gift toy": "2026-12-24T06:45:55.465753+00:00",
   "kids night light": "2026-12-25T15:46:09.117646+00:00",
+  "kitchen gadgets": "2026-12-27T10:31:12.777748+00:00",
   "lint remover": "2026-12-25T13:16:42.459598+00:00",
   "magsafe stand": "2026-12-26T20:31:38.446342+00:00",
   "makeup organizer": "2026-12-25T19:42:32.689418+00:00",
@@ -240,7 +241,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 9
+  "2026-12-27": 10
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1046,6 +1047,7 @@
   "govee rgbic led strip": "2026-12-12T16:07:04.226291+00:00",
   "gps bike computer igpsport": "2026-11-24T17:30:59.545223+00:00",
   "granny says cube storage": "2026-12-01T07:16:09.806657+00:00",
+  "gravity sensor timer cube": "2026-12-27T10:31:15.391455+00:00",
   "ground stake mount for": "2026-12-19T17:18:50.334120+00:00",
   "guess carrie crossbody": "2026-12-16T17:46:12.814573+00:00",
   "guess juliet flap": "2026-12-16T15:46:12.683111+00:00",
@@ -1819,7 +1821,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-12-12",
   "focus-men-s-brand-fashion-2026-12-12-18",
   "focus-men-s-brand-fashion-2026-12-12-21",
   "focus-men-s-brand-fashion-2026-12-13-11",
@@ -1878,7 +1879,8 @@
   "focus-men-s-brand-fashion-2026-12-26-12",
   "focus-men-s-brand-fashion-2026-12-26-18",
   "focus-men-s-brand-fashion-2026-12-26-21",
-  "focus-men-s-brand-fashion-2026-12-27-11"
+  "focus-men-s-brand-fashion-2026-12-27-11",
+  "focus-men-s-brand-fashion-2026-12-27-12"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3291,7 +3293,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-27T09:46:38.905499+00:00",
+ "last_post_at": "2026-12-27T10:31:15.391259+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4677,22 +4679,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-27-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-27-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-27-11",
@@ -4704,6 +4690,22 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-27-10",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "NeeDoh",
+   "over_cap_ok": true,
+   "sid": "focus-2026-12-27-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-27-12",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5760,6 +5762,7 @@
   "ali-1005009231092367": "2026-12-02T11:01:04.026165+00:00",
   "ali-1005009234854371": "2026-12-22T12:31:35.753331+00:00",
   "ali-1005009239543331": "2026-12-25T11:01:41.819211+00:00",
+  "ali-1005009260060200": "2026-12-27T10:31:15.338156+00:00",
   "ali-1005009261328158": "2026-11-25T13:31:24.017529+00:00",
   "ali-1005009277866526": "2026-12-13T15:15:51.284827+00:00",
   "ali-1005009278114794": "2026-12-11T11:16:25.976784+00:00",
@@ -6245,10 +6248,10 @@
  "proven_day": "2026-12-27",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/tool set home",
   "aliexpress/vegetable peeler",
   "pick",
-  "aliexpress/car jump starter"
+  "aliexpress/car jump starter",
+  "aliexpress/kitchen gadgets"
  ],
  "recent_groups": [
   "videogames",
@@ -6259,17 +6262,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "kitchen",
   "kids",
   "tech",
   "kids",
   "home",
   "kitchen",
   "kids",
-  "car"
+  "car",
+  "kitchen"
  ],
  "recent_titles": [
-  "Spring Autumn Men's Casual Sneakers Waterproof Vulcanized Shoes 2024 Men Comforthable Sneakers Men Casual Shoes Plus Size 39-44",
   "5 Modes Shower Head High Pressure Showerhead Portable Filter Rainfall Faucet Tap Bathroom Bath Home Innovative Accessories",
   "TOPK Magnetic Car Phone Holder Air Vent Car Phone Stand For Magsafe iPhone 15 14 13 ProMax Xiaomi Samsung Strong Magnet Holder",
   "SZUK C012MAX Car Vacuum Cleaner Strong Suction Cleaning Mini Machine Wireless Portable Handhled Blower Machine Home Appliances",
@@ -6280,7 +6282,8 @@
   "3pcs/set Multifunctional Vegetable Slicer Stainless Steel with Washing Basin &Drain Basket,Kitchen Food Chopper for Home Cooking",
   "Kitchen Potato Peeler Fruits Vegetables Planer Professional Carrots Melon Chopper Grater Scraper Planing Tool Home",
   "New Fashion Fluffy Platform Slippers for Women 2025 Winter Plush Warm Cotton Shoes Woman Comfort Non Slip Unisex Home Slippers",
-  "4-IN-1 Car Jump Starter with Air Compressor Peak 4000A Auto Battery Booster 200PSI Air Pump Portable Power Bank Tire Inflator"
+  "4-IN-1 Car Jump Starter with Air Compressor Peak 4000A Auto Battery Booster 200PSI Air Pump Portable Power Bank Tire Inflator",
+  "Gravity Sensor Timer Cube for Study, Visual Flip Timer with LED Screen, Focus Time Management Tool for Work Fitness Yoga Cooking"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
