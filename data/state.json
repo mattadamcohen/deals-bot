@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 38
+  "2026-12-27": 39
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -517,6 +517,7 @@
   "B0H5CMPYMW": "2026-12-19T08:31:03.505055+00:00",
   "B0H6CT54N3": "2026-12-22T19:46:48.104093+00:00",
   "B0H6YCX627": "2026-12-07T20:01:09.670257+00:00",
+  "B0H7396C22": "2026-12-27T20:16:40.542424+00:00",
   "B0H7969TDP": "2026-12-18T07:06:08.003708+00:00",
   "B0H7M19HGT": "2026-12-16T15:46:12.683104+00:00",
   "B0H7N6D8GN": "2026-12-18T06:31:21.177258+00:00",
@@ -1412,6 +1413,7 @@
   "spray filtered shower heads": "2026-12-19T19:46:14.038678+00:00",
   "spring autumn casual sneakers": "2026-12-26T18:46:02.766846+00:00",
   "spring light slim jeans": "2026-12-24T07:31:03.251726+00:00",
+  "spyder corduroy work shirt": "2026-12-27T20:16:40.542431+00:00",
   "squeeze toys": "2026-12-25T11:45:59.135104+00:00",
   "squishy simulated chocolate squeeze": "2026-11-29T14:45:47.493039+00:00",
   "squishy snowflake ice cubes": "2026-12-07T07:45:54.817153+00:00",
@@ -2447,7 +2449,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 714,
+ "giveaway_last_count": 713,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3083,7 +3085,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-27T20:01:13.570555+00:00",
+ "last_post_at": "2026-12-27T20:16:40.542032+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3195,7 +3197,7 @@
   },
   "2026-12-27": {
    "joined": 5,
-   "left": 2
+   "left": 3
   }
  },
  "next_category": 12,
@@ -4382,17 +4384,6 @@
   },
   {
    "alt": [],
-   "at": "2026-12-27T16:15:00+00:00",
-   "id": "B0H73PWNMR",
-   "not_before": "2026-12-27T16:15:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227b-B0H73PWNMR",
-   "store": "amazon",
-   "url": "https://link.amazon/B01i3GZCz"
-  },
-  {
-   "alt": [],
    "id": "1005013457363886",
    "not_before": "2026-12-27T16:45:00+00:00",
    "over_cap_ok": true,
@@ -5136,6 +5127,7 @@
   "B0H6CT6NQX": "2026-12-01T07:01:48.615460+00:00",
   "B0H6CYP13B": "2026-12-21T17:46:36.429438+00:00",
   "B0H71RGBQ3": "2026-11-15T17:09:36.677208+00:00",
+  "B0H73PWNMR": "2026-12-27T20:16:40.475751+00:00",
   "B0H75RQRZD": "2026-11-15T18:45:41.650155+00:00",
   "B0H791TCFB": "2026-12-18T06:31:21.114506+00:00",
   "B0H793GLP9": "2026-12-16T15:46:12.590391+00:00",
@@ -6056,17 +6048,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "other",
   "kids",
   "beauty",
   "other",
   "beauty",
   "other",
   "other",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "Multi Functional Tools Bag Waist Pouch Belt Storage Holder Organizer Garden Tool Kits Waist Packs Oxford Cloth Pocket Tool Pouch",
   "TP-Link ER605, Wired Gigabit VPN Router",
   "Adjustable Pot Rack Organizer, Kitchen Stainless Steel Pot Storage Rack ,Multi-Layer Household Pot and Pan Organzier for Kitchen",
   "Shower Steamers Aromatherapy Gifts for Women, Relief 8 Pack",
@@ -6077,7 +6068,8 @@
   "Hiena 212 Professional Hair Cutter Mans Hair Clipper Set Metal Electric Cordless Hair Trimmer for Barber LCD Display Hair Cutt",
   "Mack\u2019s Ultra Soft Foam Earplugs, 100 Pair - 33dB Highest NRR | Made in USA",
   "New Balance Women's Fresh Foam Arishi V4",
-  "Columbia Men's Ascender Softshell Jacket"
+  "Columbia Men's Ascender Softshell Jacket",
+  "Spyder Mens Corduroy Work Shirt - Long Sleeve Stretch Snap Button Down"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6509,8 +6501,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 5,
- "tg_offset": 260137219,
+ "since_ali": 6,
+ "tg_offset": 260137220,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
