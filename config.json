@@ -6755,6 +6755,46 @@
       "not_before": "2026-12-27T13:15:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-1227-B09H3NR4NG"
+    },
+    {
+      "store": "amazon",
+      "id": "B0H73PWNMR",
+      "url": "https://link.amazon/B01i3GZCz",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1227b-B0H73PWNMR",
+      "not_before": "2026-12-27T16:15:00+00:00",
+      "require": [],
+      "at": "2026-12-27T16:15:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005013457363886",
+      "url": "https://s.click.aliexpress.com/e/_c4NwrMiM",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1227b-1005013457363886",
+      "not_before": "2026-12-27T16:45:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0HDQX34KK",
+      "url": "https://link.amazon/B0ddJ6DSf",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1227b-B0HDQX34KK",
+      "not_before": "2026-12-27T17:15:00+00:00",
+      "require": [],
+      "at": "2026-12-27T17:15:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005013522495896",
+      "url": "https://s.click.aliexpress.com/e/_c2xcZxWu",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1227b-1005013522495896",
+      "not_before": "2026-12-27T17:45:00+00:00"
     }
   ],
   "giftbox_alternate": true,
