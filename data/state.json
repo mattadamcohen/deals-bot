@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 37
+  "2026-12-27": 38
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -395,7 +395,7 @@
   "B0DSY943C7": "2026-12-27T15:19:27.542146+00:00",
   "B0DV4BCCHV": "2026-12-21T09:17:09.473577+00:00",
   "B0DWV28HJ4": "2026-12-18T20:47:40.858648+00:00",
-  "B0DXC8K1S5": "2026-12-11T06:46:14.604433+00:00",
+  "B0DXC8K1S5": "2026-12-27T20:01:13.571004+00:00",
   "B0DYDC75Z6": "2026-12-01T10:46:14.872444+00:00",
   "B0DYDJ3T5B": "2026-12-06T09:31:15.016775+00:00",
   "B0DYP8XXB9": "2026-12-13T06:01:23.602473+00:00",
@@ -769,7 +769,7 @@
   "colors water ripple projector": "2026-12-02T06:31:09.601803+00:00",
   "coltura shabbat wall light": "2026-12-03T19:00:59.633934+00:00",
   "coltura zomet approved shabbat": "2026-12-25T10:31:12.767155+00:00",
-  "columbia ascender softshell jacket": "2026-12-15T16:31:44.326973+00:00",
+  "columbia ascender softshell jacket": "2026-12-27T20:01:13.571011+00:00",
   "columbia benton spring ii": "2026-12-12T07:06:38.815993+00:00",
   "columbia fast trek ii": "2026-12-21T06:32:11.003833+00:00",
   "columbia fire side ii": "2026-12-23T08:18:34.276683+00:00",
@@ -3083,7 +3083,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-27T19:46:12.948483+00:00",
+ "last_post_at": "2026-12-27T20:01:13.570555+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4228,17 +4228,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-27T20:00:00+00:00",
-   "id": "B0CLRK1J2J",
-   "not_before": "2026-12-27T20:00:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B0CLRK1J2J",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0CLRK1J2J"
-  },
-  {
-   "alt": [],
    "at": "2026-12-27T20:45:00+00:00",
    "id": "B095GG31KX",
    "not_before": "2026-12-27T20:45:00+00:00",
@@ -4435,14 +4424,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-27-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-27-20",
@@ -4484,6 +4465,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-27-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-27-22",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4842,6 +4831,7 @@
   "B0CLRBNCG9": "2026-12-06T17:33:01.121150+00:00",
   "B0CLRBYY2Y": "2026-12-21T15:03:10.591356+00:00",
   "B0CLRBZYZQ": "2026-12-14T13:16:48.194088+00:00",
+  "B0CLRK1J2J": "2026-12-27T20:01:13.463116+00:00",
   "B0CM5FL5DS": "2026-11-30T07:49:01.206718+00:00",
   "B0CMJWFJ1K": "2026-12-15T13:16:56.653680+00:00",
   "B0CMS2FYQT": "2026-11-30T07:01:47.382795+00:00",
@@ -6067,16 +6057,15 @@
  ],
  "recent_themes": [
   "other",
-  "other",
   "kids",
   "beauty",
   "other",
   "beauty",
   "other",
-  "other"
+  "other",
+  "fashion"
  ],
  "recent_titles": [
-  "Acer 2\u2011Pack Kids Headphones for School, 3.5mm Jack, w/Mic HK03\u20112P",
   "Multi Functional Tools Bag Waist Pouch Belt Storage Holder Organizer Garden Tool Kits Waist Packs Oxford Cloth Pocket Tool Pouch",
   "TP-Link ER605, Wired Gigabit VPN Router",
   "Adjustable Pot Rack Organizer, Kitchen Stainless Steel Pot Storage Rack ,Multi-Layer Household Pot and Pan Organzier for Kitchen",
@@ -6087,7 +6076,8 @@
   "BAMBOO COOL Men's Cooling Underwear Ultra Soft Breathable Boxer Briefs Pack",
   "Hiena 212 Professional Hair Cutter Mans Hair Clipper Set Metal Electric Cordless Hair Trimmer for Barber LCD Display Hair Cutt",
   "Mack\u2019s Ultra Soft Foam Earplugs, 100 Pair - 33dB Highest NRR | Made in USA",
-  "New Balance Women's Fresh Foam Arishi V4"
+  "New Balance Women's Fresh Foam Arishi V4",
+  "Columbia Men's Ascender Softshell Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6519,7 +6509,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 4,
+ "since_ali": 5,
  "tg_offset": 260137219,
  "user_msgs": [
   {
