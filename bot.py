@@ -1472,9 +1472,15 @@ def inbox(state):
     except Exception as e:
         log(f"  (inbox failed: {e})")
         return
+    if not r.get("ok", True):
+        log(f"  (inbox: {str(r)[:200]})")
+    kinds = [next((k for k in u if k != "update_id"), "?") for u in r.get("result", [])]
+    if kinds:
+        log(f"  inbox: {len(kinds)} updates {sorted(set(kinds))}")
     for u in r.get("result", []):
         state["tg_offset"] = u["update_id"] + 1
         if u.get("callback_query"):  # Approve / Skip taps on Instagram drafts (tools/ig_plan.py, Dec 27)
+            log(f"  inbox: button tap {u['callback_query'].get('data')} from {(u['callback_query'].get('from') or {}).get('id')}")
             ig_plan_tap(u["callback_query"], owner)
             continue
         if u.get("chat_member"):
