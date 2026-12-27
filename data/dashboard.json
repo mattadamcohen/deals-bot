@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:49:33.007745+00:00",
+ "generated_at": "2026-12-27T12:01:23.802055+00:00",
  "telegram": {
   "subscribers": 711,
   "subs_history": [
@@ -143,7 +143,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1491,
+  "total": 1493,
   "by_day": [
    [
     "2026-11-14",
@@ -227,7 +227,7 @@
    ],
    [
     "2026-12-04",
-    26
+    25
    ],
    [
     "2026-12-05",
@@ -319,23 +319,23 @@
    ],
    [
     "2026-12-27",
-    9
+    12
    ]
   ],
   "by_store": {
-   "aliexpress": 774,
+   "aliexpress": 776,
    "ksp": 39,
    "amazon": 678
   },
   "by_theme": {
-   "tech": 318,
+   "tech": 319,
    "fashion": 299,
    "other": 256,
    "home": 214,
    "kids": 173,
-   "kitchen": 101,
-   "car": 46,
+   "kitchen": 102,
    "sport": 46,
+   "car": 46,
    "beauty": 38
   },
   "ships_from_israel": 18,
@@ -346,13 +346,13 @@
   "posts": 182
  },
  "aliexpress": {
-  "items": 138,
-  "sales": 1268.65,
-  "commission": 73.85,
+  "items": 139,
+  "sales": 1282.01,
+  "commission": 74.78,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 38,
+   "Buyer Confirmed Receipt": 39,
    "Invalid": 2,
    "Payment Completed": 100
   },
@@ -518,6 +518,12 @@
     5,
     75.49,
     4.49
+   ],
+   [
+    "2026-12-27",
+    1,
+    13.36,
+    0.93
    ]
   ],
   "orders": [
@@ -1021,16 +1027,16 @@
    {
     "date": "2026-12-13",
     "status": "Payment Completed",
-    "sale": 5.4,
-    "commission": 0.37,
-    "title": "200/10pcs Long Disposable Shoe Covers Waterproof Non Slip Ra"
-   },
-   {
-    "date": "2026-12-13",
-    "status": "Payment Completed",
     "sale": 20.83,
     "commission": 1.45,
     "title": "Soft TPU Bumper Hard Shell For MacBook Pro 14 inch M6/16 inc"
+   },
+   {
+    "date": "2026-12-13",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 5.4,
+    "commission": 0.37,
+    "title": "200/10pcs Long Disposable Shoe Covers Waterproof Non Slip Ra"
    },
    {
     "date": "2026-12-14",
@@ -1500,6 +1506,13 @@
     "sale": 26.31,
     "commission": 1.84,
     "title": "SONOFF MINI-ZBD MINI Dry Zigbee Dry Contact Smart Switch AC "
+   },
+   {
+    "date": "2026-12-27",
+    "status": "Payment Completed",
+    "sale": 13.36,
+    "commission": 0.93,
+    "title": "1:16 Scale Remote Control Monster Truck High Speeds 20KM/H O"
    }
   ]
  },
