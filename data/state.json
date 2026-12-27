@@ -240,7 +240,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 3
+  "2026-12-27": 4
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1779,7 +1779,7 @@
   "xiaomi robot vacuum h": "2026-12-03T17:30:52.471360+00:00",
   "xiaomi self install smart": "2026-12-03T18:30:58.850565+00:00",
   "xiaomi semi automatic espresso": "2026-12-06T07:03:15.973781+00:00",
-  "xiaomi smart camera c": "2026-12-25T13:30:57.493831+00:00",
+  "xiaomi smart camera c": "2026-12-27T07:01:03.940611+00:00",
   "xiaomi smart camera video": "2026-11-26T05:30:54.578906+00:00",
   "xiaomi sound outdoor w": "2026-12-06T07:04:50.998683+00:00",
   "xiaomi tv stick k": "2026-11-30T08:02:15.848684+00:00",
@@ -3286,7 +3286,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-27T06:45:54.963080+00:00",
+ "last_post_at": "2026-12-27T07:01:03.940176+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4610,15 +4610,6 @@
   },
   {
    "alt": [],
-   "id": "1005013497000294",
-   "not_before": "2026-12-27T07:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1224-1005013497000294",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c4leDsyi"
-  },
-  {
-   "alt": [],
    "id": "1005013386692745",
    "not_before": "2026-12-27T09:00:00+00:00",
    "over_cap_ok": true,
@@ -4674,14 +4665,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-26-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-26-21",
@@ -4725,6 +4708,24 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-27-8",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "1005012529190658",
+   "not_before": "2026-12-27T16:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1227-1005012529190658",
+   "store": "aliexpress",
+   "style_of": "Harry Potter",
+   "url": "https://s.click.aliexpress.com/e/_c4ToB8go"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-27-9",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -6190,6 +6191,7 @@
   "ali-1005013484127251": "2026-12-07T12:00:59.816828+00:00",
   "ali-1005013488905199": "2026-11-19T18:30:53.393687+00:00",
   "ali-1005013490552933": "2026-12-24T16:01:19.145719+00:00",
+  "ali-1005013497000294": "2026-12-27T07:01:03.914290+00:00",
   "ali-1005013497412037": "2026-12-26T07:46:03.912656+00:00",
   "ali-1005013502804674": "2026-11-30T16:30:56.307451+00:00",
   "ali-1005013522495896": "2026-12-02T10:05:35.183001+00:00",
@@ -6260,10 +6262,10 @@
  "proven_day": "2026-12-27",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/magsafe stand",
   "aliexpress/car vacuum cleaner",
   "aliexpress/espresso accessories",
-  "aliexpress/rc wall climbing car"
+  "aliexpress/rc wall climbing car",
+  "pick"
  ],
  "recent_groups": [
   "videogames",
@@ -6274,17 +6276,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "fashion",
   "other",
   "tech",
   "car",
   "kitchen",
-  "kids"
+  "kids",
+  "tech"
  ],
  "recent_titles": [
-  "COOSPO HW9 HRM Sensor Armband Heart Rate Monitor with HR Zones/Calories for Fitness Running BLE5.0 ANT+ for Peloton,Zwift,Wahoo",
   "Summer Brand Men's Fit Straight Lightweight Cotton Stretch Jeans Business Casual High Waist Thin Light Grey Jeans mens pants",
   "Buzz Lightyear-style Cartoon Buzz Lightyear Dinner Plate High Temperature Resistance Easy To Clean Thicken Three-dimensional Patch Cute Household Use",
   "Shoe Dryer Portable Electric Shoe and Boot Dryer 180\u00b0 Folding Design Smart Display for Shoes Gloves Hats Socks Ski Boots",
@@ -6295,7 +6296,8 @@
   "TOPK Magnetic Car Phone Holder Air Vent Car Phone Stand For Magsafe iPhone 15 14 13 ProMax Xiaomi Samsung Strong Magnet Holder",
   "SZUK C012MAX Car Vacuum Cleaner Strong Suction Cleaning Mini Machine Wireless Portable Handhled Blower Machine Home Appliances",
   "Coffee Knock Box Espresso Grounds Container Anti Slip Dump Bin Barista Accessories Cafe Grind Tools",
-  "1:16 Scale Remote Control Monster Truck High Speeds 20KM/H Off-Road RC Car with LED Lights for Adults Kids Durable Birthday Gift"
+  "1:16 Scale Remote Control Monster Truck High Speeds 20KM/H Off-Road RC Car with LED Lights for Adults Kids Durable Birthday Gift",
+  "Xiaomi Smart Camera C100 2K Wireless Security Camera 3MP 128 Degree Wide Angle Color Night Vision AI Human Detection Privacy Shutter Two Way Audio Indoor IP Camera"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6609,6 +6611,7 @@
   "pick-1225-1005011793420658",
   "pick-1226-1005007934591262",
   "pick-1226-1005012891602183",
+  "pick-1227-1005012529190658",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
