@@ -12,6 +12,10 @@ elif action == "title":
 elif action == "photo":
     with open(value, "rb") as f:
         r = requests.post(f"{api}/setChatPhoto", data={"chat_id": chat}, files={"photo": f})
+elif action == "info":
+    r = requests.get(f"{api}/getChat", params={"chat_id": chat})
+    res = r.json().get("result", {})
+    print("TITLE", res.get("title")); print("USERNAME", res.get("username")); print("DESC", json.dumps(res.get("description", ""), ensure_ascii=False))
 elif action == "whoami":
     # lists private chats that messaged the bot (send /start to the bot first)
     r = requests.get(f"{api}/getUpdates", timeout=30)
