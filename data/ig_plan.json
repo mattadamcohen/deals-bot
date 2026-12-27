@@ -176,7 +176,7 @@
     "data/ig_drafts/reel-1227-B093QJF4VR.jpg"
    ],
    "caption": "קישור שותף, אם תקנו דרכו אקבל עמלה קטנה, בלי תוספת מחיר עבורכם 🙏\n🔥 הדיל של הבוקר: New Balance 574\nבאמזון ₪246 (המחיר נבדק 27/12, עשוי להשתנות)\nמשלוח חינם מעל $49 באמזון על פריטים נבחרים 🇮🇱\nקישור בביו ובסטורי 👆\nכל הדילים בטלגרם @topildeals\n\n#דילים #אמזון #אליאקספרס #קניותאונליין #ישראל #מבצעים #אופנה",
-   "status": "pending",
+   "status": "approved",
    "link": "https://www.amazon.com/dp/B093QJF4VR?tag=israelideals-20",
    "theme": "fashion",
    "names": [
@@ -185,7 +185,9 @@
    "il": null,
    "prices": {
     "B093QJF4VR": 74.44
-   }
+   },
+   "decided": "2026-12-27T17:11:28.089992+00:00",
+   "decided_by": "Matt in chat 19:11"
   },
   "car-1227": {
    "id": "car-1227",
@@ -204,7 +206,7 @@
     "data/ig_drafts/car-1227-4.jpg"
    ],
    "caption": "קישור שותף, אם תקנו דרכו אקבל עמלה קטנה, בלי תוספת מחיר עבורכם 🙏\n3 מותגים אופנה מאמזון 👇\n1) תיק צד Calvin Klein ₪209 במקום ₪522\n2) קפוצ׳ון Champion ₪76 במקום ₪182\n3) נעלי Rockport Eureka ₪231 במקום ₪429\nהחליקו לפרטים, קישורים בביו ובסטורי\nהמחירים נבדקו 27/12 ועשויים להשתנות.\n\n#דילים #אמזון #אליאקספרס #קניותאונליין #ישראל #מבצעים #אופנה",
-   "status": "pending",
+   "status": "approved",
    "links": [
     "https://www.amazon.com/dp/B0C4G1S7H3?tag=israelideals-20",
     "https://www.amazon.com/dp/B078GLNW6P?tag=israelideals-20",
@@ -220,7 +222,9 @@
     "B0C4G1S7H3": 63.2,
     "B078GLNW6P": 22.94,
     "B000W8WVUW": 69.99
-   }
+   },
+   "decided": "2026-12-27T17:11:28.090014+00:00",
+   "decided_by": "Matt in chat 19:11"
   }
  },
  "feed": [],
