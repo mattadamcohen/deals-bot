@@ -243,7 +243,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 16
+  "2026-12-27": 17
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -306,6 +306,7 @@
   "B0BZQRMFHK": "2026-12-09T15:02:14.318397+00:00",
   "B0C2FNTR64": "2026-11-29T19:16:19.220093+00:00",
   "B0C2RHN878": "2026-12-04T11:31:01.987749+00:00",
+  "B0C4GTBP43": "2026-12-27T13:46:21.044011+00:00",
   "B0C4VBPV6F": "2026-12-01T14:16:50.279098+00:00",
   "B0C5Y5NC8M": "2026-12-09T07:16:10.437413+00:00",
   "B0C7RG2W9K": "2026-12-09T19:01:57.319986+00:00",
@@ -1358,6 +1359,7 @@
   "shoe dryer portable electric": "2026-12-26T16:46:09.005619+00:00",
   "shoulder pad interior car": "2026-12-10T08:01:29.622119+00:00",
   "shower speaker": "2026-12-06T18:01:20.723832+00:00",
+  "shuttle art colored pencils": "2026-12-27T13:46:21.044018+00:00",
   "silicone collapsible food storage": "2026-12-15T11:20:35.253831+00:00",
   "simple joys by carter's": "2026-12-15T09:34:38.394706+00:00",
   "simulate brick squishy slow": "2026-12-15T07:15:53.132510+00:00",
@@ -3066,7 +3068,7 @@
  "last_group_at": "2026-12-27T12:18:03.413112+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T13:04:43.553891+00:00",
- "last_post_at": "2026-12-27T13:31:18.887019+00:00",
+ "last_post_at": "2026-12-27T13:46:21.043546+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4225,15 +4227,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B07VP35GRR",
-   "not_before": "2026-12-24T07:30:00+00:00",
-   "over_cap_ok": false,
-   "sid": "pick-1222-B07VP35GRR",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B07VP35GRR?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "B0DH9PW1PB",
    "not_before": "2026-12-24T10:30:00+00:00",
    "over_cap_ok": false,
@@ -4752,6 +4745,7 @@
   "B07S1BNNYD": "2026-11-25T16:45:53.545177+00:00",
   "B07SLC2SD4": "2026-12-15T17:19:06.746407+00:00",
   "B07V4VFKKD": "2026-11-22T12:45:48.674388+00:00",
+  "B07VP35GRR": "2026-12-27T13:46:20.981708+00:00",
   "B07WZW4NCR": "2026-12-11T10:04:09.977010+00:00",
   "B07XHJX115": "2026-12-16T17:04:15.626389+00:00",
   "B07XXSYLL8": "2026-11-21T05:04:19.807607+00:00",
@@ -6167,9 +6161,9 @@
  "proven_day": "2026-12-27",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/kids thermal printer",
   "aliexpress/fidget toy",
   "kitchen/510136",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6181,17 +6175,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "kids",
   "car",
   "kitchen",
   "sport",
   "tech",
   "kids",
   "kitchen",
-  "fashion"
+  "fashion",
+  "kids"
  ],
  "recent_titles": [
-  "Xiaomi Smart Camera C100 2K Wireless Security Camera 3MP 128 Degree Wide Angle Color Night Vision AI Human Detection Privacy Shutter Two Way Audio Indoor IP Camera",
   "Harry Potter-style Haries Penggemar Nimbus 2000 Floating Broom Pen Magnetic Levitating Ballpoint Pen Desk Toy Gift",
   "3pcs/set Multifunctional Vegetable Slicer Stainless Steel with Washing Basin &Drain Basket,Kitchen Food Chopper for Home Cooking",
   "Kitchen Potato Peeler Fruits Vegetables Planer Professional Carrots Melon Chopper Grater Scraper Planing Tool Home",
@@ -6202,7 +6195,8 @@
   "Marklife P15 Mini Label Printer Portable Thermal Bluetooth Adhesive Paper Printer Stickers Maker Inkless Tag Labeling Machine",
   "26 Key Chiikawa LED Keyboard Keychain Fidget Toys Clicker Sensory Toy for Stress Relief Keyboard Keychain Fidget Toy for Fans",
   "Owala FreeSip Sway Stainless Steel Water Bottle 40 oz Black Cherry",
-  "PUMA Men's Tazon 6 Cross Training Shoes"
+  "PUMA Men's Tazon 6 Cross Training Shoes",
+  "Shuttle Art 80 Colored Pencils for Adults, Soft Core Color Pencil, Drawing Supplies for Adults Kids Artists Beginners Drawing Coloring Sketching"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6628,7 +6622,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260137199,
  "user_msgs": [
   {
