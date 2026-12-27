@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 28
+  "2026-12-27": 29
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -595,6 +595,7 @@
   "adidas runfalcon": "2026-12-13T19:30:52.317857+00:00",
   "adidas spiritain sneakers shoes": "2026-12-10T10:04:23.222237+00:00",
   "adidas unisex- samba indoor": "2026-12-06T06:16:26.744030+00:00",
+  "adjustable pot rack organizer": "2026-12-27T17:31:03.236851+00:00",
   "air fryer grill rack": "2026-12-22T05:01:42.520885+00:00",
   "air fryer oven": "2026-11-29T08:31:03.379247+00:00",
   "airaj multifunctional tool bags": "2026-12-12T06:01:02.490867+00:00",
@@ -3070,7 +3071,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-27T17:07:07.372530+00:00",
+ "last_post_at": "2026-12-27T17:31:03.236611+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4215,15 +4216,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "1005006693118398",
-   "not_before": "2026-12-27T17:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1224-1005006693118398",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3hLWzDg"
-  },
-  {
-   "alt": [],
    "id": "1005008858664753",
    "not_before": "2026-12-27T19:00:00+00:00",
    "over_cap_ok": true,
@@ -4469,14 +4461,6 @@
    "sid": "pick-1227-B09H3NR4NG",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B09H3NR4NG"
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-27-16",
-   "store": "amazon_focus",
-   "url": "focus"
   },
   {
    "focus": true,
@@ -5319,6 +5303,7 @@
   "ali-1005006678192161": "2026-11-18T09:30:54.342358+00:00",
   "ali-1005006685436528": "2026-11-23T10:31:23.525512+00:00",
   "ali-1005006691583009": "2026-12-13T08:05:07.729586+00:00",
+  "ali-1005006693118398": "2026-12-27T17:31:03.201236+00:00",
   "ali-1005006699028732": "2026-12-14T15:16:42.801720+00:00",
   "ali-1005006703940778": "2026-11-24T09:01:02.130578+00:00",
   "ali-1005006713514328": "2026-11-23T11:30:57.598076+00:00",
@@ -6110,9 +6095,9 @@
  "proven_reset": "2026-12-25a",
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/tool bag",
-  "pc/300189"
+  "pc/300189",
+  "pick"
  ],
  "recent_groups": [
   "electronics",
@@ -6123,17 +6108,16 @@
   "pc"
  ],
  "recent_themes": [
-  "beauty",
   "other",
   "tech",
   "fashion",
   "other",
   "kids",
   "home",
-  "tech"
+  "tech",
+  "kitchen"
  ],
  "recent_titles": [
-  "PUMA Men's Tazon 6 Cross Training Shoes",
   "Shuttle Art 80 Colored Pencils for Adults, Soft Core Color Pencil, Drawing Supplies for Adults Kids Artists Beginners Drawing Coloring Sketching",
   "U.S. POLO ASSN. Men's Cotton Blend 1/4 Zip Pullover Sweater with Rib Yoke",
   "Computer Speakers, USB Powered Soundbar with Bluetooth 5.3, USB-C, Stereo Sound, Plug-n-Play Setup & 3 RGB Modes for Desktop PC, Mac, Laptop,& Monitor",
@@ -6144,7 +6128,8 @@
   "Bedsure Pillows Queen Size Set of 2, Bed Pillows for Sleeping",
   "Acer 2\u2011Pack Kids Headphones for School, 3.5mm Jack, w/Mic HK03\u20112P",
   "Multi Functional Tools Bag Waist Pouch Belt Storage Holder Organizer Garden Tool Kits Waist Packs Oxford Cloth Pocket Tool Pouch",
-  "TP-Link ER605, Wired Gigabit VPN Router"
+  "TP-Link ER605, Wired Gigabit VPN Router",
+  "Adjustable Pot Rack Organizer, Kitchen Stainless Steel Pot Storage Rack ,Multi-Layer Household Pot and Pan Organzier for Kitchen"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
