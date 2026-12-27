@@ -187,7 +187,7 @@ def seo_blocks(deals, rate, built):
                if shekel(d["price"], rate) else {})}})
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "IL Deals", "url": f"https://{DOMAIN}/", "inLanguage": "he"},
           {"@context": "https://schema.org", "@type": "Organization", "name": "IL Deals", "url": f"https://{DOMAIN}/",
-           "logo": f"https://{DOMAIN}/logo.png", "sameAs": ["https://t.me/topildeals", "https://www.instagram.com/ilamazondeals/"]},
+           "logo": f"https://{DOMAIN}/logo.png", "sameAs": ["https://t.me/topildeals", "https://www.instagram.com/topildeals/"]},
           {"@context": "https://schema.org", "@type": "ItemList", "name": "הדילים החמים של היום", "itemListElement": items}]
     head = (f'<link rel="canonical" href="https://{DOMAIN}/">\n<meta name="robots" content="index, follow, max-image-preview:large">\n'
             + "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in ld))

@@ -4,8 +4,8 @@ Paste or attach this file at the start of a new chat. It covers what exists, how
 
 ## 1. What this is
 Matt (Ra'anana, Israel) runs a fully automated deals business called **IL Deals**.
-- **Telegram channel:** @topildeals (t.me/topildeals, renamed from @ilamazondeals on Dec 27 2026), titled "Top Amazon & AliExpress". Posts go out through the bot **@ILAmazonbot**. About 11 subscribers so far.
-- **Instagram:** @ilamazondeals (to be renamed) (IG user id 17841425400607402, Graph API v23.0).
+- **Telegram channel:** @topildeals (t.me/topildeals, renamed from @topildeals on Dec 27 2026), titled "Top Amazon & AliExpress". Posts go out through the bot **@ILAmazonbot**. About 11 subscribers so far.
+- **Instagram:** @topildeals (renamed from @ilamazondeals on Dec 27) (IG user id 17841425400607402, Graph API v23.0).
 - **Amazon Associates tag:** `ilamazondeals-20`. **AliExpress affiliate tracking ID:** `ilamazondeals` (AliExpress Open Platform app is approved; product.query, productdetail, featuredpromo, link.generate and order.list all work. hotproduct needs separate approval).
 - **Post language:** Hebrew first, then English. Prices are shown in shekels (~₪, from a daily FX rate cached in data/fx.json; it was 3.3428 on Nov 21).
 - **Code:** public GitHub repo **mattadamcohen/deals-bot** (Python). It runs on GitHub Actions, triggered by cron-job.org (deals runs, plus an ig-dm job every 15 minutes that also kicks off deals.yml).
