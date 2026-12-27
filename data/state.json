@@ -4,6 +4,7 @@
   "adhesive hooks": "2026-12-26T10:02:02.112723+00:00",
   "backpack": "2026-12-24T13:16:50.333239+00:00",
   "camping cookware set": "2026-12-25T14:46:50.418909+00:00",
+  "car jump starter": "2026-12-27T09:46:32.603526+00:00",
   "car seat gap organizer": "2026-12-24T05:31:15.424184+00:00",
   "car vacuum cleaner": "2026-12-27T05:01:12.471040+00:00",
   "cat toys": "2026-12-26T06:46:27.570139+00:00",
@@ -11,7 +12,6 @@
   "espresso accessories": "2026-12-27T06:01:08.978154+00:00",
   "external ssd": "2026-12-25T17:15:58.426727+00:00",
   "fridge organizer": "2026-12-23T11:46:04.500228+00:00",
-  "gaming headset": "2026-12-23T09:15:54.893909+00:00",
   "hiking backpack lightweight": "2026-12-26T12:06:22.056959+00:00",
   "indoor security camera": "2026-12-23T20:15:48.190305+00:00",
   "kids gift toy": "2026-12-24T06:45:55.465753+00:00",
@@ -240,7 +240,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 8
+  "2026-12-27": 9
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1101,6 +1101,7 @@
   "imarku non stick frying": "2026-12-15T16:47:16.079370+00:00",
   "imarku rolling knife sharpener": "2026-12-02T09:32:02.251374+00:00",
   "in precision screwdriver set": "2026-12-01T11:15:59.977549+00:00",
+  "in- car jump starter": "2026-12-27T09:46:38.905724+00:00",
   "in- charging station for": "2026-12-06T18:15:55.406838+00:00",
   "in- electric spin scrubber": "2026-11-30T06:01:09.375807+00:00",
   "in- galaxy star projector": "2026-12-11T17:31:02.984536+00:00",
@@ -3290,7 +3291,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-27T09:01:11.638465+00:00",
+ "last_post_at": "2026-12-27T09:46:38.905499+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4676,14 +4677,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-27-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-27-11",
@@ -4703,6 +4696,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-27-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-27-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5935,6 +5936,7 @@
   "ali-1005010759523552": "2026-11-25T19:15:50.022043+00:00",
   "ali-1005010759671024": "2026-12-13T19:46:00.622015+00:00",
   "ali-1005010775469144": "2026-12-15T17:46:01.935538+00:00",
+  "ali-1005010776314604": "2026-12-27T09:46:38.810478+00:00",
   "ali-1005010806361746": "2026-12-15T15:15:56.088546+00:00",
   "ali-1005011574489164": "2026-11-23T17:46:19.947172+00:00",
   "ali-1005011587245434": "2026-11-25T11:01:03.546583+00:00",
@@ -6243,10 +6245,10 @@
  "proven_day": "2026-12-27",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/tool set home",
   "aliexpress/vegetable peeler",
-  "pick"
+  "pick",
+  "aliexpress/car jump starter"
  ],
  "recent_groups": [
   "videogames",
@@ -6257,17 +6259,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "car",
   "kitchen",
   "kids",
   "tech",
   "kids",
   "home",
   "kitchen",
-  "kids"
+  "kids",
+  "car"
  ],
  "recent_titles": [
-  "Multifunctional Electrician Test Screwdriver AC Non-contact Induction Test Pen Voltage Tester 70-600V Red Green Induction Lights",
   "Spring Autumn Men's Casual Sneakers Waterproof Vulcanized Shoes 2024 Men Comforthable Sneakers Men Casual Shoes Plus Size 39-44",
   "5 Modes Shower Head High Pressure Showerhead Portable Filter Rainfall Faucet Tap Bathroom Bath Home Innovative Accessories",
   "TOPK Magnetic Car Phone Holder Air Vent Car Phone Stand For Magsafe iPhone 15 14 13 ProMax Xiaomi Samsung Strong Magnet Holder",
@@ -6278,7 +6279,8 @@
   "Harry Potter-style Haries Penggemar Nimbus 2000 Floating Broom Pen Magnetic Levitating Ballpoint Pen Desk Toy Gift",
   "3pcs/set Multifunctional Vegetable Slicer Stainless Steel with Washing Basin &Drain Basket,Kitchen Food Chopper for Home Cooking",
   "Kitchen Potato Peeler Fruits Vegetables Planer Professional Carrots Melon Chopper Grater Scraper Planing Tool Home",
-  "New Fashion Fluffy Platform Slippers for Women 2025 Winter Plush Warm Cotton Shoes Woman Comfort Non Slip Unisex Home Slippers"
+  "New Fashion Fluffy Platform Slippers for Women 2025 Winter Plush Warm Cotton Shoes Woman Comfort Non Slip Unisex Home Slippers",
+  "4-IN-1 Car Jump Starter with Air Compressor Peak 4000A Auto Battery Booster 200PSI Air Pump Portable Power Bank Tire Inflator"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
