@@ -31,6 +31,7 @@
   "smart watch": "2026-12-26T05:16:14.238642+00:00",
   "squishy set": "2026-12-25T20:31:13.153088+00:00",
   "squishy toy": "2026-12-25T11:45:56.558664+00:00",
+  "tool bag": "2026-12-27T16:16:19.587081+00:00",
   "tool set home": "2026-12-27T07:46:42.201118+00:00",
   "toy storage organizer": "2026-12-24T18:45:56.584252+00:00",
   "vegetable peeler": "2026-12-27T08:31:05.894518+00:00",
@@ -244,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 25
+  "2026-12-27": 26
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1158,6 +1159,7 @@
   "motion sensor light led": "2026-12-12T07:46:28.459028+00:00",
   "motion sensor light wireless": "2026-12-20T20:16:58.536955+00:00",
   "mr multifunctional nail clippers": "2026-12-04T13:45:46.618747+00:00",
+  "multi functional tools bag": "2026-12-27T16:16:24.800542+00:00",
   "multi layer space saving": "2026-12-19T05:01:20.929219+00:00",
   "multi purpose convenient foldable": "2026-12-03T20:02:10.813362+00:00",
   "multi size drawer storage": "2026-12-23T18:46:42.240983+00:00",
@@ -3080,7 +3082,7 @@
  "last_group_at": "2026-12-27T12:18:03.413112+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T13:04:43.553891+00:00",
- "last_post_at": "2026-12-27T16:01:20.859298+00:00",
+ "last_post_at": "2026-12-27T16:16:24.800402+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4266,17 +4268,6 @@
    "over_cap_ok": true,
    "sid": "proven-1005010170122921-2026-12-27",
    "store": "aliexpress"
-  },
-  {
-   "alt": [],
-   "at": "2026-12-27T14:45:00+00:00",
-   "id": "B0815HV2TR",
-   "not_before": "2026-12-27T14:45:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B0815HV2TR",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0815HV2TR"
   },
   {
    "alt": [],
@@ -5926,6 +5917,7 @@
   "ali-1005012360000909": "2026-12-19T10:30:57.996051+00:00",
   "ali-1005012364396679": "2026-12-23T14:31:12.077426+00:00",
   "ali-1005012370649612": "2026-11-22T16:01:17.473481+00:00",
+  "ali-1005012370783297": "2026-12-27T16:16:24.727932+00:00",
   "ali-1005012374566208": "2026-12-17T06:46:43.866085+00:00",
   "ali-1005012388919363": "2026-11-29T19:45:57.908472+00:00",
   "ali-1005012390398338": "2026-12-15T08:16:24.208021+00:00",
@@ -6148,10 +6140,10 @@
  "proven_day": "2026-12-27",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/mini projector",
   "pick",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/tool bag"
  ],
  "recent_groups": [
   "hi",
@@ -6162,17 +6154,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "beauty",
   "other",
   "tech",
   "fashion",
   "other",
-  "kids"
+  "kids",
+  "home"
  ],
  "recent_titles": [
-  "26 Key Chiikawa LED Keyboard Keychain Fidget Toys Clicker Sensory Toy for Stress Relief Keyboard Keychain Fidget Toy for Fans",
   "Owala FreeSip Sway Stainless Steel Water Bottle 40 oz Black Cherry",
   "PUMA Men's Tazon 6 Cross Training Shoes",
   "Shuttle Art 80 Colored Pencils for Adults, Soft Core Color Pencil, Drawing Supplies for Adults Kids Artists Beginners Drawing Coloring Sketching",
@@ -6183,7 +6174,8 @@
   "ForTCL Dedicated 3.5mm Jack Plug RCA Cable 3.5 Aux Male To 3 RCA Female Adapter Mini Aux Stereo Audio Video AV Adapter Cables",
   "PROJECT CLOUD Memory Foam Fashion Sneakers for Women Casual Womens Shoes",
   "Bedsure Pillows Queen Size Set of 2, Bed Pillows for Sleeping",
-  "Acer 2\u2011Pack Kids Headphones for School, 3.5mm Jack, w/Mic HK03\u20112P"
+  "Acer 2\u2011Pack Kids Headphones for School, 3.5mm Jack, w/Mic HK03\u20112P",
+  "Multi Functional Tools Bag Waist Pouch Belt Storage Holder Organizer Garden Tool Kits Waist Packs Oxford Cloth Pocket Tool Pouch"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6613,7 +6605,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 0,
  "tg_offset": 260137211,
  "user_msgs": [
   {
