@@ -243,7 +243,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 19
+  "2026-12-27": 20
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1187,6 +1187,7 @@
   "new fashion fluffy platform": "2026-12-27T09:01:11.638833+00:00",
   "new induction laser target": "2026-12-06T12:30:58.834146+00:00",
   "new led keyboard keychain": "2026-12-03T05:16:22.180732+00:00",
+  "new led modern desktop": "2026-12-27T14:31:04.367055+00:00",
   "new magnetic building blocks": "2026-11-30T06:15:47.191152+00:00",
   "new mai dash cam": "2026-12-17T20:31:32.875970+00:00",
   "new mijia handheld garment": "2026-12-02T17:05:44.279968+00:00",
@@ -3072,7 +3073,7 @@
  "last_group_at": "2026-12-27T12:18:03.413112+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T13:04:43.553891+00:00",
- "last_post_at": "2026-12-27T14:16:53.814579+00:00",
+ "last_post_at": "2026-12-27T14:31:04.366662+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4233,15 +4234,6 @@
   "B0HNRSRX9V": "2026-12-21T15:33:51.702298+00:00"
  },
  "pick_queue": [
-  {
-   "alt": [],
-   "id": "1005013281685676",
-   "not_before": "2026-12-27T13:00:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1224-1005013281685676",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3KEYavy"
-  },
   {
    "alt": [],
    "id": "1005013415754026",
@@ -6044,6 +6036,7 @@
   "ali-1005013277989107": "2026-11-24T14:01:02.990771+00:00",
   "ali-1005013278001135": "2026-12-23T15:01:58.445702+00:00",
   "ali-1005013278003048": "2026-12-13T13:16:26.153865+00:00",
+  "ali-1005013281685676": "2026-12-27T14:31:04.243783+00:00",
   "ali-1005013293347992": "2026-12-24T18:31:03.302156+00:00",
   "ali-1005013336234331": "2026-11-21T16:31:10.164992+00:00",
   "ali-1005013336246252": "2026-11-22T06:45:56.685489+00:00",
@@ -6167,17 +6160,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "sport",
   "tech",
   "kids",
   "kitchen",
   "fashion",
   "kids",
   "fashion",
-  "tech"
+  "tech",
+  "beauty"
  ],
  "recent_titles": [
-  "Kitchen Potato Peeler Fruits Vegetables Planer Professional Carrots Melon Chopper Grater Scraper Planing Tool Home",
   "New Fashion Fluffy Platform Slippers for Women 2025 Winter Plush Warm Cotton Shoes Woman Comfort Non Slip Unisex Home Slippers",
   "4-IN-1 Car Jump Starter with Air Compressor Peak 4000A Auto Battery Booster 200PSI Air Pump Portable Power Bank Tire Inflator",
   "Gravity Sensor Timer Cube for Study, Visual Flip Timer with LED Screen, Focus Time Management Tool for Work Fitness Yoga Cooking",
@@ -6188,7 +6180,8 @@
   "PUMA Men's Tazon 6 Cross Training Shoes",
   "Shuttle Art 80 Colored Pencils for Adults, Soft Core Color Pencil, Drawing Supplies for Adults Kids Artists Beginners Drawing Coloring Sketching",
   "U.S. POLO ASSN. Men's Cotton Blend 1/4 Zip Pullover Sweater with Rib Yoke",
-  "Computer Speakers, USB Powered Soundbar with Bluetooth 5.3, USB-C, Stereo Sound, Plug-n-Play Setup & 3 RGB Modes for Desktop PC, Mac, Laptop,& Monitor"
+  "Computer Speakers, USB Powered Soundbar with Bluetooth 5.3, USB-C, Stereo Sound, Plug-n-Play Setup & 3 RGB Modes for Desktop PC, Mac, Laptop,& Monitor",
+  "New LED Modern Desktop Vanity Mirror, Portable 3 Color Light LED Makeup Mirror Touching Mirror Women Bedroom Dressing Mirror"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
