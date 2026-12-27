@@ -243,7 +243,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 17
+  "2026-12-27": 18
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -254,6 +254,7 @@
   "B01ETQ8L60": "2026-12-22T17:50:35.836956+00:00",
   "B01J0AT2EK": "2026-12-27T13:31:18.887422+00:00",
   "B01MS0IYBR": "2026-11-30T07:01:47.401969+00:00",
+  "B06Y2GD174": "2026-12-27T14:01:20.416370+00:00",
   "B0719WYQQ7": "2026-12-21T14:06:48.950482+00:00",
   "B0796B148H": "2026-12-03T11:01:44.482208+00:00",
   "B07CD4W3YD": "2026-12-13T05:16:13.734523+00:00",
@@ -1471,7 +1472,7 @@
   "turelar immersion blender handheld": "2026-12-16T18:05:31.911598+00:00",
   "tuya p wifi door": "2026-12-07T19:00:59.583886+00:00",
   "tymo automatic rotating curling": "2026-12-01T08:15:54.893500+00:00",
-  "u s polo assn": "2026-12-20T12:16:48.203545+00:00",
+  "u s polo assn": "2026-12-27T14:01:20.416375+00:00",
   "u-shaped neck pillow neck": "2026-11-29T19:02:13.393703+00:00",
   "ugg tasman ii slipper": "2026-12-04T05:46:10.249851+00:00",
   "ugreen clipbuds open-ear wireless": "2026-12-22T13:47:00.624937+00:00",
@@ -2437,7 +2438,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 711,
+ "giveaway_last_count": 712,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3048,7 +3049,8 @@
   "9125441421",
   "8393384586",
   "7860219534",
-  "1035644074"
+  "1035644074",
+  "988593562"
  ],
  "group_idx": 5,
  "group_sent": {
@@ -3068,7 +3070,7 @@
  "last_group_at": "2026-12-27T12:18:03.413112+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T13:04:43.553891+00:00",
- "last_post_at": "2026-12-27T13:46:21.043546+00:00",
+ "last_post_at": "2026-12-27T14:01:20.416107+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3176,6 +3178,10 @@
   },
   "2026-12-26": {
    "joined": 2,
+   "left": 0
+  },
+  "2026-12-27": {
+   "joined": 1,
    "left": 0
   }
  },
@@ -4227,15 +4233,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "id": "B0DH9PW1PB",
-   "not_before": "2026-12-24T10:30:00+00:00",
-   "over_cap_ok": false,
-   "sid": "pick-1222-B0DH9PW1PB",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0DH9PW1PB?tag=ilamazondeals-20"
-  },
-  {
-   "alt": [],
    "id": "B0H79CHW36",
    "not_before": "2026-12-24T13:30:00+00:00",
    "over_cap_ok": false,
@@ -4575,14 +4572,6 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-27-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-27-15",
    "store": "amazon_focus",
    "url": "focus"
@@ -4613,6 +4602,14 @@
    "sid": "pick-1227-B09H3NR4NG",
    "store": "amazon",
    "url": "https://www.amazon.com/dp/B09H3NR4NG"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-27-16",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5032,6 +5029,7 @@
   "B0DGB72NWX": "2026-12-19T07:46:27.676763+00:00",
   "B0DGPSZVW3": "2026-11-21T12:30:52.946948+00:00",
   "B0DH9LSW2P": "2026-12-20T12:16:48.163905+00:00",
+  "B0DH9PW1PB": "2026-12-27T14:01:20.369222+00:00",
   "B0DHCZXX2V": "2026-12-16T05:24:46.079723+00:00",
   "B0DHLR2TJM": "2026-12-02T05:19:26.018307+00:00",
   "B0DJ1BLDC4": "2026-12-17T15:31:07.360544+00:00",
@@ -6161,8 +6159,8 @@
  "proven_day": "2026-12-27",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/fidget toy",
   "kitchen/510136",
+  "pick",
   "pick",
   "pick"
  ],
@@ -6175,17 +6173,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "car",
   "kitchen",
   "sport",
   "tech",
   "kids",
   "kitchen",
   "fashion",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "Harry Potter-style Haries Penggemar Nimbus 2000 Floating Broom Pen Magnetic Levitating Ballpoint Pen Desk Toy Gift",
   "3pcs/set Multifunctional Vegetable Slicer Stainless Steel with Washing Basin &Drain Basket,Kitchen Food Chopper for Home Cooking",
   "Kitchen Potato Peeler Fruits Vegetables Planer Professional Carrots Melon Chopper Grater Scraper Planing Tool Home",
   "New Fashion Fluffy Platform Slippers for Women 2025 Winter Plush Warm Cotton Shoes Woman Comfort Non Slip Unisex Home Slippers",
@@ -6196,7 +6193,8 @@
   "26 Key Chiikawa LED Keyboard Keychain Fidget Toys Clicker Sensory Toy for Stress Relief Keyboard Keychain Fidget Toy for Fans",
   "Owala FreeSip Sway Stainless Steel Water Bottle 40 oz Black Cherry",
   "PUMA Men's Tazon 6 Cross Training Shoes",
-  "Shuttle Art 80 Colored Pencils for Adults, Soft Core Color Pencil, Drawing Supplies for Adults Kids Artists Beginners Drawing Coloring Sketching"
+  "Shuttle Art 80 Colored Pencils for Adults, Soft Core Color Pencil, Drawing Supplies for Adults Kids Artists Beginners Drawing Coloring Sketching",
+  "U.S. POLO ASSN. Men's Cotton Blend 1/4 Zip Pullover Sweater with Rib Yoke"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6622,8 +6620,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
- "tg_offset": 260137199,
+ "since_ali": 4,
+ "tg_offset": 260137211,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
