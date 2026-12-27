@@ -16,6 +16,7 @@
   "indoor security camera": "2026-12-23T20:15:48.190305+00:00",
   "kids gift toy": "2026-12-24T06:45:55.465753+00:00",
   "kids night light": "2026-12-25T15:46:09.117646+00:00",
+  "kids thermal printer": "2026-12-27T11:46:07.506819+00:00",
   "kitchen gadgets": "2026-12-27T10:31:12.777748+00:00",
   "lint remover": "2026-12-25T13:16:42.459598+00:00",
   "magsafe stand": "2026-12-26T20:31:38.446342+00:00",
@@ -29,7 +30,6 @@
   "smart watch": "2026-12-26T05:16:14.238642+00:00",
   "squishy set": "2026-12-25T20:31:13.153088+00:00",
   "squishy toy": "2026-12-25T11:45:56.558664+00:00",
-  "switch controller": "2026-12-23T11:01:56.732688+00:00",
   "tool set home": "2026-12-27T07:46:42.201118+00:00",
   "toy storage organizer": "2026-12-24T18:45:56.584252+00:00",
   "vegetable peeler": "2026-12-27T08:31:05.894518+00:00",
@@ -241,7 +241,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 11
+  "2026-12-27": 12
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1272,6 +1272,7 @@
   "makita original ddf v": "2026-11-25T09:01:42.747490+00:00",
   "makita v brushless drill": "2026-11-25T06:01:00.926737+00:00",
   "manual pressing garlic grinding": "2026-11-25T10:01:28.702636+00:00",
+  "marklife p label printer": "2026-12-27T11:46:10.249893+00:00",
   "marklife p thermal label": "2026-12-16T19:30:57.022881+00:00",
   "marpou smart ceiling lamp": "2026-12-18T14:31:28.666111+00:00",
   "marvel legends spiderman ankle": "2026-12-09T15:02:14.318402+00:00",
@@ -3293,7 +3294,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-27T11:01:41.677008+00:00",
+ "last_post_at": "2026-12-27T11:46:10.249721+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5848,6 +5849,7 @@
   "ali-1005010128570415": "2026-12-25T12:01:04.252744+00:00",
   "ali-1005010137645720": "2026-12-05T18:30:55.102776+00:00",
   "ali-1005010148604660": "2026-12-22T20:16:38.451570+00:00",
+  "ali-1005010152301967": "2026-12-27T11:46:10.153451+00:00",
   "ali-1005010152716801": "2026-12-01T10:30:58.984723+00:00",
   "ali-1005010154988579": "2026-11-27T08:02:08.039142+00:00",
   "ali-1005010155346114": "2026-12-01T19:30:57.479381+00:00",
@@ -6239,10 +6241,10 @@
  "proven_day": "2026-12-27",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/car jump starter",
   "aliexpress/kitchen gadgets",
-  "pick"
+  "pick",
+  "aliexpress/kids thermal printer"
  ],
  "recent_groups": [
   "videogames",
@@ -6253,17 +6255,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "tech",
   "kids",
   "home",
   "kitchen",
   "kids",
   "car",
   "kitchen",
-  "sport"
+  "sport",
+  "tech"
  ],
  "recent_titles": [
-  "TOPK Magnetic Car Phone Holder Air Vent Car Phone Stand For Magsafe iPhone 15 14 13 ProMax Xiaomi Samsung Strong Magnet Holder",
   "SZUK C012MAX Car Vacuum Cleaner Strong Suction Cleaning Mini Machine Wireless Portable Handhled Blower Machine Home Appliances",
   "Coffee Knock Box Espresso Grounds Container Anti Slip Dump Bin Barista Accessories Cafe Grind Tools",
   "1:16 Scale Remote Control Monster Truck High Speeds 20KM/H Off-Road RC Car with LED Lights for Adults Kids Durable Birthday Gift",
@@ -6274,7 +6275,8 @@
   "New Fashion Fluffy Platform Slippers for Women 2025 Winter Plush Warm Cotton Shoes Woman Comfort Non Slip Unisex Home Slippers",
   "4-IN-1 Car Jump Starter with Air Compressor Peak 4000A Auto Battery Booster 200PSI Air Pump Portable Power Bank Tire Inflator",
   "Gravity Sensor Timer Cube for Study, Visual Flip Timer with LED Screen, Focus Time Management Tool for Work Fitness Yoga Cooking",
-  "Retevis 3pcs Walkie Talkie PMR446 License-free Type-C LCD VOX Portable Two Way Radio Long Range For Family Camping Trip Hiking"
+  "Retevis 3pcs Walkie Talkie PMR446 License-free Type-C LCD VOX Portable Two Way Radio Long Range For Family Camping Trip Hiking",
+  "Marklife P15 Mini Label Printer Portable Thermal Bluetooth Adhesive Paper Printer Stickers Maker Inkless Tag Labeling Machine"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
