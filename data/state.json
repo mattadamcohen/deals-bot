@@ -244,7 +244,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 23
+  "2026-12-27": 24
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -365,7 +365,7 @@
   "B0DH6YYBRV": "2026-11-30T07:30:54.520136+00:00",
   "B0DH8L8VPD": "2026-12-18T11:31:07.813498+00:00",
   "B0DJ1BLDC4": "2026-12-17T15:31:07.439370+00:00",
-  "B0DJ2QFXVV": "2026-12-09T06:01:09.465217+00:00",
+  "B0DJ2QFXVV": "2026-12-27T15:46:46.924172+00:00",
   "B0DJ8LHMQ5": "2026-12-17T05:36:20.317801+00:00",
   "B0DJ99G7L7": "2026-12-01T20:16:07.802312+00:00",
   "B0DJPCC7C9": "2026-12-16T13:46:43.389670+00:00",
@@ -660,7 +660,7 @@
   "bedroom galaxy projector night": "2026-12-14T06:45:48.244793+00:00",
   "bedsure comforter duvet insert": "2026-12-06T10:28:28.213911+00:00",
   "bedsure gentlesoft throw blanket": "2026-12-06T18:30:57.974567+00:00",
-  "bedsure pillows queen size": "2026-12-09T06:01:09.465225+00:00",
+  "bedsure pillows queen size": "2026-12-27T15:46:46.924179+00:00",
   "belted waist cropped trench": "2026-12-11T09:00:59.992452+00:00",
   "berox": "2026-12-02T17:30:50.897903+00:00",
   "binnune ghz wireless gaming": "2026-12-04T06:47:11.851099+00:00",
@@ -3078,7 +3078,7 @@
  "last_group_at": "2026-12-27T12:18:03.413112+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T13:04:43.553891+00:00",
- "last_post_at": "2026-12-27T15:19:27.541817+00:00",
+ "last_post_at": "2026-12-27T15:46:46.923825+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4267,17 +4267,6 @@
   },
   {
    "alt": [],
-   "at": "2026-12-27T13:15:00+00:00",
-   "id": "B08HVJQ2YP",
-   "not_before": "2026-12-27T13:15:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B08HVJQ2YP",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B08HVJQ2YP"
-  },
-  {
-   "alt": [],
    "at": "2026-12-27T14:00:00+00:00",
    "id": "B0GQBH9K8M",
    "not_before": "2026-12-27T14:00:00+00:00",
@@ -4744,7 +4733,7 @@
   "B08DXRDBTF": "2026-11-28T16:04:35.333645+00:00",
   "B08HDJC2JF": "2026-12-01T12:46:25.318669+00:00",
   "B08HN2V7GY": "2026-11-24T10:01:08.434484+00:00",
-  "B08HVJQ2YP": "2026-12-09T06:01:09.441551+00:00",
+  "B08HVJQ2YP": "2026-12-27T15:46:46.882020+00:00",
   "B08JCD4PS6": "2026-11-16T17:01:49.041986+00:00",
   "B08JQLTHYF": "2026-12-08T10:01:30.501881+00:00",
   "B08KHZY581": "2026-12-08T19:18:42.762027+00:00",
@@ -6126,8 +6115,8 @@
  "proven_reset": "2026-12-25a",
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/mini projector",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6139,17 +6128,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "fashion",
   "kids",
   "fashion",
   "tech",
   "beauty",
   "other",
   "tech",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "Retevis 3pcs Walkie Talkie PMR446 License-free Type-C LCD VOX Portable Two Way Radio Long Range For Family Camping Trip Hiking",
   "Marklife P15 Mini Label Printer Portable Thermal Bluetooth Adhesive Paper Printer Stickers Maker Inkless Tag Labeling Machine",
   "26 Key Chiikawa LED Keyboard Keychain Fidget Toys Clicker Sensory Toy for Stress Relief Keyboard Keychain Fidget Toy for Fans",
   "Owala FreeSip Sway Stainless Steel Water Bottle 40 oz Black Cherry",
@@ -6160,7 +6148,8 @@
   "New LED Modern Desktop Vanity Mirror, Portable 3 Color Light LED Makeup Mirror Touching Mirror Women Bedroom Dressing Mirror",
   "SONOFF SNZB-04PR2 SenseGuard DW Gen2 Zigbee Door/Window Sensor Active Security with Tamper Alerts App Monitoring via ZBBridge-P",
   "ForTCL Dedicated 3.5mm Jack Plug RCA Cable 3.5 Aux Male To 3 RCA Female Adapter Mini Aux Stereo Audio Video AV Adapter Cables",
-  "PROJECT CLOUD Memory Foam Fashion Sneakers for Women Casual Womens Shoes"
+  "PROJECT CLOUD Memory Foam Fashion Sneakers for Women Casual Womens Shoes",
+  "Bedsure Pillows Queen Size Set of 2, Bed Pillows for Sleeping"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6586,7 +6575,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260137211,
  "user_msgs": [
   {
