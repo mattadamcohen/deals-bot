@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 29
+  "2026-12-27": 30
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -570,6 +570,7 @@
   "B0HSXN36WF": "2026-12-02T09:32:02.251365+00:00",
   "B0HT3FD8XL": "2026-12-18T07:31:12.916576+00:00",
   "B0HTFJR7XM": "2026-12-15T16:47:16.079362+00:00",
+  "B0HTHMGSV2": "2026-12-27T17:46:20.797299+00:00",
   "B0HTM11L5K": "2026-12-07T06:50:30.401022+00:00",
   "B0HTMMKF37": "2026-12-07T15:31:27.096610+00:00",
   "B0HTPXQSMQ": "2026-12-18T09:31:21.973419+00:00",
@@ -1358,6 +1359,7 @@
   "shoe dryer portable electric": "2026-12-26T16:46:09.005619+00:00",
   "shoulder pad interior car": "2026-12-10T08:01:29.622119+00:00",
   "shower speaker": "2026-12-06T18:01:20.723832+00:00",
+  "shower steamers aromatherapy gifts": "2026-12-27T17:46:20.797305+00:00",
   "shuttle art colored pencils": "2026-12-27T13:46:21.044018+00:00",
   "silicone collapsible food storage": "2026-12-15T11:20:35.253831+00:00",
   "simple joys by carter's": "2026-12-15T09:34:38.394706+00:00",
@@ -3071,7 +3073,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-27T17:31:03.236611+00:00",
+ "last_post_at": "2026-12-27T17:46:20.796884+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4233,17 +4235,6 @@
   },
   {
    "alt": [],
-   "at": "2026-12-27T16:15:00+00:00",
-   "id": "B0GJSDYCKP",
-   "not_before": "2026-12-27T16:15:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B0GJSDYCKP",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0GJSDYCKP"
-  },
-  {
-   "alt": [],
    "at": "2026-12-27T17:00:00+00:00",
    "id": "B08P54Q39J",
    "not_before": "2026-12-27T17:00:00+00:00",
@@ -5129,6 +5120,7 @@
   "B0GHMKCNGZ": "2026-12-17T12:31:19.488750+00:00",
   "B0GHMZXX8Y": "2026-11-21T16:01:21.144762+00:00",
   "B0GJS1GZB9": "2026-12-08T13:46:01.671262+00:00",
+  "B0GJSDYCKP": "2026-12-27T17:46:20.716008+00:00",
   "B0GK93SXHV": "2026-12-13T17:18:41.534390+00:00",
   "B0GKQ4JCGR": "2026-12-21T10:33:57.354531+00:00",
   "B0GKQSF8R1": "2026-12-08T13:01:13.670296+00:00",
@@ -6094,9 +6086,9 @@
  "proven_day": "2026-12-27",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/tool bag",
   "pc/300189",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6108,17 +6100,16 @@
   "pc"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "fashion",
   "other",
   "kids",
   "home",
   "tech",
-  "kitchen"
+  "kitchen",
+  "other"
  ],
  "recent_titles": [
-  "Shuttle Art 80 Colored Pencils for Adults, Soft Core Color Pencil, Drawing Supplies for Adults Kids Artists Beginners Drawing Coloring Sketching",
   "U.S. POLO ASSN. Men's Cotton Blend 1/4 Zip Pullover Sweater with Rib Yoke",
   "Computer Speakers, USB Powered Soundbar with Bluetooth 5.3, USB-C, Stereo Sound, Plug-n-Play Setup & 3 RGB Modes for Desktop PC, Mac, Laptop,& Monitor",
   "New LED Modern Desktop Vanity Mirror, Portable 3 Color Light LED Makeup Mirror Touching Mirror Women Bedroom Dressing Mirror",
@@ -6129,7 +6120,8 @@
   "Acer 2\u2011Pack Kids Headphones for School, 3.5mm Jack, w/Mic HK03\u20112P",
   "Multi Functional Tools Bag Waist Pouch Belt Storage Holder Organizer Garden Tool Kits Waist Packs Oxford Cloth Pocket Tool Pouch",
   "TP-Link ER605, Wired Gigabit VPN Router",
-  "Adjustable Pot Rack Organizer, Kitchen Stainless Steel Pot Storage Rack ,Multi-Layer Household Pot and Pan Organzier for Kitchen"
+  "Adjustable Pot Rack Organizer, Kitchen Stainless Steel Pot Storage Rack ,Multi-Layer Household Pot and Pan Organzier for Kitchen",
+  "Shower Steamers Aromatherapy Gifts for Women, Relief 8 Pack"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6559,7 +6551,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260137217,
  "user_msgs": [
   {
