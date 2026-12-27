@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 33
+  "2026-12-27": 34
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -471,6 +471,7 @@
   "B0GP9T37P2": "2026-12-16T11:16:37.266271+00:00",
   "B0GPD4MBQS": "2026-12-16T07:32:38.135504+00:00",
   "B0GQBZ67Z2": "2026-12-19T13:31:10.072164+00:00",
+  "B0GQXK2Q58": "2026-12-27T18:47:31.875886+00:00",
   "B0GR2L13SV": "2026-11-30T12:05:04.311093+00:00",
   "B0GR4GWXVW": "2026-12-12T10:31:57.962465+00:00",
   "B0GR574X4L": "2026-12-22T17:31:44.841068+00:00",
@@ -628,6 +629,7 @@
   "baby noise machine portable": "2026-12-19T09:16:05.990037+00:00",
   "baby wearable blanket": "2026-12-17T08:31:03.535853+00:00",
   "bad parking stickers you": "2026-12-23T16:01:22.360677+00:00",
+  "bamboo cool cooling underwear": "2026-12-27T18:47:31.875890+00:00",
   "banana holder stand keep": "2026-12-03T14:17:30.270925+00:00",
   "bange expandable backpack waterproof": "2026-12-20T07:06:00.477060+00:00",
   "bange lightweight laptop backpack": "2026-12-18T19:31:32.952219+00:00",
@@ -3078,7 +3080,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-27T18:31:09.496449+00:00",
+ "last_post_at": "2026-12-27T18:47:31.875565+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4232,17 +4234,6 @@
   },
   {
    "alt": [],
-   "at": "2026-12-27T18:30:00+00:00",
-   "id": "B0B3LWGP36",
-   "not_before": "2026-12-27T18:30:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B0B3LWGP36",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0B3LWGP36"
-  },
-  {
-   "alt": [],
    "at": "2026-12-27T19:15:00+00:00",
    "id": "B0B785VC19",
    "not_before": "2026-12-27T19:15:00+00:00",
@@ -4755,6 +4746,7 @@
   "B0B1SXW7LB": "2026-12-17T20:17:07.760535+00:00",
   "B0B2RM68G2": "2026-12-21T06:49:48.279261+00:00",
   "B0B3HTQ4YT": "2026-11-27T12:31:05.205673+00:00",
+  "B0B3LWGP36": "2026-12-27T18:47:31.674454+00:00",
   "B0B3NDRYW8": "2026-12-13T14:46:33.728453+00:00",
   "B0B4H6K6J7": "2026-12-06T09:31:14.956245+00:00",
   "B0B4KSWGWX": "2026-12-09T17:09:32.718816+00:00",
@@ -6065,9 +6057,9 @@
  "proven_reset": "2026-12-25a",
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/kids science experiment kit",
-  "beauty"
+  "beauty",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -6078,17 +6070,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "kids",
   "home",
   "tech",
   "kitchen",
   "other",
   "other",
   "kids",
-  "beauty"
+  "beauty",
+  "other"
  ],
  "recent_titles": [
-  "SONOFF SNZB-04PR2 SenseGuard DW Gen2 Zigbee Door/Window Sensor Active Security with Tamper Alerts App Monitoring via ZBBridge-P",
   "ForTCL Dedicated 3.5mm Jack Plug RCA Cable 3.5 Aux Male To 3 RCA Female Adapter Mini Aux Stereo Audio Video AV Adapter Cables",
   "PROJECT CLOUD Memory Foam Fashion Sneakers for Women Casual Womens Shoes",
   "Bedsure Pillows Queen Size Set of 2, Bed Pillows for Sleeping",
@@ -6099,7 +6090,8 @@
   "Shower Steamers Aromatherapy Gifts for Women, Relief 8 Pack",
   "1-10PCS SONOFF Extreme Zigbee IntelligenSwitch ZBMINIR2 Detach Relay Remote Group Control via eWeLink Support Zigbee 3.0 Gateway",
   "Hand-cranked Generator Student Science and Technology Children's Handmade Diy Material Random Color",
-  "Body Restore Shower Steamers Aromatherapy, Self Care Gifts, Relief 15 Pack"
+  "Body Restore Shower Steamers Aromatherapy, Self Care Gifts, Relief 15 Pack",
+  "BAMBOO COOL Men's Cooling Underwear Ultra Soft Breathable Boxer Briefs Pack"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6529,7 +6521,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260137218,
  "user_msgs": [
   {
