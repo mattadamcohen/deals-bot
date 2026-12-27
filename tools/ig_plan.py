@@ -44,7 +44,7 @@ CAT_TAG = {"fashion": "#אופנה", "tech": "#טכנולוגיה", "home": "#ל
 # weekday() Mon=0 .. Sun=6
 DAY = {6: ("fashion", ["fashion"]), 0: ("home", ["home", "kitchen"]), 1: ("tech", ["tech"]), 2: ("kids", ["kids"]),
        3: ("under50", None), 4: ("best", None), 5: (None, None)}
-CAROUSEL_TITLE = {"fashion": ("3 מציאות", "אופנה מתחת ל־₪100"), "home": ("3 מציאות", "לבית מתחת ל־₪100"),
+CAROUSEL_TITLE = {"fashion": ("3 מותגים", "אופנה מאמזון"), "home": ("3 מציאות", "לבית מתחת ל־₪100"),
                   "tech": ("3 גאדג׳טים", "מתחת ל־₪100"), "kids": ("3 מציאות", "לילדים מתחת ל־₪100"),
                   "under50": ("3 מציאות", "מתחת ל־₪50"), "best": ("3 הדילים", "הכי חמים השבוע")}
 
@@ -187,7 +187,7 @@ def pick_day(day, st):
         ps_t = ps
     ps_t.sort(key=score, reverse=True)
     # hero: alternate Amazon / AliExpress by date; branded first
-    hero_store = "amazon" if day.toordinal() % 2 == 0 else "aliexpress"
+    hero_store = "amazon" if day.toordinal() % 2 == 0 or kind == "fashion" else "aliexpress"  # no AliExpress clothing (Matt, Nov 28)
     forced = (CONFIG.get("ig_heroes") or {}).get(day.isoformat())
     big = lambda p: p["store"] == hero_store and (p["store"] == "amazon" or usd(p.get("price")) >= 15)
     heroes = [p for p in ps if p["id"] == forced] or [p for p in ps_t if big(p)] or [p for p in ps if big(p)]
@@ -199,7 +199,10 @@ def pick_day(day, st):
     if forced_car:
         byid = {p["id"]: p for p in pool(45)}
         return hero, [byid[i] for i in forced_car if i in byid]
-    car = [p for p in ps_t if p["store"] == "aliexpress" and p is not hero and low <= usd(p.get("price")) * RATE < cap]
+    if kind == "fashion":  # branded fashion from Amazon only; no Amazon prices shown
+        car = [p for p in ps_t if p["store"] == "amazon" and p is not hero]
+    else:
+        car = [p for p in ps_t if p["store"] == "aliexpress" and p is not hero and low <= usd(p.get("price")) * RATE < cap]
     kinds, picks = set(), []
     for p in car:  # never two of the same kind
         k = re.sub(r"[^a-z]", "", (p.get("title_en") or "").lower().split(" ")[-1])[:6]
@@ -304,6 +307,13 @@ def send_draft(d):
         tg("sendMessage", chat_id=OWNER, text=(head + d["caption"])[:4000], reply_markup=buttons(d["id"]))
 
 
+def slot(day, kind, h, m):
+    o = ((CONFIG.get("ig_slots") or {}).get(day.isoformat()) or {}).get(kind)
+    if o:
+        h, m = map(int, o.split(":"))
+    return datetime(day.year, day.month, day.day, h, m, tzinfo=TZ).isoformat()
+
+
 def make_drafts(day, st, send=True):
     hero, car = pick_day(day, st)
     kind, _ = DAY[day.weekday()]
@@ -322,7 +332,7 @@ def make_drafts(day, st, send=True):
             S.reel_video(it, RATE, v, music=sorted(S.MUSIC.glob("*.m4a"))[day.toordinal() % 6])
             S.reel_cover(it, RATE).save(c, quality=90)
             did = f"reel-{tag}"
-            st["drafts"][did] = dict(id=did, kind="reel", slot=datetime(day.year, day.month, day.day, 8, 30, tzinfo=TZ).isoformat(),
+            st["drafts"][did] = dict(id=did, kind="reel", slot=slot(day, "reel", 8, 30),
                                      items=[it["id"]], files=[str(v.relative_to(REPO)), str(c.relative_to(REPO))],
                                      caption=reel_caption(it, day), status="pending", link=it["link"], theme=it["theme"],
                                      names=[it["name"]], il=it.get("il_src"))
@@ -339,7 +349,7 @@ def make_drafts(day, st, send=True):
                 S.carousel_slide(it, RATE, n, ddmm(day)).save(files[n], quality=90)
             S.telegram_slide(P.get("subs_label", 700)).save(files[4], quality=90)
             did = f"car-{tag}"
-            st["drafts"][did] = dict(id=did, kind="carousel", slot=datetime(day.year, day.month, day.day, 13, 0, tzinfo=TZ).isoformat(),
+            st["drafts"][did] = dict(id=did, kind="carousel", slot=slot(day, "carousel", 13, 0),
                                      items=[i["id"] for i in its], files=[str(f.relative_to(REPO)) for f in files],
                                      caption=carousel_caption(its, title, day, its[0]["theme"]), status="pending",
                                      links=[i["link"] for i in its], names=[i["name"] for i in its], theme=kind)
