@@ -14,7 +14,6 @@
   "gaming headset": "2026-12-23T09:15:54.893909+00:00",
   "hiking backpack lightweight": "2026-12-26T12:06:22.056959+00:00",
   "indoor security camera": "2026-12-23T20:15:48.190305+00:00",
-  "kids art craft kit": "2026-12-23T06:46:39.562430+00:00",
   "kids gift toy": "2026-12-24T06:45:55.465753+00:00",
   "kids night light": "2026-12-25T15:46:09.117646+00:00",
   "lint remover": "2026-12-25T13:16:42.459598+00:00",
@@ -30,8 +29,8 @@
   "squishy set": "2026-12-25T20:31:13.153088+00:00",
   "squishy toy": "2026-12-25T11:45:56.558664+00:00",
   "switch controller": "2026-12-23T11:01:56.732688+00:00",
+  "tool set home": "2026-12-27T07:46:42.201118+00:00",
   "toy storage organizer": "2026-12-24T18:45:56.584252+00:00",
-  "vegetable peeler": "2026-12-23T07:45:57.750035+00:00",
   "waterproof sealing tape": "2026-12-26T06:01:18.672841+00:00",
   "wireless earbuds": "2026-12-25T05:16:27.152017+00:00"
  },
@@ -240,7 +239,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 5
+  "2026-12-27": 6
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1533,6 +1532,7 @@
   "set": "2026-11-30T15:30:56.853710+00:00",
   "set color chic jewelry": "2026-11-24T16:46:17.417173+00:00",
   "set multi-function magnetic precision": "2026-12-10T14:06:31.085735+00:00",
+  "set multifunctional vegetable slicer": "2026-12-27T07:46:46.622447+00:00",
   "set of premium scented": "2026-12-06T17:01:14.328441+00:00",
   "set travel bag organizer": "2026-11-24T10:46:00.174614+00:00",
   "set travel organizer storage": "2026-11-29T08:16:13.002505+00:00",
@@ -3287,7 +3287,7 @@
  "last_group_at": "2026-12-22T17:04:36.851042+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-23T05:36:45.725951+00:00",
- "last_post_at": "2026-12-27T07:12:24.474268+00:00",
+ "last_post_at": "2026-12-27T07:46:46.622248+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5734,6 +5734,7 @@
   "ali-1005008660089924": "2026-12-05T20:17:17.754168+00:00",
   "ali-1005008660141760": "2026-11-22T17:02:02.015534+00:00",
   "ali-1005008660353405": "2026-12-13T11:30:57.028725+00:00",
+  "ali-1005008660497005": "2026-12-27T07:46:46.600742+00:00",
   "ali-1005008665939655": "2026-12-23T20:15:51.123695+00:00",
   "ali-1005008678152252": "2026-11-22T20:45:46.294994+00:00",
   "ali-1005008704548378": "2026-12-19T11:31:43.598372+00:00",
@@ -6254,10 +6255,10 @@
  "proven_day": "2026-12-27",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/espresso accessories",
   "aliexpress/rc wall climbing car",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/tool set home"
  ],
  "recent_groups": [
   "videogames",
@@ -6268,17 +6269,16 @@
   "toys-and-games"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "tech",
   "car",
   "kitchen",
   "kids",
   "tech",
-  "kids"
+  "kids",
+  "home"
  ],
  "recent_titles": [
-  "Buzz Lightyear-style Cartoon Buzz Lightyear Dinner Plate High Temperature Resistance Easy To Clean Thicken Three-dimensional Patch Cute Household Use",
   "Shoe Dryer Portable Electric Shoe and Boot Dryer 180\u00b0 Folding Design Smart Display for Shoes Gloves Hats Socks Ski Boots",
   "Lenovo LS105 Gaming Wireless Headphone with Mic 30H Over-Ear Headphones Bluetooth 6.0 Foldable HIFI Sound Sport Earphones Choice",
   "Multifunctional Electrician Test Screwdriver AC Non-contact Induction Test Pen Voltage Tester 70-600V Red Green Induction Lights",
@@ -6289,7 +6289,8 @@
   "Coffee Knock Box Espresso Grounds Container Anti Slip Dump Bin Barista Accessories Cafe Grind Tools",
   "1:16 Scale Remote Control Monster Truck High Speeds 20KM/H Off-Road RC Car with LED Lights for Adults Kids Durable Birthday Gift",
   "Xiaomi Smart Camera C100 2K Wireless Security Camera 3MP 128 Degree Wide Angle Color Night Vision AI Human Detection Privacy Shutter Two Way Audio Indoor IP Camera",
-  "Harry Potter-style Haries Penggemar Nimbus 2000 Floating Broom Pen Magnetic Levitating Ballpoint Pen Desk Toy Gift"
+  "Harry Potter-style Haries Penggemar Nimbus 2000 Floating Broom Pen Magnetic Levitating Ballpoint Pen Desk Toy Gift",
+  "3pcs/set Multifunctional Vegetable Slicer Stainless Steel with Washing Basin &Drain Basket,Kitchen Food Chopper for Home Cooking"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
