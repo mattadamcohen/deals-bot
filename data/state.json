@@ -243,7 +243,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-27": 14
+  "2026-12-27": 15
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -423,7 +423,7 @@
   "B0FJGG2V3X": "2026-12-18T18:01:36.840756+00:00",
   "B0FKWK2ZT8": "2026-11-30T11:16:30.663649+00:00",
   "B0FLKDZ75M": "2026-12-22T18:10:20.390127+00:00",
-  "B0FLKGV6K2": "2026-12-11T05:21:03.656805+00:00",
+  "B0FLKGV6K2": "2026-12-27T13:05:07.282022+00:00",
   "B0FLKGX4B7": "2026-12-09T05:34:16.038260+00:00",
   "B0FLT6Z1VP": "2026-12-15T19:46:54.174098+00:00",
   "B0FLWD97DD": "2026-12-10T07:31:16.016394+00:00",
@@ -555,7 +555,6 @@
   "B0HLKFXY24": "2026-12-03T07:15:54.675617+00:00",
   "B0HM7T99TV": "2026-11-28T14:31:39.099621+00:00",
   "B0HMCQKSNP": "2026-12-14T20:47:21.034617+00:00",
-  "B0HMCVCJ54": "2026-11-27T13:01:55.192577+00:00",
   "B0HMY8GGBB": "2026-12-21T12:47:02.640812+00:00",
   "B0HN54M6Y2": "2026-12-05T17:45:50.794594+00:00",
   "B0HN5V84F1": "2026-12-07T07:15:56.671938+00:00",
@@ -1220,7 +1219,7 @@
   "ourlife wifi camera smart": "2026-12-06T14:19:43.832694+00:00",
   "outdoor christmas light solar": "2026-12-07T12:00:59.889804+00:00",
   "owala freesip stainless steel": "2026-12-09T05:34:16.038265+00:00",
-  "owala freesip sway stainless": "2026-12-11T05:21:03.656814+00:00",
+  "owala freesip sway stainless": "2026-12-27T13:05:07.282031+00:00",
   "owala smoothsip slider insulated": "2026-12-22T18:10:20.390132+00:00",
   "pack smart tag bluetooth": "2026-12-04T15:15:54.272248+00:00",
   "padel racket set of": "2026-12-05T17:30:56.330910+00:00",
@@ -1482,7 +1481,6 @@
   "ugreen nexode pro w": "2026-12-03T08:17:23.953615+00:00",
   "ugreen nexode w gan": "2026-12-13T17:18:41.492087+00:00",
   "ugreen nexode w usb": "2026-12-11T10:04:09.921648+00:00",
-  "ugreen revodok pro usb-c": "2026-11-27T13:01:55.192582+00:00",
   "ugreen revodok usb c": "2026-12-08T19:18:42.762017+00:00",
   "ugreen usb c docking": "2026-12-16T17:04:15.506362+00:00",
   "ugreen usb c hub": "2026-12-21T20:16:42.318300+00:00",
@@ -3067,8 +3065,8 @@
  "last_coupon_day": "2026-12-13",
  "last_group_at": "2026-12-27T12:18:03.413112+00:00",
  "last_group_day": "2026-12-07",
- "last_harvest_at": "2026-12-27T12:34:50.085092+00:00",
- "last_post_at": "2026-12-27T12:35:02.760915+00:00",
+ "last_harvest_at": "2026-12-27T13:04:43.553891+00:00",
+ "last_post_at": "2026-12-27T13:05:07.281491+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3212,7 +3210,7 @@
   "B001K48G24": "2026-12-16T07:49:13.313960+00:00",
   "B001QCKS4O": "2026-11-30T07:18:14.849751+00:00",
   "B00262227E": "2026-12-27T12:34:10.202582+00:00",
-  "B0028JURDQ": "2026-12-16T05:17:44.720217+00:00",
+  "B0028JURDQ": "2026-12-27T13:03:20.770295+00:00",
   "B002G9UD8C": "2026-12-10T09:02:38.922057+00:00",
   "B002G9UDYG": "2026-12-27T12:34:50.085082+00:00",
   "B00365DABC": "2026-11-30T12:04:20.656982+00:00",
@@ -3258,6 +3256,7 @@
   "B00G2XGC88": "2026-12-21T08:48:31.602772+00:00",
   "B00GL2HMES": "2026-11-28T20:16:35.945270+00:00",
   "B00GZKC6EW": "2026-11-29T18:34:44.727376+00:00",
+  "B00HZI5XNO": "2026-12-27T13:03:55.887238+00:00",
   "B00IGJ1XOO": "2026-12-21T14:33:25.218890+00:00",
   "B00IJ0ALYS": "2026-12-21T20:32:57.949961+00:00",
   "B00J00X5YO": "2026-11-29T18:33:50.513238+00:00",
@@ -3348,6 +3347,7 @@
   "B073V4382Z": "2026-12-22T17:48:41.766461+00:00",
   "B074P8MZW9": "2026-11-28T15:32:51.642736+00:00",
   "B0751TRS6Y": "2026-12-07T06:48:35.274779+00:00",
+  "B0752ZJ5LF": "2026-12-27T13:04:08.662460+00:00",
   "B07531HM8Q": "2026-12-02T19:03:02.854138+00:00",
   "B0753NHZVQ": "2026-12-13T09:46:47.149793+00:00",
   "B075JNL94T": "2026-12-16T05:01:35.387387+00:00",
@@ -3641,7 +3641,7 @@
   "B0B4PPHG8G": "2026-12-16T18:03:22.265354+00:00",
   "B0B4T65TYG": "2026-11-28T16:03:53.351989+00:00",
   "B0B56BVWBM": "2026-12-22T10:33:58.222065+00:00",
-  "B0B56CHMSC": "2026-12-16T05:17:07.345973+00:00",
+  "B0B56CHMSC": "2026-12-27T13:03:14.571890+00:00",
   "B0B5HRWH1S": "2026-11-28T20:17:02.647860+00:00",
   "B0B68W6ZMT": "2026-12-20T09:47:00.347536+00:00",
   "B0B6B25BKW": "2026-12-03T05:04:26.933995+00:00",
@@ -3712,7 +3712,7 @@
   "B0C33CHG99": "2026-12-16T18:02:41.982443+00:00",
   "B0C3HCD34R": "2026-12-15T10:47:34.476878+00:00",
   "B0C3NKW6F1": "2026-12-05T16:01:30.115744+00:00",
-  "B0C3QZ7SNF": "2026-12-16T05:17:32.249398+00:00",
+  "B0C3QZ7SNF": "2026-12-27T13:02:56.148921+00:00",
   "B0C3RVX2PK": "2026-12-12T14:32:37.438628+00:00",
   "B0C3ZTKRGX": "2026-12-21T16:16:54.120507+00:00",
   "B0C4ND25FT": "2026-12-21T15:32:51.247246+00:00",
@@ -3750,7 +3750,7 @@
   "B0CFLS7VHR": "2026-12-22T08:18:34.123334+00:00",
   "B0CFPJYX7P": "2026-12-21T05:03:30.856367+00:00",
   "B0CFPP8C33": "2026-12-21T05:03:57.900695+00:00",
-  "B0CFQFMC4F": "2026-12-01T16:32:21.357231+00:00",
+  "B0CFQFMC4F": "2026-12-27T13:03:09.066122+00:00",
   "B0CFWKMK2L": "2026-12-16T07:47:52.389318+00:00",
   "B0CG65PYBV": "2026-12-21T16:17:28.244189+00:00",
   "B0CGLPL4PS": "2026-12-21T20:34:10.100404+00:00",
@@ -3788,7 +3788,7 @@
   "B0CP7S3117": "2026-12-17T11:17:58.949843+00:00",
   "B0CP93SB33": "2026-12-21T08:18:33.965808+00:00",
   "B0CP9YB3Q4": "2026-12-15T08:31:36.785683+00:00",
-  "B0CP9Z56SW": "2026-12-20T09:49:40.151401+00:00",
+  "B0CP9Z56SW": "2026-12-27T13:01:22.241796+00:00",
   "B0CPYQZR23": "2026-12-18T09:48:39.309888+00:00",
   "B0CQMJFR1S": "2026-12-01T05:02:25.926381+00:00",
   "B0CQY6MPNG": "2026-11-27T14:46:15.424817+00:00",
@@ -3813,6 +3813,7 @@
   "B0CVDLKQLM": "2026-12-21T05:04:43.845930+00:00",
   "B0CW34HBKZ": "2026-12-21T15:32:45.651954+00:00",
   "B0CW3SH3BN": "2026-12-18T09:49:35.713212+00:00",
+  "B0CWH57Q9F": "2026-12-27T13:02:42.880683+00:00",
   "B0CWL1B5HW": "2026-12-21T15:34:19.985184+00:00",
   "B0CWQ8QMKT": "2026-11-29T18:34:56.425323+00:00",
   "B0CWVJL456": "2026-12-22T08:18:08.649343+00:00",
@@ -3874,7 +3875,7 @@
   "B0DB6KW9SQ": "2026-12-09T05:32:31.705374+00:00",
   "B0DB7ZW7J4": "2026-12-21T15:32:40.965162+00:00",
   "B0DB8ZN253": "2026-12-07T17:06:46.864881+00:00",
-  "B0DBDKT4QC": "2026-12-16T05:18:23.372800+00:00",
+  "B0DBDKT4QC": "2026-12-27T13:04:03.143821+00:00",
   "B0DC2F3BS3": "2026-12-22T10:32:21.115605+00:00",
   "B0DC8ZMR1P": "2026-12-15T20:17:44.251358+00:00",
   "B0DC91H3JK": "2026-12-22T08:16:47.039171+00:00",
@@ -4018,6 +4019,7 @@
   "B0F8SBC8JW": "2026-12-03T09:17:04.512506+00:00",
   "B0F94Y5LXJ": "2026-12-12T14:49:07.724275+00:00",
   "B0F956KS26": "2026-12-21T15:34:15.307068+00:00",
+  "B0F9K2KXZV": "2026-12-27T13:04:26.699848+00:00",
   "B0F9WBM8H3": "2026-12-17T10:33:32.522655+00:00",
   "B0F9WHCF6F": "2026-12-16T05:01:54.636946+00:00",
   "B0FB59FN5M": "2026-11-27T14:46:44.262227+00:00",
@@ -4028,7 +4030,7 @@
   "B0FD2TXH14": "2026-12-08T09:34:59.282795+00:00",
   "B0FD44PTYN": "2026-12-11T10:34:26.217979+00:00",
   "B0FD725Z7Z": "2026-11-30T16:09:04.050960+00:00",
-  "B0FD7LSCTD": "2026-12-02T19:03:55.608739+00:00",
+  "B0FD7LSCTD": "2026-12-27T13:03:50.520498+00:00",
   "B0FDQKL8JZ": "2026-12-07T06:50:07.122608+00:00",
   "B0FDWMP57L": "2026-12-21T20:31:47.862307+00:00",
   "B0FFSLCCRD": "2026-12-11T20:17:46.736344+00:00",
@@ -4166,6 +4168,7 @@
   "B0GVM8N2CK": "2026-12-21T08:47:59.554129+00:00",
   "B0GVTPKJVT": "2026-12-12T18:49:38.333725+00:00",
   "B0GVVJZDQV": "2026-11-28T20:18:31.987633+00:00",
+  "B0GWCQWQ54": "2026-12-27T13:02:37.017965+00:00",
   "B0GWCT5WVZ": "2026-12-17T06:17:33.133328+00:00",
   "B0GWD19CWN": "2026-12-15T08:32:09.733824+00:00",
   "B0GWKY9YR6": "2026-12-21T15:33:10.856959+00:00",
@@ -4181,7 +4184,7 @@
   "B0H1DJM399": "2026-11-29T09:18:09.898426+00:00",
   "B0H1RLSG6W": "2026-12-11T20:18:57.171344+00:00",
   "B0H1VSBFT1": "2026-12-21T15:35:17.020409+00:00",
-  "B0H1YJ7D42": "2026-12-21T08:47:19.731043+00:00",
+  "B0H1YJ7D42": "2026-12-27T13:01:37.556735+00:00",
   "B0H2K6W7P9": "2026-11-28T15:32:56.315507+00:00",
   "B0H2YYVGTM": "2026-12-22T10:31:54.257452+00:00",
   "B0H31DQW1Q": "2026-12-15T19:18:59.095308+00:00",
@@ -4216,19 +4219,10 @@
   "B0HKSD959D": "2026-12-22T10:33:11.017697+00:00",
   "B0HKYH5TF2": "2026-11-28T15:31:45.079648+00:00",
   "B0HLL8FK69": "2026-12-17T06:19:25.652168+00:00",
-  "B0HM9MSSL1": "2026-12-15T08:32:15.731905+00:00",
+  "B0HM9MSSL1": "2026-12-27T13:03:25.894946+00:00",
   "B0HNRSRX9V": "2026-12-21T15:33:51.702298+00:00"
  },
  "pick_queue": [
-  {
-   "alt": [],
-   "id": "B0GWKRH4VZ",
-   "not_before": "2026-12-23T11:30:00+00:00",
-   "over_cap_ok": false,
-   "sid": "pick-1222-B0GWKRH4VZ",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0GWKRH4VZ?tag=ilamazondeals-20"
-  },
   {
    "alt": [],
    "id": "B01G3LZ08G",
@@ -4317,22 +4311,6 @@
    "over_cap_ok": true,
    "sid": "proven-1005010170122921-2026-12-27",
    "store": "aliexpress"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-27-12",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-27-13",
-   "store": "amazon_focus",
-   "url": "focus"
   },
   {
    "alt": [],
@@ -4616,6 +4594,30 @@
    "sid": "focus-brand-fashion-2026-12-27-14",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-27-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-27-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-27-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -5128,6 +5130,7 @@
   "B0FK124QCT": "2026-12-11T05:21:03.612595+00:00",
   "B0FK1C3GDW": "2026-11-25T14:04:48.714844+00:00",
   "B0FK1LF5PM": "2026-11-15T12:07:07.358554+00:00",
+  "B0FK1MWXCW": "2026-12-27T13:05:07.263454+00:00",
   "B0FKWC9H3Y": "2026-11-30T11:16:30.571314+00:00",
   "B0FMPL7CBN": "2026-11-26T17:31:03.664014+00:00",
   "B0FMRD4GSK": "2026-12-15T09:16:20.020193+00:00",
@@ -6161,31 +6164,30 @@
  "proven_day": "2026-12-27",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/kitchen gadgets",
   "pick",
   "aliexpress/kids thermal printer",
-  "aliexpress/fidget toy"
+  "aliexpress/fidget toy",
+  "kitchen/510136"
  ],
  "recent_groups": [
-  "videogames",
   "hi",
   "electronics",
   "fashion",
   "home-garden",
-  "toys-and-games"
+  "toys-and-games",
+  "kitchen"
  ],
  "recent_themes": [
-  "home",
   "kitchen",
   "kids",
   "car",
   "kitchen",
   "sport",
   "tech",
-  "kids"
+  "kids",
+  "kitchen"
  ],
  "recent_titles": [
-  "Coffee Knock Box Espresso Grounds Container Anti Slip Dump Bin Barista Accessories Cafe Grind Tools",
   "1:16 Scale Remote Control Monster Truck High Speeds 20KM/H Off-Road RC Car with LED Lights for Adults Kids Durable Birthday Gift",
   "Xiaomi Smart Camera C100 2K Wireless Security Camera 3MP 128 Degree Wide Angle Color Night Vision AI Human Detection Privacy Shutter Two Way Audio Indoor IP Camera",
   "Harry Potter-style Haries Penggemar Nimbus 2000 Floating Broom Pen Magnetic Levitating Ballpoint Pen Desk Toy Gift",
@@ -6196,7 +6198,8 @@
   "Gravity Sensor Timer Cube for Study, Visual Flip Timer with LED Screen, Focus Time Management Tool for Work Fitness Yoga Cooking",
   "Retevis 3pcs Walkie Talkie PMR446 License-free Type-C LCD VOX Portable Two Way Radio Long Range For Family Camping Trip Hiking",
   "Marklife P15 Mini Label Printer Portable Thermal Bluetooth Adhesive Paper Printer Stickers Maker Inkless Tag Labeling Machine",
-  "26 Key Chiikawa LED Keyboard Keychain Fidget Toys Clicker Sensory Toy for Stress Relief Keyboard Keychain Fidget Toy for Fans"
+  "26 Key Chiikawa LED Keyboard Keychain Fidget Toys Clicker Sensory Toy for Stress Relief Keyboard Keychain Fidget Toy for Fans",
+  "Owala FreeSip Sway Stainless Steel Water Bottle 40 oz Black Cherry"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6621,7 +6624,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137199,
  "user_msgs": [
   {
