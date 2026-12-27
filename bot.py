@@ -647,7 +647,7 @@ def fetch_video(url):
 def disclose(text):
     """Affiliate disclosure on every channel post (Matt, Dec 23: Amazon requires it on social posts)."""
     line = CONFIG.get("disclosure_he", "")
-    if CONFIG.get("amazon_paused"):  # Matt, Dec 23: only while Amazon posts are running
+    if CONFIG.get("amazon_paused") or not CONFIG.get("disclosure_in_posts", True):  # Matt, Dec 23 / Dec 27: off in posts, it's in the channel description
         return text
     if not line or line in text:
         return text
