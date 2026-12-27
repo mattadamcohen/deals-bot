@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T18:04:36.169164+00:00",
+ "generated_at": "2026-12-27T05:30:16.169865+00:00",
  "telegram": {
-  "subscribers": 710,
+  "subscribers": 711,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -106,6 +106,10 @@
    {
     "date": "2026-12-26",
     "subs": 710
+   },
+   {
+    "date": "2026-12-27",
+    "subs": 711
    }
   ],
   "giveaway_entries": 12,
@@ -139,7 +143,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1479,
+  "total": 1483,
   "by_day": [
    [
     "2026-11-14",
@@ -311,23 +315,27 @@
    ],
    [
     "2026-12-26",
-    22
+    25
+   ],
+   [
+    "2026-12-27",
+    1
    ]
   ],
   "by_store": {
-   "aliexpress": 762,
+   "aliexpress": 766,
    "ksp": 39,
    "amazon": 678
   },
   "by_theme": {
-   "tech": 316,
-   "fashion": 298,
-   "other": 255,
+   "tech": 317,
+   "fashion": 299,
+   "other": 256,
    "home": 213,
    "kids": 170,
    "kitchen": 99,
    "sport": 46,
-   "car": 44,
+   "car": 45,
    "beauty": 38
   },
   "ships_from_israel": 18,
@@ -338,15 +346,15 @@
   "posts": 181
  },
  "aliexpress": {
-  "items": 137,
-  "sales": 1250.44,
-  "commission": 72.58,
+  "items": 138,
+  "sales": 1268.65,
+  "commission": 73.85,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 38,
    "Invalid": 2,
-   "Payment Completed": 99
+   "Payment Completed": 100
   },
   "by_day": [
    [
@@ -507,9 +515,9 @@
    ],
    [
     "2026-12-26",
-    4,
-    57.28,
-    3.22
+    5,
+    75.49,
+    4.49
    ]
   ],
   "orders": [
@@ -1457,6 +1465,13 @@
     "sale": 57.2,
     "commission": 0.57,
     "title": "Global Version Xiaomi Mi Band 11 Bracelet 1.72\" AMOLED Heart"
+   },
+   {
+    "date": "2026-12-26",
+    "status": "Payment Completed",
+    "sale": 18.21,
+    "commission": 1.27,
+    "title": "Lenovo LS105 Gaming Wireless Headphone with Mic 30H Over-Ear"
    },
    {
     "date": "2026-12-26",
