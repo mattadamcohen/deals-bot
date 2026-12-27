@@ -161,6 +161,56 @@
    "theme": "kids",
    "decided": "2026-12-27T12:59:47.844266+00:00",
    "decided_by": "Matt in chat (Dec 27, 14:58)"
+  },
+  "reel-1227": {
+   "id": "reel-1227",
+   "kind": "reel",
+   "slot": "2026-12-27T17:30:00+02:00",
+   "items": [
+    "B093QJF4VR"
+   ],
+   "files": [
+    "data/ig_drafts/reel-1227-B093QJF4VR.mp4",
+    "data/ig_drafts/reel-1227-B093QJF4VR.jpg"
+   ],
+   "caption": "קישור שותף, אם תקנו דרכו אקבל עמלה קטנה, בלי תוספת מחיר עבורכם 🙏\n🔥 הדיל של הבוקר: New Balance 574\nלמחיר העדכני באמזון 👆\nמשלוח חינם מעל $49 באמזון על פריטים נבחרים 🇮🇱\nקישור בביו ובסטורי 👆\nכל הדילים בטלגרם @topildeals\n\n#דילים #אמזון #אליאקספרס #קניותאונליין #ישראל #מבצעים #אופנה",
+   "status": "pending",
+   "link": "https://www.amazon.com/dp/B093QJF4VR?tag=israelideals-20",
+   "theme": "fashion",
+   "names": [
+    "New Balance 574"
+   ],
+   "il": null
+  },
+  "car-1227": {
+   "id": "car-1227",
+   "kind": "carousel",
+   "slot": "2026-12-27T20:30:00+02:00",
+   "items": [
+    "B0C4G1S7H3",
+    "B078GLNW6P",
+    "B000W8WVUW"
+   ],
+   "files": [
+    "data/ig_drafts/car-1227-0.jpg",
+    "data/ig_drafts/car-1227-1.jpg",
+    "data/ig_drafts/car-1227-2.jpg",
+    "data/ig_drafts/car-1227-3.jpg",
+    "data/ig_drafts/car-1227-4.jpg"
+   ],
+   "caption": "קישור שותף, אם תקנו דרכו אקבל עמלה קטנה, בלי תוספת מחיר עבורכם 🙏\n3 מותגים אופנה מאמזון 👇\n1) תיק צד Calvin Klein: למחיר העדכני באמזון\n2) קפוצ׳ון Champion: למחיר העדכני באמזון\n3) נעלי Rockport Eureka: למחיר העדכני באמזון\nהחליקו לפרטים, קישורים בביו ובסטורי\nהמחירים נבדקו 27/12 ועשויים להשתנות.\n\n#דילים #אמזון #אליאקספרס #קניותאונליין #ישראל #מבצעים #אופנה",
+   "status": "pending",
+   "links": [
+    "https://www.amazon.com/dp/B0C4G1S7H3?tag=israelideals-20",
+    "https://www.amazon.com/dp/B078GLNW6P?tag=israelideals-20",
+    "https://www.amazon.com/dp/B000W8WVUW?tag=israelideals-20"
+   ],
+   "names": [
+    "תיק צד Calvin Klein",
+    "קפוצ׳ון Champion",
+    "נעלי Rockport Eureka"
+   ],
+   "theme": "fashion"
   }
  },
  "feed": [],
