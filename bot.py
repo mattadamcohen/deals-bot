@@ -539,7 +539,15 @@ def brand_link(item):
     from urllib.parse import quote_plus
     url = f"{BASE}/s?k={quote_plus(q)}&rh=p_89%3A{quote_plus(brand)}" + (f"&tag={AMAZON_TAG}" if AMAZON_TAG else "")
     label = f"לכל {typ[1]} של {brand}" if typ else f"לכל המוצרים של {brand}"
-    return f'{RLM}🛍️ <a href="{esc(url)}">{esc(label)}</a>'
+    out = f'{RLM}🛍️ <a href="{esc(url)}">{esc(label)}</a>'
+    # fashion brands: also all of the brand for men and for women (Matt, Dec 28)
+    if brand.lower() in [b.lower() for b in CONFIG.get("clothing_brands", [])] or any(
+            b.lower() in brand.lower() for b in CONFIG.get("clothing_brands", []) if len(b) > 3):
+        tag = f"&tag={AMAZON_TAG}" if AMAZON_TAG else ""
+        gl = [f'<a href="{esc(f"{BASE}/s?k={quote_plus(brand + chr(32) + w)}&rh=p_89%3A{quote_plus(brand)}{tag}")}">{he}</a>'
+              for w, he in (("men", "גברים"), ("women", "נשים"))]
+        out += f"\n{RLM}👕 כל {esc(brand)}: {gl[0]} · {gl[1]}"
+    return out
 
 def caption_short(item, title, title_he_name, desc_he):
     """Hebrew only, ~6 lines so the whole post fits under the photo (Matt, Nov 26). English stays on the website."""
