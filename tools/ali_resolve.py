@@ -53,9 +53,12 @@ for url in os.environ.get("URLS", "").split():
     print("short", p["short_link"], "video", p.get("product_video_url"))
     v = p.get("product_video_url")
     if v:
-        r = requests.get(v, headers=UA, timeout=60)
-        if r.ok and len(r.content) > 50_000:
-            (OUT / f"{pid}.mp4").write_bytes(r.content); print("video saved", len(r.content))
+        try:  # AliExpress's video server sometimes times out: skip the video, keep going (Dec 28)
+            r = requests.get(v, headers=UA, timeout=(10, 60))
+            if r.ok and len(r.content) > 50_000:
+                (OUT / f"{pid}.mp4").write_bytes(r.content); print("video saved", len(r.content))
+        except requests.RequestException as e:
+            print("video skipped:", type(e).__name__)
 
 # diagnose: what the bot's pick path returns for these ids
 if os.environ.get("DIAG"):
