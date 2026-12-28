@@ -243,7 +243,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 15
+  "2026-12-28": 16
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -257,6 +257,7 @@
   "B06Y2GD174": "2026-12-27T14:01:20.416370+00:00",
   "B0719WYQQ7": "2026-12-21T14:06:48.950482+00:00",
   "B0796B148H": "2026-12-03T11:01:44.482208+00:00",
+  "B07C28CWZD": "2026-12-28T10:47:28.568301+00:00",
   "B07CD4W3YD": "2026-12-13T05:16:13.734523+00:00",
   "B07F6SYJCJ": "2026-11-29T07:01:33.782557+00:00",
   "B07GK94R17": "2026-12-22T08:46:21.325396+00:00",
@@ -1358,6 +1359,7 @@
   "router milling groove bracket": "2026-12-08T18:16:55.100741+00:00",
   "salange projector wall mount": "2026-12-22T08:19:54.835054+00:00",
   "samsung evo gb sata": "2026-12-14T11:16:24.499717+00:00",
+  "samsung gb evo plus": "2026-12-28T10:47:28.568307+00:00",
   "samsung mb s microsd": "2026-12-21T17:04:27.295445+00:00",
   "samsung microsdxc t gb": "2026-12-11T16:16:37.798103+00:00",
   "samsung t portable ssd": "2026-12-07T09:31:20.280406+00:00",
@@ -3111,7 +3113,7 @@
  "last_group_at": "2026-12-28T10:04:08.831127+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T10:31:36.469763+00:00",
+ "last_post_at": "2026-12-28T10:47:28.567940+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4331,22 +4333,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-28-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-28-10",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-28-11",
@@ -4358,6 +4344,14 @@
    "id": "Men's brand fashion",
    "over_cap_ok": true,
    "sid": "focus-men-s-brand-fashion-2026-12-28-12",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-28-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4432,6 +4426,7 @@
   "B01MSSDEPK": "2026-11-18T05:34:41.583845+00:00",
   "B01N5IB20Q": "2026-12-19T17:18:50.209911+00:00",
   "B06W2JSJ4H": "2026-11-16T18:16:27.038328+00:00",
+  "B06XFS5657": "2026-12-28T10:47:28.534365+00:00",
   "B06XKM26TC": "2026-12-22T05:31:42.093958+00:00",
   "B06XWJ569S": "2026-12-18T10:19:01.586978+00:00",
   "B06XWJM2FV": "2026-12-21T17:04:27.199105+00:00",
@@ -5942,10 +5937,10 @@
  "proven_day": "2026-12-28",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/yoga mat",
   "pick",
-  "aliexpress/motion sensor night light"
+  "aliexpress/motion sensor night light",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -5956,17 +5951,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "fashion",
   "tech",
   "home",
   "sport",
   "fashion",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Uwant Y100 Carpet Spot Upholstery Cleaner Machine 600W 18kPa Dual Tank",
   "LISEN Retractable Car Charger, 84W Car Charger USB C Fast Charge, 4 in 1",
   "Puffer Jacket Men Winter Coat Lightweight Warm Casual Jackets with Hood",
   "Dokotoo Women's Wide Leg Baggy Flare Jeans High Waisted 2026 Denim Pants",
@@ -5977,7 +5971,8 @@
   "GORILLA GRIP Bathroom Rug, Strong Rubber Grip Backing, Oeko-TEX Certified",
   "Yoga Mat Pilates Fitness Mat 3/4/6mm Thicknes Non Slip Yoga Cushion Travel Fitness Exercise Pad for Women Home Gym Floor Workout",
   "Eddie Bauer Men's Rainier Pants",
-  "Motion Sensor Lamp Night Light Wireless LED USB Type C Rechargeable Lamp for Kitchen Cabinet Bedroom Wardrobe Staircase Lighting"
+  "Motion Sensor Lamp Night Light Wireless LED USB Type C Rechargeable Lamp for Kitchen Cabinet Bedroom Wardrobe Staircase Lighting",
+  "Samsung 256GB EVO Plus Class 10 UHS-I microSDXC U3 with Adapter (MB-MC256GA)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6409,7 +6404,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137222,
  "user_msgs": [
   {
