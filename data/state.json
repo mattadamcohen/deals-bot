@@ -33,7 +33,8 @@
   "toy storage organizer": "2026-12-24T18:45:56.584252+00:00",
   "vegetable peeler": "2026-12-27T08:31:05.894518+00:00",
   "waterproof sealing tape": "2026-12-26T06:01:18.672841+00:00",
-  "wireless earbuds": "2026-12-25T05:16:27.152017+00:00"
+  "wireless earbuds": "2026-12-25T05:16:27.152017+00:00",
+  "yoga mat": "2026-12-28T09:01:29.585396+00:00"
  },
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
  "brand_pin_msg": 2155,
@@ -242,7 +243,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 11
+  "2026-12-28": 12
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1610,6 +1611,7 @@
   "yofidra brushless electric hammer": "2026-12-23T13:46:37.444626+00:00",
   "yoga building blocks cubes": "2026-12-02T11:45:54.372681+00:00",
   "yoga kneeling mat thickened": "2026-12-11T08:01:11.253611+00:00",
+  "yoga mat pilates fitness": "2026-12-28T09:01:34.475177+00:00",
   "zebra print rug": "2026-12-15T09:16:20.290291+00:00",
   "zsus inch portable monitor": "2026-12-18T15:31:14.421461+00:00",
   "zulay kitchen extra- piece": "2026-12-09T17:09:32.888991+00:00",
@@ -1624,7 +1626,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-13-11",
   "focus-men-s-brand-fashion-2026-12-13-12",
   "focus-men-s-brand-fashion-2026-12-13-18",
   "focus-men-s-brand-fashion-2026-12-13-21",
@@ -1683,7 +1684,8 @@
   "focus-men-s-brand-fashion-2026-12-27-11",
   "focus-men-s-brand-fashion-2026-12-27-12",
   "focus-men-s-brand-fashion-2026-12-27-18",
-  "focus-men-s-brand-fashion-2026-12-27-21"
+  "focus-men-s-brand-fashion-2026-12-27-21",
+  "focus-men-s-brand-fashion-2026-12-28-11"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3103,7 +3105,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T08:46:06.432523+00:00",
+ "last_post_at": "2026-12-28T09:01:34.475039+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4328,22 +4330,6 @@
    "url": "https://www.amazon.com/dp/B07GR99RFV"
   },
   {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-27-22",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "id": "1005005048127489",
-   "not_before": "2026-12-28T08:30:00+00:00",
-   "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
-   "over_cap_ok": true,
-   "sid": "proven-1005005048127489-2026-12-28",
-   "store": "aliexpress"
-  },
-  {
    "id": "1005012339990865",
    "not_before": "2026-12-28T13:30:00+00:00",
    "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
@@ -4361,9 +4347,9 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-28-8",
+   "sid": "focus-2026-12-28-11",
    "store": "amazon_focus",
    "url": "focus"
   },
@@ -4371,15 +4357,23 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-28-9",
+   "sid": "focus-brand-fashion-2026-12-28-11",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "Men's brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-28-10",
+   "sid": "focus-men-s-brand-fashion-2026-12-28-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-28-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5224,6 +5218,7 @@
   "ali-1005006994791021": "2026-12-20T20:16:58.505909+00:00",
   "ali-1005006995024760": "2026-12-17T19:31:25.103729+00:00",
   "ali-1005006995183614": "2026-12-21T20:01:33.923028+00:00",
+  "ali-1005006995272203": "2026-12-28T09:01:34.360972+00:00",
   "ali-1005006995411009": "2026-12-13T11:01:02.239533+00:00",
   "ali-1005006996206751": "2026-12-10T09:31:13.151275+00:00",
   "ali-1005006996242795": "2026-11-18T16:31:48.089006+00:00",
@@ -5959,9 +5954,9 @@
  "proven_reset": "2026-12-25a",
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/UGREEN",
-  "pick"
+  "pick",
+  "aliexpress/yoga mat"
  ],
  "recent_groups": [
   "fashion",
@@ -5972,17 +5967,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "fashion",
   "fashion",
   "home",
   "fashion",
   "tech",
-  "home"
+  "home",
+  "sport"
  ],
  "recent_titles": [
-  "InnoView Portable Monitor, 15.6 Inch FHD 1080P HDMI USB C Second External Monitor for Laptop, Desktop, MacBook, Phones, Tablet, PS5/4, Xbox, Switch, Built-in Speaker with Protective Case",
   "GRACE KARIN 100% Merino Wool Sweater Women Crewneck Loose Fit Fall Sweaters",
   "Reebok 2 Pack Boys Fleece Zip Up Hoodie Jacket Kids Sweatshirt Teen Youth",
   "Uwant Y100 Carpet Spot Upholstery Cleaner Machine 600W 18kPa Dual Tank",
@@ -5993,7 +5987,8 @@
   "Bedsure Cloud Bubble Soft Cozy White Throw Valentines Blanket Gifts 50\"\u00d760\"",
   "Nautica Men's Casual Lace-Up Sneakers, Stylish Oxford Walking Shoes - Lightweight, Comfortable, Versatile Everyday Footwear",
   "UGREEN 55W Power Bank 10000mAh Type C Cable Portable Fast Charging PowerBank for Redmi Note Xiaomi Mi 14 13 12 Portable Battery",
-  "GORILLA GRIP Bathroom Rug, Strong Rubber Grip Backing, Oeko-TEX Certified"
+  "GORILLA GRIP Bathroom Rug, Strong Rubber Grip Backing, Oeko-TEX Certified",
+  "Yoga Mat Pilates Fitness Mat 3/4/6mm Thicknes Non Slip Yoga Cushion Travel Fitness Exercise Pad for Women Home Gym Floor Workout"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6425,7 +6420,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137222,
  "user_msgs": [
   {
