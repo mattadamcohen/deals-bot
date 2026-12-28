@@ -1,6 +1,5 @@
 {
  "ali_query_used": {
-  "Sonoff": "2026-12-24T09:46:07.961648+00:00",
   "UGREEN": "2026-12-28T08:16:12.192181+00:00",
   "adhesive hooks": "2026-12-26T10:02:02.112723+00:00",
   "backpack": "2026-12-24T13:16:50.333239+00:00",
@@ -20,6 +19,7 @@
   "magsafe stand": "2026-12-26T20:31:38.446342+00:00",
   "makeup organizer": "2026-12-25T19:42:32.689418+00:00",
   "mini projector": "2026-12-27T15:02:11.930248+00:00",
+  "motion sensor night light": "2026-12-28T10:31:31.473750+00:00",
   "portable fan": "2026-12-25T08:46:45.511015+00:00",
   "power bank": "2026-12-25T12:31:37.039380+00:00",
   "ps5 accessories": "2026-12-26T11:01:36.535106+00:00",
@@ -243,7 +243,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 14
+  "2026-12-28": 15
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1172,6 +1172,7 @@
   "monopoly junior unicorn edition": "2026-12-03T20:31:01.336693+00:00",
   "monster ultra sugar-free energy": "2026-11-30T13:02:07.029642+00:00",
   "mornwell water flosser teeth": "2026-12-23T10:01:11.821166+00:00",
+  "motion sensor lamp night": "2026-12-28T10:31:36.469893+00:00",
   "motion sensor light led": "2026-12-12T07:46:28.459028+00:00",
   "motion sensor light wireless": "2026-12-20T20:16:58.536955+00:00",
   "mr multifunctional nail clippers": "2026-12-04T13:45:46.618747+00:00",
@@ -3110,7 +3111,7 @@
  "last_group_at": "2026-12-28T10:04:08.831127+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T10:04:08.830322+00:00",
+ "last_post_at": "2026-12-28T10:31:36.469763+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4259,17 +4260,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-28T10:15:00+00:00",
-   "id": "B09V7Z4TJG",
-   "not_before": "2026-12-28T10:15:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B09V7Z4TJG",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B09V7Z4TJG"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T11:00:00+00:00",
    "id": "B0FGJYHM63",
    "not_before": "2026-12-28T11:00:00+00:00",
@@ -4338,22 +4328,6 @@
    "over_cap_ok": true,
    "sid": "proven-1005012594224622-2026-12-28",
    "store": "aliexpress"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-28-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-28-11",
-   "store": "amazon_focus",
-   "url": "focus"
   },
   {
    "focus": true,
@@ -5196,6 +5170,7 @@
   "ali-1005006860744511": "2026-12-08T05:48:08.413528+00:00",
   "ali-1005006860794423": "2026-12-19T09:16:05.900732+00:00",
   "ali-1005006860866850": "2026-12-14T05:16:07.225632+00:00",
+  "ali-1005006860874836": "2026-12-28T10:31:36.415523+00:00",
   "ali-1005006860909709": "2026-11-28T19:15:51.246670+00:00",
   "ali-1005006860956768": "2026-12-02T07:46:02.553487+00:00",
   "ali-1005006860959251": "2026-11-24T06:45:46.165980+00:00",
@@ -5967,10 +5942,10 @@
  "proven_day": "2026-12-28",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/UGREEN",
   "pick",
   "aliexpress/yoga mat",
-  "pick"
+  "pick",
+  "aliexpress/motion sensor night light"
  ],
  "recent_groups": [
   "fashion",
@@ -5982,16 +5957,15 @@
  ],
  "recent_themes": [
   "fashion",
-  "fashion",
   "home",
   "fashion",
   "tech",
   "home",
   "sport",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Reebok 2 Pack Boys Fleece Zip Up Hoodie Jacket Kids Sweatshirt Teen Youth",
   "Uwant Y100 Carpet Spot Upholstery Cleaner Machine 600W 18kPa Dual Tank",
   "LISEN Retractable Car Charger, 84W Car Charger USB C Fast Charge, 4 in 1",
   "Puffer Jacket Men Winter Coat Lightweight Warm Casual Jackets with Hood",
@@ -6002,7 +5976,8 @@
   "UGREEN 55W Power Bank 10000mAh Type C Cable Portable Fast Charging PowerBank for Redmi Note Xiaomi Mi 14 13 12 Portable Battery",
   "GORILLA GRIP Bathroom Rug, Strong Rubber Grip Backing, Oeko-TEX Certified",
   "Yoga Mat Pilates Fitness Mat 3/4/6mm Thicknes Non Slip Yoga Cushion Travel Fitness Exercise Pad for Women Home Gym Floor Workout",
-  "Eddie Bauer Men's Rainier Pants"
+  "Eddie Bauer Men's Rainier Pants",
+  "Motion Sensor Lamp Night Light Wireless LED USB Type C Rechargeable Lamp for Kitchen Cabinet Bedroom Wardrobe Staircase Lighting"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6434,7 +6409,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137222,
  "user_msgs": [
   {
