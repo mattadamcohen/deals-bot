@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 20
+  "2026-12-28": 21
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -473,6 +473,7 @@
   "B0GHPG83YK": "2026-12-04T12:31:20.820532+00:00",
   "B0GJ4TNZ7P": "2026-12-16T09:31:16.351682+00:00",
   "B0GJPGGQVS": "2026-12-01T08:15:54.893494+00:00",
+  "B0GKXFFKX4": "2026-12-28T12:46:07.623019+00:00",
   "B0GKXKL4MS": "2026-12-08T13:01:13.729827+00:00",
   "B0GMX1SJV9": "2026-12-13T07:31:19.583717+00:00",
   "B0GN4Y9MPY": "2026-11-30T10:01:35.586844+00:00",
@@ -801,6 +802,7 @@
   "columbia peak to park": "2026-12-22T07:47:08.926710+00:00",
   "columbia pfg bonehead lea": "2026-12-02T15:46:07.882543+00:00",
   "columbia phg ascender ii": "2026-12-14T13:16:48.250817+00:00",
+  "columbia pine island hoodie": "2026-12-28T12:46:07.623025+00:00",
   "columbia powder lite ii": "2026-12-07T06:31:15.752155+00:00",
   "columbia rugged ridge high": "2026-12-09T13:01:07.431771+00:00",
   "columbia sequoia grove ii": "2026-12-12T06:32:13.515146+00:00",
@@ -3119,7 +3121,7 @@
  "last_group_at": "2026-12-28T10:04:08.831127+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T12:17:50.964205+00:00",
+ "last_post_at": "2026-12-28T12:46:07.622712+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4268,17 +4270,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-28T12:30:00+00:00",
-   "id": "B0GKQ8PFWH",
-   "not_before": "2026-12-28T12:30:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B0GKQ8PFWH",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0GKQ8PFWH"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T13:15:00+00:00",
    "id": "B08KTS4KDT",
    "not_before": "2026-12-28T13:15:00+00:00",
@@ -4338,6 +4329,69 @@
    "sid": "focus-brand-fashion-2026-12-28-14",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-28T13:00:00+00:00",
+   "id": "B0D41ZMYB2",
+   "not_before": "2026-12-28T13:00:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1228-B0D41ZMYB2",
+   "store": "amazon",
+   "url": "https://link.amazon/B04zKNHhL"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-28T13:30:00+00:00",
+   "id": "B000K71QJW",
+   "not_before": "2026-12-28T13:30:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1228-B000K71QJW",
+   "store": "amazon",
+   "url": "https://link.amazon/B0emtxGJ5"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-28T14:00:00+00:00",
+   "id": "B0CNTH3F7P",
+   "not_before": "2026-12-28T14:00:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1228-B0CNTH3F7P",
+   "store": "amazon",
+   "url": "https://link.amazon/B0cqvQP4H"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-28T14:30:00+00:00",
+   "id": "B0GD6R7CFJ",
+   "not_before": "2026-12-28T14:30:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1228-B0GD6R7CFJ",
+   "store": "amazon",
+   "url": "https://link.amazon/B0ea7Gl6G"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-28T15:00:00+00:00",
+   "id": "B0BZWXYXT2",
+   "not_before": "2026-12-28T15:00:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1228-B0BZWXYXT2",
+   "store": "amazon",
+   "url": "https://link.amazon/B05gae72k"
+  },
+  {
+   "focus": true,
+   "id": "coupon",
+   "over_cap_ok": true,
+   "sid": "coupon-deal-2026-12-28-14",
+   "store": "ali_coupon",
+   "url": "coupon"
   }
  ],
  "posted": {
@@ -4950,6 +5004,7 @@
   "B0GJSDYCKP": "2026-12-27T17:46:20.716008+00:00",
   "B0GK93SXHV": "2026-12-13T17:18:41.534390+00:00",
   "B0GKQ4JCGR": "2026-12-21T10:33:57.354531+00:00",
+  "B0GKQ8PFWH": "2026-12-28T12:46:07.547348+00:00",
   "B0GKQSF8R1": "2026-12-08T13:01:13.670296+00:00",
   "B0GL9RB7KF": "2026-12-14T17:18:58.469197+00:00",
   "B0GMWYYRQL": "2026-11-28T14:31:38.998016+00:00",
@@ -5925,10 +5980,10 @@
  "proven_day": "2026-12-28",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/carry on backpack",
   "pick",
-  "aliexpress/door draft stopper"
+  "aliexpress/door draft stopper",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -5939,17 +5994,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "sport",
   "fashion",
   "tech",
   "other",
   "other",
   "fashion",
   "kids",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "Bedsure Cloud Bubble Soft Cozy White Throw Valentines Blanket Gifts 50\"\u00d760\"",
   "Nautica Men's Casual Lace-Up Sneakers, Stylish Oxford Walking Shoes - Lightweight, Comfortable, Versatile Everyday Footwear",
   "UGREEN 55W Power Bank 10000mAh Type C Cable Portable Fast Charging PowerBank for Redmi Note Xiaomi Mi 14 13 12 Portable Battery",
   "GORILLA GRIP Bathroom Rug, Strong Rubber Grip Backing, Oeko-TEX Certified",
@@ -5960,7 +6014,8 @@
   "Tommy Hilfiger Men's Long Sleeve Casual Polo Shirts in Regular Fit with Liquid Cotton",
   "BANGE Lightweight 15.6 inch Laptop Backpack Waterproof USB Charge Port Multifunctional Travel Hiking School Bag Mochila for Men",
   "Boba Bliss Pre-Wrapped Baby Wrap Carrier, Newborn Sling, Gray",
-  "1/2M Door Draft Stopper Door Sweep for Bottom of Door Weather Stripping Door Bottom Seal Blocker Air Noise Under Door Gap Filler"
+  "1/2M Door Draft Stopper Door Sweep for Bottom of Door Weather Stripping Door Bottom Seal Blocker Air Noise Under Door Gap Filler",
+  "Columbia Men's Pine Island Hoodie"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6307,6 +6362,11 @@
   "pick-1227b-B0HDQX34KK",
   "pick-1227c-B07GBV9RF9",
   "pick-1227c-B0FJ1RB1D9",
+  "pick-1228-B000K71QJW",
+  "pick-1228-B0BZWXYXT2",
+  "pick-1228-B0CNTH3F7P",
+  "pick-1228-B0D41ZMYB2",
+  "pick-1228-B0GD6R7CFJ",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -6392,7 +6452,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137222,
  "user_msgs": [
   {
