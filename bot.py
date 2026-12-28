@@ -604,7 +604,7 @@ def caption_short(item, title, title_he_name, desc_he):
     elif il:
         lines.append(f"{RLM}🇮🇱 <b>נשלח ממחסן בארץ</b>: משלוח מקומי, פטור ממס ובלי עמלות יבוא")
     else:
-        lines.append(f"{RLM}🇮🇱 " + ("משלוח לארץ, עלות לפי האתר" if ali else "משלוח חינם"))
+        lines.append(f"{RLM}🇮🇱 " + ("משלוח לארץ, עלות לפי האתר" if ali and item.get("ship_free") is not True else "משלוח חינם"))
     for k in ("note_he",):
         if item.get(k) and not (il and ("מכס" in item[k] or "ממס" in item[k] or "מחסן" in item[k])):
             lines.append(f"{RLM}{esc(item[k])}")
@@ -662,7 +662,7 @@ def remember_post(item, category):
         log(f"  (image save failed: {e})")
     log_file = ROOT / "data" / "posts.json"
     posts = json.loads(log_file.read_text()) if log_file.exists() else []
-    posts.append({k: item.get(k, "") for k in ("asin", "title", "title_he", "price", "was", "discount", "rating", "reviews", "rank", "source", "message_id", "image", "variant", "store", "link", "sold", "album_ids", "coupon", "video", "ships_il", "site_image")}
+    posts.append({k: item.get(k, "") for k in ("asin", "title", "title_he", "price", "was", "discount", "rating", "reviews", "rank", "source", "message_id", "image", "variant", "store", "link", "sold", "album_ids", "coupon", "video", "ships_il", "ship_free", "site_image")}
                  | {"category_slug": category["slug"], "category_en": category["en"], "category_he": category["he"],
                     "posted_at": now().isoformat()})
     posts = posts[-40:]
@@ -759,9 +759,21 @@ def disclose(text):
     return text + "\n\n" + RLM + esc(line)
 
 
+def ali_ships_free(asin):
+    """Matt, Dec 28: AliExpress posts say "משלוח חינם" when the store charges no shipping to Israel (checked per item)."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import aliexpress
+    time.sleep(1.2)
+    free = aliexpress.ships_free(str(asin).replace("ali-", ""))
+    log(f"  AliExpress shipping {asin}: {'free' if free else 'unknown' if free is None else 'paid'}")
+    return free
+
+
 def send_telegram(item, category):
     """Post to the channel. Returns the Telegram message id (or True on a dry run), None on failure."""
     _he_failed.clear()
+    if item.get("store") == "aliexpress" and not item.get("ships_il") and "ship_free" not in item:
+        item["ship_free"] = ali_ships_free(item["asin"])
     text = disclose(caption(item, category))
     if _he_failed and not item.get("title_he_fixed"):  # channel posts are Hebrew only: wait for the next run (Matt, Dec 28)
         log(f"  no Hebrew translation right now, holding: {(item.get('title') or '')[:60]}")
@@ -2304,7 +2316,7 @@ def group_post(state, test=False, force=False):
     return True
 
 
-def send_group(state, g, found, test=False):
+def send_group(state, g, found, test=False, edit=None):
     """Post [(asin, info)...] as one album with numbered photos and one caption, then record each item on its own
     (website, Instagram batches, repeats). Shared by the daily group post and Matt's own groups."""
     today = israel_now().date().isoformat()
@@ -2341,11 +2353,24 @@ def send_group(state, g, found, test=False):
     if g.get("store_link"):  # a whole AliExpress store (Matt, Dec 12)
         lines.append(f'{R}🛍️ <a href="{esc(g["store_link"])}">{esc(g.get("store_link_he", "לכל המוצרים בחנות"))}</a>')
         lines.append("")
-    lines.append(f"{R}{esc(g.get('footer_he') or '🇮🇱 משלוח חינם')}")
+    footer = g.get("footer_he") or "🇮🇱 משלוח חינם"
+    if "לפי האתר" in footer:  # AliExpress group: say free where the store says free (Matt, Dec 28)
+        for it in items:
+            it["ship_free"] = ali_ships_free(it["asin"])
+        paid = [str(n) for n, it in enumerate(items, 1) if it["ship_free"] is not True]
+        if not paid:
+            footer = "🇮🇱 משלוח חינם"
+        elif len(paid) < len(items):
+            footer = f"🇮🇱 משלוח חינם ({'פריט' if len(paid) == 1 else 'פריטים'} {', '.join(paid)}: עלות לפי האתר)"
+    lines.append(f"{R}{esc(footer)}")
     text = "\n".join(lines)
     if DRY_RUN:
         log("---- DRY RUN group post ----\n" + text)
         return True
+    if edit:  # fix the caption of a group that's already in the channel
+        r = tg("editMessageCaption", chat_id=TG_CHAT, message_id=edit, caption=disclose(text), parse_mode="HTML")
+        log(f"Group edit {g['sid']} (message {edit}): {str(r)[:120]}\n{text}")
+        return bool(r.get("ok"))
     files, media = {}, []
     for n, it in enumerate(items, 1):
         ph = square_photo(it["image"])
@@ -2466,12 +2491,14 @@ def manual_reply(state):
 
 
 
-def manual_group_post(state, test=False):
+def manual_group_post(state, test=False, edit=False):
     """Matt's own groups (config "manual_groups": {sid, title_he, emoji, asins, not_before}): one album in the channel,
     each item still its own deal on the website. Goes out at/after not_before, once."""
     done = state.setdefault("manual_groups_done", [])
     for g in CONFIG.get("manual_groups", []):
-        if g["sid"] in done or (not test and g.get("not_before", "") > now().isoformat()):
+        if edit and (g["sid"] != arg("keyword") or not g.get("ali_ids")):
+            continue
+        if (g["sid"] in done and not edit) or (not test and g.get("not_before", "") > now().isoformat()):
             continue
         if CONFIG.get("amazon_paused") and not test and not g.get("ali_ids"):  # Amazon groups wait while Amazon is paused
             continue
@@ -2504,6 +2531,13 @@ def manual_group_post(state, test=False):
             if len(found) < 2:
                 log(f"Manual group {g['sid']}: only {len(found)} AliExpress items ok")
                 return False
+            if edit:
+                first = f"ali-{g['ali_ids'][0]}"
+                mid = next((p.get("message_id") for p in reversed(load_json(ROOT / "data" / "posts.json", [])) if p["asin"] == first), None)
+                if not mid or len(found) != len(g["ali_ids"]):  # never drop an item from a live post
+                    log(f"Group edit {g['sid']}: message {mid}, {len(found)} of {len(g['ali_ids'])} items found, not editing")
+                    return False
+                return send_group(state, g, found, edit=mid)
             ok = send_group(state, g, found[:5], test)
             if ok and not test and not OWNER_TEST:
                 done.append(g["sid"])
@@ -3273,6 +3307,10 @@ def main():
         return
     if arg("store") in ("campaign-info", "campaign-test"):
         campaign_post(state, mode=arg("store").split("-")[1])
+        save_state(state)
+        return
+    if arg("store") == "mgroup-edit":  # KEYWORD = sid: rewrite the caption of a posted AliExpress group
+        manual_group_post(state, edit=True)
         save_state(state)
         return
     if arg("store") == "mgroup-test":
