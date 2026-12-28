@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 7
+  "2026-12-28": 8
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -408,6 +408,7 @@
   "B0F3LRSV2S": "2026-12-20T13:01:28.059985+00:00",
   "B0F4KVRVZC": "2026-11-30T09:01:02.054850+00:00",
   "B0F5SMW4L8": "2026-12-19T11:16:45.566660+00:00",
+  "B0F6TJYDH9": "2026-12-28T07:31:26.776010+00:00",
   "B0F6X8S4M2": "2026-12-22T20:32:10.185213+00:00",
   "B0F7QRFKZ7": "2026-12-18T11:16:36.181377+00:00",
   "B0F864161X": "2026-12-11T07:30:59.126407+00:00",
@@ -667,6 +668,7 @@
   "bed sheet organizers and": "2026-11-30T15:45:46.614663+00:00",
   "bedelite fleece blanket soft": "2026-12-15T09:16:20.138584+00:00",
   "bedroom galaxy projector night": "2026-12-14T06:45:48.244793+00:00",
+  "bedsure cloud bubble soft": "2026-12-28T07:31:26.776015+00:00",
   "bedsure comforter duvet insert": "2026-12-06T10:28:28.213911+00:00",
   "bedsure gentlesoft throw blanket": "2026-12-06T18:30:57.974567+00:00",
   "bedsure pillows queen size": "2026-12-27T15:46:46.924179+00:00",
@@ -2461,7 +2463,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 714,
+ "giveaway_last_count": 715,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3078,7 +3080,8 @@
   "1410805356",
   "1467667466",
   "8612583155",
-  "5697800368"
+  "5697800368",
+  "1392913946"
  ],
  "group_idx": 6,
  "group_sent": {
@@ -3098,7 +3101,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T07:01:24.058114+00:00",
+ "last_post_at": "2026-12-28T07:31:26.775726+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3213,7 +3216,7 @@
    "left": 3
   },
   "2026-12-28": {
-   "joined": 1,
+   "joined": 2,
    "left": 0
   }
  },
@@ -4247,17 +4250,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-28T07:15:00+00:00",
-   "id": "B0F6V1VWMP",
-   "not_before": "2026-12-28T07:15:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B0F6V1VWMP",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0F6V1VWMP"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T08:00:00+00:00",
    "id": "B0FT97LG92",
    "not_before": "2026-12-28T08:00:00+00:00",
@@ -4901,6 +4893,7 @@
   "B0F4GWM7VL": "2026-12-22T10:08:42.187870+00:00",
   "B0F4GY83Q1": "2026-11-26T05:01:02.338254+00:00",
   "B0F4LZMVSV": "2026-12-13T07:31:19.504960+00:00",
+  "B0F6V1VWMP": "2026-12-28T07:31:26.703939+00:00",
   "B0F6VKZ4FB": "2026-11-17T16:01:58.081078+00:00",
   "B0F7K6G16L": "2026-11-22T15:46:33.280623+00:00",
   "B0F7MJN497": "2026-12-06T12:01:14.741062+00:00",
@@ -5997,17 +5990,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "kids",
   "home",
   "tech",
   "fashion",
   "fashion",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "New Balance Women's Fresh Foam Arishi V4",
   "Columbia Men's Ascender Softshell Jacket",
   "Spyder Mens Corduroy Work Shirt - Long Sleeve Stretch Snap Button Down",
   "Xiaomi Robot Vacuum H50 Robot Vacuum and Mop 10000Pa Suction LDS Laser Navigation Omni Station Auto Dust Emptying Mop Washing and Drying Auto Mop Lifting Anti Tangle White",
@@ -6018,7 +6010,8 @@
   "LISEN Retractable Car Charger, 84W Car Charger USB C Fast Charge, 4 in 1",
   "Puffer Jacket Men Winter Coat Lightweight Warm Casual Jackets with Hood",
   "Dokotoo Women's Wide Leg Baggy Flare Jeans High Waisted 2026 Denim Pants",
-  "POLO RALPH LAUREN Men's T-Shirt, 3-Pack, Classic Men's Cotton Crewneck Shirts, Moisture-Wicking, (Long, Big & Tall)"
+  "POLO RALPH LAUREN Men's T-Shirt, 3-Pack, Classic Men's Cotton Crewneck Shirts, Moisture-Wicking, (Long, Big & Tall)",
+  "Bedsure Cloud Bubble Soft Cozy White Throw Valentines Blanket Gifts 50\"\u00d760\""
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6450,8 +6443,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 13,
- "tg_offset": 260137221,
+ "since_ali": 14,
+ "tg_offset": 260137222,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
