@@ -6951,6 +6951,50 @@
       "not_before": "2026-12-28T18:30:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-1228b-B07G142F9Z"
+    },
+    {
+      "store": "amazon",
+      "id": "B09JGPTBZR",
+      "url": "https://link.amazon/B08Xtk9zn",
+      "require": [],
+      "alt": [],
+      "at": "2026-12-28T19:00:00+00:00",
+      "not_before": "2026-12-28T19:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1228c-B09JGPTBZR"
+    },
+    {
+      "store": "amazon",
+      "id": "B0HG9SWRK6",
+      "url": "https://link.amazon/B0fbGx54F",
+      "require": [],
+      "alt": [],
+      "at": "2026-12-28T19:30:00+00:00",
+      "not_before": "2026-12-28T19:30:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1228c-B0HG9SWRK6"
+    },
+    {
+      "store": "amazon",
+      "id": "B0FR4MGJWV",
+      "url": "https://link.amazon/B07TNL67t",
+      "require": [],
+      "alt": [],
+      "at": "2026-12-28T20:00:00+00:00",
+      "not_before": "2026-12-28T20:00:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1228c-B0FR4MGJWV"
+    },
+    {
+      "store": "amazon",
+      "id": "B0B2X6PTLT",
+      "url": "https://link.amazon/B08CA1Uou",
+      "require": [],
+      "alt": [],
+      "at": "2026-12-28T20:30:00+00:00",
+      "not_before": "2026-12-28T20:30:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1228c-B0B2X6PTLT"
     }
   ],
   "giftbox_alternate": true,
