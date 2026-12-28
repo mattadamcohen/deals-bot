@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 25
+  "2026-12-28": 26
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -532,6 +532,7 @@
   "B0H6CT54N3": "2026-12-22T19:46:48.104093+00:00",
   "B0H6YCX627": "2026-12-07T20:01:09.670257+00:00",
   "B0H7396C22": "2026-12-27T20:16:40.542424+00:00",
+  "B0H747GMW1": "2026-12-28T14:46:19.194652+00:00",
   "B0H7969TDP": "2026-12-18T07:06:08.003708+00:00",
   "B0H7M19HGT": "2026-12-16T15:46:12.683104+00:00",
   "B0H7N6D8GN": "2026-12-18T06:31:21.177258+00:00",
@@ -1130,6 +1131,7 @@
   "lightweight solid-color backpacks": "2026-12-25T12:01:04.447042+00:00",
   "lint catcher for washing": "2026-12-11T16:02:08.846674+00:00",
   "lisen retractable car charger": "2026-12-28T06:01:38.843555+00:00",
+  "listerine pocketpaks breath strips": "2026-12-28T14:46:19.194660+00:00",
   "lithium electric drill electric": "2026-12-02T13:16:54.116880+00:00",
   "little duck pet treat": "2026-12-08T20:16:20.647377+00:00",
   "lngxo men women waterproof": "2026-12-16T13:31:00.915039+00:00",
@@ -3129,7 +3131,7 @@
  "last_group_at": "2026-12-28T10:04:08.831127+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T14:16:26.424972+00:00",
+ "last_post_at": "2026-12-28T14:46:19.194249+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4286,17 +4288,6 @@
   },
   {
    "alt": [],
-   "at": "2026-12-28T13:30:00+00:00",
-   "id": "B000K71QJW",
-   "not_before": "2026-12-28T13:30:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1228-B000K71QJW",
-   "store": "amazon",
-   "url": "https://link.amazon/B0emtxGJ5"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T14:00:00+00:00",
    "id": "B0CNTH3F7P",
    "not_before": "2026-12-28T14:00:00+00:00",
@@ -4359,6 +4350,83 @@
    "sid": "focus-kitchen-and-home-2026-12-28-16",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-28T15:30:00+00:00",
+   "id": "B07RKYH3DB",
+   "not_before": "2026-12-28T15:30:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1228b-B07RKYH3DB",
+   "store": "amazon",
+   "url": "https://link.amazon/B05zSfjcP"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-28T16:00:00+00:00",
+   "id": "B0BRK4SLFT",
+   "not_before": "2026-12-28T16:00:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1228b-B0BRK4SLFT",
+   "store": "amazon",
+   "url": "https://link.amazon/B0htDsUGp"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-28T16:30:00+00:00",
+   "id": "B000SZNSVA",
+   "not_before": "2026-12-28T16:30:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1228b-B000SZNSVA",
+   "store": "amazon",
+   "url": "https://link.amazon/B04iVITDf"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-28T17:00:00+00:00",
+   "id": "B0HH96Y4WD",
+   "not_before": "2026-12-28T17:00:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1228b-B0HH96Y4WD",
+   "store": "amazon",
+   "url": "https://link.amazon/B03XRCaim"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-28T17:30:00+00:00",
+   "id": "B09XBXCHBL",
+   "not_before": "2026-12-28T17:30:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1228b-B09XBXCHBL",
+   "store": "amazon",
+   "url": "https://link.amazon/B0e70hiyP"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-28T18:00:00+00:00",
+   "id": "B07TD7QQPB",
+   "not_before": "2026-12-28T18:00:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1228b-B07TD7QQPB",
+   "store": "amazon",
+   "url": "https://link.amazon/B0cZ3U7oQ"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-28T18:30:00+00:00",
+   "id": "B07G142F9Z",
+   "not_before": "2026-12-28T18:30:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1228b-B07G142F9Z",
+   "store": "amazon",
+   "url": "https://link.amazon/B04yGe0lS"
   }
  ],
  "posted": {
@@ -4367,6 +4435,7 @@
   "B000820YAQ": "2026-12-07T16:05:40.739137+00:00",
   "B000CBSNKQ": "2026-11-22T19:34:12.037819+00:00",
   "B000GAYQJ0": "2026-11-20T12:04:43.929256+00:00",
+  "B000K71QJW": "2026-12-28T14:46:19.122498+00:00",
   "B000N8TJNS": "2026-12-14T12:16:44.260341+00:00",
   "B000OR2RNM": "2026-11-15T06:33:10.959018+00:00",
   "B000W8WVUW": "2026-12-27T12:18:03.192100+00:00",
@@ -5953,8 +6022,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/kids toys"
+  "aliexpress/kids toys",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -5965,17 +6034,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "fashion",
   "kids",
   "home",
   "fashion",
   "tech",
   "home",
   "other",
-  "kids"
+  "kids",
+  "other"
  ],
  "recent_titles": [
-  "Eddie Bauer Men's Rainier Pants",
   "Motion Sensor Lamp Night Light Wireless LED USB Type C Rechargeable Lamp for Kitchen Cabinet Bedroom Wardrobe Staircase Lighting",
   "Samsung 256GB EVO Plus Class 10 UHS-I microSDXC U3 with Adapter (MB-MC256GA)",
   "Tommy Hilfiger Men's Long Sleeve Casual Polo Shirts in Regular Fit with Liquid Cotton",
@@ -5986,7 +6054,8 @@
   "Frameo Digital Picture Frame, 10.1\" WiFi Photo Frame Electronic, 32GB",
   "UGG Adalee Throw Blanket for Sofa, Faux Fur Blanket, 50\" x 70\", Seal Grey",
   "Rockport Men's Garett Plain Toe",
-  "8/11/13/16 Inch LCD Drawing Tablet Writing Board Kids Doodle Painting Handwriting Pad Toy for 3 4 5 6 7 8 Years Girls Boys Gifts"
+  "8/11/13/16 Inch LCD Drawing Tablet Writing Board Kids Doodle Painting Handwriting Pad Toy for 3 4 5 6 7 8 Years Girls Boys Gifts",
+  "Listerine PocketPaks Breath Strips, Cool Mint, 24 Strip Pack (12 Packs)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6338,6 +6407,13 @@
   "pick-1228-B0CNTH3F7P",
   "pick-1228-B0D41ZMYB2",
   "pick-1228-B0GD6R7CFJ",
+  "pick-1228b-B000SZNSVA",
+  "pick-1228b-B07G142F9Z",
+  "pick-1228b-B07RKYH3DB",
+  "pick-1228b-B07TD7QQPB",
+  "pick-1228b-B09XBXCHBL",
+  "pick-1228b-B0BRK4SLFT",
+  "pick-1228b-B0HH96Y4WD",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -6423,7 +6499,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137223,
  "user_msgs": [
   {
