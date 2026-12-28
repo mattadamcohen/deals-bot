@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 36
+  "2026-12-28": 37
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -559,6 +559,7 @@
   "B0HGG92K22": "2026-12-28T05:01:31.036148+00:00",
   "B0HGRWRTCZ": "2026-12-17T18:16:29.215083+00:00",
   "B0HH3J7D3V": "2026-12-15T06:46:14.183929+00:00",
+  "B0HH952XBX": "2026-12-28T18:46:47.018213+00:00",
   "B0HHGV523Z": "2026-12-05T17:30:56.330902+00:00",
   "B0HHSBF35P": "2026-12-02T18:46:20.744475+00:00",
   "B0HJ23SWJZ": "2026-12-04T08:01:52.109423+00:00",
@@ -883,6 +884,7 @@
   "edifier g ii bluetooth": "2026-12-09T19:31:34.851937+00:00",
   "edifier mg computer sound": "2026-12-27T17:07:07.301141+00:00",
   "edifier r bt active": "2026-12-27T17:07:07.220549+00:00",
+  "efan modal blend wide": "2026-12-28T18:46:47.018218+00:00",
   "electop mbps ethernet adapter": "2026-12-12T11:17:47.411187+00:00",
   "electric automatic smart cat": "2026-12-12T06:46:05.019043+00:00",
   "electric handheld milk frother": "2026-12-01T20:01:38.445390+00:00",
@@ -3135,7 +3137,7 @@
  "last_group_at": "2026-12-28T17:04:19.244807+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-28T18:05:41.135607+00:00",
- "last_post_at": "2026-12-28T18:31:31.073521+00:00",
+ "last_post_at": "2026-12-28T18:46:47.017895+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4264,17 +4266,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-28T17:00:00+00:00",
-   "id": "B0HH96Y4WD",
-   "not_before": "2026-12-28T17:00:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1228b-B0HH96Y4WD",
-   "store": "amazon",
-   "url": "https://link.amazon/B03XRCaim"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T17:30:00+00:00",
    "id": "B09XBXCHBL",
    "not_before": "2026-12-28T17:30:00+00:00",
@@ -5195,6 +5186,7 @@
   "B0HFNT3CV4": "2026-12-19T15:31:14.675649+00:00",
   "B0HG3RVZLW": "2026-11-20T18:01:21.562275+00:00",
   "B0HH32TJ9C": "2026-12-15T06:46:14.154972+00:00",
+  "B0HH96Y4WD": "2026-12-28T18:46:46.976149+00:00",
   "B0HHBXZHNR": "2026-12-15T17:01:09.916004+00:00",
   "B0HHJYF7SS": "2026-11-19T13:00:58.376909+00:00",
   "B0HJY3YTXT": "2026-12-18T05:17:26.059854+00:00",
@@ -6090,8 +6082,8 @@
  "proven_reset": "2026-12-25a",
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/dash cam",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6103,17 +6095,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "kids",
   "other",
   "tech",
   "other",
   "car",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "UGG Adalee Throw Blanket for Sofa, Faux Fur Blanket, 50\" x 70\", Seal Grey",
   "Rockport Men's Garett Plain Toe",
   "8/11/13/16 Inch LCD Drawing Tablet Writing Board Kids Doodle Painting Handwriting Pad Toy for 3 4 5 6 7 8 Years Girls Boys Gifts",
   "Listerine PocketPaks Breath Strips, Cool Mint, 24 Strip Pack (12 Packs)",
@@ -6124,7 +6115,8 @@
   "Automatic Liquid/Foma Soap Dispenser, Touchless Electric Dispenser, USB Rechargeable with Infrared Sensor for Bathroom,Kitchen",
   "BAMBOO COOL Ultra Soft Mens Underwear Boxer Briefs Multi-pack",
   "Biwin MS100 128GB Micro SDXC Card UHS-I A1 V30 U3 Class 10 MicroSD Memory Card Up to 100MB/s for Smartphones Cameras&Dash Cam",
-  "Timex Men's Expedition Camper 39mm Watch"
+  "Timex Men's Expedition Camper 39mm Watch",
+  "EFAN Womens Modal Blend Wide Leg Casual Pants High Waisted Yoga Sweatpants"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6583,7 +6575,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260137230,
  "user_msgs": [
   {
