@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 33
+  "2026-12-28": 34
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -319,6 +319,7 @@
   "B0C9RW9C72": "2026-12-14T15:31:22.939642+00:00",
   "B0C9RWN5DH": "2026-12-21T18:47:16.547019+00:00",
   "B0C9S3ZD41": "2026-12-08T16:01:13.440763+00:00",
+  "B0CCLWDJNV": "2026-12-28T17:46:10.994609+00:00",
   "B0CCSX112S": "2026-12-28T09:31:05.687468+00:00",
   "B0CDZGSG2F": "2026-12-28T16:01:31.477857+00:00",
   "B0CF2DP48G": "2026-12-06T18:30:57.974560+00:00",
@@ -655,6 +656,7 @@
   "baby wearable blanket": "2026-12-17T08:31:03.535853+00:00",
   "bad parking stickers you": "2026-12-23T16:01:22.360677+00:00",
   "bamboo cool cooling underwear": "2026-12-27T18:47:31.875890+00:00",
+  "bamboo cool ultra soft": "2026-12-28T17:46:10.994615+00:00",
   "banana holder stand keep": "2026-12-03T14:17:30.270925+00:00",
   "bange expandable backpack waterproof": "2026-12-20T07:06:00.477060+00:00",
   "bange lightweight laptop backpack": "2026-12-28T11:31:06.129145+00:00",
@@ -3148,7 +3150,7 @@
  "last_group_at": "2026-12-28T17:04:19.244807+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T17:31:08.879130+00:00",
+ "last_post_at": "2026-12-28T17:46:10.994263+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4306,17 +4308,6 @@
   },
   {
    "alt": [],
-   "at": "2026-12-28T16:00:00+00:00",
-   "id": "B0BRK4SLFT",
-   "not_before": "2026-12-28T16:00:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1228b-B0BRK4SLFT",
-   "store": "amazon",
-   "url": "https://link.amazon/B0htDsUGp"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T16:30:00+00:00",
    "id": "B000SZNSVA",
    "not_before": "2026-12-28T16:30:00+00:00",
@@ -4801,6 +4792,7 @@
   "B0BPLB81LX": "2026-12-06T18:30:57.948194+00:00",
   "B0BQ3537SP": "2026-12-20T11:20:57.008515+00:00",
   "B0BR3M8XHK": "2026-12-21T20:16:42.232785+00:00",
+  "B0BRK4SLFT": "2026-12-28T17:46:10.873913+00:00",
   "B0BRMYHMS5": "2026-11-24T13:01:00.201591+00:00",
   "B0BSRFKKZJ": "2026-12-01T05:04:33.467292+00:00",
   "B0BW2TLQ8S": "2026-12-08T19:18:42.712492+00:00",
@@ -6122,17 +6114,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "other",
   "kids",
   "other",
   "tech",
   "other",
   "kids",
   "other",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "1/2M Door Draft Stopper Door Sweep for Bottom of Door Weather Stripping Door Bottom Seal Blocker Air Noise Under Door Gap Filler",
   "Columbia Men's Pine Island Hoodie",
   "Frameo Digital Picture Frame, 10.1\" WiFi Photo Frame Electronic, 32GB",
   "UGG Adalee Throw Blanket for Sofa, Faux Fur Blanket, 50\" x 70\", Seal Grey",
@@ -6143,7 +6134,8 @@
   "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count)",
   "Tub Works\u00ae Smooth\u2122 Bath Crayons Bath Toy, 12 Pack | Nontoxic, Washable Bath Crayons for Toddlers & Kids | Unique Formula Draws Smoothly & Vividly on Wet & Dry Tub Walls | Hexagon Grip Bathtub Crayons",
   "Nike Men's Nike Flex Control TR4 Athletic Shoe, Black/White-Dark Smoke Grey-Smoke Grey, 12 Regular US",
-  "Automatic Liquid/Foma Soap Dispenser, Touchless Electric Dispenser, USB Rechargeable with Infrared Sensor for Bathroom,Kitchen"
+  "Automatic Liquid/Foma Soap Dispenser, Touchless Electric Dispenser, USB Rechargeable with Infrared Sensor for Bathroom,Kitchen",
+  "BAMBOO COOL Ultra Soft Mens Underwear Boxer Briefs Multi-pack"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6598,7 +6590,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 5,
+ "since_ali": 6,
  "tg_offset": 260137228,
  "user_msgs": [
   {
