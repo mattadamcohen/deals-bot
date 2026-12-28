@@ -66,18 +66,21 @@ def _call(method, **biz):
     return result.get("result", result)
 
 
-def ships_free(pid):
-    """True if AliExpress charges no shipping to Israel for this product, False if it does, None if unknown."""
-    try:
-        p = _products(call("aliexpress.affiliate.productdetail.get", product_ids=pid, target_currency="USD",
-                           target_language="EN", country="IL", tracking_id=TRACKING_ID))[0]
-        time.sleep(1.2)
-        r = call("aliexpress.affiliate.product.shipping.get", product_id=pid, sku_id=p.get("sku_id"), ship_to_country="IL",
-                 target_currency="USD", target_language="EN", target_sale_price=p.get("target_sale_price"), tax_rate="0")
-        return float(r["shipping_fee"]) == 0
-    except Exception as e:
-        print(f"  (shipping check failed for {pid}: {str(e)[:120]})")
-        return None
+def ships_free(pid, tries=4):
+    """True if AliExpress charges no shipping to Israel for this product, False if it does, None if unknown.
+    The shipping call sometimes answers with an empty error, so retry."""
+    for n in range(tries):
+        try:
+            p = _products(call("aliexpress.affiliate.productdetail.get", product_ids=pid, target_currency="USD",
+                               target_language="EN", country="IL", tracking_id=TRACKING_ID))[0]
+            time.sleep(1.5)
+            r = call("aliexpress.affiliate.product.shipping.get", product_id=pid, sku_id=p.get("sku_id"), ship_to_country="IL",
+                     target_currency="USD", target_language="EN", target_sale_price=p.get("target_sale_price"), tax_rate="0")
+            return float(r["shipping_fee"]) == 0
+        except Exception as e:
+            print(f"  (shipping check {n + 1}/{tries} failed for {pid}: {str(e)[:120]})")
+            time.sleep(2 + 2 * n)
+    return None
 
 
 def _products(result):
