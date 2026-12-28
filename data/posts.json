@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B0FJ1RB1D9",
-  "title": "Puffer Jacket Men Winter Coat Lightweight Warm Casual Jackets with Hood",
-  "title_he": "מעיל פופר גברים מעיל חורף קל משקל חם קז'ואל מעילים עם קפוצ'ון",
-  "price": "$33.32",
-  "was": "",
-  "discount": "",
-  "rating": "4.4",
-  "reviews": "132",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3558,
-  "image": "https://m.media-amazon.com/images/I/71Md8KV2ECL._AC_SL1500_.jpg",
-  "variant": 445,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3558,
-   3559
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/74bf45f5-2f23-4c7b-9cf8-a56fad0e91fa/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-28T06:16:41.262948+00:00"
- },
- {
   "asin": "B0G7XPR9G9",
   "title": "Dokotoo Women's Wide Leg Baggy Flare Jeans High Waisted 2026 Denim Pants",
   "title_he": "מכנסי ג'ינס עם מותניים גבוהים 2026 של Dokotoo נשים",
@@ -1168,5 +1138,32 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-28T19:01:48.584804+00:00"
+ },
+ {
+  "asin": "B07TD7QQPB",
+  "title": "Jousen Men's Casual Dress Shoes Retro Oxfords Business Comfort Formal Shoes",
+  "title_he": "Jousen נעלי שמלת קז'ואל לגברים רטרו אוקספורד נעלי נוחות עסקיות רשמיות",
+  "price": "$32.99",
+  "was": "$48.99",
+  "discount": "33%",
+  "rating": "4.4",
+  "reviews": "5,529",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3616,
+  "image": "https://m.media-amazon.com/images/I/71COIx0CsQL._AC_SL1500_.jpg",
+  "variant": 633,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-28T19:16:35.694878+00:00"
  }
 ]

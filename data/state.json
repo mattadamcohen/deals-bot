@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 38
+  "2026-12-28": 39
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -388,6 +388,7 @@
   "B0DKP41HGB": "2026-12-06T13:01:09.308413+00:00",
   "B0DLBTRRLS": "2026-12-19T07:46:27.801732+00:00",
   "B0DLLDWWFX": "2026-12-28T12:01:25.778508+00:00",
+  "B0DM5J45RR": "2026-12-28T19:16:35.697486+00:00",
   "B0DM6DBNBZ": "2026-12-07T10:31:17.333658+00:00",
   "B0DMFK3MR7": "2026-12-16T06:47:09.341775+00:00",
   "B0DNG24BB6": "2026-12-18T09:05:02.593669+00:00",
@@ -1046,6 +1047,7 @@
   "jbl tune c usb-c": "2026-12-22T20:32:10.185220+00:00",
   "jbl wave beam true": "2026-12-13T17:45:50.067668+00:00",
   "jellyfish lamp led color": "2026-12-17T13:31:15.201048+00:00",
+  "jousen casual dress shoes": "2026-12-28T19:16:35.697492+00:00",
   "k mp wifi home": "2026-12-24T15:46:37.069712+00:00",
   "k mp wifi surveillance": "2026-12-10T09:31:13.216569+00:00",
   "k solar security camera": "2026-12-02T11:01:04.050375+00:00",
@@ -2494,7 +2496,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 721,
+ "giveaway_last_count": 722,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3119,7 +3121,8 @@
   "1364614918",
   "5227747657",
   "5506839131",
-  "392787349"
+  "392787349",
+  "1506009578"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -3139,7 +3142,7 @@
  "last_group_at": "2026-12-28T17:04:19.244807+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-28T18:05:41.135607+00:00",
- "last_post_at": "2026-12-28T19:01:48.586466+00:00",
+ "last_post_at": "2026-12-28T19:16:35.697161+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3255,7 +3258,7 @@
    "left": 3
   },
   "2026-12-28": {
-   "joined": 9,
+   "joined": 10,
    "left": 1
   }
  },
@@ -4268,17 +4271,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-28T18:00:00+00:00",
-   "id": "B07TD7QQPB",
-   "not_before": "2026-12-28T18:00:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1228b-B07TD7QQPB",
-   "store": "amazon",
-   "url": "https://link.amazon/B0cZ3U7oQ"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T18:30:00+00:00",
    "id": "B07G142F9Z",
    "not_before": "2026-12-28T18:30:00+00:00",
@@ -4606,6 +4598,7 @@
   "B07RMBH84V": "2026-12-01T20:16:07.764192+00:00",
   "B07S1BNNYD": "2026-11-25T16:45:53.545177+00:00",
   "B07SLC2SD4": "2026-12-15T17:19:06.746407+00:00",
+  "B07TD7QQPB": "2026-12-28T19:16:35.629542+00:00",
   "B07V4VFKKD": "2026-11-22T12:45:48.674388+00:00",
   "B07VP35GRR": "2026-12-27T13:46:20.981708+00:00",
   "B07WZW4NCR": "2026-12-11T10:04:09.977010+00:00",
@@ -6073,7 +6066,7 @@
  "proven_day": "2026-12-28",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/dash cam",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -6087,17 +6080,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "kids",
   "other",
   "tech",
   "other",
   "car",
   "fashion",
   "fashion",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "8/11/13/16 Inch LCD Drawing Tablet Writing Board Kids Doodle Painting Handwriting Pad Toy for 3 4 5 6 7 8 Years Girls Boys Gifts",
   "Listerine PocketPaks Breath Strips, Cool Mint, 24 Strip Pack (12 Packs)",
   "3 in 1 Mag-Safe Wireless Charger Stand for iPhone Apple Watch AirPods",
   "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count)",
@@ -6108,7 +6100,8 @@
   "Biwin MS100 128GB Micro SDXC Card UHS-I A1 V30 U3 Class 10 MicroSD Memory Card Up to 100MB/s for Smartphones Cameras&Dash Cam",
   "Timex Men's Expedition Camper 39mm Watch",
   "EFAN Womens Modal Blend Wide Leg Casual Pants High Waisted Yoga Sweatpants",
-  "Under Armour Men's Charged Assert 10 Shoes"
+  "Under Armour Men's Charged Assert 10 Shoes",
+  "Jousen Men's Casual Dress Shoes Retro Oxfords Business Comfort Formal Shoes"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6567,8 +6560,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
- "tg_offset": 260137230,
+ "since_ali": 4,
+ "tg_offset": 260137231,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
