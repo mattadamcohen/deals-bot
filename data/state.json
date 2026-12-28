@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 5
+  "2026-12-28": 6
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -454,6 +454,7 @@
   "B0G5V3BKR8": "2026-11-29T14:06:02.043630+00:00",
   "B0G6DGFB49": "2026-11-30T11:30:50.569973+00:00",
   "B0G6PLYHT5": "2026-12-13T19:16:10.905149+00:00",
+  "B0G7WTGLLQ": "2026-12-28T06:46:39.503869+00:00",
   "B0GBSCJNZ4": "2026-11-30T08:02:15.848679+00:00",
   "B0GBZ17YC9": "2026-12-03T20:46:04.591088+00:00",
   "B0GC6RR63B": "2026-12-22T06:46:20.756145+00:00",
@@ -851,6 +852,7 @@
   "diy squishy making kit": "2026-12-05T17:45:50.794601+00:00",
   "dkny pants": "2026-12-04T11:31:01.987757+00:00",
   "dodot baby dry": "2026-11-28T14:43:04.654254+00:00",
+  "dokotoo wide leg baggy": "2026-12-28T06:46:39.503889+00:00",
   "door bottom seal strip": "2026-12-19T15:01:06.043303+00:00",
   "dream pairs chelsea ankle": "2026-12-15T13:16:56.578048+00:00",
   "dream pairs knee high": "2026-12-15T13:16:56.614689+00:00",
@@ -3096,7 +3098,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T06:16:41.264552+00:00",
+ "last_post_at": "2026-12-28T06:46:39.503571+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4245,17 +4247,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-28T06:30:00+00:00",
-   "id": "B0G7XPR9G9",
-   "not_before": "2026-12-28T06:30:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B0G7XPR9G9",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0G7XPR9G9"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T07:15:00+00:00",
    "id": "B0F6V1VWMP",
    "not_before": "2026-12-28T07:15:00+00:00",
@@ -5019,6 +5010,7 @@
   "B0G75W32MH": "2026-12-20T13:01:28.037525+00:00",
   "B0G76F66KY": "2026-12-17T17:18:55.389383+00:00",
   "B0G76F67JH": "2026-12-17T17:18:55.369643+00:00",
+  "B0G7XPR9G9": "2026-12-28T06:46:39.463889+00:00",
   "B0GBZ1LYGN": "2026-12-03T20:46:04.562492+00:00",
   "B0GBZFWYC1": "2026-12-10T06:01:37.366530+00:00",
   "B0GCC2JV65": "2026-11-30T16:11:24.490058+00:00",
@@ -6016,17 +6008,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "tech",
   "fashion",
   "kids",
   "home",
   "tech",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "Hiena 212 Professional Hair Cutter Mans Hair Clipper Set Metal Electric Cordless Hair Trimmer for Barber LCD Display Hair Cutt",
   "Mack\u2019s Ultra Soft Foam Earplugs, 100 Pair - 33dB Highest NRR | Made in USA",
   "New Balance Women's Fresh Foam Arishi V4",
   "Columbia Men's Ascender Softshell Jacket",
@@ -6037,7 +6028,8 @@
   "Reebok 2 Pack Boys Fleece Zip Up Hoodie Jacket Kids Sweatshirt Teen Youth",
   "Uwant Y100 Carpet Spot Upholstery Cleaner Machine 600W 18kPa Dual Tank",
   "LISEN Retractable Car Charger, 84W Car Charger USB C Fast Charge, 4 in 1",
-  "Puffer Jacket Men Winter Coat Lightweight Warm Casual Jackets with Hood"
+  "Puffer Jacket Men Winter Coat Lightweight Warm Casual Jackets with Hood",
+  "Dokotoo Women's Wide Leg Baggy Flare Jeans High Waisted 2026 Denim Pants"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6469,7 +6461,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 11,
+ "since_ali": 12,
  "tg_offset": 260137221,
  "user_msgs": [
   {
