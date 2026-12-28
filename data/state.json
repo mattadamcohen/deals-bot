@@ -6,6 +6,7 @@
   "camping cookware set": "2026-12-25T14:46:50.418909+00:00",
   "car jump starter": "2026-12-27T09:46:32.603526+00:00",
   "car vacuum cleaner": "2026-12-27T05:01:12.471040+00:00",
+  "carry on backpack": "2026-12-28T11:31:02.553791+00:00",
   "cat toys": "2026-12-26T06:46:27.570139+00:00",
   "espresso accessories": "2026-12-27T06:01:08.978154+00:00",
   "external ssd": "2026-12-25T17:15:58.426727+00:00",
@@ -243,7 +244,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 17
+  "2026-12-28": 18
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -644,7 +645,7 @@
   "bamboo cool cooling underwear": "2026-12-27T18:47:31.875890+00:00",
   "banana holder stand keep": "2026-12-03T14:17:30.270925+00:00",
   "bange expandable backpack waterproof": "2026-12-20T07:06:00.477060+00:00",
-  "bange lightweight laptop backpack": "2026-12-18T19:31:32.952219+00:00",
+  "bange lightweight laptop backpack": "2026-12-28T11:31:06.129145+00:00",
   "bange new laptop sleeve": "2026-12-26T11:31:08.823870+00:00",
   "bange travel backpack men": "2026-12-24T13:16:57.164441+00:00",
   "barbie dreamhouse mattel": "2026-12-07T18:30:55.673291+00:00",
@@ -3114,7 +3115,7 @@
  "last_group_at": "2026-12-28T10:04:08.831127+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T11:01:16.022561+00:00",
+ "last_post_at": "2026-12-28T11:31:06.128943+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5484,6 +5485,7 @@
   "ali-1005009695929288": "2026-12-22T19:31:16.754125+00:00",
   "ali-1005009695960250": "2026-12-12T10:46:17.881587+00:00",
   "ali-1005009695992185": "2026-12-26T06:46:30.132744+00:00",
+  "ali-1005009727702804": "2026-12-28T11:31:06.043953+00:00",
   "ali-1005009738214436": "2026-12-06T14:19:43.721383+00:00",
   "ali-1005009738330168": "2026-11-28T15:34:18.586323+00:00",
   "ali-1005009759780480": "2026-11-25T05:45:58.722928+00:00",
@@ -5936,10 +5938,10 @@
  "proven_day": "2026-12-28",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/motion sensor night light",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/carry on backpack"
  ],
  "recent_groups": [
   "fashion",
@@ -5950,17 +5952,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "home",
   "sport",
   "fashion",
   "tech",
   "other",
-  "other"
+  "other",
+  "fashion"
  ],
  "recent_titles": [
-  "Puffer Jacket Men Winter Coat Lightweight Warm Casual Jackets with Hood",
   "Dokotoo Women's Wide Leg Baggy Flare Jeans High Waisted 2026 Denim Pants",
   "POLO RALPH LAUREN Men's T-Shirt, 3-Pack, Classic Men's Cotton Crewneck Shirts, Moisture-Wicking, (Long, Big & Tall)",
   "Bedsure Cloud Bubble Soft Cozy White Throw Valentines Blanket Gifts 50\"\u00d760\"",
@@ -5971,7 +5972,8 @@
   "Eddie Bauer Men's Rainier Pants",
   "Motion Sensor Lamp Night Light Wireless LED USB Type C Rechargeable Lamp for Kitchen Cabinet Bedroom Wardrobe Staircase Lighting",
   "Samsung 256GB EVO Plus Class 10 UHS-I microSDXC U3 with Adapter (MB-MC256GA)",
-  "Tommy Hilfiger Men's Long Sleeve Casual Polo Shirts in Regular Fit with Liquid Cotton"
+  "Tommy Hilfiger Men's Long Sleeve Casual Polo Shirts in Regular Fit with Liquid Cotton",
+  "BANGE Lightweight 15.6 inch Laptop Backpack Waterproof USB Charge Port Multifunctional Travel Hiking School Bag Mochila for Men"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6403,7 +6405,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 0,
  "tg_offset": 260137222,
  "user_msgs": [
   {
