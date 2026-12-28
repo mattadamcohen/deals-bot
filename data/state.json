@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 3
+  "2026-12-28": 4
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -510,6 +510,7 @@
   "B0H1RDP1NS": "2026-12-09T11:15:58.541389+00:00",
   "B0H2JVZYZZ": "2026-12-08T17:31:04.679956+00:00",
   "B0H3C55T9J": "2026-11-29T15:46:11.526481+00:00",
+  "B0H3KM4F3Q": "2026-12-28T06:01:38.843550+00:00",
   "B0H3M9B3JN": "2026-12-05T17:01:05.982113+00:00",
   "B0H487S4HK": "2026-12-06T06:16:26.744024+00:00",
   "B0H4HMC3BN": "2026-12-06T17:15:51.514682+00:00",
@@ -1106,6 +1107,7 @@
   "lightweight knitted shoes comfortable": "2026-12-26T12:46:00.118779+00:00",
   "lightweight solid-color backpacks": "2026-12-25T12:01:04.447042+00:00",
   "lint catcher for washing": "2026-12-11T16:02:08.846674+00:00",
+  "lisen retractable car charger": "2026-12-28T06:01:38.843555+00:00",
   "lithium electric drill electric": "2026-12-02T13:16:54.116880+00:00",
   "little duck pet treat": "2026-12-08T20:16:20.647377+00:00",
   "lngxo men women waterproof": "2026-12-16T13:31:00.915039+00:00",
@@ -3092,7 +3094,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T05:31:46.078373+00:00",
+ "last_post_at": "2026-12-28T06:01:38.843228+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4241,17 +4243,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-28T05:45:00+00:00",
-   "id": "B0D4215HCX",
-   "not_before": "2026-12-28T05:45:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B0D4215HCX",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0D4215HCX"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T06:30:00+00:00",
    "id": "B0G7XPR9G9",
    "not_before": "2026-12-28T06:30:00+00:00",
@@ -4372,14 +4363,6 @@
    "url": "https://www.amazon.com/dp/B07GR99RFV"
   },
   {
-   "focus": true,
-   "id": "Brand tech",
-   "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-27-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "alt": [],
    "at": "2026-12-27T19:15:00+00:00",
    "id": "B0FJ1RB1D9",
@@ -4448,6 +4431,14 @@
    "over_cap_ok": true,
    "sid": "proven-1005012594224622-2026-12-28",
    "store": "aliexpress"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-28-8",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4839,7 +4830,7 @@
   "B0D3692N4F": "2026-12-22T17:31:44.774715+00:00",
   "B0D36NXKTB": "2026-12-19T07:16:56.019263+00:00",
   "B0D3M316PC": "2026-12-09T07:46:01.993212+00:00",
-  "B0D4215HCX": "2026-11-26T11:01:02.567115+00:00",
+  "B0D4215HCX": "2026-12-28T06:01:38.802606+00:00",
   "B0D45BS8XH": "2026-12-16T17:04:15.506370+00:00",
   "B0D4F71WQC": "2026-12-16T20:31:23.989554+00:00",
   "B0D4Y9BRZ2": "2026-12-16T19:00:58.083461+00:00",
@@ -6033,17 +6024,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "other",
   "fashion",
   "fashion",
   "home",
   "tech",
   "fashion",
   "kids",
-  "home"
+  "home",
+  "tech"
  ],
  "recent_titles": [
-  "Body Restore Shower Steamers Aromatherapy, Self Care Gifts, Relief 15 Pack",
   "BAMBOO COOL Men's Cooling Underwear Ultra Soft Breathable Boxer Briefs Pack",
   "Hiena 212 Professional Hair Cutter Mans Hair Clipper Set Metal Electric Cordless Hair Trimmer for Barber LCD Display Hair Cutt",
   "Mack\u2019s Ultra Soft Foam Earplugs, 100 Pair - 33dB Highest NRR | Made in USA",
@@ -6054,7 +6044,8 @@
   "InnoView Portable Monitor, 15.6 Inch FHD 1080P HDMI USB C Second External Monitor for Laptop, Desktop, MacBook, Phones, Tablet, PS5/4, Xbox, Switch, Built-in Speaker with Protective Case",
   "GRACE KARIN 100% Merino Wool Sweater Women Crewneck Loose Fit Fall Sweaters",
   "Reebok 2 Pack Boys Fleece Zip Up Hoodie Jacket Kids Sweatshirt Teen Youth",
-  "Uwant Y100 Carpet Spot Upholstery Cleaner Machine 600W 18kPa Dual Tank"
+  "Uwant Y100 Carpet Spot Upholstery Cleaner Machine 600W 18kPa Dual Tank",
+  "LISEN Retractable Car Charger, 84W Car Charger USB C Fast Charge, 4 in 1"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6486,7 +6477,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 9,
+ "since_ali": 10,
  "tg_offset": 260137221,
  "user_msgs": [
   {
