@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 26
+  "2026-12-28": 27
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -601,6 +601,7 @@
   "B0HVCXYVX4": "2026-12-27T18:31:09.496589+00:00",
   "B0HW36WTL1": "2026-12-16T18:05:31.911590+00:00",
   "B0HWCWL7MF": "2026-12-17T16:31:40.670393+00:00",
+  "B0HWDL411C": "2026-12-28T15:01:27.912738+00:00",
   "B0HWHJK5MK": "2026-12-21T07:47:53.892395+00:00",
   "acer hk wired headphones": "2026-12-14T13:01:46.174626+00:00",
   "acer iconia tab a": "2026-12-06T15:01:19.706366+00:00",
@@ -1153,6 +1154,7 @@
   "m self-adhesive pants hem": "2026-12-25T10:01:17.047645+00:00",
   "machina": "2026-12-02T16:15:55.093721+00:00",
   "mack s ultra soft": "2026-12-27T19:19:08.350945+00:00",
+  "mag-safe wireless charger stand": "2026-12-28T15:01:27.912742+00:00",
   "magcubic k android hy": "2026-12-17T09:16:03.558796+00:00",
   "magcubic projector hy pro": "2026-11-30T13:45:48.504194+00:00",
   "magic air dry clay": "2026-12-19T14:15:59.284807+00:00",
@@ -3131,7 +3133,7 @@
  "last_group_at": "2026-12-28T10:04:08.831127+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T14:46:19.194249+00:00",
+ "last_post_at": "2026-12-28T15:01:27.912482+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4288,17 +4290,6 @@
   },
   {
    "alt": [],
-   "at": "2026-12-28T14:00:00+00:00",
-   "id": "B0CNTH3F7P",
-   "not_before": "2026-12-28T14:00:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1228-B0CNTH3F7P",
-   "store": "amazon",
-   "url": "https://link.amazon/B0cqvQP4H"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T14:30:00+00:00",
    "id": "B0GD6R7CFJ",
    "not_before": "2026-12-28T14:30:00+00:00",
@@ -4318,14 +4309,6 @@
    "sid": "pick-1228-B0BZWXYXT2",
    "store": "amazon",
    "url": "https://link.amazon/B05gae72k"
-  },
-  {
-   "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-28-14",
-   "store": "ali_coupon",
-   "url": "coupon"
   },
   {
    "focus": true,
@@ -4427,6 +4410,14 @@
    "sid": "pick-1228b-B07G142F9Z",
    "store": "amazon",
    "url": "https://link.amazon/B04yGe0lS"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-28-17",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4798,6 +4789,7 @@
   "B0CMS2FYQT": "2026-11-30T07:01:47.382795+00:00",
   "B0CN7Z4VQ9": "2026-12-20T20:32:21.587231+00:00",
   "B0CN7Z563F": "2026-12-16T13:46:43.324202+00:00",
+  "B0CNTH3F7P": "2026-12-28T15:01:27.855867+00:00",
   "B0CPLVLFK2": "2026-12-16T18:05:31.887280+00:00",
   "B0CQ24M2VN": "2026-12-16T19:00:58.054462+00:00",
   "B0CQ8RSTDW": "2026-11-21T11:30:57.438982+00:00",
@@ -6021,8 +6013,8 @@
  "proven_reset": "2026-12-25a",
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/kids toys",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6034,17 +6026,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "kids",
   "home",
   "fashion",
   "tech",
   "home",
   "other",
   "kids",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "Motion Sensor Lamp Night Light Wireless LED USB Type C Rechargeable Lamp for Kitchen Cabinet Bedroom Wardrobe Staircase Lighting",
   "Samsung 256GB EVO Plus Class 10 UHS-I microSDXC U3 with Adapter (MB-MC256GA)",
   "Tommy Hilfiger Men's Long Sleeve Casual Polo Shirts in Regular Fit with Liquid Cotton",
   "BANGE Lightweight 15.6 inch Laptop Backpack Waterproof USB Charge Port Multifunctional Travel Hiking School Bag Mochila for Men",
@@ -6055,7 +6046,8 @@
   "UGG Adalee Throw Blanket for Sofa, Faux Fur Blanket, 50\" x 70\", Seal Grey",
   "Rockport Men's Garett Plain Toe",
   "8/11/13/16 Inch LCD Drawing Tablet Writing Board Kids Doodle Painting Handwriting Pad Toy for 3 4 5 6 7 8 Years Girls Boys Gifts",
-  "Listerine PocketPaks Breath Strips, Cool Mint, 24 Strip Pack (12 Packs)"
+  "Listerine PocketPaks Breath Strips, Cool Mint, 24 Strip Pack (12 Packs)",
+  "3 in 1 Mag-Safe Wireless Charger Stand for iPhone Apple Watch AirPods"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6499,7 +6491,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260137223,
  "user_msgs": [
   {
