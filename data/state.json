@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 21
+  "2026-12-28": 22
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -356,6 +356,7 @@
   "B0D89H2ZHD": "2026-12-07T17:08:46.003787+00:00",
   "B0D89WGS3J": "2026-12-14T19:16:27.421879+00:00",
   "B0D9KMJFXB": "2026-12-17T20:47:00.279513+00:00",
+  "B0DB8BTVYJ": "2026-12-28T13:01:21.664313+00:00",
   "B0DBM6YV9F": "2026-12-06T17:01:14.328435+00:00",
   "B0DBSJ1ZMT": "2026-12-09T16:21:57.243759+00:00",
   "B0DC637Z9L": "2026-11-29T15:30:53.155275+00:00",
@@ -937,6 +938,7 @@
   "fossil minimalist quartz stainless": "2026-12-07T16:05:40.739127+00:00",
   "fossil wallet": "2026-12-15T15:31:43.006244+00:00",
   "fossil watch": "2026-12-06T09:31:15.016780+00:00",
+  "frameo digital picture frame": "2026-12-28T13:01:21.664317+00:00",
   "frameo wifi digital picture": "2026-12-04T08:01:52.109431+00:00",
   "friends city street view": "2026-11-28T19:15:51.336331+00:00",
   "fruit of the loom": "2026-11-29T09:19:04.751527+00:00",
@@ -3121,7 +3123,7 @@
  "last_group_at": "2026-12-28T10:04:08.831127+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T12:46:07.622712+00:00",
+ "last_post_at": "2026-12-28T13:01:21.663952+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4310,36 +4312,9 @@
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-28-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-28-13",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-28-14",
    "store": "amazon_focus",
    "url": "focus"
-  },
-  {
-   "alt": [],
-   "at": "2026-12-28T13:00:00+00:00",
-   "id": "B0D41ZMYB2",
-   "not_before": "2026-12-28T13:00:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1228-B0D41ZMYB2",
-   "store": "amazon",
-   "url": "https://link.amazon/B04zKNHhL"
   },
   {
    "alt": [],
@@ -4392,6 +4367,22 @@
    "sid": "coupon-deal-2026-12-28-14",
    "store": "ali_coupon",
    "url": "coupon"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-28-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-28-15",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -4788,6 +4779,7 @@
   "B0D3692N4F": "2026-12-22T17:31:44.774715+00:00",
   "B0D36NXKTB": "2026-12-19T07:16:56.019263+00:00",
   "B0D3M316PC": "2026-12-09T07:46:01.993212+00:00",
+  "B0D41ZMYB2": "2026-12-28T13:01:21.633559+00:00",
   "B0D4215HCX": "2026-12-28T06:01:38.802606+00:00",
   "B0D45BS8XH": "2026-12-16T17:04:15.506370+00:00",
   "B0D4F71WQC": "2026-12-16T20:31:23.989554+00:00",
@@ -5980,9 +5972,9 @@
  "proven_day": "2026-12-28",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/carry on backpack",
   "pick",
   "aliexpress/door draft stopper",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -5994,17 +5986,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "other",
   "other",
   "fashion",
   "kids",
   "home",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Nautica Men's Casual Lace-Up Sneakers, Stylish Oxford Walking Shoes - Lightweight, Comfortable, Versatile Everyday Footwear",
   "UGREEN 55W Power Bank 10000mAh Type C Cable Portable Fast Charging PowerBank for Redmi Note Xiaomi Mi 14 13 12 Portable Battery",
   "GORILLA GRIP Bathroom Rug, Strong Rubber Grip Backing, Oeko-TEX Certified",
   "Yoga Mat Pilates Fitness Mat 3/4/6mm Thicknes Non Slip Yoga Cushion Travel Fitness Exercise Pad for Women Home Gym Floor Workout",
@@ -6015,7 +6006,8 @@
   "BANGE Lightweight 15.6 inch Laptop Backpack Waterproof USB Charge Port Multifunctional Travel Hiking School Bag Mochila for Men",
   "Boba Bliss Pre-Wrapped Baby Wrap Carrier, Newborn Sling, Gray",
   "1/2M Door Draft Stopper Door Sweep for Bottom of Door Weather Stripping Door Bottom Seal Blocker Air Noise Under Door Gap Filler",
-  "Columbia Men's Pine Island Hoodie"
+  "Columbia Men's Pine Island Hoodie",
+  "Frameo Digital Picture Frame, 10.1\" WiFi Photo Frame Electronic, 32GB"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6452,7 +6444,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260137222,
  "user_msgs": [
   {

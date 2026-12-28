@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B08QTXNWZ1",
-  "title": "TP-Link ER605, Wired Gigabit VPN Router",
-  "title_he": "TP-Link ER605, Wired Gigabit VPN Router",
-  "price": "$59.22",
-  "was": "",
-  "discount": "",
-  "rating": "4.4",
-  "reviews": "5,102",
-  "rank": 18,
-  "source": "bestsellers",
-  "message_id": 3525,
-  "image": "https://m.media-amazon.com/images/I/61lIwZudsiL._AC_SL1500_.jpg",
-  "variant": 91,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3525,
-   3526
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/910f8ccb-2ee8-4394-a107-ddf0fd8f4188/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pc/300189",
-  "category_en": "Routers",
-  "category_he": "ראוטרים",
-  "posted_at": "2026-12-27T16:34:53.022460+00:00"
- },
- {
   "asin": "B08HCBMSTP",
   "title": "Edifier R33BT Active Bluetooth Computer Speakers - 2.0 Bookshelf Speaker - Powered Studio Monitor, Black - Pair",
   "title_he": "Edifier R33BT Active Bluetooth רמקולים למחשב",
@@ -1168,5 +1138,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-28T12:46:07.620667+00:00"
+ },
+ {
+  "asin": "B0D41ZMYB2",
+  "title": "Frameo Digital Picture Frame, 10.1\" WiFi Photo Frame Electronic, 32GB",
+  "title_he": "Frameo Digital Picture Frame, 10.1 אינץ' WiFi Photo Frame אלקטרוני, 32GB",
+  "price": "$59.99",
+  "was": "$69.99",
+  "discount": "14%",
+  "rating": "4.6",
+  "reviews": "2,369",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3587,
+  "image": "https://m.media-amazon.com/images/I/71X7HDVaWLL._AC_SL1500_.jpg",
+  "variant": 204,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3587,
+   3588
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/74085ce2-34a8-4e1f-8782-95aa87484979/default.vertical.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-28T13:01:21.652312+00:00"
  }
 ]
