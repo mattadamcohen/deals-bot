@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 32
+  "2026-12-28": 33
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -646,6 +646,7 @@
   "atk f v v": "2026-12-13T19:46:00.731203+00:00",
   "attack shark l pro": "2026-12-14T06:01:04.795649+00:00",
   "attack shark x tri-mode": "2026-12-21T10:18:24.978048+00:00",
+  "automatic liquid foma soap": "2026-12-28T17:31:08.879524+00:00",
   "autumn long sleeve knit": "2026-12-25T09:01:18.879552+00:00",
   "autumn winter stand collar": "2026-12-26T07:31:11.991991+00:00",
   "away toy story carry-on": "2026-12-05T17:01:05.982118+00:00",
@@ -3147,7 +3148,7 @@
  "last_group_at": "2026-12-28T17:04:19.244807+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T17:04:19.244089+00:00",
+ "last_post_at": "2026-12-28T17:31:08.879130+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4304,14 +4305,6 @@
    "store": "aliexpress"
   },
   {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-28-16",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "alt": [],
    "at": "2026-12-28T16:00:00+00:00",
    "id": "B0BRK4SLFT",
@@ -4447,15 +4440,6 @@
   },
   {
    "alt": [],
-   "id": "1005008742678061",
-   "not_before": "2026-12-28T16:45:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1228d-1005008742678061",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3F3bikY"
-  },
-  {
-   "alt": [],
    "id": "1005009111085465",
    "not_before": "2026-12-28T17:45:00+00:00",
    "over_cap_ok": true,
@@ -4512,6 +4496,15 @@
    "sid": "focus-2026-12-28-19",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "1005013601786253",
+   "not_before": "2026-12-28T19:45:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1228g-1005013601786253",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3oJw2us"
   }
  ],
  "posted": {
@@ -5583,6 +5576,7 @@
   "ali-1005008678152252": "2026-11-22T20:45:46.294994+00:00",
   "ali-1005008704548378": "2026-12-19T11:31:43.598372+00:00",
   "ali-1005008704761553": "2026-11-17T09:30:53.351970+00:00",
+  "ali-1005008742678061": "2026-12-28T17:31:08.715357+00:00",
   "ali-1005008743381509": "2026-12-02T09:01:01.958346+00:00",
   "ali-1005008779230421": "2026-11-25T12:01:57.069555+00:00",
   "ali-1005008821131809": "2026-11-25T13:15:48.773340+00:00",
@@ -6128,17 +6122,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "home",
   "other",
   "kids",
   "other",
   "tech",
   "other",
   "kids",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "Boba Bliss Pre-Wrapped Baby Wrap Carrier, Newborn Sling, Gray",
   "1/2M Door Draft Stopper Door Sweep for Bottom of Door Weather Stripping Door Bottom Seal Blocker Air Noise Under Door Gap Filler",
   "Columbia Men's Pine Island Hoodie",
   "Frameo Digital Picture Frame, 10.1\" WiFi Photo Frame Electronic, 32GB",
@@ -6149,7 +6142,8 @@
   "3 in 1 Mag-Safe Wireless Charger Stand for iPhone Apple Watch AirPods",
   "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count)",
   "Tub Works\u00ae Smooth\u2122 Bath Crayons Bath Toy, 12 Pack | Nontoxic, Washable Bath Crayons for Toddlers & Kids | Unique Formula Draws Smoothly & Vividly on Wet & Dry Tub Walls | Hexagon Grip Bathtub Crayons",
-  "Nike Men's Nike Flex Control TR4 Athletic Shoe, Black/White-Dark Smoke Grey-Smoke Grey, 12 Regular US"
+  "Nike Men's Nike Flex Control TR4 Athletic Shoe, Black/White-Dark Smoke Grey-Smoke Grey, 12 Regular US",
+  "Automatic Liquid/Foma Soap Dispenser, Touchless Electric Dispenser, USB Rechargeable with Infrared Sensor for Bathroom,Kitchen"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6518,6 +6512,7 @@
   "pick-1228e-B0H5WDN3N9",
   "pick-1228e-B0HBPXKH9J",
   "pick-1228f-B0HM29M6D5",
+  "pick-1228g-1005013601786253",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
