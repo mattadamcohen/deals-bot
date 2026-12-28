@@ -381,7 +381,7 @@ class Amazon:
             if u not in gallery and u != image:
                 gallery.append(u)
         images = ([image] if image else []) + gallery[:CONFIG.get("photos_per_post", 3) - 1]
-        vids = re.findall(r'"(https://m\.media-amazon\.com/images/S/[^"]+?\.mp4)"', page)
+        vids = product_videos(page)
         video = vids[0] if vids else ""
 
         rating = text("#acrPopover .a-icon-alt").split(" out")[0]
@@ -623,6 +623,34 @@ def square_photo(url):
     canvas.save(buf, "JPEG", quality=90)
     return buf.getvalue()
 
+
+
+def product_videos(page):
+    """Videos of this product only: the ones in the image block's "videos" list. The page also carries videos of
+    other, related or sponsored products further down; taking the first .mp4 on the page posted a wrong video
+    (bath crayons, Dec 28)."""
+    out = []
+    for m in re.finditer(r'"videos"\s*:\s*\[', page):
+        seg = page[m.end():m.end() + 40000]
+        depth, end = 1, len(seg)
+        for k, ch in enumerate(seg):
+            if ch == "[":
+                depth += 1
+            elif ch == "]":
+                depth -= 1
+                if depth == 0:
+                    end = k
+                    break
+        seg = seg[:end]
+        # skip lists that belong to other products' widgets
+        if re.search(r'"(?:sponsored|isSponsored|relatedProducts?)"\s*:\s*true', seg):
+            continue
+        for v in re.findall(r'"(https://m\.media-amazon\.com/images/S/[^"]+?\.mp4)"', seg):
+            if v not in out:
+                out.append(v)
+        if out:
+            break
+    return out
 
 def fetch_video(url):
     """Download a product video (mp4) if it's small enough for Telegram (bot upload limit ~50MB)."""
@@ -2775,7 +2803,7 @@ def campaign_product(state, c):
         page = amz.get(f"{BASE}/dp/{c['asin']}").text
         soup = BeautifulSoup(page, "html.parser")
         info["bullets"] = [clean(li.get_text(" ")) for li in soup.select("#feature-bullets li, #featurebullets_feature_div li")][:8]
-        info["videos"] = list(dict.fromkeys(re.findall(r'"(https://m\.media-amazon\.com/images/S/[^"]+?\.mp4)"', page)))[:6]
+        info["videos"] = product_videos(page)[:6]
         info["gallery"] = list(dict.fromkeys(re.findall(r'"hiRes":"(https://[^"]+?\.jpg)"', page)))[:10]
         m = re.search(r'id="acBadge_feature_div".*?</div>', page, re.S)
         info["badge"] = clean(BeautifulSoup(m.group(0), "html.parser").get_text(" "))[:120] if m else ""
