@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 27
+  "2026-12-28": 28
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -519,7 +519,7 @@
   "B0GZWX5GNW": "2026-12-08T06:31:15.043037+00:00",
   "B0GZWZ5T1Z": "2026-12-02T07:16:41.815652+00:00",
   "B0H1PZ86FB": "2026-12-07T06:01:08.222150+00:00",
-  "B0H1RDP1NS": "2026-12-09T11:15:58.541389+00:00",
+  "B0H1RDP1NS": "2026-12-28T15:31:30.027620+00:00",
   "B0H2JVZYZZ": "2026-12-08T17:31:04.679956+00:00",
   "B0H3C55T9J": "2026-11-29T15:46:11.526481+00:00",
   "B0H3KM4F3Q": "2026-12-28T06:01:38.843550+00:00",
@@ -689,7 +689,7 @@
   "binnune ghz wireless gaming": "2026-12-04T06:47:11.851099+00:00",
   "biodance": "2026-12-05T20:45:44.291871+00:00",
   "biodance bio-collagen real deep": "2026-12-21T06:49:48.300535+00:00",
-  "biodance hydrogel eye patches": "2026-12-15T18:31:46.020382+00:00",
+  "biodance hydrogel eye patches": "2026-12-28T15:31:30.027627+00:00",
   "bitdo": "2026-12-19T13:46:28.237750+00:00",
   "bitdo ultimate c wired": "2026-11-29T13:01:29.062794+00:00",
   "bluetooth jbl go": "2026-12-09T10:45:47.442557+00:00",
@@ -3134,7 +3134,7 @@
  "last_group_at": "2026-12-28T10:04:08.831127+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T15:01:27.912482+00:00",
+ "last_post_at": "2026-12-28T15:31:30.027269+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4291,17 +4291,6 @@
   },
   {
    "alt": [],
-   "at": "2026-12-28T14:30:00+00:00",
-   "id": "B0GD6R7CFJ",
-   "not_before": "2026-12-28T14:30:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1228-B0GD6R7CFJ",
-   "store": "amazon",
-   "url": "https://link.amazon/B0ea7Gl6G"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T15:00:00+00:00",
    "id": "B0BZWXYXT2",
    "not_before": "2026-12-28T15:00:00+00:00",
@@ -5027,7 +5016,7 @@
   "B0GCC2JV65": "2026-11-30T16:11:24.490058+00:00",
   "B0GCQT9FL6": "2026-11-27T15:31:22.267965+00:00",
   "B0GD2LL7DR": "2026-12-13T18:31:02.944795+00:00",
-  "B0GD6R7CFJ": "2026-12-15T18:31:45.997898+00:00",
+  "B0GD6R7CFJ": "2026-12-28T15:31:29.973731+00:00",
   "B0GF83FCQH": "2026-11-26T19:57:25.502821+00:00",
   "B0GGQQ2NQ1": "2026-11-19T18:01:09.096594+00:00",
   "B0GHMKCNGZ": "2026-12-17T12:31:19.488750+00:00",
@@ -6013,8 +6002,8 @@
  "proven_day": "2026-12-28",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/kids toys",
+  "pick",
   "pick",
   "pick"
  ],
@@ -6027,17 +6016,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "tech",
   "home",
   "other",
   "kids",
   "other",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Samsung 256GB EVO Plus Class 10 UHS-I microSDXC U3 with Adapter (MB-MC256GA)",
   "Tommy Hilfiger Men's Long Sleeve Casual Polo Shirts in Regular Fit with Liquid Cotton",
   "BANGE Lightweight 15.6 inch Laptop Backpack Waterproof USB Charge Port Multifunctional Travel Hiking School Bag Mochila for Men",
   "Boba Bliss Pre-Wrapped Baby Wrap Carrier, Newborn Sling, Gray",
@@ -6048,7 +6036,8 @@
   "Rockport Men's Garett Plain Toe",
   "8/11/13/16 Inch LCD Drawing Tablet Writing Board Kids Doodle Painting Handwriting Pad Toy for 3 4 5 6 7 8 Years Girls Boys Gifts",
   "Listerine PocketPaks Breath Strips, Cool Mint, 24 Strip Pack (12 Packs)",
-  "3 in 1 Mag-Safe Wireless Charger Stand for iPhone Apple Watch AirPods"
+  "3 in 1 Mag-Safe Wireless Charger Stand for iPhone Apple Watch AirPods",
+  "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6492,7 +6481,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260137224,
  "user_msgs": [
   {
