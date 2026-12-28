@@ -1,20 +1,17 @@
 {
  "ali_query_used": {
   "Sonoff": "2026-12-24T09:46:07.961648+00:00",
+  "UGREEN": "2026-12-28T08:16:12.192181+00:00",
   "adhesive hooks": "2026-12-26T10:02:02.112723+00:00",
   "backpack": "2026-12-24T13:16:50.333239+00:00",
   "camping cookware set": "2026-12-25T14:46:50.418909+00:00",
   "car jump starter": "2026-12-27T09:46:32.603526+00:00",
-  "car seat gap organizer": "2026-12-24T05:31:15.424184+00:00",
   "car vacuum cleaner": "2026-12-27T05:01:12.471040+00:00",
   "cat toys": "2026-12-26T06:46:27.570139+00:00",
-  "drawer organizer": "2026-12-23T18:46:38.957250+00:00",
   "espresso accessories": "2026-12-27T06:01:08.978154+00:00",
   "external ssd": "2026-12-25T17:15:58.426727+00:00",
   "fidget toy": "2026-12-27T12:35:00.073274+00:00",
   "hiking backpack lightweight": "2026-12-26T12:06:22.056959+00:00",
-  "indoor security camera": "2026-12-23T20:15:48.190305+00:00",
-  "kids gift toy": "2026-12-24T06:45:55.465753+00:00",
   "kids night light": "2026-12-25T15:46:09.117646+00:00",
   "kids science experiment kit": "2026-12-27T18:16:08.069752+00:00",
   "kids thermal printer": "2026-12-27T11:46:07.506819+00:00",
@@ -245,7 +242,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 9
+  "2026-12-28": 10
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1515,6 +1512,7 @@
   "ugreen usb c docking": "2026-12-16T17:04:15.506362+00:00",
   "ugreen usb c hub": "2026-12-21T20:16:42.318300+00:00",
   "ugreen vertical laptop stand": "2026-12-01T18:17:13.230005+00:00",
+  "ugreen w power bank": "2026-12-28T08:16:15.344566+00:00",
   "ultra-strong double sided adhesive": "2026-12-07T15:01:14.993239+00:00",
   "under armour armour fleece": "2026-12-21T09:31:01.444397+00:00",
   "under armour charged+ ascend": "2026-12-22T14:31:07.153009+00:00",
@@ -3103,7 +3101,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T08:01:33.709426+00:00",
+ "last_post_at": "2026-12-28T08:16:15.344392+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5380,6 +5378,7 @@
   "ali-1005007937943782": "2026-12-05T16:04:42.016571+00:00",
   "ali-1005007938071478": "2026-11-25T14:30:58.338140+00:00",
   "ali-1005007950692757": "2026-12-24T11:15:53.913063+00:00",
+  "ali-1005007956125217": "2026-12-28T08:16:15.314408+00:00",
   "ali-1005007987706793": "2026-11-21T10:01:04.429315+00:00",
   "ali-1005007987710373": "2026-11-25T10:01:28.657555+00:00",
   "ali-1005007989133428": "2026-12-25T14:46:54.983336+00:00",
@@ -5971,7 +5970,7 @@
   "pick",
   "pick",
   "pick",
-  "pick"
+  "aliexpress/UGREEN"
  ],
  "recent_groups": [
   "fashion",
@@ -5982,17 +5981,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "kids",
   "home",
   "tech",
   "fashion",
   "fashion",
   "fashion",
   "home",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Spyder Mens Corduroy Work Shirt - Long Sleeve Stretch Snap Button Down",
   "Xiaomi Robot Vacuum H50 Robot Vacuum and Mop 10000Pa Suction LDS Laser Navigation Omni Station Auto Dust Emptying Mop Washing and Drying Auto Mop Lifting Anti Tangle White",
   "InnoView Portable Monitor, 15.6 Inch FHD 1080P HDMI USB C Second External Monitor for Laptop, Desktop, MacBook, Phones, Tablet, PS5/4, Xbox, Switch, Built-in Speaker with Protective Case",
   "GRACE KARIN 100% Merino Wool Sweater Women Crewneck Loose Fit Fall Sweaters",
@@ -6003,7 +6001,8 @@
   "Dokotoo Women's Wide Leg Baggy Flare Jeans High Waisted 2026 Denim Pants",
   "POLO RALPH LAUREN Men's T-Shirt, 3-Pack, Classic Men's Cotton Crewneck Shirts, Moisture-Wicking, (Long, Big & Tall)",
   "Bedsure Cloud Bubble Soft Cozy White Throw Valentines Blanket Gifts 50\"\u00d760\"",
-  "Nautica Men's Casual Lace-Up Sneakers, Stylish Oxford Walking Shoes - Lightweight, Comfortable, Versatile Everyday Footwear"
+  "Nautica Men's Casual Lace-Up Sneakers, Stylish Oxford Walking Shoes - Lightweight, Comfortable, Versatile Everyday Footwear",
+  "UGREEN 55W Power Bank 10000mAh Type C Cable Portable Fast Charging PowerBank for Redmi Note Xiaomi Mi 14 13 12 Portable Battery"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6435,7 +6434,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 15,
+ "since_ali": 0,
  "tg_offset": 260137222,
  "user_msgs": [
   {
