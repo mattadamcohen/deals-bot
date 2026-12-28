@@ -406,21 +406,41 @@ def product_link(asin):
 _he_cache = {}
 
 
+_he_failed = set()  # texts no translator could handle this run
+
+
+def _translate_google(text):
+    r = requests.get("https://translate.googleapis.com/translate_a/single",
+                     params={"client": "gtx", "sl": "en", "tl": "iw", "dt": "t", "q": text}, timeout=15)
+    return "".join(part[0] for part in r.json()[0] if part and part[0]).strip()
+
+
+def _translate_mymemory(text):
+    d = requests.get("https://api.mymemory.translated.net/get", params={"q": text, "langpair": "en|he"}, timeout=15).json()
+    out = html.unescape((d.get("responseData") or {}).get("translatedText") or "").strip()
+    return out if str(d.get("responseStatus")) == "200" and re.search("[א-ת]", out) else ""
+
+
 def to_hebrew(text):
-    """Machine-translate a short English string to Hebrew; falls back to the original."""
+    """Machine-translate a short English string to Hebrew. Retries, then a second service (Dec 28: titles went out in
+    English when Google answered with an empty page). If all fail, returns the original and marks it in _he_failed."""
     if not text:
         return text
     if text in _he_cache:
         return _he_cache[text]
-    try:
-        r = requests.get("https://translate.googleapis.com/translate_a/single",
-                         params={"client": "gtx", "sl": "en", "tl": "iw", "dt": "t", "q": text}, timeout=15)
-        out = "".join(part[0] for part in r.json()[0] if part and part[0]).strip()
-    except Exception as e:
-        log(f"  (translation failed: {e})")
-        out = ""
-    _he_cache[text] = out or text
-    return _he_cache[text]
+    for wait, translate in ((0, _translate_google), (4, _translate_google), (0, _translate_mymemory), (10, _translate_google)):
+        time.sleep(wait)
+        try:
+            out = translate(text)
+        except Exception as e:
+            log(f"  (translation failed, {translate.__name__}: {str(e)[:80]})")
+            continue
+        if out:
+            _he_cache[text] = out
+            _he_failed.discard(text)
+            return out
+    _he_failed.add(text)  # not cached, so the next call tries again
+    return text
 
 
 def esc(text):
@@ -741,7 +761,11 @@ def disclose(text):
 
 def send_telegram(item, category):
     """Post to the channel. Returns the Telegram message id (or True on a dry run), None on failure."""
+    _he_failed.clear()
     text = disclose(caption(item, category))
+    if _he_failed and not item.get("title_he_fixed"):  # channel posts are Hebrew only: wait for the next run (Matt, Dec 28)
+        log(f"  no Hebrew translation right now, holding: {(item.get('title') or '')[:60]}")
+        return None
     if DRY_RUN:
         log("---- DRY RUN post ----\n" + text + f"\n[image] {item.get('image')}\n")
         return True
@@ -2333,7 +2357,7 @@ def send_group(state, g, found, test=False):
     media[0].update(caption=disclose(text), parse_mode="HTML")
     chat = str(CONFIG.get("owner_chat_id")) if test else TG_CHAT
     r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendMediaGroup",
-                      data={"chat_id": chat, "media": json.dumps(media), "disable_notification": "true"}, files=files, timeout=180)
+                      data={"chat_id": chat, "media": json.dumps(media), "disable_notification": "false" if test else "true"}, files=files, timeout=180)
     log(f"Group post ({g.get('name')}{', test to Matt' if test else ''}): {r.status_code} {r.text[:120]}")
     if not r.ok or test or OWNER_TEST:
         return r.ok
@@ -3513,10 +3537,10 @@ def main():
                 save_state(state)
                 return
             log(f"Matt's pick {pk.get('id')}: Telegram send failed")
-            if pk.get("tries", 0) < 2:
+            if pk.get("tries", 0) < (12 if _he_failed else 2):  # a translation outage shouldn't cost Matt a pick
                 state["pick_queue"].insert(0, {**pk, "tries": pk.get("tries", 0) + 1})
             else:
-                tg_owner(f"⚠️ Couldn't send your pick to the channel after 3 tries: {info['title'][:60]}")
+                tg_owner(f"⚠️ Couldn't send your pick to the channel after several tries: {info['title'][:60]}")
         elif isinstance(found, str):
             state["pick_queue"].remove(pk)
             log(f"Matt's pick {pk.get('id')} dropped: {found}")
