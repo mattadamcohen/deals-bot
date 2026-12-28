@@ -242,7 +242,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 10
+  "2026-12-28": 11
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -438,6 +438,7 @@
   "B0FYFDD1WW": "2026-12-03T08:17:23.953609+00:00",
   "B0FYJ59XWN": "2026-12-12T06:32:13.515136+00:00",
   "B0FYJ5NKQQ": "2026-12-09T05:16:30.627189+00:00",
+  "B0FZDS25XY": "2026-12-28T08:46:06.432763+00:00",
   "B0G123LT67": "2026-12-23T07:16:40.521210+00:00",
   "B0G1279DC2": "2026-12-17T13:16:26.662461+00:00",
   "B0G1C9R6J6": "2026-12-10T06:31:19.562125+00:00",
@@ -944,6 +945,7 @@
   "globalwin mid calf moto": "2026-12-15T13:16:56.653670+00:00",
   "goodr og polarized sunglasses": "2026-11-30T05:04:35.777882+00:00",
   "google pixel android smartwatch": "2026-12-17T18:31:29.227666+00:00",
+  "gorilla grip bathroom rug": "2026-12-28T08:46:06.432767+00:00",
   "govee cool led strip": "2026-12-16T17:04:15.738971+00:00",
   "govee lights": "2026-12-16T17:04:15.626380+00:00",
   "govee rgbic floor lamp": "2026-12-22T10:34:38.655496+00:00",
@@ -3101,7 +3103,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T08:16:15.344392+00:00",
+ "last_post_at": "2026-12-28T08:46:06.432523+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4250,17 +4252,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-28T08:45:00+00:00",
-   "id": "B07FPQZG6V",
-   "not_before": "2026-12-28T08:45:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B07FPQZG6V",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B07FPQZG6V"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T09:30:00+00:00",
    "id": "B0CCSKMFML",
    "not_before": "2026-12-28T09:30:00+00:00",
@@ -4500,7 +4491,7 @@
   "B07DJG425F": "2026-12-02T10:31:39.580112+00:00",
   "B07DNLVG3Y": "2026-12-27T17:07:07.301151+00:00",
   "B07F6V4F8M": "2026-11-29T07:01:33.409591+00:00",
-  "B07FPQZG6V": "2026-11-14T14:24:16.485982+00:00",
+  "B07FPQZG6V": "2026-12-28T08:46:06.356722+00:00",
   "B07G3YNLJB": "2026-12-12T19:31:14.809201+00:00",
   "B07GB3NVN1": "2026-11-20T14:01:00.195902+00:00",
   "B07GBV9RF9": "2026-12-28T07:01:24.030078+00:00",
@@ -5969,8 +5960,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/UGREEN"
+  "aliexpress/UGREEN",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -5981,17 +5972,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "home",
   "tech",
   "fashion",
   "fashion",
   "fashion",
   "home",
   "fashion",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "Xiaomi Robot Vacuum H50 Robot Vacuum and Mop 10000Pa Suction LDS Laser Navigation Omni Station Auto Dust Emptying Mop Washing and Drying Auto Mop Lifting Anti Tangle White",
   "InnoView Portable Monitor, 15.6 Inch FHD 1080P HDMI USB C Second External Monitor for Laptop, Desktop, MacBook, Phones, Tablet, PS5/4, Xbox, Switch, Built-in Speaker with Protective Case",
   "GRACE KARIN 100% Merino Wool Sweater Women Crewneck Loose Fit Fall Sweaters",
   "Reebok 2 Pack Boys Fleece Zip Up Hoodie Jacket Kids Sweatshirt Teen Youth",
@@ -6002,7 +5992,8 @@
   "POLO RALPH LAUREN Men's T-Shirt, 3-Pack, Classic Men's Cotton Crewneck Shirts, Moisture-Wicking, (Long, Big & Tall)",
   "Bedsure Cloud Bubble Soft Cozy White Throw Valentines Blanket Gifts 50\"\u00d760\"",
   "Nautica Men's Casual Lace-Up Sneakers, Stylish Oxford Walking Shoes - Lightweight, Comfortable, Versatile Everyday Footwear",
-  "UGREEN 55W Power Bank 10000mAh Type C Cable Portable Fast Charging PowerBank for Redmi Note Xiaomi Mi 14 13 12 Portable Battery"
+  "UGREEN 55W Power Bank 10000mAh Type C Cable Portable Fast Charging PowerBank for Redmi Note Xiaomi Mi 14 13 12 Portable Battery",
+  "GORILLA GRIP Bathroom Rug, Strong Rubber Grip Backing, Oeko-TEX Certified"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6434,7 +6425,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137222,
  "user_msgs": [
   {
