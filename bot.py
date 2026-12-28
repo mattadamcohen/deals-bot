@@ -500,6 +500,47 @@ def split_title(title):
     return name, rest
 
 
+
+BRAND_TYPES = [  # (English words in the title, search word, Hebrew with the article)
+    (r"puffer|down jacket", "puffer jacket", "מעילי הפוך"), (r"jacket|coat|parka|fleece|vest", "jacket", "הג׳קטים והמעילים"),
+    (r"hoodie|sweatshirt|pullover", "hoodie", "הקפוצ׳ונים"), (r"polo", "polo shirt", "חולצות הפולו"),
+    (r"t-shirt|tee\b|t shirt", "t-shirt", "החולצות"), (r"shirt", "shirt", "החולצות"), (r"jeans", "jeans", "הג׳ינסים"),
+    (r"pants|joggers|trousers|leggings", "pants", "המכנסיים"), (r"shorts", "shorts", "המכנסיים הקצרים"),
+    (r"boots?\b", "boots", "המגפיים"), (r"sandal|slide|flip", "sandals", "הסנדלים"), (r"slipper", "slippers", "נעלי הבית"),
+    (r"sneaker|shoe|trainer|running", "shoes", "הנעליים"), (r"socks", "socks", "הגרביים"), (r"underwear|boxer|brief", "underwear", "התחתונים"),
+    (r"backpack", "backpack", "תיקי הגב"), (r"bag|tote|crossbody|wallet", "bag", "התיקים"), (r"watch", "watch", "השעונים"),
+    (r"sunglasses", "sunglasses", "משקפי השמש"), (r"headphone|earbud|earphone", "headphones", "האוזניות"), (r"speaker", "speaker", "הרמקולים"),
+]
+
+
+def brand_link(item):
+    """'לכל ה... של Columbia' with a link to that brand's products of the same type on Amazon (Matt, Dec 28,
+    like הרגע קניתי's posts). Only for brands on our list."""
+    if item.get("store") in ("aliexpress", "ksp") or item.get("style_of"):
+        return ""
+    title = item.get("title") or ""
+    brand = None
+    for b in sorted(set(CONFIG.get("brands", []) + CONFIG.get("clothing_brands", [])), key=len, reverse=True):
+        if len(b) >= 3 and re.search(rf"(?i)(?<![a-z]){re.escape(b)}(?![a-z])", title[:60]):
+            m = re.search(rf"(?i)(?<![a-z]){re.escape(b)}(?![a-z])", title)
+            # the listing's brand usually opens the title ("POLO RALPH LAUREN ..."): take all of it for the filter
+            pre = title[:m.start()]
+            brand = title[:m.end()].strip() if 0 < m.start() <= 12 and not re.search(r"[,|:']|\b(men|women|boys?|girls?|kids?|unisex|the|new)\b", pre, re.I) else m.group(0)
+            break
+    if not brand:
+        return ""
+    if brand.isupper() and len(brand) > 4 or brand.islower():
+        brand = brand.title()
+    low = title.lower().replace(brand.lower(), " ")
+    typ = next(((en, he) for rx, en, he in BRAND_TYPES if re.search(rx, low)), None)
+    g = "men's" if re.search(r"\bmen'?s?\b|\bmens\b", low) and not re.search(r"\bwomen", low) else \
+        "women's" if re.search(r"\bwomen'?s?\b|\bwomens\b", low) else "kids" if re.search(r"\b(boys?|girls?|kids?|toddler)\b", low) else ""
+    q = " ".join(x for x in (brand, g, typ[0] if typ else "") if x)
+    from urllib.parse import quote_plus
+    url = f"{BASE}/s?k={quote_plus(q)}&rh=p_89%3A{quote_plus(brand)}" + (f"&tag={AMAZON_TAG}" if AMAZON_TAG else "")
+    label = f"לכל {typ[1]} של {brand}" if typ else f"לכל המוצרים של {brand}"
+    return f'{RLM}🛍️ <a href="{esc(url)}">{esc(label)}</a>'
+
 def caption_short(item, title, title_he_name, desc_he):
     """Hebrew only, ~6 lines so the whole post fits under the photo (Matt, Nov 26). English stays on the website."""
     L = CONFIG["labels"]["he"]
@@ -541,6 +582,10 @@ def caption_short(item, title, title_he_name, desc_he):
             lines.append(f"{RLM}{esc(item[k])}")
     url = item.get("link") or product_link(item["asin"])
     lines.append(f'{RLM}👉 <a href="{esc(url)}">{"לקנייה ב-KSP" if ksp else "לקנייה באליאקספרס" if ali else "לקנייה באמזון"}</a>')
+    if CONFIG.get("brand_links", True):
+        bl = brand_link(item)
+        if bl:
+            lines.append(bl)
     return "\n".join(lines)
 
 
