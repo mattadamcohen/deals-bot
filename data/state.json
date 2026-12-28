@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 43
+  "2026-12-28": 44
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -287,6 +287,7 @@
   "B08RLRVXRN": "2026-12-23T08:18:34.276675+00:00",
   "B08VNJMFBB": "2026-12-17T05:01:52.025129+00:00",
   "B096WSYDZM": "2026-12-12T08:16:42.155106+00:00",
+  "B099PVP2SH": "2026-12-28T20:46:07.421069+00:00",
   "B09B165ZPS": "2026-12-12T16:07:04.226285+00:00",
   "B09KMS8WDH": "2026-12-22T07:47:08.926702+00:00",
   "B09QT4DRMB": "2026-12-21T13:31:22.319386+00:00",
@@ -936,6 +937,7 @@
   "fiberglass cloth aluminum foil": "2026-12-21T06:16:31.483762+00:00",
   "fidget pad retro classic": "2026-12-08T05:48:08.468008+00:00",
   "fifine dynamic rgb gaming": "2026-12-10T19:01:33.346494+00:00",
+  "findway ski goggles otg": "2026-12-28T20:46:07.421075+00:00",
   "finish power all in": "2026-11-29T19:45:57.969102+00:00",
   "flannel jacket fleece lined": "2026-12-19T19:31:12.462367+00:00",
   "flextail x vollyc nano": "2026-12-15T17:46:02.030431+00:00",
@@ -3156,7 +3158,7 @@
  "last_group_at": "2026-12-28T17:04:19.244807+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-28T18:05:41.135607+00:00",
- "last_post_at": "2026-12-28T20:31:34.294982+00:00",
+ "last_post_at": "2026-12-28T20:46:07.420795+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4286,17 +4288,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-28T20:00:00+00:00",
-   "id": "B0FR4MGJWV",
-   "not_before": "2026-12-28T20:00:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1228c-B0FR4MGJWV",
-   "store": "amazon",
-   "url": "https://link.amazon/B07TNL67t"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T20:30:00+00:00",
    "id": "B0B2X6PTLT",
    "not_before": "2026-12-28T20:30:00+00:00",
@@ -5001,6 +4992,7 @@
   "B0FQD2QR4M": "2026-12-09T20:16:36.827651+00:00",
   "B0FR1G7446": "2026-12-15T12:31:23.431612+00:00",
   "B0FR47VYKH": "2026-11-26T12:45:48.386973+00:00",
+  "B0FR4MGJWV": "2026-12-28T20:46:07.382158+00:00",
   "B0FR944FFS": "2026-12-20T17:34:23.492233+00:00",
   "B0FT393H2J": "2026-12-13T19:30:52.238248+00:00",
   "B0FT97LG92": "2026-12-28T08:01:33.690089+00:00",
@@ -6069,17 +6061,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "car",
   "fashion",
   "fashion",
   "fashion",
   "fashion",
   "other",
   "fashion",
-  "kitchen"
+  "kitchen",
+  "other"
  ],
  "recent_titles": [
-  "Tub Works\u00ae Smooth\u2122 Bath Crayons Bath Toy, 12 Pack | Nontoxic, Washable Bath Crayons for Toddlers & Kids | Unique Formula Draws Smoothly & Vividly on Wet & Dry Tub Walls | Hexagon Grip Bathtub Crayons",
   "Nike Men's Nike Flex Control TR4 Athletic Shoe, Black/White-Dark Smoke Grey-Smoke Grey, 12 Regular US",
   "Automatic Liquid/Foma Soap Dispenser, Touchless Electric Dispenser, USB Rechargeable with Infrared Sensor for Bathroom,Kitchen",
   "BAMBOO COOL Ultra Soft Mens Underwear Boxer Briefs Multi-pack",
@@ -6090,7 +6081,8 @@
   "Jousen Men's Casual Dress Shoes Retro Oxfords Business Comfort Formal Shoes",
   "Mo Cuishle Valentines Day Gifts for Him, Shiatsu Heat Back & Neck Massager",
   "CUSHIONAIRE Hip 100% Genuine Leather Suede Cozy Ankle Boots for Women",
-  "Veken 34oz French Press Coffee Maker, No Plastic Touching Cafe,1 L Cafetera"
+  "Veken 34oz French Press Coffee Maker, No Plastic Touching Cafe,1 L Cafetera",
+  "findway Ski Goggles OTG - Over Glasses Snow/Snowboard Goggles for Men, Women & Youth - 100% UV Protection"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6549,7 +6541,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 7,
+ "since_ali": 8,
  "tg_offset": 260137236,
  "user_msgs": [
   {
