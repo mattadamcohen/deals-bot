@@ -8,6 +8,7 @@
   "car vacuum cleaner": "2026-12-27T05:01:12.471040+00:00",
   "carry on backpack": "2026-12-28T11:31:02.553791+00:00",
   "cat toys": "2026-12-26T06:46:27.570139+00:00",
+  "door draft stopper": "2026-12-28T12:16:46.747613+00:00",
   "espresso accessories": "2026-12-27T06:01:08.978154+00:00",
   "external ssd": "2026-12-25T17:15:58.426727+00:00",
   "fidget toy": "2026-12-27T12:35:00.073274+00:00",
@@ -244,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 19
+  "2026-12-28": 20
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1138,6 +1139,7 @@
   "luxe color changing foundation": "2026-11-30T12:05:04.311102+00:00",
   "luxury men long-sleeved knitted": "2026-12-24T13:31:04.413111+00:00",
   "luxury passport cover luggage": "2026-12-22T11:15:52.046818+00:00",
+  "m door draft stopper": "2026-12-28T12:17:50.964392+00:00",
   "m led fairy string": "2026-11-28T19:00:56.429181+00:00",
   "m self-adhesive pants hem": "2026-12-25T10:01:17.047645+00:00",
   "machina": "2026-12-02T16:15:55.093721+00:00",
@@ -3117,7 +3119,7 @@
  "last_group_at": "2026-12-28T10:04:08.831127+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T12:01:25.778006+00:00",
+ "last_post_at": "2026-12-28T12:17:50.964205+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4336,14 +4338,6 @@
    "sid": "focus-brand-fashion-2026-12-28-14",
    "store": "amazon_focus",
    "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "coupon",
-   "over_cap_ok": true,
-   "sid": "coupon-deal-2026-12-28-14",
-   "store": "ali_coupon",
-   "url": "coupon"
   }
  ],
  "posted": {
@@ -5590,6 +5584,7 @@
   "ali-1005010553087851": "2026-12-14T06:01:04.555458+00:00",
   "ali-1005010572691726": "2026-12-13T06:31:15.766878+00:00",
   "ali-1005010572711731": "2026-11-16T05:01:11.714905+00:00",
+  "ali-1005010572745453": "2026-12-28T12:17:50.906692+00:00",
   "ali-1005010572746398": "2026-11-25T07:00:58.066085+00:00",
   "ali-1005010572803448": "2026-12-16T06:31:09.925011+00:00",
   "ali-1005010576061785": "2026-12-10T19:46:00.801828+00:00",
@@ -5931,9 +5926,9 @@
  "proven_reset": "2026-12-25a",
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/carry on backpack",
-  "pick"
+  "pick",
+  "aliexpress/door draft stopper"
  ],
  "recent_groups": [
   "fashion",
@@ -5944,17 +5939,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "home",
   "sport",
   "fashion",
   "tech",
   "other",
   "other",
   "fashion",
-  "kids"
+  "kids",
+  "home"
  ],
  "recent_titles": [
-  "POLO RALPH LAUREN Men's T-Shirt, 3-Pack, Classic Men's Cotton Crewneck Shirts, Moisture-Wicking, (Long, Big & Tall)",
   "Bedsure Cloud Bubble Soft Cozy White Throw Valentines Blanket Gifts 50\"\u00d760\"",
   "Nautica Men's Casual Lace-Up Sneakers, Stylish Oxford Walking Shoes - Lightweight, Comfortable, Versatile Everyday Footwear",
   "UGREEN 55W Power Bank 10000mAh Type C Cable Portable Fast Charging PowerBank for Redmi Note Xiaomi Mi 14 13 12 Portable Battery",
@@ -5965,7 +5959,8 @@
   "Samsung 256GB EVO Plus Class 10 UHS-I microSDXC U3 with Adapter (MB-MC256GA)",
   "Tommy Hilfiger Men's Long Sleeve Casual Polo Shirts in Regular Fit with Liquid Cotton",
   "BANGE Lightweight 15.6 inch Laptop Backpack Waterproof USB Charge Port Multifunctional Travel Hiking School Bag Mochila for Men",
-  "Boba Bliss Pre-Wrapped Baby Wrap Carrier, Newborn Sling, Gray"
+  "Boba Bliss Pre-Wrapped Baby Wrap Carrier, Newborn Sling, Gray",
+  "1/2M Door Draft Stopper Door Sweep for Bottom of Door Weather Stripping Door Bottom Seal Blocker Air Noise Under Door Gap Filler"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6397,7 +6392,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137222,
  "user_msgs": [
   {
