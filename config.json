@@ -7084,6 +7084,28 @@
       "not_before": "2026-12-28T18:50:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-1228h-B0CRC73JTS"
+    },
+    {
+      "store": "amazon",
+      "id": "B08Z383N5X",
+      "url": "https://link.amazon/B0fRYCgcm",
+      "require": [],
+      "alt": [],
+      "at": "2026-12-28T19:15:00+00:00",
+      "not_before": "2026-12-28T19:15:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1228i-B08Z383N5X"
+    },
+    {
+      "store": "amazon",
+      "id": "B09P1GB319",
+      "url": "https://link.amazon/B0dw8m43F",
+      "require": [],
+      "alt": [],
+      "at": "2026-12-28T19:40:00+00:00",
+      "not_before": "2026-12-28T19:40:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1228i-B09P1GB319"
     }
   ],
   "giftbox_alternate": true,
