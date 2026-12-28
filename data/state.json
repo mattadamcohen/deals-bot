@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 35
+  "2026-12-28": 36
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -443,6 +443,7 @@
   "B0FLXJWM5Z": "2026-12-06T13:15:54.242993+00:00",
   "B0FM8STS73": "2026-12-17T20:17:07.796698+00:00",
   "B0FPMN9D69": "2026-12-21T06:49:48.300527+00:00",
+  "B0FQQS79ZH": "2026-12-28T18:31:31.073895+00:00",
   "B0FST5STCY": "2026-12-28T13:31:15.591050+00:00",
   "B0FTWWW2DK": "2026-12-16T17:46:12.814567+00:00",
   "B0FY3SNNXH": "2026-12-16T10:31:00.531614+00:00",
@@ -1489,6 +1490,7 @@
   "tiartisan outdoor titanium lightweight": "2026-12-25T14:46:55.014835+00:00",
   "tic-tac-toe bolt game": "2026-12-16T05:24:46.104141+00:00",
   "tier sliding pull out": "2026-12-16T15:31:32.733255+00:00",
+  "timex expedition camper watch": "2026-12-28T18:31:31.073902+00:00",
   "tom s of maine": "2026-12-06T12:15:56.138205+00:00",
   "tommy hilfiger active soft": "2026-12-22T13:17:57.583121+00:00",
   "tommy hilfiger cable knit": "2026-12-23T05:01:44.321673+00:00",
@@ -3133,7 +3135,7 @@
  "last_group_at": "2026-12-28T17:04:19.244807+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-28T18:05:41.135607+00:00",
- "last_post_at": "2026-12-28T18:06:50.770253+00:00",
+ "last_post_at": "2026-12-28T18:31:31.073521+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4262,17 +4264,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-28T16:30:00+00:00",
-   "id": "B000SZNSVA",
-   "not_before": "2026-12-28T16:30:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1228b-B000SZNSVA",
-   "store": "amazon",
-   "url": "https://link.amazon/B04iVITDf"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T17:00:00+00:00",
    "id": "B0HH96Y4WD",
    "not_before": "2026-12-28T17:00:00+00:00",
@@ -4470,6 +4461,28 @@
    "sid": "focus-brand-tech-2026-12-28-20",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-28T19:15:00+00:00",
+   "id": "B08Z383N5X",
+   "not_before": "2026-12-28T19:15:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1228i-B08Z383N5X",
+   "store": "amazon",
+   "url": "https://link.amazon/B0fRYCgcm"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-28T19:40:00+00:00",
+   "id": "B09P1GB319",
+   "not_before": "2026-12-28T19:40:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1228i-B09P1GB319",
+   "store": "amazon",
+   "url": "https://link.amazon/B0dw8m43F"
   }
  ],
  "posted": {
@@ -4481,6 +4494,7 @@
   "B000K71QJW": "2026-12-28T14:46:19.122498+00:00",
   "B000N8TJNS": "2026-12-14T12:16:44.260341+00:00",
   "B000OR2RNM": "2026-11-15T06:33:10.959018+00:00",
+  "B000SZNSVA": "2026-12-28T18:31:31.031815+00:00",
   "B000W8WVUW": "2026-12-27T12:18:03.192100+00:00",
   "B0018QS4B2": "2026-12-20T10:18:58.224972+00:00",
   "B0018QTTG6": "2026-12-09T07:16:10.381759+00:00",
@@ -6077,8 +6091,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/dash cam"
+  "aliexpress/dash cam",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -6089,17 +6103,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "other",
   "kids",
   "other",
   "tech",
   "other",
-  "car"
+  "car",
+  "fashion"
  ],
  "recent_titles": [
-  "Frameo Digital Picture Frame, 10.1\" WiFi Photo Frame Electronic, 32GB",
   "UGG Adalee Throw Blanket for Sofa, Faux Fur Blanket, 50\" x 70\", Seal Grey",
   "Rockport Men's Garett Plain Toe",
   "8/11/13/16 Inch LCD Drawing Tablet Writing Board Kids Doodle Painting Handwriting Pad Toy for 3 4 5 6 7 8 Years Girls Boys Gifts",
@@ -6110,7 +6123,8 @@
   "Nike Men's Nike Flex Control TR4 Athletic Shoe, Black/White-Dark Smoke Grey-Smoke Grey, 12 Regular US",
   "Automatic Liquid/Foma Soap Dispenser, Touchless Electric Dispenser, USB Rechargeable with Infrared Sensor for Bathroom,Kitchen",
   "BAMBOO COOL Ultra Soft Mens Underwear Boxer Briefs Multi-pack",
-  "Biwin MS100 128GB Micro SDXC Card UHS-I A1 V30 U3 Class 10 MicroSD Memory Card Up to 100MB/s for Smartphones Cameras&Dash Cam"
+  "Biwin MS100 128GB Micro SDXC Card UHS-I A1 V30 U3 Class 10 MicroSD Memory Card Up to 100MB/s for Smartphones Cameras&Dash Cam",
+  "Timex Men's Expedition Camper 39mm Watch"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6482,6 +6496,8 @@
   "pick-1228g-1005013601786253",
   "pick-1228h-1005010576787767",
   "pick-1228h-B0CRC73JTS",
+  "pick-1228i-B08Z383N5X",
+  "pick-1228i-B09P1GB319",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -6567,7 +6583,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137230,
  "user_msgs": [
   {
