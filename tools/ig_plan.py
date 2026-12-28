@@ -560,9 +560,10 @@ def stories_due(st):
     posts = json.loads((REPO / "data/posts.json").read_text())
     site = {p["id"]: p for p in pool(3)}
     cands = []
+    recent = {i for k, v in st.get("stories", {}).items() if k >= (t - timedelta(days=3)).date().isoformat() for i in v}
     for p in posts:
         pid = p.get("asin")
-        if pid in done or pid not in site or re.search(r"(?i)-style|style ", site[pid].get("title_en") or "") or (p.get("posted_at", "") < (datetime.now(timezone.utc) - timedelta(hours=30)).isoformat()):
+        if pid in done or pid in recent or pid not in site or re.search(r"(?i)-style|style ", site[pid].get("title_en") or "") or (p.get("posted_at", "") < (datetime.now(timezone.utc) - timedelta(hours=30)).isoformat()):
             continue
         cands.append(site[pid])
     cands.sort(key=score, reverse=True)
