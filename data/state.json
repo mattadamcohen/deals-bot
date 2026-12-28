@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 30
+  "2026-12-28": 31
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -639,6 +639,7 @@
   "anti fly mosquito net": "2026-12-21T11:15:56.430621+00:00",
   "apexshift winter jacket warm": "2026-12-19T08:31:03.505061+00:00",
   "ariel": "2026-12-10T13:45:53.556036+00:00",
+  "artistro colors watercolor paint": "2026-12-28T16:31:06.927250+00:00",
   "asics gel-contend running shoes": "2026-12-12T17:19:00.277648+00:00",
   "asics unisex hypersprint track": "2026-12-15T10:19:26.172785+00:00",
   "asometech w gan usb": "2026-12-02T16:30:54.471360+00:00",
@@ -1317,11 +1318,13 @@
   "portable lint remover pet": "2026-12-20T17:09:21.472322+00:00",
   "portable monitor hdmi-compatible laptop": "2026-11-30T05:46:04.509792+00:00",
   "portable pet hair remover": "2026-12-25T13:16:46.955211+00:00",
+  "posca pc- m water-based": "2026-12-28T16:31:06.832242+00:00",
   "potdemiel fun series marshmallow": "2026-12-11T09:45:49.012381+00:00",
   "power extension cable for": "2026-12-19T17:18:50.301418+00:00",
   "powerful led sensor headlamp": "2026-12-13T14:17:08.374937+00:00",
   "powerful outdoor solar led": "2026-12-14T11:31:06.270122+00:00",
   "prettygarden fall oversized holiday": "2026-12-08T09:35:03.707036+00:00",
+  "prina drawing set sketching": "2026-12-28T16:31:07.009341+00:00",
   "print hooded sweatshirts suit": "2026-12-26T10:15:59.743672+00:00",
   "pritom tablet for android": "2026-12-17T08:15:58.928539+00:00",
   "professional puzzle roll mat": "2026-12-21T16:20:07.451102+00:00",
@@ -3139,7 +3142,7 @@
  "last_group_at": "2026-12-28T10:04:08.831127+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T16:16:47.698092+00:00",
+ "last_post_at": "2026-12-28T16:31:07.009351+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3158,7 +3161,8 @@
   "mgroup-1215-sale-home",
   "mgroup-1216-brunomarc",
   "mgroup-1216-watches",
-  "mgroup-1217-menskin"
+  "mgroup-1217-menskin",
+  "mgroup-1228-art"
  ],
  "member_log": {
   "2026-12-05": {
@@ -4462,6 +4466,39 @@
    "sid": "pick-1228d-1005008997061220",
    "store": "aliexpress",
    "url": "https://s.click.aliexpress.com/e/_c2RoL1vI"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-28T19:15:00+00:00",
+   "id": "B0H5WDN3N9",
+   "not_before": "2026-12-28T19:15:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1228e-B0H5WDN3N9",
+   "store": "amazon",
+   "url": "https://link.amazon/B01gFIEyE"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-28T20:15:00+00:00",
+   "id": "B0HBPXKH9J",
+   "not_before": "2026-12-28T20:15:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1228e-B0HBPXKH9J",
+   "store": "amazon",
+   "url": "https://link.amazon/B0gVDwGMb"
+  },
+  {
+   "alt": [],
+   "at": "2026-12-28T17:15:00+00:00",
+   "id": "B0HM29M6D5",
+   "not_before": "2026-12-28T17:15:00+00:00",
+   "over_cap_ok": true,
+   "require": [],
+   "sid": "pick-1228f-B0HM29M6D5",
+   "store": "amazon",
+   "url": "https://link.amazon/B02Astgi4"
   }
  ],
  "posted": {
@@ -4476,6 +4513,7 @@
   "B000W8WVUW": "2026-12-27T12:18:03.192100+00:00",
   "B0018QS4B2": "2026-12-20T10:18:58.224972+00:00",
   "B0018QTTG6": "2026-12-09T07:16:10.381759+00:00",
+  "B001VB4T86": "2026-12-28T16:31:06.746147+00:00",
   "B002AFSPT6": "2026-12-22T12:16:23.433541+00:00",
   "B002G9UD96": "2026-12-12T05:01:52.396406+00:00",
   "B002GHC19I": "2026-12-18T18:01:36.758043+00:00",
@@ -4663,6 +4701,7 @@
   "B0914WV1X9": "2026-12-17T07:02:07.647158+00:00",
   "B091BGMKYS": "2026-12-11T10:04:09.813044+00:00",
   "B091Z6JNX4": "2026-12-13T17:18:41.455220+00:00",
+  "B092Z1PYCD": "2026-12-28T16:31:06.927259+00:00",
   "B093HBBMPT": "2026-11-25T15:30:57.638656+00:00",
   "B093QHHV2C": "2026-12-13T08:46:21.435606+00:00",
   "B093QHVM8N": "2026-12-19T20:46:18.389765+00:00",
@@ -5122,6 +5161,7 @@
   "B0GZWZH2L8": "2026-11-23T06:00:58.822817+00:00",
   "B0GZX9VZTZ": "2026-12-02T07:16:41.780017+00:00",
   "B0GZY7P1HC": "2026-12-14T10:31:22.145392+00:00",
+  "B0GZY7XXZ9": "2026-12-28T16:31:06.832251+00:00",
   "B0GZYMJTJH": "2026-11-20T16:34:31.134246+00:00",
   "B0H1PPZSF3": "2026-12-07T06:01:08.077339+00:00",
   "B0H269JK8B": "2026-12-03T07:15:54.577740+00:00",
@@ -6459,6 +6499,9 @@
   "pick-1228d-1005008742678061",
   "pick-1228d-1005008997061220",
   "pick-1228d-1005009111085465",
+  "pick-1228e-B0H5WDN3N9",
+  "pick-1228e-B0HBPXKH9J",
+  "pick-1228f-B0HM29M6D5",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
