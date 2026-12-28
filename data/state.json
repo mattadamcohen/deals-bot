@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 42
+  "2026-12-28": 43
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -546,6 +546,7 @@
   "B0H8NJVLC5": "2026-12-06T10:28:28.213903+00:00",
   "B0H9B75K9B": "2026-11-30T05:04:35.777876+00:00",
   "B0H9NKZGB7": "2026-12-17T19:06:56.507279+00:00",
+  "B0H9QH5WRX": "2026-12-28T20:31:34.295262+00:00",
   "B0H9V5XVRN": "2026-12-06T06:39:06.530267+00:00",
   "B0H9X49XZB": "2026-12-08T13:46:01.692157+00:00",
   "B0HBCXLXTY": "2026-12-19T09:31:08.713116+00:00",
@@ -1580,6 +1581,7 @@
   "v-neck knit cardigan sweater": "2026-12-23T15:01:58.488142+00:00",
   "vacuum cleaner toy electric": "2026-12-02T13:46:28.574302+00:00",
   "vacuum seal bags for": "2026-12-08T13:46:01.692163+00:00",
+  "veken french press coffee": "2026-12-28T20:31:34.295267+00:00",
   "vention ccc w mah": "2026-12-18T20:31:48.481043+00:00",
   "vention mah w pd": "2026-12-03T19:16:24.573100+00:00",
   "viahome": "2026-12-11T15:30:56.980369+00:00",
@@ -3133,7 +3135,8 @@
   "1506009578",
   "8568066476",
   "778111045",
-  "6432918889"
+  "6432918889",
+  "1041044771"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -3153,7 +3156,7 @@
  "last_group_at": "2026-12-28T17:04:19.244807+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-28T18:05:41.135607+00:00",
- "last_post_at": "2026-12-28T20:16:22.212712+00:00",
+ "last_post_at": "2026-12-28T20:31:34.294982+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3270,8 +3273,8 @@
    "left": 3
   },
   "2026-12-28": {
-   "joined": 13,
-   "left": 1
+   "joined": 14,
+   "left": 2
   }
  },
  "next_category": 12,
@@ -4283,17 +4286,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-28T19:30:00+00:00",
-   "id": "B0HG9SWRK6",
-   "not_before": "2026-12-28T19:30:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1228c-B0HG9SWRK6",
-   "store": "amazon",
-   "url": "https://link.amazon/B0fbGx54F"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T20:00:00+00:00",
    "id": "B0FR4MGJWV",
    "not_before": "2026-12-28T20:00:00+00:00",
@@ -5162,6 +5154,7 @@
   "B0HDYQXT81": "2026-11-23T08:15:54.267868+00:00",
   "B0HFNT3CV4": "2026-12-19T15:31:14.675649+00:00",
   "B0HG3RVZLW": "2026-11-20T18:01:21.562275+00:00",
+  "B0HG9SWRK6": "2026-12-28T20:31:34.240921+00:00",
   "B0HH32TJ9C": "2026-12-15T06:46:14.154972+00:00",
   "B0HH96Y4WD": "2026-12-28T18:46:46.976149+00:00",
   "B0HHBXZHNR": "2026-12-15T17:01:09.916004+00:00",
@@ -6076,17 +6069,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "other",
   "car",
   "fashion",
   "fashion",
   "fashion",
   "fashion",
   "other",
-  "fashion"
+  "fashion",
+  "kitchen"
  ],
  "recent_titles": [
-  "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count)",
   "Tub Works\u00ae Smooth\u2122 Bath Crayons Bath Toy, 12 Pack | Nontoxic, Washable Bath Crayons for Toddlers & Kids | Unique Formula Draws Smoothly & Vividly on Wet & Dry Tub Walls | Hexagon Grip Bathtub Crayons",
   "Nike Men's Nike Flex Control TR4 Athletic Shoe, Black/White-Dark Smoke Grey-Smoke Grey, 12 Regular US",
   "Automatic Liquid/Foma Soap Dispenser, Touchless Electric Dispenser, USB Rechargeable with Infrared Sensor for Bathroom,Kitchen",
@@ -6097,7 +6089,8 @@
   "Under Armour Men's Charged Assert 10 Shoes",
   "Jousen Men's Casual Dress Shoes Retro Oxfords Business Comfort Formal Shoes",
   "Mo Cuishle Valentines Day Gifts for Him, Shiatsu Heat Back & Neck Massager",
-  "CUSHIONAIRE Hip 100% Genuine Leather Suede Cozy Ankle Boots for Women"
+  "CUSHIONAIRE Hip 100% Genuine Leather Suede Cozy Ankle Boots for Women",
+  "Veken 34oz French Press Coffee Maker, No Plastic Touching Cafe,1 L Cafetera"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6556,8 +6549,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 6,
- "tg_offset": 260137234,
+ "since_ali": 7,
+ "tg_offset": 260137236,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
