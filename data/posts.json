@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B08HVJQ2YP",
-  "title": "Bedsure Pillows Queen Size Set of 2, Bed Pillows for Sleeping",
-  "title_he": "כריות מיטה קווין סייז סט של 2, כריות מיטה לשינה",
-  "price": "$39.99",
-  "was": "",
-  "discount": "",
-  "rating": "4.3",
-  "reviews": "17,655",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3520,
-  "image": "https://m.media-amazon.com/images/I/71UR6SnrvoL._AC_SL1500_.jpg",
-  "variant": 468,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3520,
-   3521
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/5349df2f-ae39-4b50-9590-7186c986dd70/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-27T15:46:46.922208+00:00"
- },
- {
   "asin": "B0GQBH9K8M",
   "title": "Acer 2‑Pack Kids Headphones for School, 3.5mm Jack, w/Mic HK03‑2P",
   "title_he": "אוזניות Acer 2-Pack Kids לבית הספר, שקע 3.5 מ\"מ, עם מיקרופון HK03-2P",
@@ -1168,5 +1138,35 @@
   "category_en": "Travel",
   "category_he": "טיולים ונסיעות",
   "posted_at": "2026-12-28T11:31:06.112303+00:00"
+ },
+ {
+  "asin": "B0BWSMDNSM",
+  "title": "Boba Bliss Pre-Wrapped Baby Wrap Carrier, Newborn Sling, Gray",
+  "title_he": "מנשא לתינוק עטוף מראש בובה בליס, מנשא ניובורן, אפור",
+  "price": "$69.99",
+  "was": "",
+  "discount": "",
+  "rating": "4.4",
+  "reviews": "2,274",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3582,
+  "image": "https://m.media-amazon.com/images/I/71xszdE2yJL._SL1500_.jpg",
+  "variant": 311,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3582,
+   3583
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/e1532bc7-e6bb-4446-8961-00c935406ac1/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-28T12:01:25.775835+00:00"
  }
 ]
