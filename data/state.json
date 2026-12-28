@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 4
+  "2026-12-28": 5
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -567,6 +567,7 @@
   "B0HN5V84F1": "2026-12-07T07:15:56.671938+00:00",
   "B0HNT61H5S": "2026-11-30T09:32:07.206578+00:00",
   "B0HNTMM1FZ": "2026-12-21T17:46:36.447123+00:00",
+  "B0HP9SL3XQ": "2026-12-28T06:16:41.264869+00:00",
   "B0HQ78T5PC": "2026-12-21T16:46:52.868034+00:00",
   "B0HQ7FPZ5Z": "2026-12-08T20:31:56.301528+00:00",
   "B0HQ7ZPHR7": "2026-11-29T10:01:03.483721+00:00",
@@ -1297,6 +1298,7 @@
   "projection flashlight early education": "2026-12-25T15:46:13.963624+00:00",
   "projector flashlight for cards": "2026-12-10T13:02:06.961230+00:00",
   "pudolla softshell jacket hooded": "2026-12-17T14:31:02.434197+00:00",
+  "puffer jacket men winter": "2026-12-28T06:16:41.264874+00:00",
   "puffit long puffer jacket": "2026-12-19T06:31:09.869669+00:00",
   "pull out kitchen faucet": "2026-12-19T11:31:43.632808+00:00",
   "puma carina shoes": "2026-12-14T13:46:20.758023+00:00",
@@ -3094,7 +3096,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T06:01:38.843228+00:00",
+ "last_post_at": "2026-12-28T06:16:41.264552+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4364,17 +4366,6 @@
   },
   {
    "alt": [],
-   "at": "2026-12-27T19:15:00+00:00",
-   "id": "B0FJ1RB1D9",
-   "not_before": "2026-12-27T19:15:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227c-B0FJ1RB1D9",
-   "store": "amazon",
-   "url": "https://link.amazon/B0bo8oxjG"
-  },
-  {
-   "alt": [],
    "at": "2026-12-27T19:45:00+00:00",
    "id": "B07GBV9RF9",
    "not_before": "2026-12-27T19:45:00+00:00",
@@ -4958,6 +4949,7 @@
   "B0FG7RQXJ9": "2026-11-22T10:49:02.968469+00:00",
   "B0FH655984": "2026-11-23T09:34:52.064238+00:00",
   "B0FH6HYPL7": "2026-12-15T09:16:20.138592+00:00",
+  "B0FJ1RB1D9": "2026-12-28T06:16:41.223428+00:00",
   "B0FJN3BTPV": "2026-11-15T08:02:32.986884+00:00",
   "B0FK124QCT": "2026-12-11T05:21:03.612595+00:00",
   "B0FK1C3GDW": "2026-11-25T14:04:48.714844+00:00",
@@ -6025,16 +6017,15 @@
  ],
  "recent_themes": [
   "fashion",
-  "fashion",
   "home",
   "tech",
   "fashion",
   "kids",
   "home",
-  "tech"
+  "tech",
+  "fashion"
  ],
  "recent_titles": [
-  "BAMBOO COOL Men's Cooling Underwear Ultra Soft Breathable Boxer Briefs Pack",
   "Hiena 212 Professional Hair Cutter Mans Hair Clipper Set Metal Electric Cordless Hair Trimmer for Barber LCD Display Hair Cutt",
   "Mack\u2019s Ultra Soft Foam Earplugs, 100 Pair - 33dB Highest NRR | Made in USA",
   "New Balance Women's Fresh Foam Arishi V4",
@@ -6045,7 +6036,8 @@
   "GRACE KARIN 100% Merino Wool Sweater Women Crewneck Loose Fit Fall Sweaters",
   "Reebok 2 Pack Boys Fleece Zip Up Hoodie Jacket Kids Sweatshirt Teen Youth",
   "Uwant Y100 Carpet Spot Upholstery Cleaner Machine 600W 18kPa Dual Tank",
-  "LISEN Retractable Car Charger, 84W Car Charger USB C Fast Charge, 4 in 1"
+  "LISEN Retractable Car Charger, 84W Car Charger USB C Fast Charge, 4 in 1",
+  "Puffer Jacket Men Winter Coat Lightweight Warm Casual Jackets with Hood"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6477,7 +6469,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 10,
+ "since_ali": 11,
  "tg_offset": 260137221,
  "user_msgs": [
   {

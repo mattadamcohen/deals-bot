@@ -1,37 +1,5 @@
 [
  {
-  "asin": "B0FB3TM9G4",
-  "title": "OTOTO Mini Vino, Mini 2-in-1 Wine Bottle Opener and Corkscrew",
-  "title_he": "🦇 פותחן יין מיני בצורת עטלף",
-  "price": "$29.95",
-  "was": "",
-  "discount": "",
-  "rating": "4.6",
-  "reviews": "7,686",
-  "rank": "",
-  "source": "campaign",
-  "message_id": 3497,
-  "image": "https://m.media-amazon.com/images/I/71+MFm+qiBL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0FB3TM9G4?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.DSPBEWZTSNUJ&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.DSPBEWZTSNUJ_1797148453892",
-  "sold": "",
-  "album_ids": [
-   3498,
-   3499,
-   3500,
-   3501
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "",
-  "category_en": "",
-  "category_he": "",
-  "posted_at": "2026-12-27T12:10:46.517506+00:00"
- },
- {
   "asin": "B0DPQF5HD9",
   "title": "OTOTO Aqua the Crab Silicone Utensil Rest - Silicone Spoon Rest for Stove Top - BPA-Free, Heat-Resistant Kitchen and Grill Utensil Holder - Non-Slip Spoon Holder Stove Organizer and Steam Releaser",
   "title_he": "🥑 מעמד אבוקדו לכף הבישול",
@@ -1174,5 +1142,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-28T06:01:38.841643+00:00"
+ },
+ {
+  "asin": "B0FJ1RB1D9",
+  "title": "Puffer Jacket Men Winter Coat Lightweight Warm Casual Jackets with Hood",
+  "title_he": "מעיל פופר גברים מעיל חורף קל משקל חם קז'ואל מעילים עם קפוצ'ון",
+  "price": "$33.32",
+  "was": "",
+  "discount": "",
+  "rating": "4.4",
+  "reviews": "132",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3558,
+  "image": "https://m.media-amazon.com/images/I/71Md8KV2ECL._AC_SL1500_.jpg",
+  "variant": 445,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3558,
+   3559
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/74bf45f5-2f23-4c7b-9cf8-a56fad0e91fa/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-28T06:16:41.262948+00:00"
  }
 ]
