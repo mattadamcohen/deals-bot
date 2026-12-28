@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T17:26:17.580455+00:00",
+ "generated_at": "2026-12-28T19:04:45.354885+00:00",
  "telegram": {
-  "subscribers": 719,
+  "subscribers": 721,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -113,7 +113,7 @@
    },
    {
     "date": "2026-12-28",
-    "subs": 719
+    "subs": 721
    }
   ],
   "giveaway_entries": 12,
@@ -147,7 +147,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1552,
+  "total": 1558,
   "by_day": [
    [
     "2026-11-14",
@@ -327,23 +327,23 @@
    ],
    [
     "2026-12-28",
-    38
+    44
    ]
   ],
   "by_store": {
-   "amazon": 724,
-   "aliexpress": 789,
+   "amazon": 728,
+   "aliexpress": 791,
    "ksp": 39
   },
   "by_theme": {
-   "tech": 330,
-   "fashion": 315,
-   "other": 271,
+   "tech": 331,
+   "fashion": 318,
+   "other": 272,
    "home": 217,
    "kids": 181,
    "kitchen": 104,
+   "car": 47,
    "sport": 47,
-   "car": 46,
    "beauty": 41
   },
   "ships_from_israel": 18,
@@ -354,15 +354,15 @@
   "posts": 186
  },
  "aliexpress": {
-  "items": 152,
-  "sales": 1375.59,
-  "commission": 81.03,
+  "items": 153,
+  "sales": 1422.72,
+  "commission": 84.32,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 50,
    "Invalid": 2,
-   "Payment Completed": 102
+   "Payment Completed": 103
   },
   "by_day": [
    [
@@ -535,9 +535,9 @@
    ],
    [
     "2026-12-28",
-    9,
-    77.84,
-    5.13
+    10,
+    124.97,
+    8.42
    ]
   ],
   "orders": [
@@ -1555,6 +1555,13 @@
     "sale": 13.36,
     "commission": 0.93,
     "title": "1:16 Scale Remote Control Monster Truck High Speeds 20KM/H O"
+   },
+   {
+    "date": "2026-12-28",
+    "status": "Payment Completed",
+    "sale": 47.13,
+    "commission": 3.29,
+    "title": "Wireless Peak Car Jump Starter, Portable Emergency Booster &"
    },
    {
     "date": "2026-12-28",
