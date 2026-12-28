@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B08HCBMSTP",
-  "title": "Edifier R33BT Active Bluetooth Computer Speakers - 2.0 Bookshelf Speaker - Powered Studio Monitor, Black - Pair",
-  "title_he": "Edifier R33BT Active Bluetooth רמקולים למחשב",
-  "price": "$69.98",
-  "was": "",
-  "discount": "30%",
-  "rating": "4.3",
-  "reviews": "594",
-  "rank": 0,
-  "source": "group",
-  "message_id": 3527,
-  "image": "https://m.media-amazon.com/images/I/61bhjKHyZxL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B08HCBMSTP?tag=israelideals-20",
-  "sold": "",
-  "album_ids": [
-   3527,
-   3528,
-   3529
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/8fba3060-228d-46fc-a5bd-62f28b411797/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Audio",
-  "category_he": "3 אוזניות ורמקולים של מותגים",
-  "posted_at": "2026-12-27T17:07:07.218238+00:00"
- },
- {
   "asin": "B09XGKJV3R",
   "title": "Edifier MG300 Computer Sound Bar: Loud Speakers with Deep Bass - Switch RGB Built-in Microphone for Gaming Speakers Wireless Bluetooth 5.3 & USB Adapter PC Sound Bar for Desktop",
   "title_he": "Edifier MG300 מחשב סאונד בר: רמקולים",
@@ -1168,5 +1137,35 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-28T13:01:21.652312+00:00"
+ },
+ {
+  "asin": "B08KTS4KDT",
+  "title": "UGG Adalee Throw Blanket for Sofa, Faux Fur Blanket, 50\" x 70\", Seal Grey",
+  "title_he": "שמיכת UGG Adalee לזרוק לספה, שמיכת פרווה מלאכותית, 50 אינץ' x 70\", אפור חותם",
+  "price": "$69.99",
+  "was": "$100.00",
+  "discount": "30%",
+  "rating": "4.6",
+  "reviews": "2,311",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3589,
+  "image": "https://m.media-amazon.com/images/I/715BvKajTCL._AC_SL1500_.jpg",
+  "variant": 62,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3589,
+   3590
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/ba45cbbe-93f4-42b3-bb20-54d94eaee251/default.jobtemplate.mp4.480.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-28T13:31:15.510945+00:00"
  }
 ]

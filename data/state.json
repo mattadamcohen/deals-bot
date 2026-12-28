@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 22
+  "2026-12-28": 23
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -441,6 +441,7 @@
   "B0FLXJWM5Z": "2026-12-06T13:15:54.242993+00:00",
   "B0FM8STS73": "2026-12-17T20:17:07.796698+00:00",
   "B0FPMN9D69": "2026-12-21T06:49:48.300527+00:00",
+  "B0FST5STCY": "2026-12-28T13:31:15.591050+00:00",
   "B0FTWWW2DK": "2026-12-16T17:46:12.814567+00:00",
   "B0FY3SNNXH": "2026-12-16T10:31:00.531614+00:00",
   "B0FYFDD1WW": "2026-12-03T08:17:23.953609+00:00",
@@ -1518,6 +1519,7 @@
   "tymo automatic rotating curling": "2026-12-01T08:15:54.893500+00:00",
   "u s polo assn": "2026-12-27T14:01:20.416375+00:00",
   "u-shaped neck pillow neck": "2026-11-29T19:02:13.393703+00:00",
+  "ugg adalee throw blanket": "2026-12-28T13:31:15.591054+00:00",
   "ugg tasman ii slipper": "2026-12-04T05:46:10.249851+00:00",
   "ugreen clipbuds open-ear wireless": "2026-12-22T13:47:00.624937+00:00",
   "ugreen dual system compatibility": "2026-12-18T12:16:34.516399+00:00",
@@ -3123,7 +3125,7 @@
  "last_group_at": "2026-12-28T10:04:08.831127+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T13:01:21.663952+00:00",
+ "last_post_at": "2026-12-28T13:31:15.590607+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4272,17 +4274,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-28T13:15:00+00:00",
-   "id": "B08KTS4KDT",
-   "not_before": "2026-12-28T13:15:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B08KTS4KDT",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B08KTS4KDT"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T14:00:00+00:00",
    "id": "B07GR99RFV",
    "not_before": "2026-12-28T14:00:00+00:00",
@@ -4565,6 +4556,7 @@
   "B08JCD4PS6": "2026-11-16T17:01:49.041986+00:00",
   "B08JQLTHYF": "2026-12-08T10:01:30.501881+00:00",
   "B08KHZY581": "2026-12-08T19:18:42.762027+00:00",
+  "B08KTS4KDT": "2026-12-28T13:31:15.469872+00:00",
   "B08LNXPRC1": "2026-12-10T17:48:41.825002+00:00",
   "B08M84GGYP": "2026-11-27T11:01:26.027608+00:00",
   "B08P5336Q7": "2026-12-22T17:50:35.779051+00:00",
@@ -5972,8 +5964,8 @@
  "proven_day": "2026-12-28",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/door draft stopper",
+  "pick",
   "pick",
   "pick"
  ],
@@ -5986,17 +5978,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "tech",
   "other",
   "other",
   "fashion",
   "kids",
   "home",
   "fashion",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "UGREEN 55W Power Bank 10000mAh Type C Cable Portable Fast Charging PowerBank for Redmi Note Xiaomi Mi 14 13 12 Portable Battery",
   "GORILLA GRIP Bathroom Rug, Strong Rubber Grip Backing, Oeko-TEX Certified",
   "Yoga Mat Pilates Fitness Mat 3/4/6mm Thicknes Non Slip Yoga Cushion Travel Fitness Exercise Pad for Women Home Gym Floor Workout",
   "Eddie Bauer Men's Rainier Pants",
@@ -6007,7 +5998,8 @@
   "Boba Bliss Pre-Wrapped Baby Wrap Carrier, Newborn Sling, Gray",
   "1/2M Door Draft Stopper Door Sweep for Bottom of Door Weather Stripping Door Bottom Seal Blocker Air Noise Under Door Gap Filler",
   "Columbia Men's Pine Island Hoodie",
-  "Frameo Digital Picture Frame, 10.1\" WiFi Photo Frame Electronic, 32GB"
+  "Frameo Digital Picture Frame, 10.1\" WiFi Photo Frame Electronic, 32GB",
+  "UGG Adalee Throw Blanket for Sofa, Faux Fur Blanket, 50\" x 70\", Seal Grey"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6444,7 +6436,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
+ "since_ali": 3,
  "tg_offset": 260137222,
  "user_msgs": [
   {
