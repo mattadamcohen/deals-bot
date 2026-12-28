@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 8
+  "2026-12-28": 9
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -393,6 +393,7 @@
   "B0DQK5FQQY": "2026-12-04T11:15:53.384144+00:00",
   "B0DSHR829B": "2026-12-13T14:46:33.771492+00:00",
   "B0DSY943C7": "2026-12-27T15:19:27.542146+00:00",
+  "B0DT7QS6S7": "2026-12-28T08:01:33.709780+00:00",
   "B0DV4BCCHV": "2026-12-21T09:17:09.473577+00:00",
   "B0DWV28HJ4": "2026-12-18T20:47:40.858648+00:00",
   "B0DXC8K1S5": "2026-12-27T20:01:13.571004+00:00",
@@ -1184,6 +1185,7 @@
   "naturehike camping kitchen seasoning": "2026-12-21T08:49:29.779783+00:00",
   "nautica basic crew neck": "2026-11-29T07:01:33.782562+00:00",
   "nautica bifold leather wallet": "2026-12-07T13:16:53.768410+00:00",
+  "nautica casual lace-up sneakers": "2026-12-28T08:01:33.709787+00:00",
   "nautica golf windbreaker jacket": "2026-12-22T05:31:42.192074+00:00",
   "nautica lightweight sailing jacket": "2026-12-04T12:31:20.820540+00:00",
   "nautica quarter-zip sweater": "2026-12-21T11:01:37.734326+00:00",
@@ -3101,7 +3103,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T07:31:26.775726+00:00",
+ "last_post_at": "2026-12-28T08:01:33.709426+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4250,17 +4252,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-28T08:00:00+00:00",
-   "id": "B0FT97LG92",
-   "not_before": "2026-12-28T08:00:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B0FT97LG92",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0FT97LG92"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T08:45:00+00:00",
    "id": "B07FPQZG6V",
    "not_before": "2026-12-28T08:45:00+00:00",
@@ -4349,14 +4340,6 @@
   },
   {
    "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-27-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-27-22",
@@ -4400,6 +4383,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-28-9",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-28-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4942,6 +4933,7 @@
   "B0FR47VYKH": "2026-11-26T12:45:48.386973+00:00",
   "B0FR944FFS": "2026-12-20T17:34:23.492233+00:00",
   "B0FT393H2J": "2026-12-13T19:30:52.238248+00:00",
+  "B0FT97LG92": "2026-12-28T08:01:33.690089+00:00",
   "B0FTTGW9R7": "2026-12-16T17:46:12.785478+00:00",
   "B0FTTGZTL7": "2026-12-14T16:31:29.196513+00:00",
   "B0FV296SWD": "2026-12-07T20:01:09.594350+00:00",
@@ -5990,17 +5982,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "fashion",
   "kids",
   "home",
   "tech",
   "fashion",
   "fashion",
   "fashion",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "Columbia Men's Ascender Softshell Jacket",
   "Spyder Mens Corduroy Work Shirt - Long Sleeve Stretch Snap Button Down",
   "Xiaomi Robot Vacuum H50 Robot Vacuum and Mop 10000Pa Suction LDS Laser Navigation Omni Station Auto Dust Emptying Mop Washing and Drying Auto Mop Lifting Anti Tangle White",
   "InnoView Portable Monitor, 15.6 Inch FHD 1080P HDMI USB C Second External Monitor for Laptop, Desktop, MacBook, Phones, Tablet, PS5/4, Xbox, Switch, Built-in Speaker with Protective Case",
@@ -6011,7 +6002,8 @@
   "Puffer Jacket Men Winter Coat Lightweight Warm Casual Jackets with Hood",
   "Dokotoo Women's Wide Leg Baggy Flare Jeans High Waisted 2026 Denim Pants",
   "POLO RALPH LAUREN Men's T-Shirt, 3-Pack, Classic Men's Cotton Crewneck Shirts, Moisture-Wicking, (Long, Big & Tall)",
-  "Bedsure Cloud Bubble Soft Cozy White Throw Valentines Blanket Gifts 50\"\u00d760\""
+  "Bedsure Cloud Bubble Soft Cozy White Throw Valentines Blanket Gifts 50\"\u00d760\"",
+  "Nautica Men's Casual Lace-Up Sneakers, Stylish Oxford Walking Shoes - Lightweight, Comfortable, Versatile Everyday Footwear"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6443,7 +6435,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 14,
+ "since_ali": 15,
  "tg_offset": 260137222,
  "user_msgs": [
   {
