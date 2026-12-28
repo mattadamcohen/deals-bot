@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T20:52:06.318547+00:00",
+ "generated_at": "2026-12-28T05:22:05.358209+00:00",
  "telegram": {
-  "subscribers": 713,
+  "subscribers": 714,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -110,6 +110,10 @@
    {
     "date": "2026-12-27",
     "subs": 713
+   },
+   {
+    "date": "2026-12-28",
+    "subs": 714
    }
   ],
   "giveaway_entries": 12,
@@ -143,7 +147,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1519,
+  "total": 1521,
   "by_day": [
    [
     "2026-11-14",
@@ -320,19 +324,23 @@
    [
     "2026-12-27",
     47
+   ],
+   [
+    "2026-12-28",
+    2
    ]
   ],
   "by_store": {
-   "amazon": 697,
+   "amazon": 699,
    "aliexpress": 783,
    "ksp": 39
   },
   "by_theme": {
    "tech": 323,
-   "fashion": 305,
+   "fashion": 306,
    "other": 262,
    "home": 215,
-   "kids": 177,
+   "kids": 178,
    "kitchen": 104,
    "sport": 46,
    "car": 46,
@@ -342,19 +350,19 @@
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 289,
+  "followers": 288,
   "posts": 184
  },
  "aliexpress": {
-  "items": 140,
-  "sales": 1283.41,
-  "commission": 74.87,
+  "items": 142,
+  "sales": 1295.97,
+  "commission": 75.74,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 48,
+   "Buyer Confirmed Receipt": 49,
    "Invalid": 2,
-   "Payment Completed": 92
+   "Payment Completed": 93
   },
   "by_day": [
    [
@@ -521,9 +529,9 @@
    ],
    [
     "2026-12-27",
-    2,
-    14.76,
-    1.02
+    4,
+    27.32,
+    1.89
    ]
   ],
   "orders": [
@@ -1026,17 +1034,17 @@
    },
    {
     "date": "2026-12-13",
-    "status": "Payment Completed",
-    "sale": 20.83,
-    "commission": 1.45,
-    "title": "Soft TPU Bumper Hard Shell For MacBook Pro 14 inch M6/16 inc"
-   },
-   {
-    "date": "2026-12-13",
     "status": "Buyer Confirmed Receipt",
     "sale": 5.4,
     "commission": 0.37,
     "title": "200/10pcs Long Disposable Shoe Covers Waterproof Non Slip Ra"
+   },
+   {
+    "date": "2026-12-13",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 20.83,
+    "commission": 1.45,
+    "title": "Soft TPU Bumper Hard Shell For MacBook Pro 14 inch M6/16 inc"
    },
    {
     "date": "2026-12-14",
@@ -1506,6 +1514,20 @@
     "sale": 26.31,
     "commission": 1.84,
     "title": "SONOFF MINI-ZBD MINI Dry Zigbee Dry Contact Smart Switch AC "
+   },
+   {
+    "date": "2026-12-27",
+    "status": "Payment Completed",
+    "sale": 6.89,
+    "commission": 0.48,
+    "title": "Men's High-End New Style Solid Color Faux Suede Patchwork Co"
+   },
+   {
+    "date": "2026-12-27",
+    "status": "Payment Completed",
+    "sale": 5.67,
+    "commission": 0.39,
+    "title": "Personalized Customizable Name For AirPods Pro 1/2/3/4/5/Pro"
    },
    {
     "date": "2026-12-27",
