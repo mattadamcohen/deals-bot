@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 6
+  "2026-12-28": 7
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -298,7 +298,7 @@
   "B0B9XB3TQS": "2026-12-16T08:31:17.439347+00:00",
   "B0BDBJ69RG": "2026-12-07T09:46:32.400003+00:00",
   "B0BM73QYBL": "2026-11-29T19:31:08.049458+00:00",
-  "B0BNKJDXV6": "2026-12-07T19:34:42.637394+00:00",
+  "B0BNKJDXV6": "2026-12-28T07:01:24.058362+00:00",
   "B0BPMD7HR2": "2026-12-15T06:16:39.040964+00:00",
   "B0BQ3NSJCK": "2026-12-06T16:45:54.778578+00:00",
   "B0BQ5SQV4V": "2026-12-07T17:45:54.265946+00:00",
@@ -1277,7 +1277,7 @@
   "pok mon tcg first": "2026-12-08T17:31:04.679962+00:00",
   "polo ralph lauren cable-knit": "2026-12-07T10:31:17.333666+00:00",
   "polo ralph lauren klarence": "2026-12-11T13:15:57.237343+00:00",
-  "polo ralph lauren t-shirt": "2026-12-07T19:34:42.637401+00:00",
+  "polo ralph lauren t-shirt": "2026-12-28T07:01:24.058366+00:00",
   "pop fidget toys pop": "2026-12-20T05:31:08.676233+00:00",
   "pop tube sensory fidget": "2026-12-20T18:31:54.721951+00:00",
   "pop up foldable mesh": "2026-12-18T05:01:33.328678+00:00",
@@ -3098,7 +3098,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T06:46:39.503571+00:00",
+ "last_post_at": "2026-12-28T07:01:24.058114+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4356,25 +4356,6 @@
    "url": "https://www.amazon.com/dp/B07GR99RFV"
   },
   {
-   "alt": [],
-   "at": "2026-12-27T19:45:00+00:00",
-   "id": "B07GBV9RF9",
-   "not_before": "2026-12-27T19:45:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227c-B07GBV9RF9",
-   "store": "amazon",
-   "url": "https://link.amazon/B06Hyjpei"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-27-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
@@ -4419,6 +4400,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-28-8",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-28-9",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4533,7 +4522,7 @@
   "B07FPQZG6V": "2026-11-14T14:24:16.485982+00:00",
   "B07G3YNLJB": "2026-12-12T19:31:14.809201+00:00",
   "B07GB3NVN1": "2026-11-20T14:01:00.195902+00:00",
-  "B07GBV9RF9": "2026-12-07T19:34:42.597710+00:00",
+  "B07GBV9RF9": "2026-12-28T07:01:24.030078+00:00",
   "B07GFPDQWB": "2026-11-29T16:01:30.075416+00:00",
   "B07GG1FZMR": "2026-12-15T06:16:39.017101+00:00",
   "B07GQ8J4QX": "2026-11-15T05:46:42.354565+00:00",
@@ -6008,17 +5997,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "home",
   "tech",
   "fashion",
   "kids",
   "home",
   "tech",
   "fashion",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "Mack\u2019s Ultra Soft Foam Earplugs, 100 Pair - 33dB Highest NRR | Made in USA",
   "New Balance Women's Fresh Foam Arishi V4",
   "Columbia Men's Ascender Softshell Jacket",
   "Spyder Mens Corduroy Work Shirt - Long Sleeve Stretch Snap Button Down",
@@ -6029,7 +6017,8 @@
   "Uwant Y100 Carpet Spot Upholstery Cleaner Machine 600W 18kPa Dual Tank",
   "LISEN Retractable Car Charger, 84W Car Charger USB C Fast Charge, 4 in 1",
   "Puffer Jacket Men Winter Coat Lightweight Warm Casual Jackets with Hood",
-  "Dokotoo Women's Wide Leg Baggy Flare Jeans High Waisted 2026 Denim Pants"
+  "Dokotoo Women's Wide Leg Baggy Flare Jeans High Waisted 2026 Denim Pants",
+  "POLO RALPH LAUREN Men's T-Shirt, 3-Pack, Classic Men's Cotton Crewneck Shirts, Moisture-Wicking, (Long, Big & Tall)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6461,7 +6450,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 12,
+ "since_ali": 13,
  "tg_offset": 260137221,
  "user_msgs": [
   {
