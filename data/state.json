@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 1
+  "2026-12-28": 2
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -536,6 +536,7 @@
   "B0HD973JHD": "2026-12-20T06:46:49.842595+00:00",
   "B0HDR7FLFR": "2026-12-16T20:31:24.045058+00:00",
   "B0HDRBYDS4": "2026-12-06T06:01:29.504365+00:00",
+  "B0HDRHTD5Q": "2026-12-28T05:16:07.949707+00:00",
   "B0HFNT3CV4": "2026-12-19T15:31:14.728952+00:00",
   "B0HGBRRJ9T": "2026-12-20T09:50:05.580146+00:00",
   "B0HGG92K22": "2026-12-28T05:01:31.036148+00:00",
@@ -1319,6 +1320,7 @@
   "rc wall-climbing gecko lizard": "2026-12-16T06:31:10.014686+00:00",
   "rechargeable wireless handheld car": "2026-12-15T14:16:30.202903+00:00",
   "record voice activated recorder": "2026-12-06T19:31:02.286519+00:00",
+  "reebok boys fleece zip": "2026-12-28T05:16:07.949712+00:00",
   "reebok club c double": "2026-12-16T10:31:00.531621+00:00",
   "reebok club c extra": "2026-12-18T10:19:01.733493+00:00",
   "reebok court advance sneakers": "2026-12-20T17:34:23.594422+00:00",
@@ -3090,7 +3092,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T05:01:31.035839+00:00",
+ "last_post_at": "2026-12-28T05:16:07.949424+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4371,17 +4373,6 @@
   },
   {
    "alt": [],
-   "at": "2026-12-27T17:15:00+00:00",
-   "id": "B0HDQX34KK",
-   "not_before": "2026-12-27T17:15:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227b-B0HDQX34KK",
-   "store": "amazon",
-   "url": "https://link.amazon/B0ddJ6DSf"
-  },
-  {
-   "alt": [],
    "id": "1005013522495896",
    "not_before": "2026-12-27T17:45:00+00:00",
    "over_cap_ok": true,
@@ -5146,6 +5137,7 @@
   "B0HCVX8XHV": "2026-12-21T07:47:53.870053+00:00",
   "B0HCYX8QBJ": "2026-11-17T17:01:01.934936+00:00",
   "B0HDB89F7C": "2026-12-18T13:46:09.249132+00:00",
+  "B0HDQX34KK": "2026-12-28T05:16:07.890178+00:00",
   "B0HDST6F85": "2026-11-24T17:49:35.675502+00:00",
   "B0HDYQXT81": "2026-11-23T08:15:54.267868+00:00",
   "B0HFNT3CV4": "2026-12-19T15:31:14.675649+00:00",
@@ -6051,17 +6043,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "beauty",
   "other",
   "other",
   "fashion",
   "fashion",
   "home",
   "tech",
-  "fashion"
+  "fashion",
+  "kids"
  ],
  "recent_titles": [
-  "1-10PCS SONOFF Extreme Zigbee IntelligenSwitch ZBMINIR2 Detach Relay Remote Group Control via eWeLink Support Zigbee 3.0 Gateway",
   "Hand-cranked Generator Student Science and Technology Children's Handmade Diy Material Random Color",
   "Body Restore Shower Steamers Aromatherapy, Self Care Gifts, Relief 15 Pack",
   "BAMBOO COOL Men's Cooling Underwear Ultra Soft Breathable Boxer Briefs Pack",
@@ -6072,7 +6063,8 @@
   "Spyder Mens Corduroy Work Shirt - Long Sleeve Stretch Snap Button Down",
   "Xiaomi Robot Vacuum H50 Robot Vacuum and Mop 10000Pa Suction LDS Laser Navigation Omni Station Auto Dust Emptying Mop Washing and Drying Auto Mop Lifting Anti Tangle White",
   "InnoView Portable Monitor, 15.6 Inch FHD 1080P HDMI USB C Second External Monitor for Laptop, Desktop, MacBook, Phones, Tablet, PS5/4, Xbox, Switch, Built-in Speaker with Protective Case",
-  "GRACE KARIN 100% Merino Wool Sweater Women Crewneck Loose Fit Fall Sweaters"
+  "GRACE KARIN 100% Merino Wool Sweater Women Crewneck Loose Fit Fall Sweaters",
+  "Reebok 2 Pack Boys Fleece Zip Up Hoodie Jacket Kids Sweatshirt Teen Youth"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6504,7 +6496,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 8,
+ "since_ali": 9,
  "tg_offset": 260137221,
  "user_msgs": [
   {
