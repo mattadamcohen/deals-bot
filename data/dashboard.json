@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T10:58:35.143259+00:00",
+ "generated_at": "2026-12-28T14:16:33.047595+00:00",
  "telegram": {
-  "subscribers": 715,
+  "subscribers": 716,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -113,7 +113,7 @@
    },
    {
     "date": "2026-12-28",
-    "subs": 715
+    "subs": 716
    }
   ],
   "giveaway_entries": 12,
@@ -147,7 +147,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1533,
+  "total": 1541,
   "by_day": [
    [
     "2026-11-14",
@@ -327,20 +327,20 @@
    ],
    [
     "2026-12-28",
-    18
+    26
    ]
   ],
   "by_store": {
-   "amazon": 708,
-   "aliexpress": 786,
+   "amazon": 714,
+   "aliexpress": 788,
    "ksp": 39
   },
   "by_theme": {
-   "tech": 325,
-   "fashion": 313,
-   "other": 263,
-   "home": 216,
-   "kids": 178,
+   "tech": 326,
+   "fashion": 315,
+   "other": 265,
+   "home": 218,
+   "kids": 179,
    "kitchen": 104,
    "sport": 47,
    "car": 46,
@@ -350,19 +350,19 @@
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 288,
-  "posts": 185
+  "followers": 287,
+  "posts": 186
  },
  "aliexpress": {
-  "items": 144,
-  "sales": 1310.18,
-  "commission": 76.77,
+  "items": 147,
+  "sales": 1347.9,
+  "commission": 79.39,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 50,
    "Invalid": 2,
-   "Payment Completed": 94
+   "Payment Completed": 97
   },
   "by_day": [
    [
@@ -535,9 +535,9 @@
    ],
    [
     "2026-12-28",
-    1,
-    12.43,
-    0.87
+    4,
+    50.15,
+    3.49
    ]
   ],
   "orders": [
@@ -1555,6 +1555,27 @@
     "sale": 13.36,
     "commission": 0.93,
     "title": "1:16 Scale Remote Control Monster Truck High Speeds 20KM/H O"
+   },
+   {
+    "date": "2026-12-28",
+    "status": "Payment Completed",
+    "sale": 26.68,
+    "commission": 1.86,
+    "title": "EMEET USB Wired Speakerphone Conference Speaker With 2 Mics "
+   },
+   {
+    "date": "2026-12-28",
+    "status": "Payment Completed",
+    "sale": 5.33,
+    "commission": 0.37,
+    "title": "Coffee Extraction Mirror Magnetic Bracket Bottomless Portafi"
+   },
+   {
+    "date": "2026-12-28",
+    "status": "Payment Completed",
+    "sale": 5.71,
+    "commission": 0.39,
+    "title": "Cow Sound Maker Animal Noise Toy Cow Noise Maker Cow Voice N"
    },
    {
     "date": "2026-12-28",
