@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 29
+  "2026-12-28": 30
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -265,6 +265,7 @@
   "B07GK94R17": "2026-12-22T08:46:21.325396+00:00",
   "B07J41KP2B": "2026-12-21T06:32:11.003826+00:00",
   "B07Q1RN4J2": "2026-12-06T12:01:14.809135+00:00",
+  "B07RKYH3DB": "2026-12-28T16:16:47.698444+00:00",
   "B07SGPJBZ6": "2026-12-15T08:34:28.701713+00:00",
   "B07TBJKQ87": "2026-12-18T13:16:34.888600+00:00",
   "B07THH3ZQQ": "2026-12-17T08:31:03.535846+00:00",
@@ -1245,6 +1246,7 @@
   "niimbot b portable thermal": "2026-12-09T13:15:57.621356+00:00",
   "nike all day micro": "2026-12-14T05:01:44.311864+00:00",
   "nike club fleece joggers": "2026-12-19T09:31:08.713123+00:00",
+  "nike nike flex control": "2026-12-28T16:16:47.698450+00:00",
   "nike nike pegasus gore-tex": "2026-12-12T14:06:18.052086+00:00",
   "nike sb heritage vulc": "2026-12-14T05:01:44.265603+00:00",
   "nike sneakersneaker": "2026-12-27T12:18:03.412355+00:00",
@@ -3136,7 +3138,7 @@
  "last_group_at": "2026-12-28T10:04:08.831127+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T16:01:31.477441+00:00",
+ "last_post_at": "2026-12-28T16:16:47.698092+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4301,17 +4303,6 @@
   },
   {
    "alt": [],
-   "at": "2026-12-28T15:30:00+00:00",
-   "id": "B07RKYH3DB",
-   "not_before": "2026-12-28T15:30:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1228b-B07RKYH3DB",
-   "store": "amazon",
-   "url": "https://link.amazon/B05zSfjcP"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T16:00:00+00:00",
    "id": "B0BRK4SLFT",
    "not_before": "2026-12-28T16:00:00+00:00",
@@ -4443,6 +4434,33 @@
    "sid": "focus-men-s-brand-fashion-2026-12-28-18",
    "store": "amazon_focus",
    "url": "focus"
+  },
+  {
+   "alt": [],
+   "id": "1005008742678061",
+   "not_before": "2026-12-28T16:45:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1228d-1005008742678061",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c3F3bikY"
+  },
+  {
+   "alt": [],
+   "id": "1005009111085465",
+   "not_before": "2026-12-28T17:45:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1228d-1005009111085465",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c4SLfsAU"
+  },
+  {
+   "alt": [],
+   "id": "1005008997061220",
+   "not_before": "2026-12-28T18:45:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1228d-1005008997061220",
+   "store": "aliexpress",
+   "url": "https://s.click.aliexpress.com/e/_c2RoL1vI"
   }
  ],
  "posted": {
@@ -4576,6 +4594,7 @@
   "B07Q5WHSBD": "2026-12-20T07:31:27.684222+00:00",
   "B07QBMKWGY": "2026-12-03T12:31:11.340886+00:00",
   "B07QSY7XK6": "2026-11-27T09:49:12.012086+00:00",
+  "B07RKYH3DB": "2026-12-28T16:16:47.620832+00:00",
   "B07RMBH84V": "2026-12-01T20:16:07.764192+00:00",
   "B07S1BNNYD": "2026-11-25T16:45:53.545177+00:00",
   "B07SLC2SD4": "2026-12-15T17:19:06.746407+00:00",
@@ -6052,17 +6071,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "other",
   "kids",
   "other",
   "tech",
   "other",
-  "kids"
+  "kids",
+  "other"
  ],
  "recent_titles": [
-  "BANGE Lightweight 15.6 inch Laptop Backpack Waterproof USB Charge Port Multifunctional Travel Hiking School Bag Mochila for Men",
   "Boba Bliss Pre-Wrapped Baby Wrap Carrier, Newborn Sling, Gray",
   "1/2M Door Draft Stopper Door Sweep for Bottom of Door Weather Stripping Door Bottom Seal Blocker Air Noise Under Door Gap Filler",
   "Columbia Men's Pine Island Hoodie",
@@ -6073,7 +6091,8 @@
   "Listerine PocketPaks Breath Strips, Cool Mint, 24 Strip Pack (12 Packs)",
   "3 in 1 Mag-Safe Wireless Charger Stand for iPhone Apple Watch AirPods",
   "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count)",
-  "Tub Works\u00ae Smooth\u2122 Bath Crayons Bath Toy, 12 Pack | Nontoxic, Washable Bath Crayons for Toddlers & Kids | Unique Formula Draws Smoothly & Vividly on Wet & Dry Tub Walls | Hexagon Grip Bathtub Crayons"
+  "Tub Works\u00ae Smooth\u2122 Bath Crayons Bath Toy, 12 Pack | Nontoxic, Washable Bath Crayons for Toddlers & Kids | Unique Formula Draws Smoothly & Vividly on Wet & Dry Tub Walls | Hexagon Grip Bathtub Crayons",
+  "Nike Men's Nike Flex Control TR4 Athletic Shoe, Black/White-Dark Smoke Grey-Smoke Grey, 12 Regular US"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6436,6 +6455,9 @@
   "pick-1228c-B0B2X6PTLT",
   "pick-1228c-B0FR4MGJWV",
   "pick-1228c-B0HG9SWRK6",
+  "pick-1228d-1005008742678061",
+  "pick-1228d-1005008997061220",
+  "pick-1228d-1005009111085465",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -6521,7 +6543,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 4,
+ "since_ali": 5,
  "tg_offset": 260137224,
  "user_msgs": [
   {

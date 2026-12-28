@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B08BC88KG1",
-  "title": "Body Restore Shower Steamers Aromatherapy, Self Care Gifts, Relief 15 Pack",
-  "title_he": "Body Restore מקלחת סטימר ארומתרפיה, מתנות לטיפול עצמי, הקלה 15 מארז",
-  "price": "$24.99",
-  "was": "",
-  "discount": "17%",
-  "rating": "4.4",
-  "reviews": "23,417",
-  "rank": 9,
-  "source": "bestsellers",
-  "message_id": 3536,
-  "image": "https://m.media-amazon.com/images/I/61iKUX9qbeL._AC_SL1500_.jpg",
-  "variant": 575,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3536,
-   3537
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/914f1f45-b985-442f-95e2-9f8bff86489a/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "beauty",
-  "category_en": "Beauty & Personal Care",
-  "category_he": "יופי וטיפוח",
-  "posted_at": "2026-12-27T18:31:09.494421+00:00"
- },
- {
   "asin": "B0B3LWGP36",
   "title": "BAMBOO COOL Men's Cooling Underwear Ultra Soft Breathable Boxer Briefs Pack",
   "title_he": "BAMBOO COOL תחתוני קירור לגברים אולטרה רך לנשימה מארז תחתוני בוקסר",
@@ -1168,5 +1138,32 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-28T16:01:31.475184+00:00"
+ },
+ {
+  "asin": "B07RKYH3DB",
+  "title": "Nike Men's Nike Flex Control TR4 Athletic Shoe, Black/White-Dark Smoke Grey-Smoke Grey, 12 Regular US",
+  "title_he": "Nike נעלי ספורט Nike Flex Control TR4 לגברים, שחור/לבן-כהה עשן אפור-עשן אפור, 12 ארה\"ב רגילה",
+  "price": "$89.00",
+  "was": "",
+  "discount": "",
+  "rating": "4.5",
+  "reviews": "253",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3602,
+  "image": "https://m.media-amazon.com/images/I/71llMS725GL._AC_SL1500_.jpg",
+  "variant": 151,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": "",
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-28T16:16:47.695681+00:00"
  }
 ]
