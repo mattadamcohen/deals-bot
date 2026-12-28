@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 23
+  "2026-12-28": 24
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -508,6 +508,7 @@
   "B0GYWRT3HK": "2026-12-19T20:46:18.475887+00:00",
   "B0GYXS87HY": "2026-12-20T07:31:27.744911+00:00",
   "B0GYYKRLYQ": "2026-12-20T19:46:53.411122+00:00",
+  "B0GYZJSBK4": "2026-12-28T14:01:12.017920+00:00",
   "B0GZ4TG86H": "2026-12-19T18:31:29.359321+00:00",
   "B0GZ4X49K9": "2026-12-01T07:01:48.640790+00:00",
   "B0GZ4ZDWSC": "2026-12-01T15:01:31.462592+00:00",
@@ -1364,6 +1365,7 @@
   "reusable food storage bags": "2026-12-14T09:46:17.978709+00:00",
   "revasri golf laser rangefinder": "2026-12-05T19:15:52.319513+00:00",
   "rockport eureka walking shoe": "2026-12-27T12:18:03.310139+00:00",
+  "rockport garett plain toe": "2026-12-28T14:01:12.017925+00:00",
   "roofpax waterless car wash": "2026-12-06T13:01:09.308418+00:00",
   "rotate metal magnetic car": "2026-12-16T16:45:58.294996+00:00",
   "rotating makeup organizer": "2026-12-25T19:42:36.061814+00:00",
@@ -3125,7 +3127,7 @@
  "last_group_at": "2026-12-28T10:04:08.831127+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T13:31:15.590607+00:00",
+ "last_post_at": "2026-12-28T14:01:12.017661+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4273,17 +4275,6 @@
  },
  "pick_queue": [
   {
-   "alt": [],
-   "at": "2026-12-28T14:00:00+00:00",
-   "id": "B07GR99RFV",
-   "not_before": "2026-12-28T14:00:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B07GR99RFV",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B07GR99RFV"
-  },
-  {
    "id": "1005012339990865",
    "not_before": "2026-12-28T13:30:00+00:00",
    "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
@@ -4298,14 +4289,6 @@
    "over_cap_ok": true,
    "sid": "proven-1005012594224622-2026-12-28",
    "store": "aliexpress"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-28-14",
-   "store": "amazon_focus",
-   "url": "focus"
   },
   {
    "alt": [],
@@ -4372,6 +4355,14 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-28-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-28-16",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4492,6 +4483,7 @@
   "B07GFPDQWB": "2026-11-29T16:01:30.075416+00:00",
   "B07GG1FZMR": "2026-12-15T06:16:39.017101+00:00",
   "B07GQ8J4QX": "2026-11-15T05:46:42.354565+00:00",
+  "B07GR99RFV": "2026-12-28T14:01:11.975422+00:00",
   "B07GZX7GJ1": "2026-12-14T10:18:54.020666+00:00",
   "B07H18G2P4": "2026-12-14T20:47:20.971124+00:00",
   "B07HRRL5CD": "2026-12-08T08:13:23.867138+00:00",
@@ -5964,7 +5956,7 @@
  "proven_day": "2026-12-28",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/door draft stopper",
+  "pick",
   "pick",
   "pick",
   "pick"
@@ -5979,16 +5971,15 @@
  ],
  "recent_themes": [
   "other",
-  "other",
   "fashion",
   "kids",
   "home",
   "fashion",
   "tech",
-  "home"
+  "home",
+  "other"
  ],
  "recent_titles": [
-  "GORILLA GRIP Bathroom Rug, Strong Rubber Grip Backing, Oeko-TEX Certified",
   "Yoga Mat Pilates Fitness Mat 3/4/6mm Thicknes Non Slip Yoga Cushion Travel Fitness Exercise Pad for Women Home Gym Floor Workout",
   "Eddie Bauer Men's Rainier Pants",
   "Motion Sensor Lamp Night Light Wireless LED USB Type C Rechargeable Lamp for Kitchen Cabinet Bedroom Wardrobe Staircase Lighting",
@@ -5999,7 +5990,8 @@
   "1/2M Door Draft Stopper Door Sweep for Bottom of Door Weather Stripping Door Bottom Seal Blocker Air Noise Under Door Gap Filler",
   "Columbia Men's Pine Island Hoodie",
   "Frameo Digital Picture Frame, 10.1\" WiFi Photo Frame Electronic, 32GB",
-  "UGG Adalee Throw Blanket for Sofa, Faux Fur Blanket, 50\" x 70\", Seal Grey"
+  "UGG Adalee Throw Blanket for Sofa, Faux Fur Blanket, 50\" x 70\", Seal Grey",
+  "Rockport Men's Garett Plain Toe"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6436,7 +6428,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 4,
  "tg_offset": 260137222,
  "user_msgs": [
   {
