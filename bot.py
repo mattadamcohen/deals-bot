@@ -502,8 +502,8 @@ def split_title(title):
 
 
 BRAND_TYPES = [  # (English words in the title, search word, Hebrew with the article)
-    (r"puffer|down jacket", "puffer jacket", "מעילי הפוך"), (r"jacket|coat|parka|fleece|vest", "jacket", "הג׳קטים והמעילים"),
-    (r"hoodie|sweatshirt|pullover", "hoodie", "הקפוצ׳ונים"), (r"polo", "polo shirt", "חולצות הפולו"),
+    (r"puffer|down jacket", "puffer jacket", "מעילי הפוך"), (r"hoodie|sweatshirt|pullover", "hoodie", "הקפוצ׳ונים"),
+    (r"jacket|coat|parka|fleece|vest", "jacket", "הג׳קטים והמעילים"), (r"polo", "polo shirt", "חולצות הפולו"),
     (r"t-shirt|tee\b|t shirt", "t-shirt", "החולצות"), (r"shirt", "shirt", "החולצות"), (r"jeans", "jeans", "הג׳ינסים"),
     (r"pants|joggers|trousers|leggings", "pants", "המכנסיים"), (r"shorts", "shorts", "המכנסיים הקצרים"),
     (r"boots?\b", "boots", "המגפיים"), (r"sandal|slide|flip", "sandals", "הסנדלים"), (r"slipper", "slippers", "נעלי הבית"),
