@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T09:31:22.741518+00:00",
+ "generated_at": "2026-12-28T10:58:35.143259+00:00",
  "telegram": {
   "subscribers": 715,
   "subs_history": [
@@ -147,7 +147,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1527,
+  "total": 1533,
   "by_day": [
    [
     "2026-11-14",
@@ -327,18 +327,18 @@
    ],
    [
     "2026-12-28",
-    12
+    18
    ]
   ],
   "by_store": {
-   "aliexpress": 785,
-   "amazon": 703,
+   "amazon": 708,
+   "aliexpress": 786,
    "ksp": 39
   },
   "by_theme": {
-   "tech": 324,
-   "fashion": 309,
-   "other": 262,
+   "tech": 325,
+   "fashion": 313,
+   "other": 263,
    "home": 216,
    "kids": 178,
    "kitchen": 104,
@@ -354,13 +354,13 @@
   "posts": 185
  },
  "aliexpress": {
-  "items": 143,
-  "sales": 1297.75,
-  "commission": 75.9,
+  "items": 144,
+  "sales": 1310.18,
+  "commission": 76.77,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 49,
+   "Buyer Confirmed Receipt": 50,
    "Invalid": 2,
    "Payment Completed": 94
   },
@@ -532,6 +532,12 @@
     5,
     29.1,
     2.05
+   ],
+   [
+    "2026-12-28",
+    1,
+    12.43,
+    0.87
    ]
   ],
   "orders": [
@@ -964,7 +970,7 @@
    },
    {
     "date": "2026-12-12",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 36.48,
     "commission": 2.55,
     "title": "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld"
@@ -1549,6 +1555,13 @@
     "sale": 13.36,
     "commission": 0.93,
     "title": "1:16 Scale Remote Control Monster Truck High Speeds 20KM/H O"
+   },
+   {
+    "date": "2026-12-28",
+    "status": "Payment Completed",
+    "sale": 12.43,
+    "commission": 0.87,
+    "title": "Motion Sensor Lamp Night Light Wireless LED USB Type C Recha"
    }
   ]
  },
