@@ -243,7 +243,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-28": 12
+  "2026-12-28": 13
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -315,6 +315,7 @@
   "B0C9RW9C72": "2026-12-14T15:31:22.939642+00:00",
   "B0C9RWN5DH": "2026-12-21T18:47:16.547019+00:00",
   "B0C9S3ZD41": "2026-12-08T16:01:13.440763+00:00",
+  "B0CCSX112S": "2026-12-28T09:31:05.687468+00:00",
   "B0CF2DP48G": "2026-12-06T18:30:57.974560+00:00",
   "B0CH1CY8RK": "2026-12-21T19:46:39.951933+00:00",
   "B0CHN6XY9C": "2026-12-10T19:31:31.341087+00:00",
@@ -862,6 +863,7 @@
   "dust proof cover for": "2026-12-13T15:15:51.325011+00:00",
   "eadem tinted lip balm": "2026-12-17T05:36:20.317808+00:00",
   "easy-install wall-mounted mop broom": "2026-12-26T10:02:09.084584+00:00",
+  "eddie bauer rainier pants": "2026-12-28T09:31:05.687473+00:00",
   "edifier g ii bluetooth": "2026-12-09T19:31:34.851937+00:00",
   "edifier mg computer sound": "2026-12-27T17:07:07.301141+00:00",
   "edifier r bt active": "2026-12-27T17:07:07.220549+00:00",
@@ -3105,7 +3107,7 @@
  "last_group_at": "2026-12-27T17:07:07.373357+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-27T16:34:49.192308+00:00",
- "last_post_at": "2026-12-28T09:01:34.475039+00:00",
+ "last_post_at": "2026-12-28T09:31:05.687222+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4254,17 +4256,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-28T09:30:00+00:00",
-   "id": "B0CCSKMFML",
-   "not_before": "2026-12-28T09:30:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1227-B0CCSKMFML",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0CCSKMFML"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T10:15:00+00:00",
    "id": "B09V7Z4TJG",
    "not_before": "2026-12-28T10:15:00+00:00",
@@ -4347,14 +4338,6 @@
   },
   {
    "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-28-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-28-11",
@@ -4374,6 +4357,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-28-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-28-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4703,6 +4694,7 @@
   "B0CBP8CL71": "2026-12-02T14:20:38.685746+00:00",
   "B0CBP9H61D": "2026-12-06T17:01:14.250922+00:00",
   "B0CCP5M5BS": "2026-12-06T16:45:54.750711+00:00",
+  "B0CCSKMFML": "2026-12-28T09:31:05.644161+00:00",
   "B0CDH69RMR": "2026-11-29T10:01:03.458666+00:00",
   "B0CDZ88Z4B": "2026-12-13T19:30:52.406781+00:00",
   "B0CF9Z5SLZ": "2026-11-26T18:33:59.331892+00:00",
@@ -5953,10 +5945,10 @@
  "proven_day": "2026-12-28",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/UGREEN",
   "pick",
-  "aliexpress/yoga mat"
+  "aliexpress/yoga mat",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -5969,15 +5961,14 @@
  "recent_themes": [
   "fashion",
   "fashion",
-  "fashion",
   "home",
   "fashion",
   "tech",
   "home",
-  "sport"
+  "sport",
+  "fashion"
  ],
  "recent_titles": [
-  "GRACE KARIN 100% Merino Wool Sweater Women Crewneck Loose Fit Fall Sweaters",
   "Reebok 2 Pack Boys Fleece Zip Up Hoodie Jacket Kids Sweatshirt Teen Youth",
   "Uwant Y100 Carpet Spot Upholstery Cleaner Machine 600W 18kPa Dual Tank",
   "LISEN Retractable Car Charger, 84W Car Charger USB C Fast Charge, 4 in 1",
@@ -5988,7 +5979,8 @@
   "Nautica Men's Casual Lace-Up Sneakers, Stylish Oxford Walking Shoes - Lightweight, Comfortable, Versatile Everyday Footwear",
   "UGREEN 55W Power Bank 10000mAh Type C Cable Portable Fast Charging PowerBank for Redmi Note Xiaomi Mi 14 13 12 Portable Battery",
   "GORILLA GRIP Bathroom Rug, Strong Rubber Grip Backing, Oeko-TEX Certified",
-  "Yoga Mat Pilates Fitness Mat 3/4/6mm Thicknes Non Slip Yoga Cushion Travel Fitness Exercise Pad for Women Home Gym Floor Workout"
+  "Yoga Mat Pilates Fitness Mat 3/4/6mm Thicknes Non Slip Yoga Cushion Travel Fitness Exercise Pad for Women Home Gym Floor Workout",
+  "Eddie Bauer Men's Rainier Pants"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6420,7 +6412,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137222,
  "user_msgs": [
   {

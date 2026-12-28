@@ -1,35 +1,5 @@
 [
  {
-  "asin": "B01G3LZ08G",
-  "title": "PUMA Men's Tazon 6 Cross Training Shoes",
-  "title_he": "נעלי PUMA לגברים Tazon 6 Cross Training",
-  "price": "$70.00",
-  "was": "",
-  "discount": "",
-  "rating": "4.5",
-  "reviews": "47,000",
-  "rank": 0,
-  "source": "pick",
-  "message_id": 3508,
-  "image": "https://m.media-amazon.com/images/I/71GhctjfcdL._AC_SL1500_.jpg",
-  "variant": 307,
-  "store": "",
-  "link": "",
-  "sold": "",
-  "album_ids": [
-   3508,
-   3509
-  ],
-  "coupon": "",
-  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/c5c10e02-7592-4059-864c-a478bb39e4fe/default.jobtemplate.mp4.480.mp4",
-  "ships_il": "",
-  "site_image": "",
-  "category_slug": "pick",
-  "category_en": "Our pick",
-  "category_he": "הבחירה שלנו",
-  "posted_at": "2026-12-27T13:31:18.884989+00:00"
- },
- {
   "asin": "B07VP35GRR",
   "title": "Shuttle Art 80 Colored Pencils for Adults, Soft Core Color Pencil, Drawing Supplies for Adults Kids Artists Beginners Drawing Coloring Sketching",
   "title_he": "Shuttle Art 80 עפרונות צבעוניים למבוגרים, עיפרון צבע ליבה רך, ציוד ציור למבוגרים ילדים אמנים ציור ציור מתחילים צביעה...",
@@ -1159,5 +1129,35 @@
   "category_en": "Fitness",
   "category_he": "כושר",
   "posted_at": "2026-12-28T09:01:34.473476+00:00"
+ },
+ {
+  "asin": "B0CCSKMFML",
+  "title": "Eddie Bauer Men's Rainier Pants",
+  "title_he": "אדי באואר מכנסי גשם לגברים",
+  "price": "$41.24",
+  "was": "$70.00",
+  "discount": "41%",
+  "rating": "4.3",
+  "reviews": "2,491",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3571,
+  "image": "https://m.media-amazon.com/images/I/61B-TvwXM1L._AC_SL1500_.jpg",
+  "variant": 726,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3571,
+   3572
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/al-na-9d5791cf-3faf/f42ec698-4025-4e9d-975e-86e028b0ae44.mp4/productVideoOptimized.mp4",
+  "ships_il": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-28T09:31:05.685834+00:00"
  }
 ]
