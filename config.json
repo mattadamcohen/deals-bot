@@ -7064,6 +7064,26 @@
       "over_cap_ok": true,
       "sid": "pick-1228g-1005013601786253",
       "not_before": "2026-12-28T19:45:00+00:00"
+    },
+    {
+      "store": "aliexpress",
+      "id": "1005010576787767",
+      "url": "https://s.click.aliexpress.com/e/_c3ZN7dVO",
+      "alt": [],
+      "over_cap_ok": true,
+      "sid": "pick-1228h-1005010576787767",
+      "not_before": "2026-12-28T18:10:00+00:00"
+    },
+    {
+      "store": "amazon",
+      "id": "B0CRC73JTS",
+      "url": "https://link.amazon/B05Srusjn",
+      "require": [],
+      "alt": [],
+      "at": "2026-12-28T18:50:00+00:00",
+      "not_before": "2026-12-28T18:50:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-1228h-B0CRC73JTS"
     }
   ],
   "giftbox_alternate": true,
