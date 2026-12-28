@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T05:22:05.358209+00:00",
+ "generated_at": "2026-12-28T09:31:22.741518+00:00",
  "telegram": {
-  "subscribers": 714,
+  "subscribers": 715,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -113,7 +113,7 @@
    },
    {
     "date": "2026-12-28",
-    "subs": 714
+    "subs": 715
    }
   ],
   "giveaway_entries": 12,
@@ -147,11 +147,11 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1521,
+  "total": 1527,
   "by_day": [
    [
     "2026-11-14",
-    6
+    5
    ],
    [
     "2026-11-15",
@@ -199,7 +199,7 @@
    ],
    [
     "2026-11-26",
-    41
+    40
    ],
    [
     "2026-11-27",
@@ -223,7 +223,7 @@
    ],
    [
     "2026-12-02",
-    36
+    35
    ],
    [
     "2026-12-03",
@@ -243,7 +243,7 @@
    ],
    [
     "2026-12-07",
-    36
+    35
    ],
    [
     "2026-12-08",
@@ -327,22 +327,22 @@
    ],
    [
     "2026-12-28",
-    2
+    12
    ]
   ],
   "by_store": {
-   "amazon": 699,
-   "aliexpress": 783,
+   "aliexpress": 785,
+   "amazon": 703,
    "ksp": 39
   },
   "by_theme": {
-   "tech": 323,
-   "fashion": 306,
+   "tech": 324,
+   "fashion": 309,
    "other": 262,
-   "home": 215,
+   "home": 216,
    "kids": 178,
    "kitchen": 104,
-   "sport": 46,
+   "sport": 47,
    "car": 46,
    "beauty": 41
   },
@@ -351,18 +351,18 @@
  },
  "instagram": {
   "followers": 288,
-  "posts": 184
+  "posts": 185
  },
  "aliexpress": {
-  "items": 142,
-  "sales": 1295.97,
-  "commission": 75.74,
+  "items": 143,
+  "sales": 1297.75,
+  "commission": 75.9,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 49,
    "Invalid": 2,
-   "Payment Completed": 93
+   "Payment Completed": 94
   },
   "by_day": [
    [
@@ -529,9 +529,9 @@
    ],
    [
     "2026-12-27",
-    4,
-    27.32,
-    1.89
+    5,
+    29.1,
+    2.05
    ]
   ],
   "orders": [
@@ -1514,6 +1514,13 @@
     "sale": 26.31,
     "commission": 1.84,
     "title": "SONOFF MINI-ZBD MINI Dry Zigbee Dry Contact Smart Switch AC "
+   },
+   {
+    "date": "2026-12-27",
+    "status": "Payment Completed",
+    "sale": 1.78,
+    "commission": 0.16,
+    "title": "1-5M Self-Adhesive Pants Hem Paste Tape Trouser Edge Paste I"
    },
    {
     "date": "2026-12-27",
