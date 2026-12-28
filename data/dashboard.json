@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T14:16:33.047595+00:00",
+ "generated_at": "2026-12-28T15:46:12.622433+00:00",
  "telegram": {
-  "subscribers": 716,
+  "subscribers": 717,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -113,7 +113,7 @@
    },
    {
     "date": "2026-12-28",
-    "subs": 716
+    "subs": 717
    }
   ],
   "giveaway_entries": 12,
@@ -147,7 +147,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1541,
+  "total": 1544,
   "by_day": [
    [
     "2026-11-14",
@@ -275,7 +275,7 @@
    ],
    [
     "2026-12-15",
-    57
+    56
    ],
    [
     "2026-12-16",
@@ -327,20 +327,20 @@
    ],
    [
     "2026-12-28",
-    26
+    30
    ]
   ],
   "by_store": {
-   "amazon": 714,
-   "aliexpress": 788,
+   "amazon": 716,
+   "aliexpress": 789,
    "ksp": 39
   },
   "by_theme": {
-   "tech": 326,
+   "tech": 327,
    "fashion": 315,
-   "other": 265,
-   "home": 218,
-   "kids": 179,
+   "other": 267,
+   "home": 217,
+   "kids": 180,
    "kitchen": 104,
    "sport": 47,
    "car": 46,
@@ -350,19 +350,19 @@
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 287,
+  "followers": 289,
   "posts": 186
  },
  "aliexpress": {
-  "items": 147,
-  "sales": 1347.9,
-  "commission": 79.39,
+  "items": 152,
+  "sales": 1375.59,
+  "commission": 81.03,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 50,
    "Invalid": 2,
-   "Payment Completed": 97
+   "Payment Completed": 102
   },
   "by_day": [
    [
@@ -535,9 +535,9 @@
    ],
    [
     "2026-12-28",
-    4,
-    50.15,
-    3.49
+    9,
+    77.84,
+    5.13
    ]
   ],
   "orders": [
@@ -1555,6 +1555,41 @@
     "sale": 13.36,
     "commission": 0.93,
     "title": "1:16 Scale Remote Control Monster Truck High Speeds 20KM/H O"
+   },
+   {
+    "date": "2026-12-28",
+    "status": "Payment Completed",
+    "sale": 2.96,
+    "commission": 0.2,
+    "title": "Fashion Square Dial Men's Watches Minimalist Quartz Watch Ca"
+   },
+   {
+    "date": "2026-12-28",
+    "status": "Payment Completed",
+    "sale": 2.17,
+    "commission": 0.06,
+    "title": "Type-C 2.0 Mini TF Card Reader External Storage Black Stretc"
+   },
+   {
+    "date": "2026-12-28",
+    "status": "Payment Completed",
+    "sale": 13.83,
+    "commission": 0.96,
+    "title": "Oxford Cloth Egg Chair Cover, Outdoor Hanging Swing Cover fo"
+   },
+   {
+    "date": "2026-12-28",
+    "status": "Payment Completed",
+    "sale": 2.97,
+    "commission": 0.02,
+    "title": "Removable Small Spanner G1/2 Universal Hose Spanner Bellows "
+   },
+   {
+    "date": "2026-12-28",
+    "status": "Payment Completed",
+    "sale": 5.76,
+    "commission": 0.4,
+    "title": "Multifunctional Metal Stapler Use 24/6 26/6 Staples 360 Degr"
    },
    {
     "date": "2026-12-28",
