@@ -12,6 +12,7 @@ log_f = bot.ROOT / "data" / "posts.json"
 posts = json.loads(log_f.read_text())
 p = next(x for x in posts if x["asin"] == asin.strip())
 p["title_he"] = title.strip()
+p["title_he_fixed"] = title.strip()  # the caption uses this exact title instead of translating again
 if en and en[0].strip():
     p["title"] = en[0].strip()
 cats = {c["en"]: c for c in bot.CONFIG["categories"]}
