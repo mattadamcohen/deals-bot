@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-29": 10
+  "2026-12-29": 11
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -342,6 +342,7 @@
   "B0CQR963W4": "2026-11-30T07:49:01.229428+00:00",
   "B0CRD19J1K": "2026-12-12T11:17:47.411183+00:00",
   "B0CS2N6XTG": "2026-12-27T19:19:08.350940+00:00",
+  "B0CS6C3HF1": "2026-12-29T08:01:18.112977+00:00",
   "B0CT2BSWZC": "2026-12-12T07:06:38.815986+00:00",
   "B0CTMVF911": "2026-12-17T06:19:39.500687+00:00",
   "B0CV232LPZ": "2026-11-30T18:06:26.634477+00:00",
@@ -844,6 +845,7 @@
   "crossgun jet turbo king": "2026-11-28T20:19:41.827584+00:00",
   "crucial bx gb d": "2026-12-13T10:19:57.818727+00:00",
   "crucial x tb portable": "2026-12-01T08:01:22.584233+00:00",
+  "crz yoga butterluxe leggings": "2026-12-29T08:01:18.112985+00:00",
   "cuisinart acaciafusion set of": "2026-12-12T10:04:11.852490+00:00",
   "cuisinart cfe- psn sienna": "2026-12-14T17:18:58.325400+00:00",
   "cuisinart pc ceramic coated": "2026-12-09T17:09:32.838104+00:00",
@@ -3180,7 +3182,7 @@
  "last_group_at": "2026-12-28T17:04:19.244807+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-28T18:05:41.135607+00:00",
- "last_post_at": "2026-12-29T07:31:10.654177+00:00",
+ "last_post_at": "2026-12-29T08:01:18.112647+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4313,25 +4315,6 @@
  },
  "pick_queue": [
   {
-   "alt": [],
-   "at": "2026-12-28T19:40:00+00:00",
-   "id": "B09P1GB319",
-   "not_before": "2026-12-28T19:40:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1228i-B09P1GB319",
-   "store": "amazon",
-   "url": "https://link.amazon/B0dw8m43F"
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-28-21",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
@@ -4376,6 +4359,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-29-9",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-29-10",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4626,6 +4617,7 @@
   "B09NCHWVKG": "2026-12-09T15:02:14.277292+00:00",
   "B09NKZFTXS": "2026-11-22T17:45:46.941670+00:00",
   "B09NTNXZ5V": "2026-12-07T17:45:54.159524+00:00",
+  "B09P1GB319": "2026-12-29T08:01:17.953889+00:00",
   "B09R8S6RGC": "2026-12-09T07:01:25.309297+00:00",
   "B09RTVD1GF": "2026-11-18T17:00:58.161748+00:00",
   "B09V7Z4TJG": "2026-11-27T14:49:08.322837+00:00",
@@ -6018,17 +6010,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "fashion",
   "fashion",
   "tech",
   "car",
   "kids",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "Veken 34oz French Press Coffee Maker, No Plastic Touching Cafe,1 L Cafetera",
   "findway Ski Goggles OTG - Over Glasses Snow/Snowboard Goggles for Men, Women & Youth - 100% UV Protection",
   "Women's Slip on Chelsea Ankle Boots",
   "CATERSIDE Fashion Men Sunglasses Small Frame Square Personalized Design Sun Glasses Women Travel Party Business Festival Gift",
@@ -6039,7 +6030,8 @@
   "Electric Umbrella Rechargeable Automatic Folding Windproof UV Protection One Button Smart Rain Parasol Portable Travel Gifts",
   "Wireless Peak Car Jump Starter, Portable Emergency Booster & Car Power Supply, All-in-One Backup Power for Vehicle SUV Truck",
   "Owala FreeSip Kids Stainless Steel Water Bottle 16 oz Celestial Sphere",
-  "YATSKIA 7 Chakra Crystal Tree of Life \u2013 Crystal Money Tree Gift for Women, Christmas Decor, Birthday, Anniversary & Housewarming Gift for Mom, Wife, Sister & Friends"
+  "YATSKIA 7 Chakra Crystal Tree of Life \u2013 Crystal Money Tree Gift for Women, Christmas Decor, Birthday, Anniversary & Housewarming Gift for Mom, Wife, Sister & Friends",
+  "CRZ YOGA Butterluxe Leggings 25\""
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6498,7 +6490,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 14,
+ "since_ali": 15,
  "tg_offset": 260137245,
  "user_msgs": [
   {
