@@ -3126,6 +3126,17 @@ def campaign_post(state, mode=None):
         if over_cap(info) and not c.get("over_cap_ok"):  # Matt, Dec 19: campaigns follow the $75 cap too
             log(f"campaign {c['sid']}: {info.get('price')} is over the ${CONFIG.get('max_price_usd', 75)} cap, skipping")
             continue
+        if c.get("album_asins"):  # one post showing several colours/designs, a different one first each time (Matt, Dec 29)
+            al = c["album_asins"]
+            k = state.get("campaign_rot", {}).get(c["sid"], 0) % len(al)
+            pics = []
+            for va in al[k:] + al[:k]:
+                vi = info if va == c["asin"] else (campaign_product(state, {"asin": va}) or {})
+                if vi.get("price") and vi.get("shipping") not in ("no", "paid") and (vi.get("gallery") or vi.get("image")):
+                    pics.append((vi.get("gallery") or [vi["image"]])[0])
+            pics = list(dict.fromkeys(pics))
+            if len(pics) > 1:
+                c = dict(c, images=pics, photos=len(pics))
         text = campaign_caption(c, info, len(sent))
         if mode == "test":
             tg("sendMessage", chat_id=str(CONFIG.get("owner_chat_id")), text=f"📝 Campaign PREVIEW ({c['sid']}), not posted:")
@@ -3134,7 +3145,7 @@ def campaign_post(state, mode=None):
             continue
         if (ids := campaign_send(c, info, text, TG_CHAT)):
             campaign_remember(c, {"asin": c.get("asin"), "link": c.get("link")}, info, ids)
-            if c.get("rotate_asins"):
+            if c.get("rotate_asins") or c.get("album_asins"):
                 state.setdefault("campaign_rot", {})[c["sid"]] = state.get("campaign_rot", {}).get(c["sid"], 0) + 1
             sent.extend(k for k in [f"{slot[:10]}-{h}" for h in c.get("hours", []) if h <= int(slot[11:])] + [slot] if k not in sent)  # earlier missed slots that day count as done
             state["campaign_sent"][c["sid"]] = sent[-60:]
