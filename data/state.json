@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-29": 5
+  "2026-12-29": 6
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -584,6 +584,7 @@
   "B0HL8PWZJ6": "2026-12-19T19:31:12.462361+00:00",
   "B0HLDWB1PR": "2026-12-14T08:16:31.634060+00:00",
   "B0HLKFXY24": "2026-12-03T07:15:54.675617+00:00",
+  "B0HM4DJDM1": "2026-12-29T06:16:07.209674+00:00",
   "B0HMCQKSNP": "2026-12-14T20:47:21.034617+00:00",
   "B0HMH9HPYN": "2026-12-27T14:16:53.814972+00:00",
   "B0HMY8GGBB": "2026-12-21T12:47:02.640812+00:00",
@@ -1518,7 +1519,7 @@
   "tommy hilfiger down alternative": "2026-12-01T20:16:07.802317+00:00",
   "tommy hilfiger hooded performance": "2026-12-17T07:02:07.693182+00:00",
   "tommy hilfiger leather orson": "2026-12-08T18:01:41.675474+00:00",
-  "tommy hilfiger lightweight water-resistant": "2026-12-16T10:03:58.144540+00:00",
+  "tommy hilfiger lightweight water-resistant": "2026-12-29T06:16:07.209680+00:00",
   "tommy hilfiger lightweight waterproof": "2026-12-10T18:01:36.448020+00:00",
   "tommy hilfiger long sleeve": "2026-12-28T11:01:16.022935+00:00",
   "tommy hilfiger puffer jacket": "2026-12-21T05:46:21.420253+00:00",
@@ -3172,7 +3173,7 @@
  "last_group_at": "2026-12-28T17:04:19.244807+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-28T18:05:41.135607+00:00",
- "last_post_at": "2026-12-29T06:01:20.997341+00:00",
+ "last_post_at": "2026-12-29T06:16:07.209403+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4306,17 +4307,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-28T17:15:00+00:00",
-   "id": "B0HM29M6D5",
-   "not_before": "2026-12-28T17:15:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1228f-B0HM29M6D5",
-   "store": "amazon",
-   "url": "https://link.amazon/B02Astgi4"
-  },
-  {
-   "alt": [],
    "id": "1005013601786253",
    "not_before": "2026-12-28T19:45:00+00:00",
    "over_cap_ok": true,
@@ -5152,6 +5142,7 @@
   "B0HKLLLPR5": "2026-12-18T15:46:23.337528+00:00",
   "B0HL8N82H6": "2026-12-19T19:31:12.398783+00:00",
   "B0HM1YDS6R": "2026-12-16T10:03:58.121899+00:00",
+  "B0HM29M6D5": "2026-12-29T06:16:07.180433+00:00",
   "B0HMC3TGW7": "2026-11-21T19:01:11.969851+00:00",
   "B0HN54M6Y2": "2026-12-05T17:45:50.768979+00:00",
   "B0HPN5F98K": "2026-12-08T19:18:42.662825+00:00",
@@ -6057,17 +6048,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "fashion",
   "kitchen",
   "other",
   "fashion",
   "fashion",
   "home",
   "fashion",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "EFAN Womens Modal Blend Wide Leg Casual Pants High Waisted Yoga Sweatpants",
   "Under Armour Men's Charged Assert 10 Shoes",
   "Jousen Men's Casual Dress Shoes Retro Oxfords Business Comfort Formal Shoes",
   "Mo Cuishle Valentines Day Gifts for Him, Shiatsu Heat Back & Neck Massager",
@@ -6078,7 +6068,8 @@
   "CATERSIDE Fashion Men Sunglasses Small Frame Square Personalized Design Sun Glasses Women Travel Party Business Festival Gift",
   "10-90pcs Fresh-keeping Storage Bags Zipper Sealed Food Bags for Fruits Grains Vegetables Meat Leakproof Freezer Storage Access",
   "ASPO Womens Winter Puffer Jacket Warm Cropped Quilted Jackets",
-  "ELLEVEN Women's Two-Tone Faux Fur Coat - Fluffy Jacket with Lapel Collar"
+  "ELLEVEN Women's Two-Tone Faux Fur Coat - Fluffy Jacket with Lapel Collar",
+  "Tommy Hilfiger Men's Lightweight Water-resistant Bomber Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6537,7 +6528,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 11,
+ "since_ali": 12,
  "tg_offset": 260137243,
  "user_msgs": [
   {
