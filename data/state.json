@@ -20,7 +20,6 @@
   "kids thermal printer": "2026-12-27T11:46:07.506819+00:00",
   "kids toys": "2026-12-28T14:16:21.662603+00:00",
   "kitchen gadgets": "2026-12-27T10:31:12.777748+00:00",
-  "lint remover": "2026-12-25T13:16:42.459598+00:00",
   "magnetic car phone holder": "2026-12-29T08:31:17.192822+00:00",
   "magsafe stand": "2026-12-26T20:31:38.446342+00:00",
   "makeup organizer": "2026-12-25T19:42:32.689418+00:00",
@@ -33,6 +32,7 @@
   "smart plug wifi": "2026-12-29T09:31:39.377824+00:00",
   "smart watch": "2026-12-26T05:16:14.238642+00:00",
   "squishy set": "2026-12-25T20:31:13.153088+00:00",
+  "switch controller": "2026-12-29T13:31:23.756745+00:00",
   "tool bag": "2026-12-27T16:16:19.587081+00:00",
   "tool set home": "2026-12-27T07:46:42.201118+00:00",
   "vegetable peeler": "2026-12-27T08:31:05.894518+00:00",
@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-29": 22
+  "2026-12-29": 23
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1458,6 +1458,7 @@
   "stainless steel coffee portafilter": "2026-12-20T12:31:09.299341+00:00",
   "stainless steel divided food": "2026-12-06T19:01:05.345085+00:00",
   "stainless steel wireless recharging": "2026-12-13T16:16:21.254376+00:00",
+  "stand holder for ps": "2026-12-29T13:31:40.227737+00:00",
   "stanley iceflow flip straw": "2026-12-16T06:47:09.341780+00:00",
   "stanley insulated tumbler multi-style": "2026-12-26T07:46:03.993834+00:00",
   "stanley quencher h flow": "2026-12-11T10:34:48.308489+00:00",
@@ -2497,7 +2498,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 887,
+ "giveaway_last_count": 886,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3310,7 +3311,7 @@
  "last_group_at": "2026-12-29T10:04:08.381235+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-29T13:06:28.857376+00:00",
- "last_post_at": "2026-12-29T13:16:16.382710+00:00",
+ "last_post_at": "2026-12-29T13:31:40.227519+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3432,7 +3433,7 @@
   },
   "2026-12-29": {
    "joined": 160,
-   "left": 1
+   "left": 2
   }
  },
  "next_category": 12,
@@ -4453,14 +4454,6 @@
  },
  "pick_queue": [
   {
-   "id": "1005012339990865",
-   "not_before": "2026-12-29T13:30:00+00:00",
-   "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
-   "over_cap_ok": true,
-   "sid": "proven-1005012339990865-2026-12-29",
-   "store": "aliexpress"
-  },
-  {
    "id": "1005012594224622",
    "not_before": "2026-12-29T18:00:00+00:00",
    "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
@@ -4566,6 +4559,14 @@
    "sid": "coupon-deal-2026-12-29-14",
    "store": "ali_coupon",
    "url": "coupon"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-29-14",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5796,6 +5797,7 @@
   "ali-1005010105919420": "2026-12-10T13:02:06.892116+00:00",
   "ali-1005010109614553": "2026-11-22T18:15:51.568598+00:00",
   "ali-1005010111453617": "2026-11-23T05:45:47.839435+00:00",
+  "ali-1005010113195221": "2026-12-29T13:31:40.195578+00:00",
   "ali-1005010114104695": "2026-12-11T19:01:53.219962+00:00",
   "ali-1005010128570415": "2026-12-25T12:01:04.252744+00:00",
   "ali-1005010137645720": "2026-12-05T18:30:55.102776+00:00",
@@ -6205,9 +6207,9 @@
  "proven_reset": "2026-12-25a",
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/building blocks set",
-  "pick"
+  "pick",
+  "aliexpress/switch controller"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -6219,16 +6221,15 @@
  ],
  "recent_themes": [
   "tech",
-  "tech",
   "fashion",
   "home",
   "car",
   "tech",
   "kids",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "YATSKIA 7 Chakra Crystal Tree of Life \u2013 Crystal Money Tree Gift for Women, Christmas Decor, Birthday, Anniversary & Housewarming Gift for Mom, Wife, Sister & Friends",
   "CRZ YOGA Butterluxe Leggings 25\"",
   "Universal Magnetic Air Vent Phone Mount Car Navigation Support Bracket Shock Resistant Smartphone Holder Auto Interior Accessory",
   "Schylling NeeDoh Nice Berg - Giant NeeDoh Nice Cube - Sensory Squeeze Toy with a Super Solid Squish (Pack of 1)",
@@ -6239,7 +6240,8 @@
   "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories",
   "Rocoren 10000mAh Magnetic PowerBank Fast Charging 5000mAh Power Bank Portable Wireless Charger Battery For iPhone 18 17 Pro Max",
   "NEW MK6022 1912PCS 1:8 New Technic Martin Aramco AMR25 Building Blocks MOC F1 Car DIY Assembly Model Set Toy Boy Christmas Gifts",
-  "Wrangler Authentics Men's Regular Fit Comfort Flex Waist Jean"
+  "Wrangler Authentics Men's Regular Fit Comfort Flex Waist Jean",
+  "1PCS Stand Holder for PS5 PS4 Switch Pro Xbox One Game Controller Wall Mount Gamepad Headphone Headset Hanging Bracket Hanger"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6704,8 +6706,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260137400,
+ "since_ali": 0,
+ "tg_offset": 260137401,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
