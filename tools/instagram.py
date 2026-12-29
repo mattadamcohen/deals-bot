@@ -37,7 +37,7 @@ def whoami():
     print("debug_token:", code, json.dumps({k: d.get(k) for k in ("type", "app_id", "is_valid", "expires_at", "scopes", "granular_scopes")})[:900])
     ids = {t for g in d.get("granular_scopes", []) for t in g.get("target_ids", [])}
     for i in ids:
-        c, b = get(f"https://graph.facebook.com/{V}/{i}", fields="id,username,name")
+        c, b = get(f"https://graph.facebook.com/{V}/{i}", fields="id,username,name,biography,website")
         print("target", i, c, json.dumps(b, ensure_ascii=False)[:300])
     checks = [
         ("facebook /me/businesses", f"https://graph.facebook.com/{V}/me/businesses",
