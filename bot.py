@@ -2491,6 +2491,32 @@ def manual_reply(state):
 
 
 
+FASHION_EXTRA = re.compile(r"\b(sweaters|jackets|coats|hoodies|tees|dresses|skirts|bras|tops|shoes?|sneakers?|boots?|sandals?|slippers?|loafers?|backpack|handbag|tote|purse|sunglasses|"
+                           r"watch for (?:men|women)|belt|beanie|scarf|swimwear|activewear|jean|skorts?|loungewear|lounge set)\b", re.I)
+
+
+def is_fashion_title(title):
+    return bool(re.search(CONFIG["clothing_regex"], title or "", re.I) or FASHION_EXTRA.search(title or ""))
+
+
+def is_fashion_slot(x):
+    if x.get("store") == "amazon_focus":
+        return bool(re.search(r"fashion|jeans|jacket|shoes|boots", str(x.get("id")), re.I))
+    return is_fashion_title(x.get("title"))
+
+
+def non_fashion_streak():
+    """How many channel posts (an album counts once) went out since the last fashion one."""
+    n, seen = 0, set()
+    for p in reversed(load_json(ROOT / "data" / "posts.json", [])):
+        if is_fashion_title(p.get("title")):
+            return n
+        if p.get("message_id") not in seen:
+            seen.add(p.get("message_id"))
+            n += 1
+    return n
+
+
 def manual_group_post(state, test=False, edit=False):
     """Matt's own groups (config "manual_groups": {sid, title_he, emoji, asins, not_before}): one album in the channel,
     each item still its own deal on the website. Goes out at/after not_before, once."""
@@ -3579,6 +3605,19 @@ def main():
                 ready = [x for x in ready if x not in held]
                 log(f"  AliExpress turn first: holding {len(held)} Amazon focus slot(s)")
         pk = ready[0] if ready else None
+        # Matt, Dec 29: never more than N non-fashion posts in a row. A fashion item goes next, even before an AliExpress turn.
+        limit = CONFIG.get("max_non_fashion_streak", 2)
+        dry = non_fashion_streak()
+        if limit and dry >= limit and not CONFIG.get("amazon_paused") and state.get("blocked_until", "") <= now().isoformat():
+            wear = [x for x in q if x.get("not_before", "") <= now().isoformat() and is_fashion_slot(x)]
+            if not wear:  # no fashion slot waiting: open one, women's/mixed and men's in turn
+                name = ("Men's brand fashion" if state.get("fashion_fill") == "Brand fashion" else "Brand fashion")
+                state["fashion_fill"] = name
+                wear = [{"store": "amazon_focus", "id": name, "url": "focus", "over_cap_ok": True, "focus": True,
+                         "sid": f"focus-fashion-fill-{now().strftime('%Y-%m-%d-%H%M')}"}]
+                q.append(wear[0])
+            pk = wear[0]
+            log(f"  {dry} posts in a row without fashion: next is {pk.get('sid')}")
     if due and not targeted and not OWNER_TEST and state.get("pick_queue") and pk:
         try:
             found = pick_details(pk, amz_factory)
