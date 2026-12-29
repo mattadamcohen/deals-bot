@@ -245,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-29": 12
+  "2026-12-29": 13
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -364,6 +364,7 @@
   "B0D89H2ZHD": "2026-12-07T17:08:46.003787+00:00",
   "B0D89WGS3J": "2026-12-14T19:16:27.421879+00:00",
   "B0D9KMJFXB": "2026-12-17T20:47:00.279513+00:00",
+  "B0D9ZP62TR": "2026-12-29T09:02:04.357136+00:00",
   "B0DB8BTVYJ": "2026-12-28T13:01:21.664313+00:00",
   "B0DBM6YV9F": "2026-12-06T17:01:14.328435+00:00",
   "B0DBSJ1ZMT": "2026-12-09T16:21:57.243759+00:00",
@@ -1414,6 +1415,7 @@
   "scale remote control monster": "2026-12-27T06:45:54.963248+00:00",
   "schylling needoh fuzz ball": "2026-12-19T11:16:45.566665+00:00",
   "schylling needoh mello mallo": "2026-12-21T09:17:09.473582+00:00",
+  "schylling needoh nice berg": "2026-12-29T09:02:04.357141+00:00",
   "screenless pocket digital camera": "2026-11-30T16:30:56.372652+00:00",
   "scrub daddy bbq steam": "2026-12-06T13:46:17.927778+00:00",
   "self adhesive caster wheels": "2026-12-21T17:16:36.191472+00:00",
@@ -1683,7 +1685,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-14-11",
   "focus-men-s-brand-fashion-2026-12-14-12",
   "focus-men-s-brand-fashion-2026-12-14-18",
   "focus-men-s-brand-fashion-2026-12-14-21",
@@ -1742,7 +1743,8 @@
   "focus-men-s-brand-fashion-2026-12-28-11",
   "focus-men-s-brand-fashion-2026-12-28-12",
   "focus-men-s-brand-fashion-2026-12-28-18",
-  "focus-men-s-brand-fashion-2026-12-28-21"
+  "focus-men-s-brand-fashion-2026-12-28-21",
+  "focus-men-s-brand-fashion-2026-12-29-11"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2524,7 +2526,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 741,
+ "giveaway_last_count": 887,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3171,7 +3173,107 @@
   "7160034625",
   "8137793783",
   "7874364861",
-  "8593242669"
+  "8593242669",
+  "8726777275",
+  "8185269292",
+  "8629476728",
+  "8642027864",
+  "7931171394",
+  "9047920851",
+  "8610207924",
+  "6871845927",
+  "8089688753",
+  "8908422451",
+  "8738731074",
+  "7488850521",
+  "8551479582",
+  "7670980226",
+  "8475204860",
+  "7074479638",
+  "9140572904",
+  "8979343494",
+  "8491684319",
+  "8937257062",
+  "8865057710",
+  "7517748295",
+  "8971011012",
+  "8064212879",
+  "8734218801",
+  "7992347073",
+  "8762181626",
+  "7840614996",
+  "8739241643",
+  "8059739380",
+  "8007693737",
+  "8872762044",
+  "8800061447",
+  "8423072923",
+  "8860534531",
+  "8693231382",
+  "8967995727",
+  "6784065903",
+  "8027836775",
+  "8701944547",
+  "8184568451",
+  "6866420780",
+  "6260134319",
+  "7953814321",
+  "8516515593",
+  "8054258404",
+  "8827152923",
+  "8449238742",
+  "8293653602",
+  "8407402596",
+  "8827652927",
+  "8638061265",
+  "8960214338",
+  "6827850712",
+  "8335196633",
+  "8913250769",
+  "8843340937",
+  "7797592147",
+  "8472062472",
+  "5992546054",
+  "8945142309",
+  "8992868701",
+  "8781581087",
+  "8613074775",
+  "8630072800",
+  "7693828748",
+  "8165098153",
+  "7914736229",
+  "8902843143",
+  "7957148105",
+  "7818801929",
+  "8706429227",
+  "8334630148",
+  "8923615140",
+  "8858084877",
+  "8345725606",
+  "8822649642",
+  "8903867533",
+  "8908154170",
+  "8710820628",
+  "8625431946",
+  "7733644546",
+  "8814241925",
+  "8922169659",
+  "8805559122",
+  "8711713104",
+  "9017471398",
+  "8840132473",
+  "8813252616",
+  "8094060788",
+  "9299258994",
+  "8773815443",
+  "9034235708",
+  "8928152255",
+  "9237589321",
+  "9262988881",
+  "7945769597",
+  "9290224885",
+  "8891473017",
+  "8676097272"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -3191,7 +3293,7 @@
  "last_group_at": "2026-12-28T17:04:19.244807+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-28T18:05:41.135607+00:00",
- "last_post_at": "2026-12-29T08:32:29.732477+00:00",
+ "last_post_at": "2026-12-29T09:02:04.356929+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3312,7 +3414,7 @@
    "left": 2
   },
   "2026-12-29": {
-   "joined": 14,
+   "joined": 114,
    "left": 1
   }
  },
@@ -4324,14 +4426,6 @@
  },
  "pick_queue": [
   {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-28-22",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "id": "1005012339990865",
    "not_before": "2026-12-29T13:30:00+00:00",
    "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
@@ -4348,26 +4442,37 @@
    "store": "aliexpress"
   },
   {
-   "focus": true,
-   "id": "Brand fashion",
+   "alt": [],
+   "id": "1005012374159499",
+   "not_before": "2026-12-29T14:46:00+00:00",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-29-8",
-   "store": "amazon_focus",
-   "url": "focus"
+   "sid": "pick-1229a-1005012374159499",
+   "store": "aliexpress",
+   "title": "7RYMS Qshot V2 Pro Wireless Magnetic Selfie Monitor",
+   "title_he": "7RYMS \u05de\u05e1\u05da \u05e1\u05dc\u05e4\u05d9 \u05de\u05d2\u05e0\u05d8\u05d9 \u05d0\u05dc\u05d7\u05d5\u05d8\u05d9 \u05dc\u05d8\u05dc\u05e4\u05d5\u05df, \u05e2\u05dd \u05e8\u05de\u05e7\u05d5\u05dc \u05d5\u05e9\u05dc\u05d8, \u05dc\u05e6\u05d9\u05dc\u05d5\u05dd \u05d1\u05de\u05e6\u05dc\u05de\u05d4 \u05d4\u05d0\u05d7\u05d5\u05e8\u05d9\u05ea",
+   "url": "https://s.click.aliexpress.com/e/_c2wZFa80"
   },
   {
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-29-9",
+   "sid": "focus-brand-fashion-2026-12-29-11",
    "store": "amazon_focus",
    "url": "focus"
   },
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "Men's brand fashion",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-29-10",
+   "sid": "focus-men-s-brand-fashion-2026-12-29-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-29-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4803,6 +4908,7 @@
   "B0D8JDPKKS": "2026-12-04T08:01:51.996241+00:00",
   "B0D96Q36G5": "2026-12-08T16:01:13.401856+00:00",
   "B0D9RPX853": "2026-11-17T19:46:09.833335+00:00",
+  "B0D9ZP62TR": "2026-12-29T09:02:04.282382+00:00",
   "B0DBF65JYY": "2026-11-24T10:31:25.512658+00:00",
   "B0DBHG7DBP": "2026-11-29T15:30:53.127960+00:00",
   "B0DBJ1YX3Z": "2026-12-12T08:16:42.113488+00:00",
@@ -6000,8 +6106,8 @@
  "recent_categories": [
   "pick",
   "pick",
-  "pick",
-  "aliexpress/magnetic car phone holder"
+  "aliexpress/magnetic car phone holder",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -6013,16 +6119,15 @@
  ],
  "recent_themes": [
   "fashion",
-  "fashion",
   "tech",
   "car",
   "kids",
   "home",
   "fashion",
-  "car"
+  "car",
+  "kids"
  ],
  "recent_titles": [
-  "Women's Slip on Chelsea Ankle Boots",
   "CATERSIDE Fashion Men Sunglasses Small Frame Square Personalized Design Sun Glasses Women Travel Party Business Festival Gift",
   "10-90pcs Fresh-keeping Storage Bags Zipper Sealed Food Bags for Fruits Grains Vegetables Meat Leakproof Freezer Storage Access",
   "ASPO Womens Winter Puffer Jacket Warm Cropped Quilted Jackets",
@@ -6033,7 +6138,8 @@
   "Owala FreeSip Kids Stainless Steel Water Bottle 16 oz Celestial Sphere",
   "YATSKIA 7 Chakra Crystal Tree of Life \u2013 Crystal Money Tree Gift for Women, Christmas Decor, Birthday, Anniversary & Housewarming Gift for Mom, Wife, Sister & Friends",
   "CRZ YOGA Butterluxe Leggings 25\"",
-  "Universal Magnetic Air Vent Phone Mount Car Navigation Support Bracket Shock Resistant Smartphone Holder Auto Interior Accessory"
+  "Universal Magnetic Air Vent Phone Mount Car Navigation Support Bracket Shock Resistant Smartphone Holder Auto Interior Accessory",
+  "Schylling NeeDoh Nice Berg - Giant NeeDoh Nice Cube - Sensory Squeeze Toy with a Super Solid Squish (Pack of 1)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6407,6 +6513,7 @@
   "pick-1228h-B0CRC73JTS",
   "pick-1228i-B08Z383N5X",
   "pick-1228i-B09P1GB319",
+  "pick-1229a-1005012374159499",
   "pick-ilwh-1005010186009844",
   "pick-ilwh-1005010206476028",
   "pick-ilwh-1005010729788746",
@@ -6492,8 +6599,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
- "tg_offset": 260137254,
+ "since_ali": 1,
+ "tg_offset": 260137354,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
