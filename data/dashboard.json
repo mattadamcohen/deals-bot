@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T20:13:29.971919+00:00",
+ "generated_at": "2026-12-29T04:38:28.668168+00:00",
  "telegram": {
-  "subscribers": 725,
+  "subscribers": 729,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -114,6 +114,10 @@
    {
     "date": "2026-12-28",
     "subs": 725
+   },
+   {
+    "date": "2026-12-29",
+    "subs": 729
    }
   ],
   "giveaway_entries": 12,
@@ -147,7 +151,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1564,
+  "total": 1567,
   "by_day": [
    [
     "2026-11-14",
@@ -327,21 +331,21 @@
    ],
    [
     "2026-12-28",
-    50
+    53
    ]
   ],
   "by_store": {
+   "amazon": 733,
    "aliexpress": 795,
-   "amazon": 730,
    "ksp": 39
   },
   "by_theme": {
    "tech": 334,
-   "fashion": 319,
-   "other": 274,
+   "fashion": 320,
+   "other": 275,
    "home": 217,
    "kids": 181,
-   "kitchen": 104,
+   "kitchen": 105,
    "car": 47,
    "sport": 47,
    "beauty": 41
@@ -350,19 +354,19 @@
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 291,
+  "followers": 293,
   "posts": 186
  },
  "aliexpress": {
-  "items": 153,
-  "sales": 1422.72,
-  "commission": 84.32,
+  "items": 154,
+  "sales": 1457.38,
+  "commission": 86.74,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 50,
+   "Buyer Confirmed Receipt": 53,
    "Invalid": 2,
-   "Payment Completed": 103
+   "Payment Completed": 101
   },
   "by_day": [
    [
@@ -535,9 +539,9 @@
    ],
    [
     "2026-12-28",
-    10,
-    124.97,
-    8.42
+    11,
+    159.63,
+    10.84
    ]
   ],
   "orders": [
@@ -985,27 +989,6 @@
    {
     "date": "2026-12-13",
     "status": "Payment Completed",
-    "sale": 3.22,
-    "commission": 0.22,
-    "title": "Six-Speed Automatic Electric Toothbrush Adult & Children's U"
-   },
-   {
-    "date": "2026-12-13",
-    "status": "Payment Completed",
-    "sale": 19.55,
-    "commission": 1.36,
-    "title": "3D Joystick Desoldering Iron Tip with 80W 936 Soldering Iron"
-   },
-   {
-    "date": "2026-12-13",
-    "status": "Payment Completed",
-    "sale": 9.14,
-    "commission": 0.64,
-    "title": "7 Fins Replacement Parts Extractor Blade Assembly Fit for Nu"
-   },
-   {
-    "date": "2026-12-13",
-    "status": "Payment Completed",
     "sale": 19.4,
     "commission": 1.35,
     "title": "20A Smart EU Plug Matter WiFi Socket 16A Timer Outlet Suppor"
@@ -1037,6 +1020,27 @@
     "sale": 3.56,
     "commission": 0.03,
     "title": "For Apple Watch Ultra 4 3 2 1 49mm Easy To Install Tempered "
+   },
+   {
+    "date": "2026-12-13",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 3.22,
+    "commission": 0.22,
+    "title": "Six-Speed Automatic Electric Toothbrush Adult & Children's U"
+   },
+   {
+    "date": "2026-12-13",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 19.55,
+    "commission": 1.36,
+    "title": "3D Joystick Desoldering Iron Tip with 80W 936 Soldering Iron"
+   },
+   {
+    "date": "2026-12-13",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 9.14,
+    "commission": 0.64,
+    "title": "7 Fins Replacement Parts Extractor Blade Assembly Fit for Nu"
    },
    {
     "date": "2026-12-13",
@@ -1555,6 +1559,13 @@
     "sale": 13.36,
     "commission": 0.93,
     "title": "1:16 Scale Remote Control Monster Truck High Speeds 20KM/H O"
+   },
+   {
+    "date": "2026-12-28",
+    "status": "Payment Completed",
+    "sale": 34.66,
+    "commission": 2.42,
+    "title": "8BitDo Ultimate 3C+ Wireless Controller for Windows 10/11 & "
    },
    {
     "date": "2026-12-28",
