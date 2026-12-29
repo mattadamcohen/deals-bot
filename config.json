@@ -8556,32 +8556,738 @@
   "boosts": [],
   "campaigns": [
     {
-      "sid": "cc-confu",
-      "asin": "B0DDC9GZW7",
-      "link": "x",
+      "sid": "cc-tqd",
+      "asin": "B0HNJWXKSF",
+      "link": "https://www.amazon.com/dp/B0HNJWXKSF?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1FLDVVNVITAIM&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.1FLDVVNVITAIM_1798554048916",
       "hours": [
-        20
+        13
       ],
+      "every_days": 2,
+      "start": "2026-12-30T00:00:00+00:00",
       "from": "2099-01-01T00:00:00+00:00",
-      "until": "2027-02-08",
+      "until": "2027-01-04",
+      "photos": 2,
       "caption_he": [
         [
-          "{price}"
+          "👗 <b>שמלת מיני עם כתפיים חשופות</b>",
+          "Trendy Queen שמלה קלילה ומחמיאה, מתאימה לאירועים, ליציאות ולחופשה. במגוון צבעים",
+          "",
+          "{price}",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ],
+      "rotate_asins": [
+        "B0HNJWXKSF",
+        "B0HNK36L1P"
+      ]
+    },
+    {
+      "sid": "cc-tqt",
+      "asin": "B0HNMRGF2X",
+      "link": "https://www.amazon.com/dp/B0HNMRGF2X?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1ZZBOKJYWADC8&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.1ZZBOKJYWADC8_1798554048917",
+      "hours": [
+        13
+      ],
+      "every_days": 2,
+      "start": "2026-12-31T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-01-09",
+      "photos": 2,
+      "caption_he": [
+        [
+          "👚 <b>טישירט קרופ צמודה ונעימה לנשים</b>",
+          "Trendy Queen חולצה קצרה מתערובת כותנה נמתחת, לאימון או ליציאה",
+          "",
+          "{price}",
+          "⭐ 4.7 מתוך 5",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}",
+          "",
+          "🤝 פרסומת · קישור שותף"
         ]
       ]
     },
     {
-      "sid": "cc-crimper",
-      "asin": "B0H5BTZ5D8",
-      "link": "x",
+      "sid": "cc-efan",
+      "asin": "B0HMQXWCR5",
+      "link": "https://www.amazon.com/dp/B0HMQXWCR5?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.3G2AMYGVOG6W4&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.3G2AMYGVOG6W4_1798554048918",
       "hours": [
-        21
+        18
       ],
+      "every_days": 2,
+      "start": "2026-12-30T00:00:00+00:00",
       "from": "2099-01-01T00:00:00+00:00",
-      "until": "2027-02-23",
+      "until": "2027-01-14",
+      "photos": 2,
       "caption_he": [
         [
-          "{price}"
+          "🧥 <b>קפוצ'ון עם רוכסן לגברים, גזרה רחבה</b>",
+          "EFAN קפוצ'ון חם ונעים עם צווארון גבוה וכיסים, לחורף וליום יום",
+          "",
+          "{price}",
+          "⭐ 4.8 מתוך 5",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ],
+      "rotate_asins": [
+        "B0HMQXWCR5",
+        "B0HMR8BVL7"
+      ]
+    },
+    {
+      "sid": "cc-ua",
+      "asin": "ua",
+      "link": "",
+      "hours": [
+        19
+      ],
+      "every_days": 2,
+      "start": "2026-12-30T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-01-06",
+      "video": true,
+      "items": [
+        {
+          "asin": "B0FXMZBGH5",
+          "link": "https://www.amazon.com/dp/B0FXMZBGH5?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2981PJ27P99O4&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.2981PJ27P99O4_1798554048919",
+          "name_he": "👟 Under Armour Lockdown 8 למבוגרים, אדום"
+        },
+        {
+          "asin": "B0FXN14NB1",
+          "link": "https://www.amazon.com/dp/B0FXN14NB1?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2981PJ27P99O4&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.2981PJ27P99O4_1798554048920",
+          "name_he": "👟 Under Armour Lockdown 8 למבוגרים, שחור לבן"
+        },
+        {
+          "asin": "B0FXN3G6L8",
+          "link": "https://www.amazon.com/dp/B0FXN3G6L8?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2981PJ27P99O4&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.2981PJ27P99O4_1798554048921",
+          "name_he": "👟 Lockdown 8 לנוער"
+        },
+        {
+          "asin": "B0FXMWTH6Y",
+          "link": "https://www.amazon.com/dp/B0FXMWTH6Y?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2981PJ27P99O4&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.2981PJ27P99O4_1798554048922",
+          "name_he": "👟 Lockdown 8 לילדים קטנים"
+        }
+      ],
+      "sets": [
+        [
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1
+        ]
+      ],
+      "set_captions": [
+        [
+          "🏀 <b>Under Armour Lockdown 8 במחיר שלא תמצאו בחנות</b>",
+          "נעלי כדורסל יוניסקס, נוחות גם למגרש וגם ליום יום",
+          "",
+          "{items}",
+          "🇮🇱 משלוח חינם",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ],
+        [
+          "🏀 <b>Under Armour Lockdown 8 לילדים ולנוער</b>",
+          "נעלי כדורסל נוחות לאימונים, לחוגים ולבית הספר",
+          "",
+          "{items}",
+          "🇮🇱 משלוח חינם",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ],
+        [
+          "🏀 <b>Under Armour Lockdown 8, גם בצבע הזה</b>",
+          "נעלי כדורסל יוניסקס, נוחות גם למגרש וגם ליום יום",
+          "",
+          "{items}",
+          "🇮🇱 משלוח חינם",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ]
+    },
+    {
+      "sid": "cc-toy",
+      "asin": "B0D2GGDV8J",
+      "link": "https://www.amazon.com/dp/B0D2GGDV8J?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2HK8AA0O20AVS&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.2HK8AA0O20AVS_1798554048923",
+      "hours": [
+        17
+      ],
+      "every_days": 2,
+      "start": "2026-12-30T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-01-08",
+      "photos": 2,
+      "caption_he": [
+        [
+          "🚀 <b>זוג חולצות Toy Story לבנים</b>",
+          "Disney מארז 2 חולצות עם באז שנות אור, וודי ורקס. תערובת כותנה נעימה, במידות לילדים",
+          "",
+          "{price}",
+          "⭐ 4.7 מתוך 5",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ],
+      "rotate_asins": [
+        "B0D2GGDV8J",
+        "B0F5KCZ343",
+        "B0D1W1S7ZB",
+        "B0F5K3667H",
+        "B0FGKK9M4N"
+      ]
+    },
+    {
+      "sid": "cc-skort",
+      "asin": "B0HNN22PFP",
+      "link": "https://www.amazon.com/dp/B0HNN22PFP?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.IK87EVKSRHGY&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.IK87EVKSRHGY_1798554048924",
+      "hours": [
+        16
+      ],
+      "every_days": 2,
+      "start": "2026-12-31T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-01-14",
+      "photos": 2,
+      "caption_he": [
+        [
+          "🎀 <b>זוג חצאיות מכנס של Disney לבנות</b>",
+          "מארז 2 חצאיות עם מכנסון מובנה, לגן, לבית הספר ולחוג ריקוד",
+          "",
+          "{price}",
+          "⭐ 4.7 מתוך 5",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ]
+    },
+    {
+      "sid": "cc-ek1",
+      "asin": "B0HP96C2GW",
+      "link": "https://www.amazon.com/dp/B0HP96C2GW?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.179OQS92ZYB47&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.179OQS92ZYB47_1798554048925",
+      "hours": [
+        10
+      ],
+      "every_days": 3,
+      "start": "2026-12-30T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-01-16",
+      "photos": 2,
+      "caption_he": [
+        [
+          "🛋️ <b>סט נוח לנשים: חולצה ומכנסיים רחבים</b>",
+          "Ekouaer סט תואם עם כיסים, נעים לבית, לטיסה ולסידורים",
+          "",
+          "{price}",
+          "⭐ 4.6 מתוך 5",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ]
+    },
+    {
+      "sid": "cc-ek2",
+      "asin": "B0HL7V21Y9",
+      "link": "https://www.amazon.com/dp/B0HL7V21Y9?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2O2SMEIJV430M&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.2O2SMEIJV430M_1798554048926",
+      "hours": [
+        10
+      ],
+      "every_days": 3,
+      "start": "2026-12-31T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-01-20",
+      "photos": 2,
+      "caption_he": [
+        [
+          "🌴 <b>סט קיצי לנשים: חולצה ושורט</b>",
+          "Ekouaer סט תואם וקליל, מושלם לחופשה חמה ולבית",
+          "",
+          "{price}",
+          "⭐ 4.7 מתוך 5",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ]
+    },
+    {
+      "sid": "cc-cam",
+      "asin": "cam",
+      "link": "",
+      "hours": [
+        8
+      ],
+      "every_days": 3,
+      "start": "2026-12-30T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-03-31",
+      "video": true,
+      "items": [
+        {
+          "asin": "B0GXT9CXT1",
+          "link": "https://www.amazon.com/dp/B0GXT9CXT1?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.TONSE65MXOAJ&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.TONSE65MXOAJ_1798554048927",
+          "name_he": "🎥 Acer A640, מצלמת רשת 4K עם פוקוס אוטומטי"
+        },
+        {
+          "asin": "B0GJD6PHTZ",
+          "link": "https://www.amazon.com/dp/B0GJD6PHTZ?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.TONSE65MXOAJ&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.TONSE65MXOAJ_1798554048928",
+          "name_he": "🎥 Acer A610, מצלמת רשת 1080p עם כיסוי פרטיות"
+        }
+      ],
+      "sets": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "set_captions": [
+        [
+          "🎥 <b>מצלמת רשת 4K של Acer במחיר מבצע</b>",
+          "מיקרופון שמסנן רעשים, מושלמת לזום, לעבודה מהבית ולסטרימינג",
+          "",
+          "{items}",
+          "🇮🇱 משלוח חינם",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ],
+        [
+          "🎥 <b>מצלמת רשת של Acer לשיחות ברורות</b>",
+          "מיקרופונים מסנני רעש, מחברים ומתחילים, לזום ול-Teams",
+          "",
+          "{items}",
+          "🇮🇱 משלוח חינם",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ]
+    },
+    {
+      "sid": "cc-ca41",
+      "asin": "B0HJCRMCP3",
+      "link": "https://www.amazon.com/dp/B0HJCRMCP3?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.6BGWOOJDSYU4&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.6BGWOOJDSYU4_1798554048929",
+      "hours": [
+        14
+      ],
+      "every_days": 3,
+      "start": "2026-12-30T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-03-02",
+      "photos": 2,
+      "caption_he": [
+        [
+          "🕶️ <b>משקפי טייסים רטרו של CARFIA</b>",
+          "עדשות מקוטבות עם הגנת UV400, מסגרת אצטט ונרתיק עור. לנשים ולגברים",
+          "",
+          "{price}",
+          "⭐ 4.7 מתוך 5",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ],
+      "rotate_asins": [
+        "B0HJCRMCP3",
+        "B0HJCMZS53",
+        "B0HJCP4VP2",
+        "B0HJCP4Y9D",
+        "B0HJCN4KVH"
+      ]
+    },
+    {
+      "sid": "cc-ca52",
+      "asin": "B0D1QWQ7QC",
+      "link": "https://www.amazon.com/dp/B0D1QWQ7QC?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.167NZOLAKUSVY&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.167NZOLAKUSVY_1798554048930",
+      "hours": [
+        14
+      ],
+      "every_days": 3,
+      "start": "2027-01-01T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-02-28",
+      "photos": 2,
+      "caption_he": [
+        [
+          "🕶️ <b>משקפי שמש לנשים בסגנון קלאסי</b>",
+          "CARFIA משקפיים מקוטבים בעבודת יד, מחמיאים לרוב צורות הפנים",
+          "",
+          "{price}",
+          "⭐ 4.6 מתוך 5 · מעל 700 ביקורות",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ]
+    },
+    {
+      "sid": "cc-honey",
+      "asin": "B09TG8QP2Z",
+      "link": "https://www.amazon.com/dp/B09TG8QP2Z?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1JN17P1GO7BQI&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.1JN17P1GO7BQI_1798554048931",
+      "hours": [
+        22
+      ],
+      "every_days": 3,
+      "start": "2026-12-30T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-04-22",
+      "photos": 2,
+      "caption_he": [
+        [
+          "🧸 <b>סוף לבובות על הרצפה!</b>",
+          "<b>רשת אחסון לבובות נתלית על הדלת</b>",
+          "",
+          "{price}",
+          "⭐ 4.6 מתוך 5 · מעל 7,000 ביקורות",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ]
+    },
+    {
+      "sid": "cc-iu1",
+      "asin": "B0F6LW9682",
+      "link": "https://www.amazon.com/dp/B0F6LW9682?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2AQZHL0FSJS7P&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.2AQZHL0FSJS7P_1798554048932",
+      "hours": [
+        12
+      ],
+      "every_days": 3,
+      "start": "2026-12-30T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-01-31",
+      "photos": 2,
+      "caption_he": [
+        [
+          "🏃‍♀️ <b>טייץ מחטב עם כיסים לאימון</b>",
+          "IUGA טייץ בגזרה גבוהה, נמתח ולא שקוף בסקוואט לפי היצרן",
+          "",
+          "{price}",
+          "⭐ 4.5 מתוך 5 · מעל 1,100 ביקורות",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ]
+    },
+    {
+      "sid": "cc-iu2",
+      "asin": "B0DB8LV28B",
+      "link": "https://www.amazon.com/dp/B0DB8LV28B?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.28FUVAVQSSP25&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.28FUVAVQSSP25_1798554048933",
+      "hours": [
+        12
+      ],
+      "every_days": 3,
+      "start": "2026-12-31T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-03-31",
+      "photos": 2,
+      "caption_he": [
+        [
+          "👖 <b>ג'ינס מתרחב נוח כמו טייץ</b>",
+          "IUGA ג'ינס גבוה ונמתח עם גומי במותן ו-4 כיסים, בלי כפתורים ובלי רוכסן",
+          "",
+          "{price}",
+          "⭐ 4.2 מתוך 5 · מעל 560 ביקורות",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ]
+    },
+    {
+      "sid": "cc-sock",
+      "asin": "sock",
+      "link": "",
+      "hours": [
+        18
+      ],
+      "every_days": 3,
+      "start": "2026-12-31T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-01-31",
+      "video": true,
+      "items": [
+        {
+          "asin": "B0DBRF43QB",
+          "link": "https://www.amazon.com/dp/B0DBRF43QB?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2KVSUC1P8K7YU&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.2KVSUC1P8K7YU_1798554048934",
+          "name_he": "🧦 12 זוגות Reebok בגובה הקרסול"
+        },
+        {
+          "asin": "B087SRGS7P",
+          "link": "https://www.amazon.com/dp/B087SRGS7P?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2KVSUC1P8K7YU&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.2KVSUC1P8K7YU_1798554048935",
+          "name_he": "🧦 12 זוגות Reebok נמוכים שלא רואים בנעל"
+        },
+        {
+          "asin": "B0GW243YTX",
+          "link": "https://www.amazon.com/dp/B0GW243YTX?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2KVSUC1P8K7YU&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.2KVSUC1P8K7YU_1798554048936",
+          "name_he": "🧦 6 זוגות Reebok קלילים"
+        }
+      ],
+      "sets": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "set_captions": [
+        [
+          "🧦 <b>12 זוגות גרביים של Reebok</b>",
+          "גרבי ספורט לנשים, מרופדות ונושמות",
+          "",
+          "{items}",
+          "🇮🇱 משלוח חינם",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ],
+        [
+          "🧦 <b>גרביים של Reebok שלא מציצות מהנעל</b>",
+          "מארז גדול לנשים, מרופדות ומנדפות זיעה",
+          "",
+          "{items}",
+          "🇮🇱 משלוח חינם",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ],
+        [
+          "🧦 <b>גרביים קלילות של Reebok לאימון</b>",
+          "גרביים נמוכות לנשים עם לשונית נגד החלקה",
+          "",
+          "{items}",
+          "🇮🇱 משלוח חינם",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ]
+    },
+    {
+      "sid": "cc-bag",
+      "asin": "bag",
+      "link": "",
+      "hours": [
+        15
+      ],
+      "every_days": 3,
+      "start": "2026-12-30T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-01-31",
+      "video": true,
+      "items": [
+        {
+          "asin": "B0H3W4LN96",
+          "link": "https://www.amazon.com/dp/B0H3W4LN96?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.IPN7SNA0CW3M&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.IPN7SNA0CW3M_1798554048937",
+          "name_he": "🎒 Reebok Element, תיק גב לגברים ולנשים"
+        },
+        {
+          "asin": "B0GZQK5HW8",
+          "link": "https://www.amazon.com/dp/B0GZQK5HW8?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.IPN7SNA0CW3M&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.IPN7SNA0CW3M_1798554048938",
+          "name_he": "🎒 Reebok סט לילדים 2 ב-1, תיק עם תיק אוכל או קלמר"
+        }
+      ],
+      "sets": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "set_captions": [
+        [
+          "🎒 <b>תיק גב של Reebok לכל יום</b>",
+          "מרווח ומתאים לעבודה, לחדר כושר ולטיולים",
+          "",
+          "{items}",
+          "🇮🇱 משלוח חינם",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ],
+        [
+          "🎒 <b>סט תיק בית ספר של Reebok לילדים</b>",
+          "תיק עם תוספת תואמת, מוכן לבית הספר",
+          "",
+          "{items}",
+          "🇮🇱 משלוח חינם",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ]
+    },
+    {
+      "sid": "cc-vol",
+      "asin": "B0H4WSW2RB",
+      "link": "https://www.amazon.com/dp/B0H4WSW2RB?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1X3FASNL4YT6V&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.1X3FASNL4YT6V_1798554048939",
+      "hours": [
+        16
+      ],
+      "every_days": 3,
+      "start": "2026-12-30T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-02-01",
+      "photos": 2,
+      "caption_he": [
+        [
+          "❄️ <b>מעיל שרפה רך לבנות של Volcom</b>",
+          "פליז פרוותי ונעים עם רוכסן מלא וכיסים, לחורף ולבית הספר",
+          "",
+          "{price}",
+          "⭐ 4.2 מתוך 5",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ],
+      "rotate_asins": [
+        "B0H4WSW2RB",
+        "B0H4X832S6",
+        "B0H4WZD485"
+      ]
+    },
+    {
+      "sid": "cc-joy",
+      "asin": "B0HSCKBLGY",
+      "link": "https://www.amazon.com/dp/B0HSCKBLGY?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1MO2UT5XUQL0T&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.1MO2UT5XUQL0T_1798554048940",
+      "hours": [
+        9
+      ],
+      "every_days": 4,
+      "start": "2026-12-30T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-01-31",
+      "photos": 2,
+      "caption_he": [
+        [
+          "🚗 <b>מחזיק טלפון מגנטי לטסלה</b>",
+          "JOYROOM לדגמי Model 3 ו-Model Y, מגנט חזק ובלי הדבקה",
+          "",
+          "{price}",
+          "⭐ 4.6 מתוך 5",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ]
+    },
+    {
+      "sid": "cc-mic",
+      "asin": "B0HNT6GCXS",
+      "link": "https://www.amazon.com/dp/B0HNT6GCXS?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1VIB23KEW6EFV&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.1VIB23KEW6EFV_1798554048941",
+      "hours": [
+        9
+      ],
+      "every_days": 4,
+      "start": "2027-01-01T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-12-20",
+      "photos": 2,
+      "caption_he": [
+        [
+          "🎙️ <b>מיקרופון של Acer לפודקאסט, לגיימינג ולזום</b>",
+          "חיבור USB-C או XLR, סינון רעשים ותאורת RGB",
+          "",
+          "{price}",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ]
+    },
+    {
+      "sid": "cc-mouse",
+      "asin": "B0FKMWX32S",
+      "link": "https://www.amazon.com/dp/B0FKMWX32S?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2SBLERBB3JB7U&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.2SBLERBB3JB7U_1798554048942",
+      "hours": [
+        11
+      ],
+      "every_days": 4,
+      "start": "2026-12-31T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-12-18",
+      "photos": 2,
+      "caption_he": [
+        [
+          "🖱️ <b>עכבר ארגונומי אלחוטי של Acer</b>",
+          "עם גלילה צידית וחיבור Bluetooth, נוח לשעות מול המחשב",
+          "",
+          "{price}",
+          "⭐ 4.2 מתוך 5 · כ-700 ביקורות",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}",
+          "",
+          "🤝 פרסומת · קישור שותף"
+        ]
+      ]
+    },
+    {
+      "sid": "cc-kid",
+      "asin": "B0GZMQ4TQ7",
+      "link": "https://www.amazon.com/dp/B0GZMQ4TQ7?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1HPU73R6GB6ML&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.1HPU73R6GB6ML_1798554048943",
+      "hours": [
+        15
+      ],
+      "every_days": 3,
+      "start": "2027-01-01T00:00:00+00:00",
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-01-31",
+      "photos": 2,
+      "caption_he": [
+        [
+          "🎧 <b>אוזניות לילדים של Acer עם הגבלת ווליום</b>",
+          "אוזניות חוטיות מתקפלות, הגבלה ל-74 או 85 דציבל, לבית הספר ולנסיעות",
+          "",
+          "{price}",
+          "⭐ 4.7 מתוך 5",
+          "🇮🇱 משלוח חינם",
+          "",
+          "{link}",
+          "",
+          "🤝 פרסומת · קישור שותף"
         ]
       ]
     }
