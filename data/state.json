@@ -280,7 +280,7 @@
   "cc-vol": []
  },
  "day_counts": {
-  "2026-12-29": 26
+  "2026-12-29": 27
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -3349,7 +3349,7 @@
  "last_group_at": "2026-12-29T10:04:08.381235+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-29T13:06:28.857376+00:00",
- "last_post_at": "2026-12-29T15:03:06.204191+00:00",
+ "last_post_at": "2026-12-29T15:16:04.781353+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4500,26 +4500,6 @@
    "store": "aliexpress"
   },
   {
-   "desc_he": "\u05de\u05e0\u05d5\u05e3 \u05e6\u05e2\u05e6\u05d5\u05e2 \u05d1\u05d2\u05d5\u05d1\u05d4 128 \u05e1\"\u05de \u05e9\u05e0\u05e9\u05dc\u05d8 \u05d1\u05e9\u05dc\u05d8 \u05d7\u05d5\u05d8\u05d9, \u05de\u05de\u05e9 \u05db\u05de\u05d5 \u05d1\u05d0\u05ea\u05e8 \u05d1\u05e0\u05d9\u05d9\u05d4 \u05d0\u05de\u05d9\u05ea\u05d9",
-   "id": "100416",
-   "image": "https://img.ksp.co.il/item/100416/b_1.jpg",
-   "images": [
-    "https://img.ksp.co.il/item/100416/b_1.jpg",
-    "https://img.ksp.co.il/item/100416/b_2.jpg",
-    "https://img.ksp.co.il/item/100416/b_3.jpg"
-   ],
-   "not_before": "2026-12-29T15:14:00+00:00",
-   "note_he": "\ud83d\udd25 \u05de\u05d1\u05e6\u05e2 \u05e1\u05d5\u05e3 \u05e9\u05e0\u05d4 \u05d1\u05beKSP, \u05e0\u05de\u05db\u05e8\u05d5 \u05de\u05e2\u05dc 1,000",
-   "over_cap_ok": true,
-   "price": 99.9,
-   "ship_he": "\u05d0\u05d9\u05e1\u05d5\u05e3 \u05d7\u05d9\u05e0\u05dd \u05de\u05e1\u05e0\u05d9\u05e3, \u05d0\u05d5 \u05de\u05e9\u05dc\u05d5\u05d7 \u05d1\u05d4\u05d6\u05de\u05e0\u05d4 \u05de\u05e2\u05dc \u20aa149",
-   "sid": "pick-ksp-100416",
-   "store": "ksp",
-   "title": "\u05de\u05e0\u05d5\u05e3 \u05e2\u05e0\u05e7 128 \u05e1\"\u05de \u05e2\u05dd \u05e9\u05dc\u05d8, Machina RC",
-   "url": "https://ksp.co.il/web/item/100416",
-   "was": 139
-  },
-  {
    "alt": [],
    "at": "2026-12-29T16:05:00+00:00",
    "id": "B0CCSKMFML",
@@ -4554,14 +4534,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-29-14",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-29-16",
@@ -4581,6 +4553,14 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-29-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-29-17",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -6178,6 +6158,7 @@
   "ali-32891519001": "2026-12-23T10:01:11.787488+00:00",
   "ali-32934943614": "2026-11-16T15:31:30.606871+00:00",
   "ali-4000833957569": "2026-11-20T19:30:59.949207+00:00",
+  "ksp-100416": "2026-12-29T15:16:04.736543+00:00",
   "ksp-283076": "2026-12-06T08:00:58.437462+00:00",
   "ksp-286991": "2026-12-13T13:46:03.710973+00:00",
   "ksp-332367": "2026-12-07T16:30:48.829579+00:00",
@@ -6225,9 +6206,9 @@
  "proven_day": "2026-12-29",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/switch controller",
   "pick",
   "aliexpress/furniture wheels self adhesive",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6239,17 +6220,16 @@
   "hi"
  ],
  "recent_themes": [
-  "car",
   "tech",
   "kids",
   "other",
   "tech",
   "kids",
   "home",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Upgrade AZDOME M550 Pro Dash Cam 4K Front Dashcam Auto 5.8Ghz Wi-Fi GPS G-sensor Car DVR 6 IR Night Vision Parking Monitor",
   "Edifier G1000 II Bluetooth Gaming Desktop Speakers, Black",
   "Dokotoo Womens Sweaters Long Sleeve Scalloped Trim Loose Fit Fall Outfits",
   "RAK Magnetic Wristband for Tools, 10 Powerful Magnets, Holds Screws Nails Bolts and Drill Bits, Adjustable Mesh Strap, 1680 Ballistic Nylon, Gift for Dad, Men & Handyman, Black",
@@ -6260,7 +6240,8 @@
   "1PCS Stand Holder for PS5 PS4 Switch Pro Xbox One Game Controller Wall Mount Gamepad Headphone Headset Hanging Bracket Hanger",
   "Paw Patrol Water Shoes for Toddlers - Marshall Open Toe Clogs for Kids",
   "4pcs Paste Universal Wheel No Noise Self Adhesive Universal Pulley Rotating Wheels for Trash Can Bottom Kitchen Small Appliances",
-  "7RYMS Qshot V2 Pro Wireless Magnetic Selfie Monitor"
+  "7RYMS Qshot V2 Pro Wireless Magnetic Selfie Monitor",
+  "\u05de\u05e0\u05d5\u05e3 \u05e2\u05e0\u05e7 128 \u05e1\"\u05de \u05e2\u05dd \u05e9\u05dc\u05d8, Machina RC"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6725,7 +6706,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137401,
  "user_msgs": [
   {
