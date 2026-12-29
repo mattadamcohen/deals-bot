@@ -247,7 +247,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-29": 18
+  "2026-12-29": 19
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -772,7 +772,7 @@
   "casio la wh series": "2026-12-18T09:05:02.593675+00:00",
   "casio mtp-b": "2026-12-03T13:31:00.837731+00:00",
   "caterside fashion men sunglasses": "2026-12-29T05:17:34.794979+00:00",
-  "cenrr pa car vacuum": "2026-12-20T13:16:40.245898+00:00",
+  "cenrr pa car vacuum": "2026-12-29T12:03:12.597212+00:00",
   "champion fleece hoodie with": "2026-12-22T19:46:48.104100+00:00",
   "champion graphic short sleeve": "2026-12-19T18:31:29.359327+00:00",
   "champion powerblend fleece hoodie": "2026-12-21T17:46:36.447128+00:00",
@@ -3315,7 +3315,7 @@
  "last_group_at": "2026-12-29T10:04:08.381235+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-29T11:34:42.751949+00:00",
- "last_post_at": "2026-12-29T11:34:46.786486+00:00",
+ "last_post_at": "2026-12-29T12:03:12.596756+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4481,22 +4481,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-29-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-29-12",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-29-11",
@@ -4530,6 +4514,14 @@
    "title": "\u05de\u05e0\u05d5\u05e3 \u05e2\u05e0\u05e7 128 \u05e1\"\u05de \u05e2\u05dd \u05e9\u05dc\u05d8, Machina RC",
    "url": "https://ksp.co.il/web/item/100416",
    "was": 139
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-29-14",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5524,7 +5516,7 @@
   "ali-1005007575302849": "2026-12-21T13:16:39.628454+00:00",
   "ali-1005007589172508": "2026-12-01T14:31:05.321879+00:00",
   "ali-1005007598186123": "2026-12-15T11:20:35.219778+00:00",
-  "ali-1005007600399738": "2026-12-20T13:16:40.192589+00:00",
+  "ali-1005007600399738": "2026-12-29T12:03:12.515121+00:00",
   "ali-1005007604361403": "2026-11-28T19:00:56.366313+00:00",
   "ali-1005007605939585": "2026-11-22T08:45:48.430699+00:00",
   "ali-1005007609780959": "2026-12-26T18:46:02.723611+00:00",
@@ -6165,10 +6157,10 @@
  "proven_day": "2026-12-29",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/portable monitor",
   "pick",
   "fashion/1044456",
-  "hi/328182011"
+  "hi/328182011",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -6179,17 +6171,16 @@
   "hi"
  ],
  "recent_themes": [
-  "home",
   "fashion",
   "car",
   "kids",
   "tech",
   "tech",
   "fashion",
-  "home"
+  "home",
+  "car"
  ],
  "recent_titles": [
-  "Tommy Hilfiger Men's Lightweight Water-resistant Bomber Jacket",
   "Electric Umbrella Rechargeable Automatic Folding Windproof UV Protection One Button Smart Rain Parasol Portable Travel Gifts",
   "Wireless Peak Car Jump Starter, Portable Emergency Booster & Car Power Supply, All-in-One Backup Power for Vehicle SUV Truck",
   "Owala FreeSip Kids Stainless Steel Water Bottle 16 oz Celestial Sphere",
@@ -6200,7 +6191,8 @@
   "Upgrade AZDOME M550 Pro Dash Cam 4K Front Dashcam Auto 5.8Ghz Wi-Fi GPS G-sensor Car DVR 6 IR Night Vision Parking Monitor",
   "Edifier G1000 II Bluetooth Gaming Desktop Speakers, Black",
   "Dokotoo Womens Sweaters Long Sleeve Scalloped Trim Loose Fit Fall Outfits",
-  "RAK Magnetic Wristband for Tools, 10 Powerful Magnets, Holds Screws Nails Bolts and Drill Bits, Adjustable Mesh Strap, 1680 Ballistic Nylon, Gift for Dad, Men & Handyman, Black"
+  "RAK Magnetic Wristband for Tools, 10 Powerful Magnets, Holds Screws Nails Bolts and Drill Bits, Adjustable Mesh Strap, 1680 Ballistic Nylon, Gift for Dad, Men & Handyman, Black",
+  "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
