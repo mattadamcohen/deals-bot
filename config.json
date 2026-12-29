@@ -9342,6 +9342,39 @@
           "{link}"
         ]
       ]
+    },
+    {
+      "sid": "camp-insplore",
+      "asin": "insplore",
+      "link": "",
+      "hours": [
+        17
+      ],
+      "every_days": 3,
+      "from": "2099-01-01T00:00:00+00:00",
+      "until": "2027-06-01",
+      "note": "Creator Connections 25%, Dec 23 2026 - Jun 1 2027 (israelideals). Held for Matt's approval.",
+      "items": [
+        {
+          "asin": "B0DNK6X8KF",
+          "link": "https://www.amazon.com/dp/B0DNK6X8KF?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1SPBI7L3E8NHY&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.1SPBI7L3E8NHY_1798562683219",
+          "name_he": "🎨 קוביות ציור Art Dice: 10 קוביות עם 120 רעיונות לציור"
+        },
+        {
+          "asin": "B0FNRWKRTJ",
+          "link": "https://www.amazon.com/dp/B0FNRWKRTJ?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1SPBI7L3E8NHY&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.1SPBI7L3E8NHY_1798562683220",
+          "name_he": "✍️ קוביות כתיבה יצירתית: רעיונות לסיפורים, משחקים ותרגילים"
+        }
+      ],
+      "caption_he": [
+        "🎲 <b>קוביות יצירה של Insplore</b>",
+        "מטילים קובייה ומקבלים רעיון לציור או לסיפור. מושלם לילדים, לנוער ולמבוגרים, לנסיעות ולערבי משפחה",
+        "🎁 רעיון מעולה למתנה",
+        "",
+        "{items}",
+        "⭐ 4.7 ו-4.9 מתוך 5",
+        "🇮🇱 משלוח חינם"
+      ]
     }
   ],
   "amazon_paused": false,
