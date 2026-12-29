@@ -292,7 +292,7 @@
   "cc-vol": []
  },
  "day_counts": {
-  "2026-12-29": 37
+  "2026-12-29": 38
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -510,7 +510,7 @@
   "B0G1VGJ6PG": "2026-12-16T16:31:37.098898+00:00",
   "B0G1VJ1537": "2026-12-14T20:16:08.890071+00:00",
   "B0G2STSGW3": "2026-12-23T05:36:49.293047+00:00",
-  "B0G2Y5PH7K": "2026-12-15T11:45:50.567500+00:00",
+  "B0G2Y5PH7K": "2026-12-29T19:31:24.636771+00:00",
   "B0G32M3BS9": "2026-12-15T12:31:23.509399+00:00",
   "B0G347G9TL": "2026-12-11T06:01:35.841616+00:00",
   "B0G3BK4MXW": "2026-12-18T05:31:15.768932+00:00",
@@ -1170,7 +1170,7 @@
   "levi's middy wide leg": "2026-12-18T16:16:12.745740+00:00",
   "levi's original fit jeans": "2026-12-05T16:17:45.428087+00:00",
   "levi's original trucker jacket": "2026-12-02T18:16:53.947578+00:00",
-  "levi's pack boxer brief": "2026-12-15T11:45:50.567505+00:00",
+  "levi's pack boxer brief": "2026-12-29T19:31:24.636776+00:00",
   "levi's regular fit jeans": "2026-12-20T10:18:58.242693+00:00",
   "levi's shaping tailored wide": "2026-12-14T10:18:53.954642+00:00",
   "levi's slim fit jeans": "2026-12-09T10:04:21.447423+00:00",
@@ -2545,7 +2545,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 889,
+ "giveaway_last_count": 890,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3344,7 +3344,8 @@
   "763318793",
   "6575407976",
   "740505374",
-  "6605114611"
+  "6605114611",
+  "1696400697"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -3365,7 +3366,7 @@
  "last_group_at": "2026-12-29T17:19:39.578607+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-29T19:09:41.016961+00:00",
- "last_post_at": "2026-12-29T19:09:47.212356+00:00",
+ "last_post_at": "2026-12-29T19:31:24.636359+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3486,7 +3487,7 @@
    "left": 2
   },
   "2026-12-29": {
-   "joined": 166,
+   "joined": 167,
    "left": 5
   }
  },
@@ -4493,17 +4494,6 @@
  },
  "pick_queue": [
   {
-   "alt": [],
-   "at": "2026-12-29T19:10:00+00:00",
-   "id": "B0G26JBFNH",
-   "not_before": "2026-12-29T19:10:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1229b-B0G26JBFNH",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0G26JBFNH"
-  },
-  {
    "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
@@ -5152,7 +5142,7 @@
   "B0FZP925SD": "2026-12-20T16:46:20.761571+00:00",
   "B0G1VBDXYF": "2026-11-30T12:05:04.265542+00:00",
   "B0G1ZGW9PV": "2026-12-10T18:01:36.424816+00:00",
-  "B0G26JBFNH": "2026-12-15T11:45:50.543388+00:00",
+  "B0G26JBFNH": "2026-12-29T19:31:24.581328+00:00",
   "B0G2QPHF9Z": "2026-12-05T17:30:56.293269+00:00",
   "B0G2STSGW3": "2026-12-23T05:36:49.271279+00:00",
   "B0G545MLV3": "2026-11-23T10:15:54.971116+00:00",
@@ -6187,10 +6177,10 @@
  "proven_day": "2026-12-29",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/phone holder car",
   "home-garden/1063278",
   "toys-and-games/166220011",
-  "fashion/1045630"
+  "fashion/1045630",
+  "pick"
  ],
  "recent_groups": [
   "beauty",
@@ -6201,17 +6191,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "kids",
   "tech",
   "home",
   "kids",
   "tech",
   "home",
   "kids",
-  "fashion"
+  "fashion",
+  "other"
  ],
  "recent_titles": [
-  "Paw Patrol Water Shoes for Toddlers - Marshall Open Toe Clogs for Kids",
   "4pcs Paste Universal Wheel No Noise Self Adhesive Universal Pulley Rotating Wheels for Trash Can Bottom Kitchen Small Appliances",
   "7RYMS Qshot V2 Pro Wireless Magnetic Selfie Monitor",
   "\u05de\u05e0\u05d5\u05e3 \u05e2\u05e0\u05e7 128 \u05e1\"\u05de \u05e2\u05dd \u05e9\u05dc\u05d8, Machina RC",
@@ -6222,7 +6211,8 @@
   "Car Seat Gap Filler Side Seam Plug Strip Leak-proof Filling Strip For All Car Model Wallet Phone Holder Car Accessories",
   "GORILLA GRIP\u00ae Extra Long Rug Grippers for Hardwood Floor, Reusable, Black",
   "Valentines Day Gifts for Him Her, Gifts for Men Dad",
-  "COOFANDY Mens Hawaiian Shirts Short Sleeve Casual Button Down Tropical Beach Shirt"
+  "COOFANDY Mens Hawaiian Shirts Short Sleeve Casual Button Down Tropical Beach Shirt",
+  "Levi's Men's 10-pack Boxer Brief, Soft Cotton, Tag-free, Breathable Comfort"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6687,8 +6677,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
- "tg_offset": 260137410,
+ "since_ali": 4,
+ "tg_offset": 260137411,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
