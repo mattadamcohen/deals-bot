@@ -292,7 +292,7 @@
   "cc-vol": []
  },
  "day_counts": {
-  "2026-12-29": 34
+  "2026-12-29": 35
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -3355,14 +3355,15 @@
   "kspcat-13289-magnets",
   "kspcat-8451-pharm-clearance",
   "kspcat-lego",
-  "kspcat-philips-1214"
+  "kspcat-philips-1214",
+  "kspcat-18058-smartr"
  ],
  "last_bundle_day": "2026-11-29",
  "last_coupon_day": "2026-12-13",
  "last_group_at": "2026-12-29T17:19:39.578607+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-29T18:04:57.657867+00:00",
- "last_post_at": "2026-12-29T18:05:18.467578+00:00",
+ "last_post_at": "2026-12-29T18:31:22.964483+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
