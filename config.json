@@ -7134,6 +7134,26 @@
       "not_before": "2026-12-29T14:46:00+00:00",
       "title": "7RYMS Qshot V2 Pro Wireless Magnetic Selfie Monitor",
       "title_he": "7RYMS מסך סלפי מגנטי אלחוטי לטלפון, עם רמקול ושלט, לצילום במצלמה האחורית"
+    },
+    {
+      "store": "ksp",
+      "id": "100416",
+      "url": "https://ksp.co.il/web/item/100416",
+      "title": "מנוף ענק 128 ס\"מ עם שלט, Machina RC",
+      "price": 99.9,
+      "was": 139,
+      "desc_he": "מנוף צעצוע בגובה 128 ס\"מ שנשלט בשלט חוטי, ממש כמו באתר בנייה אמיתי",
+      "note_he": "🔥 מבצע סוף שנה ב־KSP, נמכרו מעל 1,000",
+      "ship_he": "איסוף חינם מסניף, או משלוח בהזמנה מעל ₪149",
+      "image": "https://img.ksp.co.il/item/100416/b_1.jpg",
+      "images": [
+        "https://img.ksp.co.il/item/100416/b_1.jpg",
+        "https://img.ksp.co.il/item/100416/b_2.jpg",
+        "https://img.ksp.co.il/item/100416/b_3.jpg"
+      ],
+      "not_before": "2026-12-29T15:14:00+00:00",
+      "over_cap_ok": true,
+      "sid": "pick-ksp-100416"
     }
   ],
   "giftbox_alternate": true,
@@ -8421,6 +8441,38 @@
         "• מסיר שיער Lumea Series 7000 IPL: ₪1,499",
         "",
         "🇮🇱 KSP: משלוח בארץ או איסוף מסניף, כולל אחריות"
+      ]
+    },
+    {
+      "sid": "kspcat-18058-smartr",
+      "cat": "18058",
+      "not_before": "2099-01-01T00:00:00+00:00",
+      "images": [
+        "https://img.ksp.co.il/item/519452/b_1.jpg",
+        "https://img.ksp.co.il/item/228399/b_1.jpg",
+        "https://img.ksp.co.il/item/228554/b_1.jpg",
+        "https://img.ksp.co.il/item/122328/b_1.jpg"
+      ],
+      "caption_he": [
+        "🏠 <b>בית חכם של Smartr ב-KSP</b>",
+        "שולטים בדוד, במזגן ובתאורה ישר מהטלפון",
+        "",
+        "⬇️ לחצו על שם המוצר לקנייה",
+        "",
+        "1️⃣ <b><a href=\"https://ksp.co.il/appkey/22544/item/519452\">שקע חכם WiFi עם מד צריכת חשמל</a></b>",
+        "💰 <b>₪82</b> · מתאים גם למזגן עד 2.5 כ״ס",
+        "",
+        "2️⃣ <b><a href=\"https://ksp.co.il/appkey/22544/item/228399\">טיימר דוד WiFi, מגע זכוכית</a></b>",
+        "💰 <b>₪129</b> · מתאים לקופסת 3 מקום",
+        "",
+        "3️⃣ <b><a href=\"https://ksp.co.il/appkey/22544/item/228554\">מפסק תאורה חכם WiFi</a></b>",
+        "💰 <b>₪88</b> · תואם גוויס, קופסת 1 מקום",
+        "",
+        "4️⃣ <b><a href=\"https://ksp.co.il/appkey/22544/item/122328\">מצלמת אבטחה WiFi מסתובבת 1080p</a></b>",
+        "💰 <b>₪199</b> · שליטה באפליקציה, מעולה גם לחדר תינוק",
+        "",
+        "🔧 את הטיימר והמפסק צריך להתקין חשמלאי",
+        "🇮🇱 KSP: משלוח בארץ או איסוף מסניף, שנה אחריות"
       ]
     }
   ],

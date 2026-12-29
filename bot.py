@@ -600,7 +600,7 @@ def caption_short(item, title, title_he_name, desc_he):
             r += f" · {esc(str(item['reviews']))} ביקורות"
         lines.append(r)
     if ksp:
-        lines.append(f"{RLM}🇮🇱 KSP: משלוח בארץ או איסוף מסניף, כולל אחריות")
+        lines.append(f"{RLM}🇮🇱 KSP: {esc(item.get('ship_he') or 'משלוח בארץ או איסוף מסניף, כולל אחריות')}")
     elif il:
         lines.append(f"{RLM}🇮🇱 <b>נשלח ממחסן בארץ</b>: משלוח מקומי, פטור ממס ובלי עמלות יבוא")
     else:
@@ -2068,7 +2068,7 @@ def pick_details(pick, amz_factory):
                 "discount": f"{round(100 * (1 - price / was))}%" if was > price else "", "rating": "", "store": "ksp",
                 "image": pick.get("image") or "", "images": pick.get("images") or [u for u in [pick.get("image")] if u], "desc_he": pick.get("desc_he") or "",
                 "link": f"https://ksp.co.il/appkey/{CONFIG.get('ksp_aff', '22544')}/item/{pick['id']}", "sold": ""}
-        for k in ("note_he", "note_en"):
+        for k in ("note_he", "note_en", "ship_he"):
             if pick.get(k):
                 info[k] = pick[k]
         return ({"asin": f"ksp-{pick['id']}", "rank": 0, "source": "pick", "store": "ksp"}, info,
@@ -2589,7 +2589,7 @@ def ksp_cat_post(state, test=False):
         media[0].update(caption=disclose(text), parse_mode="HTML")
         chat = str(CONFIG.get("owner_chat_id")) if test else TG_CHAT
         r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendMediaGroup",
-                          data={"chat_id": chat, "media": json.dumps(media), "disable_notification": "true"}, files=files, timeout=120)
+                          data={"chat_id": chat, "media": json.dumps(media), "disable_notification": "false" if test else "true"}, files=files, timeout=120)
         log(f"KSP category post {g['sid']}{' (test to Matt)' if test else ''}: {r.status_code} {r.text[:120]}")
         if r.ok and not test and not OWNER_TEST:
             done.append(g["sid"])
