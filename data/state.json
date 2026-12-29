@@ -25,6 +25,7 @@
   "makeup organizer": "2026-12-25T19:42:32.689418+00:00",
   "mini projector": "2026-12-27T15:02:11.930248+00:00",
   "motion sensor night light": "2026-12-28T10:31:31.473750+00:00",
+  "portable monitor": "2026-12-29T10:20:23.014896+00:00",
   "power bank": "2026-12-25T12:31:37.039380+00:00",
   "ps5 accessories": "2026-12-26T11:01:36.535106+00:00",
   "rc wall climbing car": "2026-12-27T06:45:50.811424+00:00",
@@ -246,7 +247,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-29": 14
+  "2026-12-29": 15
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1564,6 +1565,7 @@
   "universal car dashboard phone": "2026-12-17T15:01:09.764960+00:00",
   "universal magnetic air vent": "2026-12-29T08:32:29.732593+00:00",
   "universal strong magnet phone": "2026-12-22T16:47:00.144688+00:00",
+  "upgrade azdome m pro": "2026-12-29T10:21:35.960697+00:00",
   "usb c to garmin": "2026-12-16T20:31:24.045064+00:00",
   "usb external hard drive": "2026-12-25T17:16:02.437138+00:00",
   "usb external hdd case": "2026-12-12T19:06:15.582591+00:00",
@@ -3319,7 +3321,7 @@
  "last_group_at": "2026-12-29T10:04:08.381235+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-29T09:36:00.602593+00:00",
- "last_post_at": "2026-12-29T10:04:08.380437+00:00",
+ "last_post_at": "2026-12-29T10:21:35.960576+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4471,22 +4473,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-29-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "Kitchen and home",
-   "over_cap_ok": true,
-   "sid": "focus-kitchen-and-home-2026-12-29-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "NeeDoh",
    "over_cap_ok": true,
    "sid": "focus-2026-12-29-11",
@@ -5284,6 +5270,7 @@
   "ali-1005005386788865": "2026-12-04T13:45:46.552365+00:00",
   "ali-1005005441545741": "2026-11-27T08:45:54.133503+00:00",
   "ali-1005005470604431": "2026-12-19T13:46:28.179113+00:00",
+  "ali-1005005481288151": "2026-12-29T10:21:35.859125+00:00",
   "ali-1005005510242471": "2026-11-19T08:01:17.332531+00:00",
   "ali-1005005518762300": "2026-12-06T19:45:44.719821+00:00",
   "ali-1005005570781785": "2026-12-23T19:01:08.042638+00:00",
@@ -6149,9 +6136,9 @@
  "proven_reset": "2026-12-25a",
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/magnetic car phone holder",
-  "pick"
+  "pick",
+  "aliexpress/portable monitor"
  ],
  "recent_groups": [
   "fashion",
@@ -6162,17 +6149,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "fashion",
   "tech",
   "car",
   "kids",
   "home",
   "fashion",
   "car",
-  "kids"
+  "kids",
+  "tech"
  ],
  "recent_titles": [
-  "CATERSIDE Fashion Men Sunglasses Small Frame Square Personalized Design Sun Glasses Women Travel Party Business Festival Gift",
   "10-90pcs Fresh-keeping Storage Bags Zipper Sealed Food Bags for Fruits Grains Vegetables Meat Leakproof Freezer Storage Access",
   "ASPO Womens Winter Puffer Jacket Warm Cropped Quilted Jackets",
   "ELLEVEN Women's Two-Tone Faux Fur Coat - Fluffy Jacket with Lapel Collar",
@@ -6183,7 +6169,8 @@
   "YATSKIA 7 Chakra Crystal Tree of Life \u2013 Crystal Money Tree Gift for Women, Christmas Decor, Birthday, Anniversary & Housewarming Gift for Mom, Wife, Sister & Friends",
   "CRZ YOGA Butterluxe Leggings 25\"",
   "Universal Magnetic Air Vent Phone Mount Car Navigation Support Bracket Shock Resistant Smartphone Holder Auto Interior Accessory",
-  "Schylling NeeDoh Nice Berg - Giant NeeDoh Nice Cube - Sensory Squeeze Toy with a Super Solid Squish (Pack of 1)"
+  "Schylling NeeDoh Nice Berg - Giant NeeDoh Nice Cube - Sensory Squeeze Toy with a Super Solid Squish (Pack of 1)",
+  "Upgrade AZDOME M550 Pro Dash Cam 4K Front Dashcam Auto 5.8Ghz Wi-Fi GPS G-sensor Car DVR 6 IR Night Vision Parking Monitor"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6643,7 +6630,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 0,
  "tg_offset": 260137400,
  "user_msgs": [
   {
