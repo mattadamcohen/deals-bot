@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:04:34.908031+00:00",
+ "generated_at": "2026-12-29T11:03:55.601965+00:00",
  "telegram": {
   "subscribers": 887,
   "subs_history": [
@@ -151,7 +151,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1579,
+  "total": 1584,
   "by_day": [
    [
     "2026-11-14",
@@ -335,18 +335,18 @@
    ],
    [
     "2026-12-29",
-    13
+    18
    ]
   ],
   "by_store": {
-   "amazon": 741,
-   "aliexpress": 799,
+   "amazon": 745,
+   "aliexpress": 800,
    "ksp": 39
   },
   "by_theme": {
-   "tech": 335,
-   "fashion": 326,
-   "other": 275,
+   "tech": 337,
+   "fashion": 327,
+   "other": 277,
    "home": 219,
    "kids": 183,
    "kitchen": 105,
@@ -362,15 +362,15 @@
   "posts": 187
  },
  "aliexpress": {
-  "items": 154,
-  "sales": 1457.38,
-  "commission": 86.74,
+  "items": 158,
+  "sales": 1466.92,
+  "commission": 87.39,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 53,
    "Invalid": 2,
-   "Payment Completed": 101
+   "Payment Completed": 105
   },
   "by_day": [
    [
@@ -546,6 +546,12 @@
     11,
     159.63,
     10.84
+   ],
+   [
+    "2026-12-29",
+    4,
+    9.54,
+    0.65
    ]
   ],
   "orders": [
@@ -1640,6 +1646,34 @@
     "sale": 12.43,
     "commission": 0.87,
     "title": "Motion Sensor Lamp Night Light Wireless LED USB Type C Recha"
+   },
+   {
+    "date": "2026-12-29",
+    "status": "Payment Completed",
+    "sale": 1.8,
+    "commission": 0.12,
+    "title": "Summer Cycling Gloves Fingerless Fitness Fishing Women Men S"
+   },
+   {
+    "date": "2026-12-29",
+    "status": "Payment Completed",
+    "sale": 3.26,
+    "commission": 0.22,
+    "title": "Universal Magnetic Air Vent Phone Mount Car Navigation Suppo"
+   },
+   {
+    "date": "2026-12-29",
+    "status": "Payment Completed",
+    "sale": 1.58,
+    "commission": 0.11,
+    "title": "4.0/4.8mm Power Plug Adapter US To EU Europe Plug Power Plug"
+   },
+   {
+    "date": "2026-12-29",
+    "status": "Payment Completed",
+    "sale": 2.9,
+    "commission": 0.2,
+    "title": "Professional Gym Fitness Breathable Anti-Slip Women Men Half"
    }
   ]
  },
