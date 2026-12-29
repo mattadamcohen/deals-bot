@@ -8,6 +8,7 @@
   "car vacuum cleaner": "2026-12-27T05:01:12.471040+00:00",
   "carry on backpack": "2026-12-28T11:31:02.553791+00:00",
   "cat toys": "2026-12-26T06:46:27.570139+00:00",
+  "closet organizer": "2026-12-29T16:31:28.028899+00:00",
   "dash cam": "2026-12-28T18:05:45.948058+00:00",
   "door draft stopper": "2026-12-28T12:16:46.747613+00:00",
   "espresso accessories": "2026-12-27T06:01:08.978154+00:00",
@@ -15,7 +16,6 @@
   "fidget toy": "2026-12-27T12:35:00.073274+00:00",
   "furniture wheels self adhesive": "2026-12-29T14:32:34.538837+00:00",
   "hiking backpack lightweight": "2026-12-26T12:06:22.056959+00:00",
-  "kids night light": "2026-12-25T15:46:09.117646+00:00",
   "kids science experiment kit": "2026-12-27T18:16:08.069752+00:00",
   "kids thermal printer": "2026-12-27T11:46:07.506819+00:00",
   "kids toys": "2026-12-28T14:16:21.662603+00:00",
@@ -285,7 +285,7 @@
   "cc-vol": []
  },
  "day_counts": {
-  "2026-12-29": 29
+  "2026-12-29": 30
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1332,6 +1332,7 @@
   "pc disney toy story": "2026-12-12T15:23:14.009750+00:00",
   "pc disney winnie the": "2026-12-12T15:23:14.109525+00:00",
   "pc felt pet toy": "2026-12-10T16:16:16.743949+00:00",
+  "pc new hat rack": "2026-12-29T16:32:47.133311+00:00",
   "pc stainless steel vegetable": "2026-12-23T07:46:01.715927+00:00",
   "pc water pump for": "2026-12-21T20:01:33.985315+00:00",
   "pcs peeler oak three-in-one": "2026-12-18T17:46:25.494584+00:00",
@@ -2544,7 +2545,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 888,
+ "giveaway_last_count": 889,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3340,7 +3341,8 @@
   "5584404726",
   "8767783065",
   "1071684789",
-  "763318793"
+  "763318793",
+  "6575407976"
  ],
  "group_idx": 3,
  "group_sent": {
@@ -3360,7 +3362,7 @@
  "last_group_at": "2026-12-29T10:04:08.381235+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-29T13:06:28.857376+00:00",
- "last_post_at": "2026-12-29T16:17:21.045081+00:00",
+ "last_post_at": "2026-12-29T16:32:47.133061+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3481,7 +3483,7 @@
    "left": 2
   },
   "2026-12-29": {
-   "joined": 163,
+   "joined": 164,
    "left": 3
   }
  },
@@ -6104,6 +6106,7 @@
   "ali-1005013336246252": "2026-11-22T06:45:56.685489+00:00",
   "ali-1005013350295201": "2026-12-25T10:31:12.709538+00:00",
   "ali-1005013357913490": "2026-12-22T16:47:00.099180+00:00",
+  "ali-1005013362226428": "2026-12-29T16:32:47.037753+00:00",
   "ali-1005013380941252": "2026-12-12T06:46:04.929260+00:00",
   "ali-1005013386692745": "2026-12-27T09:01:11.571577+00:00",
   "ali-1005013387679616": "2026-11-28T14:44:00.980159+00:00",
@@ -6212,9 +6215,9 @@
  "proven_reset": "2026-12-25a",
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/plush toy",
-  "pick"
+  "pick",
+  "aliexpress/closet organizer"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -6225,17 +6228,16 @@
   "hi"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "kids",
   "home",
   "tech",
   "other",
   "kids",
-  "tech"
+  "tech",
+  "home"
  ],
  "recent_titles": [
-  "RAK Magnetic Wristband for Tools, 10 Powerful Magnets, Holds Screws Nails Bolts and Drill Bits, Adjustable Mesh Strap, 1680 Ballistic Nylon, Gift for Dad, Men & Handyman, Black",
   "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories",
   "Rocoren 10000mAh Magnetic PowerBank Fast Charging 5000mAh Power Bank Portable Wireless Charger Battery For iPhone 18 17 Pro Max",
   "NEW MK6022 1912PCS 1:8 New Technic Martin Aramco AMR25 Building Blocks MOC F1 Car DIY Assembly Model Set Toy Boy Christmas Gifts",
@@ -6246,7 +6248,8 @@
   "7RYMS Qshot V2 Pro Wireless Magnetic Selfie Monitor",
   "\u05de\u05e0\u05d5\u05e3 \u05e2\u05e0\u05e7 128 \u05e1\"\u05de \u05e2\u05dd \u05e9\u05dc\u05d8, Machina RC",
   "New Michael Jackson Cosplay Prop Doll Plush Stuffed Figure Joint Mobile Room Decoration Abstract Design Ideal Gift for Fans",
-  "Charging Stand Compatible with Amazfit Active 2/2s Bip 6 Charger, Adjustable Foldable Magnetic Charging Station Dock for Smartwatch"
+  "Charging Stand Compatible with Amazfit Active 2/2s Bip 6 Charger, Adjustable Foldable Magnetic Charging Station Dock for Smartwatch",
+  "1pc New Hat Rack Instagram-Style Cap Organizer with Hanging Hooks, Fits 8 Tall Caps for Dorm Closet Wall Mounted Baseball"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6711,8 +6714,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
- "tg_offset": 260137405,
+ "since_ali": 0,
+ "tg_offset": 260137406,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
