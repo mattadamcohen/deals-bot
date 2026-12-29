@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-29T11:03:55.601965+00:00",
+ "generated_at": "2026-12-29T15:36:29.792956+00:00",
  "telegram": {
-  "subscribers": 887,
+  "subscribers": 886,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -117,7 +117,7 @@
    },
    {
     "date": "2026-12-29",
-    "subs": 887
+    "subs": 886
    }
   ],
   "giveaway_entries": 12,
@@ -151,7 +151,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1584,
+  "total": 1594,
   "by_day": [
    [
     "2026-11-14",
@@ -299,7 +299,7 @@
    ],
    [
     "2026-12-20",
-    42
+    41
    ],
    [
     "2026-12-21",
@@ -307,7 +307,7 @@
    ],
    [
     "2026-12-22",
-    51
+    50
    ],
    [
     "2026-12-23",
@@ -335,20 +335,20 @@
    ],
    [
     "2026-12-29",
-    18
+    30
    ]
   ],
   "by_store": {
-   "amazon": 745,
-   "aliexpress": 800,
-   "ksp": 39
+   "aliexpress": 805,
+   "ksp": 40,
+   "amazon": 749
   },
   "by_theme": {
-   "tech": 337,
-   "fashion": 327,
-   "other": 277,
-   "home": 219,
-   "kids": 183,
+   "tech": 340,
+   "fashion": 328,
+   "other": 279,
+   "home": 220,
+   "kids": 186,
    "kitchen": 105,
    "car": 48,
    "sport": 47,
@@ -358,8 +358,8 @@
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 293,
-  "posts": 187
+  "followers": 296,
+  "posts": 188
  },
  "aliexpress": {
   "items": 158,
@@ -368,9 +368,9 @@
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 53,
+   "Buyer Confirmed Receipt": 54,
    "Invalid": 2,
-   "Payment Completed": 105
+   "Payment Completed": 104
   },
   "by_day": [
    [
@@ -964,13 +964,6 @@
    {
     "date": "2026-12-11",
     "status": "Payment Completed",
-    "sale": 1.54,
-    "commission": 0.1,
-    "title": "Digital weight scale, high-precision bathroom scale, digital"
-   },
-   {
-    "date": "2026-12-11",
-    "status": "Payment Completed",
     "sale": 5.53,
     "commission": 0.38,
     "title": "200/10pcs Long Disposable Shoe Covers Waterproof Non Slip Ra"
@@ -981,6 +974,13 @@
     "sale": 5.68,
     "commission": 0.39,
     "title": "Wear Resistant Children's Cartoon Anti Slip Shoe Cover,Water"
+   },
+   {
+    "date": "2026-12-11",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 1.54,
+    "commission": 0.1,
+    "title": "Digital weight scale, high-precision bathroom scale, digital"
    },
    {
     "date": "2026-12-12",
