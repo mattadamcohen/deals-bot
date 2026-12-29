@@ -19,6 +19,7 @@
   "kids toys": "2026-12-28T14:16:21.662603+00:00",
   "kitchen gadgets": "2026-12-27T10:31:12.777748+00:00",
   "lint remover": "2026-12-25T13:16:42.459598+00:00",
+  "magnetic car phone holder": "2026-12-29T08:31:17.192822+00:00",
   "magsafe stand": "2026-12-26T20:31:38.446342+00:00",
   "makeup organizer": "2026-12-25T19:42:32.689418+00:00",
   "mini projector": "2026-12-27T15:02:11.930248+00:00",
@@ -33,10 +34,8 @@
   "squishy toy": "2026-12-25T11:45:56.558664+00:00",
   "tool bag": "2026-12-27T16:16:19.587081+00:00",
   "tool set home": "2026-12-27T07:46:42.201118+00:00",
-  "toy storage organizer": "2026-12-24T18:45:56.584252+00:00",
   "vegetable peeler": "2026-12-27T08:31:05.894518+00:00",
   "waterproof sealing tape": "2026-12-26T06:01:18.672841+00:00",
-  "wireless earbuds": "2026-12-25T05:16:27.152017+00:00",
   "yoga mat": "2026-12-28T09:01:29.585396+00:00"
  },
  "blocked_until": "2026-11-15T14:29:12.572776+00:00",
@@ -246,7 +245,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-29": 11
+  "2026-12-29": 12
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1581,6 +1580,7 @@
   "under armour unisex lockdown": "2026-12-15T16:31:44.363920+00:00",
   "under cabinet lights led": "2026-12-16T09:15:50.130902+00:00",
   "universal car dashboard phone": "2026-12-17T15:01:09.764960+00:00",
+  "universal magnetic air vent": "2026-12-29T08:32:29.732593+00:00",
   "universal strong magnet phone": "2026-12-22T16:47:00.144688+00:00",
   "usb c to garmin": "2026-12-16T20:31:24.045064+00:00",
   "usb external hard drive": "2026-12-25T17:16:02.437138+00:00",
@@ -2524,7 +2524,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 732,
+ "giveaway_last_count": 741,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3162,7 +3162,16 @@
   "351146892",
   "1456930568",
   "563117411",
-  "8052673110"
+  "8052673110",
+  "8045489159",
+  "8489193927",
+  "7599614713",
+  "7607722859",
+  "8192003642",
+  "7160034625",
+  "8137793783",
+  "7874364861",
+  "8593242669"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -3182,7 +3191,7 @@
  "last_group_at": "2026-12-28T17:04:19.244807+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-28T18:05:41.135607+00:00",
- "last_post_at": "2026-12-29T08:01:18.112647+00:00",
+ "last_post_at": "2026-12-29T08:32:29.732477+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3303,7 +3312,7 @@
    "left": 2
   },
   "2026-12-29": {
-   "joined": 5,
+   "joined": 14,
    "left": 1
   }
  },
@@ -4323,14 +4332,6 @@
    "url": "focus"
   },
   {
-   "id": "1005005048127489",
-   "not_before": "2026-12-29T08:30:00+00:00",
-   "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
-   "over_cap_ok": true,
-   "sid": "proven-1005005048127489-2026-12-29",
-   "store": "aliexpress"
-  },
-  {
    "id": "1005012339990865",
    "not_before": "2026-12-29T13:30:00+00:00",
    "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
@@ -5278,6 +5279,7 @@
   "ali-1005007016064809": "2026-12-11T13:46:47.538516+00:00",
   "ali-1005007031883259": "2026-12-01T13:31:02.492738+00:00",
   "ali-1005007038070319": "2026-12-09T06:35:18.425151+00:00",
+  "ali-1005007038121565": "2026-12-29T08:32:29.666180+00:00",
   "ali-1005007038384547": "2026-12-24T13:16:57.124215+00:00",
   "ali-1005007038898033": "2026-11-30T17:06:05.830501+00:00",
   "ali-1005007039765295": "2026-11-20T09:01:03.629317+00:00",
@@ -5999,7 +6001,7 @@
   "pick",
   "pick",
   "pick",
-  "pick"
+  "aliexpress/magnetic car phone holder"
  ],
  "recent_groups": [
   "fashion",
@@ -6012,15 +6014,14 @@
  "recent_themes": [
   "fashion",
   "fashion",
-  "fashion",
   "tech",
   "car",
   "kids",
   "home",
-  "fashion"
+  "fashion",
+  "car"
  ],
  "recent_titles": [
-  "findway Ski Goggles OTG - Over Glasses Snow/Snowboard Goggles for Men, Women & Youth - 100% UV Protection",
   "Women's Slip on Chelsea Ankle Boots",
   "CATERSIDE Fashion Men Sunglasses Small Frame Square Personalized Design Sun Glasses Women Travel Party Business Festival Gift",
   "10-90pcs Fresh-keeping Storage Bags Zipper Sealed Food Bags for Fruits Grains Vegetables Meat Leakproof Freezer Storage Access",
@@ -6031,7 +6032,8 @@
   "Wireless Peak Car Jump Starter, Portable Emergency Booster & Car Power Supply, All-in-One Backup Power for Vehicle SUV Truck",
   "Owala FreeSip Kids Stainless Steel Water Bottle 16 oz Celestial Sphere",
   "YATSKIA 7 Chakra Crystal Tree of Life \u2013 Crystal Money Tree Gift for Women, Christmas Decor, Birthday, Anniversary & Housewarming Gift for Mom, Wife, Sister & Friends",
-  "CRZ YOGA Butterluxe Leggings 25\""
+  "CRZ YOGA Butterluxe Leggings 25\"",
+  "Universal Magnetic Air Vent Phone Mount Car Navigation Support Bracket Shock Resistant Smartphone Holder Auto Interior Accessory"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6490,8 +6492,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 15,
- "tg_offset": 260137245,
+ "since_ali": 0,
+ "tg_offset": 260137254,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
