@@ -2580,7 +2580,10 @@ def ksp_cat_post(state, test=False):
         for n, path in enumerate(g["images"], 1):
             data = square_photo(path) if str(path).startswith("http") else (ROOT / path).read_bytes()  # URLs too (Dec 14)
             if not data:
-                log(f"KSP category post {g['sid']}: photo {path} didn't load, skipping it")
+                if str(path).startswith("http"):  # KSP doesn't serve images to GitHub: give Telegram the link, as single KSP picks do
+                    media.append({"type": "photo", "media": path})
+                else:
+                    log(f"KSP category post {g['sid']}: photo {path} didn't load, skipping it")
                 continue
             files[f"p{n}"] = (f"p{n}.jpg", data, "image/jpeg")
             media.append({"type": "photo", "media": f"attach://p{n}"})
