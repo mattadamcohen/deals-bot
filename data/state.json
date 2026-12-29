@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-29": 3
+  "2026-12-29": 4
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -537,6 +537,7 @@
   "B0H4JNX1SB": "2026-12-04T09:30:56.660362+00:00",
   "B0H4Y7H1D8": "2026-12-23T06:31:18.456701+00:00",
   "B0H5CMPYMW": "2026-12-19T08:31:03.505055+00:00",
+  "B0H5QJYH7Q": "2026-12-29T05:46:32.362907+00:00",
   "B0H6CT54N3": "2026-12-22T19:46:48.104093+00:00",
   "B0H6YCX627": "2026-12-07T20:01:09.670257+00:00",
   "B0H7396C22": "2026-12-27T20:16:40.542424+00:00",
@@ -651,6 +652,7 @@
   "asics gel-contend running shoes": "2026-12-12T17:19:00.277648+00:00",
   "asics unisex hypersprint track": "2026-12-15T10:19:26.172785+00:00",
   "asometech w gan usb": "2026-12-02T16:30:54.471360+00:00",
+  "aspo winter puffer jacket": "2026-12-29T05:46:32.362914+00:00",
   "atk f v v": "2026-12-13T19:46:00.731203+00:00",
   "attack shark l pro": "2026-12-14T06:01:04.795649+00:00",
   "attack shark x tri-mode": "2026-12-21T10:18:24.978048+00:00",
@@ -3168,7 +3170,7 @@
  "last_group_at": "2026-12-28T17:04:19.244807+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-28T18:05:41.135607+00:00",
- "last_post_at": "2026-12-29T05:32:13.370186+00:00",
+ "last_post_at": "2026-12-29T05:46:32.362593+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4302,17 +4304,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-28T19:15:00+00:00",
-   "id": "B0H5WDN3N9",
-   "not_before": "2026-12-28T19:15:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1228e-B0H5WDN3N9",
-   "store": "amazon",
-   "url": "https://link.amazon/B01gFIEyE"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T20:15:00+00:00",
    "id": "B0HBPXKH9J",
    "not_before": "2026-12-28T20:15:00+00:00",
@@ -5129,6 +5120,7 @@
   "B0H5CFR1RD": "2026-12-19T08:31:03.460226+00:00",
   "B0H5J27MLN": "2026-12-17T16:31:40.641753+00:00",
   "B0H5Q6ZYF6": "2026-12-09T19:31:34.821789+00:00",
+  "B0H5WDN3N9": "2026-12-29T05:46:32.047238+00:00",
   "B0H6CK52DX": "2026-12-17T13:16:26.587434+00:00",
   "B0H6CQVGNQ": "2026-12-22T19:46:48.054785+00:00",
   "B0H6CT6NQX": "2026-12-01T07:01:48.615460+00:00",
@@ -6073,17 +6065,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "fashion",
   "other",
   "fashion",
   "kitchen",
   "other",
   "fashion",
   "fashion",
-  "home"
+  "home",
+  "fashion"
  ],
  "recent_titles": [
-  "Biwin MS100 128GB Micro SDXC Card UHS-I A1 V30 U3 Class 10 MicroSD Memory Card Up to 100MB/s for Smartphones Cameras&Dash Cam",
   "Timex Men's Expedition Camper 39mm Watch",
   "EFAN Womens Modal Blend Wide Leg Casual Pants High Waisted Yoga Sweatpants",
   "Under Armour Men's Charged Assert 10 Shoes",
@@ -6094,7 +6085,8 @@
   "findway Ski Goggles OTG - Over Glasses Snow/Snowboard Goggles for Men, Women & Youth - 100% UV Protection",
   "Women's Slip on Chelsea Ankle Boots",
   "CATERSIDE Fashion Men Sunglasses Small Frame Square Personalized Design Sun Glasses Women Travel Party Business Festival Gift",
-  "10-90pcs Fresh-keeping Storage Bags Zipper Sealed Food Bags for Fruits Grains Vegetables Meat Leakproof Freezer Storage Access"
+  "10-90pcs Fresh-keeping Storage Bags Zipper Sealed Food Bags for Fruits Grains Vegetables Meat Leakproof Freezer Storage Access",
+  "ASPO Womens Winter Puffer Jacket Warm Cropped Quilted Jackets"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6553,7 +6545,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 9,
+ "since_ali": 10,
  "tg_offset": 260137243,
  "user_msgs": [
   {
