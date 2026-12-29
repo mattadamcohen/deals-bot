@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-29": 9
+  "2026-12-29": 10
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -286,6 +286,7 @@
   "B08R8B1GDH": "2026-12-20T12:16:48.203538+00:00",
   "B08RLRVXRN": "2026-12-23T08:18:34.276675+00:00",
   "B08VNJMFBB": "2026-12-17T05:01:52.025129+00:00",
+  "B08ZDHW41Q": "2026-12-29T07:31:10.654410+00:00",
   "B096WSYDZM": "2026-12-12T08:16:42.155106+00:00",
   "B099PVP2SH": "2026-12-28T20:46:07.421069+00:00",
   "B09B165ZPS": "2026-12-12T16:07:04.226285+00:00",
@@ -1654,6 +1655,7 @@
   "yamazaki home cable management": "2026-11-29T19:16:19.220101+00:00",
   "yanhama k wet dry": "2026-12-22T18:31:45.580912+00:00",
   "yankee candle sugared cinnamon": "2026-12-16T07:32:38.135511+00:00",
+  "yatskia chakra crystal tree": "2026-12-29T07:31:10.654414+00:00",
   "yeti rambler stainless steel": "2026-12-15T08:34:28.701722+00:00",
   "yhkema noise cancelling headphones": "2026-12-08T10:32:38.036700+00:00",
   "yi k mp cameras": "2026-12-16T14:32:00.230054+00:00",
@@ -2520,7 +2522,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 731,
+ "giveaway_last_count": 732,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3157,7 +3159,8 @@
   "519365462",
   "351146892",
   "1456930568",
-  "563117411"
+  "563117411",
+  "8052673110"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -3177,7 +3180,7 @@
  "last_group_at": "2026-12-28T17:04:19.244807+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-28T18:05:41.135607+00:00",
- "last_post_at": "2026-12-29T07:05:59.646229+00:00",
+ "last_post_at": "2026-12-29T07:31:10.654177+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3298,7 +3301,7 @@
    "left": 2
   },
   "2026-12-29": {
-   "joined": 4,
+   "joined": 5,
    "left": 1
   }
  },
@@ -4311,17 +4314,6 @@
  "pick_queue": [
   {
    "alt": [],
-   "at": "2026-12-28T19:15:00+00:00",
-   "id": "B08Z383N5X",
-   "not_before": "2026-12-28T19:15:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1228i-B08Z383N5X",
-   "store": "amazon",
-   "url": "https://link.amazon/B0fRYCgcm"
-  },
-  {
-   "alt": [],
    "at": "2026-12-28T19:40:00+00:00",
    "id": "B09P1GB319",
    "not_before": "2026-12-28T19:40:00+00:00",
@@ -4589,6 +4581,7 @@
   "B08XRZJVKQ": "2026-12-07T08:31:11.924910+00:00",
   "B08XTWF6DH": "2026-11-21T10:30:52.729303+00:00",
   "B08YHLVJN3": "2026-11-29T09:19:04.712498+00:00",
+  "B08Z383N5X": "2026-12-29T07:31:10.604249+00:00",
   "B08ZHZL5Q7": "2026-12-18T20:47:40.807400+00:00",
   "B0914WV1X9": "2026-12-17T07:02:07.647158+00:00",
   "B091BGMKYS": "2026-12-11T10:04:09.813044+00:00",
@@ -6025,17 +6018,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "fashion",
   "home",
   "fashion",
   "fashion",
   "fashion",
   "tech",
   "car",
-  "kids"
+  "kids",
+  "home"
  ],
  "recent_titles": [
-  "CUSHIONAIRE Hip 100% Genuine Leather Suede Cozy Ankle Boots for Women",
   "Veken 34oz French Press Coffee Maker, No Plastic Touching Cafe,1 L Cafetera",
   "findway Ski Goggles OTG - Over Glasses Snow/Snowboard Goggles for Men, Women & Youth - 100% UV Protection",
   "Women's Slip on Chelsea Ankle Boots",
@@ -6046,7 +6038,8 @@
   "Tommy Hilfiger Men's Lightweight Water-resistant Bomber Jacket",
   "Electric Umbrella Rechargeable Automatic Folding Windproof UV Protection One Button Smart Rain Parasol Portable Travel Gifts",
   "Wireless Peak Car Jump Starter, Portable Emergency Booster & Car Power Supply, All-in-One Backup Power for Vehicle SUV Truck",
-  "Owala FreeSip Kids Stainless Steel Water Bottle 16 oz Celestial Sphere"
+  "Owala FreeSip Kids Stainless Steel Water Bottle 16 oz Celestial Sphere",
+  "YATSKIA 7 Chakra Crystal Tree of Life \u2013 Crystal Money Tree Gift for Women, Christmas Decor, Birthday, Anniversary & Housewarming Gift for Mom, Wife, Sister & Friends"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6505,8 +6498,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 13,
- "tg_offset": 260137244,
+ "since_ali": 14,
+ "tg_offset": 260137245,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
