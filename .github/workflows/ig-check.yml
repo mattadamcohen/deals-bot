@@ -9,6 +9,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
-      - run: pip install requests && python tools/ig_check.py ${{ inputs.ids }}
+      - run: pip install requests && python tools/ig_check_bio.py && python tools/ig_check.py ${{ inputs.ids }}
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
