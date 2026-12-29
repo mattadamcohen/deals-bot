@@ -2928,6 +2928,14 @@ def campaign_product(state, c):
     return info
 
 
+def campaign_rating(info):
+    """"⭐ 4.4 מתוך 5 · 21 ביקורות" from the live product page (Matt, Dec 29: campaign posts show it like the others)."""
+    if not info.get("rating"):
+        return ""
+    n = str(info.get("reviews") or "").strip()
+    return f"⭐ {esc(info['rating'])} מתוך 5" + (f" · {esc(n)} ביקורות" if n and n not in ("0", "1") else "")
+
+
 def campaign_caption(c, info, n):
     """Matt's hype caption (variants rotate), with the live price filled in."""
     vs = c.get("caption_he") or []
@@ -2942,6 +2950,10 @@ def campaign_caption(c, info, n):
         if line == "{price}":
             if price:
                 out.append(RLM + pl)
+            continue
+        if line == "{rating}":
+            if campaign_rating(info):
+                out.append(RLM + campaign_rating(info))
             continue
         if line == "{link}":
             out.append(f'{RLM}👉 <a href="{esc(c["link"])}">{esc(c.get("link_he", "לקנייה באמזון"))}</a>')
@@ -3004,6 +3016,8 @@ def campaign_set_caption(c, items, n=0):
                 lines.append(f"{RLM}{it['name_he']}")
                 lines.append(f"{RLM}💰 <b>{esc(price)}</b>" + (f" במקום <s>{esc(was)}</s>" if was else "")
                              + f' · <a href="{esc(it["link"])}">לקנייה</a>')
+                if campaign_rating(info):
+                    lines.append(RLM + campaign_rating(info))
                 lines.append("")
             continue
         lines.append((RLM + line) if line else "")
@@ -3055,6 +3069,20 @@ def campaign_set_send(c, items, text, chat):
     r = requests.post(f"{api}/sendMediaGroup", data={"chat_id": chat, "media": json.dumps(media)}, files=files, timeout=240)
     log(f"campaign {c['sid']} -> {chat}: {r.status_code} {r.text[:120]}")
     return [m["message_id"] for m in r.json()["result"]] if r.ok else None
+
+
+def campaign_edit(state):
+    """KEYWORD = sid: rewrite the caption of the last post of a single-product campaign with today's wording."""
+    c = next((x for x in CONFIG.get("campaigns", []) if x["sid"] == arg("keyword") and not x.get("items")), None)
+    mid = c and next((p.get("message_id") for p in reversed(load_json(ROOT / "data" / "posts.json", []))
+                      if p.get("asin") == c["asin"] and p.get("source") == "campaign"), None)
+    info = campaign_product(state, c) if mid else None
+    if not info or not info.get("price"):
+        log(f"campaign-edit {arg('keyword')}: nothing to edit (message {mid})")
+        return
+    text = disclose(campaign_caption(c, info, 0))
+    res = tg("editMessageCaption", chat_id=TG_CHAT, message_id=mid, caption=text, parse_mode="HTML")
+    log(f"campaign-edit {c['sid']} message {mid}: ok={res.get('ok')} {str(res)[:80] if not res.get('ok') else ''}\n{text}")
 
 
 def campaign_post(state, mode=None):
@@ -3317,6 +3345,10 @@ def main():
             keep["img0"] = (info.get("gallery") or [info.get("image") or ""])[0]
             keep["color"] = info.get("color") or info.get("variant_name") or ""
             log(f"ASIN {a} " + json.dumps(keep, ensure_ascii=False)[:900])
+        save_state(state)
+        return
+    if arg("store") == "campaign-edit":
+        campaign_edit(state)
         save_state(state)
         return
     if arg("store") in ("campaign-info", "campaign-test"):
