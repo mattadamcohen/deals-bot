@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-29": 23
+  "2026-12-29": 24
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -486,6 +486,7 @@
   "B0GJPGGQVS": "2026-12-01T08:15:54.893494+00:00",
   "B0GKXFFKX4": "2026-12-28T12:46:07.623019+00:00",
   "B0GKXKL4MS": "2026-12-08T13:01:13.729827+00:00",
+  "B0GL9DSL4F": "2026-12-29T14:04:15.629937+00:00",
   "B0GMX1SJV9": "2026-12-13T07:31:19.583717+00:00",
   "B0GN4Y9MPY": "2026-11-30T10:01:35.586844+00:00",
   "B0GN56MFGM": "2026-12-21T11:31:18.896668+00:00",
@@ -1278,6 +1279,7 @@
   "papers trays notebook stand": "2026-11-30T13:31:05.134081+00:00",
   "papillon back massager with": "2026-12-20T07:31:27.744918+00:00",
   "pasta storage box transparent": "2026-11-30T08:31:04.467743+00:00",
+  "paw patrol water shoes": "2026-12-29T14:04:15.629941+00:00",
   "pc car storage felt": "2026-12-12T18:20:20.516627+00:00",
   "pc case for ps": "2026-12-26T11:01:40.342842+00:00",
   "pc curve swerve soccer": "2026-12-08T11:30:59.985263+00:00",
@@ -3311,7 +3313,7 @@
  "last_group_at": "2026-12-29T10:04:08.381235+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-29T13:06:28.857376+00:00",
- "last_post_at": "2026-12-29T13:31:40.227519+00:00",
+ "last_post_at": "2026-12-29T14:04:15.629634+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4494,17 +4496,6 @@
   },
   {
    "alt": [],
-   "at": "2026-12-29T13:55:00+00:00",
-   "id": "B0GL9C3DGF",
-   "not_before": "2026-12-29T13:55:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1229b-B0GL9C3DGF",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0GL9C3DGF"
-  },
-  {
-   "alt": [],
    "at": "2026-12-29T16:05:00+00:00",
    "id": "B0CCSKMFML",
    "not_before": "2026-12-29T16:05:00+00:00",
@@ -4538,14 +4529,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-29-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-29-15",
@@ -4565,6 +4548,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-29-14",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-29-16",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5209,6 +5200,7 @@
   "B0GKQ4JCGR": "2026-12-21T10:33:57.354531+00:00",
   "B0GKQ8PFWH": "2026-12-28T12:46:07.547348+00:00",
   "B0GKQSF8R1": "2026-12-08T13:01:13.670296+00:00",
+  "B0GL9C3DGF": "2026-12-29T14:04:15.583538+00:00",
   "B0GL9RB7KF": "2026-12-14T17:18:58.469197+00:00",
   "B0GMWYYRQL": "2026-11-28T14:31:38.998016+00:00",
   "B0GMY3MKL2": "2026-12-21T05:46:21.398253+00:00",
@@ -6206,10 +6198,10 @@
  "proven_day": "2026-12-29",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/building blocks set",
   "pick",
-  "aliexpress/switch controller"
+  "aliexpress/switch controller",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -6220,17 +6212,16 @@
   "hi"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "home",
   "car",
   "tech",
   "kids",
   "other",
-  "tech"
+  "tech",
+  "kids"
  ],
  "recent_titles": [
-  "CRZ YOGA Butterluxe Leggings 25\"",
   "Universal Magnetic Air Vent Phone Mount Car Navigation Support Bracket Shock Resistant Smartphone Holder Auto Interior Accessory",
   "Schylling NeeDoh Nice Berg - Giant NeeDoh Nice Cube - Sensory Squeeze Toy with a Super Solid Squish (Pack of 1)",
   "Upgrade AZDOME M550 Pro Dash Cam 4K Front Dashcam Auto 5.8Ghz Wi-Fi GPS G-sensor Car DVR 6 IR Night Vision Parking Monitor",
@@ -6241,7 +6232,8 @@
   "Rocoren 10000mAh Magnetic PowerBank Fast Charging 5000mAh Power Bank Portable Wireless Charger Battery For iPhone 18 17 Pro Max",
   "NEW MK6022 1912PCS 1:8 New Technic Martin Aramco AMR25 Building Blocks MOC F1 Car DIY Assembly Model Set Toy Boy Christmas Gifts",
   "Wrangler Authentics Men's Regular Fit Comfort Flex Waist Jean",
-  "1PCS Stand Holder for PS5 PS4 Switch Pro Xbox One Game Controller Wall Mount Gamepad Headphone Headset Hanging Bracket Hanger"
+  "1PCS Stand Holder for PS5 PS4 Switch Pro Xbox One Game Controller Wall Mount Gamepad Headphone Headset Hanging Bracket Hanger",
+  "Paw Patrol Water Shoes for Toddlers - Marshall Open Toe Clogs for Kids"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6706,7 +6698,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137401,
  "user_msgs": [
   {
