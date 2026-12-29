@@ -245,6 +245,7 @@
    "2026-12-22-9"
   ],
   "camp-stq": [],
+  "cc-acer": [],
   "cc-bag": [],
   "cc-ca41": [],
   "cc-ca52": [],
@@ -253,9 +254,11 @@
   "cc-crimp": [],
   "cc-crimper": [],
   "cc-efan": [],
+  "cc-ek": [],
   "cc-ek1": [],
   "cc-ek2": [],
   "cc-honey": [],
+  "cc-iu": [],
   "cc-iu1": [],
   "cc-iu2": [],
   "cc-joy": [],
@@ -271,7 +274,7 @@
   "cc-vol": []
  },
  "day_counts": {
-  "2026-12-29": 25
+  "2026-12-29": 26
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1406,6 +1409,7 @@
   "rotate metal magnetic car": "2026-12-16T16:45:58.294996+00:00",
   "rotating makeup organizer": "2026-12-25T19:42:36.061814+00:00",
   "router milling groove bracket": "2026-12-08T18:16:55.100741+00:00",
+  "ryms qshot v pro": "2026-12-29T14:52:37.365310+00:00",
   "salange projector wall mount": "2026-12-22T08:19:54.835054+00:00",
   "samsung evo gb sata": "2026-12-14T11:16:24.499717+00:00",
   "samsung gb evo plus": "2026-12-28T10:47:28.568307+00:00",
@@ -3339,7 +3343,7 @@
  "last_group_at": "2026-12-29T10:04:08.381235+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-29T13:06:28.857376+00:00",
- "last_post_at": "2026-12-29T14:32:58.020356+00:00",
+ "last_post_at": "2026-12-29T14:52:37.365027+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4490,17 +4494,6 @@
    "store": "aliexpress"
   },
   {
-   "alt": [],
-   "id": "1005012374159499",
-   "not_before": "2026-12-29T14:46:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1229a-1005012374159499",
-   "store": "aliexpress",
-   "title": "7RYMS Qshot V2 Pro Wireless Magnetic Selfie Monitor",
-   "title_he": "7RYMS \u05de\u05e1\u05da \u05e1\u05dc\u05e4\u05d9 \u05de\u05d2\u05e0\u05d8\u05d9 \u05d0\u05dc\u05d7\u05d5\u05d8\u05d9 \u05dc\u05d8\u05dc\u05e4\u05d5\u05df, \u05e2\u05dd \u05e8\u05de\u05e7\u05d5\u05dc \u05d5\u05e9\u05dc\u05d8, \u05dc\u05e6\u05d9\u05dc\u05d5\u05dd \u05d1\u05de\u05e6\u05dc\u05de\u05d4 \u05d4\u05d0\u05d7\u05d5\u05e8\u05d9\u05ea",
-   "url": "https://s.click.aliexpress.com/e/_c2wZFa80"
-  },
-  {
    "desc_he": "\u05de\u05e0\u05d5\u05e3 \u05e6\u05e2\u05e6\u05d5\u05e2 \u05d1\u05d2\u05d5\u05d1\u05d4 128 \u05e1\"\u05de \u05e9\u05e0\u05e9\u05dc\u05d8 \u05d1\u05e9\u05dc\u05d8 \u05d7\u05d5\u05d8\u05d9, \u05de\u05de\u05e9 \u05db\u05de\u05d5 \u05d1\u05d0\u05ea\u05e8 \u05d1\u05e0\u05d9\u05d9\u05d4 \u05d0\u05de\u05d9\u05ea\u05d9",
    "id": "100416",
    "image": "https://img.ksp.co.il/item/100416/b_1.jpg",
@@ -4574,6 +4567,14 @@
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-29-15",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand tech",
+   "over_cap_ok": true,
+   "sid": "focus-brand-tech-2026-12-29-15",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5992,6 +5993,7 @@
   "ali-1005012364396679": "2026-12-23T14:31:12.077426+00:00",
   "ali-1005012370649612": "2026-11-22T16:01:17.473481+00:00",
   "ali-1005012370783297": "2026-12-27T16:16:24.727932+00:00",
+  "ali-1005012374159499": "2026-12-29T14:52:37.288392+00:00",
   "ali-1005012374566208": "2026-12-17T06:46:43.866085+00:00",
   "ali-1005012388919363": "2026-11-29T19:45:57.908472+00:00",
   "ali-1005012390398338": "2026-12-15T08:16:24.208021+00:00",
@@ -6217,10 +6219,10 @@
  "proven_day": "2026-12-29",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/switch controller",
   "pick",
-  "aliexpress/furniture wheels self adhesive"
+  "aliexpress/furniture wheels self adhesive",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -6231,17 +6233,16 @@
   "hi"
  ],
  "recent_themes": [
-  "home",
   "car",
   "tech",
   "kids",
   "other",
   "tech",
   "kids",
-  "home"
+  "home",
+  "tech"
  ],
  "recent_titles": [
-  "Schylling NeeDoh Nice Berg - Giant NeeDoh Nice Cube - Sensory Squeeze Toy with a Super Solid Squish (Pack of 1)",
   "Upgrade AZDOME M550 Pro Dash Cam 4K Front Dashcam Auto 5.8Ghz Wi-Fi GPS G-sensor Car DVR 6 IR Night Vision Parking Monitor",
   "Edifier G1000 II Bluetooth Gaming Desktop Speakers, Black",
   "Dokotoo Womens Sweaters Long Sleeve Scalloped Trim Loose Fit Fall Outfits",
@@ -6252,7 +6253,8 @@
   "Wrangler Authentics Men's Regular Fit Comfort Flex Waist Jean",
   "1PCS Stand Holder for PS5 PS4 Switch Pro Xbox One Game Controller Wall Mount Gamepad Headphone Headset Hanging Bracket Hanger",
   "Paw Patrol Water Shoes for Toddlers - Marshall Open Toe Clogs for Kids",
-  "4pcs Paste Universal Wheel No Noise Self Adhesive Universal Pulley Rotating Wheels for Trash Can Bottom Kitchen Small Appliances"
+  "4pcs Paste Universal Wheel No Noise Self Adhesive Universal Pulley Rotating Wheels for Trash Can Bottom Kitchen Small Appliances",
+  "7RYMS Qshot V2 Pro Wireless Magnetic Selfie Monitor"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
