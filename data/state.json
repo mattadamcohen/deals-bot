@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-29": 6
+  "2026-12-29": 7
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -904,6 +904,7 @@
   "electric screwdriver": "2026-12-03T07:46:18.034940+00:00",
   "electric screwdriver precision sets": "2026-11-30T14:46:04.876357+00:00",
   "electric screwdriver set torque": "2026-12-10T10:45:56.464472+00:00",
+  "electric umbrella rechargeable automatic": "2026-12-29T06:32:20.366029+00:00",
   "electric water guns for": "2026-12-08T08:47:21.069343+00:00",
   "electric window cleaning robot": "2026-11-30T16:12:21.057783+00:00",
   "electro max digital kitchen": "2026-12-24T15:01:18.304346+00:00",
@@ -3173,7 +3174,7 @@
  "last_group_at": "2026-12-28T17:04:19.244807+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-28T18:05:41.135607+00:00",
- "last_post_at": "2026-12-29T06:16:07.209403+00:00",
+ "last_post_at": "2026-12-29T06:32:20.365716+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4305,15 +4306,6 @@
   "B0HNRSRX9V": "2026-12-21T15:33:51.702298+00:00"
  },
  "pick_queue": [
-  {
-   "alt": [],
-   "id": "1005013601786253",
-   "not_before": "2026-12-28T19:45:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1228g-1005013601786253",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c3oJw2us"
-  },
   {
    "alt": [],
    "id": "1005010576787767",
@@ -5975,6 +5967,7 @@
   "ali-1005013565686677": "2026-12-27T06:45:54.853793+00:00",
   "ali-1005013574194572": "2026-12-05T18:45:55.587429+00:00",
   "ali-1005013580073078": "2026-12-03T18:30:58.788428+00:00",
+  "ali-1005013601786253": "2026-12-29T06:32:20.334613+00:00",
   "ali-1005013636077923": "2026-12-24T15:01:18.229899+00:00",
   "ali-1005013668472481": "2026-12-08T11:30:59.931622+00:00",
   "ali-1005013739350222": "2026-12-26T07:31:11.822304+00:00",
@@ -6048,17 +6041,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "kitchen",
   "other",
   "fashion",
   "fashion",
   "home",
   "fashion",
   "fashion",
-  "fashion"
+  "fashion",
+  "tech"
  ],
  "recent_titles": [
-  "Under Armour Men's Charged Assert 10 Shoes",
   "Jousen Men's Casual Dress Shoes Retro Oxfords Business Comfort Formal Shoes",
   "Mo Cuishle Valentines Day Gifts for Him, Shiatsu Heat Back & Neck Massager",
   "CUSHIONAIRE Hip 100% Genuine Leather Suede Cozy Ankle Boots for Women",
@@ -6069,7 +6061,8 @@
   "10-90pcs Fresh-keeping Storage Bags Zipper Sealed Food Bags for Fruits Grains Vegetables Meat Leakproof Freezer Storage Access",
   "ASPO Womens Winter Puffer Jacket Warm Cropped Quilted Jackets",
   "ELLEVEN Women's Two-Tone Faux Fur Coat - Fluffy Jacket with Lapel Collar",
-  "Tommy Hilfiger Men's Lightweight Water-resistant Bomber Jacket"
+  "Tommy Hilfiger Men's Lightweight Water-resistant Bomber Jacket",
+  "Electric Umbrella Rechargeable Automatic Folding Windproof UV Protection One Button Smart Rain Parasol Portable Travel Gifts"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
