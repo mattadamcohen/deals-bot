@@ -3,6 +3,7 @@
   "UGREEN": "2026-12-28T08:16:12.192181+00:00",
   "Xiaomi": "2026-12-29T09:36:07.389566+00:00",
   "adhesive hooks": "2026-12-26T10:02:02.112723+00:00",
+  "building blocks set": "2026-12-29T12:47:51.907823+00:00",
   "camping cookware set": "2026-12-25T14:46:50.418909+00:00",
   "car jump starter": "2026-12-27T09:46:32.603526+00:00",
   "car vacuum cleaner": "2026-12-27T05:01:12.471040+00:00",
@@ -26,14 +27,12 @@
   "mini projector": "2026-12-27T15:02:11.930248+00:00",
   "motion sensor night light": "2026-12-28T10:31:31.473750+00:00",
   "portable monitor": "2026-12-29T10:20:23.014896+00:00",
-  "power bank": "2026-12-25T12:31:37.039380+00:00",
   "ps5 accessories": "2026-12-26T11:01:36.535106+00:00",
   "rc wall climbing car": "2026-12-27T06:45:50.811424+00:00",
   "shower head high pressure": "2026-12-26T19:31:15.063847+00:00",
   "smart plug wifi": "2026-12-29T09:31:39.377824+00:00",
   "smart watch": "2026-12-26T05:16:14.238642+00:00",
   "squishy set": "2026-12-25T20:31:13.153088+00:00",
-  "squishy toy": "2026-12-25T11:45:56.558664+00:00",
   "tool bag": "2026-12-27T16:16:19.587081+00:00",
   "tool set home": "2026-12-27T07:46:42.201118+00:00",
   "vegetable peeler": "2026-12-27T08:31:05.894518+00:00",
@@ -247,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-29": 20
+  "2026-12-29": 21
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1239,6 +1238,7 @@
   "new magnetic building blocks": "2026-11-30T06:15:47.191152+00:00",
   "new mai dash cam": "2026-12-17T20:31:32.875970+00:00",
   "new mijia handheld garment": "2026-12-02T17:05:44.279968+00:00",
+  "new mk new technic": "2026-12-29T12:48:55.594206+00:00",
   "new remote control car": "2026-12-03T11:30:58.169180+00:00",
   "new t-rex pro ht": "2026-12-16T05:45:52.356022+00:00",
   "new video baby monitor": "2026-12-15T05:01:36.345725+00:00",
@@ -3316,7 +3316,7 @@
  "last_group_at": "2026-12-29T10:04:08.381235+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-29T11:34:42.751949+00:00",
- "last_post_at": "2026-12-29T12:17:48.533531+00:00",
+ "last_post_at": "2026-12-29T12:48:55.594012+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -6077,6 +6077,7 @@
   "ali-1005013464233358": "2026-12-03T19:30:54.261072+00:00",
   "ali-1005013466299104": "2026-11-23T05:15:43.432134+00:00",
   "ali-1005013466972216": "2026-12-02T15:00:44.944659+00:00",
+  "ali-1005013468558592": "2026-12-29T12:48:55.562437+00:00",
   "ali-1005013468934424": "2026-12-03T19:16:24.497860+00:00",
   "ali-1005013469686301": "2026-12-23T06:16:20.289902+00:00",
   "ali-1005013470798592": "2026-12-25T13:30:57.460766+00:00",
@@ -6159,10 +6160,10 @@
  "proven_day": "2026-12-29",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "fashion/1044456",
   "hi/328182011",
   "pick",
-  "pick"
+  "pick",
+  "aliexpress/building blocks set"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -6173,17 +6174,16 @@
   "hi"
  ],
  "recent_themes": [
-  "car",
   "kids",
   "tech",
   "tech",
   "fashion",
   "home",
   "car",
-  "tech"
+  "tech",
+  "kids"
  ],
  "recent_titles": [
-  "Wireless Peak Car Jump Starter, Portable Emergency Booster & Car Power Supply, All-in-One Backup Power for Vehicle SUV Truck",
   "Owala FreeSip Kids Stainless Steel Water Bottle 16 oz Celestial Sphere",
   "YATSKIA 7 Chakra Crystal Tree of Life \u2013 Crystal Money Tree Gift for Women, Christmas Decor, Birthday, Anniversary & Housewarming Gift for Mom, Wife, Sister & Friends",
   "CRZ YOGA Butterluxe Leggings 25\"",
@@ -6194,7 +6194,8 @@
   "Dokotoo Womens Sweaters Long Sleeve Scalloped Trim Loose Fit Fall Outfits",
   "RAK Magnetic Wristband for Tools, 10 Powerful Magnets, Holds Screws Nails Bolts and Drill Bits, Adjustable Mesh Strap, 1680 Ballistic Nylon, Gift for Dad, Men & Handyman, Black",
   "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories",
-  "Rocoren 10000mAh Magnetic PowerBank Fast Charging 5000mAh Power Bank Portable Wireless Charger Battery For iPhone 18 17 Pro Max"
+  "Rocoren 10000mAh Magnetic PowerBank Fast Charging 5000mAh Power Bank Portable Wireless Charger Battery For iPhone 18 17 Pro Max",
+  "NEW MK6022 1912PCS 1:8 New Technic Martin Aramco AMR25 Building Blocks MOC F1 Car DIY Assembly Model Set Toy Boy Christmas Gifts"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6655,7 +6656,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 3,
+ "since_ali": 0,
  "tg_offset": 260137400,
  "user_msgs": [
   {
