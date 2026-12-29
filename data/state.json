@@ -14,6 +14,7 @@
   "espresso accessories": "2026-12-27T06:01:08.978154+00:00",
   "fidget toy": "2026-12-27T12:35:00.073274+00:00",
   "furniture wheels self adhesive": "2026-12-29T14:32:34.538837+00:00",
+  "gaming keyboard mechanical": "2026-12-29T20:01:26.950416+00:00",
   "hiking backpack lightweight": "2026-12-26T12:06:22.056959+00:00",
   "kids science experiment kit": "2026-12-27T18:16:08.069752+00:00",
   "kids thermal printer": "2026-12-27T11:46:07.506819+00:00",
@@ -21,7 +22,6 @@
   "kitchen gadgets": "2026-12-27T10:31:12.777748+00:00",
   "magnetic car phone holder": "2026-12-29T08:31:17.192822+00:00",
   "magsafe stand": "2026-12-26T20:31:38.446342+00:00",
-  "makeup organizer": "2026-12-25T19:42:32.689418+00:00",
   "mini projector": "2026-12-27T15:02:11.930248+00:00",
   "motion sensor night light": "2026-12-28T10:31:31.473750+00:00",
   "phone holder car": "2026-12-29T17:46:23.015534+00:00",
@@ -292,7 +292,7 @@
   "cc-vol": []
  },
  "day_counts": {
-  "2026-12-29": 38
+  "2026-12-29": 39
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -680,6 +680,7 @@
   "air fryer grill rack": "2026-12-22T05:01:42.520885+00:00",
   "airaj multifunctional tool bags": "2026-12-12T06:01:02.490867+00:00",
   "airless pump bottles pump": "2026-12-25T13:46:25.457262+00:00",
+  "ajazz nk wired mechanical": "2026-12-29T20:02:50.898966+00:00",
   "akko tac he magnetic": "2026-12-23T06:16:20.362028+00:00",
   "all-clad ha nonstick": "2026-12-01T14:16:50.279105+00:00",
   "alloy car model set": "2026-12-09T13:45:55.208358+00:00",
@@ -3346,7 +3347,8 @@
   "740505374",
   "6605114611",
   "1696400697",
-  "24580899"
+  "24580899",
+  "6207803335"
  ],
  "group_idx": 4,
  "group_sent": {
@@ -3367,7 +3369,7 @@
  "last_group_at": "2026-12-29T17:19:39.578607+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-29T19:09:41.016961+00:00",
- "last_post_at": "2026-12-29T19:31:24.636359+00:00",
+ "last_post_at": "2026-12-29T20:02:50.898582+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3488,8 +3490,8 @@
    "left": 2
   },
   "2026-12-29": {
-   "joined": 168,
-   "left": 5
+   "joined": 169,
+   "left": 6
   }
  },
  "next_category": 12,
@@ -4496,14 +4498,6 @@
  "pick_queue": [
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-29-20",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-29-20",
@@ -4523,6 +4517,14 @@
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-29-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-29-22",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -5733,6 +5735,7 @@
   "ali-1005009888110787": "2026-12-24T15:46:36.990898+00:00",
   "ali-1005009888234857": "2026-12-03T12:46:39.624944+00:00",
   "ali-1005009889105186": "2026-12-24T10:31:10.372439+00:00",
+  "ali-1005009916209766": "2026-12-29T20:02:50.767745+00:00",
   "ali-1005009916227563": "2026-12-19T16:32:02.285961+00:00",
   "ali-1005009926440797": "2026-12-09T15:32:44.090831+00:00",
   "ali-1005009937260935": "2026-11-20T11:31:01.224284+00:00",
@@ -6178,10 +6181,10 @@
  "proven_day": "2026-12-29",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "home-garden/1063278",
   "toys-and-games/166220011",
   "fashion/1045630",
-  "pick"
+  "pick",
+  "aliexpress/gaming keyboard mechanical"
  ],
  "recent_groups": [
   "beauty",
@@ -6192,17 +6195,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "tech",
   "home",
   "kids",
   "tech",
   "home",
   "kids",
   "fashion",
-  "other"
+  "other",
+  "tech"
  ],
  "recent_titles": [
-  "4pcs Paste Universal Wheel No Noise Self Adhesive Universal Pulley Rotating Wheels for Trash Can Bottom Kitchen Small Appliances",
   "7RYMS Qshot V2 Pro Wireless Magnetic Selfie Monitor",
   "\u05de\u05e0\u05d5\u05e3 \u05e2\u05e0\u05e7 128 \u05e1\"\u05de \u05e2\u05dd \u05e9\u05dc\u05d8, Machina RC",
   "New Michael Jackson Cosplay Prop Doll Plush Stuffed Figure Joint Mobile Room Decoration Abstract Design Ideal Gift for Fans",
@@ -6213,7 +6215,8 @@
   "GORILLA GRIP\u00ae Extra Long Rug Grippers for Hardwood Floor, Reusable, Black",
   "Valentines Day Gifts for Him Her, Gifts for Men Dad",
   "COOFANDY Mens Hawaiian Shirts Short Sleeve Casual Button Down Tropical Beach Shirt",
-  "Levi's Men's 10-pack Boxer Brief, Soft Cotton, Tag-free, Breathable Comfort"
+  "Levi's Men's 10-pack Boxer Brief, Soft Cotton, Tag-free, Breathable Comfort",
+  "AJAZZ NK61 Wired Mechanical Gaming Keyboard, with Full-Key Hot-Swappable Switches and RGB/Colour-Mixing Lighting (QWERTY Layout)"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6678,8 +6681,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 4,
- "tg_offset": 260137412,
+ "since_ali": 0,
+ "tg_offset": 260137414,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
