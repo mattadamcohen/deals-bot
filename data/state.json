@@ -246,7 +246,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-29": 2
+  "2026-12-29": 3
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -957,6 +957,7 @@
   "fossil watch": "2026-12-06T09:31:15.016780+00:00",
   "frameo digital picture frame": "2026-12-28T13:01:21.664317+00:00",
   "frameo wifi digital picture": "2026-12-04T08:01:52.109431+00:00",
+  "fresh-keeping storage bags zipper": "2026-12-29T05:32:13.370416+00:00",
   "friends city street view": "2026-11-28T19:15:51.336331+00:00",
   "fruit of the loom": "2026-11-29T09:19:04.751527+00:00",
   "full body solid silicone": "2026-11-29T12:30:57.087514+00:00",
@@ -2511,7 +2512,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 729,
+ "giveaway_last_count": 730,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3146,7 +3147,8 @@
   "277490801",
   "833221231",
   "519365462",
-  "351146892"
+  "351146892",
+  "1456930568"
  ],
  "group_idx": 2,
  "group_sent": {
@@ -3166,7 +3168,7 @@
  "last_group_at": "2026-12-28T17:04:19.244807+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-28T18:05:41.135607+00:00",
- "last_post_at": "2026-12-29T05:17:34.794641+00:00",
+ "last_post_at": "2026-12-29T05:32:13.370186+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3287,7 +3289,7 @@
    "left": 2
   },
   "2026-12-29": {
-   "joined": 2,
+   "joined": 3,
    "left": 1
   }
  },
@@ -4298,15 +4300,6 @@
   "B0HNRSRX9V": "2026-12-21T15:33:51.702298+00:00"
  },
  "pick_queue": [
-  {
-   "alt": [],
-   "id": "1005008997061220",
-   "not_before": "2026-12-28T18:45:00+00:00",
-   "over_cap_ok": true,
-   "sid": "pick-1228d-1005008997061220",
-   "store": "aliexpress",
-   "url": "https://s.click.aliexpress.com/e/_c2RoL1vI"
-  },
   {
    "alt": [],
    "at": "2026-12-28T19:15:00+00:00",
@@ -5545,6 +5538,7 @@
   "ali-1005008906318140": "2026-12-22T06:31:02.415263+00:00",
   "ali-1005008979722815": "2026-11-18T13:01:51.316344+00:00",
   "ali-1005008993557730": "2026-11-24T14:30:56.320963+00:00",
+  "ali-1005008997061220": "2026-12-29T05:32:13.303785+00:00",
   "ali-1005009012821000": "2026-11-26T07:45:46.413200+00:00",
   "ali-1005009023785106": "2026-12-11T18:46:03.973182+00:00",
   "ali-1005009045143799": "2026-12-14T10:45:49.929348+00:00",
@@ -6080,16 +6074,15 @@
  ],
  "recent_themes": [
   "fashion",
-  "fashion",
   "other",
   "fashion",
   "kitchen",
   "other",
   "fashion",
-  "fashion"
+  "fashion",
+  "home"
  ],
  "recent_titles": [
-  "BAMBOO COOL Ultra Soft Mens Underwear Boxer Briefs Multi-pack",
   "Biwin MS100 128GB Micro SDXC Card UHS-I A1 V30 U3 Class 10 MicroSD Memory Card Up to 100MB/s for Smartphones Cameras&Dash Cam",
   "Timex Men's Expedition Camper 39mm Watch",
   "EFAN Womens Modal Blend Wide Leg Casual Pants High Waisted Yoga Sweatpants",
@@ -6100,7 +6093,8 @@
   "Veken 34oz French Press Coffee Maker, No Plastic Touching Cafe,1 L Cafetera",
   "findway Ski Goggles OTG - Over Glasses Snow/Snowboard Goggles for Men, Women & Youth - 100% UV Protection",
   "Women's Slip on Chelsea Ankle Boots",
-  "CATERSIDE Fashion Men Sunglasses Small Frame Square Personalized Design Sun Glasses Women Travel Party Business Festival Gift"
+  "CATERSIDE Fashion Men Sunglasses Small Frame Square Personalized Design Sun Glasses Women Travel Party Business Festival Gift",
+  "10-90pcs Fresh-keeping Storage Bags Zipper Sealed Food Bags for Fruits Grains Vegetables Meat Leakproof Freezer Storage Access"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6560,7 +6554,7 @@
   "shot-1121-8"
  ],
  "since_ali": 9,
- "tg_offset": 260137242,
+ "tg_offset": 260137243,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
