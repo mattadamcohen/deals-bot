@@ -247,7 +247,7 @@
   "camp-stq": []
  },
  "day_counts": {
-  "2026-12-29": 19
+  "2026-12-29": 20
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1378,6 +1378,7 @@
   "revasri golf laser rangefinder": "2026-12-05T19:15:52.319513+00:00",
   "rockport eureka walking shoe": "2026-12-27T12:18:03.310139+00:00",
   "rockport garett plain toe": "2026-12-28T14:01:12.017925+00:00",
+  "rocoren mah magnetic powerbank": "2026-12-29T12:17:48.534004+00:00",
   "roofpax waterless car wash": "2026-12-06T13:01:09.308418+00:00",
   "rotate metal magnetic car": "2026-12-16T16:45:58.294996+00:00",
   "rotating makeup organizer": "2026-12-25T19:42:36.061814+00:00",
@@ -3315,7 +3316,7 @@
  "last_group_at": "2026-12-29T10:04:08.381235+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-29T11:34:42.751949+00:00",
- "last_post_at": "2026-12-29T12:03:12.596756+00:00",
+ "last_post_at": "2026-12-29T12:17:48.533531+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -5559,6 +5560,7 @@
   "ali-1005007938071478": "2026-11-25T14:30:58.338140+00:00",
   "ali-1005007950692757": "2026-12-24T11:15:53.913063+00:00",
   "ali-1005007956125217": "2026-12-28T08:16:15.314408+00:00",
+  "ali-1005007977968607": "2026-12-29T12:17:48.484689+00:00",
   "ali-1005007987706793": "2026-11-21T10:01:04.429315+00:00",
   "ali-1005007987710373": "2026-11-25T10:01:28.657555+00:00",
   "ali-1005007989133428": "2026-12-25T14:46:54.983336+00:00",
@@ -6157,9 +6159,9 @@
  "proven_day": "2026-12-29",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "fashion/1044456",
   "hi/328182011",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6171,17 +6173,16 @@
   "hi"
  ],
  "recent_themes": [
-  "fashion",
   "car",
   "kids",
   "tech",
   "tech",
   "fashion",
   "home",
-  "car"
+  "car",
+  "tech"
  ],
  "recent_titles": [
-  "Electric Umbrella Rechargeable Automatic Folding Windproof UV Protection One Button Smart Rain Parasol Portable Travel Gifts",
   "Wireless Peak Car Jump Starter, Portable Emergency Booster & Car Power Supply, All-in-One Backup Power for Vehicle SUV Truck",
   "Owala FreeSip Kids Stainless Steel Water Bottle 16 oz Celestial Sphere",
   "YATSKIA 7 Chakra Crystal Tree of Life \u2013 Crystal Money Tree Gift for Women, Christmas Decor, Birthday, Anniversary & Housewarming Gift for Mom, Wife, Sister & Friends",
@@ -6192,7 +6193,8 @@
   "Edifier G1000 II Bluetooth Gaming Desktop Speakers, Black",
   "Dokotoo Womens Sweaters Long Sleeve Scalloped Trim Loose Fit Fall Outfits",
   "RAK Magnetic Wristband for Tools, 10 Powerful Magnets, Holds Screws Nails Bolts and Drill Bits, Adjustable Mesh Strap, 1680 Ballistic Nylon, Gift for Dad, Men & Handyman, Black",
-  "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories"
+  "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories",
+  "Rocoren 10000mAh Magnetic PowerBank Fast Charging 5000mAh Power Bank Portable Wireless Charger Battery For iPhone 18 17 Pro Max"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
