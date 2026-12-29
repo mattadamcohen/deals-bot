@@ -188,6 +188,7 @@
    "2026-12-21-21",
    "2026-12-22-21"
   ],
+  "camp-insplore": [],
   "camp-lovinpet": [
    "2026-12-16-16",
    "2026-12-19-16",
@@ -2545,7 +2546,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 889,
+ "giveaway_last_count": 890,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3342,7 +3343,8 @@
   "8767783065",
   "1071684789",
   "763318793",
-  "6575407976"
+  "6575407976",
+  "740505374"
  ],
  "group_idx": 3,
  "group_sent": {
@@ -3483,7 +3485,7 @@
    "left": 2
   },
   "2026-12-29": {
-   "joined": 164,
+   "joined": 165,
    "left": 3
   }
  },
@@ -6715,7 +6717,7 @@
   "shot-1121-8"
  ],
  "since_ali": 0,
- "tg_offset": 260137406,
+ "tg_offset": 260137407,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
