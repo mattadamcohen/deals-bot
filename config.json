@@ -7172,8 +7172,8 @@
       "url": "https://www.amazon.com/dp/B0CCSKMFML",
       "require": [],
       "alt": [],
-      "at": "2026-12-29T16:05:00+00:00",
-      "not_before": "2026-12-29T16:05:00+00:00",
+      "at": "2026-12-29T17:35:00+00:00",
+      "not_before": "2026-12-29T17:35:00+00:00",
       "over_cap_ok": true,
       "sid": "pick-1229b-B0CCSKMFML"
     },
@@ -8621,7 +8621,7 @@
         18
       ],
       "every_days": 2,
-      "from": "2026-12-30T00:00:00+00:00",
+      "from": "2026-12-29T00:00:00+00:00",
       "until": "2027-01-14",
       "photos": 2,
       "caption_he": [
