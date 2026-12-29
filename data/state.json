@@ -292,7 +292,7 @@
   "cc-vol": []
  },
  "day_counts": {
-  "2026-12-29": 36
+  "2026-12-29": 37
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -417,6 +417,7 @@
   "B0DD97P1TX": "2026-12-22T13:17:57.583115+00:00",
   "B0DD9X44HM": "2026-12-23T08:31:55.443220+00:00",
   "B0DDP6VF9P": "2026-12-17T14:31:02.434193+00:00",
+  "B0DDX6X5F9": "2026-12-29T19:09:47.213429+00:00",
   "B0DFDZ4RX6": "2026-12-02T05:19:26.047203+00:00",
   "B0DG5KQ24H": "2026-12-11T10:34:48.308483+00:00",
   "B0DG5S7MKY": "2026-12-01T08:01:22.584227+00:00",
@@ -872,6 +873,7 @@
   "computer speakers": "2026-12-27T14:16:53.814979+00:00",
   "contigo easy clean": "2026-12-06T07:30:52.366883+00:00",
   "converse standard fit core": "2026-12-20T17:34:23.546203+00:00",
+  "coofandy hawaiian shirts short": "2026-12-29T19:09:47.213454+00:00",
   "coospo hw hrm sensor": "2026-12-26T14:31:03.561174+00:00",
   "cotton bedding set double": "2026-12-24T16:31:22.772536+00:00",
   "cotton king cotton oxford": "2026-12-09T07:46:02.040271+00:00",
@@ -1566,7 +1568,6 @@
   "tuya p wifi door": "2026-12-07T19:00:59.583886+00:00",
   "tymo automatic rotating curling": "2026-12-01T08:15:54.893500+00:00",
   "u s polo assn": "2026-12-27T14:01:20.416375+00:00",
-  "u-shaped neck pillow neck": "2026-11-29T19:02:13.393703+00:00",
   "ugg adalee throw blanket": "2026-12-28T13:31:15.591054+00:00",
   "ugg tasman ii slipper": "2026-12-04T05:46:10.249851+00:00",
   "ugreen clipbuds open-ear wireless": "2026-12-22T13:47:00.624937+00:00",
@@ -1703,7 +1704,6 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-14-21",
   "focus-men-s-brand-fashion-2026-12-15-11",
   "focus-men-s-brand-fashion-2026-12-15-12",
   "focus-men-s-brand-fashion-2026-12-15-18",
@@ -1762,7 +1762,8 @@
   "focus-men-s-brand-fashion-2026-12-28-21",
   "focus-men-s-brand-fashion-2026-12-29-11",
   "focus-men-s-brand-fashion-2026-12-29-12",
-  "focus-men-s-brand-fashion-2026-12-29-18"
+  "focus-men-s-brand-fashion-2026-12-29-18",
+  "focus-men-s-brand-fashion-2026-12-29-21"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2544,7 +2545,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 890,
+ "giveaway_last_count": 889,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3363,8 +3364,8 @@
  "last_coupon_day": "2026-12-13",
  "last_group_at": "2026-12-29T17:19:39.578607+00:00",
  "last_group_day": "2026-12-07",
- "last_harvest_at": "2026-12-29T18:50:04.018088+00:00",
- "last_post_at": "2026-12-29T18:50:25.332611+00:00",
+ "last_harvest_at": "2026-12-29T19:09:41.016961+00:00",
+ "last_post_at": "2026-12-29T19:09:47.212356+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3486,7 +3487,7 @@
   },
   "2026-12-29": {
    "joined": 166,
-   "left": 4
+   "left": 5
   }
  },
  "next_category": 12,
@@ -3902,6 +3903,10 @@
   "B09ZBF3856": "2026-12-03T20:18:58.166524+00:00",
   "B09ZLRCH1H": "2026-12-21T15:34:39.802835+00:00",
   "B09ZLT4FZJ": "2026-12-17T10:34:58.709789+00:00",
+  "B0B1JPXNRH": "2026-12-29T19:08:11.736780+00:00",
+  "B0B1JS7339": "2026-12-29T19:08:23.796944+00:00",
+  "B0B1KBV41R": "2026-12-29T19:06:53.193025+00:00",
+  "B0B1KP69R1": "2026-12-29T19:06:47.413647+00:00",
   "B0B25C1JNF": "2026-12-21T08:19:19.493294+00:00",
   "B0B2P1126K": "2026-12-21T08:48:07.103617+00:00",
   "B0B3SQK74L": "2026-12-27T16:32:34.398728+00:00",
@@ -4067,6 +4072,7 @@
   "B0CMRNDRG4": "2026-12-12T15:18:05.647577+00:00",
   "B0CMRP1Q7S": "2026-12-21T08:16:26.126122+00:00",
   "B0CN8QLS4K": "2026-12-21T06:47:23.705467+00:00",
+  "B0CNCSRCTS": "2026-12-29T19:08:31.006394+00:00",
   "B0CNGTZ3B5": "2026-12-13T09:47:42.009791+00:00",
   "B0CNPJTJD8": "2026-12-29T11:33:01.722176+00:00",
   "B0CNY1YVDD": "2026-12-16T18:04:15.431227+00:00",
@@ -4499,22 +4505,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-29-18",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
-   "id": "NeeDoh",
-   "over_cap_ok": true,
-   "sid": "focus-2026-12-29-19",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand fashion",
    "over_cap_ok": true,
    "sid": "focus-brand-fashion-2026-12-29-20",
@@ -4526,6 +4516,22 @@
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-29-20",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-29-21",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-29-21",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4778,6 +4784,7 @@
   "B09KMF8C1W": "2026-12-22T07:47:08.830082+00:00",
   "B09KSXF1GP": "2026-12-10T11:16:22.286235+00:00",
   "B09KT749KH": "2026-12-12T18:02:04.334719+00:00",
+  "B09LVJKN4T": "2026-12-29T19:09:47.090659+00:00",
   "B09N5SB14W": "2026-12-22T10:08:42.292793+00:00",
   "B09NCHWVKG": "2026-12-09T15:02:14.277292+00:00",
   "B09NKZFTXS": "2026-11-22T17:45:46.941670+00:00",
@@ -6180,31 +6187,30 @@
  "proven_day": "2026-12-29",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/phone holder car",
   "home-garden/1063278",
-  "toys-and-games/166220011"
+  "toys-and-games/166220011",
+  "fashion/1045630"
  ],
  "recent_groups": [
-  "pc",
   "beauty",
   "fashion",
   "hi",
   "home-garden",
-  "toys-and-games"
+  "toys-and-games",
+  "fashion"
  ],
  "recent_themes": [
-  "other",
   "kids",
   "tech",
   "home",
   "kids",
   "tech",
   "home",
-  "kids"
+  "kids",
+  "fashion"
  ],
  "recent_titles": [
-  "1PCS Stand Holder for PS5 PS4 Switch Pro Xbox One Game Controller Wall Mount Gamepad Headphone Headset Hanging Bracket Hanger",
   "Paw Patrol Water Shoes for Toddlers - Marshall Open Toe Clogs for Kids",
   "4pcs Paste Universal Wheel No Noise Self Adhesive Universal Pulley Rotating Wheels for Trash Can Bottom Kitchen Small Appliances",
   "7RYMS Qshot V2 Pro Wireless Magnetic Selfie Monitor",
@@ -6215,7 +6221,8 @@
   "Bath Bombs for Kids with Surprise Inside for Girls Boys Toddlers Organic Kids Bath Bombs with Toys Inside Ideal Birthday Christmas Gift Set",
   "Car Seat Gap Filler Side Seam Plug Strip Leak-proof Filling Strip For All Car Model Wallet Phone Holder Car Accessories",
   "GORILLA GRIP\u00ae Extra Long Rug Grippers for Hardwood Floor, Reusable, Black",
-  "Valentines Day Gifts for Him Her, Gifts for Men Dad"
+  "Valentines Day Gifts for Him Her, Gifts for Men Dad",
+  "COOFANDY Mens Hawaiian Shirts Short Sleeve Casual Button Down Tropical Beach Shirt"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6680,8 +6687,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
- "tg_offset": 260137409,
+ "since_ali": 3,
+ "tg_offset": 260137410,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
