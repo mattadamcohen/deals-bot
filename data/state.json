@@ -286,7 +286,7 @@
   "cc-vol": []
  },
  "day_counts": {
-  "2026-12-29": 30
+  "2026-12-29": 31
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -384,6 +384,7 @@
   "B0CTMVF911": "2026-12-17T06:19:39.500687+00:00",
   "B0CV232LPZ": "2026-11-30T18:06:26.634477+00:00",
   "B0CV64DHSH": "2026-12-07T06:31:15.752147+00:00",
+  "B0CW29GN9G": "2026-12-29T16:46:50.154765+00:00",
   "B0CWLNRM2W": "2026-12-08T08:13:23.900733+00:00",
   "B0CZLLQN45": "2026-12-10T09:04:26.659150+00:00",
   "B0D11MQ8ZM": "2026-12-20T19:16:59.475432+00:00",
@@ -729,6 +730,7 @@
   "baseus w mah power": "2026-12-14T17:45:58.282175+00:00",
   "baseus w power bank": "2026-12-25T12:31:41.202083+00:00",
   "baseus w usb c": "2026-12-06T11:31:27.480126+00:00",
+  "bath bombs for with": "2026-12-29T16:46:50.154780+00:00",
   "bath bombs gift set": "2026-12-15T12:31:23.509404+00:00",
   "beach sand play water": "2026-12-01T11:49:15.830287+00:00",
   "beats by dr dre": "2026-12-15T17:19:06.817469+00:00",
@@ -3364,7 +3366,7 @@
  "last_group_at": "2026-12-29T10:04:08.381235+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-29T13:06:28.857376+00:00",
- "last_post_at": "2026-12-29T16:32:47.133061+00:00",
+ "last_post_at": "2026-12-29T16:46:50.154314+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4527,17 +4529,6 @@
   },
   {
    "alt": [],
-   "at": "2026-12-29T16:40:00+00:00",
-   "id": "B0CKXNJVWT",
-   "not_before": "2026-12-29T16:40:00+00:00",
-   "over_cap_ok": true,
-   "require": [],
-   "sid": "pick-1229b-B0CKXNJVWT",
-   "store": "amazon",
-   "url": "https://www.amazon.com/dp/B0CKXNJVWT"
-  },
-  {
-   "alt": [],
    "at": "2026-12-29T19:10:00+00:00",
    "id": "B0G26JBFNH",
    "not_before": "2026-12-29T19:10:00+00:00",
@@ -4938,6 +4929,7 @@
   "B0CK2PFDTV": "2026-12-09T17:09:32.838114+00:00",
   "B0CK3G71X1": "2026-12-14T08:16:31.553235+00:00",
   "B0CKMK7YR7": "2026-12-06T06:16:26.722960+00:00",
+  "B0CKXNJVWT": "2026-12-29T16:46:50.118886+00:00",
   "B0CL7JYSP5": "2026-11-25T19:01:09.407757+00:00",
   "B0CL7L523F": "2026-11-24T13:34:08.616792+00:00",
   "B0CLGNYKFR": "2026-12-02T09:49:13.282820+00:00",
@@ -6216,10 +6208,10 @@
  "proven_day": "2026-12-29",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/plush toy",
   "pick",
-  "aliexpress/closet organizer"
+  "aliexpress/closet organizer",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -6230,17 +6222,16 @@
   "hi"
  ],
  "recent_themes": [
-  "tech",
   "kids",
   "home",
   "tech",
   "other",
   "kids",
   "tech",
-  "home"
+  "home",
+  "kids"
  ],
  "recent_titles": [
-  "CENRR 998000PA Car Vacuum Cleaner Powerful Portable HandHeld Vacuum Cleaner For Car Wireless Cleaner Robot Car Accessories",
   "Rocoren 10000mAh Magnetic PowerBank Fast Charging 5000mAh Power Bank Portable Wireless Charger Battery For iPhone 18 17 Pro Max",
   "NEW MK6022 1912PCS 1:8 New Technic Martin Aramco AMR25 Building Blocks MOC F1 Car DIY Assembly Model Set Toy Boy Christmas Gifts",
   "Wrangler Authentics Men's Regular Fit Comfort Flex Waist Jean",
@@ -6251,7 +6242,8 @@
   "\u05de\u05e0\u05d5\u05e3 \u05e2\u05e0\u05e7 128 \u05e1\"\u05de \u05e2\u05dd \u05e9\u05dc\u05d8, Machina RC",
   "New Michael Jackson Cosplay Prop Doll Plush Stuffed Figure Joint Mobile Room Decoration Abstract Design Ideal Gift for Fans",
   "Charging Stand Compatible with Amazfit Active 2/2s Bip 6 Charger, Adjustable Foldable Magnetic Charging Station Dock for Smartwatch",
-  "1pc New Hat Rack Instagram-Style Cap Organizer with Hanging Hooks, Fits 8 Tall Caps for Dorm Closet Wall Mounted Baseball"
+  "1pc New Hat Rack Instagram-Style Cap Organizer with Hanging Hooks, Fits 8 Tall Caps for Dorm Closet Wall Mounted Baseball",
+  "Bath Bombs for Kids with Surprise Inside for Girls Boys Toddlers Organic Kids Bath Bombs with Toys Inside Ideal Birthday Christmas Gift Set"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6716,7 +6708,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137407,
  "user_msgs": [
   {
