@@ -3,6 +3,7 @@
   "UGREEN": "2026-12-28T08:16:12.192181+00:00",
   "Xiaomi": "2026-12-29T09:36:07.389566+00:00",
   "adhesive hooks": "2026-12-26T10:02:02.112723+00:00",
+  "automatic pet feeder": "2026-12-30T06:31:14.859147+00:00",
   "building blocks set": "2026-12-29T12:47:51.907823+00:00",
   "car jump starter": "2026-12-27T09:46:32.603526+00:00",
   "car seat gap organizer": "2026-12-29T20:31:47.097407+00:00",
@@ -32,12 +33,10 @@
   "rc wall climbing car": "2026-12-27T06:45:50.811424+00:00",
   "shower head high pressure": "2026-12-26T19:31:15.063847+00:00",
   "smart plug wifi": "2026-12-29T09:31:39.377824+00:00",
-  "smart watch": "2026-12-26T05:16:14.238642+00:00",
   "switch controller": "2026-12-29T13:31:23.756745+00:00",
   "tool bag": "2026-12-27T16:16:19.587081+00:00",
   "tool set home": "2026-12-27T07:46:42.201118+00:00",
   "vegetable peeler": "2026-12-27T08:31:05.894518+00:00",
-  "waterproof sealing tape": "2026-12-26T06:01:18.672841+00:00",
   "wireless earbuds": "2026-12-30T05:16:00.047448+00:00",
   "yoga mat": "2026-12-28T09:01:29.585396+00:00"
  },
@@ -296,7 +295,7 @@
   "cc-vol": []
  },
  "day_counts": {
-  "2026-12-30": 4
+  "2026-12-30": 5
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -1081,6 +1080,7 @@
   "in- charging station for": "2026-12-06T18:15:55.406838+00:00",
   "in- electric spin scrubber": "2026-11-30T06:01:09.375807+00:00",
   "in- galaxy star projector": "2026-12-11T17:31:02.984536+00:00",
+  "in- interactive dog toy": "2026-12-30T06:33:06.015518+00:00",
   "in- precision ratchet screwdriver": "2026-12-19T12:31:40.651511+00:00",
   "inch portable projector screen": "2026-12-18T09:31:21.973425+00:00",
   "inflatable travel pillows or": "2026-12-12T09:45:56.799580+00:00",
@@ -3376,7 +3376,7 @@
  "last_group_at": "2026-12-29T17:19:39.578607+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-30T05:35:56.223429+00:00",
- "last_post_at": "2026-12-30T06:16:58.746402+00:00",
+ "last_post_at": "2026-12-30T06:33:06.015102+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3501,8 +3501,8 @@
    "left": 9
   },
   "2026-12-30": {
-   "joined": 1,
-   "left": 2
+   "joined": 2,
+   "left": 3
   }
  },
  "next_category": 12,
@@ -4528,6 +4528,14 @@
    "over_cap_ok": true,
    "sid": "proven-1005012594224622-2026-12-30",
    "store": "aliexpress"
+  },
+  {
+   "focus": true,
+   "id": "Brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-brand-fashion-2026-12-30-8",
+   "store": "amazon_focus",
+   "url": "focus"
   }
  ],
  "posted": {
@@ -5760,6 +5768,7 @@
   "ali-1005010044119234": "2026-12-19T13:16:36.476227+00:00",
   "ali-1005010044157341": "2026-11-22T18:30:59.017288+00:00",
   "ali-1005010044163415": "2026-12-20T14:46:05.817639+00:00",
+  "ali-1005010044175401": "2026-12-30T06:33:05.979715+00:00",
   "ali-1005010044245184": "2026-12-02T13:46:28.537999+00:00",
   "ali-1005010064173908": "2026-11-22T05:31:18.289285+00:00",
   "ali-1005010088935712": "2026-11-24T11:15:53.864996+00:00",
@@ -6187,10 +6196,10 @@
  "proven_day": "2026-12-30",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/wireless earbuds",
   "kitchen/289913",
-  "pick"
+  "pick",
+  "aliexpress/automatic pet feeder"
  ],
  "recent_groups": [
   "fashion",
@@ -6202,16 +6211,15 @@
  ],
  "recent_themes": [
   "tech",
-  "tech",
   "fashion",
   "fashion",
   "fashion",
   "tech",
   "kitchen",
-  "fashion"
+  "fashion",
+  "pets"
  ],
  "recent_titles": [
-  "GORILLA GRIP\u00ae Extra Long Rug Grippers for Hardwood Floor, Reusable, Black",
   "Valentines Day Gifts for Him Her, Gifts for Men Dad",
   "COOFANDY Mens Hawaiian Shirts Short Sleeve Casual Button Down Tropical Beach Shirt",
   "Levi's Men's 10-pack Boxer Brief, Soft Cotton, Tag-free, Breathable Comfort",
@@ -6222,7 +6230,8 @@
   "adidas Women's VL Court Bold Sneakers",
   "Baseus Bass EP10 NC -43dB Noise Cancelling ANC True Wireless Earbuds Bluetooth 6.0 In-Ear Wireless Earphones 4-Mics ENC Ear buds",
   "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set",
-  "Wrangler Women's Relaxed Fit Girlfriend Denim Jacket"
+  "Wrangler Women's Relaxed Fit Girlfriend Denim Jacket",
+  "2-in-1 Interactive Dog Toy Pet Automatic Food Treat Dispenser Cartoon Duck Design Slow Food Pet Snack Feeder for Dog Training"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6687,8 +6696,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
- "tg_offset": 260137423,
+ "since_ali": 0,
+ "tg_offset": 260137425,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
