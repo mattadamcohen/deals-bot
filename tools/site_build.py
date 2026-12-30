@@ -149,6 +149,21 @@ def product_extra(d):
     return out
 
 
+def ld_item(n, d, rate, seller=False):
+    """One ItemList entry. Google needs offers/review/aggregateRating on every Product (Search Console, Dec 30),
+    so items we show without a price (Amazon) go in as a plain listed page, not a Product."""
+    name = (d.get("title_he") or d.get("title_en") or "")[:150]
+    price = shekel(d["price"], rate)
+    if not price:
+        return {"@type": "ListItem", "position": n, "name": name, "url": d["link"], "image": d["img"]}
+    offer = {"@type": "Offer", "price": str(price), "priceCurrency": "ILS",
+             "availability": "https://schema.org/InStock", "url": d["link"]}
+    if seller:
+        offer["seller"] = {"@type": "Organization", "name": {"amazon": "Amazon", "ksp": "KSP"}.get(d["store"], "AliExpress")}
+    return {"@type": "ListItem", "position": n, "item": {"@type": "Product", **product_extra(d), "name": name,
+                                                         "image": d["img"], "offers": offer}}
+
+
 def static_card(d, rate):
     store = {"amazon": "<i>a</i> Amazon", "ksp": "KSP"}.get(d["store"], "AliExpress")
     now, was = shekel(d["price"], rate), shekel(d.get("was"), rate) if d.get("was") else 0
@@ -179,12 +194,7 @@ def seo_blocks(deals, rate, built):
     cards = "".join(static_card(d, rate) for d in top)
     items = []
     for n, d in enumerate(top, 1):
-        items.append({"@type": "ListItem", "position": n, "item": {
-            "@type": "Product", **product_extra(d), "name": (d.get("title_he") or d.get("title_en") or "")[:150], "image": d["img"],
-            **({"offers": {"@type": "Offer", "price": str(shekel(d["price"], rate)), "priceCurrency": "ILS",
-                       "availability": "https://schema.org/InStock", "url": d["link"],
-                       "seller": {"@type": "Organization", "name": {"amazon": "Amazon", "ksp": "KSP"}.get(d["store"], "AliExpress")}}}
-               if shekel(d["price"], rate) else {})}})
+        items.append(ld_item(n, d, rate, seller=True))
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "IL Deals", "url": f"https://{DOMAIN}/", "inLanguage": "he"},
           {"@context": "https://schema.org", "@type": "Organization", "name": "IL Deals", "url": f"https://{DOMAIN}/",
            "logo": f"https://{DOMAIN}/logo.png", "sameAs": ["https://t.me/topildeals", "https://www.instagram.com/topildeals/"]},
@@ -233,10 +243,7 @@ def list_page(path, name, title, intro, ds, rate, css, nav):
     url = f"https://{DOMAIN}/{path}/"
     prices = sorted(v for v in (shekel(d["price"], rate) for d in ds) if v)
     desc = (f"{len(ds)} דילים פעילים: {name}" + (f", החל מ-₪{prices[0]:,}" if prices else "") + f". {intro}")[:300]
-    items = [{"@type": "ListItem", "position": n, "item": {
-        "@type": "Product", **product_extra(d), "name": (d.get("title_he") or d.get("title_en") or "")[:150], "image": d["img"],
-        **({"offers": {"@type": "Offer", "price": str(shekel(d["price"], rate)), "priceCurrency": "ILS",
-                   "availability": "https://schema.org/InStock", "url": d["link"]}} if shekel(d["price"], rate) else {})}} for n, d in enumerate(ds[:60], 1)]
+    items = [ld_item(n, d, rate) for n, d in enumerate(ds[:60], 1)]
     ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": title, "url": url, "itemListElement": items},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "IL Deals", "item": f"https://{DOMAIN}/"},
