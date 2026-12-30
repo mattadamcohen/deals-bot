@@ -296,7 +296,7 @@
   "cc-vol": []
  },
  "day_counts": {
-  "2026-12-30": 3
+  "2026-12-30": 4
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -397,7 +397,7 @@
   "B0CZLLQN45": "2026-12-10T09:04:26.659150+00:00",
   "B0D11MQ8ZM": "2026-12-20T19:16:59.475432+00:00",
   "B0D1KZ6TDJ": "2026-12-07T14:05:50.535995+00:00",
-  "B0D3JQRHWN": "2026-12-22T09:31:34.700914+00:00",
+  "B0D3JQRHWN": "2026-12-30T06:16:58.747020+00:00",
   "B0D3Z563SY": "2026-12-02T14:20:38.753395+00:00",
   "B0D41STRSX": "2026-12-13T16:49:41.077384+00:00",
   "B0D45MX3P9": "2026-12-17T07:02:07.693175+00:00",
@@ -1658,7 +1658,7 @@
   "wrangler free to stretch": "2026-12-22T10:08:42.420961+00:00",
   "wrangler original fit active": "2026-12-20T10:18:58.289036+00:00",
   "wrangler quilted lined jacket": "2026-12-19T07:46:27.801741+00:00",
-  "wrangler relaxed fit girlfriend": "2026-12-22T09:31:34.700924+00:00",
+  "wrangler relaxed fit girlfriend": "2026-12-30T06:16:58.747028+00:00",
   "wrangler retro slim fit": "2026-12-10T07:31:16.016401+00:00",
   "wuawe portable monitor fhd": "2026-12-23T06:31:18.456706+00:00",
   "wurkkos hd rechargeable headlamp": "2026-12-20T05:01:38.967005+00:00",
@@ -3376,7 +3376,7 @@
  "last_group_at": "2026-12-29T17:19:39.578607+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-30T05:35:56.223429+00:00",
- "last_post_at": "2026-12-30T06:02:48.191051+00:00",
+ "last_post_at": "2026-12-30T06:16:58.746402+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4834,7 +4834,7 @@
   "B0BGWYD9KC": "2026-11-14T12:25:03.919624+00:00",
   "B0BJ291V2G": "2026-12-19T05:16:21.308602+00:00",
   "B0BLSCY6PR": "2026-12-07T06:50:30.334982+00:00",
-  "B0BMQP1572": "2026-12-22T09:31:34.643953+00:00",
+  "B0BMQP1572": "2026-12-30T06:16:58.507023+00:00",
   "B0BNQTXY6C": "2026-12-09T17:09:32.785854+00:00",
   "B0BPLB81LX": "2026-12-06T18:30:57.948194+00:00",
   "B0BQ3537SP": "2026-12-20T11:20:57.008515+00:00",
@@ -6188,9 +6188,9 @@
  "proven_reset": "2026-12-25a",
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/wireless earbuds",
-  "kitchen/289913"
+  "kitchen/289913",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -6201,17 +6201,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "other",
   "tech",
   "tech",
   "fashion",
   "fashion",
   "fashion",
   "tech",
-  "kitchen"
+  "kitchen",
+  "fashion"
  ],
  "recent_titles": [
-  "Car Seat Gap Filler Side Seam Plug Strip Leak-proof Filling Strip For All Car Model Wallet Phone Holder Car Accessories",
   "GORILLA GRIP\u00ae Extra Long Rug Grippers for Hardwood Floor, Reusable, Black",
   "Valentines Day Gifts for Him Her, Gifts for Men Dad",
   "COOFANDY Mens Hawaiian Shirts Short Sleeve Casual Button Down Tropical Beach Shirt",
@@ -6222,7 +6221,8 @@
   "adidas Men\u2019s Tiro Essentials Training Track Pants",
   "adidas Women's VL Court Bold Sneakers",
   "Baseus Bass EP10 NC -43dB Noise Cancelling ANC True Wireless Earbuds Bluetooth 6.0 In-Ear Wireless Earphones 4-Mics ENC Ear buds",
-  "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set"
+  "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set",
+  "Wrangler Women's Relaxed Fit Girlfriend Denim Jacket"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6687,7 +6687,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260137423,
  "user_msgs": [
   {
