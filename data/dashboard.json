@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:05:48.949031+00:00",
+ "generated_at": "2026-12-30T04:29:51.329744+00:00",
  "telegram": {
   "subscribers": 891,
   "subs_history": [
@@ -118,6 +118,10 @@
    {
     "date": "2026-12-29",
     "subs": 891
+   },
+   {
+    "date": "2026-12-30",
+    "subs": 891
    }
   ],
   "giveaway_entries": 12,
@@ -151,7 +155,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1605,
+  "total": 1608,
   "by_day": [
    [
     "2026-11-14",
@@ -335,17 +339,17 @@
    ],
    [
     "2026-12-29",
-    43
+    46
    ]
   ],
   "by_store": {
-   "aliexpress": 807,
-   "amazon": 758,
+   "amazon": 760,
+   "aliexpress": 808,
    "ksp": 40
   },
   "by_theme": {
-   "tech": 343,
-   "fashion": 330,
+   "tech": 344,
+   "fashion": 332,
    "other": 281,
    "home": 224,
    "kids": 186,
@@ -362,15 +366,15 @@
   "posts": 188
  },
  "aliexpress": {
-  "items": 158,
-  "sales": 1466.92,
-  "commission": 87.39,
+  "items": 161,
+  "sales": 1512.61,
+  "commission": 90.57,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 54,
    "Invalid": 2,
-   "Payment Completed": 104
+   "Payment Completed": 107
   },
   "by_day": [
    [
@@ -549,9 +553,9 @@
    ],
    [
     "2026-12-29",
-    4,
-    9.54,
-    0.65
+    7,
+    55.23,
+    3.83
    ]
   ],
   "orders": [
@@ -1646,6 +1650,27 @@
     "sale": 12.43,
     "commission": 0.87,
     "title": "Motion Sensor Lamp Night Light Wireless LED USB Type C Recha"
+   },
+   {
+    "date": "2026-12-29",
+    "status": "Payment Completed",
+    "sale": 22.03,
+    "commission": 1.54,
+    "title": "2026 Xiaomi Mijia High Pressure Shower Head One Hand Control"
+   },
+   {
+    "date": "2026-12-29",
+    "status": "Payment Completed",
+    "sale": 5.42,
+    "commission": 0.37,
+    "title": "Compatible with Small T Blade Razor Heads for Replacement wi"
+   },
+   {
+    "date": "2026-12-29",
+    "status": "Payment Completed",
+    "sale": 18.24,
+    "commission": 1.27,
+    "title": "LED Table Lamp Touch Sensor Night Light Portable Metal USB R"
    },
    {
     "date": "2026-12-29",
