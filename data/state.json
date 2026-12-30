@@ -295,7 +295,7 @@
   "cc-vol": []
  },
  "day_counts": {
-  "2026-12-30": 5
+  "2026-12-30": 6
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -335,7 +335,7 @@
   "B08RLRVXRN": "2026-12-23T08:18:34.276675+00:00",
   "B08VNJMFBB": "2026-12-17T05:01:52.025129+00:00",
   "B08ZDHW41Q": "2026-12-29T07:31:10.654410+00:00",
-  "B096WSYDZM": "2026-12-12T08:16:42.155106+00:00",
+  "B096WSYDZM": "2026-12-30T06:46:57.924650+00:00",
   "B099PVP2SH": "2026-12-28T20:46:07.421069+00:00",
   "B09B165ZPS": "2026-12-12T16:07:04.226285+00:00",
   "B09KMS8WDH": "2026-12-22T07:47:08.926702+00:00",
@@ -1555,7 +1555,7 @@
   "tommy hilfiger puffer jacket": "2026-12-21T05:46:21.420253+00:00",
   "tommy hilfiger short sleeve": "2026-12-22T12:16:23.469418+00:00",
   "tommy hilfiger slim fit": "2026-12-07T17:33:15.599508+00:00",
-  "tommy hilfiger solid cate": "2026-12-12T08:16:42.155113+00:00",
+  "tommy hilfiger solid cate": "2026-12-30T06:46:57.924655+00:00",
   "tommy hilfiger straight fit": "2026-12-22T10:08:42.292782+00:00",
   "tommy hilfiger ultra loft": "2026-12-19T10:03:55.990355+00:00",
   "tommy hilfiger women s": "2026-12-13T19:16:10.905156+00:00",
@@ -3376,7 +3376,7 @@
  "last_group_at": "2026-12-29T17:19:39.578607+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-30T05:35:56.223429+00:00",
- "last_post_at": "2026-12-30T06:33:06.015102+00:00",
+ "last_post_at": "2026-12-30T06:46:57.924185+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4528,14 +4528,6 @@
    "over_cap_ok": true,
    "sid": "proven-1005012594224622-2026-12-30",
    "store": "aliexpress"
-  },
-  {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-30-8",
-   "store": "amazon_focus",
-   "url": "focus"
   }
  ],
  "posted": {
@@ -4982,7 +4974,7 @@
   "B0D9ZP62TR": "2026-12-29T09:02:04.282382+00:00",
   "B0DBF65JYY": "2026-11-24T10:31:25.512658+00:00",
   "B0DBHG7DBP": "2026-11-29T15:30:53.127960+00:00",
-  "B0DBJ1YX3Z": "2026-12-12T08:16:42.113488+00:00",
+  "B0DBJ1YX3Z": "2026-12-30T06:46:57.904154+00:00",
   "B0DC724YQK": "2026-12-28T17:04:19.177766+00:00",
   "B0DCZSKFZP": "2026-12-27T12:18:03.352286+00:00",
   "B0DD8FF6B7": "2026-11-23T06:46:02.335759+00:00",
@@ -6196,10 +6188,10 @@
  "proven_day": "2026-12-30",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/wireless earbuds",
   "kitchen/289913",
   "pick",
-  "aliexpress/automatic pet feeder"
+  "aliexpress/automatic pet feeder",
+  "pick"
  ],
  "recent_groups": [
   "fashion",
@@ -6210,17 +6202,16 @@
   "kitchen"
  ],
  "recent_themes": [
-  "tech",
   "fashion",
   "fashion",
   "fashion",
   "tech",
   "kitchen",
   "fashion",
-  "pets"
+  "pets",
+  "fashion"
  ],
  "recent_titles": [
-  "Valentines Day Gifts for Him Her, Gifts for Men Dad",
   "COOFANDY Mens Hawaiian Shirts Short Sleeve Casual Button Down Tropical Beach Shirt",
   "Levi's Men's 10-pack Boxer Brief, Soft Cotton, Tag-free, Breathable Comfort",
   "AJAZZ NK61 Wired Mechanical Gaming Keyboard, with Full-Key Hot-Swappable Switches and RGB/Colour-Mixing Lighting (QWERTY Layout)",
@@ -6231,7 +6222,8 @@
   "Baseus Bass EP10 NC -43dB Noise Cancelling ANC True Wireless Earbuds Bluetooth 6.0 In-Ear Wireless Earphones 4-Mics ENC Ear buds",
   "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set",
   "Wrangler Women's Relaxed Fit Girlfriend Denim Jacket",
-  "2-in-1 Interactive Dog Toy Pet Automatic Food Treat Dispenser Cartoon Duck Design Slow Food Pet Snack Feeder for Dog Training"
+  "2-in-1 Interactive Dog Toy Pet Automatic Food Treat Dispenser Cartoon Duck Design Slow Food Pet Snack Feeder for Dog Training",
+  "Tommy Hilfiger Solid Cate Sweater"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6696,7 +6688,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "tg_offset": 260137425,
  "user_msgs": [
   {
