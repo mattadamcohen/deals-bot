@@ -10707,6 +10707,60 @@
      "🤝 בשיתוף CARFIA"
     ]
    ]
+  },
+  {
+   "sid": "cc-toys-dec30",
+   "asin": "cc-toys-dec30",
+   "link": "",
+   "hours": [
+    10
+   ],
+   "every_days": 3,
+   "from": "2026-12-31T00:00:00+00:00",
+   "until": "2027-01-23",
+   "note": "CC 10% (Mythcloud/Taba + Dak Haan), Matt Dec 30: group toys, no approval needed.",
+   "items": [
+    {
+     "asin": "B0HR4N2Q52",
+     "link": "https://www.amazon.com/dp/B0HR4N2Q52?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1KBIIA6FXK7AY&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.1KBIIA6FXK7AY_1798648246710",
+     "name_he": "🧀 מארז 6 סקווישי Taba (חמאה וגבינה)"
+    },
+    {
+     "asin": "B0FH65LZMM",
+     "link": "https://www.amazon.com/dp/B0FH65LZMM?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2MVPX0IZJDUMC&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.2MVPX0IZJDUMC_1798648246711",
+     "name_he": "🐉 15 ביצי דרקון מודפסות בתלת-ממד עם דרקון בפנים"
+    }
+   ],
+   "sets": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "set_captions": [
+    [
+     "🧸 <b>צעצועים שהילדים פשוט לא מניחים מהיד</b>",
+     "מתנה קטנה, הפתעה למסיבה או פרס לכיתה",
+     "",
+     "{items}",
+     "🇮🇱 משלוח חינם",
+     "",
+     "🤝 בשיתוף Taba · Dak Haan"
+    ],
+    [
+     "🧸 <b>צעצועים שהילדים פשוט לא מניחים מהיד</b>",
+     "מתנה קטנה, הפתעה למסיבה או פרס לכיתה",
+     "",
+     "{items}",
+     "🇮🇱 משלוח חינם",
+     "",
+     "🤝 בשיתוף Taba · Dak Haan"
+    ]
+   ]
   }
  ],
  "amazon_paused": false,
