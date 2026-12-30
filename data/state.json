@@ -292,7 +292,7 @@
   "cc-vol": []
  },
  "day_counts": {
-  "2026-12-29": 42
+  "2026-12-30": 1
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -577,6 +577,7 @@
   "B0H2JVZYZZ": "2026-12-08T17:31:04.679956+00:00",
   "B0H3KM4F3Q": "2026-12-28T06:01:38.843550+00:00",
   "B0H3M9B3JN": "2026-12-05T17:01:05.982113+00:00",
+  "B0H47ZLTV3": "2026-12-30T05:01:33.589404+00:00",
   "B0H487S4HK": "2026-12-06T06:16:26.744024+00:00",
   "B0H4HMC3BN": "2026-12-06T17:15:51.514682+00:00",
   "B0H4JNX1SB": "2026-12-04T09:30:56.660362+00:00",
@@ -679,6 +680,7 @@
   "adidas runfalcon": "2026-12-13T19:30:52.317857+00:00",
   "adidas spiritain sneakers shoes": "2026-12-10T10:04:23.222237+00:00",
   "adidas unisex- samba indoor": "2026-12-06T06:16:26.744030+00:00",
+  "adidas vl court bold": "2026-12-30T05:01:33.589409+00:00",
   "adjustable pot rack organizer": "2026-12-27T17:31:03.236851+00:00",
   "air fryer grill rack": "2026-12-22T05:01:42.520885+00:00",
   "airaj multifunctional tool bags": "2026-12-12T06:01:02.490867+00:00",
@@ -3378,7 +3380,7 @@
  "last_group_at": "2026-12-29T17:19:39.578607+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-29T19:09:41.016961+00:00",
- "last_post_at": "2026-12-29T20:46:25.213513+00:00",
+ "last_post_at": "2026-12-30T05:01:33.588908+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4518,14 +4520,6 @@
    "url": "focus"
   },
   {
-   "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-29-22",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
    "id": "1005005048127489",
    "not_before": "2026-12-30T08:30:00+00:00",
    "note_he": "\ud83d\udd25 \u05e0\u05e7\u05e0\u05d4 \u05e2\u05f4\u05d9 \u05d7\u05d1\u05e8\u05d9 \u05d4\u05e2\u05e8\u05d5\u05e5",
@@ -4919,6 +4913,7 @@
   "B0CK2PFDTV": "2026-12-09T17:09:32.838114+00:00",
   "B0CK3G71X1": "2026-12-14T08:16:31.553235+00:00",
   "B0CKMK7YR7": "2026-12-06T06:16:26.722960+00:00",
+  "B0CKMP2SDN": "2026-12-30T05:01:33.237017+00:00",
   "B0CKXNJVWT": "2026-12-29T16:46:50.118886+00:00",
   "B0CL7JYSP5": "2026-11-25T19:01:09.407757+00:00",
   "B0CL7L523F": "2026-11-24T13:34:08.616792+00:00",
@@ -6205,9 +6200,9 @@
  "proven_day": "2026-12-30",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "aliexpress/gaming keyboard mechanical",
   "pick",
   "aliexpress/car seat gap organizer",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6219,17 +6214,16 @@
   "fashion"
  ],
  "recent_themes": [
-  "home",
   "kids",
   "fashion",
   "other",
   "tech",
   "tech",
   "fashion",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "Charging Stand Compatible with Amazfit Active 2/2s Bip 6 Charger, Adjustable Foldable Magnetic Charging Station Dock for Smartwatch",
   "1pc New Hat Rack Instagram-Style Cap Organizer with Hanging Hooks, Fits 8 Tall Caps for Dorm Closet Wall Mounted Baseball",
   "Bath Bombs for Kids with Surprise Inside for Girls Boys Toddlers Organic Kids Bath Bombs with Toys Inside Ideal Birthday Christmas Gift Set",
   "Car Seat Gap Filler Side Seam Plug Strip Leak-proof Filling Strip For All Car Model Wallet Phone Holder Car Accessories",
@@ -6240,7 +6234,8 @@
   "AJAZZ NK61 Wired Mechanical Gaming Keyboard, with Full-Key Hot-Swappable Switches and RGB/Colour-Mixing Lighting (QWERTY Layout)",
   "Charger Dock for Amazfit Bip 6 / Active 2 Smart Watch",
   "Yanace Car Seat Gap Filler Organizer Cup Holder Tissue Box Leather Console Storage Box Auto Interior Accessories for Front Seats",
-  "adidas Men\u2019s Tiro Essentials Training Track Pants"
+  "adidas Men\u2019s Tiro Essentials Training Track Pants",
+  "adidas Women's VL Court Bold Sneakers"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6705,7 +6700,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260137422,
  "user_msgs": [
   {
