@@ -2492,7 +2492,7 @@ def manual_reply(state):
 
 
 
-FASHION_EXTRA = re.compile(r"\b(sweaters|jackets|coats|hoodies|tees|dresses|skirts|bras|tops|shoes?|sneakers?|boots?|sandals?|slippers?|loafers?|backpack|handbag|tote|purse|sunglasses|"
+FASHION_EXTRA = re.compile(r"\b(sweaters|jackets|coats|hoodies|tees|dresses|skirts|bras|tops|shoes?|sneakers?|boots?|sandals?|slippers?|loafers?|clogs?|oxfords?|backpack|handbag|tote|purse|sunglasses|"
                            r"watch for (?:men|women)|belt|beanie|scarf|swimwear|activewear|jean|skorts?|loungewear|lounge set)\b", re.I)
 
 
