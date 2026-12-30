@@ -468,6 +468,24 @@
    "en": "Men's Boots",
    "he": "מגפיים לגברים",
    "weight": 1
+  },
+  {
+   "slug": "fashion/1045706",
+   "en": "Men's Underwear",
+   "he": "תחתונים לגברים",
+   "weight": 0.8
+  },
+  {
+   "slug": "fashion/1045708",
+   "en": "Men's Socks",
+   "he": "גרביים לגברים",
+   "weight": 0.7
+  },
+  {
+   "slug": "fashion/679271011",
+   "en": "Men's Oxfords",
+   "he": "נעלי אוקספורד לגברים",
+   "weight": 0.7
   }
  ],
  "max_posts_per_run": 1,
@@ -7198,6 +7216,534 @@
    "not_before": "2026-12-29T19:10:00+00:00",
    "over_cap_ok": true,
    "sid": "pick-1229b-B0G26JBFNH"
+  },
+  {
+   "store": "amazon",
+   "id": "B08573DQ39",
+   "url": "https://www.amazon.com/dp/B08573DQ39",
+   "require": [],
+   "alt": [],
+   "at": "2026-12-30T14:30:00+00:00",
+   "not_before": "2026-12-30T14:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B08573DQ39"
+  },
+  {
+   "store": "amazon",
+   "id": "B0FC26GQCD",
+   "url": "https://www.amazon.com/dp/B0FC26GQCD",
+   "require": [],
+   "alt": [],
+   "at": "2026-12-30T17:30:00+00:00",
+   "not_before": "2026-12-30T17:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B0FC26GQCD"
+  },
+  {
+   "store": "amazon",
+   "id": "B0H7X61MBH",
+   "url": "https://www.amazon.com/dp/B0H7X61MBH",
+   "require": [],
+   "alt": [],
+   "at": "2026-12-30T20:30:00+00:00",
+   "not_before": "2026-12-30T20:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B0H7X61MBH"
+  },
+  {
+   "store": "amazon",
+   "id": "B0B3LWGP36",
+   "url": "https://www.amazon.com/dp/B0B3LWGP36",
+   "require": [],
+   "alt": [],
+   "at": "2026-12-31T08:00:00+00:00",
+   "not_before": "2026-12-31T08:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B0B3LWGP36"
+  },
+  {
+   "store": "amazon",
+   "id": "B09QFWXSD8",
+   "url": "https://www.amazon.com/dp/B09QFWXSD8",
+   "require": [],
+   "alt": [],
+   "at": "2026-12-31T11:00:00+00:00",
+   "not_before": "2026-12-31T11:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B09QFWXSD8"
+  },
+  {
+   "store": "amazon",
+   "id": "B07H5X7RH5",
+   "url": "https://www.amazon.com/dp/B07H5X7RH5",
+   "require": [],
+   "alt": [],
+   "at": "2026-12-31T12:30:00+00:00",
+   "not_before": "2026-12-31T12:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B07H5X7RH5"
+  },
+  {
+   "store": "amazon",
+   "id": "B0G5PL1911",
+   "url": "https://www.amazon.com/dp/B0G5PL1911",
+   "require": [],
+   "alt": [],
+   "at": "2026-12-31T14:00:00+00:00",
+   "not_before": "2026-12-31T14:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B0G5PL1911"
+  },
+  {
+   "store": "amazon",
+   "id": "B003LD26SM",
+   "url": "https://www.amazon.com/dp/B003LD26SM",
+   "require": [],
+   "alt": [],
+   "at": "2026-12-31T15:30:00+00:00",
+   "not_before": "2026-12-31T15:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B003LD26SM"
+  },
+  {
+   "store": "amazon",
+   "id": "B0DH3FWXBC",
+   "url": "https://www.amazon.com/dp/B0DH3FWXBC",
+   "require": [],
+   "alt": [],
+   "at": "2026-12-31T17:00:00+00:00",
+   "not_before": "2026-12-31T17:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B0DH3FWXBC"
+  },
+  {
+   "store": "amazon",
+   "id": "B0H699TJC3",
+   "url": "https://www.amazon.com/dp/B0H699TJC3",
+   "require": [],
+   "alt": [],
+   "at": "2026-12-31T18:30:00+00:00",
+   "not_before": "2026-12-31T18:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B0H699TJC3"
+  },
+  {
+   "store": "amazon",
+   "id": "B091JXDLDX",
+   "url": "https://www.amazon.com/dp/B091JXDLDX",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-01T06:30:00+00:00",
+   "not_before": "2027-01-01T06:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B091JXDLDX"
+  },
+  {
+   "store": "amazon",
+   "id": "B007QXSE7A",
+   "url": "https://www.amazon.com/dp/B007QXSE7A",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-01T08:00:00+00:00",
+   "not_before": "2027-01-01T08:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B007QXSE7A"
+  },
+  {
+   "store": "amazon",
+   "id": "B09CP8SSGP",
+   "url": "https://www.amazon.com/dp/B09CP8SSGP",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-01T11:00:00+00:00",
+   "not_before": "2027-01-01T11:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B09CP8SSGP"
+  },
+  {
+   "store": "amazon",
+   "id": "B08B39ZH5M",
+   "url": "https://www.amazon.com/dp/B08B39ZH5M",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-01T14:00:00+00:00",
+   "not_before": "2027-01-01T14:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B08B39ZH5M"
+  },
+  {
+   "store": "amazon",
+   "id": "B07B3W9QFD",
+   "url": "https://www.amazon.com/dp/B07B3W9QFD",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-01T15:30:00+00:00",
+   "not_before": "2027-01-01T15:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B07B3W9QFD"
+  },
+  {
+   "store": "amazon",
+   "id": "B0B4BRLFF9",
+   "url": "https://www.amazon.com/dp/B0B4BRLFF9",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-01T17:00:00+00:00",
+   "not_before": "2027-01-01T17:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B0B4BRLFF9"
+  },
+  {
+   "store": "amazon",
+   "id": "B08WFS9448",
+   "url": "https://www.amazon.com/dp/B08WFS9448",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-01T18:30:00+00:00",
+   "not_before": "2027-01-01T18:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B08WFS9448"
+  },
+  {
+   "store": "amazon",
+   "id": "B07T85CNX2",
+   "url": "https://www.amazon.com/dp/B07T85CNX2",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-01T20:00:00+00:00",
+   "not_before": "2027-01-01T20:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B07T85CNX2"
+  },
+  {
+   "store": "amazon",
+   "id": "B0HH96Y4WD",
+   "url": "https://www.amazon.com/dp/B0HH96Y4WD",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-02T06:30:00+00:00",
+   "not_before": "2027-01-02T06:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B0HH96Y4WD"
+  },
+  {
+   "store": "amazon",
+   "id": "B01HLV5HR6",
+   "url": "https://www.amazon.com/dp/B01HLV5HR6",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-02T08:00:00+00:00",
+   "not_before": "2027-01-02T08:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B01HLV5HR6"
+  },
+  {
+   "store": "amazon",
+   "id": "B07TD7QQPB",
+   "url": "https://www.amazon.com/dp/B07TD7QQPB",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-02T09:30:00+00:00",
+   "not_before": "2027-01-02T09:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B07TD7QQPB"
+  },
+  {
+   "store": "amazon",
+   "id": "B0D839DLTL",
+   "url": "https://www.amazon.com/dp/B0D839DLTL",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-02T11:00:00+00:00",
+   "not_before": "2027-01-02T11:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B0D839DLTL"
+  },
+  {
+   "store": "amazon",
+   "id": "B01HHRDXWK",
+   "url": "https://www.amazon.com/dp/B01HHRDXWK",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-02T12:30:00+00:00",
+   "not_before": "2027-01-02T12:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B01HHRDXWK"
+  },
+  {
+   "store": "amazon",
+   "id": "B0DDWN12RL",
+   "url": "https://www.amazon.com/dp/B0DDWN12RL",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-02T14:00:00+00:00",
+   "not_before": "2027-01-02T14:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r1-B0DDWN12RL"
+  },
+  {
+   "store": "amazon",
+   "id": "B08573DQ39",
+   "url": "https://www.amazon.com/dp/B08573DQ39",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-03T14:30:00+00:00",
+   "not_before": "2027-01-03T14:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B08573DQ39"
+  },
+  {
+   "store": "amazon",
+   "id": "B0FC26GQCD",
+   "url": "https://www.amazon.com/dp/B0FC26GQCD",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-03T17:30:00+00:00",
+   "not_before": "2027-01-03T17:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B0FC26GQCD"
+  },
+  {
+   "store": "amazon",
+   "id": "B0H7X61MBH",
+   "url": "https://www.amazon.com/dp/B0H7X61MBH",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-03T20:30:00+00:00",
+   "not_before": "2027-01-03T20:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B0H7X61MBH"
+  },
+  {
+   "store": "amazon",
+   "id": "B0B3LWGP36",
+   "url": "https://www.amazon.com/dp/B0B3LWGP36",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-04T08:00:00+00:00",
+   "not_before": "2027-01-04T08:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B0B3LWGP36"
+  },
+  {
+   "store": "amazon",
+   "id": "B09QFWXSD8",
+   "url": "https://www.amazon.com/dp/B09QFWXSD8",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-04T11:00:00+00:00",
+   "not_before": "2027-01-04T11:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B09QFWXSD8"
+  },
+  {
+   "store": "amazon",
+   "id": "B07H5X7RH5",
+   "url": "https://www.amazon.com/dp/B07H5X7RH5",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-04T12:30:00+00:00",
+   "not_before": "2027-01-04T12:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B07H5X7RH5"
+  },
+  {
+   "store": "amazon",
+   "id": "B0G5PL1911",
+   "url": "https://www.amazon.com/dp/B0G5PL1911",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-04T14:00:00+00:00",
+   "not_before": "2027-01-04T14:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B0G5PL1911"
+  },
+  {
+   "store": "amazon",
+   "id": "B003LD26SM",
+   "url": "https://www.amazon.com/dp/B003LD26SM",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-04T15:30:00+00:00",
+   "not_before": "2027-01-04T15:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B003LD26SM"
+  },
+  {
+   "store": "amazon",
+   "id": "B0DH3FWXBC",
+   "url": "https://www.amazon.com/dp/B0DH3FWXBC",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-04T17:00:00+00:00",
+   "not_before": "2027-01-04T17:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B0DH3FWXBC"
+  },
+  {
+   "store": "amazon",
+   "id": "B0H699TJC3",
+   "url": "https://www.amazon.com/dp/B0H699TJC3",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-04T18:30:00+00:00",
+   "not_before": "2027-01-04T18:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B0H699TJC3"
+  },
+  {
+   "store": "amazon",
+   "id": "B091JXDLDX",
+   "url": "https://www.amazon.com/dp/B091JXDLDX",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-05T06:30:00+00:00",
+   "not_before": "2027-01-05T06:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B091JXDLDX"
+  },
+  {
+   "store": "amazon",
+   "id": "B007QXSE7A",
+   "url": "https://www.amazon.com/dp/B007QXSE7A",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-05T08:00:00+00:00",
+   "not_before": "2027-01-05T08:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B007QXSE7A"
+  },
+  {
+   "store": "amazon",
+   "id": "B09CP8SSGP",
+   "url": "https://www.amazon.com/dp/B09CP8SSGP",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-05T11:00:00+00:00",
+   "not_before": "2027-01-05T11:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B09CP8SSGP"
+  },
+  {
+   "store": "amazon",
+   "id": "B08B39ZH5M",
+   "url": "https://www.amazon.com/dp/B08B39ZH5M",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-05T14:00:00+00:00",
+   "not_before": "2027-01-05T14:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B08B39ZH5M"
+  },
+  {
+   "store": "amazon",
+   "id": "B07B3W9QFD",
+   "url": "https://www.amazon.com/dp/B07B3W9QFD",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-05T15:30:00+00:00",
+   "not_before": "2027-01-05T15:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B07B3W9QFD"
+  },
+  {
+   "store": "amazon",
+   "id": "B0B4BRLFF9",
+   "url": "https://www.amazon.com/dp/B0B4BRLFF9",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-05T17:00:00+00:00",
+   "not_before": "2027-01-05T17:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B0B4BRLFF9"
+  },
+  {
+   "store": "amazon",
+   "id": "B08WFS9448",
+   "url": "https://www.amazon.com/dp/B08WFS9448",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-05T18:30:00+00:00",
+   "not_before": "2027-01-05T18:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B08WFS9448"
+  },
+  {
+   "store": "amazon",
+   "id": "B07T85CNX2",
+   "url": "https://www.amazon.com/dp/B07T85CNX2",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-05T20:00:00+00:00",
+   "not_before": "2027-01-05T20:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B07T85CNX2"
+  },
+  {
+   "store": "amazon",
+   "id": "B0HH96Y4WD",
+   "url": "https://www.amazon.com/dp/B0HH96Y4WD",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-06T06:30:00+00:00",
+   "not_before": "2027-01-06T06:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B0HH96Y4WD"
+  },
+  {
+   "store": "amazon",
+   "id": "B01HLV5HR6",
+   "url": "https://www.amazon.com/dp/B01HLV5HR6",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-06T08:00:00+00:00",
+   "not_before": "2027-01-06T08:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B01HLV5HR6"
+  },
+  {
+   "store": "amazon",
+   "id": "B07TD7QQPB",
+   "url": "https://www.amazon.com/dp/B07TD7QQPB",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-06T09:30:00+00:00",
+   "not_before": "2027-01-06T09:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B07TD7QQPB"
+  },
+  {
+   "store": "amazon",
+   "id": "B0D839DLTL",
+   "url": "https://www.amazon.com/dp/B0D839DLTL",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-06T11:00:00+00:00",
+   "not_before": "2027-01-06T11:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B0D839DLTL"
+  },
+  {
+   "store": "amazon",
+   "id": "B01HHRDXWK",
+   "url": "https://www.amazon.com/dp/B01HHRDXWK",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-06T12:30:00+00:00",
+   "not_before": "2027-01-06T12:30:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B01HHRDXWK"
+  },
+  {
+   "store": "amazon",
+   "id": "B0DDWN12RL",
+   "url": "https://www.amazon.com/dp/B0DDWN12RL",
+   "require": [],
+   "alt": [],
+   "at": "2027-01-06T14:00:00+00:00",
+   "not_before": "2027-01-06T14:00:00+00:00",
+   "over_cap_ok": true,
+   "sid": "pick-1230r2-B0DDWN12RL"
   }
  ],
  "giftbox_alternate": true,
@@ -8516,6 +9062,298 @@
    },
    "footer_he": "🚚 משלוח לארץ, עלות לפי האתר",
    "not_before": "2026-12-28T19:50:00+00:00"
+  },
+  {
+   "sid": "mgroup-1230-bruno-r1",
+   "name": "Bruno Marc",
+   "emoji": "👞",
+   "title_he": "נעלי Bruno Marc לגברים",
+   "sub_he": "נוחות של סניקרס במראה אלגנטי. בחרו את שלכם:",
+   "asins": [
+    "B07ZLSTZGB",
+    "B0FD38JFPX",
+    "B0BZC1Q9PX"
+   ],
+   "names_he": {
+    "B07ZLSTZGB": "KnitFlex Breeze סניקרס סרוגות ונושמות",
+    "B0FD38JFPX": "KnitFlex Breeze בצבעים נוספים",
+    "B0BZC1Q9PX": "נעלי דרבי קז'ואל מרופדות"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2026-12-30T13:00:00+00:00"
+  },
+  {
+   "sid": "mgroup-1230-jackets-r1",
+   "name": "מעילים לגברים",
+   "emoji": "🧥",
+   "title_he": "מעילים לגברים לחורף",
+   "sub_he": "DKNY, Columbia, Hurley ועוד. בחרו את שלכם:",
+   "asins": [
+    "B0HDFW2Z3G",
+    "B0DWX4YRTJ",
+    "B0DQR29X5G",
+    "B0CCSLJ4CQ"
+   ],
+   "names_he": {
+    "B0HDFW2Z3G": "DKNY מעיל בומבר זמש מלאכותי",
+    "B0DWX4YRTJ": "Columbia מעיל פוך Turbodown",
+    "B0DQR29X5G": "Hurley מעיל פאפר מתקפל",
+    "B0CCSLJ4CQ": "מעיל בומבר קליל"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2026-12-30T16:00:00+00:00"
+  },
+  {
+   "sid": "mgroup-1230-olevs-r1",
+   "name": "OLEVS",
+   "emoji": "⌚",
+   "title_he": "שעוני כרונוגרף של OLEVS לגברים",
+   "sub_he": "פלדת אל-חלד, עמידים במים. בחרו את שלכם:",
+   "asins": [
+    "B09W9C9K9X",
+    "B0FCLP4493"
+   ],
+   "names_he": {
+    "B09W9C9K9X": "שעון כרונוגרף עם פנים גדולות",
+    "B0FCLP4493": "שעון כרונוגרף מולטיפונקציה"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2026-12-30T19:00:00+00:00"
+  },
+  {
+   "sid": "mgroup-1230-nbw-r1",
+   "name": "New Balance",
+   "emoji": "👟",
+   "title_he": "נעלי ריצה של New Balance לנשים",
+   "sub_he": "Fresh Foam לנוחות כל היום. בחרו את שלכן:",
+   "asins": [
+    "B0F4GJ9DB5",
+    "B0CGK8PZT9"
+   ],
+   "names_he": {
+    "B0F4GJ9DB5": "Fresh Foam X Kaiha Road V2",
+    "B0CGK8PZT9": "Fresh Foam X 1440"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2026-12-31T06:30:00+00:00"
+  },
+  {
+   "sid": "mgroup-1230-colehaan-r1",
+   "name": "Cole Haan",
+   "emoji": "👟",
+   "title_he": "סניקרס של Cole Haan לגברים",
+   "sub_he": "עור איכותי, סוליית Grand.OS. בחרו את שלכם:",
+   "asins": [
+    "B0BMYRJZ3M",
+    "B0D8NNJXXW",
+    "B08KJF6GQC",
+    "B0D284H2DP"
+   ],
+   "names_he": {
+    "B0BMYRJZ3M": "Grand Crosscourt Traveler",
+    "B0D8NNJXXW": "Grand Atlantic",
+    "B08KJF6GQC": "Grandpro Rally קנבס",
+    "B0D284H2DP": "Grand Crosscourt Winner"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2026-12-31T09:30:00+00:00"
+  },
+  {
+   "sid": "mgroup-1230-adidas-r1",
+   "name": "adidas",
+   "emoji": "👟",
+   "title_he": "סניקרס של adidas לגברים",
+   "sub_he": "קלות ונוחות ליום-יום. בחרו את שלכם:",
+   "asins": [
+    "B0CKMCKL3B",
+    "B0FWBGLGNS"
+   ],
+   "names_he": {
+    "B0CKMCKL3B": "Daily 4.0",
+    "B0FWBGLGNS": "Lite Racer Adapt 8.0 (בלי שרוכים)"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2026-12-31T20:00:00+00:00"
+  },
+  {
+   "sid": "mgroup-1230-squishy-r1",
+   "name": "ערכות סקווישי",
+   "emoji": "🧸",
+   "title_he": "ערכות להכנת סקווישי לילדים",
+   "sub_he": "מתנה מושלמת לגילאי 6+. בחרו את שלכם:",
+   "asins": [
+    "B0GZWZH2L8",
+    "B0DDLZV8YM"
+   ],
+   "names_he": {
+    "B0GZWZH2L8": "Taba ערכת סקווישי",
+    "B0DDLZV8YM": "Magic Gel ערכת חיות ג'ל"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2027-01-01T09:30:00+00:00"
+  },
+  {
+   "sid": "mgroup-1230-boots-r1",
+   "name": "מגפונים לנשים",
+   "emoji": "👢",
+   "title_he": "מגפוני קרסול לנשים",
+   "sub_he": "עור אמיתי וצ'לסי קלאסי. בחרו את שלכן:",
+   "asins": [
+    "B0CFCFVX2L",
+    "B0B2Y2CMH7"
+   ],
+   "names_he": {
+    "B0CFCFVX2L": "Project Cloud מגפון עור אמיתי",
+    "B0B2Y2CMH7": "מגפון צ'לסי בלי שרוכים"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2027-01-01T12:30:00+00:00"
+  },
+  {
+   "sid": "mgroup-1230-bruno-r2",
+   "name": "Bruno Marc",
+   "emoji": "👞",
+   "title_he": "נעלי Bruno Marc לגברים",
+   "sub_he": "נוחות של סניקרס במראה אלגנטי. בחרו את שלכם:",
+   "asins": [
+    "B07ZLSTZGB",
+    "B0FD38JFPX",
+    "B0BZC1Q9PX"
+   ],
+   "names_he": {
+    "B07ZLSTZGB": "KnitFlex Breeze סניקרס סרוגות ונושמות",
+    "B0FD38JFPX": "KnitFlex Breeze בצבעים נוספים",
+    "B0BZC1Q9PX": "נעלי דרבי קז'ואל מרופדות"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2027-01-03T13:00:00+00:00"
+  },
+  {
+   "sid": "mgroup-1230-jackets-r2",
+   "name": "מעילים לגברים",
+   "emoji": "🧥",
+   "title_he": "מעילים לגברים לחורף",
+   "sub_he": "DKNY, Columbia, Hurley ועוד. בחרו את שלכם:",
+   "asins": [
+    "B0HDFW2Z3G",
+    "B0DWX4YRTJ",
+    "B0DQR29X5G",
+    "B0CCSLJ4CQ"
+   ],
+   "names_he": {
+    "B0HDFW2Z3G": "DKNY מעיל בומבר זמש מלאכותי",
+    "B0DWX4YRTJ": "Columbia מעיל פוך Turbodown",
+    "B0DQR29X5G": "Hurley מעיל פאפר מתקפל",
+    "B0CCSLJ4CQ": "מעיל בומבר קליל"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2027-01-03T16:00:00+00:00"
+  },
+  {
+   "sid": "mgroup-1230-olevs-r2",
+   "name": "OLEVS",
+   "emoji": "⌚",
+   "title_he": "שעוני כרונוגרף של OLEVS לגברים",
+   "sub_he": "פלדת אל-חלד, עמידים במים. בחרו את שלכם:",
+   "asins": [
+    "B09W9C9K9X",
+    "B0FCLP4493"
+   ],
+   "names_he": {
+    "B09W9C9K9X": "שעון כרונוגרף עם פנים גדולות",
+    "B0FCLP4493": "שעון כרונוגרף מולטיפונקציה"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2027-01-03T19:00:00+00:00"
+  },
+  {
+   "sid": "mgroup-1230-nbw-r2",
+   "name": "New Balance",
+   "emoji": "👟",
+   "title_he": "נעלי ריצה של New Balance לנשים",
+   "sub_he": "Fresh Foam לנוחות כל היום. בחרו את שלכן:",
+   "asins": [
+    "B0F4GJ9DB5",
+    "B0CGK8PZT9"
+   ],
+   "names_he": {
+    "B0F4GJ9DB5": "Fresh Foam X Kaiha Road V2",
+    "B0CGK8PZT9": "Fresh Foam X 1440"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2027-01-04T06:30:00+00:00"
+  },
+  {
+   "sid": "mgroup-1230-colehaan-r2",
+   "name": "Cole Haan",
+   "emoji": "👟",
+   "title_he": "סניקרס של Cole Haan לגברים",
+   "sub_he": "עור איכותי, סוליית Grand.OS. בחרו את שלכם:",
+   "asins": [
+    "B0BMYRJZ3M",
+    "B0D8NNJXXW",
+    "B08KJF6GQC",
+    "B0D284H2DP"
+   ],
+   "names_he": {
+    "B0BMYRJZ3M": "Grand Crosscourt Traveler",
+    "B0D8NNJXXW": "Grand Atlantic",
+    "B08KJF6GQC": "Grandpro Rally קנבס",
+    "B0D284H2DP": "Grand Crosscourt Winner"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2027-01-04T09:30:00+00:00"
+  },
+  {
+   "sid": "mgroup-1230-adidas-r2",
+   "name": "adidas",
+   "emoji": "👟",
+   "title_he": "סניקרס של adidas לגברים",
+   "sub_he": "קלות ונוחות ליום-יום. בחרו את שלכם:",
+   "asins": [
+    "B0CKMCKL3B",
+    "B0FWBGLGNS"
+   ],
+   "names_he": {
+    "B0CKMCKL3B": "Daily 4.0",
+    "B0FWBGLGNS": "Lite Racer Adapt 8.0 (בלי שרוכים)"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2027-01-04T20:00:00+00:00"
+  },
+  {
+   "sid": "mgroup-1230-squishy-r2",
+   "name": "ערכות סקווישי",
+   "emoji": "🧸",
+   "title_he": "ערכות להכנת סקווישי לילדים",
+   "sub_he": "מתנה מושלמת לגילאי 6+. בחרו את שלכם:",
+   "asins": [
+    "B0GZWZH2L8",
+    "B0DDLZV8YM"
+   ],
+   "names_he": {
+    "B0GZWZH2L8": "Taba ערכת סקווישי",
+    "B0DDLZV8YM": "Magic Gel ערכת חיות ג'ל"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2027-01-05T09:30:00+00:00"
+  },
+  {
+   "sid": "mgroup-1230-boots-r2",
+   "name": "מגפונים לנשים",
+   "emoji": "👢",
+   "title_he": "מגפוני קרסול לנשים",
+   "sub_he": "עור אמיתי וצ'לסי קלאסי. בחרו את שלכן:",
+   "asins": [
+    "B0CFCFVX2L",
+    "B0B2Y2CMH7"
+   ],
+   "names_he": {
+    "B0CFCFVX2L": "Project Cloud מגפון עור אמיתי",
+    "B0B2Y2CMH7": "מגפון צ'לסי בלי שרוכים"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2027-01-05T12:30:00+00:00"
   }
  ],
  "boost": {
