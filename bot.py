@@ -3600,13 +3600,13 @@ def main():
         # An AliExpress turn beats the automatic Amazon focus slots (brand fashion etc.), so the
         # "aliexpress_every" mix actually holds; Matt's own picks still go first (Matt, Dec 10)
         if ALI_ON and state.get("since_ali", 0) >= CONFIG.get("aliexpress_every", 3) - 1:
-            held = [x for x in ready if not mine(x) and x.get("store") == "amazon_focus"]
+            held = [x for x in ready if not mine(x) and x.get("store") == "amazon_focus" and not is_fashion_slot(x)]  # fashion slots keep their turn (Matt, Dec 30)
             if held:
                 ready = [x for x in ready if x not in held]
                 log(f"  AliExpress turn first: holding {len(held)} Amazon focus slot(s)")
         pk = ready[0] if ready else None
-        # Matt, Dec 29: never more than N non-fashion posts in a row. A fashion item goes next, even before an AliExpress turn.
-        limit = CONFIG.get("max_non_fashion_streak", 2)
+        # Matt, Dec 29-30: never more than N (5) non-fashion posts in a row; several fashion posts in a row are fine. A fashion item goes next, even before an AliExpress turn.
+        limit = CONFIG.get("max_non_fashion_streak", 5)
         dry = non_fashion_streak()
         if limit and dry >= limit and not CONFIG.get("amazon_paused") and state.get("blocked_until", "") <= now().isoformat():
             wear = [x for x in q if x.get("not_before", "") <= now().isoformat() and is_fashion_slot(x)]
