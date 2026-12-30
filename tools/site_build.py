@@ -280,7 +280,7 @@ def list_page(path, name, title, intro, ds, rate, css, nav):
 <footer><div class="wrap"><b>IL Deals</b> · דילים מאמזון ואליאקספרס עם משלוח לישראל.<br>
 גילוי נאות: הקישורים באתר הם קישורי שותפים. כשקונים דרכם אנחנו עשויים לקבל עמלה, בלי עלות נוספת לכם.<br>
 As an Amazon Associate I earn from qualifying purchases. AliExpress links are affiliate links.<br>
-📲 <a href="https://t.me/topildeals" target="_blank" rel="noopener"><b>t.me/topildeals</b></a></div></footer>
+📲 <a href="https://t.me/topildeals" target="_blank" rel="noopener"><b>t.me/topildeals</b></a> · 💬 <a href="https://whatsapp.com/channel/0029Vb9Ggq4LSmbhTbG8hj1E" target="_blank" rel="noopener"><b>ערוץ הוואטסאפ</b></a></div></footer>
 </body></html>"""
     (DIST / path).mkdir(parents=True, exist_ok=True)
     (DIST / path / "index.html").write_text(page)
@@ -503,6 +503,7 @@ h1{{font-size:30px;margin:8px 0 2px;text-align:center}}h1 i{{color:#ff7a00;font-
 .c em{{font-style:normal;background:#ff5800;color:#fff;border-radius:10px;padding:0 6px}}.c b{{color:#ff5800;font-size:22px}}.c b.amz{{font-size:16px}}.go{{color:#1846be;font-weight:800}}small{{display:block;color:#8b97b5;text-align:center;margin-top:18px}}</style></head>
 <body><div class="w"><h1>Top<i>IL</i>Deals</h1><p class="s">למה לשלם כפול? הדילים מהאינסטגרם של היום 👇<br>ראיתם דיל בסטורי? חפשו את המספר שלו</p>
 <a class="tg" href="https://t.me/topildeals">✈️ כל הדילים בטלגרם: t.me/topildeals</a>{''.join(cards)}
+<a class="tg" style="background:#25D366;color:#fff" href="https://whatsapp.com/channel/0029Vb9Ggq4LSmbhTbG8hj1E">💬 הצטרפו לערוץ הוואטסאפ</a>
 <a class="tg" href="https://israelideals.com/">🌐 עוד מאות דילים באתר</a>
 <small>קישורי שותפים: אם תקנו דרכם נקבל עמלה קטנה, בלי תוספת מחיר עבורכם. המחירים באלי נבדקים בזמן הפרסום ועשויים להשתנות.</small></div></body></html>"""
     (DIST / "today").mkdir(parents=True, exist_ok=True)

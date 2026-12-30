@@ -3221,6 +3221,8 @@ def main():
     state = load_state()
     inbox(state)
     giveaway_progress(state)
+    if arg("store") == "wa-preview":  # handled by tools/wa_digest.py in the workflow; post nothing here
+        return
     if arg("store") == "gwreminder-test":
         giveaway_reminder(state, test=True)
         return

@@ -152,6 +152,15 @@ jobs:
           ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
         run: python tools/ig_plan.py tick
 
+      - name: WhatsApp channel (forward-ready deals to Matt)
+        if: ${{ !inputs.dry_run && !inputs.test_telegram && !inputs.backfill }}
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
+          ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
+        run: python tools/wa_digest.py ${{ inputs.store == 'wa-preview' && 'preview' || 'tick' }}
+
       - name: Keep Amazon session and product cache
         if: always()
         uses: actions/cache/save@v4
