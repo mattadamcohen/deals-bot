@@ -443,6 +443,52 @@ def to_hebrew(text):
     return text
 
 
+GENDER_WORDS = re.compile(r"^(men'?s|women'?s|womens|mens|unisex|kids'?|boys'?|girls'?|toddler|big|little|adult|youth|baby)$", re.I)
+GENERIC_WORDS = re.compile(r"^(running|walking|training|trail|road|casual|dress|athletic|sports?|shoes?|sneakers?|boots?|sandals?|slippers?|"
+                           r"loafers?|oxfords?|slip-?ons?|clogs?|jackets?|coats?|puffer|parka|vest|hoodie|pullover|sweatshirt|sweater|"
+                           r"fleece|t-?shirts?|tees?|shirts?|polo|jeans|pants|shorts|leggings|joggers|socks|underwear|boxers?|briefs|"
+                           r"bra|watch|watches|backpack|bags?|crossbody|tote|satchel|purse|shoulder|novelty|wallet|hat|cap|beanie|gloves|sunglasses|zip|full-?zip|quarter-?zip|"
+                           r"hooded|long|short|sleeve|classic|cotton|lightweight|waterproof|insulated|cross|court|low|high|mid|top|"
+                           r"pack|\d+-?pack|set|and|with|for|the|a|in)$", re.I)
+
+
+def brand_split(title):
+    """(brand, model, rest) when the title starts with a known brand, else None (Matt, Dec 30: brand stays in English).
+    model = the product-line words right after the brand (e.g. 'Charged Assert 11'), kept in English too."""
+    names = sorted({*CONFIG.get("brands", []), *CONFIG.get("clothing_brands", [])}, key=len, reverse=True)
+    t = title.strip()
+    for b in names:
+        if re.match(rf"{re.escape(b)}\b", t, re.I):
+            brand = t[:len(b)]
+            if brand.islower() and b != brand.lower():
+                brand = b
+            if brand.islower() and brand not in ("adidas",):
+                brand = b.title() if b.islower() else b
+            words = t[len(b):].split()
+            pre, model, i = [], [], 0
+            while i < len(words) and GENDER_WORDS.match(words[i].strip(",")):
+                pre.append(words[i]); i += 1
+            while i < len(words) and len(model) < 5:
+                w = words[i].strip(",")
+                if GENERIC_WORDS.match(w) or not (w[:1].isupper() or any(ch.isdigit() for ch in w)) or w.endswith(","):
+                    if w.endswith(",") and not GENERIC_WORDS.match(w) and (w[:1].isupper() or any(ch.isdigit() for ch in w)):
+                        model.append(w); i += 1
+                    break
+                model.append(w); i += 1
+            rest = " ".join(pre + words[i:]).strip(" ,-|")
+            return brand, " ".join(model), rest
+    return None
+
+
+def he_title(text):
+    """Hebrew title with the brand (and model line) left in English: 'נעלי ריצה לנשים Under Armour Charged Assert 11'."""
+    sp = brand_split(text) if text else None
+    if not sp or not sp[2]:
+        return to_hebrew(text)
+    brand, model, rest = sp
+    return f"{to_hebrew(rest)} {brand}{(' ' + model) if model else ''}".strip()
+
+
 def esc(text):
     return html.escape(text, quote=False)
 
@@ -632,12 +678,13 @@ def caption(item, category):
     elif item.get("store") == "ksp":
         title_he = short(title)
     else:
-        title_he = to_hebrew(short(title))
+        title_he = (he_title if item.get("store") == "amazon" else to_hebrew)(short(title))
     item["title_he"] = title_he
     if CONFIG.get("caption_style") == "short":
         name, rest = split_title(title)
         heb = (lambda t: t) if item.get("store") == "ksp" else to_hebrew
-        name_he = title_he.split(":")[0] + ": " + heb(short(name, 70)) if item.get("style_of") else heb(short(name, 70))
+        nheb = he_title if item.get("store") == "amazon" else heb
+        name_he = title_he.split(":")[0] + ": " + heb(short(name, 70)) if item.get("style_of") else nheb(short(name, 70))
         desc_he = heb(short(item.get("desc_he") or rest, 110)) if (item.get("desc_he") or rest) else ""
         if item.get("title_he_fixed"):
             name_he, desc_he = item["title_he_fixed"], ""
