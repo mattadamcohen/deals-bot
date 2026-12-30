@@ -7744,6 +7744,46 @@
    "not_before": "2027-01-06T14:00:00+00:00",
    "over_cap_ok": true,
    "sid": "pick-1230r2-B0DDWN12RL"
+  },
+  {
+   "store": "aliexpress",
+   "id": 1005012502975566,
+   "url": "https://www.aliexpress.com/item/1005012502975566.html",
+   "alt": [],
+   "over_cap_ok": true,
+   "sid": "pick-1230a-1005012502975566",
+   "not_before": "2026-12-30T13:45:00+00:00",
+   "at": "2026-12-30T13:45:00+00:00"
+  },
+  {
+   "store": "aliexpress",
+   "id": 1005008094289372,
+   "url": "https://www.aliexpress.com/item/1005008094289372.html",
+   "alt": [],
+   "over_cap_ok": true,
+   "sid": "pick-1230a-1005008094289372",
+   "not_before": "2026-12-30T15:15:00+00:00",
+   "at": "2026-12-30T15:15:00+00:00"
+  },
+  {
+   "store": "aliexpress",
+   "id": 1005010669874752,
+   "url": "https://www.aliexpress.com/item/1005010669874752.html",
+   "alt": [],
+   "over_cap_ok": true,
+   "sid": "pick-1230a-1005010669874752",
+   "not_before": "2026-12-30T18:15:00+00:00",
+   "at": "2026-12-30T18:15:00+00:00"
+  },
+  {
+   "store": "aliexpress",
+   "id": 1005012695796781,
+   "url": "https://www.aliexpress.com/item/1005012695796781.html",
+   "alt": [],
+   "over_cap_ok": true,
+   "sid": "pick-1230a-1005012695796781",
+   "not_before": "2026-12-31T07:15:00+00:00",
+   "at": "2026-12-31T07:15:00+00:00"
   }
  ],
  "giftbox_alternate": true,
