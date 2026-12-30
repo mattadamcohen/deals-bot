@@ -110,7 +110,7 @@ def text(d):
     elif r:
         lines.append(f"⭐ {r} מתוך 5" + (f" · {d['reviews']} ביקורות" if d.get("reviews") else ""))
     lines.append("🚚 משלוח חינם" if d.get("store") == "amazon" else "🚚 משלוח לארץ")
-    lines += ["", f"👉 {link(d, short=True)}", "", "עוד דילים כל היום בטלגרם: t.me/topildeals"]
+    lines += ["", f"👉 {link(d, short=True)}", "", "עוד דילים כל היום:", "✈️ טלגרם: t.me/topildeals", "🌐 באתר: israelideals.com"]
     return "\n".join(lines)
 
 
