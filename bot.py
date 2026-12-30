@@ -421,6 +421,28 @@ def _translate_mymemory(text):
     return out if str(d.get("responseStatus")) == "200" and re.search("[א-ת]", out) else ""
 
 
+def _translate_google_dict(text):
+    """Fallback endpoint (Dec 30: translate.googleapis.com started answering runners with empty pages)."""
+    r = requests.get("https://clients5.google.com/translate_a/t",
+                     params={"client": "dict-chrome-ex", "sl": "en", "tl": "iw", "q": text}, timeout=15,
+                     headers={"User-Agent": "Mozilla/5.0"})
+    d = r.json()
+    if isinstance(d, list) and d:
+        x = d[0]
+        out = x[0] if isinstance(x, list) else x
+        return str(out).strip() if re.search("[א-ת]", str(out)) else ""
+    return ""
+
+
+def _translate_google_m(text):
+    """Second fallback: the mobile web page."""
+    r = requests.get("https://translate.google.com/m", params={"sl": "en", "tl": "iw", "q": text}, timeout=15,
+                     headers={"User-Agent": "Mozilla/5.0"})
+    m = re.search(r'class="result-container">(.*?)</div>', r.text, re.S)
+    out = html.unescape(m.group(1)).strip() if m else ""
+    return out if re.search("[א-ת]", out) else ""
+
+
 def to_hebrew(text):
     """Machine-translate a short English string to Hebrew. Retries, then a second service (Dec 28: titles went out in
     English when Google answered with an empty page). If all fail, returns the original and marks it in _he_failed."""
@@ -428,7 +450,7 @@ def to_hebrew(text):
         return text
     if text in _he_cache:
         return _he_cache[text]
-    for wait, translate in ((0, _translate_google), (4, _translate_google), (0, _translate_mymemory), (10, _translate_google)):
+    for wait, translate in ((0, _translate_google), (0, _translate_google_dict), (0, _translate_google_m), (3, _translate_google), (0, _translate_mymemory)):
         time.sleep(wait)
         try:
             out = translate(text)
@@ -3269,6 +3291,13 @@ def main():
     state = load_state()
     inbox(state)
     giveaway_progress(state)
+    if arg("store") == "translate-test":
+        for fn in (_translate_google, _translate_google_dict, _translate_google_m, _translate_mymemory):
+            try:
+                log(f"TRANSLATE {fn.__name__}: {fn(arg('keyword') or 'Men running shoes')!r}")
+            except Exception as e:
+                log(f"TRANSLATE {fn.__name__}: ERROR {str(e)[:120]}")
+        return
     if arg("store") == "wa-preview":  # handled by tools/wa_digest.py in the workflow; post nothing here
         return
     if arg("store") == "gwreminder-test":
