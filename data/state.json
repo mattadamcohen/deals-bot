@@ -306,7 +306,7 @@
   "cc-vol": []
  },
  "day_counts": {
-  "2026-12-30": 10
+  "2026-12-30": 11
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -340,6 +340,7 @@
   "B089GYBVSF": "2026-12-03T20:31:01.336686+00:00",
   "B08HGTC7B1": "2026-12-01T12:46:25.527859+00:00",
   "B08KG14KCT": "2026-12-14T11:16:24.499712+00:00",
+  "B08KXCXQWY": "2026-12-30T09:16:30.648538+00:00",
   "B08QTXNWZ1": "2026-12-27T16:34:53.024469+00:00",
   "B08R8B1GDH": "2026-12-20T12:16:48.203538+00:00",
   "B08RLRVXRN": "2026-12-23T08:18:34.276675+00:00",
@@ -796,6 +797,7 @@
   "calvin klein cable knit": "2026-12-20T15:32:04.592586+00:00",
   "calvin klein cotton cable": "2026-12-15T06:46:14.183935+00:00",
   "calvin klein cotton classics": "2026-12-21T19:46:39.951940+00:00",
+  "calvin klein estelle novelty": "2026-12-30T09:16:30.648546+00:00",
   "calvin klein fleece monogram": "2026-12-14T10:31:22.163621+00:00",
   "calvin klein floral knit": "2026-12-17T14:06:35.626365+00:00",
   "calvin klein high rise": "2026-12-22T08:46:21.325404+00:00",
@@ -1711,69 +1713,73 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
-  "focus-men-s-brand-fashion-2026-12-15-11",
-  "focus-men-s-brand-fashion-2026-12-15-12",
   "focus-men-s-brand-fashion-2026-12-15-18",
+  "focus-men-s-brand-fashion-2026-12-15-11",
   "focus-men-s-brand-fashion-2026-12-15-21",
+  "focus-men-s-brand-fashion-2026-12-15-12",
+  "focus-men-s-brand-fashion-2026-12-16-18",
+  "focus-men-s-brand-fashion-2026-12-16-11",
   "focus-men-s-brand-fashion-2026-12-16-12",
   "focus-men-s-brand-fashion-2026-12-16-21",
-  "focus-men-s-brand-fashion-2026-12-16-11",
-  "focus-men-s-brand-fashion-2026-12-16-18",
-  "focus-men-s-brand-fashion-2026-12-17-11",
   "focus-men-s-brand-fashion-2026-12-17-18",
-  "focus-men-s-brand-fashion-2026-12-17-12",
+  "focus-men-s-brand-fashion-2026-12-17-11",
   "focus-men-s-brand-fashion-2026-12-17-21",
+  "focus-men-s-brand-fashion-2026-12-17-12",
   "focus-men-s-brand-fashion-2026-12-18-18",
   "focus-men-s-brand-fashion-2026-12-18-12",
-  "focus-men-s-brand-fashion-2026-12-18-11",
   "focus-men-s-brand-fashion-2026-12-18-21",
-  "focus-men-s-brand-fashion-2026-12-19-21",
+  "focus-men-s-brand-fashion-2026-12-18-11",
   "focus-men-s-brand-fashion-2026-12-19-11",
-  "focus-men-s-brand-fashion-2026-12-19-18",
   "focus-men-s-brand-fashion-2026-12-19-12",
-  "focus-men-s-brand-fashion-2026-12-20-12",
-  "focus-men-s-brand-fashion-2026-12-20-18",
-  "focus-men-s-brand-fashion-2026-12-20-21",
+  "focus-men-s-brand-fashion-2026-12-19-18",
+  "focus-men-s-brand-fashion-2026-12-19-21",
   "focus-men-s-brand-fashion-2026-12-20-11",
-  "focus-men-s-brand-fashion-2026-12-21-18",
+  "focus-men-s-brand-fashion-2026-12-20-12",
+  "focus-men-s-brand-fashion-2026-12-20-21",
+  "focus-men-s-brand-fashion-2026-12-20-18",
   "focus-men-s-brand-fashion-2026-12-21-21",
-  "focus-men-s-brand-fashion-2026-12-21-12",
   "focus-men-s-brand-fashion-2026-12-21-11",
+  "focus-men-s-brand-fashion-2026-12-21-18",
+  "focus-men-s-brand-fashion-2026-12-21-12",
   "focus-men-s-brand-fashion-2026-12-22-12",
   "focus-men-s-brand-fashion-2026-12-22-21",
   "focus-men-s-brand-fashion-2026-12-22-18",
   "focus-men-s-brand-fashion-2026-12-22-11",
   "focus-men-s-brand-fashion-2026-12-23-12",
-  "focus-men-s-brand-fashion-2026-12-23-11",
-  "focus-men-s-brand-fashion-2026-12-23-21",
   "focus-men-s-brand-fashion-2026-12-23-18",
-  "focus-men-s-brand-fashion-2026-12-24-18",
-  "focus-men-s-brand-fashion-2026-12-24-12",
+  "focus-men-s-brand-fashion-2026-12-23-21",
+  "focus-men-s-brand-fashion-2026-12-23-11",
   "focus-men-s-brand-fashion-2026-12-24-21",
   "focus-men-s-brand-fashion-2026-12-24-11",
+  "focus-men-s-brand-fashion-2026-12-24-18",
+  "focus-men-s-brand-fashion-2026-12-24-12",
+  "focus-men-s-brand-fashion-2026-12-25-18",
   "focus-men-s-brand-fashion-2026-12-25-11",
   "focus-men-s-brand-fashion-2026-12-25-21",
-  "focus-men-s-brand-fashion-2026-12-25-18",
   "focus-men-s-brand-fashion-2026-12-25-12",
   "focus-men-s-brand-fashion-2026-12-26-12",
+  "focus-men-s-brand-fashion-2026-12-26-18",
   "focus-men-s-brand-fashion-2026-12-26-11",
   "focus-men-s-brand-fashion-2026-12-26-21",
-  "focus-men-s-brand-fashion-2026-12-26-18",
-  "focus-men-s-brand-fashion-2026-12-27-11",
+  "focus-men-s-brand-fashion-2026-12-27-21",
   "focus-men-s-brand-fashion-2026-12-27-18",
   "focus-men-s-brand-fashion-2026-12-27-12",
-  "focus-men-s-brand-fashion-2026-12-27-21",
-  "focus-men-s-brand-fashion-2026-12-28-18",
-  "focus-men-s-brand-fashion-2026-12-28-12",
+  "focus-men-s-brand-fashion-2026-12-27-11",
   "focus-men-s-brand-fashion-2026-12-28-21",
+  "focus-men-s-brand-fashion-2026-12-28-12",
+  "focus-men-s-brand-fashion-2026-12-28-18",
   "focus-men-s-brand-fashion-2026-12-28-11",
-  "focus-men-s-brand-fashion-2026-12-29-21",
-  "focus-men-s-brand-fashion-2026-12-29-12",
   "focus-men-s-brand-fashion-2026-12-29-11",
+  "focus-men-s-brand-fashion-2026-12-29-12",
+  "focus-men-s-brand-fashion-2026-12-29-21",
   "focus-men-s-brand-fashion-2026-12-29-18",
   "focus-brand-fashion-2026-12-30-8",
-  "focus-women-s-brand-shoes-2026-12-30-9",
-  "focus-brand-tech-2026-12-30-10"
+  "focus-kitchen-and-home-2026-12-30-11",
+  "focus-2026-12-30-11",
+  "focus-men-s-brand-fashion-2026-12-30-11",
+  "focus-brand-tech-2026-12-30-10",
+  "focus-brand-fashion-2026-12-30-11",
+  "focus-women-s-brand-shoes-2026-12-30-9"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -3382,7 +3388,7 @@
  "last_group_at": "2026-12-29T17:19:39.578607+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-30T08:34:58.284176+00:00",
- "last_post_at": "2026-12-30T09:01:23.537097+00:00",
+ "last_post_at": "2026-12-30T09:16:30.647864+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -4485,9 +4491,25 @@
   },
   {
    "focus": true,
-   "id": "Brand tech",
+   "id": "NeeDoh",
    "over_cap_ok": true,
-   "sid": "focus-brand-tech-2026-12-30-10",
+   "sid": "focus-2026-12-30-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Men's brand fashion",
+   "over_cap_ok": true,
+   "sid": "focus-men-s-brand-fashion-2026-12-30-11",
+   "store": "amazon_focus",
+   "url": "focus"
+  },
+  {
+   "focus": true,
+   "id": "Kitchen and home",
+   "over_cap_ok": true,
+   "sid": "focus-kitchen-and-home-2026-12-30-11",
    "store": "amazon_focus",
    "url": "focus"
   }
@@ -4757,6 +4779,7 @@
   "B09X7BK27V": "2026-12-21T17:04:27.061416+00:00",
   "B09XBXCHBL": "2026-12-28T19:01:48.472902+00:00",
   "B09XGKJV3R": "2026-12-27T17:07:07.220558+00:00",
+  "B09XPBQMQB": "2026-12-30T09:16:30.625978+00:00",
   "B09XRJBX1Q": "2026-12-11T06:01:35.759534+00:00",
   "B09YPRWH1T": "2026-11-24T09:19:41.327488+00:00",
   "B09Z65PBXP": "2026-11-27T14:16:00.382246+00:00",
@@ -6154,9 +6177,9 @@
  "proven_reset": "2026-12-25a",
  "recent_categories": [
   "pick",
-  "pick",
   "aliexpress/gift for women",
-  "beauty/11060451"
+  "beauty/11060451",
+  "pick"
  ],
  "recent_groups": [
   "hi",
@@ -6167,17 +6190,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "kitchen",
   "fashion",
   "pets",
   "fashion",
   "fashion",
   "fashion",
   "home",
-  "beauty"
+  "beauty",
+  "fashion"
  ],
  "recent_titles": [
-  "Yanace Car Seat Gap Filler Organizer Cup Holder Tissue Box Leather Console Storage Box Auto Interior Accessories for Front Seats",
   "adidas Men\u2019s Tiro Essentials Training Track Pants",
   "adidas Women's VL Court Bold Sneakers",
   "Baseus Bass EP10 NC -43dB Noise Cancelling ANC True Wireless Earbuds Bluetooth 6.0 In-Ear Wireless Earphones 4-Mics ENC Ear buds",
@@ -6188,7 +6210,8 @@
   "Champion Men's Powerblend Pullover Hoodie",
   "Under Armour Women's Charged Assert 11 Running Shoes",
   "2026 Michael Jackson Keychain, Classic Dance King Pendant Key Ring, Fashion Singer Key Chain, Creative Gift for Men Women",
-  "medicube Multi Balm Stick PDRN Collagen Volume, Firming Face & Body Blam"
+  "medicube Multi Balm Stick PDRN Collagen Volume, Firming Face & Body Blam",
+  "Calvin Klein Women's Estelle Novelty Crossbody Bag"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6653,7 +6676,7 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 1,
+ "since_ali": 2,
  "tg_offset": 260137425,
  "user_msgs": [
   {
