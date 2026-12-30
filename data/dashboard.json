@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-30T09:15:45.659447+00:00",
+ "generated_at": "2026-12-30T12:06:55.350403+00:00",
  "telegram": {
-  "subscribers": 890,
+  "subscribers": 889,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -121,7 +121,7 @@
    },
    {
     "date": "2026-12-30",
-    "subs": 890
+    "subs": 889
    }
   ],
   "giveaway_entries": 12,
@@ -155,7 +155,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1620,
+  "total": 1627,
   "by_day": [
    [
     "2026-11-14",
@@ -195,7 +195,7 @@
    ],
    [
     "2026-11-23",
-    39
+    38
    ],
    [
     "2026-11-24",
@@ -275,7 +275,7 @@
    ],
    [
     "2026-12-13",
-    37
+    36
    ],
    [
     "2026-12-14",
@@ -299,11 +299,11 @@
    ],
    [
     "2026-12-19",
-    43
+    42
    ],
    [
     "2026-12-20",
-    41
+    40
    ],
    [
     "2026-12-21",
@@ -343,18 +343,18 @@
    ],
    [
     "2026-12-30",
-    17
+    28
    ]
   ],
   "by_store": {
-   "amazon": 769,
+   "amazon": 776,
    "aliexpress": 811,
    "ksp": 40
   },
   "by_theme": {
    "tech": 348,
-   "fashion": 335,
-   "other": 285,
+   "fashion": 339,
+   "other": 288,
    "home": 225,
    "kids": 186,
    "kitchen": 105,
@@ -376,9 +376,9 @@
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 54,
+   "Buyer Confirmed Receipt": 59,
    "Invalid": 2,
-   "Payment Completed": 107
+   "Payment Completed": 102
   },
   "by_day": [
    [
@@ -936,14 +936,14 @@
    },
    {
     "date": "2026-12-07",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 64.79,
     "commission": 0.64,
     "title": "15MP Security Camera ICsee 3-HD Screens Auto Tracking WiFi I"
    },
    {
     "date": "2026-12-07",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 7.85,
     "commission": 0.54,
     "title": "Ourlife WiFi Mini Camera Smart Home Outdoor Security Camera "
@@ -964,24 +964,10 @@
    },
    {
     "date": "2026-12-11",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 6.77,
     "commission": 0.06,
     "title": "Stainless Steel Acne Removal Tool Set Acne Blackhead Removal"
-   },
-   {
-    "date": "2026-12-11",
-    "status": "Payment Completed",
-    "sale": 5.53,
-    "commission": 0.38,
-    "title": "200/10pcs Long Disposable Shoe Covers Waterproof Non Slip Ra"
-   },
-   {
-    "date": "2026-12-11",
-    "status": "Payment Completed",
-    "sale": 5.68,
-    "commission": 0.39,
-    "title": "Wear Resistant Children's Cartoon Anti Slip Shoe Cover,Water"
    },
    {
     "date": "2026-12-11",
@@ -989,6 +975,20 @@
     "sale": 1.54,
     "commission": 0.1,
     "title": "Digital weight scale, high-precision bathroom scale, digital"
+   },
+   {
+    "date": "2026-12-11",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 5.53,
+    "commission": 0.38,
+    "title": "200/10pcs Long Disposable Shoe Covers Waterproof Non Slip Ra"
+   },
+   {
+    "date": "2026-12-11",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 5.68,
+    "commission": 0.39,
+    "title": "Wear Resistant Children's Cartoon Anti Slip Shoe Cover,Water"
    },
    {
     "date": "2026-12-12",
