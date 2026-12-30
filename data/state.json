@@ -306,7 +306,7 @@
   "cc-vol": []
  },
  "day_counts": {
-  "2026-12-30": 11
+  "2026-12-30": 12
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -315,7 +315,7 @@
   "B00M2UKQXC": "2026-12-08T19:01:13.388717+00:00",
   "B00X7HICQC": "2026-12-08T18:01:41.675468+00:00",
   "B01ETQ8L60": "2026-12-22T17:50:35.836956+00:00",
-  "B01J0AT2EK": "2026-12-27T13:31:18.887422+00:00",
+  "B01J0AT2EK": "2026-12-30T09:31:25.910681+00:00",
   "B06Y2GD174": "2026-12-27T14:01:20.416370+00:00",
   "B0719WYQQ7": "2026-12-21T14:06:48.950482+00:00",
   "B0796B148H": "2026-12-03T11:01:44.482208+00:00",
@@ -1391,7 +1391,7 @@
   "puffit long puffer jacket": "2026-12-19T06:31:09.869669+00:00",
   "pull out kitchen faucet": "2026-12-19T11:31:43.632808+00:00",
   "puma carina shoes": "2026-12-14T13:46:20.758023+00:00",
-  "puma tazon cross training": "2026-12-27T13:31:18.887429+00:00",
+  "puma tazon cross training": "2026-12-30T09:31:25.910689+00:00",
   "puma voltaic evo cross": "2026-12-13T19:30:52.406774+00:00",
   "pure champ sweatpants for": "2026-12-03T11:16:24.965128+00:00",
   "pure sine wave inverter": "2026-11-30T14:05:41.188405+00:00",
@@ -1713,73 +1713,73 @@
   "8775276959:2026-12-14": 2
  },
  "focus_done": [
+  "focus-men-s-brand-fashion-2026-12-15-12",
+  "focus-men-s-brand-fashion-2026-12-15-21",
   "focus-men-s-brand-fashion-2026-12-15-18",
   "focus-men-s-brand-fashion-2026-12-15-11",
-  "focus-men-s-brand-fashion-2026-12-15-21",
-  "focus-men-s-brand-fashion-2026-12-15-12",
-  "focus-men-s-brand-fashion-2026-12-16-18",
-  "focus-men-s-brand-fashion-2026-12-16-11",
-  "focus-men-s-brand-fashion-2026-12-16-12",
   "focus-men-s-brand-fashion-2026-12-16-21",
+  "focus-men-s-brand-fashion-2026-12-16-12",
+  "focus-men-s-brand-fashion-2026-12-16-11",
+  "focus-men-s-brand-fashion-2026-12-16-18",
   "focus-men-s-brand-fashion-2026-12-17-18",
+  "focus-men-s-brand-fashion-2026-12-17-12",
   "focus-men-s-brand-fashion-2026-12-17-11",
   "focus-men-s-brand-fashion-2026-12-17-21",
-  "focus-men-s-brand-fashion-2026-12-17-12",
-  "focus-men-s-brand-fashion-2026-12-18-18",
   "focus-men-s-brand-fashion-2026-12-18-12",
-  "focus-men-s-brand-fashion-2026-12-18-21",
   "focus-men-s-brand-fashion-2026-12-18-11",
+  "focus-men-s-brand-fashion-2026-12-18-21",
+  "focus-men-s-brand-fashion-2026-12-18-18",
   "focus-men-s-brand-fashion-2026-12-19-11",
-  "focus-men-s-brand-fashion-2026-12-19-12",
-  "focus-men-s-brand-fashion-2026-12-19-18",
   "focus-men-s-brand-fashion-2026-12-19-21",
-  "focus-men-s-brand-fashion-2026-12-20-11",
-  "focus-men-s-brand-fashion-2026-12-20-12",
+  "focus-men-s-brand-fashion-2026-12-19-18",
+  "focus-men-s-brand-fashion-2026-12-19-12",
   "focus-men-s-brand-fashion-2026-12-20-21",
+  "focus-men-s-brand-fashion-2026-12-20-12",
+  "focus-men-s-brand-fashion-2026-12-20-11",
   "focus-men-s-brand-fashion-2026-12-20-18",
-  "focus-men-s-brand-fashion-2026-12-21-21",
-  "focus-men-s-brand-fashion-2026-12-21-11",
   "focus-men-s-brand-fashion-2026-12-21-18",
+  "focus-men-s-brand-fashion-2026-12-21-11",
   "focus-men-s-brand-fashion-2026-12-21-12",
-  "focus-men-s-brand-fashion-2026-12-22-12",
-  "focus-men-s-brand-fashion-2026-12-22-21",
-  "focus-men-s-brand-fashion-2026-12-22-18",
+  "focus-men-s-brand-fashion-2026-12-21-21",
   "focus-men-s-brand-fashion-2026-12-22-11",
+  "focus-men-s-brand-fashion-2026-12-22-21",
+  "focus-men-s-brand-fashion-2026-12-22-12",
+  "focus-men-s-brand-fashion-2026-12-22-18",
   "focus-men-s-brand-fashion-2026-12-23-12",
   "focus-men-s-brand-fashion-2026-12-23-18",
-  "focus-men-s-brand-fashion-2026-12-23-21",
   "focus-men-s-brand-fashion-2026-12-23-11",
+  "focus-men-s-brand-fashion-2026-12-23-21",
   "focus-men-s-brand-fashion-2026-12-24-21",
+  "focus-men-s-brand-fashion-2026-12-24-12",
   "focus-men-s-brand-fashion-2026-12-24-11",
   "focus-men-s-brand-fashion-2026-12-24-18",
-  "focus-men-s-brand-fashion-2026-12-24-12",
-  "focus-men-s-brand-fashion-2026-12-25-18",
-  "focus-men-s-brand-fashion-2026-12-25-11",
-  "focus-men-s-brand-fashion-2026-12-25-21",
   "focus-men-s-brand-fashion-2026-12-25-12",
-  "focus-men-s-brand-fashion-2026-12-26-12",
+  "focus-men-s-brand-fashion-2026-12-25-11",
+  "focus-men-s-brand-fashion-2026-12-25-18",
+  "focus-men-s-brand-fashion-2026-12-25-21",
   "focus-men-s-brand-fashion-2026-12-26-18",
-  "focus-men-s-brand-fashion-2026-12-26-11",
+  "focus-men-s-brand-fashion-2026-12-26-12",
   "focus-men-s-brand-fashion-2026-12-26-21",
-  "focus-men-s-brand-fashion-2026-12-27-21",
+  "focus-men-s-brand-fashion-2026-12-26-11",
   "focus-men-s-brand-fashion-2026-12-27-18",
-  "focus-men-s-brand-fashion-2026-12-27-12",
+  "focus-men-s-brand-fashion-2026-12-27-21",
   "focus-men-s-brand-fashion-2026-12-27-11",
-  "focus-men-s-brand-fashion-2026-12-28-21",
+  "focus-men-s-brand-fashion-2026-12-27-12",
+  "focus-men-s-brand-fashion-2026-12-28-11",
   "focus-men-s-brand-fashion-2026-12-28-12",
   "focus-men-s-brand-fashion-2026-12-28-18",
-  "focus-men-s-brand-fashion-2026-12-28-11",
-  "focus-men-s-brand-fashion-2026-12-29-11",
-  "focus-men-s-brand-fashion-2026-12-29-12",
-  "focus-men-s-brand-fashion-2026-12-29-21",
+  "focus-men-s-brand-fashion-2026-12-28-21",
   "focus-men-s-brand-fashion-2026-12-29-18",
-  "focus-brand-fashion-2026-12-30-8",
-  "focus-kitchen-and-home-2026-12-30-11",
-  "focus-2026-12-30-11",
-  "focus-men-s-brand-fashion-2026-12-30-11",
+  "focus-men-s-brand-fashion-2026-12-29-11",
+  "focus-men-s-brand-fashion-2026-12-29-21",
+  "focus-men-s-brand-fashion-2026-12-29-12",
   "focus-brand-tech-2026-12-30-10",
+  "focus-brand-fashion-2026-12-30-8",
+  "focus-women-s-brand-shoes-2026-12-30-9",
+  "focus-kitchen-and-home-2026-12-30-11",
   "focus-brand-fashion-2026-12-30-11",
-  "focus-women-s-brand-shoes-2026-12-30-9"
+  "focus-2026-12-30-11",
+  "focus-men-s-brand-fashion-2026-12-30-11"
  ],
  "giveaway_dec1_archive": {
   "giveaway_entries": {
@@ -2561,7 +2561,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 890,
+ "giveaway_last_count": 889,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -3388,7 +3388,7 @@
  "last_group_at": "2026-12-29T17:19:39.578607+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-30T08:34:58.284176+00:00",
- "last_post_at": "2026-12-30T09:16:30.647864+00:00",
+ "last_post_at": "2026-12-30T09:31:25.910023+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3514,7 +3514,7 @@
   },
   "2026-12-30": {
    "joined": 2,
-   "left": 3
+   "left": 4
   }
  },
  "next_category": 12,
@@ -4499,14 +4499,6 @@
   },
   {
    "focus": true,
-   "id": "Men's brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-men-s-brand-fashion-2026-12-30-11",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Kitchen and home",
    "over_cap_ok": true,
    "sid": "focus-kitchen-and-home-2026-12-30-11",
@@ -4569,7 +4561,7 @@
   "B0160HYB8S": "2026-11-14T16:08:08.009745+00:00",
   "B0170TFNXM": "2026-12-01T14:16:50.220322+00:00",
   "B01AWU2HS0": "2026-12-22T13:17:57.542417+00:00",
-  "B01C3LK3VE": "2026-12-13T20:16:21.040965+00:00",
+  "B01C3LK3VE": "2026-12-30T09:31:25.884350+00:00",
   "B01C3LKC4W": "2026-12-10T10:04:23.273068+00:00",
   "B01CYZHGC8": "2026-11-20T15:00:56.986352+00:00",
   "B01G3LZ08G": "2026-12-27T13:31:18.864454+00:00",
@@ -6176,9 +6168,9 @@
  "proven_day": "2026-12-30",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/gift for women",
   "beauty/11060451",
+  "pick",
   "pick"
  ],
  "recent_groups": [
@@ -6190,17 +6182,16 @@
   "beauty"
  ],
  "recent_themes": [
-  "fashion",
   "pets",
   "fashion",
   "fashion",
   "fashion",
   "home",
   "beauty",
+  "fashion",
   "fashion"
  ],
  "recent_titles": [
-  "adidas Men\u2019s Tiro Essentials Training Track Pants",
   "adidas Women's VL Court Bold Sneakers",
   "Baseus Bass EP10 NC -43dB Noise Cancelling ANC True Wireless Earbuds Bluetooth 6.0 In-Ear Wireless Earphones 4-Mics ENC Ear buds",
   "Turelar Immersion Blender Handheld Corded, 1100W 5 in 1 Hand Blender Set",
@@ -6211,7 +6202,8 @@
   "Under Armour Women's Charged Assert 11 Running Shoes",
   "2026 Michael Jackson Keychain, Classic Dance King Pendant Key Ring, Fashion Singer Key Chain, Creative Gift for Men Women",
   "medicube Multi Balm Stick PDRN Collagen Volume, Firming Face & Body Blam",
-  "Calvin Klein Women's Estelle Novelty Crossbody Bag"
+  "Calvin Klein Women's Estelle Novelty Crossbody Bag",
+  "PUMA Men's Tazon 6 Cross Training Shoes"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -6676,8 +6668,8 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 2,
- "tg_offset": 260137425,
+ "since_ali": 3,
+ "tg_offset": 260137426,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
