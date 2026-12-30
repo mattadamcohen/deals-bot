@@ -1,37 +1,5 @@
 [
  {
-  "asin": "B07TMR7S38",
-  "title": "KitchenAid All-Purpose Shears, Pistachio",
-  "title_he": "מזמרה לכל מטרה של KitchenAid",
-  "price": "$8.57",
-  "was": "$11.00",
-  "discount": "22%",
-  "rating": "4.8",
-  "reviews": "73,823",
-  "rank": 0,
-  "source": "group",
-  "message_id": 3664,
-  "image": "https://m.media-amazon.com/images/I/61cIoaSxkkL._AC_SL1500_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B07TMR7S38?tag=israelideals-20",
-  "sold": "",
-  "album_ids": [
-   3664,
-   3665,
-   3666
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "ship_free": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "Kitchen and home",
-  "category_he": "3 מוצרים מותגים למטבח ולבית",
-  "posted_at": "2026-12-29T17:19:39.481174+00:00"
- },
- {
   "asin": "B005U93RYW",
   "title": "Lodge Pre-Seasoned Carbon Steel Skillet, Long Handle, 12 Inches",
   "title_he": "מחבת פלדת פחמן מתובלת לודג'",
@@ -1167,5 +1135,38 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-30T11:31:42.940957+00:00"
+ },
+ {
+  "asin": "B0HJCRMCP3",
+  "title": "CARFIA Retro Aviator Polarized Sunglasses for Women Men UV400 CA4125",
+  "title_he": "משקפי טייסים רטרו של CARFIA",
+  "price": "$36.99",
+  "was": "$39.00",
+  "discount": "5%",
+  "rating": "4.7",
+  "reviews": "29",
+  "rank": "",
+  "source": "campaign",
+  "message_id": 3713,
+  "image": "https://m.media-amazon.com/images/I/51eM1JVIRZL._AC_SL1500_.jpg",
+  "variant": "",
+  "store": "amazon",
+  "link": "https://www.amazon.com/dp/B0HJCRMCP3?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.6BGWOOJDSYU4&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.6BGWOOJDSYU4_1798555006259",
+  "sold": "",
+  "album_ids": [
+   3714,
+   3715,
+   3716,
+   3717
+  ],
+  "coupon": "",
+  "video": "",
+  "ships_il": "",
+  "ship_free": "",
+  "site_image": "",
+  "category_slug": "",
+  "category_en": "",
+  "category_he": "",
+  "posted_at": "2026-12-30T12:02:52.440328+00:00"
  }
 ]
