@@ -2109,7 +2109,8 @@ def pick_details(pick, amz_factory):
         for q in qs:
             for asin, title in amz.search_all(q, fc.get("require_any", []),
                                               None if fc.get("allow_over_cap") else CONFIG.get("max_price_usd", 75)):
-                if asin in seen or (fc.get("avoid") and re.search(fc["avoid"], title, re.I)):
+                if asin in seen or (fc.get("avoid") and re.search(fc["avoid"], title, re.I)) or \
+                        (fc.get("require_re") and not re.search(fc["require_re"], title, re.I)):
                     continue
                 seen.append(asin)
         fresh = [a for a in seen if not (st.get("posted", {}).get(a) and is_recent(st["posted"][a], recent_days))]
@@ -3552,7 +3553,7 @@ def main():
             state.setdefault("pick_queue", []).append({"store": "ali_coupon", "id": "coupon", "url": "coupon",
                                                       "over_cap_ok": True, "sid": sid, "focus": True})
             fdone.add(sid)
-    state["focus_done"] = sorted(fdone)[-60:]
+    state["focus_done"] = sorted(fdone, key=lambda x: (re.findall(r"\d{4}-\d\d-\d\d", x) or [""])[0])[-90:]  # newest by date (by name, only the men's slots survived and the others opened twice)
     # group posts go out at their hours even when Matt's picks are waiting (only twice a day)
     if due == "group" and not targeted and not OWNER_TEST:
         manual_group_post(state)
@@ -3612,8 +3613,10 @@ def main():
         dry = non_fashion_streak()
         if limit and dry >= limit and not CONFIG.get("amazon_paused") and state.get("blocked_until", "") <= now().isoformat():
             wear = [x for x in q if x.get("not_before", "") <= now().isoformat() and is_fashion_slot(x)]
-            if not wear:  # no fashion slot waiting: open one, women's/mixed and men's in turn
-                name = ("Men's brand fashion" if state.get("fashion_fill") == "Brand fashion" else "Brand fashion")
+            if not wear:  # no fashion slot waiting: open one, shoes and clothes in turn (Matt, Dec 30: more shoes)
+                turn = ["Women's brand shoes", "Brand fashion", "Men's brand shoes", "Men's brand fashion"]
+                last = state.get("fashion_fill")
+                name = turn[(turn.index(last) + 1) % 4 if last in turn else 0]
                 state["fashion_fill"] = name
                 wear = [{"store": "amazon_focus", "id": name, "url": "focus", "over_cap_ok": True, "focus": True,
                          "sid": f"focus-fashion-fill-{now().strftime('%Y-%m-%d-%H%M')}"}]
