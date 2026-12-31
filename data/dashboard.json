@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T16:33:55.508279+00:00",
+ "generated_at": "2026-12-31T18:14:51.001738+00:00",
  "telegram": {
-  "subscribers": 916,
+  "subscribers": 917,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -125,7 +125,7 @@
    },
    {
     "date": "2026-12-31",
-    "subs": 916
+    "subs": 917
    }
   ],
   "giveaway_entries": 17,
@@ -163,7 +163,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1697,
+  "total": 1703,
   "by_day": [
    [
     "2026-11-14",
@@ -263,7 +263,7 @@
    ],
    [
     "2026-12-08",
-    34
+    33
    ],
    [
     "2026-12-09",
@@ -283,7 +283,7 @@
    ],
    [
     "2026-12-13",
-    36
+    35
    ],
    [
     "2026-12-14",
@@ -307,7 +307,7 @@
    ],
    [
     "2026-12-19",
-    41
+    40
    ],
    [
     "2026-12-20",
@@ -355,24 +355,24 @@
    ],
    [
     "2026-12-31",
-    50
+    59
    ]
   ],
   "by_store": {
-   "amazon": 828,
-   "aliexpress": 829,
+   "amazon": 830,
+   "aliexpress": 833,
    "ksp": 40
   },
   "by_theme": {
    "fashion": 363,
-   "tech": 356,
-   "other": 306,
+   "tech": 359,
+   "other": 308,
    "home": 230,
    "kids": 196,
    "kitchen": 108,
    "car": 49,
    "sport": 47,
-   "beauty": 42
+   "beauty": 43
   },
   "ships_from_israel": 17,
   "first": "2026-11-14"
@@ -382,15 +382,15 @@
   "posts": 191
  },
  "aliexpress": {
-  "items": 168,
-  "sales": 1559.44,
-  "commission": 93.9,
+  "items": 176,
+  "sales": 1610.64,
+  "commission": 97.38,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 62,
    "Invalid": 2,
-   "Payment Completed": 106
+   "Payment Completed": 114
   },
   "by_day": [
    [
@@ -581,9 +581,9 @@
    ],
    [
     "2026-12-31",
-    6,
-    44.3,
-    3.16
+    14,
+    95.5,
+    6.64
    ]
   ],
   "orders": [
@@ -1734,6 +1734,62 @@
     "sale": 2.53,
     "commission": 0.17,
     "title": "Touch Control Dimmable USB LED Filament Frosted Clear Glass "
+   },
+   {
+    "date": "2026-12-31",
+    "status": "Payment Completed",
+    "sale": 2.99,
+    "commission": 0.2,
+    "title": "1-100pcs 1/4\" Clip‑Free Straight Ball Valve, Push‑Fit Two‑Wa"
+   },
+   {
+    "date": "2026-12-31",
+    "status": "Payment Completed",
+    "sale": 4.43,
+    "commission": 0.31,
+    "title": "Simulation Roll Paper Squishy Stress Ball Crunchy Slow Rebou"
+   },
+   {
+    "date": "2026-12-31",
+    "status": "Payment Completed",
+    "sale": 0.91,
+    "commission": 0.0,
+    "title": "Quick - Connect T - Type Tee RO Water Fittings: 1/4\" & 3/8\" "
+   },
+   {
+    "date": "2026-12-31",
+    "status": "Payment Completed",
+    "sale": 11.97,
+    "commission": 0.83,
+    "title": "Cute Kawaii Cat Squishy Soft Silicone Stress Relief Squeeze "
+   },
+   {
+    "date": "2026-12-31",
+    "status": "Payment Completed",
+    "sale": 6.08,
+    "commission": 0.42,
+    "title": "Handheld Toilet Bidet Faucet Sprayer Stainless Steel Bathroo"
+   },
+   {
+    "date": "2026-12-31",
+    "status": "Payment Completed",
+    "sale": 5.19,
+    "commission": 0.36,
+    "title": "Crunchy Soap Ball Squeeze Squeeze Blind Box Soap Stress Reli"
+   },
+   {
+    "date": "2026-12-31",
+    "status": "Payment Completed",
+    "sale": 16.99,
+    "commission": 1.18,
+    "title": "Tiartisan Titanium Tea Strainer Reusable Filter Bacteriostat"
+   },
+   {
+    "date": "2026-12-31",
+    "status": "Payment Completed",
+    "sale": 2.64,
+    "commission": 0.18,
+    "title": "1PCS Simulate Gold Brick Squishy Slow Rising Stress Relief T"
    },
    {
     "date": "2026-12-31",
