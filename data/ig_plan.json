@@ -276,6 +276,64 @@
    "decided": "2026-12-30T20:46:35.585749+00:00",
    "posted": "2026-12-31T13:01:43.827603+02:00",
    "media": "18230511685344355"
+  },
+  "reel-0101": {
+   "id": "reel-0101",
+   "kind": "reel",
+   "slot": "2027-01-01T08:30:00+02:00",
+   "items": [
+    "B0FFN4R7DJ"
+   ],
+   "files": [
+    "data/ig_drafts/reel-0101-B0FFN4R7DJ.mp4",
+    "data/ig_drafts/reel-0101-B0FFN4R7DJ.jpg"
+   ],
+   "caption": "קישור שותף, אם תקנו דרכו אקבל עמלה קטנה, בלי תוספת מחיר עבורכם 🙏\n🔥 הדיל של הבוקר: 15V Charger for Soundcore\nבאמזון ₪50 (המחיר נבדק 01/01, עשוי להשתנות)\nמשלוח חינם מעל $49 באמזון על פריטים נבחרים 🇮🇱\nקישור בביו ובסטורי 👆\nכל הדילים בטלגרם @topildeals\n\n#דילים #אמזון #אליאקספרס #קניותאונליין #ישראל #מבצעים #טכנולוגיה",
+   "status": "pending",
+   "link": "https://www.amazon.com/dp/B0FFN4R7DJ?tag=israelideals-20",
+   "theme": "tech",
+   "names": [
+    "15V Charger for Soundcore"
+   ],
+   "il": null,
+   "prices": {
+    "B0FFN4R7DJ": 15.19
+   }
+  },
+  "car-0101": {
+   "id": "car-0101",
+   "kind": "carousel",
+   "slot": "2027-01-01T13:00:00+02:00",
+   "items": [
+    "ali-1005010579452804",
+    "ali-1005009943157236",
+    "ali-1005013497000294"
+   ],
+   "files": [
+    "data/ig_drafts/car-0101-0.jpg",
+    "data/ig_drafts/car-0101-1.jpg",
+    "data/ig_drafts/car-0101-2.jpg",
+    "data/ig_drafts/car-0101-3.jpg",
+    "data/ig_drafts/car-0101-4.jpg"
+   ],
+   "caption": "קישור שותף, אם תקנו דרכו אקבל עמלה קטנה, בלי תוספת מחיר עבורכם 🙏\n3 הדילים הכי חמים השבוע 👇\n1) Baseus Bass EP10 NC ₪72 במקום ₪145\n2) QCY MeloBuds N60 HT19 ₪94 במקום ₪285\n3) Xiaomi Smart Camera C100 ₪120 במקום ₪268\nהחליקו לפרטים, קישורים בביו ובסטורי\nהמחירים נבדקו 01/01 ועשויים להשתנות.\n\n#דילים #אמזון #אליאקספרס #קניותאונליין #ישראל #מבצעים #טכנולוגיה",
+   "status": "pending",
+   "links": [
+    "https://s.click.aliexpress.com/e/_c2R7sAw0",
+    "https://s.click.aliexpress.com/e/_c3Uk72dm",
+    "https://s.click.aliexpress.com/e/_c4VUXdiM"
+   ],
+   "names": [
+    "Baseus Bass EP10 NC",
+    "QCY MeloBuds N60 HT19",
+    "Xiaomi Smart Camera C100"
+   ],
+   "theme": "best",
+   "prices": {
+    "ali-1005010579452804": 21.79,
+    "ali-1005009943157236": 28.29,
+    "ali-1005013497000294": 36.26
+   }
   }
  },
  "feed": [
