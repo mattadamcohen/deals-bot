@@ -1893,6 +1893,13 @@ def share_buttons(link):
     ]})
 
 
+def ticket_no(state, uid):
+    """Personal giveaway number = order of registration (Matt, Dec 31: everyone gets a number, the draw names a number)."""
+    ent = state.get("giveaway_entries", {})
+    order = sorted(ent, key=lambda u: ent[u].get("at", ""))
+    return order.index(str(uid)) + 1 if str(uid) in ent else 0
+
+
 def entries_of(state, uid, check=False):
     joined = (state.get("giveaway_refs", {}).get(str(uid)) or {}).get("joined", [])
     if check:
@@ -1969,15 +1976,16 @@ def giveaway_start(state, m):
     draw = g["draw"]
     link = ref_link(state, user.get("id"))
     n = entries_of(state, user.get("id"))
-    tg("sendMessage", chat_id=chat, disable_web_page_preview="true",
+    tg("sendMessage", chat_id=chat, disable_web_page_preview="true", parse_mode="HTML",
        reply_markup=share_buttons(link) if link else None, text=(
-        f"✅ {'אתם בהגרלה!' if new else 'אתם כבר רשומים להגרלה 👍'} יש לכם {n} {'כרטיס' if n == 1 else 'כרטיסים'}.\n\n"
+        f"✅ {'אתם בהגרלה!' if new else 'אתם כבר רשומים להגרלה 👍'}\n🎟️ המספר האישי שלכם בהגרלה: <b>#{ticket_no(state, user.get('id'))}</b>\n"
+        f"יש לכם {n} {'כרטיס' if n == 1 else 'כרטיסים'}.\n\n"
         f"🚀 רוצים להגדיל את הסיכוי? הזמינו חברים!\n"
         f"כל חבר שמצטרף לערוץ דרך הקישור האישי שלכם = עוד כרטיס, עד 10 חברים (11 כרטיסים).\n\n"
         f"👇 הקישור האישי שלכם (או פשוט לחצו על הכפתורים לשיתוף):\n{link}\n\n"
         f"🎁 הפרס: {g.get('prize_he', 'גיפט קארד של $50 לאמזון')}\n"
         + (f"🗓️ ההגרלה כשנגיע ל-{g['goal']} חברים בערוץ (ולכל המאוחר ב-{draw[8:10]}.{draw[5:7]}). רק חברים שעדיין בערוץ בזמן ההגרלה נספרים.\n"
-           if g.get("goal") else f"🗓️ ההגרלה ב-{draw[8:10]}/{draw[5:7]} בצהריים. רק חברים שעדיין בערוץ בזמן ההגרלה נספרים.\n") +
+           if g.get("goal") else f"🗓️ ההגרלה ב-{draw[8:10]}/{draw[5:7]} ב-{g.get('draw_hour', 12)}:00. רק חברים שעדיין בערוץ בזמן ההגרלה נספרים.\n") +
         f"📊 לבדוק כמה כרטיסים יש לכם: שלחו כאן \"סטטוס\""))
 
 
@@ -2057,10 +2065,11 @@ def giveaway_reminder(state, test=False):
         if r["sid"] in done or (not test and r.get("at", "9") > now().isoformat()):
             continue
         me = tg("getMe").get("result", {}).get("username", "")
-        kb = json.dumps({"inline_keyboard": [[{"text": "🎁 להשתתף", "url": f"https://t.me/{me}?start=giveaway"}]]})
+        kb = json.dumps({"inline_keyboard": [[{"text": r.get("button_he", "🎁 להשתתף"), "url": f"https://t.me/{me}?start=giveaway"}]]})
         n = channel_count()
+        ent_n = len(state.get("giveaway_entries", {}))
         reg = f"https://t.me/{me}?start=giveaway"
-        text = "\n".join(l.replace("{n}", str(n)).replace("{left}", str(max(0, g["goal"] - n))).replace("{reg}", reg)
+        text = "\n".join(l.replace("{n}", str(n)).replace("{left}", str(max(0, g["goal"] - n))).replace("{reg}", reg).replace("{entries}", str(ent_n))
                          for l in r["text_he"])
         chat = str(CONFIG.get("owner_chat_id")) if test else TG_CHAT
         res = tg("sendMessage", chat_id=chat, parse_mode="HTML", reply_markup=kb, disable_web_page_preview="true", text=text)
@@ -2114,7 +2123,8 @@ def giveaway_draw(state):
     ent = state.get("giveaway_entries", {})
     if g.get("needs_approval") and not state.get("giveaway_approved"):
         # Matt confirms before anything is drawn (Dec 9)
-        if not state.get("giveaway_approval_asked"):
+        draw_utc = datetime.fromisoformat(f"{g['draw']}T{g.get('draw_hour', 12):02d}:00:00").replace(tzinfo=ZoneInfo("Asia/Jerusalem")).astimezone(timezone.utc).isoformat()
+        if not state.get("giveaway_approval_asked") or state["giveaway_approval_asked"] < draw_utc:
             state["giveaway_approval_asked"] = now().isoformat()
             tickets = sum(entries_of(state, u) for u in ent)
             tg_owner(f"🎯 {'הגענו ל-' + str(subs) + ' חברים!' if goal_hit else 'הגיע מועד ההגרלה.'} "
@@ -2140,7 +2150,7 @@ def giveaway_draw(state):
             head = (f"🎉 <b>הגענו ל-{g['goal']}! תודה לכולכם</b> 🙏" if g.get("goal") and channel_count() >= g["goal"]
                     else "🎉 <b>יש לנו זוכה!</b>")
             tg("sendMessage", chat_id=TG_CHAT, parse_mode="HTML", text=(
-                f"{head}\n\nהזוכה ב-{esc(prize)} הוא/היא… {tag}! 🏆\n"
+                f"{head}\n\n🎟️ המספר הזוכה: <b>#{ticket_no(state, uid)}</b>\nהזוכה ב-{esc(prize)} הוא/היא… {tag}! 🏆\n"
                 f"השתתפו {len(ent)} חברי ערוץ. תודה לכולם, והגרלות נוספות בדרך 😉\n\n"
                 f"לזוכה: שלחו לבוט הודעה תוך 72 שעות כדי לקבל את הפרס."))
             r = tg("sendMessage", chat_id=uid, text=g.get("winner_dm_he", "🎉 זכית בהגרלה! שלח/י כאן הודעה ונחזור אליך עם הפרס."))
