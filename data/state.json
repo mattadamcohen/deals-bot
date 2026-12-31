@@ -3733,6 +3733,10 @@
   "2026-12-31": {
    "joined": 34,
    "left": 5
+  },
+  "2027-01-01": {
+   "joined": 1,
+   "left": 0
   }
  },
  "next_category": 12,
@@ -7552,7 +7556,7 @@
  "text_posts_done": [
   "amz-wintersale-1231"
  ],
- "tg_offset": 260137485,
+ "tg_offset": 260137486,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
