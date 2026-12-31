@@ -500,6 +500,12 @@ def to_hebrew(text):
     return f"{out} {names}"
 
 
+def plain_shoes(text):
+    """Shoe terms translators get wrong ("dress shoes" -> "נעלי שמלה")."""
+    text = re.sub(r"\bdress (?=(?:shoes?|sneakers?|oxfords?|loafers?|boots?)\b)", "elegant ", text, flags=re.I)
+    return re.sub(r"\bslip-?ins?\b(?!\s+(?:shoes?|sneakers?))", "slip-on shoes", text, flags=re.I)
+
+
 def translate_he(text):
     """Machine-translate a short English string to Hebrew. Retries, then a second service (Dec 28: titles went out in
     English when Google answered with an empty page). If all fail, returns the original and marks it in _he_failed."""
@@ -510,7 +516,7 @@ def translate_he(text):
     for wait, translate in ((0, _translate_google), (0, _translate_google_dict), (0, _translate_google_m), (3, _translate_google), (0, _translate_mymemory)):
         time.sleep(wait)
         try:
-            out = translate(text)
+            out = translate(plain_shoes(text))
         except Exception as e:
             log(f"  (translation failed, {translate.__name__}: {str(e)[:80]})")
             continue
@@ -526,7 +532,7 @@ GENDER_WORDS = re.compile(r"^(men'?s|women'?s|womens|mens|unisex|kids'?|boys'?|g
 GENERIC_WORDS = re.compile(r"^(running|walking|training|trail|road|casual|dress|athletic|sports?|shoes?|sneakers?|boots?|sandals?|slippers?|"
                            r"quilted|lined|relaxed|regular|slim|straight|loose|fit|solid|stretch|stretchy|graphic|crew|crewneck|neck|v-neck|round|leather|suede|denim|knit|wool|"
                            r"winter|summer|rain|snow|packable|down|warm|soft|comfort|comfortable|breathable|premium|new|original|genuine|"
-                           r"loafers?|oxfords?|slip-?ons?|clogs?|jackets?|coats?|puffer|parka|vest|hoodie|pullover|sweatshirt|sweater|"
+                           r"loafers?|oxfords?|derby|slip-?(?:ons?|ins?)|clogs?|jackets?|coats?|puffer|parka|vest|hoodie|pullover|sweatshirt|sweater|"
                            r"fleece|t-?shirts?|tees?|shirts?|polo|jeans|pants|shorts|leggings|joggers|socks|underwear|boxers?|briefs|"
                            r"bra|watch|watches|backpack|bags?|crossbody|tote|satchel|purse|shoulder|novelty|wallet|hat|cap|beanie|gloves|sunglasses|zip|full-?zip|quarter-?zip|"
                            r"hooded|long|short|sleeve|classic|cotton|lightweight|waterproof|insulated|cross|court|low|high|mid|top|"
@@ -561,6 +567,10 @@ def brand_split(title):
                 w = words[i].strip(",")
                 if w.isdigit() and i + 1 < len(words) and re.match(r"(?:mm|cm|ml|oz|inch|inches|in|pcs|pieces|count|pack|ct|qt|quart|w|gb|tb)\b", words[i + 1], re.I):
                     break  # a size or quantity ("18 mm"), not a model
+                nxt = words[i + 1].strip(",") if i + 1 < len(words) else ""
+                if re.fullmatch(r"high|low|mid|solid", w, re.I) and nxt[:1].isupper() and not GENERIC_WORDS.match(nxt):
+                    model.append(w); i += 1  # part of a model name ("High Range", "Solid Cate"), not "High Top"
+                    continue
                 if GENERIC_WORDS.match(w) or not (w[:1].isupper() or any(ch.isdigit() for ch in w)) or w.endswith(","):
                     if w.endswith(",") and not GENERIC_WORDS.match(w) and (w[:1].isupper() or any(ch.isdigit() for ch in w)):
                         model.append(w); i += 1
