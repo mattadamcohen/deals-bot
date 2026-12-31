@@ -2071,7 +2071,7 @@ def giveaway_reminder(state, test=False):
 
 
 def text_posts(state, test=""):
-    """Config "text_posts": [{sid, at (UTC ISO), until, text_he: [lines], button: [label, url]}], each posted once (Matt, Dec 31).
+    """Config "text_posts": [{sid, at (UTC ISO), until, text_he: [lines], button: [label, url], image: repo path}], each posted once (Matt, Dec 31).
     test = a sid: send that one to Matt only."""
     done = state.setdefault("text_posts_done", [])
     for p in CONFIG.get("text_posts", []):
@@ -2081,8 +2081,19 @@ def text_posts(state, test=""):
         elif DRY_RUN or p["sid"] in done or not p["at"] <= now().isoformat() <= p.get("until", "9"):
             continue
         kb = {"reply_markup": json.dumps({"inline_keyboard": [[{"text": p["button"][0], "url": p["button"][1]}]]})} if p.get("button") else {}
-        res = tg("sendMessage", chat_id=str(CONFIG.get("owner_chat_id")) if test else TG_CHAT, parse_mode="HTML",
-                 disable_web_page_preview="true", text="\n".join(RLM + l if l else "" for l in p["text_he"]), **kb)
+        chat, text, res = str(CONFIG.get("owner_chat_id")) if test else TG_CHAT, "\n".join(RLM + l if l else "" for l in p["text_he"]), {}
+        if p.get("image"):  # picture in the repo, text as its caption
+            try:
+                with open(p["image"], "rb") as f:
+                    res = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendPhoto", files={"photo": f}, timeout=60,
+                                        data={"chat_id": chat, "parse_mode": "HTML", "caption": text, **kb}).json()
+            except OSError as e:  # missing file or no connection. A timeout may still have gone out, so don't send twice
+                log(f"  (text post image failed: {e})")
+                if isinstance(e, requests.exceptions.ReadTimeout):
+                    done.append(p["sid"])
+                    return
+        if not res.get("ok"):
+            res = tg("sendMessage", chat_id=chat, parse_mode="HTML", disable_web_page_preview="true", text=text, **kb)
         log(f"Text post {p['sid']}{' (test to Matt)' if test else ''}: {str(res)[:160]}")
         if res.get("ok") and not test:
             done.append(p["sid"])
