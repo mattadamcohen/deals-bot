@@ -2073,7 +2073,16 @@ def giveaway_reminder(state, test=False):
         text = "\n".join(l.replace("{n}", str(n)).replace("{left}", str(max(0, g["goal"] - n))).replace("{reg}", reg).replace("{entries}", str(ent_n))
                          for l in r["text_he"])
         chat = str(CONFIG.get("owner_chat_id")) if test else TG_CHAT
-        res = tg("sendMessage", chat_id=chat, parse_mode="HTML", reply_markup=kb, disable_web_page_preview="true", text=text)
+        if r.get("image") and (ROOT / r["image"]).exists():
+            try:
+                with open(ROOT / r["image"], "rb") as fh:
+                    res = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendPhoto", timeout=60,
+                                        data={"chat_id": chat, "caption": text, "parse_mode": "HTML", "reply_markup": kb},
+                                        files={"photo": fh}).json()
+            except Exception as e:
+                res = {"error": str(e)}
+        else:
+            res = tg("sendMessage", chat_id=chat, parse_mode="HTML", reply_markup=kb, disable_web_page_preview="true", text=text)
         log(f"Giveaway reminder {r['sid']}{' (test to Matt)' if test else ''}: {str(res)[:120]}")
         if res.get("ok") and not test:
             done.append(r["sid"])
