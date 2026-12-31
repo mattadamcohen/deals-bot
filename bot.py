@@ -443,7 +443,64 @@ def _translate_google_m(text):
     return out if re.search("[א-ת]", out) else ""
 
 
+# Brands that are also ordinary words: kept in English only when the title starts with them
+AMBIGUOUS_BRANDS = {"gap", "polo", "boss", "reef", "keen", "diesel", "vans", "champion", "tile", "shark", "lee", "apple", "guess", "nimble",
+                    "stanley", "ninja", "bali", "the drop", "tommy", "jordan", "native union", "echo", "ring", "anchor", "lodge", "dash", "hurley",
+                    "brooks", "converse", "columbia", "nautica", "orient", "lucky brand", "kodiak", "timex", "oral-b", "bose"} - {"converse", "nautica", "timex", "oral-b", "bose"}
+
+
+def brand_names():
+    if not hasattr(brand_names, "v"):
+        brand_names.v = sorted({*CONFIG.get("brands", []), *CONFIG.get("clothing_brands", []), *CONFIG.get("title_brands", [])}, key=len, reverse=True)
+        brand_names.rx = re.compile(r"(?<![\w-])(?:" + "|".join(re.escape(b).replace("'", "['’]") for b in brand_names.v) + r")(?![\w-])", re.I)
+    return brand_names.v
+
+
+def mask_brands(text):
+    """Swap every brand name for a token the translators leave alone: (masked text, [names as written])."""
+    brand_names()
+    found = []
+
+    def sub(m):
+        w = m.group(0)
+        if (w.islower() and w.lower() != "adidas") or (w.lower() in AMBIGUOUS_BRANDS and m.start() > 0):
+            return w
+        found.append(w)
+        return f"QX{len(found)}Z"
+    return brand_names.rx.sub(sub, text), found
+
+
 def to_hebrew(text):
+    """Translate to Hebrew with brand names left in English, wherever they are in the text (Matt, Dec 31: "Cole Haan",
+    never "קול האן"). If a translator loses a token, the brand is taken out first and added at the end."""
+    if not text:
+        return text
+    masked, found = mask_brands(text)
+    if not found:
+        return translate_he(text)
+    out = translate_he(masked)
+    if masked in _he_failed:
+        _he_failed.discard(masked)
+        _he_failed.add(text)
+        return text
+    _he_failed.discard(text)
+    if all(len(re.findall(rf"QX{i}Z", out, re.I)) == 1 for i in range(1, len(found) + 1)):
+        for i, b in enumerate(found, 1):
+            out = re.sub(rf"QX{i}Z", lambda m, b=b: b, out, flags=re.I)
+        return out
+    rest = re.sub(r"\s{2,}", " ", re.sub(r"QX\d+Z(?:['’]s)?", " ", masked)).strip(" ,-|")
+    names = " ".join(dict.fromkeys(found))
+    if not rest:
+        return names
+    out = translate_he(rest)
+    if rest in _he_failed:
+        _he_failed.discard(rest)
+        _he_failed.add(text)
+        return text
+    return f"{out} {names}"
+
+
+def translate_he(text):
     """Machine-translate a short English string to Hebrew. Retries, then a second service (Dec 28: titles went out in
     English when Google answered with an empty page). If all fail, returns the original and marks it in _he_failed."""
     if not text:
@@ -467,6 +524,8 @@ def to_hebrew(text):
 
 GENDER_WORDS = re.compile(r"^(men'?s|women'?s|womens|mens|unisex|kids'?|boys'?|girls'?|toddler|big|little|adult|youth|baby)$", re.I)
 GENERIC_WORDS = re.compile(r"^(running|walking|training|trail|road|casual|dress|athletic|sports?|shoes?|sneakers?|boots?|sandals?|slippers?|"
+                           r"quilted|lined|relaxed|regular|slim|straight|loose|fit|solid|stretch|stretchy|graphic|crew|crewneck|neck|v-neck|round|leather|suede|denim|knit|wool|"
+                           r"winter|summer|rain|snow|packable|down|warm|soft|comfort|comfortable|breathable|premium|new|original|genuine|"
                            r"loafers?|oxfords?|slip-?ons?|clogs?|jackets?|coats?|puffer|parka|vest|hoodie|pullover|sweatshirt|sweater|"
                            r"fleece|t-?shirts?|tees?|shirts?|polo|jeans|pants|shorts|leggings|joggers|socks|underwear|boxers?|briefs|"
                            r"bra|watch|watches|backpack|bags?|crossbody|tote|satchel|purse|shoulder|novelty|wallet|hat|cap|beanie|gloves|sunglasses|zip|full-?zip|quarter-?zip|"
@@ -474,13 +533,21 @@ GENERIC_WORDS = re.compile(r"^(running|walking|training|trail|road|casual|dress|
                            r"pack|\d+-?pack|set|and|with|for|the|a|in)$", re.I)
 
 
+NOT_BRANDS = {"WOMEN", "WOMENS", "WOMEN'S", "MENS", "MEN'S", "KIDS", "BOYS", "GIRLS", "MINI", "WIRELESS", "PACK", "SOLAR", "UPGRADED", "PORTABLE",
+              "ELECTRIC", "MAGNETIC", "CHRISTMAS", "WATERPROOF", "HDMI", "USB-C", "iPhone", "iPad", "AirPods", "AirTag", "MagSafe", "WiFi", "LARGE", "SMALL"}
+
+
 def brand_split(title):
     """(brand, model, rest) when the title starts with a known brand, else None (Matt, Dec 30: brand stays in English).
     model = the product-line words right after the brand (e.g. 'Charged Assert 11'), kept in English too."""
-    names = sorted({*CONFIG.get("brands", []), *CONFIG.get("clothing_brands", [])}, key=len, reverse=True)
+    names = brand_names()
     t = title.strip()
+    first = t.split(" ")[0]  # unknown brand written like a name (OLEVS, LovinPet): Amazon titles open with the brand
+    if not brand_names.rx.match(t) and re.fullmatch(r"[A-Za-z][A-Za-z&'’.-]*®?", first) and first not in NOT_BRANDS and len(first) > 3 \
+            and (first.isupper() or re.search(r"[a-z][A-Z]", first)):
+        names = [first]
     for b in names:
-        if re.match(rf"{re.escape(b)}\b", t, re.I):
+        if re.match(re.escape(b).replace("'", "['’]") + r"(?![\w-])", t, re.I):
             brand = t[:len(b)]
             if brand.islower() and b != brand.lower():
                 brand = b
@@ -700,12 +767,12 @@ def caption(item, category):
     elif item.get("store") == "ksp":
         title_he = short(title)
     else:
-        title_he = (he_title if item.get("store") == "amazon" else to_hebrew)(short(title))
+        title_he = (he_title if item.get("store") in (None, "", "amazon") else to_hebrew)(short(title))
     item["title_he"] = title_he
     if CONFIG.get("caption_style") == "short":
         name, rest = split_title(title)
         heb = (lambda t: t) if item.get("store") == "ksp" else to_hebrew
-        nheb = he_title if item.get("store") == "amazon" else heb
+        nheb = he_title if item.get("store") in (None, "", "amazon") else heb
         name_he = title_he.split(":")[0] + ": " + heb(short(name, 70)) if item.get("style_of") else nheb(short(name, 70))
         desc_he = heb(short(item.get("desc_he") or rest, 110)) if (item.get("desc_he") or rest) else ""
         if item.get("title_he_fixed"):
@@ -2404,7 +2471,7 @@ def send_group(state, g, found, test=False, edit=None):
             rest = (name_en[:m.start()] + " " + name_en[m.end():]).strip(" ,-'’s")
             name_he = f"{name_en[m.start():m.end()]} {to_hebrew(rest)}".strip() if rest else name_en[m.start():m.end()]
         else:
-            name_he = to_hebrew(name_en)
+            name_he = he_title(name_en)
         lines.append(f"{R}{GROUP_NUMS[n - 1]} <b>{esc(name_he)}</b>")
         p = f"{R}💰 <b>{esc(shekels(info['price']).replace('~', ''))}</b>"
         if info.get("was"):
@@ -3125,7 +3192,7 @@ def campaign_remember(c, it, info, ids):
     try:
         img = info.get("image") or (info.get("gallery") or [""])[0]
         title = info.get("title") or ""
-        name_he = it.get("name_he") or c.get("name_he") or to_hebrew(short(title))
+        name_he = it.get("name_he") or c.get("name_he") or he_title(short(title))
         remember_post({"asin": it.get("asin") or c.get("asin"), "title": title, "title_he": name_he,
                        "price": info.get("price", ""), "was": info.get("was", ""), "discount": info.get("discount", ""),
                        "rating": info.get("rating", ""), "reviews": info.get("reviews", ""), "source": "campaign",
@@ -3822,7 +3889,7 @@ def main():
         for asin in filter(None, (arg("backfill", "") or "").split(",")):
             info = amz.product(asin.strip())
             item = {"asin": asin.strip(), "rank": 0, **{k: v for k, v in info.items() if v}}
-            item["title_he"] = to_hebrew(short(item.get("title", "")))
+            item["title_he"] = he_title(short(item.get("title", "")))
             if not item.get("discount") and discount_pct(info):
                 item["discount"] = f"{discount_pct(info)}%"
             remember_post(item, {"slug": "", "en": arg("backfill-category", ""), "he": arg("backfill-category-he", "")})
