@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T14:07:01.790360+00:00",
+ "generated_at": "2026-12-31T16:33:55.508279+00:00",
  "telegram": {
-  "subscribers": 908,
+  "subscribers": 916,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -125,10 +125,10 @@
    },
    {
     "date": "2026-12-31",
-    "subs": 908
+    "subs": 916
    }
   ],
-  "giveaway_entries": 15,
+  "giveaway_entries": 17,
   "entries_by_day": [
    [
     "2026-12-09",
@@ -152,18 +152,18 @@
    ],
    [
     "2026-12-31",
-    3
+    5
    ]
   ],
   "entries_via": {
-   "bot": 15
+   "bot": 17
   },
-  "referral_links": 22,
+  "referral_links": 24,
   "referral_joins": 0,
   "winner_chosen": false
  },
  "posts": {
-  "total": 1689,
+  "total": 1697,
   "by_day": [
    [
     "2026-11-14",
@@ -315,11 +315,11 @@
    ],
    [
     "2026-12-21",
-    46
+    45
    ],
    [
     "2026-12-22",
-    46
+    45
    ],
    [
     "2026-12-23",
@@ -347,7 +347,7 @@
    ],
    [
     "2026-12-29",
-    45
+    44
    ],
    [
     "2026-12-30",
@@ -355,20 +355,20 @@
    ],
    [
     "2026-12-31",
-    39
+    50
    ]
   ],
   "by_store": {
-   "amazon": 821,
-   "aliexpress": 828,
+   "amazon": 828,
+   "aliexpress": 829,
    "ksp": 40
   },
   "by_theme": {
-   "fashion": 360,
-   "tech": 355,
-   "other": 303,
+   "fashion": 363,
+   "tech": 356,
+   "other": 306,
    "home": 230,
-   "kids": 195,
+   "kids": 196,
    "kitchen": 108,
    "car": 49,
    "sport": 47,
@@ -378,19 +378,19 @@
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 299,
+  "followers": 300,
   "posts": 191
  },
  "aliexpress": {
-  "items": 167,
-  "sales": 1537.69,
-  "commission": 92.38,
+  "items": 168,
+  "sales": 1559.44,
+  "commission": 93.9,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 62,
    "Invalid": 2,
-   "Payment Completed": 105
+   "Payment Completed": 106
   },
   "by_day": [
    [
@@ -581,9 +581,9 @@
    ],
    [
     "2026-12-31",
-    5,
-    22.55,
-    1.64
+    6,
+    44.3,
+    3.16
    ]
   ],
   "orders": [
@@ -1734,6 +1734,13 @@
     "sale": 2.53,
     "commission": 0.17,
     "title": "Touch Control Dimmable USB LED Filament Frosted Clear Glass "
+   },
+   {
+    "date": "2026-12-31",
+    "status": "Payment Completed",
+    "sale": 21.75,
+    "commission": 1.52,
+    "title": "Spring and Autumn Low-Top Men's Fashionable Casual Sneakers"
    },
    {
     "date": "2026-12-31",
