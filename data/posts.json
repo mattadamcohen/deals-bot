@@ -1,36 +1,5 @@
 [
  {
-  "asin": "B0CGK8PZT9",
-  "title": "New Balance Women's Fresh Foam X 1440 V1 Running Shoes",
-  "title_he": "Fresh Foam X 1440",
-  "price": "$74.95",
-  "was": "$89.99",
-  "discount": "17%",
-  "rating": "4.1",
-  "reviews": "1,078",
-  "rank": 0,
-  "source": "group",
-  "message_id": 3763,
-  "image": "https://m.media-amazon.com/images/I/51QBXSi7t2L._AC_SL1000_.jpg",
-  "variant": "",
-  "store": "amazon",
-  "link": "https://www.amazon.com/dp/B0CGK8PZT9?tag=israelideals-20",
-  "sold": "",
-  "album_ids": [
-   3762,
-   3763
-  ],
-  "coupon": "",
-  "video": "",
-  "ships_il": "",
-  "ship_free": "",
-  "site_image": "",
-  "category_slug": "group",
-  "category_en": "New Balance",
-  "category_he": "נעלי ריצה של New Balance לנשים",
-  "posted_at": "2026-12-31T06:31:50.795724+00:00"
- },
- {
   "asin": "B0FPPCFNKW",
   "title": "U.S. POLO ASSN. Women's Crew Neck Sweaters – Raglan, Cable Knit & Striped",
   "title_he": "סוודרים עם צווארון עגול לנשים - רגלאן, סריג כבלים ופסים U.S. POLO ASSN.",
@@ -1182,5 +1151,36 @@
   "category_en": "Our pick",
   "category_he": "הבחירה שלנו",
   "posted_at": "2026-12-31T15:17:48.048051+00:00"
+ },
+ {
+  "asin": "B003LD26SM",
+  "title": "Invicta Speedway Edelstahl Herren Quarzuhrwerk - 39mm",
+  "title_he": "Invicta Speedway Edelstahl Herren Quarzuhrwerk - 39 מ\"מ",
+  "price": "$60.73",
+  "was": "",
+  "discount": "",
+  "rating": "4.6",
+  "reviews": "822",
+  "rank": 0,
+  "source": "pick",
+  "message_id": 3813,
+  "image": "https://m.media-amazon.com/images/I/71fCZ+07wnL._AC_SL1500_.jpg",
+  "variant": 135,
+  "store": "",
+  "link": "",
+  "sold": "",
+  "album_ids": [
+   3813,
+   3814
+  ],
+  "coupon": "",
+  "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/v2/0a5245a5-89a7-544f-837f-6c3d3776cf2c/ShortForm-Generic-480p-16-9-1409173089793-rpcbe5.mp4",
+  "ships_il": "",
+  "ship_free": "",
+  "site_image": "",
+  "category_slug": "pick",
+  "category_en": "Our pick",
+  "category_he": "הבחירה שלנו",
+  "posted_at": "2026-12-31T15:31:11.521001+00:00"
  }
 ]
