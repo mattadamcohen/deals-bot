@@ -520,6 +520,7 @@ def translate_he(text):
         except Exception as e:
             log(f"  (translation failed, {translate.__name__}: {str(e)[:80]})")
             continue
+        out = re.sub("[\u0591-\u05bd\u05bf-\u05c7]", "", out or "")  # no vowel points
         if out:
             _he_cache[text] = out
             _he_failed.discard(text)
