@@ -373,10 +373,11 @@
    "ali-1005007299966762"
   ],
   "2026-12-31": [
-   "ali-1005013221749099"
+   "ali-1005013221749099",
+   "ali-1005013479947620"
   ]
  },
- "last_story": "2026-12-31T08:07:03.989244+02:00",
+ "last_story": "2026-12-31T09:46:52.756306+02:00",
  "story_nums": {
   "2026-12-27": [
    "ali-1005013497000294",
@@ -414,7 +415,8 @@
    "ali-1005007299966762"
   ],
   "2026-12-31": [
-   "ali-1005013221749099"
+   "ali-1005013221749099",
+   "ali-1005013479947620"
   ]
  },
  "manual_stories": {
@@ -434,7 +436,9 @@
    "ali-1005008660420186",
    "ali-1005009916209766"
   ],
-  "2026-12-31": []
+  "2026-12-31": [
+   "ali-1005013479947620"
+  ]
  },
  "links": {
   "ali-1005013497000294": "https://s.click.aliexpress.com/e/_c3nuKRs4",
@@ -463,6 +467,7 @@
   "ali-1005010043912904": "https://s.click.aliexpress.com/e/_c4cie4fO",
   "ali-1005008094289372": "https://s.click.aliexpress.com/e/_c4akrHn2",
   "ali-1005007299966762": "https://s.click.aliexpress.com/e/_c3i9TJQY",
-  "ali-1005013221749099": "https://s.click.aliexpress.com/e/_c4Eq1coo"
+  "ali-1005013221749099": "https://s.click.aliexpress.com/e/_c4Eq1coo",
+  "ali-1005013479947620": "https://s.click.aliexpress.com/e/_c334te7A"
  }
 }
