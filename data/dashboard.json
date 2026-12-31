@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T04:34:49.031341+00:00",
+ "generated_at": "2026-12-31T07:01:54.152431+00:00",
  "telegram": {
   "subscribers": 893,
   "subs_history": [
@@ -159,7 +159,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1653,
+  "total": 1658,
   "by_day": [
    [
     "2026-11-14",
@@ -263,7 +263,7 @@
    ],
    [
     "2026-12-09",
-    30
+    29
    ],
    [
     "2026-12-10",
@@ -283,7 +283,7 @@
    ],
    [
     "2026-12-14",
-    48
+    47
    ],
    [
     "2026-12-15",
@@ -348,18 +348,22 @@
    [
     "2026-12-30",
     64
+   ],
+   [
+    "2026-12-31",
+    7
    ]
   ],
   "by_store": {
-   "amazon": 795,
-   "aliexpress": 818,
+   "amazon": 799,
+   "aliexpress": 819,
    "ksp": 40
   },
   "by_theme": {
-   "fashion": 352,
-   "tech": 350,
-   "other": 293,
-   "home": 227,
+   "fashion": 353,
+   "tech": 351,
+   "other": 295,
+   "home": 228,
    "kids": 188,
    "kitchen": 107,
    "car": 48,
@@ -380,9 +384,9 @@
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 59,
+   "Buyer Confirmed Receipt": 62,
    "Invalid": 2,
-   "Payment Completed": 103
+   "Payment Completed": 100
   },
   "by_day": [
    [
@@ -1108,27 +1112,27 @@
    {
     "date": "2026-12-14",
     "status": "Payment Completed",
-    "sale": 22.65,
-    "commission": 0.22,
-    "title": "Simpson Cartoon Plush Slippers Men's Home Winter Warm Thicke"
-   },
-   {
-    "date": "2026-12-14",
-    "status": "Payment Completed",
     "sale": 2.43,
     "commission": 0.17,
     "title": "Avenged Sevenfold Fashion Rock Band Alloy Round Keychain Har"
    },
    {
     "date": "2026-12-14",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 22.65,
+    "commission": 0.22,
+    "title": "Simpson Cartoon Plush Slippers Men's Home Winter Warm Thicke"
+   },
+   {
+    "date": "2026-12-14",
+    "status": "Buyer Confirmed Receipt",
     "sale": 10.45,
     "commission": 0.73,
     "title": "Custom Dog Collar Dog Durable Nylon Dog Collars Free Engrave"
    },
    {
     "date": "2026-12-14",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 4.59,
     "commission": 0.32,
     "title": "Armor Phone Case for Samsung Galaxy S26 Ultra S25 FE S24 S22"
