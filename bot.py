@@ -559,6 +559,8 @@ def brand_split(title):
                 pre.append(words[i]); i += 1
             while i < len(words) and len(model) < 5:
                 w = words[i].strip(",")
+                if w.isdigit() and i + 1 < len(words) and re.match(r"(?:mm|cm|ml|oz|inch|inches|in|pcs|pieces|count|pack|ct|qt|quart|w|gb|tb)\b", words[i + 1], re.I):
+                    break  # a size or quantity ("18 mm"), not a model
                 if GENERIC_WORDS.match(w) or not (w[:1].isupper() or any(ch.isdigit() for ch in w)) or w.endswith(","):
                     if w.endswith(",") and not GENERIC_WORDS.match(w) and (w[:1].isupper() or any(ch.isdigit() for ch in w)):
                         model.append(w); i += 1
