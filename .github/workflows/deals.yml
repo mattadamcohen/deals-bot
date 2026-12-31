@@ -150,7 +150,10 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
           ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
-        run: python tools/ig_plan.py tick
+        run: |
+          # reel drafts need ffmpeg (no longer on the runner image, Dec 31); install only in the evening draft window
+          if ! which ffmpeg >/dev/null && [ "$(TZ=Asia/Jerusalem date +%H)" -ge 19 ]; then sudo apt-get update -q && sudo apt-get install -y -q ffmpeg; fi
+          python tools/ig_plan.py tick
 
       - name: WhatsApp channel (forward-ready deals to Matt)
         if: ${{ !inputs.dry_run && !inputs.test_telegram && !inputs.backfill }}
