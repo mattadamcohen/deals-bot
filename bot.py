@@ -2070,6 +2070,26 @@ def giveaway_reminder(state, test=False):
         return
 
 
+def text_posts(state, test=""):
+    """Config "text_posts": [{sid, at (UTC ISO), until, text_he: [lines], button: [label, url]}], each posted once (Matt, Dec 31).
+    test = a sid: send that one to Matt only."""
+    done = state.setdefault("text_posts_done", [])
+    for p in CONFIG.get("text_posts", []):
+        if test:
+            if p["sid"] != test:
+                continue
+        elif DRY_RUN or p["sid"] in done or not p["at"] <= now().isoformat() <= p.get("until", "9"):
+            continue
+        kb = {"reply_markup": json.dumps({"inline_keyboard": [[{"text": p["button"][0], "url": p["button"][1]}]]})} if p.get("button") else {}
+        res = tg("sendMessage", chat_id=str(CONFIG.get("owner_chat_id")) if test else TG_CHAT, parse_mode="HTML",
+                 disable_web_page_preview="true", text="\n".join(RLM + l if l else "" for l in p["text_he"]), **kb)
+        log(f"Text post {p['sid']}{' (test to Matt)' if test else ''}: {str(res)[:160]}")
+        if res.get("ok") and not test:
+            done.append(p["sid"])
+            save_state(state)
+        return
+
+
 def giveaway_draw(state):
     """On draw day (from 12:00), pick a random entrant who is still in the channel and announce."""
     g = giveaway_cfg()
@@ -3387,6 +3407,11 @@ def main():
     if arg("store") == "gwreminder-test":
         giveaway_reminder(state, test=True)
         return
+    if arg("store") == "textpost-test":  # KEYWORD = sid: preview a text post to Matt
+        text_posts(state, test=arg("keyword") or "")
+        return
+    if not arg("store") and not arg("category") and not OWNER_TEST:
+        text_posts(state)
     giveaway_reminder(state)
     giveaway_draw(state)
     if arg("store") == "manual-reply":
