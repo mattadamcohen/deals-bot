@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T12:52:19.474707+00:00",
+ "generated_at": "2026-12-31T13:09:14.344089+00:00",
  "telegram": {
-  "subscribers": 896,
+  "subscribers": 899,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -125,7 +125,7 @@
    },
    {
     "date": "2026-12-31",
-    "subs": 896
+    "subs": 899
    }
   ],
   "giveaway_entries": 13,
@@ -163,7 +163,7 @@
   "winner_chosen": false
  },
  "posts": {
-  "total": 1684,
+  "total": 1686,
   "by_day": [
    [
     "2026-11-14",
@@ -355,20 +355,20 @@
    ],
    [
     "2026-12-31",
-    34
+    36
    ]
   ],
   "by_store": {
-   "amazon": 818,
+   "amazon": 820,
    "aliexpress": 826,
    "ksp": 40
   },
   "by_theme": {
-   "fashion": 359,
+   "fashion": 360,
    "tech": 354,
    "other": 303,
    "home": 229,
-   "kids": 193,
+   "kids": 194,
    "kitchen": 108,
    "car": 49,
    "sport": 47,
@@ -382,15 +382,15 @@
   "posts": 191
  },
  "aliexpress": {
-  "items": 162,
-  "sales": 1515.14,
-  "commission": 90.74,
+  "items": 167,
+  "sales": 1537.69,
+  "commission": 92.38,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 62,
    "Invalid": 2,
-   "Payment Completed": 100
+   "Payment Completed": 105
   },
   "by_day": [
    [
@@ -578,6 +578,12 @@
     1,
     2.53,
     0.17
+   ],
+   [
+    "2026-12-31",
+    5,
+    22.55,
+    1.64
    ]
   ],
   "orders": [
@@ -1728,6 +1734,41 @@
     "sale": 2.53,
     "commission": 0.17,
     "title": "Touch Control Dimmable USB LED Filament Frosted Clear Glass "
+   },
+   {
+    "date": "2026-12-31",
+    "status": "Payment Completed",
+    "sale": 4.0,
+    "commission": 0.36,
+    "title": "Baseus USB Type C To USB C Cable For iPhone 18 17 100W/5A PD"
+   },
+   {
+    "date": "2026-12-31",
+    "status": "Payment Completed",
+    "sale": 3.22,
+    "commission": 0.22,
+    "title": "Universal EV Charging Rain Cover Waterproof Anti‑Dust Charge"
+   },
+   {
+    "date": "2026-12-31",
+    "status": "Payment Completed",
+    "sale": 2.45,
+    "commission": 0.17,
+    "title": "4PCS Matte Finish 230V 40W G9 Oven Light High Tempe Resistan"
+   },
+   {
+    "date": "2026-12-31",
+    "status": "Payment Completed",
+    "sale": 3.98,
+    "commission": 0.27,
+    "title": "MOBIDEA Waterproof Electric Car Charger Rain Cover Dustproof"
+   },
+   {
+    "date": "2026-12-31",
+    "status": "Payment Completed",
+    "sale": 8.9,
+    "commission": 0.62,
+    "title": "1/2M Door Draft Stopper Door Sweep for Bottom of Door Weathe"
    }
   ]
  },
