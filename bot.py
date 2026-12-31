@@ -588,6 +588,10 @@ def he_title(text):
     if not sp or not sp[2]:
         return to_hebrew(text)
     brand, model, rest = sp
+    if brand.lower() not in {b.lower() for b in CONFIG.get("clothing_brands", [])}:
+        # Outside fashion the words after the brand describe the product ("Logitech Lift Vertical Ergonomic Wireless Mouse"),
+        # so only the brand stays in English and the rest is translated (Dec 31).
+        return to_hebrew(text) if mask_brands(text)[1] else f"{to_hebrew((model + ' ' + rest).strip())} {brand}".strip()
     return f"{to_hebrew(rest)} {brand}{(' ' + model) if model else ''}".strip()
 
 
