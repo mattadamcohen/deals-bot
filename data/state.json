@@ -342,7 +342,7 @@
   "cc-vol": []
  },
  "day_counts": {
-  "2026-12-31": 25
+  "2026-12-31": 26
  },
  "families": {
   "9124131717": "2026-12-07T12:31:07.096785+00:00",
@@ -673,6 +673,7 @@
   "B0HL2396L9": "2026-12-18T05:17:26.400231+00:00",
   "B0HL8PWZJ6": "2026-12-19T19:31:12.462361+00:00",
   "B0HLDWB1PR": "2026-12-14T08:16:31.634060+00:00",
+  "B0HLDZPMR3": "2026-12-31T14:46:23.134939+00:00",
   "B0HLKFXY24": "2026-12-03T07:15:54.675617+00:00",
   "B0HM4DJDM1": "2026-12-29T06:16:07.209674+00:00",
   "B0HMCQKSNP": "2026-12-14T20:47:21.034617+00:00",
@@ -1700,6 +1701,7 @@
   "worx v electrical screwdriver": "2026-12-04T14:47:09.880105+00:00",
   "wrangler authentics regular fit": "2026-12-29T13:16:16.383167+00:00",
   "wrangler authentics stretch jacket": "2026-12-31T12:16:45.119472+00:00",
+  "wrangler classic pocket relaxed": "2026-12-31T14:46:23.134943+00:00",
   "wrangler comfort flex waist": "2026-12-03T15:31:44.675690+00:00",
   "wrangler corduroy trucker jacket": "2026-12-13T10:48:34.946422+00:00",
   "wrangler cowboy cut active": "2026-12-29T10:04:08.380425+00:00",
@@ -1757,95 +1759,95 @@
  },
  "focus_done": [
   "focus-men-s-brand-fashion-2026-12-16-18",
+  "focus-men-s-brand-fashion-2026-12-17-18",
+  "focus-men-s-brand-fashion-2026-12-17-21",
   "focus-men-s-brand-fashion-2026-12-17-11",
   "focus-men-s-brand-fashion-2026-12-17-12",
-  "focus-men-s-brand-fashion-2026-12-17-21",
-  "focus-men-s-brand-fashion-2026-12-17-18",
-  "focus-men-s-brand-fashion-2026-12-18-21",
   "focus-men-s-brand-fashion-2026-12-18-11",
-  "focus-men-s-brand-fashion-2026-12-18-12",
   "focus-men-s-brand-fashion-2026-12-18-18",
+  "focus-men-s-brand-fashion-2026-12-18-12",
+  "focus-men-s-brand-fashion-2026-12-18-21",
   "focus-men-s-brand-fashion-2026-12-19-12",
+  "focus-men-s-brand-fashion-2026-12-19-18",
   "focus-men-s-brand-fashion-2026-12-19-21",
   "focus-men-s-brand-fashion-2026-12-19-11",
-  "focus-men-s-brand-fashion-2026-12-19-18",
-  "focus-men-s-brand-fashion-2026-12-20-12",
-  "focus-men-s-brand-fashion-2026-12-20-11",
   "focus-men-s-brand-fashion-2026-12-20-21",
+  "focus-men-s-brand-fashion-2026-12-20-11",
+  "focus-men-s-brand-fashion-2026-12-20-12",
   "focus-men-s-brand-fashion-2026-12-20-18",
-  "focus-men-s-brand-fashion-2026-12-21-18",
-  "focus-men-s-brand-fashion-2026-12-21-21",
   "focus-men-s-brand-fashion-2026-12-21-11",
   "focus-men-s-brand-fashion-2026-12-21-12",
+  "focus-men-s-brand-fashion-2026-12-21-21",
+  "focus-men-s-brand-fashion-2026-12-21-18",
   "focus-men-s-brand-fashion-2026-12-22-12",
-  "focus-men-s-brand-fashion-2026-12-22-11",
   "focus-men-s-brand-fashion-2026-12-22-18",
   "focus-men-s-brand-fashion-2026-12-22-21",
+  "focus-men-s-brand-fashion-2026-12-22-11",
   "focus-men-s-brand-fashion-2026-12-23-21",
   "focus-men-s-brand-fashion-2026-12-23-18",
-  "focus-men-s-brand-fashion-2026-12-23-11",
   "focus-men-s-brand-fashion-2026-12-23-12",
+  "focus-men-s-brand-fashion-2026-12-23-11",
+  "focus-men-s-brand-fashion-2026-12-24-12",
   "focus-men-s-brand-fashion-2026-12-24-18",
   "focus-men-s-brand-fashion-2026-12-24-11",
-  "focus-men-s-brand-fashion-2026-12-24-12",
   "focus-men-s-brand-fashion-2026-12-24-21",
-  "focus-men-s-brand-fashion-2026-12-25-12",
-  "focus-men-s-brand-fashion-2026-12-25-11",
   "focus-men-s-brand-fashion-2026-12-25-18",
   "focus-men-s-brand-fashion-2026-12-25-21",
+  "focus-men-s-brand-fashion-2026-12-25-12",
+  "focus-men-s-brand-fashion-2026-12-25-11",
   "focus-men-s-brand-fashion-2026-12-26-12",
   "focus-men-s-brand-fashion-2026-12-26-11",
   "focus-men-s-brand-fashion-2026-12-26-18",
   "focus-men-s-brand-fashion-2026-12-26-21",
-  "focus-men-s-brand-fashion-2026-12-27-12",
-  "focus-men-s-brand-fashion-2026-12-27-18",
-  "focus-men-s-brand-fashion-2026-12-27-11",
   "focus-men-s-brand-fashion-2026-12-27-21",
+  "focus-men-s-brand-fashion-2026-12-27-12",
+  "focus-men-s-brand-fashion-2026-12-27-11",
+  "focus-men-s-brand-fashion-2026-12-27-18",
   "focus-men-s-brand-fashion-2026-12-28-12",
-  "focus-men-s-brand-fashion-2026-12-28-18",
   "focus-men-s-brand-fashion-2026-12-28-11",
+  "focus-men-s-brand-fashion-2026-12-28-18",
   "focus-men-s-brand-fashion-2026-12-28-21",
-  "focus-men-s-brand-fashion-2026-12-29-12",
   "focus-men-s-brand-fashion-2026-12-29-18",
   "focus-men-s-brand-fashion-2026-12-29-11",
   "focus-men-s-brand-fashion-2026-12-29-21",
-  "focus-men-s-brand-shoes-2026-12-30-12",
-  "focus-kitchen-and-home-2026-12-30-21",
-  "focus-women-s-brand-shoes-2026-12-30-9",
-  "focus-brand-fashion-2026-12-30-15",
-  "focus-2026-12-30-11",
-  "focus-brand-fashion-2026-12-30-18",
-  "focus-brand-tech-2026-12-30-10",
-  "focus-men-s-brand-fashion-2026-12-30-11",
-  "focus-women-s-brand-shoes-2026-12-30-20",
-  "focus-brand-fashion-2026-12-30-13",
-  "focus-women-s-brand-shoes-2026-12-30-14",
+  "focus-men-s-brand-fashion-2026-12-29-12",
+  "focus-men-s-brand-shoes-2026-12-30-17",
   "coupon-deal-2026-12-30-14",
-  "focus-men-s-brand-fashion-2026-12-30-18",
+  "focus-brand-fashion-2026-12-30-13",
+  "focus-men-s-brand-fashion-2026-12-30-11",
+  "focus-2026-12-30-11",
+  "focus-men-s-brand-shoes-2026-12-30-12",
+  "focus-brand-fashion-2026-12-30-11",
   "focus-2026-12-30-19",
-  "focus-kitchen-and-home-2026-12-30-11",
+  "focus-kitchen-and-home-2026-12-30-16",
+  "focus-brand-fashion-2026-12-30-8",
+  "focus-women-s-brand-shoes-2026-12-30-20",
+  "focus-brand-fashion-2026-12-30-18",
   "focus-men-s-brand-shoes-2026-12-30-21",
+  "focus-brand-fashion-2026-12-30-15",
+  "focus-brand-fashion-2026-12-30-22",
+  "focus-kitchen-and-home-2026-12-30-21",
+  "focus-men-s-brand-fashion-2026-12-30-18",
+  "focus-women-s-brand-shoes-2026-12-30-9",
+  "focus-brand-tech-2026-12-30-10",
   "focus-brand-tech-2026-12-30-15",
   "focus-brand-tech-2026-12-30-20",
-  "focus-men-s-brand-shoes-2026-12-30-17",
-  "focus-brand-fashion-2026-12-30-8",
-  "focus-brand-fashion-2026-12-30-22",
-  "focus-brand-fashion-2026-12-30-11",
-  "focus-kitchen-and-home-2026-12-30-16",
-  "focus-brand-fashion-2026-12-31-8",
-  "focus-brand-tech-2026-12-31-15",
-  "focus-women-s-brand-shoes-2026-12-31-14",
+  "focus-kitchen-and-home-2026-12-30-11",
+  "focus-women-s-brand-shoes-2026-12-30-14",
   "focus-women-s-brand-shoes-2026-12-31-9",
-  "focus-kitchen-and-home-2026-12-31-11",
+  "focus-brand-fashion-2026-12-31-8",
+  "focus-men-s-brand-fashion-2026-12-31-11",
+  "focus-brand-fashion-2026-12-31-11",
+  "focus-women-s-brand-shoes-2026-12-31-14",
+  "focus-brand-tech-2026-12-31-10",
   "focus-men-s-brand-shoes-2026-12-31-12",
   "focus-brand-fashion-2026-12-31-13",
-  "focus-2026-12-31-11",
-  "focus-brand-tech-2026-12-31-10",
-  "focus-brand-fashion-2026-12-31-15",
-  "focus-kitchen-and-home-2026-12-31-16",
-  "focus-brand-fashion-2026-12-31-11",
   "coupon-deal-2026-12-31-14",
-  "focus-men-s-brand-fashion-2026-12-31-11"
+  "focus-brand-tech-2026-12-31-15",
+  "focus-kitchen-and-home-2026-12-31-11",
+  "focus-2026-12-31-11",
+  "focus-kitchen-and-home-2026-12-31-16",
+  "focus-brand-fashion-2026-12-31-15"
  ],
  "giveaway_approval_asked": "2026-12-31T10:01:03.175367+00:00",
  "giveaway_dec1_archive": {
@@ -2579,6 +2581,12 @@
    "username": "Adomole",
    "via": "bot"
   },
+  "461578082": {
+   "at": "2026-12-31T14:45:50.030363+00:00",
+   "name": "SP8080",
+   "username": "sp8080",
+   "via": "bot"
+  },
   "6673586863": {
    "at": "2026-12-11T01:15:42.937399+00:00",
    "name": "\u05d7\u05e0\u05d4",
@@ -2646,7 +2654,7 @@
    "via": "bot"
   }
  },
- "giveaway_last_count": 908,
+ "giveaway_last_count": 909,
  "giveaway_last_milestone": 450,
  "giveaway_launch_msg": 2078,
  "giveaway_link_owner": {
@@ -2667,6 +2675,7 @@
   "https://t.me/+dlp8ho0hlLk0ZGNk": "8942957999",
   "https://t.me/+g5yrj3BSuhNkZTY0": "7289059091",
   "https://t.me/+ii7zlrsn54s1YTE0": "7301855848",
+  "https://t.me/+ioc8DPUjziw1ZGY8": "461578082",
   "https://t.me/+lhDvl7qJfZszMDU0": "94392096",
   "https://t.me/+mBR32AN2k6NkNmM0": "1214398747",
   "https://t.me/+sE9ljVO-fQE5NmE0": "592787776",
@@ -2701,6 +2710,10 @@
   "379984178": {
    "joined": [],
    "link": "https://t.me/+vs6HNv5Ibi5iZjU0"
+  },
+  "461578082": {
+   "joined": [],
+   "link": "https://t.me/+ioc8DPUjziw1ZGY8"
   },
   "5513519488": {
    "joined": [],
@@ -3486,7 +3499,9 @@
   "6450834044",
   "6067092630",
   "94392096",
-  "562917988"
+  "562917988",
+  "8671827915",
+  "9143761049"
  ],
  "group_idx": 1,
  "group_sent": {
@@ -3507,7 +3522,7 @@
  "last_group_at": "2026-12-31T10:19:06.428328+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2026-12-31T12:45:07.899278+00:00",
- "last_post_at": "2026-12-31T14:32:47.569679+00:00",
+ "last_post_at": "2026-12-31T14:46:23.134711+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3643,8 +3658,8 @@
    "left": 6
   },
   "2026-12-31": {
-   "joined": 18,
-   "left": 2
+   "joined": 20,
+   "left": 3
   }
  },
  "next_category": 12,
@@ -5159,14 +5174,6 @@
   },
   {
    "focus": true,
-   "id": "Brand fashion",
-   "over_cap_ok": true,
-   "sid": "focus-brand-fashion-2026-12-31-15",
-   "store": "amazon_focus",
-   "url": "focus"
-  },
-  {
-   "focus": true,
    "id": "Brand tech",
    "over_cap_ok": true,
    "sid": "focus-brand-tech-2026-12-31-15",
@@ -5229,6 +5236,7 @@
   "B00SMJOERG": "2026-12-10T12:31:21.530696+00:00",
   "B00STAYV6C": "2026-11-25T05:04:43.256629+00:00",
   "B00VBP8QPO": "2026-11-18T18:03:45.902851+00:00",
+  "B00XKXVDC8": "2026-12-31T14:46:23.051704+00:00",
   "B00XOXFOWO": "2026-12-01T11:01:51.749918+00:00",
   "B00YXO5U40": "2026-11-22T08:15:43.862275+00:00",
   "B012OV0QM4": "2026-12-31T12:16:45.065257+00:00",
@@ -6902,10 +6910,10 @@
  "proven_day": "2026-12-31",
  "proven_reset": "2026-12-25a",
  "recent_categories": [
-  "pick",
   "aliexpress/aroma diffuser",
   "pick",
-  "aliexpress/smart watch"
+  "aliexpress/smart watch",
+  "pick"
  ],
  "recent_groups": [
   "toys-and-games",
@@ -6916,17 +6924,16 @@
   "pc"
  ],
  "recent_themes": [
-  "home",
   "other",
   "fashion",
   "other",
   "tech",
   "home",
   "kids",
-  "tech"
+  "tech",
+  "other"
  ],
  "recent_titles": [
-  "Schylling NeeDoh SplootSplat -The Splat that Sploots - Sensory Toy to Squish, Squeeze, and Pull - Color May Vary (1 Per Pack)",
   "1.5L Hand Pump Pressure Sprayer for car washing and gardening",
   "Flying Ball Boomerang Flyorb Magic With LED Lights Drone Hover Ball Fly Nova Orb Flying Spinner Fidget Toys Children Gift",
   "Greater Goods Digital Food Scale for Kitchen & Baking, 22lb High Capacity",
@@ -6937,7 +6944,8 @@
   "15W Wireless Charger with Quicksand Painting Night Lamp Table Top Decoration Fast Charging Station for iphone 16 Pro Max Charger",
   "Solar Powered Rotation Helicopter Solar Aromatherapy Car Air Freshener Alloy+ABS Wooden Fragrance Auto Aroma Diffuser",
   "Large Turquoise Backgammon Set for Adults - Classic Board Game for 2 Players Adults and Kids - Premium 15 Inch Backgammon Board with 32 Playing Pieces in Quality PU Leather Case",
-  "LAXASFIT New Men's Smart Watch Bluetooth Talk 2.01 inch HD Screen LED Outdoor Flashlight Heart Rate Monitor Sports Smartwatch"
+  "LAXASFIT New Men's Smart Watch Bluetooth Talk 2.01 inch HD Screen LED Outdoor Flashlight Heart Rate Monitor Sports Smartwatch",
+  "Wrangler Men's Classic 5-Pocket Relaxed Fit Cotton Jean"
  ],
  "scheduled_picks_done": [
   "pick-1121-coffee",
@@ -7464,9 +7472,9 @@
   "shot-1121-7",
   "shot-1121-8"
  ],
- "since_ali": 0,
+ "since_ali": 1,
  "text_posts_done": [],
- "tg_offset": 260137459,
+ "tg_offset": 260137465,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
