@@ -3093,7 +3093,8 @@ def post_due(state):
         # Matt, Dec 8: busy evening, post every ~`gap_minutes` (an average: the trigger fires every 15 min)
         gap = boost.get("gap_minutes", 19)
         t0 = datetime.fromisoformat(boost["from"])
-        n = sum(1 for p in load_json(ROOT / "data" / "posts.json", []) if (p.get("posted_at") or "") >= boost["from"])
+        n = len({p.get("message_id") or p.get("posted_at") for p in load_json(ROOT / "data" / "posts.json", [])
+                 if (p.get("posted_at") or "") >= boost["from"]})  # an album counts once (Jan 1)
         last = state.get("last_post_at")
         since = (now() - datetime.fromisoformat(last)).total_seconds() / 60 if last else 1e9
         expected = (now() - t0).total_seconds() / 60 / gap
