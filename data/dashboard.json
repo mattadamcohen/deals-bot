@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:19:41.413047+00:00",
+ "generated_at": "2027-01-01T11:06:05.774392+00:00",
  "telegram": {
   "subscribers": 924,
   "subs_history": [
@@ -167,7 +167,7 @@
   "winner_chosen": true
  },
  "posts": {
-  "total": 1722,
+  "total": 1731,
   "by_day": [
    [
     "2026-11-14",
@@ -207,7 +207,7 @@
    ],
    [
     "2026-11-23",
-    38
+    37
    ],
    [
     "2026-11-24",
@@ -303,7 +303,7 @@
    ],
    [
     "2026-12-17",
-    43
+    41
    ],
    [
     "2026-12-18",
@@ -355,7 +355,7 @@
    ],
    [
     "2026-12-30",
-    64
+    63
    ],
    [
     "2026-12-31",
@@ -363,20 +363,20 @@
    ],
    [
     "2027-01-01",
-    10
+    23
    ]
   ],
   "by_store": {
-   "aliexpress": 840,
-   "amazon": 842,
+   "amazon": 850,
+   "aliexpress": 841,
    "ksp": 40
   },
   "by_theme": {
-   "fashion": 369,
+   "fashion": 373,
    "tech": 361,
-   "other": 310,
-   "home": 231,
-   "kids": 198,
+   "other": 311,
+   "home": 234,
+   "kids": 199,
    "kitchen": 111,
    "car": 49,
    "sport": 48,
@@ -396,9 +396,9 @@
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 64,
+   "Buyer Confirmed Receipt": 70,
    "Invalid": 2,
-   "Payment Completed": 113
+   "Payment Completed": 107
   },
   "by_day": [
    [
@@ -1046,30 +1046,9 @@
    {
     "date": "2026-12-13",
     "status": "Payment Completed",
-    "sale": 39.26,
-    "commission": 2.74,
-    "title": "Zigbee/Wifi Noise Sensor Sound dB Level Measuring Detector D"
-   },
-   {
-    "date": "2026-12-13",
-    "status": "Payment Completed",
     "sale": 4.28,
     "commission": 0.04,
     "title": "Thermal Printer Papers 57mm Color Papers for Camera Instant "
-   },
-   {
-    "date": "2026-12-13",
-    "status": "Payment Completed",
-    "sale": 25.92,
-    "commission": 1.81,
-    "title": "Titanium Watch Bands for Apple Watch Ultra 3/2/1 49mm Series"
-   },
-   {
-    "date": "2026-12-13",
-    "status": "Payment Completed",
-    "sale": 3.56,
-    "commission": 0.03,
-    "title": "For Apple Watch Ultra 4 3 2 1 49mm Easy To Install Tempered "
    },
    {
     "date": "2026-12-13",
@@ -1095,6 +1074,27 @@
    {
     "date": "2026-12-13",
     "status": "Buyer Confirmed Receipt",
+    "sale": 39.26,
+    "commission": 2.74,
+    "title": "Zigbee/Wifi Noise Sensor Sound dB Level Measuring Detector D"
+   },
+   {
+    "date": "2026-12-13",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 25.92,
+    "commission": 1.81,
+    "title": "Titanium Watch Bands for Apple Watch Ultra 3/2/1 49mm Series"
+   },
+   {
+    "date": "2026-12-13",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 3.56,
+    "commission": 0.03,
+    "title": "For Apple Watch Ultra 4 3 2 1 49mm Easy To Install Tempered "
+   },
+   {
+    "date": "2026-12-13",
+    "status": "Buyer Confirmed Receipt",
     "sale": 5.4,
     "commission": 0.37,
     "title": "200/10pcs Long Disposable Shoe Covers Waterproof Non Slip Ra"
@@ -1109,30 +1109,30 @@
    {
     "date": "2026-12-14",
     "status": "Payment Completed",
+    "sale": 2.43,
+    "commission": 0.17,
+    "title": "Avenged Sevenfold Fashion Rock Band Alloy Round Keychain Har"
+   },
+   {
+    "date": "2026-12-14",
+    "status": "Buyer Confirmed Receipt",
     "sale": 3.11,
     "commission": 0.03,
     "title": "Portable Baby Stroller Basket Newborn Stroller Hanging Baske"
    },
    {
     "date": "2026-12-14",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 3.41,
     "commission": 0.23,
     "title": "Baby Stroller Hook Fashion PU Leather Adjustable Pram Hook C"
    },
    {
     "date": "2026-12-14",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 12.7,
     "commission": 0.88,
     "title": "Dimmable 220V COB LED Strip Adhesive Tape LED Ribbon 288LEDs"
-   },
-   {
-    "date": "2026-12-14",
-    "status": "Payment Completed",
-    "sale": 2.43,
-    "commission": 0.17,
-    "title": "Avenged Sevenfold Fashion Rock Band Alloy Round Keychain Har"
    },
    {
     "date": "2026-12-14",
