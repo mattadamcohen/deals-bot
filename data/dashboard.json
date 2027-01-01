@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T20:37:55.982038+00:00",
+ "generated_at": "2027-01-01T05:08:41.275336+00:00",
  "telegram": {
-  "subscribers": 918,
+  "subscribers": 924,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -126,6 +126,10 @@
    {
     "date": "2026-12-31",
     "subs": 918
+   },
+   {
+    "date": "2027-01-01",
+    "subs": 924
    }
   ],
   "giveaway_entries": 17,
@@ -295,7 +299,7 @@
    ],
    [
     "2026-12-16",
-    45
+    44
    ],
    [
     "2026-12-17",
@@ -355,7 +359,7 @@
    ],
    [
     "2026-12-31",
-    70
+    71
    ]
   ],
   "by_store": {
@@ -378,7 +382,7 @@
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 302,
+  "followers": 303,
   "posts": 192
  },
  "aliexpress": {
@@ -388,9 +392,9 @@
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 62,
+   "Buyer Confirmed Receipt": 64,
    "Invalid": 2,
-   "Payment Completed": 114
+   "Payment Completed": 112
   },
   "by_day": [
    [
@@ -1297,13 +1301,6 @@
    {
     "date": "2026-12-20",
     "status": "Payment Completed",
-    "sale": 1.44,
-    "commission": 0.1,
-    "title": "Solar Car Toy for Kids Mini DIY Assembled Energy Powered Car"
-   },
-   {
-    "date": "2026-12-20",
-    "status": "Payment Completed",
     "sale": 3.91,
     "commission": 0.27,
     "title": "Wooden Air Suspension Ball DIY Science Experiment Kit Kids H"
@@ -1311,15 +1308,22 @@
    {
     "date": "2026-12-20",
     "status": "Payment Completed",
-    "sale": 2.61,
-    "commission": 0.18,
+    "sale": 2.26,
+    "commission": 0.15,
     "title": "Science Experiment Toy Early Learning Toy Technology Small P"
    },
    {
     "date": "2026-12-20",
-    "status": "Payment Completed",
-    "sale": 2.26,
-    "commission": 0.15,
+    "status": "Buyer Confirmed Receipt",
+    "sale": 1.44,
+    "commission": 0.1,
+    "title": "Solar Car Toy for Kids Mini DIY Assembled Energy Powered Car"
+   },
+   {
+    "date": "2026-12-20",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 2.61,
+    "commission": 0.18,
     "title": "Science Experiment Toy Early Learning Toy Technology Small P"
    },
    {
