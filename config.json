@@ -9933,7 +9933,16 @@
   "send": false,
   "text": "היי! 🙏 רק כדי להבהיר, זה בוט חיפוש ולא צ׳אט AI, אז התשובות לא תמיד מגיעות מיד.\nאנחנו כל הזמן מחפשים את הדילים הכי שווים שנשלחים לישראל, ובודקים שיש משלוח חינם, מחירים אמיתיים ודירוגים טובים.\nאפשר כמובן לחפש לבד, אנחנו פשוט מנסים לחסוך לך את הזמן 😊\nכל הדילים של Columbia מרוכזים כאן באתר שלנו: https://israelideals.com/b/columbia/"
  },
- "boosts": [],
+ "boosts": [
+  {
+   "from": "2027-01-01T17:25:00+00:00",
+   "until": "2027-01-01T21:00:00+00:00",
+   "gap_minutes": 11,
+   "min_since": 8,
+   "kick": true,
+   "note": "Matt Jan 1: Friday night, ~10 extra posts till 23:00 (extra runs from boost-kick.yml)"
+  }
+ ],
  "campaigns": [
   {
    "sid": "cc-tqd",

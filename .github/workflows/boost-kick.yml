@@ -1,0 +1,26 @@
+name: Boost kick
+# Extra deals-bot runs between the cron-job.org triggers, only while a config "boosts" window with "kick": true is on (Matt, Jan 1).
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+jobs:
+  kick:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, sparse-checkout: config.json }
+      - id: on
+        run: |
+          python3 -c "
+          import json,datetime
+          n=datetime.datetime.now(datetime.timezone.utc).isoformat()
+          c=json.load(open('config.json'))
+          print('on=' + ('1' if any(b.get('kick') and b['from']<=n<b['until'] for b in c.get('boosts') or []) else '0'))" >> $GITHUB_OUTPUT
+      - if: steps.on.outputs.on == '1'
+        run: gh workflow run deals.yml --ref main -R ${{ github.repository }}
+        env:
+          GH_TOKEN: ${{ github.token }}
