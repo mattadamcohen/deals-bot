@@ -53,6 +53,7 @@
   "camp-B0H1H5F1WQ": "2026-12-23T09:01:25.071340+00:00",
   "camp-B0H4GM6BHM": "2026-12-21T18:01:33.874363+00:00",
   "camp-B0HMC6VCR2": "2026-12-21T13:01:20.619997+00:00",
+  "camp-aquaelegante": "2027-01-01T18:01:15.941345+00:00",
   "camp-auraglow": "2027-01-01T16:02:11.520062+00:00",
   "camp-hansleep": "2026-12-22T19:07:48.061549+00:00",
   "camp-insplore": "2027-01-01T17:06:19.580385+00:00",
@@ -207,7 +208,9 @@
    "2026-12-21-15"
   ],
   "camp-B0HP6SJLQG": [],
-  "camp-aquaelegante": [],
+  "camp-aquaelegante": [
+   "2027-01-01-20"
+  ],
   "camp-aquaelegante-spaset": [],
   "camp-auraglow": [
    "2027-01-01-18"
@@ -3611,7 +3614,7 @@
  "last_group_at": "2027-01-01T17:33:58.454399+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2027-01-01T14:19:37.664032+00:00",
- "last_post_at": "2027-01-01T17:33:58.453780+00:00",
+ "last_post_at": "2027-01-01T18:01:15.941354+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
@@ -3755,7 +3758,7 @@
    "left": 5
   },
   "2027-01-01": {
-   "joined": 5,
+   "joined": 6,
    "left": 2
   }
  },
@@ -7600,7 +7603,7 @@
  "text_posts_done": [
   "amz-wintersale-1231"
  ],
- "tg_offset": 260137492,
+ "tg_offset": 260137493,
  "user_msgs": [
   {
    "at": "2026-12-19T05:15:47.916363+00:00",
