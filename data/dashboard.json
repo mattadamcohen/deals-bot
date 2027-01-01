@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-01T16:14:33.509445+00:00",
+ "generated_at": "2027-01-01T18:22:45.732048+00:00",
  "telegram": {
-  "subscribers": 923,
+  "subscribers": 928,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -129,7 +129,7 @@
    },
    {
     "date": "2027-01-01",
-    "subs": 923
+    "subs": 928
    }
   ],
   "giveaway_entries": 17,
@@ -167,7 +167,7 @@
   "winner_chosen": true
  },
  "posts": {
-  "total": 1748,
+  "total": 1755,
   "by_day": [
    [
     "2026-11-14",
@@ -275,7 +275,7 @@
    ],
    [
     "2026-12-10",
-    34
+    33
    ],
    [
     "2026-12-11",
@@ -351,11 +351,11 @@
    ],
    [
     "2026-12-29",
-    43
+    41
    ],
    [
     "2026-12-30",
-    62
+    57
    ],
    [
     "2026-12-31",
@@ -363,20 +363,20 @@
    ],
    [
     "2027-01-01",
-    42
+    57
    ]
   ],
   "by_store": {
-   "amazon": 864,
+   "amazon": 871,
    "aliexpress": 844,
    "ksp": 40
   },
   "by_theme": {
-   "fashion": 378,
+   "fashion": 381,
    "tech": 362,
-   "other": 315,
+   "other": 318,
    "home": 236,
-   "kids": 201,
+   "kids": 202,
    "kitchen": 111,
    "car": 50,
    "sport": 49,
@@ -396,9 +396,9 @@
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 71,
+   "Buyer Confirmed Receipt": 72,
    "Invalid": 2,
-   "Payment Completed": 106
+   "Payment Completed": 105
   },
   "by_day": [
    [
@@ -983,16 +983,16 @@
    {
     "date": "2026-12-08",
     "status": "Payment Completed",
-    "sale": 6.1,
-    "commission": 0.42,
-    "title": "Super Warm Winter Non-slip Floor Socks Women Men Snow Socks "
-   },
-   {
-    "date": "2026-12-08",
-    "status": "Payment Completed",
     "sale": 8.1,
     "commission": 0.56,
     "title": "1pc Curve Swerve Soccer Ball Magic Football Toy Great Gift P"
+   },
+   {
+    "date": "2026-12-08",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 6.1,
+    "commission": 0.42,
+    "title": "Super Warm Winter Non-slip Floor Socks Women Men Snow Socks "
    },
    {
     "date": "2026-12-11",
