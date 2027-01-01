@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T05:08:41.275336+00:00",
+ "generated_at": "2027-01-01T08:19:41.413047+00:00",
  "telegram": {
   "subscribers": 924,
   "subs_history": [
@@ -167,7 +167,7 @@
   "winner_chosen": true
  },
  "posts": {
-  "total": 1713,
+  "total": 1722,
   "by_day": [
    [
     "2026-11-14",
@@ -295,7 +295,7 @@
    ],
    [
     "2026-12-15",
-    53
+    52
    ],
    [
     "2026-12-16",
@@ -360,41 +360,45 @@
    [
     "2026-12-31",
     71
+   ],
+   [
+    "2027-01-01",
+    10
    ]
   ],
   "by_store": {
-   "amazon": 839,
-   "aliexpress": 834,
+   "aliexpress": 840,
+   "amazon": 842,
    "ksp": 40
   },
   "by_theme": {
-   "fashion": 368,
-   "tech": 359,
+   "fashion": 369,
+   "tech": 361,
    "other": 310,
-   "home": 230,
-   "kids": 197,
-   "kitchen": 108,
+   "home": 231,
+   "kids": 198,
+   "kitchen": 111,
    "car": 49,
    "sport": 48,
-   "beauty": 44
+   "beauty": 45
   },
   "ships_from_israel": 17,
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 303,
+  "followers": 304,
   "posts": 192
  },
  "aliexpress": {
-  "items": 176,
-  "sales": 1610.64,
-  "commission": 97.38,
+  "items": 177,
+  "sales": 1630.13,
+  "commission": 98.74,
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
    "Buyer Confirmed Receipt": 64,
    "Invalid": 2,
-   "Payment Completed": 112
+   "Payment Completed": 113
   },
   "by_day": [
    [
@@ -585,9 +589,9 @@
    ],
    [
     "2026-12-31",
-    14,
-    95.5,
-    6.64
+    15,
+    114.99,
+    8.0
    ]
   ],
   "orders": [
@@ -1738,6 +1742,13 @@
     "sale": 2.53,
     "commission": 0.17,
     "title": "Touch Control Dimmable USB LED Filament Frosted Clear Glass "
+   },
+   {
+    "date": "2026-12-31",
+    "status": "Payment Completed",
+    "sale": 19.49,
+    "commission": 1.36,
+    "title": "Spring and Autumn Low-Top Men's Fashionable Casual Sneakers"
    },
    {
     "date": "2026-12-31",
