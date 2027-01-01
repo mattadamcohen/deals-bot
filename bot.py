@@ -3107,6 +3107,9 @@ def post_due(state):
     if len(backlog) >= CONFIG.get("backlog_min", 4):  # Matt: go up to 45 a day while his picks are backed up (Dec 6)
         per_day = max(per_day, CONFIG.get("posts_per_day_backlog", 45))
         log(f"  {len(backlog)} of Matt's picks waiting: pacing at {per_day} posts a day")
+    day_cap = (CONFIG.get("day_posts") or {}).get(local.date().isoformat())  # Matt: a set number for one day (Jan 1: Saturday 28)
+    if day_cap:
+        per_day = day_cap
     today = local.date().isoformat()
     if state.get("day_counts", {}).get(today, 0) >= per_day:
         # Matt's own picks still go out after the daily cap (they were silently skipped before)
