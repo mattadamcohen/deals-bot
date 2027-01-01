@@ -3,9 +3,6 @@ name: Boost kick
 on:
   schedule:
     - cron: "7,22,37,52 * * * *"
-  workflow_run:  # GitHub schedules run late or not at all, so each finished deals run also queues the in-between run
-    workflows: ["Amazon deals bot"]
-    types: [completed]
   workflow_dispatch:
 permissions:
   actions: write

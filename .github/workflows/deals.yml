@@ -204,3 +204,16 @@ jobs:
           path: debug/
           if-no-files-found: ignore
           retention-days: 5
+
+      - name: Boost kick (extra run between the 15-minute triggers)
+        if: always() && github.event.inputs.store == ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          on=$(python3 -c "
+          import json,datetime
+          n=datetime.datetime.now(datetime.timezone.utc).isoformat()
+          c=json.load(open('config.json'))
+          print(1 if any(b.get('kick') and b['from']<=n<b['until'] for b in c.get('boosts') or []) else 0)")
+          m=$((10#$(date -u +%M) % 15)); s=$((10#$(date -u +%S)))
+          if [ "$on" = 1 ] && [ $m -lt 6 ]; then sleep $(( (7 - m) * 60 - s )); gh workflow run deals.yml --ref main -R ${{ github.repository }}; echo "kicked"; fi
