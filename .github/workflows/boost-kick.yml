@@ -3,6 +3,9 @@ name: Boost kick
 on:
   schedule:
     - cron: "7,22,37,52 * * * *"
+  workflow_run:  # GitHub schedules run late or not at all, so each finished deals run also queues the in-between run
+    workflows: ["Amazon deals bot"]
+    types: [completed]
   workflow_dispatch:
 permissions:
   actions: write
@@ -21,6 +24,15 @@ jobs:
           c=json.load(open('config.json'))
           print('on=' + ('1' if any(b.get('kick') and b['from']<=n<b['until'] for b in c.get('boosts') or []) else '0'))" >> $GITHUB_OUTPUT
       - if: steps.on.outputs.on == '1'
-        run: gh workflow run deals.yml --ref main -R ${{ github.repository }}
+        run: |
+          m=$((10#$(date -u +%M) % 15)); s=$((10#$(date -u +%S)))
+          if [ "${{ github.event_name }}" = "workflow_run" ]; then
+            [ $m -ge 7 ] && { echo "past the in-between mark"; exit 0; }
+            sleep $(( (7 - m) * 60 - s ))
+          fi
+          gh workflow run deals.yml --ref main -R ${{ github.repository }}
         env:
           GH_TOKEN: ${{ github.token }}
+concurrency:
+  group: boost-kick
+  cancel-in-progress: true
