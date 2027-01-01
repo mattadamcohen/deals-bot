@@ -2710,11 +2710,20 @@ def is_fashion_slot(x):
     return is_fashion_title(x.get("title"))
 
 
-def non_fashion_streak():
+def is_wear_title(t):
+    """Clothing proper (jeans, shirts, jackets...), not shoes, bags or underwear (Matt, Jan 1)."""
+    t = t or ""
+    if re.search(r"\b(shoes?|sneakers?|boots?|oxfords?|loafers?|sandals?|slippers?|heels|pumps|socks|underwear|trunks|boxers?|briefs)\b", t, re.I):
+        return False
+    return bool(re.search(CONFIG.get("wear_regex", r"$^"), t, re.I))
+
+
+def non_fashion_streak(test=None):
     """How many channel posts (an album counts once) went out since the last fashion one."""
+    test = test or is_fashion_title
     n, seen = 0, set()
     for p in reversed(load_json(ROOT / "data" / "posts.json", [])):
-        if is_fashion_title(p.get("title")):
+        if test(p.get("title")):
             return n
         if p.get("message_id") not in seen:
             seen.add(p.get("message_id"))
@@ -3839,6 +3848,19 @@ def main():
                 q.append(wear[0])
             pk = wear[0]
             log(f"  {dry} posts in a row without fashion: next is {pk.get('sid')}")
+        # Matt, Jan 1: shoes/underwear don't count here: real clothing (jeans, shirts, jackets) at least every N posts
+        wlimit = CONFIG.get("max_non_wear_streak", 0)
+        wdry = non_fashion_streak(is_wear_title)
+        if wlimit and wdry >= wlimit and not (pk and pk.get("sid", "").startswith("focus-fashion-fill")) and not (pk and mine(pk)) \
+                and not CONFIG.get("amazon_paused") and state.get("blocked_until", "") <= now().isoformat():
+            turn = CONFIG.get("wear_turn", ["Brand jeans", "Brand fashion", "Men's brand fashion"])
+            last = state.get("wear_fill")
+            name = turn[(turn.index(last) + 1) % len(turn) if last in turn else 0]
+            state["wear_fill"] = name
+            pk = {"store": "amazon_focus", "id": name, "url": "focus", "over_cap_ok": True, "focus": True,
+                  "sid": f"focus-wear-fill-{now().strftime('%Y-%m-%d-%H%M')}"}
+            q.append(pk)
+            log(f"  {wdry} posts in a row without clothing: next is {name}")
     if due and not targeted and not OWNER_TEST and state.get("pick_queue") and pk:
         try:
             found = pick_details(pk, amz_factory)

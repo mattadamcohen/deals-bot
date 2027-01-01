@@ -11787,5 +11787,7 @@
    ],
    "image": "assets/promo/amz_winter.jpg"
   }
- ]
+ ],
+ "max_non_wear_streak": 4,
+ "wear_regex": "\\b(jeans|denim|pants|trousers|chinos|joggers|shirts?|t-?shirts?|tees?|polos?|blouses?|tops?|hoodies?|sweatshirts?|sweaters?|cardigans?|pullovers?|jackets?|coats?|parkas?|vests?|fleece|dress(es)?|skirts?|leggings|shorts|flannel|henley|quarter[- ]zip)\\b"
 }
