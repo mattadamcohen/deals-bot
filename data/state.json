@@ -53,6 +53,7 @@
   "camp-B0H1H5F1WQ": "2026-12-23T09:01:25.071340+00:00",
   "camp-B0H4GM6BHM": "2026-12-21T18:01:33.874363+00:00",
   "camp-B0HMC6VCR2": "2026-12-21T13:01:20.619997+00:00",
+  "camp-auraglow": "2027-01-01T16:02:11.520062+00:00",
   "camp-hansleep": "2026-12-22T19:07:48.061549+00:00",
   "camp-insplore": "2026-12-29T17:01:45.881076+00:00",
   "camp-lovinpet": "2026-12-22T14:01:21.700510+00:00",
@@ -208,7 +209,9 @@
   "camp-B0HP6SJLQG": [],
   "camp-aquaelegante": [],
   "camp-aquaelegante-spaset": [],
-  "camp-auraglow": [],
+  "camp-auraglow": [
+   "2027-01-01-18"
+  ],
   "camp-gloryair": [],
   "camp-hansleep": [
    "2026-12-18-21",
@@ -3603,7 +3606,7 @@
  "last_group_at": "2027-01-01T10:34:06.019135+00:00",
  "last_group_day": "2026-12-07",
  "last_harvest_at": "2027-01-01T14:19:37.664032+00:00",
- "last_post_at": "2027-01-01T15:46:06.559016+00:00",
+ "last_post_at": "2027-01-01T16:02:11.520073+00:00",
  "manual_groups_done": [
   "mgroup-1207-watches",
   "mgroup-1212-disney-drinkware",
