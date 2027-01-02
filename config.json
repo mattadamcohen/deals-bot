@@ -8107,6 +8107,17 @@
    "sid": "pick-0101e-1005009834474145",
    "not_before": "2027-01-02T19:30:00+00:00",
    "at": "2027-01-02T19:30:00+00:00"
+  },
+  {
+   "store": "amazon",
+   "id": "B0DV5MW7NY",
+   "url": "https://link.amazon/B032dfZtC",
+   "require": [],
+   "alt": [],
+   "over_cap_ok": true,
+   "sid": "pick-0102-B0DV5MW7NY",
+   "not_before": "2027-01-03T13:40:00+00:00",
+   "at": "2027-01-03T13:40:00+00:00"
   }
  ],
  "giftbox_alternate": true,
@@ -9836,6 +9847,57 @@
    },
    "footer_he": "🚚 משלוח לארץ, עלות לפי האתר",
    "not_before": "2027-01-02T16:40:00+00:00"
+  },
+  {
+   "sid": "mgroup-0102-rainjackets",
+   "name": "מעילי גשם",
+   "emoji": "🌧️",
+   "title_he": "מעילי גשם לגברים",
+   "sub_he": "עמידים למים, קלים ועם קפוצ'ון. בחרו את שלכם:",
+   "asins": [
+    "B0B6D1Q93C",
+    "B08T5YDGXJ"
+   ],
+   "names_he": {
+    "B0B6D1Q93C": "Tommy Hilfiger מעיל קל עמיד למים עם קפוצ'ון",
+    "B08T5YDGXJ": "33,000ft מעיל גשם מתקפל עם קפוצ'ון"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2027-01-02T15:10:00+00:00"
+  },
+  {
+   "sid": "mgroup-0102-sneakers",
+   "name": "סניקרס לגברים",
+   "emoji": "👟",
+   "title_he": "סניקרס לגברים",
+   "sub_he": "נוחות ליום-יום ולספורט. בחרו את שלכם:",
+   "asins": [
+    "B0BZXLMM3H",
+    "B09ZK1LPS7"
+   ],
+   "names_he": {
+    "B0BZXLMM3H": "Under Armour Charged Surge 4 נעלי ריצה",
+    "B09ZK1LPS7": "Reebok Classic Nylon סניקרס קלאסיות"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2027-01-02T20:10:00+00:00"
+  },
+  {
+   "sid": "mgroup-0103-courtsneakers",
+   "name": "סניקרס לבנות",
+   "emoji": "👟",
+   "title_he": "סניקרס נקיות לגברים",
+   "sub_he": "סגנון קורט קלאסי שהולך עם הכל. בחרו את שלכם:",
+   "asins": [
+    "B0D1DQ6DV2",
+    "B0GH2J81SS"
+   ],
+   "names_he": {
+    "B0D1DQ6DV2": "Cole Haan Grand Crosscourt Winner",
+    "B0GH2J81SS": "PUMA Club II Era"
+   },
+   "footer_he": "🇮🇱 משלוח חינם",
+   "not_before": "2027-01-03T09:40:00+00:00"
   }
  ],
  "boost": {
