@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-02T07:14:01.774688+00:00",
+ "generated_at": "2027-01-02T11:14:17.989290+00:00",
  "telegram": {
-  "subscribers": 925,
+  "subscribers": 926,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -133,7 +133,7 @@
    },
    {
     "date": "2027-01-02",
-    "subs": 925
+    "subs": 926
    }
   ],
   "giveaway_entries": 17,
@@ -171,7 +171,7 @@
   "winner_chosen": true
  },
  "posts": {
-  "total": 1771,
+  "total": 1778,
   "by_day": [
    [
     "2026-11-14",
@@ -339,7 +339,7 @@
    ],
    [
     "2026-12-25",
-    23
+    22
    ],
    [
     "2026-12-26",
@@ -359,11 +359,11 @@
    ],
    [
     "2026-12-30",
-    53
+    50
    ],
    [
     "2026-12-31",
-    71
+    70
    ],
    [
     "2027-01-01",
@@ -371,30 +371,30 @@
    ],
    [
     "2027-01-02",
-    12
+    24
    ]
   ],
   "by_store": {
-   "amazon": 883,
-   "aliexpress": 848,
+   "amazon": 888,
+   "aliexpress": 850,
    "ksp": 40
   },
   "by_theme": {
-   "fashion": 385,
+   "fashion": 386,
    "tech": 364,
-   "other": 326,
-   "home": 236,
+   "other": 330,
+   "home": 237,
    "kids": 203,
    "kitchen": 111,
    "sport": 50,
    "car": 50,
-   "beauty": 46
+   "beauty": 47
   },
   "ships_from_israel": 17,
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 308,
+  "followers": 309,
   "posts": 193
  },
  "aliexpress": {
@@ -404,9 +404,9 @@
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 72,
+   "Buyer Confirmed Receipt": 73,
    "Invalid": 2,
-   "Payment Completed": 113
+   "Payment Completed": 112
   },
   "by_day": [
    [
@@ -1052,13 +1052,6 @@
    },
    {
     "date": "2026-12-13",
-    "status": "Payment Completed",
-    "sale": 19.4,
-    "commission": 1.35,
-    "title": "20A Smart EU Plug Matter WiFi Socket 16A Timer Outlet Suppor"
-   },
-   {
-    "date": "2026-12-13",
     "status": "Buyer Confirmed Receipt",
     "sale": 3.22,
     "commission": 0.22,
@@ -1077,6 +1070,13 @@
     "sale": 9.14,
     "commission": 0.64,
     "title": "7 Fins Replacement Parts Extractor Blade Assembly Fit for Nu"
+   },
+   {
+    "date": "2026-12-13",
+    "status": "Buyer Confirmed Receipt",
+    "sale": 19.4,
+    "commission": 1.35,
+    "title": "20A Smart EU Plug Matter WiFi Socket 16A Timer Outlet Suppor"
    },
    {
     "date": "2026-12-13",
