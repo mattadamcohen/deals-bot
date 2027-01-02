@@ -3119,6 +3119,8 @@ def post_due(state):
     if day_cap:
         per_day = day_cap
     today = local.date().isoformat()
+    if day_cap:  # day_counts missed campaign and pick posts: count the channel itself (Jan 2: 25 posted vs 16 counted)
+        state.setdefault("day_counts", {})[today] = max(state.get("day_counts", {}).get(today, 0), channel_posts_today())
     if state.get("day_counts", {}).get(today, 0) >= per_day:
         # Matt's own picks still go out after the daily cap (they were silently skipped before)
         nowi = now().isoformat()
@@ -3337,10 +3339,29 @@ def campaign_edit(state):
     log(f"campaign-edit {c['sid']} message {mid}: ok={res.get('ok')} {str(res)[:80] if not res.get('ok') else ''}\n{text}")
 
 
+def channel_posts_today():
+    """Posts in the channel today (Israel date), an album counted once: everything, campaigns and picks included (Jan 2)."""
+    today, seen = israel_now().date().isoformat(), set()
+    for p in load_json(ROOT / "data" / "posts.json", []):
+        t = p.get("posted_at") or ""
+        if not t:
+            continue
+        try:
+            d = datetime.fromisoformat(t.replace("Z", "+00:00")).astimezone(ZoneInfo("Asia/Jerusalem")).date().isoformat()
+        except Exception:
+            continue
+        if d == today:
+            seen.add(tuple(p.get("album_ids") or [p.get("message_id") or t]))
+    return len(seen)
+
+
 def campaign_post(state, mode=None):
     """Paid campaigns (config "campaigns"): post at each of c["hours"] (Israel time) until c["until"].
     mode "info": log product details; "test": preview to Matt."""
     if CONFIG.get("amazon_paused") and mode not in ("info", "test"):  # Associates account under review (Dec 23): no Amazon posts
+        return False
+    cap = (CONFIG.get("day_posts") or {}).get(israel_now().date().isoformat())
+    if cap and not mode and channel_posts_today() >= cap:  # a set day total (Saturday) covers campaigns too (Jan 2)
         return False
     for c in CONFIG.get("campaigns", []):
         if mode in ("info", "test") and arg("keyword") and arg("keyword") not in c["sid"]:
