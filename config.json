@@ -11709,114 +11709,6 @@
    ]
   },
   {
-   "sid": "cc-home-jan2",
-   "asin": "cc-home-jan2",
-   "link": "",
-   "hours": [
-    11
-   ],
-   "every_days": 3,
-   "from": "2027-01-03T00:00:00+00:00",
-   "until": "2027-03-27",
-   "note": "CC Zulay spatula 20% (to Mar 27) + FINESSY 10%. Matt Jan 2.",
-   "items": [
-    {
-     "asin": "B0CWZJ8HZP",
-     "link": "https://www.amazon.com/dp/B0CWZJ8HZP?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.35G6DNTZ0XTT8&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.35G6DNTZ0XTT8_1798897254836",
-     "name_he": "🧴 FINESSY סט 3 מתקנים לשמפו ומרכך, נדבק לקיר בלי קידוח"
-    },
-    {
-     "asin": "B0GZ5QMVJP",
-     "link": "https://www.amazon.com/dp/B0GZ5QMVJP?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2F4MQPH59GZ5G&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.2F4MQPH59GZ5G_1798897254837",
-     "name_he": "🍳 Zulay Kitchen מרית נירוסטה לפלנצ'ה ולגריל"
-    }
-   ],
-   "sets": [
-    [
-     0,
-     1
-    ],
-    [
-     1,
-     0
-    ]
-   ],
-   "set_captions": [
-    [
-     "🏠 <b>שדרוג קטן לבית</b>",
-     "למקלחת ולמטבח",
-     "",
-     "{items}",
-     "🇮🇱 משלוח חינם",
-     "",
-     "🤝 בשיתוף FINESSY · Zulay Kitchen"
-    ],
-    [
-     "🏠 <b>שדרוג קטן לבית</b>",
-     "למקלחת ולמטבח",
-     "",
-     "{items}",
-     "🇮🇱 משלוח חינם",
-     "",
-     "🤝 בשיתוף FINESSY · Zulay Kitchen"
-    ]
-   ]
-  },
-  {
-   "sid": "cc-kids-jan2",
-   "asin": "cc-kids-jan2",
-   "link": "",
-   "hours": [
-    19
-   ],
-   "every_days": 3,
-   "from": "2027-01-04T00:00:00+00:00",
-   "until": "2027-01-31",
-   "note": "CC LFACHTER 10% (to Jan 31) + Reebok boys dry fit 10% (to Mar 31). Matt Jan 2.",
-   "items": [
-    {
-     "asin": "B0H2L9MQY2",
-     "link": "https://www.amazon.com/dp/B0H2L9MQY2?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.21IQ424I3FWB5&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.21IQ424I3FWB5_1798897254838",
-     "name_he": "⚙️ ערכת גלגלי שיניים STEM עם מוזיקה ואור, 61 חלקים"
-    },
-    {
-     "asin": "B0GWKL3RYP",
-     "link": "https://www.amazon.com/dp/B0GWKL3RYP?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.OYWPXLJ7M4WQ&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.OYWPXLJ7M4WQ_1798897254839",
-     "name_he": "👕 Reebok מארז 4 חולצות דרייפיט לבנים"
-    }
-   ],
-   "sets": [
-    [
-     0,
-     1
-    ],
-    [
-     1,
-     0
-    ]
-   ],
-   "set_captions": [
-    [
-     "🧒 <b>לילדים: משחק וספורט</b>",
-     "צעצוע לימודי וחולצות לאימון",
-     "",
-     "{items}",
-     "🇮🇱 משלוח חינם",
-     "",
-     "🤝 בשיתוף LFACHTER · Reebok"
-    ],
-    [
-     "🧒 <b>לילדים: משחק וספורט</b>",
-     "צעצוע לימודי וחולצות לאימון",
-     "",
-     "{items}",
-     "🇮🇱 משלוח חינם",
-     "",
-     "🤝 בשיתוף LFACHTER · Reebok"
-    ]
-   ]
-  },
-  {
    "sid": "cc-bags-jan2",
    "asin": "cc-bags-jan2",
    "link": "",
@@ -11921,6 +11813,113 @@
      "{link}",
      "",
      "🤝 בשיתוף NECKORY"
+    ]
+   ]
+  },
+  {
+   "sid": "cc-finessy-jan2",
+   "asin": "B0CWZJ8HZP",
+   "link": "https://www.amazon.com/dp/B0CWZJ8HZP?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.35G6DNTZ0XTT8&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.35G6DNTZ0XTT8_1798897254836",
+   "hours": [
+    11
+   ],
+   "every_days": 3,
+   "from": "2027-01-03T00:00:00+00:00",
+   "until": "2027-12-29",
+   "photos": 3,
+   "note": "CC FINESSY. Matt Jan 2 (single, not grouped).",
+   "caption_he": [
+    [
+     "🧴 <b>FINESSY סט 3 מתקנים לשמפו, מרכך וסבון</b>",
+     "נדבק לקיר המקלחת, בלי קידוח",
+     "⭐ 4.1 מתוך 5 · 209 ביקורות",
+     "",
+     "{price}",
+     "🇮🇱 משלוח חינם",
+     "",
+     "{link}",
+     "",
+     "🤝 בשיתוף FINESSY"
+    ]
+   ]
+  },
+  {
+   "sid": "cc-zulayspatula-jan2",
+   "asin": "B0GZ5QMVJP",
+   "link": "https://www.amazon.com/dp/B0GZ5QMVJP?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.2F4MQPH59GZ5G&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.2F4MQPH59GZ5G_1798897254837",
+   "hours": [
+    18
+   ],
+   "every_days": 3,
+   "from": "2027-01-04T00:00:00+00:00",
+   "until": "2027-03-27",
+   "photos": 3,
+   "note": "CC Zulay 20%. Matt Jan 2 (single).",
+   "caption_he": [
+    [
+     "🍳 <b>Zulay Kitchen מרית נירוסטה לפלנצ'ה ולגריל</b>",
+     "נירוסטה 304 עם קצה משופע, להמבורגרים ופנקייקים",
+     "",
+     "{price}",
+     "🇮🇱 משלוח חינם",
+     "",
+     "{link}",
+     "",
+     "🤝 בשיתוף Zulay Kitchen"
+    ]
+   ]
+  },
+  {
+   "sid": "cc-lfachter-jan2",
+   "asin": "B0H2L9MQY2",
+   "link": "https://www.amazon.com/dp/B0H2L9MQY2?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.21IQ424I3FWB5&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.21IQ424I3FWB5_1798897254838",
+   "hours": [
+    19
+   ],
+   "every_days": 3,
+   "from": "2027-01-04T00:00:00+00:00",
+   "until": "2027-01-31",
+   "photos": 3,
+   "note": "CC LFACHTER 10%. Matt Jan 2 (single).",
+   "caption_he": [
+    [
+     "⚙️ <b>ערכת גלגלי שיניים STEM לילדים</b>",
+     "61 חלקים, עם מוזיקה ואורות, לגילאי 4+",
+     "⭐ 5.0 מתוך 5 · 5 ביקורות",
+     "",
+     "{price}",
+     "🇮🇱 משלוח חינם",
+     "",
+     "{link}",
+     "",
+     "🤝 בשיתוף LFACHTER"
+    ]
+   ]
+  },
+  {
+   "sid": "cc-reebokboys-jan2",
+   "asin": "B0GWKL3RYP",
+   "link": "https://www.amazon.com/dp/B0GWKL3RYP?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.OYWPXLJ7M4WQ&linkCode=tr1&tag=israelideals-20&linkId=amzn1.campaign.OYWPXLJ7M4WQ_1798897254839",
+   "hours": [
+    17
+   ],
+   "every_days": 3,
+   "from": "2027-01-05T00:00:00+00:00",
+   "until": "2027-03-31",
+   "photos": 3,
+   "note": "CC Reebok boys 10%. Matt Jan 2 (single).",
+   "caption_he": [
+    [
+     "👕 <b>Reebok מארז 4 חולצות דרייפיט לבנים</b>",
+     "נושמות ונמתחות, לאימונים ולבית הספר",
+     "⭐ 4.7 מתוך 5 · 125 ביקורות",
+     "",
+     "{price}",
+     "🇮🇱 משלוח חינם",
+     "",
+     "{link}",
+     "",
+     "🤝 בשיתוף Reebok"
     ]
    ]
   }
