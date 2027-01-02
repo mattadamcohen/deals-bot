@@ -3654,6 +3654,10 @@ def main():
         group_post(state, test=arg("store") == "group-test", force=True)
         save_state(state)
         return
+    if not OWNER_TEST and not arg("store") and not arg("category") and now().isoformat() < (CONFIG.get("hold_until") or ""):
+        log(f"On hold until {CONFIG['hold_until']} (Matt): nothing posts, due items wait")  # Jan 2: slow down till 17:00
+        save_state(state)
+        return
     if not OWNER_TEST and not arg("category") and campaign_post(state):  # paid campaigns go out at their hours, before the usual pacing
         save_state(state)
         return
