@@ -2586,8 +2586,16 @@ def send_group(state, g, found, test=False, edit=None):
         media.append({"type": "photo", "media": f"attach://p{n}"})
     media[0].update(caption=disclose(text), parse_mode="HTML")
     chat = str(CONFIG.get("owner_chat_id")) if test else TG_CHAT
-    r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendMediaGroup",
-                      data={"chat_id": chat, "media": json.dumps(media), "disable_notification": "false" if test else "true"}, files=files, timeout=180)
+    if len(media) == 1:  # one-item "group" (Jan 2): an album needs 2+, so send the photo on its own
+        r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendPhoto",
+                          data={"chat_id": chat, "caption": disclose(text), "parse_mode": "HTML",
+                                "disable_notification": "false" if test else "true"},
+                          files={"photo": files["p1"]}, timeout=180)
+        if r.ok:
+            r._content = json.dumps({"ok": True, "result": [r.json()["result"]]}).encode()
+    else:
+        r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendMediaGroup",
+                          data={"chat_id": chat, "media": json.dumps(media), "disable_notification": "false" if test else "true"}, files=files, timeout=180)
     log(f"Group post ({g.get('name')}{', test to Matt' if test else ''}): {r.status_code} {r.text[:120]}")
     if not r.ok or test or OWNER_TEST:
         return r.ok
@@ -2768,9 +2776,9 @@ def manual_group_post(state, test=False, edit=False):
                     info["name_he"] = g["names_he"][pid]
                 if info["link"] and info.get("image"):
                     found.append((f"ali-{pid}", info))
-            if len(found) < 2:
+            if len(found) < min(2, len(g["ali_ids"])):  # a one-item "group" (honest-name single) is fine (Jan 2)
                 log(f"Manual group {g['sid']}: only {len(found)} AliExpress items ok")
-                return False
+                continue  # don't let one stuck group block the ones after it (Jan 2: held 3 groups for 2 days)
             if edit:
                 first = f"ali-{g['ali_ids'][0]}"
                 mid = next((p.get("message_id") for p in reversed(load_json(ROOT / "data" / "posts.json", [])) if p["asin"] == first), None)
@@ -2798,7 +2806,7 @@ def manual_group_post(state, test=False, edit=False):
             found.append((asin, info))
         if len(found) < 2:
             log(f"Manual group {g['sid']}: only {len(found)} items ok, will retry")
-            return False
+            continue
         ok = send_group(state, g, found[:5], test)
         if ok and not test and not OWNER_TEST:
             done.append(g["sid"])
