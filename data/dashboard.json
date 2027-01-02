@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-02T11:14:17.989290+00:00",
+ "generated_at": "2027-01-02T13:18:14.582130+00:00",
  "telegram": {
-  "subscribers": 926,
+  "subscribers": 925,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -133,7 +133,7 @@
    },
    {
     "date": "2027-01-02",
-    "subs": 926
+    "subs": 925
    }
   ],
   "giveaway_entries": 17,
@@ -171,7 +171,7 @@
   "winner_chosen": true
  },
  "posts": {
-  "total": 1778,
+  "total": 1781,
   "by_day": [
    [
     "2026-11-14",
@@ -271,7 +271,7 @@
    ],
    [
     "2026-12-08",
-    33
+    32
    ],
    [
     "2026-12-09",
@@ -299,7 +299,7 @@
    ],
    [
     "2026-12-15",
-    51
+    49
    ],
    [
     "2026-12-16",
@@ -311,7 +311,7 @@
    ],
    [
     "2026-12-18",
-    41
+    40
    ],
    [
     "2026-12-19",
@@ -359,7 +359,7 @@
    ],
    [
     "2026-12-30",
-    50
+    49
    ],
    [
     "2026-12-31",
@@ -371,19 +371,19 @@
    ],
    [
     "2027-01-02",
-    24
+    32
    ]
   ],
   "by_store": {
-   "amazon": 888,
+   "amazon": 891,
    "aliexpress": 850,
    "ksp": 40
   },
   "by_theme": {
-   "fashion": 386,
+   "fashion": 388,
    "tech": 364,
-   "other": 330,
-   "home": 237,
+   "other": 332,
+   "home": 236,
    "kids": 203,
    "kitchen": 111,
    "sport": 50,
@@ -394,7 +394,7 @@
   "first": "2026-11-14"
  },
  "instagram": {
-  "followers": 309,
+  "followers": 311,
   "posts": 193
  },
  "aliexpress": {
@@ -404,9 +404,9 @@
   "settled": 0,
   "invalid_items": 2,
   "by_status": {
-   "Buyer Confirmed Receipt": 73,
+   "Buyer Confirmed Receipt": 81,
    "Invalid": 2,
-   "Payment Completed": 112
+   "Payment Completed": 104
   },
   "by_day": [
    [
@@ -926,56 +926,56 @@
    },
    {
     "date": "2026-12-07",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 4.92,
     "commission": 0.34,
     "title": "8pcs Shower Rooms Cabins Pulley &Shower Room Roller /Runners"
    },
    {
     "date": "2026-12-07",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 2.28,
     "commission": 0.15,
     "title": "Universal anti Door Sagging Track Pulley, Translation Guide "
    },
    {
     "date": "2026-12-07",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 3.95,
     "commission": 0.27,
     "title": "Multi Functional Vegetable Peeler Stainless Steel With Woode"
    },
    {
     "date": "2026-12-07",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 2.64,
     "commission": 0.18,
     "title": "Super Strong Waterproof Tape: Stop Leaks, Seal Repairs & Ins"
    },
    {
     "date": "2026-12-07",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 3.55,
     "commission": 0.24,
     "title": "Adjustable 3-Mode High Pressure Shower Head Large Flow Water"
    },
    {
     "date": "2026-12-07",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 7.62,
     "commission": 0.53,
     "title": "Super Waterproof Tape Self-adhesive Butyl Sealing Tape Roof "
    },
    {
     "date": "2026-12-07",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 1.11,
     "commission": 0.07,
     "title": "iLMH Invisible Leg Shortening Clip, Non-Slip Pants Edge Clip"
    },
    {
     "date": "2026-12-07",
-    "status": "Payment Completed",
+    "status": "Buyer Confirmed Receipt",
     "sale": 3.97,
     "commission": 0.27,
     "title": "4/12/16/20 Pcs Replacement Toothbrush Heads Compatible with "
