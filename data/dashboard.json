@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-02T13:18:14.582130+00:00",
+ "generated_at": "2027-01-02T15:12:05.231243+00:00",
  "telegram": {
-  "subscribers": 925,
+  "subscribers": 924,
   "subs_history": [
    {
     "date": "2026-12-01",
@@ -133,7 +133,7 @@
    },
    {
     "date": "2027-01-02",
-    "subs": 925
+    "subs": 924
    }
   ],
   "giveaway_entries": 17,
@@ -171,7 +171,7 @@
   "winner_chosen": true
  },
  "posts": {
-  "total": 1781,
+  "total": 1784,
   "by_day": [
    [
     "2026-11-14",
@@ -363,7 +363,7 @@
    ],
    [
     "2026-12-31",
-    70
+    68
    ],
    [
     "2027-01-01",
@@ -371,20 +371,20 @@
    ],
    [
     "2027-01-02",
-    32
+    37
    ]
   ],
   "by_store": {
    "amazon": 891,
-   "aliexpress": 850,
+   "aliexpress": 853,
    "ksp": 40
   },
   "by_theme": {
    "fashion": 388,
    "tech": 364,
-   "other": 332,
+   "other": 333,
    "home": 236,
-   "kids": 203,
+   "kids": 205,
    "kitchen": 111,
    "sport": 50,
    "car": 50,
@@ -398,15 +398,15 @@
   "posts": 193
  },
  "aliexpress": {
-  "items": 185,
-  "sales": 1668.75,
-  "commission": 101.42,
+  "items": 184,
+  "sales": 1654.47,
+  "commission": 100.42,
   "settled": 0,
-  "invalid_items": 2,
+  "invalid_items": 3,
   "by_status": {
    "Buyer Confirmed Receipt": 81,
-   "Invalid": 2,
-   "Payment Completed": 104
+   "Invalid": 3,
+   "Payment Completed": 103
   },
   "by_day": [
    [
@@ -603,9 +603,9 @@
    ],
    [
     "2027-01-01",
-    8,
-    38.62,
-    2.68
+    7,
+    24.34,
+    1.68
    ]
   ],
   "orders": [
@@ -1865,13 +1865,6 @@
    {
     "date": "2027-01-01",
     "status": "Payment Completed",
-    "sale": 14.28,
-    "commission": 1.0,
-    "title": "Portable COB LED Work Light USB Rechargeable LED Flashlight "
-   },
-   {
-    "date": "2027-01-01",
-    "status": "Payment Completed",
     "sale": 1.91,
     "commission": 0.13,
     "title": "1 Bag 30 Pcs Cherry Blossom Scented Toilet Cleaner Tablets, "
@@ -1917,6 +1910,13 @@
     "sale": 4.63,
     "commission": 0.32,
     "title": "13L Smart Sensor Trash Can Waterproof Automatic Touchless Wa"
+   },
+   {
+    "date": "2027-01-01",
+    "status": "Invalid",
+    "sale": 14.28,
+    "commission": 1.0,
+    "title": "Portable COB LED Work Light USB Rechargeable LED Flashlight "
    }
   ]
  },
