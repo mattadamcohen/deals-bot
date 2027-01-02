@@ -3654,10 +3654,16 @@ def main():
         group_post(state, test=arg("store") == "group-test", force=True)
         save_state(state)
         return
-    if not OWNER_TEST and not arg("store") and not arg("category") and now().isoformat() < (CONFIG.get("hold_until") or ""):
-        log(f"On hold until {CONFIG['hold_until']} (Matt): nothing posts, due items wait")  # Jan 2: slow down till 17:00
-        save_state(state)
-        return
+    gap_rule = next((g for g in CONFIG.get("min_gap") or [] if g["from"] <= now().isoformat() < g["until"]), None)
+    if gap_rule and not OWNER_TEST and not arg("store") and not arg("category"):
+        # Matt, Jan 2: one post (his pick, a campaign or ours, an album counts once) at most every N minutes
+        last = max((p.get("posted_at") or "" for p in load_json(ROOT / "data" / "posts.json", [])), default="")
+        if last:
+            mins = (now() - datetime.fromisoformat(last.replace("Z", "+00:00"))).total_seconds() / 60
+            if mins < gap_rule["minutes"]:
+                log(f"min gap: last post {mins:.0f} min ago, waiting for {gap_rule['minutes']}")
+                save_state(state)
+                return
     if not OWNER_TEST and not arg("category") and campaign_post(state):  # paid campaigns go out at their hours, before the usual pacing
         save_state(state)
         return

@@ -11993,5 +11993,12 @@
  "max_non_wear_streak": 4,
  "wear_regex": "\\b(jeans|denim|pants|trousers|chinos|joggers|shirts?|t-?shirts?|tees?|polos?|blouses?|tops?|hoodies?|sweatshirts?|sweaters?|cardigans?|pullovers?|jackets?|coats?|parkas?|vests?|fleece|dress(es)?|skirts?|leggings|shorts|flannel|henley|quarter[- ]zip)\\b",
  "day_posts": {},
- "hold_until": "2027-01-02T15:00:00+00:00"
+ "min_gap": [
+  {
+   "from": "2027-01-02T13:00:00+00:00",
+   "until": "2027-01-02T21:00:00+00:00",
+   "minutes": 26,
+   "note": "Matt Jan 2: ~4 posts till 17:00, then about every 30 min"
+  }
+ ]
 }
