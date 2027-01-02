@@ -336,6 +336,66 @@
     "ali-1005013497000294": 36.26
    },
    "sent": "2026-12-31T19:31:58.980987+02:00"
+  },
+  "reel-0103": {
+   "id": "reel-0103",
+   "kind": "reel",
+   "slot": "2027-01-03T08:30:00+02:00",
+   "items": [
+    "B002GHC19I"
+   ],
+   "files": [
+    "data/ig_drafts/reel-0103-B002GHC19I.mp4",
+    "data/ig_drafts/reel-0103-B002GHC19I.jpg"
+   ],
+   "caption": "קישור שותף, אם תקנו דרכו אקבל עמלה קטנה, בלי תוספת מחיר עבורכם 🙏\n🔥 הדיל של הבוקר: Carhartt Men's Loose Fit\nלמחיר העדכני באמזון 👆\nמשלוח חינם מעל $49 באמזון על פריטים נבחרים 🇮🇱\nקישור בביו ובסטורי 👆\nכל הדילים בטלגרם @topildeals\n\n#דילים #אמזון #אליאקספרס #קניותאונליין #ישראל #מבצעים #אופנה",
+   "status": "pending",
+   "link": "https://www.amazon.com/dp/B002GHC19I?tag=israelideals-20",
+   "theme": "fashion",
+   "names": [
+    "Carhartt Men's Loose Fit"
+   ],
+   "il": null,
+   "prices": {
+    "B002GHC19I": 0
+   },
+   "sent": "2027-01-02T19:02:51.197969+02:00"
+  },
+  "car-0103": {
+   "id": "car-0103",
+   "kind": "carousel",
+   "slot": "2027-01-03T13:00:00+02:00",
+   "items": [
+    "B06XWJ569S",
+    "B0FYHWZCS2",
+    "B097YTKJG5"
+   ],
+   "files": [
+    "data/ig_drafts/car-0103-0.jpg",
+    "data/ig_drafts/car-0103-1.jpg",
+    "data/ig_drafts/car-0103-2.jpg",
+    "data/ig_drafts/car-0103-3.jpg",
+    "data/ig_drafts/car-0103-4.jpg"
+   ],
+   "caption": "קישור שותף, אם תקנו דרכו אקבל עמלה קטנה, בלי תוספת מחיר עבורכם 🙏\n3 מותגים אופנה מאמזון 👇\n1) PUMA Men's Tazon 6 ₪236\n2) Columbia Men’s Glennaker Lake ₪236\n3) Calvin Klein Women's Lucy ₪305\nהחליקו לפרטים, קישורים בביו ובסטורי\nהמחירים נבדקו 03/01 ועשויים להשתנות.\n\n#דילים #אמזון #אליאקספרס #קניותאונליין #ישראל #מבצעים #אופנה",
+   "status": "pending",
+   "links": [
+    "https://www.amazon.com/dp/B06XWJ569S?tag=israelideals-20",
+    "https://www.amazon.com/dp/B0FYHWZCS2?tag=israelideals-20",
+    "https://www.amazon.com/dp/B097YTKJG5?tag=israelideals-20"
+   ],
+   "names": [
+    "PUMA Men's Tazon 6",
+    "Columbia Men’s Glennaker Lake",
+    "Calvin Klein Women's Lucy"
+   ],
+   "theme": "fashion",
+   "prices": {
+    "B06XWJ569S": 70.0,
+    "B0FYHWZCS2": 70.0,
+    "B097YTKJG5": 90.33
+   },
+   "sent": "2027-01-02T19:02:52.681222+02:00"
   }
  },
  "feed": [
